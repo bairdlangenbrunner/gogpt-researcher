@@ -1,0 +1,132 @@
+{
+ "meta": {
+  "plant_id": "L100000402217",
+  "plant_name": "PSEG Sewaren generating station",
+  "state": "New Jersey",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T15:53:56-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401647",
+   "unit_name": "CC7",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Last check on an operating unit.\n\nStatus:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating.\n- Plant 2411, generators 701 and 702, unit code CC7, status OP, nameplate 365.5 MW and 244.0 MW, operating June 2018.\n- No planned retirement year is shown, and the plant is not on the Retired sheet for this unit."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The unit is still operating in the October 2026 EIA table. I found no retirement, mothballing or planned retirement. I did not find a document stating backup power. Two live PJM requests sit at the Sewaren 230 kV substation. C01-1086, 1,389 MW of gas by PSEG Energy Holdings, is entered in this batch as a new announced unit at this plant. C01-1493, 45.2 MW of gas by Parkway Generation Operating, is under the 50 MW bar. Neither is the existing unit 7, which is PJM entries Z2-089 and AA2-099, in service since 2018."
+  }
+ ],
+ "plant_findings": {
+  "Owner(s)": {
+   "value": "Parkway Generation Sewaren Urban Renewal Entity LLC [100%]",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860/xls/eia8602025.zip",
+    "https://public-inspection.federalregister.gov/2025-11443.pdf"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860/xls/eia8602025.zip",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://public-inspection.federalregister.gov/2025-11443.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "The plant company is Parkway Generation Sewaren Urban Renewal Entity LLC, part of the Alpha Generation group.\n\nSources:\n- EIA-860 annual file for 2025, https://www.eia.gov/electricity/data/eia860/xls/eia8602025.zip, the plant workbook in the zip, row for plant code 2411, Sewaren: Utility ID 65391, Utility Name 'Parkway Generation Sewaren Urban Renewal Entity LLC'. The plant has no row in the owner workbook in the zip, so the reporting company holds all of it.\n- A Federal Register notice of a FERC section 203 application of June 16, 2025, https://public-inspection.federalregister.gov/2025-11443.pdf, lists Alpha Generation, LLC and Parkway Generation Sewaren Urban Renewal Entity LLC as joint applicants.\nThe entity search found no GEM entity with this name, so it is proposed as a new entity with ArcLight Capital Partners as the group parent."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100000401647",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there any document that states whether PSEG Sewaren generating station has backup power?",
+   "finding": "The database shows Backup Power as no, but its data source box is empty. I searched the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and found no backup power field. I found no other document that states it.",
+   "recommendation": "Leave Backup Power as no. No document was found that states it, so the source box stays empty unless a person finds one.",
+   "note": "Where I looked:\n- The EIA-860M table for October 2026, rows for this plant. It lists status, nameplate and technology only.\n- A web search for the plant's owner pages. Nothing on backup power turned up.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "Parkway Generation Sewaren Urban Renewal Entity LLC",
+   "role": "owner",
+   "lookup_result": "entity_lookup.py --pg found no entity with this name; Parkway Generation Operating (100000003752) and Parkway Generation (100001001104) exist. Proposed as a new entity.",
+   "new": true,
+   "refs": {
+    "links": [
+     "https://www.eia.gov/electricity/data/eia860/xls/eia8602025.zip",
+     "https://public-inspection.federalregister.gov/2025-11443.pdf"
+    ]
+   }
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read plant 2411 rows."
+  },
+  {
+   "url": "https://hub.vistracorp.com/documents/state-profiles/VST-in-NJ.pdf",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "Vistra state profile, does not name Sewaren."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860/xls/eia8602025.zip",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860 2025 plant file, plant 2411, utility Parkway Generation Sewaren Urban Renewal Entity LLC."
+  },
+  {
+   "url": "https://public-inspection.federalregister.gov/2025-11443.pdf",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Federal Register notice listing the Sewaren company among the Alpha Generation applicants."
+  }
+ ]
+}

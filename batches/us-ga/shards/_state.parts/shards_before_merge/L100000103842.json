@@ -1,0 +1,409 @@
+{
+ "meta": {
+  "plant_id": "L100000103842",
+  "plant_name": "McDonough Steam Generating Plant",
+  "state": "Georgia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T23:44:30-05:00",
+  "done": true,
+  "urls_attempted": 6,
+  "urls_verified": 6
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402137",
+   "unit_name": "G104",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [],
+     "note": "The EIA-860M table for October 2026, released November 24, 2026, at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists this unit as operating. Row: Plant 710, generators 4, CT4A and CT4B, status OP, steam 369.0 MW plus two turbines of 276.3 MW, operating December 2011. The status is unchanged, so no new milestone is reported. I found no retirement, mothballing or owner change notice in the EIA table, the Georgia Environmental Protection Division air permit narrative from November 2024, or the 2025 resource plan."
+    },
+    "Planned retire": {
+     "value": "2057",
+     "refs": [
+      "https://www.selc.org/wp-content/uploads/2025/03/2025-IRP-Main-Document.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.selc.org/wp-content/uploads/2025/03/2025-IRP-Main-Document.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Georgia Power's 2025 Integrated Resource Plan filed with the Georgia Public Service Commission in docket 56002 is at https://www.selc.org/wp-content/uploads/2025/03/2025-IRP-Main-Document.pdf. Go to Attachment C, table C.1, Company-Owned Resources, Conventional. The row reads 'Gas MCDONOUGH 4 ... 01/2012 12/2057'. The last column is headed 'Assumed Unavailability', which is the assumed end of life. So the 2057 plan still holds in the latest plan I could read. This is also a replacement link for the Georgia Power plan address that no longer opens. The plan address in the database is a Georgia Power address that I could not open; this filed copy is posted by the Southern Environmental Law Center."
+    },
+    "Owner(s)": {
+     "value": "Georgia Power Co [100%]",
+     "refs": [
+      "https://www.selc.org/wp-content/uploads/2025/03/2025-IRP-Main-Document.pdf",
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.selc.org/wp-content/uploads/2025/03/2025-IRP-Main-Document.pdf",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "The 2025 resource plan table C.1 at https://www.selc.org/wp-content/uploads/2025/03/2025-IRP-Main-Document.pdf lists the unit under Company-Owned Resources with 'Georgia Power Ownership 100.00%'. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx shows Entity Name 'Georgia Power Co' for plant 710."
+    },
+    "Capacity (MW)": {
+     "value": "922.0",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://web.archive.org/web/2023/https://www.georgiapower.com/company/energy-industry/generating-plants/mcdonough-atkinson.html"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      },
+      {
+       "url": "https://web.archive.org/web/2023/https://www.georgiapower.com/company/energy-industry/generating-plants/mcdonough-atkinson.html",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists the steam turbine at 369.0 MW and the two combustion turbines at 276.3 MW each. That sums to 921.6 MW, which rounds to 922. The old Georgia Power page is saved at the web.archive.org address listed here and shows 922."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.selc.org/wp-content/uploads/2025/03/2025-IRP-Main-Document.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.selc.org/wp-content/uploads/2025/03/2025-IRP-Main-Document.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The 2025 resource plan at https://www.selc.org/wp-content/uploads/2025/03/2025-IRP-Main-Document.pdf, Attachment C, table C.1, lists this combined cycle block as a company-owned conventional resource that counts toward Georgia Power's planned capacity for retail customers. That is grid supply, not backup power. The Georgia air permit narrative at https://air.gaepd.org/Permits/View/ON-846121 names the three combined-cycle power blocks 4, 5 and 6 as a major source, with no mention of emergency or backup duty."
+    }
+   },
+   "not_found": [],
+   "notes": "Operating per EIA. Planned retirement 2057 confirmed in the 2025 resource plan. No retirement, mothballing or owner change found. Retired year stays blank because the unit is operating."
+  },
+  {
+   "gem_unit_id": "G100000402138",
+   "unit_name": "G105",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [],
+     "note": "The EIA-860M table for October 2026, released November 24, 2026, at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists this unit as operating. Row: Plant 710, generators 5, 5ACT and 5BCT, status OP, steam 369.0 MW plus two turbines of 276.3 MW, operating April 2012. The status is unchanged, so no new milestone is reported. I found no retirement, mothballing or owner change notice in the EIA table, the Georgia Environmental Protection Division air permit narrative from November 2024, or the 2025 resource plan."
+    },
+    "Planned retire": {
+     "value": "2057",
+     "refs": [
+      "https://www.selc.org/wp-content/uploads/2025/03/2025-IRP-Main-Document.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.selc.org/wp-content/uploads/2025/03/2025-IRP-Main-Document.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Georgia Power's 2025 Integrated Resource Plan filed with the Georgia Public Service Commission in docket 56002 is at https://www.selc.org/wp-content/uploads/2025/03/2025-IRP-Main-Document.pdf. Go to Attachment C, table C.1, Company-Owned Resources, Conventional. The row reads 'Gas MCDONOUGH 5 ... 04/2012 12/2057'. The last column is headed 'Assumed Unavailability', which is the assumed end of life. So the 2057 plan still holds in the latest plan I could read. This is also a replacement link for the Georgia Power plan address that no longer opens. The plan address in the database is a Georgia Power address that I could not open; this filed copy is posted by the Southern Environmental Law Center."
+    },
+    "Owner(s)": {
+     "value": "Georgia Power Co [100%]",
+     "refs": [
+      "https://www.selc.org/wp-content/uploads/2025/03/2025-IRP-Main-Document.pdf",
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.selc.org/wp-content/uploads/2025/03/2025-IRP-Main-Document.pdf",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "The 2025 resource plan table C.1 at https://www.selc.org/wp-content/uploads/2025/03/2025-IRP-Main-Document.pdf lists the unit under Company-Owned Resources with 'Georgia Power Ownership 100.00%'. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx shows Entity Name 'Georgia Power Co' for plant 710."
+    },
+    "Capacity (MW)": {
+     "value": "922.0",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://web.archive.org/web/2023/https://www.georgiapower.com/company/energy-industry/generating-plants/mcdonough-atkinson.html"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      },
+      {
+       "url": "https://web.archive.org/web/2023/https://www.georgiapower.com/company/energy-industry/generating-plants/mcdonough-atkinson.html",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists the steam turbine at 369.0 MW and the two combustion turbines at 276.3 MW each. That sums to 921.6 MW, which rounds to 922. The old Georgia Power page is saved at the web.archive.org address listed here and shows 922."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.selc.org/wp-content/uploads/2025/03/2025-IRP-Main-Document.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.selc.org/wp-content/uploads/2025/03/2025-IRP-Main-Document.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The 2025 resource plan at https://www.selc.org/wp-content/uploads/2025/03/2025-IRP-Main-Document.pdf, Attachment C, table C.1, lists this combined cycle block as a company-owned conventional resource that counts toward Georgia Power's planned capacity for retail customers. That is grid supply, not backup power. The Georgia air permit narrative at https://air.gaepd.org/Permits/View/ON-846121 names the three combined-cycle power blocks 4, 5 and 6 as a major source, with no mention of emergency or backup duty."
+    }
+   },
+   "not_found": [],
+   "notes": "Operating per EIA. Planned retirement 2057 confirmed in the 2025 resource plan. No retirement, mothballing or owner change found. Retired year stays blank because the unit is operating."
+  },
+  {
+   "gem_unit_id": "G100000402139",
+   "unit_name": "G106",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [],
+     "note": "The EIA-860M table for October 2026, released November 24, 2026, at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists this unit as operating. Row: Plant 710, generators 6, 6ACT and 6BCT, status OP, steam 369.0 MW plus two turbines of 276.3 MW, operating October 2012. The status is unchanged, so no new milestone is reported. I found no retirement, mothballing or owner change notice in the EIA table, the Georgia Environmental Protection Division air permit narrative from November 2024, or the 2025 resource plan."
+    },
+    "Planned retire": {
+     "value": "2057",
+     "refs": [
+      "https://www.selc.org/wp-content/uploads/2025/03/2025-IRP-Main-Document.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.selc.org/wp-content/uploads/2025/03/2025-IRP-Main-Document.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Georgia Power's 2025 Integrated Resource Plan filed with the Georgia Public Service Commission in docket 56002 is at https://www.selc.org/wp-content/uploads/2025/03/2025-IRP-Main-Document.pdf. Go to Attachment C, table C.1, Company-Owned Resources, Conventional. The row reads 'Gas MCDONOUGH 6 ... 10/2012 12/2057'. The last column is headed 'Assumed Unavailability', which is the assumed end of life. So the 2057 plan still holds in the latest plan I could read. This is also a replacement link for the Georgia Power plan address that no longer opens. The plan address in the database is a Georgia Power address that I could not open; this filed copy is posted by the Southern Environmental Law Center."
+    },
+    "Owner(s)": {
+     "value": "Georgia Power Co [100%]",
+     "refs": [
+      "https://www.selc.org/wp-content/uploads/2025/03/2025-IRP-Main-Document.pdf",
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.selc.org/wp-content/uploads/2025/03/2025-IRP-Main-Document.pdf",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "The 2025 resource plan table C.1 at https://www.selc.org/wp-content/uploads/2025/03/2025-IRP-Main-Document.pdf lists the unit under Company-Owned Resources with 'Georgia Power Ownership 100.00%'. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx shows Entity Name 'Georgia Power Co' for plant 710."
+    },
+    "Capacity (MW)": {
+     "value": "922.0",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://web.archive.org/web/2023/https://www.georgiapower.com/company/energy-industry/generating-plants/mcdonough-atkinson.html"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      },
+      {
+       "url": "https://web.archive.org/web/2023/https://www.georgiapower.com/company/energy-industry/generating-plants/mcdonough-atkinson.html",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists the steam turbine at 369.0 MW and the two combustion turbines at 276.3 MW each. That sums to 921.6 MW, which rounds to 922. The old Georgia Power page is saved at the web.archive.org address listed here and shows 922."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.selc.org/wp-content/uploads/2025/03/2025-IRP-Main-Document.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.selc.org/wp-content/uploads/2025/03/2025-IRP-Main-Document.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The 2025 resource plan at https://www.selc.org/wp-content/uploads/2025/03/2025-IRP-Main-Document.pdf, Attachment C, table C.1, lists this combined cycle block as a company-owned conventional resource that counts toward Georgia Power's planned capacity for retail customers. That is grid supply, not backup power. The Georgia air permit narrative at https://air.gaepd.org/Permits/View/ON-846121 names the three combined-cycle power blocks 4, 5 and 6 as a major source, with no mention of emergency or backup duty."
+    }
+   },
+   "not_found": [],
+   "notes": "Operating per EIA. Planned retirement 2057 confirmed in the 2025 resource plan. No retirement, mothballing or owner change found. Retired year stays blank because the unit is operating."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402137",
+   "concern_type": "source",
+   "question": "Is the old Retired Year Data Source link on these units still needed?",
+   "finding": "The Retired Year Data Source box holds the Georgia Power plan address, but all three units are operating and have no retired year. The filed plan copy shows only a planned end date of 2057.",
+   "recommendation": "Leave the box as it is and keep the link. Use the filed plan copy as the live source for Planned retire.",
+   "note": "Replacement copy: https://www.selc.org/wp-content/uploads/2025/03/2025-IRP-Main-Document.pdf, Attachment C, table C.1.",
+   "refs": [
+    "https://www.selc.org/wp-content/uploads/2025/03/2025-IRP-Main-Document.pdf"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)",
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Excel file read directly; plant 710 rows."
+  },
+  {
+   "url": "https://www.selc.org/wp-content/uploads/2025/03/2025-IRP-Main-Document.pdf",
+   "used_for": [
+    "Planned retire",
+    "Owner(s)",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Filed 2025 resource plan copy; table C.1 lists McDonough 4, 5, 6 with 12/2057."
+  },
+  {
+   "url": "https://air.gaepd.org/Permits/View/ON-846121",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "EPD permit narrative from November 2024."
+  },
+  {
+   "url": "https://web.archive.org/web/2023/https://www.georgiapower.com/company/energy-industry/generating-plants/mcdonough-atkinson.html",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy of the Georgia Power plant page."
+  },
+  {
+   "url": "https://www.georgiapower.com/content/dam/georgia-power/pdfs/company-pdfs/2025-Integrated-Resource-Plan.pdf",
+   "used_for": [
+    "Planned retire",
+    "Owner(s)"
+   ],
+   "outcome": "not relevant",
+   "note": "Not fetched again; the filed copy at selc.org was used as the replacement."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860/",
+   "used_for": [],
+   "outcome": "verified",
+   "note": "Index page loads."
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "_about": "Queue settings for pull_queues.py --state OR. name is the State/Province value in the GEM export. Oregon has no regional transmission organization market: Portland General Electric, PacifiCorp (Pacific Power), Idaho Power (eastern Oregon) and the Bonneville Power Administration (the federal transmission owner for most of the Columbia basin) each run their own interconnection queue, and the California ISO energy imbalance market does not hold one. The Berkeley Lab file through 2025 reads all four (entities PGE with 112 Oregon rows, PacifiCorp 695, IP 135 and BPA 547); requests filed after that are missing, so each utility's own queue on OATI OASIS (no reader in pull_queues.py; the pages are script shells and BPA's queue spreadsheet needs an OASIS login) is read by hand and answered as market PGE, market PacifiCorp, market Idaho Power and market BPA (see coverage.json queues-pge, queues-pacificorp, queues-idaho-power and queues-bpa). owner, shared_owner and pjm_states are empty because they only matter for MISO and PJM. known is hand-checked patterns, GEM plant id to regexes that name that plant in a point of interconnection, project name or developer; every match still says check. Boardman-area requests (the Carty, Coyote Springs and Boardman substation points of interconnection) are the first rows to read for Morrow County data center load and for Carty expansion.",
+ "state": "OR",
+ "name": "Oregon",
+ "markets": [
+  "PGE",
+  "PACE",
+  "IPCO",
+  "BPA"
+ ],
+ "lbnl_entities": {
+  "PGE": "PGE",
+  "PACE": "PacifiCorp",
+  "IPCO": "IP",
+  "BPA": "BPA"
+ },
+ "owner": "",
+ "shared_owner": "",
+ "pjm_states": [],
+ "known": {
+  "L100000402205": [
+   "beaver"
+  ],
+  "L100000402206": [
+   "carty"
+  ],
+  "L100000402207": [
+   "coyote springs"
+  ],
+  "L100000401734": [
+   "coyote springs"
+  ],
+  "L100000401672": [
+   "hermiston generating"
+  ],
+  "L100000402003": [
+   "hermiston power"
+  ],
+  "L100000401679": [
+   "klamath cogen"
+  ],
+  "L100000402423": [
+   "wind chaser",
+   "perennial"
+  ],
+  "L100000409261": [
+   "port westward"
+  ],
+  "L100000402208": [
+   "port westward"
+  ]
+ },
+ "known_set": "2026-12-10, from plant names; the first run that reads the Berkeley Lab rows fills in what each pattern matched",
+ "known_names": {
+  "L100000402205": "Beaver power station",
+  "L100000402206": "Carty generating station",
+  "L100000402207": "Coyote Springs power station",
+  "L100000401734": "Coyote Springs II power station",
+  "L100000401672": "Hermiston generating plant",
+  "L100000402003": "Hermiston power project",
+  "L100000401679": "Klamath cogeneration plant",
+  "L100000402423": "Perennial Wind Chaser Station",
+  "L100000409261": "Port Westward Unit 2 power station",
+  "L100000402208": "Port Westward power station"
+ }
+}

@@ -1,0 +1,347 @@
+{
+ "meta": {
+  "plant_id": "L100000104021",
+  "plant_name": "Lake Road (MO) power station",
+  "state": "Missouri",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T09:41:57-05:00",
+  "done": true,
+  "urls_attempted": 6,
+  "urls_verified": 6
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403039",
+   "unit_name": "5",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026, sheet Operating, plant 2098, lists this unit as OP Operating with nameplate 85.0 MW and operating year 1974. No retirement, mothballing or sale is shown for it."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 lists generator 5 at plant 2098 in the Electric Utility sector, balancing authority SWPP, as a natural gas fired combustion turbine with summer capability 65 MW. That is a grid market resource. No document found describes it as backup power. The permit at https://dnr.mo.gov/sites/dnr/files/vfc/2024/06/main/evergy-lake-road-generating-station-st-joseph-op062024-001.pdf lists it as EP07 Combustion Turbine 5 with no emergency-only limit."
+    }
+   },
+   "not_found": [
+    "Operator(s): no document names an operator separate from the owner"
+   ],
+   "notes": "Unit 5 is still operating in the EIA table. No retirement date is announced for it."
+  },
+  {
+   "gem_unit_id": "G100001017901",
+   "unit_name": "Unit 4, timepoint 2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026, sheet Operating, plant 2098, lists this unit as OP Operating with nameplate 90.0 MW and operating year 1966. No retirement, mothballing or sale is shown for it."
+    },
+    "Planned retire": {
+     "value": "2038",
+     "refs": [
+      "https://efis.psc.mo.gov/Document/Display/876130"
+     ],
+     "verifications": [
+      {
+       "url": "https://efis.psc.mo.gov/Document/Display/876130",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This is the Evergy Missouri West 2026 resource plan annual update, filed May 2026, at https://efis.psc.mo.gov/Document/Display/876130.\n\nPlanned retirement:\n- Page 11 of the file, in the Executive Summary, reads 'seven years for Lake Road 4/6 to March 2038'.\n- Page 81 reads 'Plan ABAA postpones ... Lake Road 4/6 retirement from 2030 to March 2038'.\n- Page 120, in the preferred plan section, reads 'Lake Road 4/6 retires in March 2038 (89 MW accredited capacity)'.\n- GEM shows 2030, the date in the 2025 plan. The new date is 2038. A person adds a new scheduled retirement event, never changes an old one."
+    },
+    "Owner(s)": {
+     "value": "Evergy Missouri West Inc [100%]",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://efis.psc.mo.gov/Document/Display/876130"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://efis.psc.mo.gov/Document/Display/876130",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026, sheet Operating, plant 2098, shows Entity Name 'Evergy Missouri West' for generator 4. The Evergy Missouri West plan at https://efis.psc.mo.gov/Document/Display/876130 counts Lake Road 4/6 among its own retirements and capacity."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://efis.psc.mo.gov/Document/Display/876130"
+     ],
+     "verifications": [
+      {
+       "url": "https://efis.psc.mo.gov/Document/Display/876130",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Evergy Missouri West plan at https://efis.psc.mo.gov/Document/Display/876130 counts Lake Road 4/6 on page 120 as '89 MW accredited capacity' in the system capacity balance and plans its retirement for March 2038. That is a grid capacity resource, not backup power."
+    },
+    "Conversion/replacement?": {
+     "value": "conversion",
+     "refs": [
+      "https://19january2021snapshot.epa.gov/sites/static/files/2019-11/documents/32_kansas_city_power_and_light-lake_road_facility_aco_apcp-2015-118.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://19january2021snapshot.epa.gov/sites/static/files/2019-11/documents/32_kansas_city_power_and_light-lake_road_facility_aco_apcp-2015-118.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "A 2015 Missouri Department of Natural Resources agreement posted by the Environmental Protection Agency at https://19january2021snapshot.epa.gov/sites/static/files/2019-11/documents/32_kansas_city_power_and_light-lake_road_facility_aco_apcp-2015-118.pdf says on page 2, paragraphs 3 to 10, that Kansas City Power and Light would change Boiler 6 at Lake Road from coal as the primary fuel to natural gas, with an April 16, 2016 cutoff for coal. That is a conversion."
+    }
+   },
+   "not_found": [
+    "CCS attachment? data source: no document states it either way"
+   ],
+   "notes": "Planned retirement moved from 2030 to March 2038 in Evergy's 2026 plan. The start year question is raised separately."
+  }
+ ],
+ "plant_findings": {
+  "Latitude": {
+   "value": "39.7248720",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.google.com/maps/search/?api=1&query=39.72487,-94.87819"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=39.72487,-94.87819",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "The EIA-860M table for October 2026, sheet Operating, plant 2098, gives latitude 39.7246 and longitude -94.8773. That is about 80 meters from GEM's point 39.72487, -94.87819, so GEM's point is kept. The map pin link names the same site."
+  },
+  "Longitude": {
+   "value": "-94.8781880",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.google.com/maps/search/?api=1&query=39.72487,-94.87819"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=39.72487,-94.87819",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "The EIA-860M table for October 2026, sheet Operating, plant 2098, gives latitude 39.7246 and longitude -94.8773. That is about 80 meters from GEM's point 39.72487, -94.87819, so GEM's point is kept. The map pin link names the same site."
+  },
+  "Location accuracy": {
+   "value": "exact",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.google.com/maps/search/?api=1&query=39.72487,-94.87819"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=39.72487,-94.87819",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "Coordinates are published by the Energy Information Administration, EIA-860M October 2026, plant 2098, and sit about 80 meters from GEM's point on the plant site. The accuracy stays exact."
+  }
+ },
+ "location": {
+  "method": "published",
+  "location_route": "The Energy Information Administration plant table publishes coordinates that fall on the plant site.",
+  "moved_m": null,
+  "control_points": [],
+  "fit_m": null,
+  "image": "",
+  "needs_review": false,
+  "review_note": ""
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100001017901",
+   "concern_type": "Start year",
+   "question": "Is the start year for converted Unit 4 2018, 2016 or EIA's 1966?",
+   "finding": "EIA gives operating year 1966, the year the original steam unit started. A 2015 state agreement says Boiler 6 stops burning coal by April 16, 2016. GEM shows 2018.",
+   "recommendation": "Keep 2018 only if a source shows gas operation began then. Otherwise change it to 2016 and cite the 2015 state agreement, and ask the project manager to confirm.",
+   "note": "EIA-860M October 2026 plant 2098 generator 4 shows operating year 1966. The state agreement is at https://19january2021snapshot.epa.gov/sites/static/files/2019-11/documents/32_kansas_city_power_and_light-lake_road_facility_aco_apcp-2015-118.pdf, paragraphs 3 to 10. The 2016 trade article cited in GEM sits behind a paywall and only the page header loaded from a saved copy, so I could not read the conversion date.",
+   "refs": [
+    "https://19january2021snapshot.epa.gov/sites/static/files/2019-11/documents/32_kansas_city_power_and_light-lake_road_facility_aco_apcp-2015-118.pdf",
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {
+    "Start year": "2016"
+   }
+  },
+  {
+   "gem_unit_id": "G100001017901",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a document that states Unit 4 has no carbon capture?",
+   "finding": "I searched the Missouri air permit, the EIA table and the Evergy plan for carbon capture at Lake Road and found none mentioned.",
+   "recommendation": "Leave CCS at no. I looked in the 2024 air permit at https://dnr.mo.gov/sites/dnr/files/vfc/2024/06/main/evergy-lake-road-generating-station-st-joseph-op062024-001.pdf, the EIA-860M table for October 2026 and the Evergy Missouri West 2026 plan at https://efis.psc.mo.gov/Document/Display/876130 and found no carbon capture equipment or plan. No document states the negative.",
+   "note": "A page that is silent cannot serve as a source for no, so no finding was staged.",
+   "refs": [
+    "https://dnr.mo.gov/sites/dnr/files/vfc/2024/06/main/evergy-lake-road-generating-station-st-joseph-op062024-001.pdf",
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://efis.psc.mo.gov/Document/Display/876130"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000403039",
+   "concern_type": "other",
+   "question": "Do the St. Joseph council agendas say anything about the Lake Road plant?",
+   "finding": "The harvested St. Joseph agendas from September and October 2026 discuss data center zoning contracts and the sale of an old animal shelter on Lower Lake Road. They do not mention the power plant.",
+   "recommendation": "Take no action on the plant from those agendas.",
+   "note": "Opened https://www.stjosephmo.gov/AgendaCenter/ViewFile/Agenda/_10122026-3394 and https://www.stjosephmo.gov/AgendaCenter/ViewFile/Agenda/_09282026-3389 text through the harvest. The bills named are 266-26, 270-26 and 271-26.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://efis.psc.mo.gov/Document/Display/876130",
+   "used_for": [
+    "Planned retire",
+    "Owner(s)",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Pages 11, 81, 120."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Latitude",
+    "Longitude",
+    "Location accuracy",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Plant 2098 rows."
+  },
+  {
+   "url": "https://19january2021snapshot.epa.gov/sites/static/files/2019-11/documents/32_kansas_city_power_and_light-lake_road_facility_aco_apcp-2015-118.pdf",
+   "used_for": [
+    "Conversion/replacement?",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Boiler 6 coal to gas."
+  },
+  {
+   "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2024/06/main/evergy-lake-road-generating-station-st-joseph-op062024-001.pdf",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "EP07 turbine."
+  },
+  {
+   "url": "https://www.google.com/maps/search/?api=1&query=39.72487,-94.87819",
+   "used_for": [
+    "Location accuracy"
+   ],
+   "outcome": "verified",
+   "note": "Map pin."
+  },
+  {
+   "url": "https://www.transmissionhub.com/articles/2016/02/unit-4-6-at-lake-road-plant-in-missouri-to-burn-last-coal-in-april.html",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "blocked",
+   "note": "Live link redirects to the TD World home page. A Wayback copy from 2022 loaded but only the page header and menu, no article text."
+  }
+ ]
+}

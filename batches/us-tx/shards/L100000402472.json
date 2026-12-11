@@ -1,0 +1,126 @@
+{
+ "meta": {
+  "plant_id": "L100000402472",
+  "plant_name": "Formosa Utility Venture power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T10:53:49-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401593",
+   "unit_name": "CC_set",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (released November 24, 2026) at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists the generators of this unit as operating. Plant 10554, generators 3ST1, 3TBG1 and 3TBG2, 40.0, 102.0 and 102.0 MW, operating since January 2023. No retirement or planned retirement date is shown."
+    },
+    "Notes": {
+     "value": "RN100218973",
+     "refs": [
+      "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100218973&$limit=3"
+     ],
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100218973&$limit=3",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100218973&$limit=3 . The row for regulated entity RN100218973 is named FORMOSA POINT COMFORT PLANT at 201 FORMOSA DR, Point Comfort, Calhoun County. Formosa Utility Venture Ltd is listed there as a customer with air permit 83326 and tax relief 16793. Add this number on its own line above the existing Notes text."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Backup Power: I found no document that states whether this unit is a backup unit. The EIA table and the state air permit registry do not carry that field. The value stays as it is."
+  },
+  {
+   "gem_unit_id": "G100000401594",
+   "unit_name": "CHP1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (released November 24, 2026) at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists the generators of this unit as operating. Plant 10554, generators BO3, ST1, ST2, ST3 and TBG1 to TBG6, all status OP. No retirement or planned retirement date is shown."
+    },
+    "Notes": {
+     "value": "RN100218973",
+     "refs": [
+      "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100218973&$limit=3"
+     ],
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100218973&$limit=3",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100218973&$limit=3 . The row for regulated entity RN100218973 is named FORMOSA POINT COMFORT PLANT at 201 FORMOSA DR, Point Comfort, Calhoun County. Formosa Utility Venture Ltd is listed there as a customer with air permit 83326 and tax relief 16793. Add this number on its own line above the existing Notes text."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Backup Power: I found no document that states whether this unit is a backup unit. The EIA table and the state air permit registry do not carry that field. The value stays as it is."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Opened the Operating sheet and filtered on the EIA plant code."
+  },
+  {
+   "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100218973&$limit=3",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "verified",
+   "note": "Texas Central Registry open data, a saved-safe route while the TCEQ sites were down."
+  }
+ ]
+}

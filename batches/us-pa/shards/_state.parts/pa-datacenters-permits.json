@@ -1,0 +1,897 @@
+{
+ "meta": {
+  "task": "pa-datacenters-permits",
+  "model": "claude-sonnet-5-5",
+  "generated": "2026-12-10T11:15:58",
+  "done": true,
+  "urls_attempted": 19,
+  "urls_verified": 19,
+  "searched": [
+   "Read the data center brief and the permit harvest for all 16 sites and answered each one in coverage under data_centers.",
+   "Searched eFACTS by facility name and by client name for every site, and read the single authorization pages for the Amazon, Greenfield Road, Aligned and Invitium applications.",
+   "Read the issued plan approval documents 40-00158B, 09-0261, 09-0261A, 08-00060A, 65-01147 and 32-00457A end to end where the equipment table sits.",
+   "Downloaded every Pennsylvania Bulletin issue PDF from January 2024 to November 28, 2026 and searched for engine and turbine fleets, data centers and each lead name.",
+   "Checked the harvest's unmatched power-like facilities against the EIA generator file of October 2026 and found twelve plants of 50 MW or more that GEM lacks, raised as one question.",
+   "Tested the unmatched Bulletin facilities: Oxbow Creek (five Jenbacher J624 engines, about 22 MW per EIA, landfill style site, below 50 MW), Equitrans, Columbia Gas, Tennessee Gas, National Fuel and Eastern Gas compressor stations (mechanical drive, not power plants), Inter Power Ahlcon Colver (already in GEM), Darling Ingredients and Sealed Air (boilers, not generators).",
+   "Found a new proposed gas plant, Shermans Dale Energy Center by Invitium Energy in Perry County (nominal 1,500 MW combined cycle) and staged it as an add.",
+   "Homer City Generation: plan approval 32-00457A matches GEM, the emergency generators total 27 MW; no extra unit.",
+   "Philadelphia University of Pennsylvania Title V renewal lists 29 + 36 diesel and 14 gas emergency generators at a university; no electrical ratings are given and it is not a data center, so it is not counted.",
+   "Ardent Data Center (Allegheny County, permit 0819-OP26) notice 273 could not be opened (404, no Wayback copy); sizes unknown, likely small.",
+   "Valley Forge Digital Utility Facility is TierPoint Pennsylvania Two, permit 46-00278, one emergency generator; TierPoint Bethlehem 2, 365 Data Centers and Xerox Pittsburgh have minor operating permits only; none reaches 50 MW."
+  ]
+ },
+ "newplants": [
+  {
+   "plant_name": "Shermans Dale Energy Center",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Pennsylvania",
+    "Local area (taluk, county)": "Perry",
+    "City": "Carroll Township",
+    "Other Name(s)": "SDEC",
+    "Latitude": "40.322",
+    "Longitude": "-77.168",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Invitium Energy LLC [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.pa.gov/agencies/dep/dep-regions/southcentral-regional-office/shermans-dale-energy-center"
+    ],
+    "Owners Data Source": [
+     "https://www.pa.gov/agencies/dep/dep-regions/southcentral-regional-office/shermans-dale-energy-center",
+     "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-33/1169.html"
+    ],
+    "links": [
+     "https://www.pa.gov/agencies/dep/dep-regions/southcentral-regional-office/shermans-dale-energy-center",
+     "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-33/1169.html"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.pa.gov/agencies/dep/dep-regions/southcentral-regional-office/shermans-dale-energy-center",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "DEP project page for the Shermans Dale Energy Center: 'a new nominal 1,500-megawatt (MW), combined-cycle power plant to be located in Carroll Township, Perry County', two power blocks each in a one-by-one configuration, Plan Approval applications 50-05005A (August 11, 2026), 50-05005B (August 4, 2026) and 50-05005C (October 26, 2026)."
+    },
+    {
+     "url": "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-33/1169.html",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Pennsylvania Bulletin of August 15, 2026, entry 50-05005B: 'Invitium Energy LLC, Texas Eastern Road, Shermans Dale, PA 17090, to receive comments for the authorization to transfer and use NOx emission reduction credits (ERCs) for the proposed Shermans Dale Energy Center in Carroll Township, Perry County'. Application received August 4, 2026."
+    },
+    {
+     "url": "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleFacility.aspx?FacilityID=893858",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "DEP eFACTS facility page for INVITIUM ENERGY LLC/SHERMANS DALE ENERGY CTR, Carroll Township, Perry County, with plan approvals 50-05005A, B and C all pending."
+    }
+   ],
+   "tier": "medium",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "August",
+     "sources": [
+      "https://www.pa.gov/agencies/dep/dep-regions/southcentral-regional-office/shermans-dale-energy-center",
+      "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-33/1169.html"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the Department of Environmental Protection project page, the Bulletin notice of August 15, 2026 and the eFACTS record; none gives a start year.",
+    "Equipment Manufacturer/Model": "Searched the project page and the Bulletin notice; neither names the turbine maker or model."
+   },
+   "researcher_notes": "A proposed combined cycle gas plant in Carroll Township, Perry County, near Shermans Dale. The Department of Environmental Protection project page says Invitium Energy, LLC proposes 'a new nominal 1,500-megawatt (MW), combined-cycle power plant', in two power blocks of one combustion turbine each, east of Windy Hill Road and west of Shermans Creek. The page lists plan approval applications 50-05005A (August 11, 2026), 50-05005B (August 4, 2026, for nitrogen oxide emission credits) and 50-05005C (October 26, 2026). Each block is set to 750 MW, half of the nominal 1,500 MW, because the page gives no figure for each block. The page does not name the fuel. The PJM request C01-1197 in Perry County at the Juniata-Bernheisel 500 kV line lists Invitium Energy, LLC as owner and natural gas as fuel, at 715 MW in the harvest and 750 MW on a third party page, so it is probably this project at an earlier size. The coordinates are a point inside Carroll Township at Shermans Dale, not the site. Entity lookup found no entity called Invitium Energy, so the owner is new. A news source calls it a PPL and Blackstone joint venture, which no permit document says.",
+   "action": "Create the plant Shermans Dale Energy Center with units 1 and 2 as below.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "combined cycle",
+      "Capacity (MW)": "750.0"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-1197"
+      ],
+      "Status Data Source": [
+       "https://www.pa.gov/agencies/dep/dep-regions/southcentral-regional-office/shermans-dale-energy-center",
+       "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-33/1169.html",
+       "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleFacility.aspx?FacilityID=893858"
+      ],
+      "Capacity Data Source": [
+       "https://www.pa.gov/agencies/dep/dep-regions/southcentral-regional-office/shermans-dale-energy-center"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.pa.gov/agencies/dep/dep-regions/southcentral-regional-office/shermans-dale-energy-center"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.pa.gov/agencies/dep/dep-regions/southcentral-regional-office/shermans-dale-energy-center",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "DEP project page for the Shermans Dale Energy Center: 'a new nominal 1,500-megawatt (MW), combined-cycle power plant to be located in Carroll Township, Perry County', two power blocks each in a one-by-one configuration, Plan Approval applications 50-05005A (August 11, 2026), 50-05005B (August 4, 2026) and 50-05005C (October 26, 2026)."
+      },
+      {
+       "url": "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-33/1169.html",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Pennsylvania Bulletin of August 15, 2026, entry 50-05005B: 'Invitium Energy LLC, Texas Eastern Road, Shermans Dale, PA 17090, to receive comments for the authorization to transfer and use NOx emission reduction credits (ERCs) for the proposed Shermans Dale Energy Center in Carroll Township, Perry County'. Application received August 4, 2026."
+      },
+      {
+       "url": "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleFacility.aspx?FacilityID=893858",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "DEP eFACTS facility page for INVITIUM ENERGY LLC/SHERMANS DALE ENERGY CTR, Carroll Township, Perry County, with plan approvals 50-05005A, B and C all pending."
+      },
+      {
+       "url": "https://www.interconnection.fyi/project/pjm-c01-1197",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Third party interconnection list page for PJM request C01-1197, Perry County, owner Invitium Energy, fuel natural gas, point of interconnection Juniata - Bernheisel 500 kV. A lead site, so the fuel stays at medium confidence."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "August",
+       "sources": [
+        "https://www.pa.gov/agencies/dep/dep-regions/southcentral-regional-office/shermans-dale-energy-center",
+        "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-33/1169.html"
+       ]
+      }
+     ],
+     "researcher_notes": "Power block 1 of two. The project page describes two power blocks 'in a one-by-one configuration' with one combustion turbine each and a nominal 1,500 MW plant, so 750 MW each is an even split. Plan approval applications are pending, so the status is pre-construction. Fuel is natural gas on the strength of the interconnection list page only."
+    },
+    {
+     "unit_name": "2",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "combined cycle",
+      "Capacity (MW)": "750.0"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-1197"
+      ],
+      "Status Data Source": [
+       "https://www.pa.gov/agencies/dep/dep-regions/southcentral-regional-office/shermans-dale-energy-center",
+       "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-33/1169.html",
+       "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleFacility.aspx?FacilityID=893858"
+      ],
+      "Capacity Data Source": [
+       "https://www.pa.gov/agencies/dep/dep-regions/southcentral-regional-office/shermans-dale-energy-center"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.pa.gov/agencies/dep/dep-regions/southcentral-regional-office/shermans-dale-energy-center"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.pa.gov/agencies/dep/dep-regions/southcentral-regional-office/shermans-dale-energy-center",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "DEP project page for the Shermans Dale Energy Center: 'a new nominal 1,500-megawatt (MW), combined-cycle power plant to be located in Carroll Township, Perry County', two power blocks each in a one-by-one configuration, Plan Approval applications 50-05005A (August 11, 2026), 50-05005B (August 4, 2026) and 50-05005C (October 26, 2026)."
+      },
+      {
+       "url": "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-33/1169.html",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Pennsylvania Bulletin of August 15, 2026, entry 50-05005B: 'Invitium Energy LLC, Texas Eastern Road, Shermans Dale, PA 17090, to receive comments for the authorization to transfer and use NOx emission reduction credits (ERCs) for the proposed Shermans Dale Energy Center in Carroll Township, Perry County'. Application received August 4, 2026."
+      },
+      {
+       "url": "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleFacility.aspx?FacilityID=893858",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "DEP eFACTS facility page for INVITIUM ENERGY LLC/SHERMANS DALE ENERGY CTR, Carroll Township, Perry County, with plan approvals 50-05005A, B and C all pending."
+      },
+      {
+       "url": "https://www.interconnection.fyi/project/pjm-c01-1197",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Third party interconnection list page for PJM request C01-1197, Perry County, owner Invitium Energy, fuel natural gas, point of interconnection Juniata - Bernheisel 500 kV. A lead site, so the fuel stays at medium confidence."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "August",
+       "sources": [
+        "https://www.pa.gov/agencies/dep/dep-regions/southcentral-regional-office/shermans-dale-energy-center",
+        "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-33/1169.html"
+       ]
+      }
+     ],
+     "researcher_notes": "Power block 2 of two. The project page describes two power blocks 'in a one-by-one configuration' with one combustion turbine each and a nominal 1,500 MW plant, so 750 MW each is an even split. Plan approval applications are pending, so the status is pre-construction. Fuel is natural gas on the strength of the interconnection list page only."
+    }
+   ],
+   "dedup": {
+    "decision": "not_a_duplicate",
+    "evidence": "No GEM plant is in Perry County. The nearest GEM Pennsylvania plants are Hunterstown in Adams County and Brunner Island in York County, both far from Carroll Township. No other add in the Pennsylvania batch is in Perry County."
+   },
+   "record_id": "us-pa:new:shermans-dale-energy-center"
+  }
+ ],
+ "newunits": [
+  {
+   "gem_plant_id": "L100001083192",
+   "plant_name": "Amazon Falls Township Data Center power station",
+   "unit_name": "2",
+   "fields": {
+    "Fuel": "fossil gas: natural gas",
+    "Status": "pre-construction",
+    "Turbine/Engine Technology": "internal combustion",
+    "Number Of Engines": "280",
+    "Capacity Per Engine": "3.0",
+    "Capacity (MW)": "840.0",
+    "Equipment Manufacturer/Model": "INNIO: Jenbacher J620",
+    "Captive industry use": "power",
+    "Captive industry type": "data center",
+    "Captive non-industry use": "none",
+    "Backup Power": "yes"
+   },
+   "refs": {
+    "Fuel Data Source": [
+     "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1565874%5B09-0261A%5D_Issued_v1.pdf"
+    ],
+    "Status Data Source": [
+     "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1565874%5B09-0261A%5D_Issued_v1.pdf",
+     "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-48/56-48.pdf"
+    ],
+    "Capacity Data Source": [
+     "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1565874%5B09-0261A%5D_Issued_v1.pdf"
+    ],
+    "Turbine/Engine Technology Data Source": [
+     "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1565874%5B09-0261A%5D_Issued_v1.pdf"
+    ],
+    "Turbine/Engine Equipment Data Source": [
+     "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1565874%5B09-0261A%5D_Issued_v1.pdf"
+    ],
+    "Captive Data Source": [
+     "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1565874%5B09-0261A%5D_Issued_v1.pdf"
+    ],
+    "Backup Power Data Source": [
+     "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1565874%5B09-0261A%5D_Issued_v1.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1565874%5B09-0261A%5D_Issued_v1.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Plan approval 09-0261A issued November 10, 2026 to Amazon Data Services for the Falls Township data center. Section A inventory row 104 lists '280-4287 HP INNIO CRITICAL BACK-UP ENGINES' on natural gas, and condition #011 under Source ID 104 says each of the 280 Jenbacher J620 engines is rated at 4,287 horsepower with an electrical output of 3,000 ekW."
+    },
+    {
+     "url": "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-48/56-48.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Pennsylvania Bulletin of November 28, 2026, Department of Environmental Protection actions on plan approvals, Southeast Region: '09-0261A: Amazon Data Services, Inc., 600 Ben Fairless Dr, Fairless Hills ... Falls Township, Bucks County ... issuance of a Plan Approval for the installation of two-hundred eighty (280) natural gas-fired generator engines ... Issued: November 10, 2026.'"
+    }
+   ],
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "November",
+     "sources": [
+      "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1565874%5B09-0261A%5D_Issued_v1.pdf",
+      "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-48/56-48.pdf"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the plan approval, the Bulletin notice and the eFACTS record for plan approval 09-0261A; none gives a start year for the gas engines."
+   },
+   "researcher_notes": "Phase 2 of the Amazon Falls Township data center. Plan approval 09-0261A of November 10, 2026 covers 280 INNIO Jenbacher J620 natural gas engines. The Section A inventory row 104 reads '280-4287 HP INNIO CRITICAL BACK-UP ENGINES' and condition #011 under Source ID 104 says each generator set has an electrical output of 3,000 ekW, so 280 times 3.0 MW is 840 MW. The permit calls them critical back-up power engines for a main utility power interruption, so Backup Power is yes. The same plan approval adds three diesel ancillary engines of 1,600, 400 and 250 ekW (Source IDs 105 to 107, 2.25 MW together), which are left out of this unit because they are small. The Bulletin notice of November 28, 2026 on the 09-0261A row confirms issue on November 10, 2026. GEM's note says Amazon filed for 280 gas generators in April 2026 and that the capacity was not known; the permit now gives it."
+  }
+ ],
+ "monitor": [
+  {
+   "plant_name": "Aligned Shippingport Data Center power station",
+   "gem_plant_id": "",
+   "watch_case": "other_scope",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Aligned.AI PA Owner",
+   "capacity_mw": "1200",
+   "refs": {
+    "links": [
+     "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-44/56-44.pdf",
+     "https://www.pa.gov/agencies/dep/newsroom/2026-12-02-dep-to-host-public-meeting-and-hearing-on-proposed-aligned-ai-data-center",
+     "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleAuth.aspx?AuthID=1566012"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-44/56-44.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Pennsylvania Bulletin of October 31, 2026, Southwest Region notice of intent to issue Plan Approval PA-04-00953A to Aligned.AI PA Owner for the Shippingport Data Center at Church Lane: about 1.2 eKW solid oxide fuel cells, eight 4,680 hp and three 1,483 hp diesel emergency generator engines, one 175 bhp fire pump, four line heaters and sixty-four 100 bhp temporary generators."
+    },
+    {
+     "url": "https://www.pa.gov/agencies/dep/newsroom/2026-12-02-dep-to-host-public-meeting-and-hearing-on-proposed-aligned-ai-data-center",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Department of Environmental Protection news release of December 2, 2026 announcing the public meeting and hearing on December 3, 2026 for plan approval PA-04-00953A at Church Lane in Shippingport Borough."
+    },
+    {
+     "url": "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleAuth.aspx?AuthID=1566012",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "DEP eFACTS record for authorization 1566012, permit 04-00953A, site Shippingport, client ALIGNED.AI PA OWNER, received 04/13/2026, status Pending. Sub-facilities include 'EIGHT 4,680 HP DIESEL-FIRED EMERGENCY GENERATOR ENGINES'."
+    }
+   ],
+   "researcher_notes": "The Pennsylvania Bulletin of October 31, 2026 gives notice of intent to issue plan approval PA-04-00953A to Aligned.AI PA Owner for a data center at Church Lane in Shippingport Borough, Beaver County. The main power source is about 1.2 eKW of solid oxide fuel cells running on pipeline natural gas, which are not combustion units, so they are held out of scope and rechecked in March 2027 in case the project adds turbines or engines. The combustion equipment named is eight diesel engines of 4,680 horsepower, three of 1,483 horsepower and one 175 bhp fire pump. Aligned's own sister project in Lancaster pairs the same 4,680 horsepower MTU engine with 3,250 ekW, which gives about 26 MW for the eight engines and about 3 MW for the three smaller engines, under the 50 MW threshold. The permit text does not give electrical ratings, so that sum is an estimate. The public hearing was held December 3, 2026 and comments close December 14, 2026. This is separate from the Frontier Group's planned gas plant at the old Bruce Mansfield site, which GEM already holds."
+  }
+ ],
+ "qa": [
+  {
+   "gem_plant_id": "L100001083192",
+   "plant_name": "Amazon Falls Township Data Center power station",
+   "concern_type": "capacity",
+   "question": "Should the Falls Township diesel unit be corrected to 72 engines of 2.75 MW and Backup Power set to yes?",
+   "finding": "GEM unit 1 shows 72 engines of 2.5 MW, 180 MW, and Backup Power no. Plan approval 09-0261 says 72 diesel engines of 2.75 MW, which is 198 MW, plus two 1,000 kW and two 750 kW house engines (3.5 MW).",
+   "recommendation": "Change Capacity Per Engine to 2.75 and Capacity (MW) to 198.0 on unit 1, or to 201.5 if the four house engines are added to the same unit, and set Backup Power to yes with the plan approval as source.",
+   "researcher_notes": "Plan approval 09-0261 (issued July 25, 2025) states '72 2.75-megawatt (MW) diesel-fired critical emergency generator engines' on page 2 and says each generator set has 2,750 ekW under Source ID 101 in plan approval 09-0261A, the later version that supersedes it. The 2025 Bulletin notice of June 14, 2025 said 2.5 MW, and GEM kept that older figure. The gas engines of phase 2 are staged as a new unit 2 in this batch.",
+   "refs": [
+    "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1588436%5B09-0261%5D_Issued_v1.pdf",
+    "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1565874%5B09-0261A%5D_Issued_v1.pdf",
+    "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleFacility.aspx?FacilityID=883491"
+   ],
+   "verifications": [
+    {
+     "url": "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1588436%5B09-0261%5D_Issued_v1.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Plan approval 09-0261 for the Falls Township data center. The description reads 'seventy-two (72) 2.75-megawatt (MW) diesel-fired critical emergency generator engines, two (2) 1,000-kilowatt (kW) ... and two (2) 750-kW diesel-fired house emergency generator engines'."
+    },
+    {
+     "url": "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1565874%5B09-0261A%5D_Issued_v1.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Plan approval 09-0261A issued November 10, 2026 to Amazon Data Services for the Falls Township data center. Section A inventory row 104 lists '280-4287 HP INNIO CRITICAL BACK-UP ENGINES' on natural gas, and condition #011 under Source ID 104 says each of the 280 Jenbacher J620 engines is rated at 4,287 horsepower with an electrical output of 3,000 ekW."
+    },
+    {
+     "url": "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleFacility.aspx?FacilityID=883491",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "DEP eFACTS facility page for AMAZON DATA SVCS INC PNE100, Falls Township, Bucks County, with four plan approvals (authorizations 1526061, 1541156, 1565874 and 1588436)."
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "L100001083185",
+   "plant_name": "Amazon Salem Township Data Center power station",
+   "concern_type": "capacity",
+   "question": "Should the Salem Township units be re-counted from the issued and pending plan approvals?",
+   "finding": "GEM unit 1 shows 72 engines of 2.8 MW (198 MW) and unit 2 shows 86 engines of 2.8 MW (236.5 MW), both with Backup Power no. Issued plan approval 40-00158B lists 101 CAT 3516E engines of 2.75 MW (277.75 MW) plus 1.0, 4.5 and 0.25 MW of smaller engines, which is 283.5 MW. Pending plan approval 40-00158C adds 84 engines of 2.75 MW (231 MW) and two of 0.4 MW (0.8 MW), which is 231.8 MW.",
+   "recommendation": "Set unit 1 to the issued approval, 101 engines of 2.75 MW plus the house and auxiliary engines, 283.5 MW, status pre-construction or construction as the site shows. Set unit 2 to the pending approval, 84 engines of 2.75 MW plus two of 0.4 MW, 231.8 MW, status pre-construction. Set Backup Power to yes on both and cite the plan approval and the Bulletin notice.",
+   "researcher_notes": "The harvest listed this site as 'Amazon Data Services, Inc., Herndon' because the Bulletin prints the owner's mailing address, 13820 Sunrise Valley Drive, Herndon, Virginia. The plant is the Salem Township campus at 1125 Electron Avenue, Berwick, Luzerne County, plant code 387053, so it is not a new plant. The page 2 description of 40-00158B says 53 existing critical engines plus 48 new, 101 in all, and eFACTS lists 185 CAT 3516E engines on the pending application, which is 101 plus 84. The Bulletin notice 40-00158C was published August 15, 2026 and eFACTS still shows it Pending on December 10, 2026. The fire pump engines of 300 horsepower are not counted.",
+   "refs": [
+    "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1522103%5B40-00158B%5D_Issued_v1.pdf",
+    "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-33/1169.html",
+    "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleAuth.aspx?AuthID=1556707",
+    "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleFacility.aspx?FacilityID=849626"
+   ],
+   "verifications": [
+    {
+     "url": "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1522103%5B40-00158B%5D_Issued_v1.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Plan approval 40-00158B issued January 7, 2026 for the Amazon Salem Township data center. Page 2 lists 101 CAT 3516E 2.75 MW critical engines (53 existing, 48 new), one 1.00 MW, six 0.75 MW and one 0.25 MW engine, and two 300 horsepower fire pumps."
+    },
+    {
+     "url": "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-33/1169.html",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Pennsylvania Bulletin notice of August 15, 2026, entry 40-00158C for Amazon Data Services at 1125 Electron Avenue, Berwick: 'an additional eighty-four (84) 2,750 kW critical emergency generators and two (2) 400 kW auxiliary emergency generators'. Application received January 22, 2026."
+    },
+    {
+     "url": "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleAuth.aspx?AuthID=1556707",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "DEP eFACTS record for authorization 1556707, permit 40-00158C, Minor Facility Plan Approval, date received 01/22/2026, status Pending on December 10, 2026."
+    },
+    {
+     "url": "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleFacility.aspx?FacilityID=849626",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "DEP eFACTS facility page for AMAZON DATA SERVICES INC/PHL100/SALEM TWP, plant code 387053, Salem Township, Luzerne County, with plan approvals including 1522103 (issued) and 1556707 (pending)."
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "L100001083210",
+   "plant_name": "Lancaster Data Center power station 1",
+   "concern_type": "capacity",
+   "question": "Should the second Lancaster unit be changed from 104 engines of 3.25 MW to 84 engines of 3.5 MW?",
+   "finding": "GEM unit Phase 2-3 shows 104 engines of 3.3 MW (338 MW). Pending plan approval 36-05169B, received June 22, 2026, replaces the second building with 84 Caterpillar engines of 3,500 ekW (294 MW), so the total of 156 engines is 72 plus 84. Backup Power is no in GEM.",
+   "recommendation": "Keep Phase 1 at 72 engines of 3.25 MW (234 MW) and change Phase 2-3 to 84 engines of 3.5 MW (294 MW), status pre-construction, citing the Bulletin of September 26, 2026. Set Backup Power to yes on both units. If the 104 Rolls Royce engines of plan approval 36-05169A are still built, keep them and add the 84 as a separate third unit.",
+   "researcher_notes": "The Bulletin of January 17, 2026 says plan approval 36-05169A, issued December 29, 2025, allows 72 Rolls Royce engines in phase one and 104 in phase two, each 3,250 kW. The Bulletin of September 26, 2026 says 36-05169B covers phase two as 84 Caterpillar C175-20 engines of 3,500 ekW and that 156 diesel emergency generators will be installed in total. The eFACTS record for 36-05169B lists '(84) - 3.5 MW EMERGENCY GENERATORS - BLDG #2' and shows the building 2 line of 36-05169A as 104 engines. The notice does not say that the 104 are withdrawn, so the merge should decide between the two readings.",
+   "refs": [
+    "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-39/56-39.pdf",
+    "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-3/56-3.pdf",
+    "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleAuth.aspx?AuthID=1527342",
+    "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleAuth.aspx?AuthID=1575120",
+    "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleFacility.aspx?FacilityID=883743"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-39/56-39.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Pennsylvania Bulletin of September 26, 2026, Southcentral Region entry 36-05169B for Greenfield Road Owner, LLC, 216 Greenfield Road, Lancaster. Phase one is already approved under 36-05169A with 72 generators of 3,250 kW. The subject of this plan approval is phase two: '84-3,500 ekW Caterpillar Model C175-20 generators'. The entry also says 156 diesel emergency generators will be installed in total."
+    },
+    {
+     "url": "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-3/56-3.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Pennsylvania Bulletin of January 17, 2026, entry 36-05169A for Greenfield Road Owner, LLC in the City of Lancaster: 176 diesel generators in two phases, 72 in phase one and 104 in phase two, each 3,250 kW. Issued December 29, 2025."
+    },
+    {
+     "url": "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleAuth.aspx?AuthID=1527342",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "DEP eFACTS record for authorization 1527342, permit 36-05169A, issued 12/15/2025. The sub-facility list shows '(72) - 3.25 MW EMERGENCY GENERATORS - BLDG #1' and '(104) - 3.25 MW EMERGENCY GENERATORS - BLDG #2'."
+    },
+    {
+     "url": "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleAuth.aspx?AuthID=1575120",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "DEP eFACTS record for authorization 1575120, permit 36-05169B, status Pending, received 06/22/2026. The sub-facility list shows '(84) - 3.5 MW EMERGENCY GENERATORS - BLDG #2'."
+    },
+    {
+     "url": "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleFacility.aspx?FacilityID=883743",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "DEP eFACTS facility page for GREENFIELD RD OWNER LLC/LANCASTER with plan approvals 36-05169A (issued) and 36-05169B (pending)."
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "",
+   "plant_name": "Pennsylvania operating gas and oil plants missing from GEM",
+   "concern_type": "systematic_gap",
+   "question": "Should a discovery batch add the twelve operating Pennsylvania gas and oil plants of 50 MW or more that GEM does not list?",
+   "finding": "The EIA monthly generator file for October 2026 lists these operating plants of 50 MW or more that match no GEM Pennsylvania plant by name or EIA identifier: Mountain (EIA plant 3111, Mountain Power LLC, Cumberland County, 54.0 MW, oil); Tolna (EIA plant 3116, Tolna Power LLC, York County, 54.0 MW, oil); Chester Generating Station (EIA plant 3157, Constellation, Delaware County, 55.8 MW, oil); Moser Generating Station (EIA plant 3163, Constellation, Montgomery County, 63.6 MW, oil); Falls (EIA plant 3162, Constellation, Bucks County, 63.6 MW, oil); Southwark (EIA plant 3170, Constellation, Philadelphia County, 74.4 MW, oil); Delaware Generating Station (EIA plant 3160, Constellation, Philadelphia County, 77.0 MW, oil); Gans (EIA plant 55377, Gans Energy LLC, Fayette County, 87.6 MW, gas); Chambersburg (EIA plant 55654, Chambersburg Energy LLC, Franklin County, 87.6 MW, gas); West Point (PA) (EIA plant 52149, Merck & Co, Montgomery County, 90.6 MW, gas); Hunterstown (old units) (EIA plant 3110, Talen, Adams County, 60.0 MW, oil); Springdale 1 & 2 (EIA plant 55196, Allegheny Energy, Allegheny County, 87.6 MW, gas). Separately, EIA gives Hazelton 171.5 MW against 73.0 MW in GEM and Archbald 83.7 MW against 70.2 MW in GEM.",
+   "recommendation": "Run a short discovery batch for these twelve plants, with owner, unit counts, start years and a DEP operating permit for each, before staging any of them. Check the Hazelton and Archbald capacities in the same pass.",
+   "researcher_notes": "This is more than five candidate plants in one state, so it is raised for a decision instead of being staged one by one. The source is the sheet 'Operating' of the EIA generator file for October 2026 (work/eia/october_generator2026.xlsx), grouping rows with Plant State PA and energy source natural gas, distillate oil, residual oil, kerosene or other gases and adding the Nameplate Capacity column per plant. Names were matched against every Pennsylvania row of the unfiltered GEM export and the EIA identifier stored in Other IDs (location). Some of these may be listed in GEM under an unrelated name, which the merge should check before any add. The Philadelphia and Chester oil peakers also appear in the harvest as unmatched facilities (Constellation Moser, Schuylkill, Southwark, Delaware and Falls Township peaking plants, Mountain, Tolna and Chambersburg Energy).",
+   "refs": [],
+   "verifications": []
+  }
+ ],
+ "coverage": {
+  "sources": {
+   "dep-efacts": {
+    "status": "searched",
+    "how": "Ran the eFACTS facility name search, the client search, the authorization search by permit number prefix and single authorization pages for every data center site, the known leads and the Shermans Dale applications.",
+    "found": "Amazon Salem (1522103, 1556707), Amazon Falls (1526061, 1541156, 1565874, 1588436), Greenfield Road Lancaster (1527342, 1575120), Aligned Shippingport (1566012), Invitium Shermans Dale (1579127, 1580003, 1589719), Homer City plan approval 32-00457A (1525661), KDI Wyalusing and TECfusions. None for Gouldsboro, Hummingbird, Five 9s, Boson, Dickson City, Fort Cherry or Zediker. Bruce Mansfield facility 895110 has no air authorization.",
+    "read": [
+     "https://www.ahs.dep.pa.gov/eFACTSWeb/criteria_facility.aspx",
+     "https://www.ahs.dep.pa.gov/eFACTSWeb/criteria_client.aspx",
+     "https://www.ahs.dep.pa.gov/eFACTSWeb/criteria_auth.aspx",
+     "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleAuth.aspx?AuthID=1566012",
+     "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleAuth.aspx?AuthID=1556707",
+     "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleAuth.aspx?AuthID=1527342",
+     "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleAuth.aspx?AuthID=1575120",
+     "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleFacility.aspx?FacilityID=883491",
+     "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleFacility.aspx?FacilityID=883743",
+     "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleFacility.aspx?FacilityID=849626",
+     "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleFacility.aspx?FacilityID=893858",
+     "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleAuth.aspx?AuthID=1525661"
+    ],
+    "date": "2026-12-10"
+   },
+   "dep-air-permit-documents": {
+    "status": "searched",
+    "how": "Downloaded the open folder listing of 3,900 issued permit PDFs and matched authorization numbers; read the PDFs for 40-00158B, 09-0261, 09-0261A, 08-00060A, 65-01147 and 32-00457A.",
+    "found": "The folder holds all of those but not 40-00158C, 36-05169A or B, 04-00953A or 50-05005A to C (not yet issued or not posted). Homer City's operating permit 32-00055 is posted as 1538234.",
+    "read": [
+     "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/",
+     "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1588436%5B09-0261%5D_Issued_v1.pdf",
+     "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1565874%5B09-0261A%5D_Issued_v1.pdf",
+     "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1522103%5B40-00158B%5D_Issued_v1.pdf",
+     "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1511828%5B08-00060A%5D_Issued_v1.pdf",
+     "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1540303%5B65-01147%5D_Issued_v2.pdf",
+     "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1525661%5B32-00457A%5D_Issued_v2.pdf"
+    ],
+    "date": "2026-12-10"
+   },
+   "dep-air-permits-page": {
+    "status": "searched",
+    "how": "Read the Bureau of Air Quality permits page as the entry to the permit folders and regional office community pages.",
+    "found": "Used the regional pages for Homer City, Shermans Dale and the Aligned notice: the Homer City community page lists final plan approval 32-00457A of November 18, 2025 and the Shermans Dale page lists applications 50-05005A to C.",
+    "read": [
+     "https://www.dep.pa.gov/Business/Air/BAQ/PermitsEmissionsReporting/Pages/default.aspx",
+     "https://www.pa.gov/agencies/dep/dep-regions/northwest-regional-office/homer-city-generation-redevelopment",
+     "https://www.pa.gov/agencies/dep/dep-regions/southcentral-regional-office/shermans-dale-energy-center"
+    ],
+    "date": "2026-12-10"
+   },
+   "pa-bulletin": {
+    "status": "searched",
+    "how": "Downloaded the full issue PDFs of the Pennsylvania Bulletin for every issue of volumes 54, 55 and 56 (January 2024 to November 28, 2026) and searched the text for engine and turbine fleets, data centers and the lead names. The harvester's HTML reader returned no air entries for 2025 issues (the notice sits in a different document of those issues), so the PDFs were used.",
+    "found": "Notices for Amazon Salem 40-00158B (Jan and Feb 2025) and 40-00158C (August 15, 2026), Amazon Falls 09-0261 (June 14, 2025) and 09-0261A (issued November 28, 2026), Greenfield Road Lancaster 36-05169A (January 17, 2026) and 36-05169B (September 26, 2026), Aligned Shippingport PA-04-00953A (October 31, 2026) and Invitium 50-05005B (August 15, 2026). Philadelphia data center operating permits seen were small (401 North Broad, two 4,000 kW sets).",
+    "read": [
+     "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol54/",
+     "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol55/",
+     "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/",
+     "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-48/56-48.pdf",
+     "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-39/56-39.pdf",
+     "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-3/56-3.pdf",
+     "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-44/56-44.pdf",
+     "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-33/1169.html"
+    ],
+    "date": "2026-12-10"
+   },
+   "achd-notices": {
+    "status": "searched",
+    "how": "Fetched the Allegheny County notices page through the fetch ladder (browser fingerprint route).",
+    "found": "Only notice 281 of November 14, 2026 is linked. It has no power plant or data center fleet: 4350 Propco has five emergency generators of unstated size. The March 2026 notice 273 (Ardent Data Center, 615 McMichael Road, three diesel emergency generators, permit 0819-OP26) is gone from the county site, returns 404 and has no Wayback copy, so sizes could not be read. No Springdale data center air permit application found.",
+    "read": [
+     "https://www.alleghenycounty.us/Services/Health-Department/Legal/Public-Comment-Notices",
+     "https://www.alleghenycounty.us/files/assets/county/v/1/government/health/documents/air-quality/public-comment-current/0-notice-281-2026-11-14.pdf",
+     "https://www.alleghenycounty.us/files/assets/county/v/2/government/health/documents/0-notice-273-2026-03-12.pdf"
+    ],
+    "date": "2026-12-10"
+   },
+   "achd-notice-pdf": {
+    "status": "searched",
+    "how": "Read the saved notice 281 text from the harvest and tried the notice 273 address, then the Wayback availability and index lookups for it.",
+    "found": "Notice 281 read in full for generators, turbines and data centers. Notice 273 address answers 404 and the Wayback lookup lists no snapshot, so it could not be opened by any route.",
+    "read": [
+     "https://www.alleghenycounty.us/files/assets/county/v/1/government/health/documents/air-quality/public-comment-current/0-notice-281-2026-11-14.pdf"
+    ],
+    "date": "2026-12-10"
+   },
+   "achd-title-v": {
+    "status": "searched",
+    "how": "Opened the Title V and permit page through the fetch ladder and checked the Allegheny Energy Springdale entries.",
+    "found": "Springdale is in GEM as Allegheny Energy power station (556 MW). The Regulated Entities Portal needs an account, so the permit file for the Springdale data center project and Ardent could not be read; a person would ask the Air Quality Program for them.",
+    "read": [
+     "https://www.alleghenycounty.us/Services/Health-Department/Air-Quality/Air-Quality-Permitting/Title-V-Public-Interest-Permits"
+    ],
+    "date": "2026-12-10"
+   },
+   "phila-ams-notices": {
+    "status": "searched",
+    "how": "Read the Philadelphia Air Management Services page and the saved draft permit text from the harvest; searched the Bulletin text for Philadelphia data center permits.",
+    "found": "One saved document, a children's hospital parking garage draft permit, unrelated. The Bulletin shows Philadelphia data center permits for 401 North Broad (two 4,000 kW and one 400 kW set) and TierPoint Philadelphia, all small.",
+    "read": [
+     "https://www.phila.gov/departments/air-pollution-control-board/air-management-notices/"
+    ],
+    "date": "2026-12-10"
+   },
+   "epa-echo": {
+    "status": "searched",
+    "how": "Read the harvest's ECHO list of power-like facilities that match no GEM plant and compared it with the EIA generator file of October 2026 for size.",
+    "found": "The unmatched list is mostly plants GEM has under other names (Panda, Hill Top, Colver, Scrubgrass and so on). Twelve operating gas or oil plants of 50 MW or more match no GEM plant, raised in one question record. Valley Forge Digital Utility Facility is TierPoint Pennsylvania Two with one emergency generator (below the threshold).",
+    "read": [
+     "scopes/us-pa/work/permits/_unmatched.md",
+     "scopes/us-pa/work/permits/_epa.md",
+     "batches/us-pa/harvest/facilities.json"
+    ],
+    "date": "2026-12-10"
+   }
+  },
+  "queues": {},
+  "ids_followup": {},
+  "data_centers": {
+   "1778-rich-pike-llc-100-gouldsboro-data-c": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001083222",
+    "note": "Searched eFACTS by facility name (Gouldsboro, 1778 Rich Pike) and by client; the only hit was Royal Chimney Supply, which is unrelated. Searched the text of every Pennsylvania Bulletin issue from January 2024 to November 2026 for Gouldsboro and Rich Pike air notices and found none. No air permit exists yet, so GEM's 1,500 MW pre-construction row has nothing to compare with.",
+    "checked": "2026-12-10"
+   },
+   "international-electric-p-project-humming": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001061696",
+    "note": "eFACTS client search finds IEP HUMMINGBIRD ENERGY LLC (client 396070) with no sites or authorizations, and the Bulletin text from 2024 to 2026 has no air notice for Hummingbird. No air permit found, so there is nothing in the permit record to change in GEM's 910 MW row.",
+    "checked": "2026-12-10"
+   },
+   "five-9s-digital-llc-100-aliquippa": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001083213",
+    "note": "Searched eFACTS by facility and client name (Five 9s, Aliquippa, Fezzik) and the Bulletin text from 2024 to 2026; the only Aliquippa hits are an unrelated metal recovery site. No air permit found, so the GEM rows of 2 x 248 MW are left as they are.",
+    "checked": "2026-12-10"
+   },
+   "essential-energy-llc-100-archbald": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001084646",
+    "note": "Searched eFACTS by facility and client name (Boson, Essential Energy, Archbald) and the Bulletin text from 2024 to 2026; no air permit or application for Project Boson found.",
+    "checked": "2026-12-10"
+   },
+   "kriger-construction-inc-dickson": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001084648",
+    "note": "Searched eFACTS by name (Dickson City, Kriger). Kriger Construction holds only portable stone crusher and engine general permits, not a power plant. The Bulletin text from 2024 to 2026 has no air notice for a Dickson City power plant.",
+    "checked": "2026-12-10"
+   },
+   "amazon-falls": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100001083192",
+    "note": "GEM holds the campus. Plan approval 09-0261 (issued July 25, 2025) covers 72 diesel engines of 2.75 MW and four house engines. Plan approval 09-0261A (issued November 10, 2026) adds 280 INNIO Jenbacher J620 natural gas engines of 3,000 ekW, 840 MW, which is staged as new unit 2. A question record asks to correct unit 1 from 2.5 to 2.75 MW per engine and set Backup Power to yes.",
+    "checked": "2026-12-10"
+   },
+   "liberty-energy-inc-33-im-fort-cherry-development-district": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001046842",
+    "note": "Searched eFACTS by name (Fort Cherry, Liberty Energy, Imperial Land) and the Bulletin text from 2024 to 2026; only Range Resources well pads turn up. No air permit for the Liberty and Range power plant found.",
+    "checked": "2026-12-10"
+   },
+   "amazon-herndon": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100001083185",
+    "note": "Not a new plant. The harvest read the owner's mailing address in Herndon, Virginia. Permits 40-00158B and 40-00158C are for the Amazon Salem Township data center at 1125 Electron Avenue, Berwick, Luzerne County, which GEM already holds as L100001083185. The issued permit 40-00158B lists 101 CAT 3516E engines of 2.75 MW and 7 smaller engines, 283.5 MW; 40-00158C, still pending, adds 231.8 MW. GEM shows 434.5 MW with Backup Power no. A question record gives the corrections.",
+    "checked": "2026-12-10"
+   },
+   "homer-city-redevelopment-homer-city": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000104145",
+    "note": "Plan approval 32-00457A issued November 18, 2025 authorizes seven GE 7HA.02 combined cycle turbines and ten Mitsubishi FT8 simple cycle turbines, matching GEM's seven 628 MW units and ten 31 MW units. The twelve diesel emergency sets in the permit (ten of 2.5 MW and two of 1.0 MW, 27 MW) are below the threshold, so no separate backup unit. The Title V renewal 32-00055 was issued February 26, 2026 for the old plant.",
+    "checked": "2026-12-10"
+   },
+   "greenfield-road-owner-ll-lancaster": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100001083210",
+    "note": "Plan approval 36-05169A (issued December 15, 2025) covers 72 plus 104 diesel engines of 3,250 kW, matching GEM's 572 MW. Plan approval 36-05169B (received June 22, 2026, pending) changes phase two to 84 Caterpillar engines of 3,500 ekW, 294 MW. A question record gives the change and the Backup Power correction.",
+    "checked": "2026-12-10"
+   },
+   "five-9s-digital-llc-100-midland": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001083214",
+    "note": "Searched eFACTS by facility and client name (Five 9s, Midland, Fezzik) and the Bulletin text from 2024 to 2026; only unrelated Midland sites were found. No air permit found.",
+    "checked": "2026-12-10"
+   },
+   "amazon-salem-township": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100001083185",
+    "note": "Plant code 387053 is the Salem Township campus that GEM holds. Permit 40-00158B (issued January 7, 2026, 283.5 MW) and pending 40-00158C (231.8 MW) differ from GEM's two rows of 198 and 236.5 MW. See the question record for the corrections and the Backup Power box.",
+    "checked": "2026-12-10"
+   },
+   "shippingport-power-stati-shippingport": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000104132",
+    "note": "Frontier's gas plant at the old Bruce Mansfield site has no air permit application in eFACTS: the facility ENERGY HBR GENERATION LLC/BRUCE MANSFIELD PLT is inactive and SHIPPINGPORT IND PARK LLC/BRUCE MANSFIELD POWER PLT RETIRED (facility 895110) lists no air authorization. The separate Aligned data center plan approval PA-04-00953A at Church Lane is held as a monitor item because it is fuel cells with diesel backup under 50 MW.",
+    "checked": "2026-12-10"
+   },
+   "tecfusions-inc-100-upper-burrell": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001083211",
+    "note": "Operating permit 65-01147, issued November 18, 2026, covers the existing facility only: five natural gas emergency generators of 0.3 to 3.2 MMBtu per hour and one diesel set of 4.2 MMBtu per hour, about 20 MMBtu per hour in all, which is far under 50 MW. It does not cover the planned 3,000 MW plant, so GEM's announced row stands.",
+    "checked": "2026-12-10"
+   },
+   "kdi-wyalusing-power-llc-wyalusing-township": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001061737",
+    "note": "Plan approval 08-00060A, issued October 9, 2025, is for eight GE TM2500 simple cycle gas turbines of 31 MW each, 248 MW, matching GEM. The approval expires April 8, 2027.",
+    "checked": "2026-12-10"
+   },
+   "cnx-resources-corp-50-jo-zediker": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001083212",
+    "note": "Searched eFACTS by name (Zediker, CNX) and the Bulletin text from 2024 to 2026; the only hit is a Range Resources well pad. No air permit for a Zediker power plant found.",
+    "checked": "2026-12-10"
+   }
+  },
+  "irp_plans": {}
+ },
+ "source_log": [
+  {
+   "url": "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1522103%5B40-00158B%5D_Issued_v1.pdf",
+   "used_for": [
+    "permit or notice record"
+   ],
+   "outcome": "verified",
+   "note": "passed url_verifier.py with the value, see verifications"
+  },
+  {
+   "url": "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1565874%5B09-0261A%5D_Issued_v1.pdf",
+   "used_for": [
+    "permit or notice record"
+   ],
+   "outcome": "verified",
+   "note": "passed url_verifier.py with the value, see verifications"
+  },
+  {
+   "url": "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1588436%5B09-0261%5D_Issued_v1.pdf",
+   "used_for": [
+    "permit or notice record"
+   ],
+   "outcome": "verified",
+   "note": "passed url_verifier.py with the value, see verifications"
+  },
+  {
+   "url": "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleAuth.aspx?AuthID=1527342",
+   "used_for": [
+    "permit or notice record"
+   ],
+   "outcome": "verified",
+   "note": "passed url_verifier.py with the value, see verifications"
+  },
+  {
+   "url": "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleAuth.aspx?AuthID=1556707",
+   "used_for": [
+    "permit or notice record"
+   ],
+   "outcome": "verified",
+   "note": "passed url_verifier.py with the value, see verifications"
+  },
+  {
+   "url": "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleAuth.aspx?AuthID=1566012",
+   "used_for": [
+    "permit or notice record"
+   ],
+   "outcome": "verified",
+   "note": "passed url_verifier.py with the value, see verifications"
+  },
+  {
+   "url": "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleAuth.aspx?AuthID=1575120",
+   "used_for": [
+    "permit or notice record"
+   ],
+   "outcome": "verified",
+   "note": "passed url_verifier.py with the value, see verifications"
+  },
+  {
+   "url": "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleFacility.aspx?FacilityID=849626",
+   "used_for": [
+    "permit or notice record"
+   ],
+   "outcome": "verified",
+   "note": "passed url_verifier.py with the value, see verifications"
+  },
+  {
+   "url": "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleFacility.aspx?FacilityID=883491",
+   "used_for": [
+    "permit or notice record"
+   ],
+   "outcome": "verified",
+   "note": "passed url_verifier.py with the value, see verifications"
+  },
+  {
+   "url": "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleFacility.aspx?FacilityID=883743",
+   "used_for": [
+    "permit or notice record"
+   ],
+   "outcome": "verified",
+   "note": "passed url_verifier.py with the value, see verifications"
+  },
+  {
+   "url": "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleFacility.aspx?FacilityID=893858",
+   "used_for": [
+    "permit or notice record"
+   ],
+   "outcome": "verified",
+   "note": "passed url_verifier.py with the value, see verifications"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/pjm-c01-1197",
+   "used_for": [
+    "permit or notice record"
+   ],
+   "outcome": "verified",
+   "note": "passed url_verifier.py with the value, see verifications"
+  },
+  {
+   "url": "https://www.pa.gov/agencies/dep/dep-regions/southcentral-regional-office/shermans-dale-energy-center",
+   "used_for": [
+    "permit or notice record"
+   ],
+   "outcome": "verified",
+   "note": "passed url_verifier.py with the value, see verifications"
+  },
+  {
+   "url": "https://www.pa.gov/agencies/dep/newsroom/2026-12-02-dep-to-host-public-meeting-and-hearing-on-proposed-aligned-ai-data-center",
+   "used_for": [
+    "permit or notice record"
+   ],
+   "outcome": "verified",
+   "note": "passed url_verifier.py with the value, see verifications"
+  },
+  {
+   "url": "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-3/56-3.pdf",
+   "used_for": [
+    "permit or notice record"
+   ],
+   "outcome": "verified",
+   "note": "passed url_verifier.py with the value, see verifications"
+  },
+  {
+   "url": "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-33/1169.html",
+   "used_for": [
+    "permit or notice record"
+   ],
+   "outcome": "verified",
+   "note": "passed url_verifier.py with the value, see verifications"
+  },
+  {
+   "url": "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-39/56-39.pdf",
+   "used_for": [
+    "permit or notice record"
+   ],
+   "outcome": "verified",
+   "note": "passed url_verifier.py with the value, see verifications"
+  },
+  {
+   "url": "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-44/56-44.pdf",
+   "used_for": [
+    "permit or notice record"
+   ],
+   "outcome": "verified",
+   "note": "passed url_verifier.py with the value, see verifications"
+  },
+  {
+   "url": "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-48/56-48.pdf",
+   "used_for": [
+    "permit or notice record"
+   ],
+   "outcome": "verified",
+   "note": "passed url_verifier.py with the value, see verifications"
+  },
+  {
+   "url": "https://www.alleghenycounty.us/files/assets/county/v/2/government/health/documents/0-notice-273-2026-03-12.pdf",
+   "used_for": [
+    "Ardent Data Center notice"
+   ],
+   "outcome": "dead",
+   "note": "404 on the county site by fetch.py; the Wayback availability lookup and the index lookup list no snapshot."
+  }
+ ]
+}

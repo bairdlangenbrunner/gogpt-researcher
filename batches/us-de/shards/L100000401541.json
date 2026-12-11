@@ -1,0 +1,59 @@
+{
+ "meta": {
+  "plant_id": "L100000401541",
+  "plant_name": "McKee Run power station",
+  "state": "Delaware",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T15:55:22-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402230",
+   "unit_name": "3",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup power:\n- The October 2026 EIA-860M table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists McKee Run unit 3 on the Retired sheet as a 113.6 MW natural gas steam turbine, in service May 1975, retired May 2021.\n- No document describes a backup role. This only implies the value."
+    }
+   },
+   "not_found": [
+    "Planned retire"
+   ],
+   "notes": "Retired status is confirmed by the EIA-860M Retired sheet: unit 3, retired May 2021, matching GEM's retired year 2021. Units 1 and 2 of 18.8 MW each retired in 2017 and are not in GEM."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Loaded the October 2026 EIA-860M file and read the Operating and Retired sheets for the plant."
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "meta": {
+  "plant_id": "L100000402387",
+  "plant_name": "Woodbridge energy center",
+  "state": "New Jersey",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T15:59:17-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402051",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This confirms the unit is still operating.\n\nSource:\n- EIA-860M October 2026, Operating sheet, plant 57839. CT001, CT002 and ST001 each show '(OP) Operating' with no planned retirement year."
+    },
+    "Capacity (MW)": {
+     "value": "773.0",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This is a replacement source for the dead capacity link.\n\nSource:\n- EIA-860M October 2026, Operating sheet, plant 57839. CT001 shows 222.7 MW, CT002 shows 222.7 MW and ST001 shows 327.5 MW. These add to 772.9 MW, which rounds to 773 MW.\n\nWhy a fact sheet shows less:\n- The owner's fact sheet at https://www.cpv.com/wp-content/uploads/2025/06/CPV-Woodbridge-Energy-Center-Project-Fact-Sheet-June2025Final-1.pdf calls the plant a 725 MW facility. That is the nominal figure. The 773 MW is the sum of nameplate ratings, which is what GEM records. The old link at https://www.cpv.com/assets/docs/woodbridge-pdfs/cpv-woodbridge-fact-sheet.pdf returns 404 and its saved copy does not show 773."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Latest Activity"
+   ],
+   "notes": "The unit is operating and no retirement was found. Backup Power: no document found that states it. The EIA table lists no backup role and the owner pages say nothing on it."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402051",
+   "concern_type": "Start year",
+   "question": "Should the start year be 2015 or 2016?",
+   "finding": "The EIA table gives operating months of October and November 2015. The owner's fact sheet says the plant began operations in January 2016.",
+   "recommendation": "Leave 2015 as is, because EIA gives the unit operating dates. Ask the project manager only if the owner's date should win.",
+   "note": "EIA-860M October 2026, plant 57839: CT002 operating October 2015, CT001 and ST001 November 2015. Fact sheet: https://www.cpv.com/wp-content/uploads/2025/06/CPV-Woodbridge-Energy-Center-Project-Fact-Sheet-June2025Final-1.pdf",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "Woodbridge Energy Center",
+   "role": "owner",
+   "lookup_result": "Existing owner in the brief. EIA lists Woodbridge Energy Center as the entity for plant 57839. No change proposed."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Plant 57839 rows read."
+  },
+  {
+   "url": "https://www.cpv.com/wp-content/uploads/2025/06/CPV-Woodbridge-Energy-Center-Project-Fact-Sheet-June2025Final-1.pdf",
+   "used_for": [
+    "qa"
+   ],
+   "outcome": "verified",
+   "note": "Shows 725 and Woodbridge."
+  },
+  {
+   "url": "https://www.cpv.com/assets/docs/woodbridge-pdfs/cpv-woodbridge-fact-sheet.pdf",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "dead",
+   "note": "The old CPV fact sheet returns 404 through the full fetch ladder. Its saved copy of September 17, 2021, https://web.archive.org/web/20210917163547/https://www.cpv.com/assets/docs/woodbridge-pdfs/cpv-woodbridge-fact-sheet.pdf, loads and says 'Total Installed Capacity 725 MW' and 'In Operation Since January 2016', but does not state 773 MW, so the EIA file replaces it as the capacity source."
+  },
+  {
+   "url": "https://web.archive.org/web/20210917163547/https://www.cpv.com/assets/docs/woodbridge-pdfs/cpv-woodbridge-fact-sheet.pdf",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy of the old CPV fact sheet; states 725 MW, not 773 MW."
+  }
+ ]
+}

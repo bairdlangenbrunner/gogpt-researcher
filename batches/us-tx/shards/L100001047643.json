@@ -1,0 +1,134 @@
+{
+ "meta": {
+  "plant_id": "L100001047643",
+  "plant_name": "Texas's Data Center power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T14:30:00-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001054268",
+   "unit_name": "1",
+   "findings": {
+    "Fuel": {
+     "value": "fossil gas: natural gas",
+     "refs": [
+      "https://investors.bakerhughes.com/news-releases/news-release-details/baker-hughes-supply-novalttm-gas-turbines-frontier"
+     ],
+     "verifications": [
+      {
+       "url": "https://investors.bakerhughes.com/news-releases/news-release-details/baker-hughes-supply-novalttm-gas-turbines-frontier",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "This is a replacement for the dead link https://esgreview.net/2025/06/04/16-baker-hughes-gas-turbines-for-us-data-center-projects/. Open the Baker Hughes release of May 29, 2025 at https://investors.bakerhughes.com/news-releases/news-release-details/baker-hughes-supply-novalttm-gas-turbines-frontier. It says Baker Hughes will supply 16 NovaLT gas turbines to power Frontier's data center projects in Wyoming and Texas, at behind-the-meter power generation sites, delivering up to 270 megawatts. The release does not use the words natural gas for this order in the lines read, so the fuel is implied by gas turbines at a data center. The value is unchanged."
+    },
+    "Latest Activity": {
+     "value": "Year: 2025, Month: 5, Day: 29",
+     "refs": [
+      "https://investors.bakerhughes.com/news-releases/news-release-details/baker-hughes-supply-novalttm-gas-turbines-frontier"
+     ],
+     "verifications": [
+      {
+       "url": "https://investors.bakerhughes.com/news-releases/news-release-details/baker-hughes-supply-novalttm-gas-turbines-frontier",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The newest report found is the Baker Hughes release dated May 29, 2025 at https://investors.bakerhughes.com/news-releases/news-release-details/baker-hughes-supply-novalttm-gas-turbines-frontier. That is more than a year before December 2026. I searched news and the Texas environmental agency's registry data by name and found nothing newer that names the Texas site."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://investors.bakerhughes.com/news-releases/news-release-details/baker-hughes-supply-novalttm-gas-turbines-frontier"
+     ],
+     "verifications": [
+      {
+       "url": "https://investors.bakerhughes.com/news-releases/news-release-details/baker-hughes-supply-novalttm-gas-turbines-frontier",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Open https://investors.bakerhughes.com/news-releases/news-release-details/baker-hughes-supply-novalttm-gas-turbines-frontier. The release says the turbines will 'power dedicated energy islands' at Frontier's behind-the-meter data center sites. That describes routine supply, not an emergency set, but it does not say so in as many words. The database value of no is unchanged."
+    }
+   },
+   "not_found": [
+    "Start year",
+    "City",
+    "Latitude",
+    "Longitude",
+    "Location accuracy",
+    "Number Of Engines",
+    "Capacity Per Engine",
+    "Status Detail dated step"
+   ],
+   "notes": "No site, county, permit or start date for the Texas half of this order was found. The 135 MW is a halved figure of the 270 MW order covering Wyoming and Texas, as the existing Status Detail says."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001054268",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a dated pre-construction step for the Frontier Texas data center unit?",
+   "finding": "I searched the Baker Hughes release at https://investors.bakerhughes.com/news-releases/news-release-details/baker-hughes-supply-novalttm-gas-turbines-frontier, news coverage, and the Texas environmental agency's registry data by company and site name. I found only the May 29, 2025 equipment order for turbines in Wyoming and Texas. I found no permit application, no site and no date for a pre-construction step.",
+   "recommendation": "Leave the status history as it is and look again when a Texas air permit or county record names the site. Consider asking the project manager if the equipment order alone justifies pre-construction.",
+   "note": "Where I looked:\n- The Baker Hughes release at https://investors.bakerhughes.com/news-releases/news-release-details/baker-hughes-supply-novalttm-gas-turbines-frontier names the order but no Texas site.\n- A web search for the company and Texas found no county or city.\n- The state's air permit records were down on December 10, 2026, and the harvest's registry match for this plant found no permit.\n- The existing Fuel link at https://esgreview.net/2025/06/04/16-baker-hughes-gas-turbines-for-us-data-center-projects/ no longer opens and has no saved copy, so the Baker Hughes release was used in its place.",
+   "refs": [
+    "https://investors.bakerhughes.com/news-releases/news-release-details/baker-hughes-supply-novalttm-gas-turbines-frontier"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001054268",
+   "concern_type": "location",
+   "question": "Can the Frontier Texas data center site be found at all?",
+   "finding": "No source names a Texas site for this part of the order. The point in the database is approximate and has no city.",
+   "recommendation": "Leave the point as is. Ask Frontier Infrastructure or check Texas air permit records for the company once the state's site is back.",
+   "note": "Location:\n- I searched the Baker Hughes release, news coverage and registry data by name. None gave a county or city.\n- The Vantage Frontier campus in Shackelford County is a different project run by another company and was not linked to this one.",
+   "refs": [
+    "https://investors.bakerhughes.com/news-releases/news-release-details/baker-hughes-supply-novalttm-gas-turbines-frontier"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://investors.bakerhughes.com/news-releases/news-release-details/baker-hughes-supply-novalttm-gas-turbines-frontier",
+   "used_for": [
+    "Fuel",
+    "Latest Activity",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Baker Hughes release May 29, 2025"
+  },
+  {
+   "url": "https://esgreview.net/2025/06/04/16-baker-hughes-gas-turbines-for-us-data-center-projects/",
+   "used_for": [
+    "Fuel"
+   ],
+   "outcome": "not relevant",
+   "note": "Existing link. Brief says it no longer opens and has no saved copy; replaced by the Baker Hughes release."
+  }
+ ]
+}

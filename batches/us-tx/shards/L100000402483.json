@@ -1,0 +1,130 @@
+{
+ "meta": {
+  "plant_id": "L100000402483",
+  "plant_name": "Hal C Weaver power plant",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T10:56:02-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 5
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401701",
+   "unit_name": "HCWP",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx , sheet Operating, lists plant 50118 generators GEN8 (48.5 MW) and GEN9 (27.2 MW) as '(OP) Operating', and GEN10 (34.4 MW) as '(OA) Out of service but expected to return to service in next calendar year'. At least two of the three generators in this unit are running, so the unit stays operating. No retirement, mothballing or owner change for these three generators appears in the Retired or Planned sheets."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx , sheet Operating, lists plant 50118 under sector 'Commercial CHP', a combined heat and power plant that serves the campus. GEN8 and GEN9 are listed as '(OP) Operating', not as standby. Only GEN5, which is not part of this unit, is listed as '(SB) Standby/Backup'. The table does not use the words backup power, so this supports no only by inference."
+    },
+    "Notes": {
+     "value": "RN102533510",
+     "refs": [
+      "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN102533510"
+     ],
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN102533510",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Regulated entity number for the plant.\n\nWhere to find it:\n- Open https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN102533510 . The record reads reg_ent_name HAL C WEAVER POWER PLANT, address 215 E 24TH ST, Austin, county TRAVIS, principal The University of Texas at Austin, number RN102533510.\n- The record is from the open data copy of the Texas Commission on Environmental Quality Central Registry. The commission's own sites were down after a cyber incident on December 10, 2026, so the registry pages could not be opened.\n- Add this number on a new line above the existing note text. The existing text stays as it is."
+    }
+   },
+   "not_found": [],
+   "notes": "The EIA-860M table for October 2026 shows generator GEN10 out of service but expected back next year. GEN4 and GEN5 show a planned retirement of January 2028, and they are already outside this unit. A search for 2026 news found a University of Texas request for qualifications for a turbine replacement at the plant, posted December 2025. It names no change in status, so nothing is reported. The Texas leads in the state plan are not about this plant."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401701",
+   "concern_type": "Status Detail",
+   "question": "Should Status Detail note that GEN10 is out of service for now?",
+   "finding": "The EIA-860M table for October 2026 lists GEN10 (34.4 MW) as '(OA) Out of service but expected to return to service in next calendar year'. GEM's Status Detail still shows the older operating and standby codes only.",
+   "recommendation": "Add one new line at the top of Status Detail that says GEN10 was out of service but expected to return as of the October 2026 EIA table, and leave the unit operating.",
+   "note": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet, plant 50118, generator GEN10, column Status. The unit stays operating because GEN8 and GEN9 are running. I did not stage it because the status code is not a dated event.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Read plant 50118 rows in the Operating and Retired sheets with python. The file loads."
+  },
+  {
+   "url": "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN102533510",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "verified",
+   "note": "Central Registry open data on data.texas.gov, record for RN102533510."
+  },
+  {
+   "url": "https://www.tdlr.texas.gov/TABS/Projects/TABS2026000683",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "An accessibility project page for a plant expansion. It states no status."
+  },
+  {
+   "url": "https://www.gridinfo.com/plant/hal-c-weaver-power-plant/50118",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "A lead site, not cited."
+  },
+  {
+   "url": "https://www.tceq.texas.gov",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "blocked",
+   "note": "The commission's sites were down after the December 10, 2026 cyber incident. I used the open data copy on data.texas.gov instead. A person can request the registry page later."
+  }
+ ]
+}

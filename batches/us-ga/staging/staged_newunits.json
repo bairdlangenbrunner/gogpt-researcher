@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "lane": "newunits",
+    "scope": {
+      "country": "United States",
+      "state": "Georgia",
+      "postal": "ga",
+      "kind": "state",
+      "slug": "georgia",
+      "quarter": "q4-2026",
+      "csv": "scripts/gem_export_gogpt_scoped.csv"
+    },
+    "generated": "2026-12-11T00:28:29-05:00",
+    "mode": "update",
+    "counts": {
+      "records": 1
+    }
+  },
+  "records": [
+    {
+      "gem_plant_id": "L100000402157",
+      "plant_name": "Doyle energy facility",
+      "unit_name": "6",
+      "fields": {
+        "Fuel": "fossil gas: natural gas",
+        "Status": "announced",
+        "Turbine/Engine Technology": "gas turbine",
+        "Capacity (MW)": "209",
+        "Start year": "2032"
+      },
+      "refs": {
+        "Fuel Data Source": [
+          "https://www.sec.gov/Archives/edgar/data/0000788816/000078881626000062/opc-20260930.htm",
+          "https://www.interconnection.fyi/project/georgia-transmission-gi-233"
+        ],
+        "Status Data Source": [
+          "https://www.sec.gov/Archives/edgar/data/0000788816/000078881626000062/opc-20260930.htm",
+          "https://www.interconnection.fyi/project/georgia-transmission-gi-233"
+        ],
+        "Capacity Data Source": [
+          "https://www.sec.gov/Archives/edgar/data/0000788816/000078881626000062/opc-20260930.htm"
+        ],
+        "Start Year Data Source": [
+          "https://www.sec.gov/Archives/edgar/data/0000788816/000078881626000062/opc-20260930.htm",
+          "https://www.interconnection.fyi/project/georgia-transmission-gi-233"
+        ],
+        "Turbine/Engine Technology Data Source": [
+          "https://www.sec.gov/Archives/edgar/data/0000788816/000078881626000062/opc-20260930.htm"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/0000788816/000078881626000062/opc-20260930.htm",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Oglethorpe Power quarterly report for September 30, 2026, Capital Requirements and Liquidity, Additional Approved Resources: an additional 209-megawatt combustion turbine unit at an existing natural gas facility to modernize and replace older units, cost estimate $525 million to $625 million, projected commercial operation 2032."
+        },
+        {
+          "url": "https://www.interconnection.fyi/project/georgia-transmission-gi-233",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Interconnection.fyi is a lead site that copies the Georgia Transmission queue. Its page states: Doyle Unit 6, 229 MW gas, Walton County, active, proposed completion April 1, 2032."
+        }
+      ],
+      "milestones": [
+        {
+          "status": "announced",
+          "year": "2026",
+          "period_note": "The September 2026 quarterly report says the board and members have approved the turbine and gives no month. The queue copy gives no request date.",
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/0000788816/000078881626000062/opc-20260930.htm"
+          ]
+        }
+      ],
+      "not_found": {
+        "Equipment Manufacturer/Model": "Searched the quarterly and annual reports and the queue copy. None names the turbine maker or model."
+      },
+      "researcher_notes": "Oglethorpe Power's September 2026 quarterly report, Additional Approved Resources, lists an additional 209-megawatt combustion turbine unit at an existing natural gas facility, to modernize and replace older units, with commercial operation in 2032. It names no site. The Georgia Transmission queue, copied on interconnection.fyi, lists request GI-233 named Doyle Unit 6: 229 MW of gas with a proposed completion date of April 1, 2032. Doyle is Oglethorpe's plant at Monroe in Walton County, its five turbines date from 2000, and the year and size fit, so the two are taken as one project. The 209 MW is Oglethorpe's figure and is kept; 229 MW is the interconnection request. The older units the turbine replaces are not named in either document, so no Doyle unit is retired here.",
+      "record_id": "L100000402157:new:6",
+      "irp": false,
+      "action": "Add unit 6 to Doyle energy facility: 209 MW, natural gas, gas turbine, announced, start year 2032.",
+      "country": "United States"
+    }
+  ]
+}

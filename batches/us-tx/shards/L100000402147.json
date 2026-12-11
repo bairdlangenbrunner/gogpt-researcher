@@ -1,0 +1,113 @@
+{
+ "meta": {
+  "plant_id": "L100000402147",
+  "plant_name": "San Jacinto Steam electric station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T10:45:58-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403274",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Operating sheet, plant 7325, generator 1, status (OP) Operating, nameplate 88.2 MW, operating year 1995, no planned retirement year shown."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Planned retire"
+   ],
+   "notes": "EIA for October 2026 lists the unit as operating with no planned retirement. No document stating the 2031 retirement or a backup power value was found."
+  },
+  {
+   "gem_unit_id": "G100000403275",
+   "unit_name": "2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Operating sheet, plant 7325, generator 2, status (OP) Operating, nameplate 88.2 MW, operating year 1995, no planned retirement year shown."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Planned retire"
+   ],
+   "notes": "EIA for October 2026 lists the unit as operating with no planned retirement. No document stating the 2031 retirement or a backup power value was found."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000403274",
+   "concern_type": "Planned retire",
+   "question": "Is the 2031 planned retirement for San Jacinto units 1 and 2 still supported?",
+   "finding": "The EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx shows both units operating with a blank planned retirement year. The older 2021 EIA file that GEM cites gave 2031. A web search found no announced retirement.",
+   "recommendation": "Leave 2031 as is until a newer source is found, or ask the plant owner NRG whether it still plans 2031.",
+   "note": "Three Electric Reliability Council of Texas queue entries are listed in the brief. Entries 22INR0546 and 26INR0345 are gas projects of 30.0 and 25.5 MW on the Deusen and Mirage substations. I did not open the queue file, so I cannot say whether they belong at this plant.",
+   "refs": [],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Operating sheet plant 7325."
+  },
+  {
+   "url": "https://www.interconnection.fyi/eia/plant/7325",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Aggregator, not independent."
+  },
+  {
+   "url": "https://www.gridinfo.com/plant/san-jacinto-steam-electric-station/7325",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "failed",
+   "note": "Loaded but 170.9 not found."
+  }
+ ]
+}

@@ -1,0 +1,179 @@
+{
+ "meta": {
+  "plant_id": "L100000401980",
+  "plant_name": "Robins power station",
+  "state": "Georgia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T23:46:32-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402953",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [],
+     "note": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists this unit as operating. In the Operating sheet, plant 7348 Robins, generator 1, status '(OP) Operating', nameplate 91.9 MW, operating year 1995, no planned retirement year. I found no retirement, mothballing or owner change. The Georgia environmental agency's 2025 permit narrative at https://www.epa.gov/system/files/documents/2025-01/4911-153-0040-v-05-1narrative.pdf also describes the plant as in operation."
+    },
+    "Backup Power": {
+     "value": "yes",
+     "refs": [
+      "https://www.robins.af.mil/News/Article-Display/Article/377816/backup-generators-can-power-entire-base/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.robins.af.mil/News/Article-Display/Article/377816/backup-generators-can-power-entire-base/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "milestones": [],
+     "note": "Backup power:\n- Open the Robins Air Force Base article at https://www.robins.af.mil/News/Article-Display/Article/377816/backup-generators-can-power-entire-base/. It says 'the combustion turbine plant here houses two backup generators, each capable of producing 90 megawatts', and the facility chief calls it 'a backup for a backup'.\n- GEM currently shows no. The base describes the plant as backup supply for the base, so the source says yes.\n- It is a Georgia Power utility plant that is also listed with EIA, so it may also sell to the grid. That is why this is medium and not high."
+    }
+   },
+   "not_found": [],
+   "notes": "Still operating in the EIA-860M table for October 2026. No retirement or ownership change found. Backup Power source found at the Robins Air Force Base article."
+  },
+  {
+   "gem_unit_id": "G100000402954",
+   "unit_name": "2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [],
+     "note": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists this unit as operating. In the Operating sheet, plant 7348 Robins, generator 2, status '(OP) Operating', nameplate 91.9 MW, operating year 1995, no planned retirement year. I found no retirement, mothballing or owner change. The Georgia environmental agency's 2025 permit narrative at https://www.epa.gov/system/files/documents/2025-01/4911-153-0040-v-05-1narrative.pdf also describes the plant as in operation."
+    },
+    "Backup Power": {
+     "value": "yes",
+     "refs": [
+      "https://www.robins.af.mil/News/Article-Display/Article/377816/backup-generators-can-power-entire-base/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.robins.af.mil/News/Article-Display/Article/377816/backup-generators-can-power-entire-base/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "milestones": [],
+     "note": "Backup power:\n- Open the Robins Air Force Base article at https://www.robins.af.mil/News/Article-Display/Article/377816/backup-generators-can-power-entire-base/. It says 'the combustion turbine plant here houses two backup generators, each capable of producing 90 megawatts', and the facility chief calls it 'a backup for a backup'.\n- GEM currently shows no. The base describes the plant as backup supply for the base, so the source says yes.\n- It is a Georgia Power utility plant that is also listed with EIA, so it may also sell to the grid. That is why this is medium and not high."
+    }
+   },
+   "not_found": [],
+   "notes": "Still operating in the EIA-860M table for October 2026. No retirement or ownership change found. Backup Power source found at the Robins Air Force Base article."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402953",
+   "concern_type": "CCS attachment?",
+   "question": "Is CCS attachment 'yes' correct for Robins unit 1?",
+   "finding": "The Robins units are simple-cycle combustion turbines. The Georgia environmental agency's 2025 permit narrative at https://www.epa.gov/system/files/documents/2025-01/4911-153-0040-v-05-1narrative.pdf describes turbines burning natural gas or fuel oil and mentions no carbon capture. The existing CCS source links are a battery storage news story and a Georgia Power resource plan that no longer opens, and neither supports carbon capture here.",
+   "recommendation": "Change CCS attachment to no, or blank it, unless someone can show a carbon capture document for this plant. I could not find a replacement link because no document states carbon capture at Robins.",
+   "note": "CCS attachment is not in this batch's list of fields, so I did not stage a value. I searched the permit narrative and the web for carbon capture at Robins and found nothing.",
+   "refs": [
+    "https://www.epa.gov/system/files/documents/2025-01/4911-153-0040-v-05-1narrative.pdf"
+   ],
+   "proposed_value": {
+    "CCS attachment?": "no"
+   }
+  },
+  {
+   "gem_unit_id": "G100000402954",
+   "concern_type": "CCS attachment?",
+   "question": "Is CCS attachment 'yes' correct for Robins unit 2?",
+   "finding": "The Robins units are simple-cycle combustion turbines. The Georgia environmental agency's 2025 permit narrative at https://www.epa.gov/system/files/documents/2025-01/4911-153-0040-v-05-1narrative.pdf describes turbines burning natural gas or fuel oil and mentions no carbon capture. The existing CCS source links are a battery storage news story and a Georgia Power resource plan that no longer opens, and neither supports carbon capture here.",
+   "recommendation": "Change CCS attachment to no, or blank it, unless someone can show a carbon capture document for this plant. I could not find a replacement link because no document states carbon capture at Robins.",
+   "note": "CCS attachment is not in this batch's list of fields, so I did not stage a value. I searched the permit narrative and the web for carbon capture at Robins and found nothing.",
+   "refs": [
+    "https://www.epa.gov/system/files/documents/2025-01/4911-153-0040-v-05-1narrative.pdf"
+   ],
+   "proposed_value": {
+    "CCS attachment?": "no"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read plant 7348 rows in the Operating sheet."
+  },
+  {
+   "url": "https://www.robins.af.mil/News/Article-Display/Article/377816/backup-generators-can-power-entire-base/",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Loaded through the fetch ladder."
+  },
+  {
+   "url": "https://www.epa.gov/system/files/documents/2025-01/4911-153-0040-v-05-1narrative.pdf",
+   "used_for": [
+    "CCS"
+   ],
+   "outcome": "verified",
+   "note": "No carbon capture mentioned."
+  },
+  {
+   "url": "https://air.gaepd.org/Permits/View/OP-24067",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "2017 acid rain amendment; no duty description."
+  },
+  {
+   "url": "https://www.georgiapower.com/content/dam/georgia-power/pdfs/company-pdfs/2025-Integrated-Resource-Plan.pdf",
+   "used_for": [
+    "CCS"
+   ],
+   "outcome": "dead",
+   "note": "Existing link no longer opens; not retried via Wayback because no carbon capture claim could be supported."
+  }
+ ]
+}

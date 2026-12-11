@@ -1,0 +1,437 @@
+{
+ "meta": {
+  "plant_id": "L100000402274",
+  "plant_name": "Fort Churchill power station",
+  "state": "Nevada",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T08:52:44-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403503",
+   "unit_name": "1",
+   "findings": {
+    "Planned retire": {
+     "value": "2028",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 2330, Fort Churchill, generator 1 reads status Operating, nameplate 115.0 MW, operating year 1968, planned retirement September 2028. The file is an Excel workbook, so I read the row directly. The 2028 retirement date still holds in this table."
+    },
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 2330, Fort Churchill, generator 1 reads status Operating, nameplate 115.0 MW, operating year 1968, planned retirement September 2028. The file is an Excel workbook, so I read the row directly. So the unit is still operating and the status is unchanged."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Employment Notes"
+   ],
+   "notes": "Still listed as operating with a planned retirement in September 2028. I found no document that states the backup power value or the workforce size, so those two are not filled."
+  },
+  {
+   "gem_unit_id": "G100000403504",
+   "unit_name": "2",
+   "findings": {
+    "Planned retire": {
+     "value": "2028",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 2330, Fort Churchill, generator 2 reads status Operating, nameplate 115.0 MW, operating year 1971, planned retirement September 2028. The file is an Excel workbook, so I read the row directly. The 2028 retirement date still holds in this table."
+    },
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 2330, Fort Churchill, generator 2 reads status Operating, nameplate 115.0 MW, operating year 1971, planned retirement September 2028. The file is an Excel workbook, so I read the row directly. So the unit is still operating and the status is unchanged."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Employment Notes"
+   ],
+   "notes": "Still listed as operating with a planned retirement in September 2028. I found no document that states the backup power value or the workforce size."
+  },
+  {
+   "gem_unit_id": "G100001096178",
+   "unit_name": "Addition 1 - Peaker",
+   "findings": {
+    "Start year": {
+     "value": "2030",
+     "refs": [
+      "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the 2026 joint resource plan, supply plan, Volume 8 of 41, at https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf. The list of new generation projects on page 9 of the PDF says Fort Churchill Additions 1 Project is 401 MW (nominal) at Fort Churchill Generating Station with an in-service date of June 2030. The project overview near page 24 describes eight ~53.9 MW aeroderivative simple-cycle generating units. The plan was filed with the Nevada commission under docket 26-05, and the commission has not yet ruled on it as far as I could find. So the projected start year is 2030. The human adds a new scheduled event with Event Year 2030 and Source Year 2026.",
+     "irp": true
+    },
+    "Status": {
+     "value": "announced",
+     "refs": [
+      "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the 2026 joint resource plan, supply plan, Volume 8 of 41, at https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf. The list of new generation projects on page 9 of the PDF says Fort Churchill Additions 1 Project is 401 MW (nominal) at Fort Churchill Generating Station with an in-service date of June 2030. The project overview near page 24 describes eight ~53.9 MW aeroderivative simple-cycle generating units. The plan was filed with the Nevada commission under docket 26-05, and the commission has not yet ruled on it as far as I could find. A plan filing that is not yet approved keeps the unit at announced.",
+     "irp": true,
+     "milestones": [
+      {
+       "status": "announced",
+       "year": 2026,
+       "period": "May",
+       "sources": [
+        "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf"
+       ],
+       "note": "The plan was filed under docket number 26-05, so May 2026. The volume's cover page shows 'Docket No. 26-05___'."
+      }
+     ]
+    },
+    "Status Detail": {
+     "value": "May 2026: NV Energy and Sierra Pacific Power filed their 2026 joint resource plan, which proposes the Fort Churchill Additions 1 Project with an in-service date of June 2030.",
+     "refs": [
+      "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the 2026 joint resource plan, supply plan, Volume 8 of 41, at https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf. The list of new generation projects on page 9 of the PDF says Fort Churchill Additions 1 Project is 401 MW (nominal) at Fort Churchill Generating Station with an in-service date of June 2030. The project overview near page 24 describes eight ~53.9 MW aeroderivative simple-cycle generating units. The plan was filed with the Nevada commission under docket 26-05, and the commission has not yet ruled on it as far as I could find.",
+     "irp": true,
+     "milestones": [
+      {
+       "status": "announced",
+       "year": 2026,
+       "period": "May",
+       "sources": [
+        "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf"
+       ],
+       "note": "Filed under docket number 26-05."
+      }
+     ]
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Backup Power"
+   ],
+   "notes": "The 2026 plan names this project and its date. It does not name a turbine maker. No document stating the backup power value was found. Capacity in GEM is 432 or 400 MW, which matches the plan's unit counts, and the plan's nominal figure differs slightly."
+  },
+  {
+   "gem_unit_id": "G100001096181",
+   "unit_name": "Addition 2 - Peaker",
+   "findings": {
+    "Start year": {
+     "value": "2031",
+     "refs": [
+      "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the 2026 joint resource plan, supply plan, Volume 8 of 41, at https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf. The list of new generation projects on page 9 of the PDF says Fort Churchill Additions 2 Project is 401 MW (nominal) at Fort Churchill Generating Station with an in-service date of June 2031. The project overview near page 26 describes aeroderivative combustion turbines like Additions 1. The plan was filed with the Nevada commission under docket 26-05, and the commission has not yet ruled on it as far as I could find. So the projected start year is 2031. The human adds a new scheduled event with Event Year 2031 and Source Year 2026.",
+     "irp": true
+    },
+    "Status": {
+     "value": "announced",
+     "refs": [
+      "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the 2026 joint resource plan, supply plan, Volume 8 of 41, at https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf. The list of new generation projects on page 9 of the PDF says Fort Churchill Additions 2 Project is 401 MW (nominal) at Fort Churchill Generating Station with an in-service date of June 2031. The project overview near page 26 describes aeroderivative combustion turbines like Additions 1. The plan was filed with the Nevada commission under docket 26-05, and the commission has not yet ruled on it as far as I could find. A plan filing that is not yet approved keeps the unit at announced.",
+     "irp": true,
+     "milestones": [
+      {
+       "status": "announced",
+       "year": 2026,
+       "period": "May",
+       "sources": [
+        "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf"
+       ],
+       "note": "The plan was filed under docket number 26-05, so May 2026. The volume's cover page shows 'Docket No. 26-05___'."
+      }
+     ]
+    },
+    "Status Detail": {
+     "value": "May 2026: NV Energy and Sierra Pacific Power filed their 2026 joint resource plan, which proposes the Fort Churchill Additions 2 Project with an in-service date of June 2031.",
+     "refs": [
+      "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the 2026 joint resource plan, supply plan, Volume 8 of 41, at https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf. The list of new generation projects on page 9 of the PDF says Fort Churchill Additions 2 Project is 401 MW (nominal) at Fort Churchill Generating Station with an in-service date of June 2031. The project overview near page 26 describes aeroderivative combustion turbines like Additions 1. The plan was filed with the Nevada commission under docket 26-05, and the commission has not yet ruled on it as far as I could find.",
+     "irp": true,
+     "milestones": [
+      {
+       "status": "announced",
+       "year": 2026,
+       "period": "May",
+       "sources": [
+        "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf"
+       ],
+       "note": "Filed under docket number 26-05."
+      }
+     ]
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Backup Power"
+   ],
+   "notes": "The 2026 plan names this project and its date. It does not name a turbine maker. No document stating the backup power value was found. Capacity in GEM is 432 or 400 MW, which matches the plan's unit counts, and the plan's nominal figure differs slightly."
+  },
+  {
+   "gem_unit_id": "G100001096182",
+   "unit_name": "Addition 3 - Peaker",
+   "findings": {
+    "Start year": {
+     "value": "2032",
+     "refs": [
+      "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the 2026 joint resource plan, supply plan, Volume 8 of 41, at https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf. The list of new generation projects on page 9 of the PDF says Fort Churchill Additions 3 Project is 421 MW (nominal) at Fort Churchill Generating Station with an in-service date of June 2032. The project overview near page 29 describes two ~200 MW simple-cycle frame generating units. The plan was filed with the Nevada commission under docket 26-05, and the commission has not yet ruled on it as far as I could find. So the projected start year is 2032. The human adds a new scheduled event with Event Year 2032 and Source Year 2026.",
+     "irp": true
+    },
+    "Status": {
+     "value": "announced",
+     "refs": [
+      "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the 2026 joint resource plan, supply plan, Volume 8 of 41, at https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf. The list of new generation projects on page 9 of the PDF says Fort Churchill Additions 3 Project is 421 MW (nominal) at Fort Churchill Generating Station with an in-service date of June 2032. The project overview near page 29 describes two ~200 MW simple-cycle frame generating units. The plan was filed with the Nevada commission under docket 26-05, and the commission has not yet ruled on it as far as I could find. A plan filing that is not yet approved keeps the unit at announced.",
+     "irp": true,
+     "milestones": [
+      {
+       "status": "announced",
+       "year": 2026,
+       "period": "May",
+       "sources": [
+        "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf"
+       ],
+       "note": "The plan was filed under docket number 26-05, so May 2026. The volume's cover page shows 'Docket No. 26-05___'."
+      }
+     ]
+    },
+    "Status Detail": {
+     "value": "May 2026: NV Energy and Sierra Pacific Power filed their 2026 joint resource plan, which proposes the Fort Churchill Additions 3 Project with an in-service date of June 2032.",
+     "refs": [
+      "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the 2026 joint resource plan, supply plan, Volume 8 of 41, at https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf. The list of new generation projects on page 9 of the PDF says Fort Churchill Additions 3 Project is 421 MW (nominal) at Fort Churchill Generating Station with an in-service date of June 2032. The project overview near page 29 describes two ~200 MW simple-cycle frame generating units. The plan was filed with the Nevada commission under docket 26-05, and the commission has not yet ruled on it as far as I could find.",
+     "irp": true,
+     "milestones": [
+      {
+       "status": "announced",
+       "year": 2026,
+       "period": "May",
+       "sources": [
+        "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf"
+       ],
+       "note": "Filed under docket number 26-05."
+      }
+     ]
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Backup Power"
+   ],
+   "notes": "The 2026 plan names this project and its date. It does not name a turbine maker. No document stating the backup power value was found. Capacity in GEM is 432 or 400 MW, which matches the plan's unit counts, and the plan's nominal figure differs slightly."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000403503",
+   "concern_type": "Status",
+   "question": "Is the EIP Oil and Gas Watch listing of Fort Churchill as proposed about the new peakers?",
+   "finding": "The EIP page at https://oilandgaswatch.org/facility/30c5729d-df77-439c-a566-844882605a8e is drawn by scripts and shows no text to a fetch. The only proposed projects at Fort Churchill I found are the three Additions in the 2026 resource plan at https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf.",
+   "recommendation": "Leave Fort Churchill units 1 and 2 as operating. The EIP entry most likely reflects the proposed Additions, which GEM already tracks as separate announced units.",
+   "note": "The EIA table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists units 1 and 2 as operating.",
+   "refs": [
+    "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf",
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000403503",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a document that gives the Employment Notes value for Fort Churchill?",
+   "finding": "I searched the 2026 resource plan Volume 8 at https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf and the EIA monthly table and found no workforce figure for the station.",
+   "recommendation": "I looked in those two documents and found nothing, so the Employment Notes value of 26 workers per unit has no source I could add. Ask the project manager whether an earlier source exists.",
+   "note": "The two units show a workforce of 26 each.",
+   "refs": [
+    "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf",
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000403503",
+   "concern_type": "other",
+   "question": "Should Backup Power on the Fort Churchill units get a source?",
+   "finding": "I found no document that states the backup power value for any of the five units. The air permit lists a 560 kW emergency diesel generator for the site but it is far below any threshold.",
+   "recommendation": "Leave Backup Power as it is and add no source.",
+   "note": "The permit index is at scopes/us-nv/work/permits/L100000402274.md.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Planned retire"
+   ],
+   "outcome": "verified",
+   "note": "Excel file read directly."
+  },
+  {
+   "url": "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf",
+   "used_for": [
+    "Start year",
+    "Status",
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Read the full text with pdftotext."
+  },
+  {
+   "url": "https://oilandgaswatch.org/facility/30c5729d-df77-439c-a566-844882605a8e",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "failed",
+   "note": "Page is drawn by scripts; fetch.py returned only the empty shell."
+  }
+ ]
+}

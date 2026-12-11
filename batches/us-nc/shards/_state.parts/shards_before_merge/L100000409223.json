@@ -1,0 +1,153 @@
+{
+ "meta": {
+  "plant_id": "L100000409223",
+  "plant_name": "Rosemary Power Station",
+  "state": "North Carolina",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T09:51:03-05:00",
+  "done": true,
+  "urls_attempted": 6,
+  "urls_verified": 6
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000414067",
+   "unit_name": "G785",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=f31ae3af-d8c5-4ae0-b34d-9591ed5eb221"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=f31ae3af-d8c5-4ae0-b34d-9591ed5eb221",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Still operating.\n\nEIA-860M:\n- Open the EIA-860M file for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating. Plant ID 50555, generators GEN1, GEN2 and GEN3, each marked '(OP) Operating', operating year 1990, with no planned retirement year.\n\nDominion plan:\n- Open Dominion's 2026 Integrated Resource Plan at https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=f31ae3af-d8c5-4ae0-b34d-9591ed5eb221 and go to about page 250, the table of existing generation for Dominion Energy North Carolina. Rosemary is listed as in service, 1990, 86 MW summer. The retirement table in Appendix 4K-6, 'Potential Unit Retirements', does not list Rosemary. A footnote on about page 34 says there have been no new notices to retire or deactivate company units since the 2023 plan.\n\nNo news of a sale or retirement was found in a web search.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 1990,
+       "period": "November",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "EIA-860M lists operating month 11 and year 1990 for all three generators"
+      }
+     ]
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=f31ae3af-d8c5-4ae0-b34d-9591ed5eb221",
+      "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=81971&dbid=0&repo=AirQuality"
+     ],
+     "verifications": [
+      {
+       "url": "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=f31ae3af-d8c5-4ae0-b34d-9591ed5eb221",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=81971&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Backup Power stays no.\n\nDuty of the plant:\n- Dominion's 2026 Integrated Resource Plan at https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=f31ae3af-d8c5-4ae0-b34d-9591ed5eb221, about page 250, the table of existing generation for Dominion Energy North Carolina. The row reads 'Rosemary NC Peak Light Oil 1990 86'. So Dominion counts it as a peaking plant that sells to the grid, not as backup for a single site.\n- The air permit from September 2022 at https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=81971&dbid=0&repo=AirQuality , Section 1, describes the plant as 'combined cycle combustion turbine' units with a steam cycle, owned by Dominion Energy. It names no host facility that the plant backs up."
+    }
+   },
+   "not_found": [
+    "Planned retire",
+    "Retired year"
+   ],
+   "notes": "No retirement, mothballing, planned retirement or owner change was found. The owner in the export is Virginia Electric and Power Co, and the EIA file lists the same owner under the name Virginia Electric & Power Co."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000414067",
+   "concern_type": "Fuel",
+   "question": "Should Rosemary list natural gas as a fuel as well as fuel oil?",
+   "finding": "The 2022 air permit says both combustion turbines burn 'natural gas/No. 2 fuel oil'. GEM and the EIA table list fuel oil only.",
+   "recommendation": "Add 'fossil gas: natural gas' to the fuel of unit G785 with the air permit as the source, unless a reviewer knows the plant has no gas supply.",
+   "note": "Open the permit at https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=81971&dbid=0&repo=AirQuality and go to Section 1, the table of permitted emission sources. Source ES1-CT1 reads 'One General Electric, Frame 7 natural gas/No. 2 fuel oil-fired combined cycle combustion turbine (1,136 million Btu per hour heat input when firing natural gas...'. Source ES2-CT2 is a Frame 6 turbine described the same way. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists energy source code DFO only, so the EIA does not show gas. This was seen while checking the plant type and was not part of the brief's tasks.",
+   "refs": [
+    "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=81971&dbid=0&repo=AirQuality"
+   ],
+   "proposed_value": {
+    "Fuel": "fossil liquids: fuel oil, fossil gas: natural gas"
+   }
+  },
+  {
+   "gem_unit_id": "G100000414067",
+   "concern_type": "conversion-link",
+   "question": "Should Belews Creek unit 1 get a timepoint 2 unit for 100 percent gas?",
+   "finding": "Duke's 2025 Carolinas Resource Plan lists Belews Creek 1 and 2 as coal units that can co-fire up to 50 percent gas, and retires them in 2040. No plan converts them fully to gas.",
+   "recommendation": "Do not add a 100 percent gas timepoint. Close the open comment thread, or keep it open until Duke files a plan that converts a Belews Creek coal unit to gas.",
+   "note": "This answers the open comment thread 1799 on Belews Creek unit 1 in the coal plant records.\n\nWhat the thread asked:\n- Gregor Clark asked whether a timepoint 2 listing for operation on 100 percent natural gas is needed. Jenny Martos said to add one, but to leave the thread open until the next update unless a proposal to burn 100 percent gas could be confirmed.\n\nWhat Duke's own plan says:\n- Open Duke's 2025 Carolinas Resource Plan, Appendix B, at https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2025/appendix-b-decdep-system-overview-web.pdf?rev=5f5c850e6b4647f8abba8a9384d8e327 and go to page 4, the table of coal units. Belews Creek units 1 and 2 are listed as 1,110 MW each with fuel type 'Coal/Natural Gas'. Note 1 under the table says Belews Creek 1 and 2 are 'up to 50% capable' of standalone natural gas. So gas use is co-firing alongside coal, not a full gas unit.\n- Note 3 under the same table says 'Model assumes full natural gas conversion of Cliffside 6 in 2040'. No such note is made for Belews Creek.\n- Table 2-11, 'Coal Unit Planning Retirements', in the South Carolina update of the plan at https://www.duke-energy.com/-/media/pdfs/our-company/2025-sc-irp-update.pdf?rev=a875232d16a04d48b5e2a32193300f3c (about page 44) shows Belews Creek 1 and 2 retiring in 2040. The Appendix K text on about page 40 of the transmission appendix says the plan is to replace the coal units with combustion turbines and nuclear generation at the site.\n- The 2035 full gas conversion in the news story linked in the thread is not in Duke's current plan.\n\nRecommendation:\n- Do not add a timepoint 2 unit for 100 percent gas. Co-firing of up to 50 percent gas at a coal unit is not a gas unit. The new combustion turbines at Belews Creek are already in the tracker as the Belews Creek Combustion Turbine power station. Close the thread, or leave it open until Duke files a plan that converts a Belews Creek coal unit fully to gas.",
+   "refs": [
+    "https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2025/appendix-b-decdep-system-overview-web.pdf?rev=5f5c850e6b4647f8abba8a9384d8e327"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "October 2026 EIA-860M, plant 50555, read in python from the local copy."
+  },
+  {
+   "url": "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=f31ae3af-d8c5-4ae0-b34d-9591ed5eb221",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Dominion 2026 plan, North Carolina part; Rosemary listed as peak duty, light oil, and absent from retirements."
+  },
+  {
+   "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=81971&dbid=0&repo=AirQuality",
+   "used_for": [
+    "Backup Power",
+    "Fuel"
+   ],
+   "outcome": "verified",
+   "note": "Title V air permit 06586T22, September 2022."
+  },
+  {
+   "url": "https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2025/appendix-b-decdep-system-overview-web.pdf?rev=5f5c850e6b4647f8abba8a9384d8e327",
+   "used_for": [
+    "Belews Creek thread"
+   ],
+   "outcome": "verified",
+   "note": "Duke 2025 plan appendix B."
+  }
+ ]
+}

@@ -1,0 +1,553 @@
+# Florida PSC dockets, 2026-12-10
+
+Search words: 20. Dockets with a hit since 2023-01-01 or named as a seed: 15. Docket addresses and filed document addresses below are citable as they stand. The docket API and the siting documents are open without a sign-in.
+
+## Dockets matched to GEM plants
+
+- Big Bend Station (L100000103820): 20230090, 20260146, DEP-SITING
+- Fort Myers power station (L100000401948): 20260143
+- Gulf Clean Energy Center (L100000103824): 20240155, 20260143
+- H L Culbreath Bayside power station (L100000402311): 20260053, 20230090
+- Hardee power station (L100000401564): DEP-SITING
+- JEA Power Island power station (L100001048250): 20260087, DEP-SITING
+- Lansing Smith Generating Plant (L100000103829): 20240155, 20260143
+- Lauderdale power station (L100000401949): 20260020
+- Polk Power Station (L100000103831): 20230090
+- Riviera power station (L100000401954): 20260143
+- South Tampa Resilience Project power station (L100001023567): 20230090
+- Vandolah power station (L100000401632): 20260143
+- Winston power station (L100000409252): 20230090
+
+## Generation dockets that match no GEM plant
+
+- 20250113: Petition for a limited proceeding to approve large load tariff, by Duke Energy Florida, LLC. (https://www.floridapsc.com/ClerkOffice/DocketFiling?docketNo=20250113)
+- 20260064: Petition for a limited proceeding to approve large load tariff, by Duke Energy Florida, LLC. (https://www.floridapsc.com/ClerkOffice/DocketFiling?docketNo=20260064)
+- 20260148: Petition for authority to implement large load service tariff, by Florida Public Utilities Company. (https://www.floridapsc.com/ClerkOffice/DocketFiling?docketNo=20260148)
+- 20260149: Petition of approval of limited tariff revision and to find existing large load contract service tariff is in compliance, pursuant to Section 366.043(8), Florida Statutes, by Florida Power & Light Company. (https://www.floridapsc.com/ClerkOffice/DocketFiling?docketNo=20260149)
+
+## All dockets read
+
+### 20230090
+- Title: Petition to implement 2024 generation base rate adjustment provisions in paragraph 4 of the 2021 stipulation and settlement agreement, by Tampa Electric Company.
+- Address: https://www.floridapsc.com/ClerkOffice/DocketFiling?docketNo=20230090
+- Utility or filer: Tampa Electric Company; filed 2023-08-16; status Final Order
+- Found by: title scan
+- Matches Big Bend Station: named 47 times in the filings read, check the docket is about this plant
+- Matches H L Culbreath Bayside power station: named 37 times in the filings read, check the docket is about this plant
+- Matches Polk Power Station: named 78 times in the filings read, check the docket is about this plant
+- Matches South Tampa Resilience Project power station: named 9 times in the filings read, check the docket is about this plant
+- Matches Winston power station: named 9 times in the filings read, check the docket is about this plant
+- Megawatts: OPC argued that TECO has a history of under-forecasting energy sales and concluded that we should address TECO’s history of forecasting deficiencies by rejecting the Company’s out-of-model adjustments, which would result in a 2025 sales projection of 20,635,457 megawatt-hours.
+- Megawatts: TECO explained that, given the increase in customers is offset somewhat by the effect of the forecasted reduction in energy-use-per customer, it projects a 1.2 percent increase in winter peak demand and a 0.8 percent increase in summer peak demand, resulting in a winter peak projection of 4,566 MW and a summer peak projection of 4,421 MW for the 2025 test year.
+- Megawatts: The LDES project will be interconnected at the Big Bend II Solar substation and will be capable of providing 0.78 MW of energy on TECO’s system.
+- In service: FILED 2/18/2025 DOCUMENT NO. 01008-2025 FPSC - COMMISSION CLERK BEFORE THE FLORIDA PUBLIC SERVICE COMMISSION In re:
+- In service: Petition for approval of 2023 DOCKET NO.: 20230139-EI depreciation and dismantlement study, by Tampa Electric Company.
+- In service: Petition to implement 2024 generation DOCKET NO.: 20230090-EI base rate adjustment provisions in paragraph 4 of the 2021 stipulation and settlement FILED:
+- Retirements: FILED 2/18/2025 DOCUMENT NO. 01008-2025 FPSC - COMMISSION CLERK BEFORE THE FLORIDA PUBLIC SERVICE COMMISSION In re:
+- Retirements: Petition for approval of 2023 DOCKET NO.: 20230139-EI depreciation and dismantlement study, by Tampa Electric Company.
+- Retirements: Petition to implement 2024 generation DOCKET NO.: 20230090-EI base rate adjustment provisions in paragraph 4 of the 2021 stipulation and settlement FILED:
+- Filing 2026-06-17 (): https://www.floridapsc.com/pscfiles/library/filings/2026/03592-2026/03592-2026.pdf OPC (Rehwinkel) - Citizens' notice of withdrawal of counsel [of Patricia A. Christensen].
+- Filing 2025-02-18 (read): https://www.floridapsc.com/pscfiles/library/filings/2025/01008-2025/01008-2025.pdf OPC (Trierweiler, Christensen) - Motion for reconsideration [of Order PSC-2025-0038-FOF-EI] and motion for clarification
+- Filing 2025-02-18 (read): https://www.floridapsc.com/pscfiles/library/filings/2025/01007-2025/01007-2025.pdf OPC (Trierweiler, Christensen) - Request for oral argument on motion for reconsideration [of Order PSC-2025-0038-FOF-EI]
+- Filing 2025-02-03 (read): https://www.floridapsc.com/pscfiles/library/filings/2025/00646-2025/00646-2025.pdf Final Order PSC-2025-0038-FOF-EI granting in part and denying in part TECO’s petition for rate increase; Dockets 2023009
+- Filing 2024-04-16 (read): https://www.floridapsc.com/pscfiles/library/filings/2024/01922-2024/01922-2024.pdf Order PSC-2024-0096-PCO-EI establishing procedure and consolidating Dockets 20240026-EI, 20230139-EI and 20230090-EI; Do
+- Filing 2024-04-03 (): https://www.floridapsc.com/pscfiles/library/filings/2024/01568-2024/01568-2024.pdf TECO (Wahlen) - Motion to consolidate [Dockets 20230090, 20230139, and 20240026].
+- Filing 2024-03-20 (): https://www.floridapsc.com/pscfiles/library/filings/2024/01230-2024/01230-2024.pdf OPC (Christensen) - Notice of substitution of counsel [of P. Christensen for C. Rehwinkel].
+- Filing 2024-03-14 (read): https://www.floridapsc.com/pscfiles/library/filings/2024/01170-2024/01170-2024.pdf TECO (Wahlen) - Letter dated 3/14/24, advising that TECO intends to file a motion to consolidate this docket with Docket
+- Filing 2024-03-04 (): https://www.floridapsc.com/pscfiles/library/filings/2024/01013-2024/01013-2024.pdf GCL/Dose - Memo dated 3/4/24 to all parties of record and interested persons, advising of informal meeting to be held 3/
+- Filing 2024-02-28 (read): https://www.floridapsc.com/pscfiles/library/filings/2024/00949-2024/00949-2024.pdf Order PSC-2024-0053-PCO-EI acknowledging intervention by OPC; parties shall furnish copies of all testimony, exhibits, p
+- Filing 2024-02-22 (): https://www.floridapsc.com/pscfiles/library/filings/2024/00850-2024/00850-2024.pdf Office of Public Counsel [OPC] (Trierweiler, Rehwinkel) - Notice of intervention.
+- Filing 2024-02-19 (): https://www.floridapsc.com/pscfiles/library/filings/2024/00751-2024/00751-2024.pdf TECO (Wahlen) - Inflation reduction act implementation proposal.
+- Filing 2023-12-12 (read): https://www.floridapsc.com/pscfiles/library/filings/2023/06539-2023/06539-2023.pdf Consummating Order PSC-2023-0366-CO-EI makes Order PSC-2023-0348-TRF-EI effective and final; docket to remain open.
+- Filing 2023-11-27 (): https://www.floridapsc.com/pscfiles/library/filings/2023/06211-2023/06211-2023.pdf TRANSCRIPT - 11/9/23 Commission conference, Item 11.
+- Filing 2023-11-17 (read): https://www.floridapsc.com/pscfiles/library/filings/2023/06099-2023/06099-2023.pdf Order PSC-2023-0348-TRF-EI approving TECO’s 2024 generation base rate adjustment; if a protest is filed within 21 days o
+- Filing 2023-11-09 (): https://www.floridapsc.com/pscfiles/library/filings/2023/06016-2023/06016-2023.pdf Vote sheet from 11/9/23 Commission conference, Item 11.
+- Filing 2023-10-27 (): https://www.floridapsc.com/pscfiles/library/filings/2023/05848-2023/05848-2023.pdf RECOM for 11/9/23 Commission conference, Item 11, from ECO, AFD and GCL staff.
+- Filing 2023-10-23 (read): https://www.floridapsc.com/pscfiles/library/filings/2023/05789-2023/05789-2023.pdf TECO (Wahlen) - Letter dated 10/23/23, providing an update on the progress updating its 2024 GBRA for the impact of the 
+- Filing 2023-10-12 (): https://www.floridapsc.com/pscfiles/library/filings/2023/05644-2023/05644-2023.pdf TRANSCRIPT - 10/3/23 Commission conference, Item 7.
+- Filing 2023-10-12 (read): https://www.floridapsc.com/pscfiles/library/filings/2023/05630-2023/05630-2023.pdf Order PSC-2023-0303-PCO-EI suspending tariff; docket to remain open pending Commission’s decision on proposed tariff mod
+- Filing 2023-10-03 (): https://www.floridapsc.com/pscfiles/library/filings/2023/05474-2023/05474-2023.pdf Vote sheet from 10/3/23 Commission conference, Item 7.
+- Filing 2023-09-28 (): https://www.floridapsc.com/pscfiles/library/filings/2023/05428-2023/05428-2023.pdf GCL/Dose - Memo dated 9/28/23 to all parties of record and interested persons advising of informal telephonic meeting to
+- Filing 2023-09-21 (): https://www.floridapsc.com/pscfiles/library/filings/2023/05331-2023/05331-2023.pdf TECO (Means) - Letter dated 9/21/23, with attached amended versions of clean and redlined versions of tariff sheet 6.805
+- Filing 2023-09-21 (): https://www.floridapsc.com/pscfiles/library/filings/2023/05314-2023/05314-2023.pdf RECOM for 10/3/23 Commission conference, Item 7, from ECO and GCL staff.
+- Filing 2023-09-14 (read): https://www.floridapsc.com/pscfiles/library/filings/2023/05206-2023/05206-2023.pdf TECO (Means) - Letter dated 9/14/23, with attached response to staff's first data request, [dated] 9/7/23.
+
+### 20230129
+- Title: Petition for approval of revised purchased power agreement with Pasco County, by Tampa Electric Company.
+- Address: https://www.floridapsc.com/ClerkOffice/DocketFiling?docketNo=20230129
+- Utility or filer: Tampa Electric Company; filed 2023-11-17; status Close Docket 
+- Found by: title scan
+- Megawatts: Review and Decision Pasco proposes to sell 18 MW of firm capacity and energy from its WTE Facility to TECO for ten years from January 1, 2025, through December 31, 2034.
+- Megawatts: Need For Power Based on TECO’s 2023 Ten-Year Site Plan (TYSP), the next planned capacity addition that could be avoided is an 18.7 MW natural gas-fired reciprocating engine with an in-service date of January 2030.
+- Megawatts: Therefore, the PPA’s firm capacity of 18 MW would help avoid or defer the construction of future generation for the duration of the PPA until 2035.
+- In service: FILED 4/3/2024 DOCUMENT NO. 01579-2024 FPSC - COMMISSION CLERK BEFORE THE FLORIDA PUBLIC SERVICE COMMISS ION In re:
+- In service: PSC-2024-0085-CO-EI _C_o_un_t...._b-"-_T_an_1.._ 1 a _E_le_c_tt_·ic_ C_o_m......_a~n'-·-----" ISSUED:
+- In service: Apri I 3. 2024 CONSUMMATING ORDER BY Tl IE COMM ISS ION:
+- Retirements: FILED 4/3/2024 DOCUMENT NO. 01579-2024 FPSC - COMMISSION CLERK BEFORE THE FLORIDA PUBLIC SERVICE COMMISS ION In re:
+- Retirements: PSC-2024-0085-CO-EI _C_o_un_t...._b-"-_T_an_1.._ 1 a _E_le_c_tt_·ic_ C_o_m......_a~n'-·-----" ISSUED:
+- Retirements: Apri I 3. 2024 CONSUMMATING ORDER BY Tl IE COMM ISS ION:
+- Filing 2024-04-12 (): https://www.floridapsc.com/pscfiles/library/filings/2024/01817-2024/01817-2024.pdf CLK/Teitzman - Copy of letter dated 4/11/24 to TECO/Means, returning confidential DNs 06105-2023 and 00228-2024; with no
+- Filing 2024-04-10 (): https://www.floridapsc.com/pscfiles/library/filings/2024/01760-2024/01760-2024.pdf ENG/Adams - Memo dated 4/10/24 to CLK/Teitzman, with attached inventory of confidential documents by responsible divisio
+- Filing 2024-04-03 (read): https://www.floridapsc.com/pscfiles/library/filings/2024/01579-2024/01579-2024.pdf Consummating Order PSC-2024-0085-CO-EI makes Order PSC-2024-0064-PAA-EI effective and final; docket to be closed.
+- Filing 2024-03-19 (): https://www.floridapsc.com/pscfiles/library/filings/2024/01217-2024/01217-2024.pdf TRANSCRIPT - 3/5/24 Commission conference, Item 7.
+- Filing 2024-03-12 (read): https://www.floridapsc.com/pscfiles/library/filings/2024/01118-2024/01118-2024.pdf PAA Order PSC-2024-0064-PAA-EI approving petition of revised purchased power agreement between TECO and Pasco County; if
+- Filing 2024-03-05 (): https://www.floridapsc.com/pscfiles/library/filings/2024/01035-2024/01035-2024.pdf Vote sheet from 3/5/24 Commission conference, Item 7.
+- Filing 2024-02-22 (): https://www.floridapsc.com/pscfiles/library/filings/2024/00862-2024/00862-2024.pdf RECOM for 3/5/24 Commission conference, Item 7, from ENG and GCL staff.
+- Filing 2024-02-14 (): https://www.floridapsc.com/pscfiles/library/filings/2024/00704-2024/00704-2024.pdf Order PSC-2024-0039-CFO-EI granting TECO’s request for confidential classification (of DN 00228-2024) for a period of 18
+- Filing 2024-02-14 (): https://www.floridapsc.com/pscfiles/library/filings/2024/00703-2024/00703-2024.pdf Order PSC-2024-0038-CFO-EI granting TECO’s request for confidential classification (of DN 06105-2023) for a period of 18
+- Filing 2024-02-09 (read): https://www.floridapsc.com/pscfiles/library/filings/2024/00659-2024/00659-2024.pdf ENG/Ramirez-Abundez - Memo dated 2/9/24 to CLK/Teitzman, with attached note regarding transmission study information, fo
+- Filing 2024-02-06 (read): https://www.floridapsc.com/pscfiles/library/filings/2024/00584-2024/00584-2024.pdf ENG/Ramirez-Abundez - Copy of memo dated 2/6/24 to GCL/Imig, providing recommendation on confidential DN 00228-2024; and
+- Filing 2024-02-06 (read): https://www.floridapsc.com/pscfiles/library/filings/2024/00583-2024/00583-2024.pdf ENG/Ramirez-Abundez - Copy of memo dated 2/6/24 to GCL/Imig, providing recommendation on confidential DN 06105-2023; and
+- Filing 2024-01-22 (): https://www.floridapsc.com/pscfiles/library/filings/2024/00248-2024/00248-2024.pdf ENG/Adams - Memo dated 1/22/24 to CLK/Hollett, with attached listing of confidential documents in dockets as of 1/4/24, 
+- Filing 2024-01-18 (): https://www.floridapsc.com/ClerkOffice/DocketFiling?docketNo=20230129 TECO (Means) - (CONFIDENTIAL) Highlighted information contained in response to staff's data request (Nos. 1-6).
+- Filing 2024-01-18 (): https://www.floridapsc.com/pscfiles/library/filings/2024/00227-2024/00227-2024.pdf TECO (Means) - Request for confidential classification [of DN 00228-2024].
+- Filing 2024-01-18 (read): https://www.floridapsc.com/pscfiles/library/filings/2024/00219-2024/00219-2024.pdf TECO (Means) - Letter dated 1/18/24, with attached response to staff’s first data request (Nos. 1-6), [dated] 12/15/23.
+- Filing 2023-12-15 (read): https://www.floridapsc.com/pscfiles/library/filings/2023/06603-2023/06603-2023.pdf ENG/Wooten - Copy of letter dated 12/15/23 to TECO/Wahlen titled “staff’s first data request;” information requested by 
+- Filing 2023-12-04 (): https://www.floridapsc.com/pscfiles/library/filings/2023/06466-2023/06466-2023.pdf TECO (Means) - Letter dated 11/17/23, forwarding confidential DN 06105-2023. [CLK note: This letter was incorrectly incl
+- Filing 2023-11-20 (): https://www.floridapsc.com/pscfiles/library/filings/2023/06122-2023/06122-2023.pdf CORRESPONDENCE-Administrative: Acknowledgement letter.
+- Filing 2023-11-17 (): https://www.floridapsc.com/ClerkOffice/DocketFiling?docketNo=20230129 TECO (Means) - (CONFIDENTIAL) Highlighted information contained in the proposed contract for the purchase of contracted 
+- Filing 2023-11-17 (): https://www.floridapsc.com/pscfiles/library/filings/2023/06104-2023/06104-2023.pdf TECO (Means) - Request for confidential classification [of DN 06105-2023]; includes redacted version.
+- Filing 2023-11-17 (read): https://www.floridapsc.com/pscfiles/library/filings/2023/06103-2023/06103-2023.pdf Tampa Electric Company [TECO] (Means) - Petition for approval of revised purchased power agreement with Pasco County.
+
+### 20240155
+- Title: Petition for approval of accounting treatment for the transfer of proportional share of Plant Daniel Units 1 and 2 to Mississippi Power Company, by Florida Power & Light Company.
+- Address: https://www.floridapsc.com/ClerkOffice/DocketFiling?docketNo=20240155
+- Utility or filer: Florida Power & Light Company; filed 2024-11-08; status Close Docket or Revise CASR
+- Found by: title scan
+- Matches Gulf Clean Energy Center: named 12 times in the filings read, check the docket is about this plant
+- Matches Lansing Smith Generating Plant: named 9 times in the filings read, check the docket is about this plant
+- Megawatts: On January 9, 2025, MPC notified its regulator, the Mississippi Public Service Commission, that it had entered into two separate electric service agreements, totaling approximately 600 MW of load that would require extending the retirement date for Units 1 & 2 beyond 2028 and into the mid-2030s.
+- Megawatts: Effective on the date of FPL's retirement, MPC contractually agreed to limit the total net output of Plant Daniel to 502 MW.
+- Megawatts: Hourly scheduling shall be in 50 MW Block increments, except that the last tranche of Energy Block 2 may be scheduled in amount other than 50 MWs in order to schedule the maximum available capacity of the block.
+- In service: FILED 6/19/2025 DOCUMENT NO. 04724-2025 FPSC - COMMISSION CLERK BEFORE THE FLORIDA PUBLIC SERVICE COMMISSION In re:
+- In service: PSC-2025-0222-S-EI of Plant Daniel Units 1 and 2 to Mississippi ISSUED:
+- In service: June 19, 2025 Power Company, by Florida Power & Light Company._ The following Commissioners participated in the disposition of this matter:
+- Retirements: FILED 6/19/2025 DOCUMENT NO. 04724-2025 FPSC - COMMISSION CLERK BEFORE THE FLORIDA PUBLIC SERVICE COMMISSION In re:
+- Retirements: PSC-2025-0222-S-EI of Plant Daniel Units 1 and 2 to Mississippi ISSUED:
+- Retirements: June 19, 2025 Power Company, by Florida Power & Light Company._ The following Commissioners participated in the disposition of this matter:
+- Filing 2025-06-19 (read): https://www.floridapsc.com/pscfiles/library/filings/2025/04724-2025/04724-2025.pdf Final Order PSC-2025-0222-S-EI approving stipulation and settlement agreement; docket to be closed.
+- Filing 2025-06-18 (): https://www.floridapsc.com/pscfiles/library/filings/2025/04641-2025/04641-2025.pdf TRANSCRIPT - 6/3/25 Hearing.
+- Filing 2025-06-17 (): https://www.floridapsc.com/pscfiles/library/filings/2025/04603-2025/04603-2025.pdf FAR notice (to be published 5/20/25) of hearing to be held 6/3/25, 9:30 a.m. in Tallahassee; with attached acknowledgmen
+- Filing 2025-06-16 (): https://www.floridapsc.com/pscfiles/library/filings/2025/04537-2025/04537-2025.pdf CORRESPONDENCE-Administrative: CLK/Menasco - Notification to CLK/Brown of unaccepted e-filing per phone message (ID#4145
+- Filing 2025-05-20 (): https://www.floridapsc.com/pscfiles/library/filings/2025/03746-2025/03746-2025.pdf Notice of Commission hearing - Hearing to be held 6/3/25, immediately following Agenda Meeting, Rm 148, Betty Easley Con
+- Filing 2025-05-13 (read): https://www.floridapsc.com/pscfiles/library/filings/2025/03593-2025/03593-2025.pdf FPL; OPC (Badders, Trierweiler) - Joint motion for approval of stipulation and settlement agreement; with attached stipu
+- Filing 2025-05-12 (read): https://www.floridapsc.com/pscfiles/library/filings/2025/03584-2025/03584-2025.pdf OPC (Rehwinkel) - Petition protesting PAA [Order PSC-2025-0139-PAA-EI; and requesting an evidentiary hearing].
+- Filing 2025-04-23 (): https://www.floridapsc.com/pscfiles/library/filings/2025/03087-2025/03087-2025.pdf OPC (Rehwinkel) - Letter dated 4/23/25, providing follow-up to 4/22/25 informal meeting.
+- Filing 2025-04-21 (read): https://www.floridapsc.com/pscfiles/library/filings/2025/03018-2025/03018-2025.pdf PAA Order PSC-2025-0139-PAA-EI approving accounting treatment for transer of proportional share of Plant Daniels Units 1
+- Filing 2025-04-16 (): https://www.floridapsc.com/pscfiles/library/filings/2025/02849-2025/02849-2025.pdf TRANSCRIPT - 4/1/25 Commission conference, Item 1.
+- Filing 2025-04-11 (): https://www.floridapsc.com/pscfiles/library/filings/2025/02791-2025/02791-2025.pdf OPC (Bailey) - Letter dated 4/11/25, withdrawing notice of service of Citizens’ 1st set of interrogatories (Nos. 1-12) a
+- Filing 2025-04-11 (): https://www.floridapsc.com/pscfiles/library/filings/2025/02766-2025/02766-2025.pdf OPC (Rehwinkel) - Notice of service of Citizens’ 1st set of interrogatories (Nos. 1-12) and 1st request for Pods (No. 1)
+- Filing 2025-04-01 (): https://www.floridapsc.com/pscfiles/library/filings/2025/02475-2025/02475-2025.pdf Vote sheet from 4/1/25 Commission conference, Item 1.
+- Filing 2025-03-20 (): https://www.floridapsc.com/pscfiles/library/filings/2025/01943-2025/01943-2025.pdf RECOM for 4/1/25 Commission conference, Item 1, from AFD, ECO, ENG and GCL staff.
+- Filing 2025-03-18 (read): https://www.floridapsc.com/pscfiles/library/filings/2025/01865-2025/01865-2025.pdf Order PSC-2025-0083-PCO-EI acknowledging intervention by OPC; parties shall furnish copies of all testimony, exhibits, p
+- Filing 2025-03-17 (): https://www.floridapsc.com/pscfiles/library/filings/2025/01847-2025/01847-2025.pdf Office of Public Counsel [OPC] (Trierweiler, Rehwinkel) - Notice of intervention.
+- Filing 2025-01-24 (read): https://www.floridapsc.com/pscfiles/library/filings/2025/00416-2025/00416-2025.pdf FPL (Baker) - Letter dated 1/23/25, with attached responses to staff's second data request (Nos. 1-9).
+- Filing 2025-01-16 (read): https://www.floridapsc.com/pscfiles/library/filings/2025/00313-2025/00313-2025.pdf ENG/Davis - Copy of letter dated 1/16/25 to FPL/Baker titled “staff's second data request;” information requested by 1/2
+- Filing 2025-01-09 (read): https://www.floridapsc.com/pscfiles/library/filings/2025/00177-2025/00177-2025.pdf FPL (Baker) - Letter dated 1/9/25, with attached supplemental responses (Nos. 7 and 10) to staff's first data request.
+- Filing 2024-12-13 (read): https://www.floridapsc.com/pscfiles/library/filings/2024/10232-2024/10232-2024.pdf FPL (Baker) - Letter dated 12/13/24, with attached responses to staff's first data request (Nos.1-10).
+- Filing 2024-11-26 (read): https://www.floridapsc.com/pscfiles/library/filings/2024/10043-2024/10043-2024.pdf ENG/Davis - Copy of letter dated 11/26/24 to FPL/Baker titled “staff’s first data request;” information requested by 12/
+- Filing 2024-11-14 (): https://www.floridapsc.com/pscfiles/library/filings/2024/09878-2024/09878-2024.pdf CORRESPONDENCE-Administrative: Acknowledgement letter.
+- Filing 2024-11-08 (read): https://www.floridapsc.com/pscfiles/library/filings/2024/09846-2024/09846-2024.pdf Florida Power & Light Company [FPL] (Baker) - Petition for approval of accounting treatment for the transfer of proporti
+
+### 20250036
+- Title: Petition for approval of purchased power agreement between Tampa Electric Company and Hillsborough County.
+- Address: https://www.floridapsc.com/ClerkOffice/DocketFiling?docketNo=20250036
+- Utility or filer: not shown; filed 2025-02-28; status Close Docket or Revise CASR
+- Found by: title scan
+- Megawatts: The PPA is based on Hillsborough’s Waste-to-Energy Facility (WTE Facility) located in Tampa, Florida, which is an existing 47 megawatt (MW) Qualifying Facility (QF) and is located in TECO’s service territory.
+- Megawatts: Hillsborough is proposing to initially sell 16 MW (with the option to sell up to 35 MW) of firm capacity and energy to TECO for a 10-year period from March 1, 2025, through February 28, 2035.
+- Megawatts: PSC-2025-021 O-PAA-EI DOCKET NO. 20250036-EI PAGE 2 Decision Hillsborough proposes to sell 16 MW (with an option to sell up to 35 MW) of firm capacity and energy from its WTE Facility to TECO for ten years, commencing upon approval of the PPA by this Commission through February 28, 2035.
+- In service: FILED 7/9/2025 DOCUMENT NO. 05514-2025 FPSO - COMMISSION CLERK BEFORE THE FLORIDA PUBLIC SERVICE COMMISSION In re:
+- In service: PSC-2025-0263-CO-EI and Hillsborough County._ ISSUED:
+- In service: July 9, 2025 CONSUMMATING ORDER BY THE COMMISSION:
+- Retirements: FILED 7/9/2025 DOCUMENT NO. 05514-2025 FPSO - COMMISSION CLERK BEFORE THE FLORIDA PUBLIC SERVICE COMMISSION In re:
+- Retirements: PSC-2025-0263-CO-EI and Hillsborough County._ ISSUED:
+- Retirements: July 9, 2025 CONSUMMATING ORDER BY THE COMMISSION:
+- Filing 2025-07-09 (read): https://www.floridapsc.com/pscfiles/library/filings/2025/05514-2025/05514-2025.pdf Consummating Order PSC-2025-0263-CO-EI makes Order PSC-2025-0210-PAA-EI effective and final; docket to be closed.
+- Filing 2025-06-19 (): https://www.floridapsc.com/pscfiles/library/filings/2025/04701-2025/04701-2025.pdf TRANSCRIPT - 6/3/25 Commission conference, Item 10.
+- Filing 2025-06-17 (read): https://www.floridapsc.com/pscfiles/library/filings/2025/04592-2025/04592-2025.pdf PAA Order PSC-2025-0210-PAA-EI approving purchased power agreement between TECO and Hillsborough County; if no protest, 
+- Filing 2025-06-03 (): https://www.floridapsc.com/pscfiles/library/filings/2025/04177-2025/04177-2025.pdf Vote sheet from 6/3/25 Commission conference, Item 10.
+- Filing 2025-05-21 (): https://www.floridapsc.com/pscfiles/library/filings/2025/03814-2025/03814-2025.pdf RECOM for 6/3/25 Commission conference, Item 10, from ENG and GCL staff.
+- Filing 2025-04-16 (read): https://www.floridapsc.com/pscfiles/library/filings/2025/02880-2025/02880-2025.pdf TECO (Means) - Letter dated 4/16/25, with attached response to staff’s first data request (Nos. 1-10), [dated] 3/28/25.
+- Filing 2025-03-28 (read): https://www.floridapsc.com/pscfiles/library/filings/2025/02296-2025/02296-2025.pdf ENG/Wooten - Copy of letter dated 3/28/25 to TECO/Wahlen titled “staff’s first data request;” information requested by 4
+- Filing 2025-03-03 (): https://www.floridapsc.com/pscfiles/library/filings/2025/01223-2025/01223-2025.pdf CORRESPONDENCE-Administrative: Acknowledgement letter.
+- Filing 2025-02-28 (read): https://www.floridapsc.com/pscfiles/library/filings/2025/01207-2025/01207-2025.pdf Tampa Electric Company [TECO] (Means) - Petition for approval of purchased power agreement with Hillsborough County.
+
+### 20250078
+- Title: Petition for determination of need for DeLand West-Dona Vista Transmission Line in Volusia and Lake Counties, by Duke Energy Florida, LLC.
+- Address: https://www.floridapsc.com/ClerkOffice/DocketFiling?docketNo=20250078
+- Utility or filer: Duke Energy Florida, LLC; filed 2025-05-09; status Close Docket or Revise CASR
+- Found by: title scan
+- Megawatts: With 11 the retirement of Lake Cogen and its 110 MW of power several years ago, 12 there has been a need to implement a third power source and thereby avoid 13 voltage collapse to the Dona Vista load center for the occurrence of the P6 14 event.
+- Megawatts: In no case can the planned Non-Consequential Load Loss under footnote 12 exceed 75 MW for US registered entities.
+- Megawatts: The need for the Remedial Upgrade must result, or have resulted, from a Precipitating Event that causes a change in power flow of at least a 5% or 25 MW, whichever is greater, on a facility of the Affected Transmission Owner that, but for the Remedial Upgrade, is reasonably expected to result in a violation of applicable NERC and FRCC Reliability Standards, as determined through the FRCC RTPP. b.
+- In service: FILED 7/29/2025 DOCUMENT NO. 06984-2025 FPSO - COMMISSION CLERK BEFORE THE FLORIDA PUBLIC SERVICE COMMISSION In re:
+- In service: PSC-2025-0291-FOF-EI in Volusia and Lake Counties, by Duke Energy ISSUED:
+- In service: July 29, 2025 Florida, LLC._ The following Commissioners participated in the disposition of this matter:
+- Retirements: FILED 7/29/2025 DOCUMENT NO. 06984-2025 FPSO - COMMISSION CLERK BEFORE THE FLORIDA PUBLIC SERVICE COMMISSION In re:
+- Retirements: PSC-2025-0291-FOF-EI in Volusia and Lake Counties, by Duke Energy ISSUED:
+- Retirements: July 29, 2025 Florida, LLC._ The following Commissioners participated in the disposition of this matter:
+- Filing 2026-03-24 (): https://www.floridapsc.com/pscfiles/library/filings/2026/01727-2026/01727-2026.pdf CORRESPONDENCE-Consumers & Representatives: COM/Fleming - From Richard Durkin.
+- Filing 2025-09-10 (): https://www.floridapsc.com/pscfiles/library/filings/2025/09352-2025/09352-2025.pdf CLK/Teitzman - Copy of letter dated 9/10/25 to Duke Energy/Triplett, returning confidential DNs 04436-2025 and 05255-202
+- Filing 2025-09-08 (): https://www.floridapsc.com/pscfiles/library/filings/2025/09251-2025/09251-2025.pdf ENG/Adams - Memo dated 9/8/25 to CLK/Teitzman, with attached inventory of confidential documents in dockets closed durin
+- Filing 2025-08-12 (): https://www.floridapsc.com/pscfiles/library/filings/2025/07808-2025/07808-2025.pdf Hearing Exhs 1-15 for 7/22/25 hearing.
+- Filing 2025-08-05 (): https://www.floridapsc.com/pscfiles/library/filings/2025/07147-2025/07147-2025.pdf TRANSCRIPT - Vol 1, pages 1-33, for 7/22/25 hearing.
+- Filing 2025-07-29 (read): https://www.floridapsc.com/pscfiles/library/filings/2025/06984-2025/06984-2025.pdf Final Order PSC-2025-0291-FOF-EI approving Duke Energy's petition for determination of need for DeLand West-Dona Vista t
+- Filing 2025-07-24 (): https://www.floridapsc.com/pscfiles/library/filings/2025/06816-2025/06816-2025.pdf TRANSCRIPT - 7/14/25 pre-hearing conference.
+- Filing 2025-07-17 (read): https://www.floridapsc.com/pscfiles/library/filings/2025/06374-2025/06374-2025.pdf Duke Energy (Triplett) - Notice of filing proposed stipulations.
+- Filing 2025-07-15 (read): https://www.floridapsc.com/pscfiles/library/filings/2025/05711-2025/05711-2025.pdf Prehearing Order PSC-2025-0276-PHO-EI.
+- Filing 2025-07-10 (): https://www.floridapsc.com/pscfiles/library/filings/2025/05598-2025/05598-2025.pdf ENG/Adams - Memo dated 7/10/25 to CLK/Teitzman, with attached inventory of confidential documents by responsible divisio
+- Filing 2025-07-09 (read): https://www.floridapsc.com/pscfiles/library/filings/2025/05552-2025/05552-2025.pdf Duke Energy (Triplett) - Notice of service of response to staff's 3rd set of interrogatories (Nos. 11-14).
+- Filing 2025-07-08 (): https://www.floridapsc.com/pscfiles/library/filings/2025/05485-2025/05485-2025.pdf Order PSC-2025-0261-CFO-EI granting Duke Energy's request for confidential treatment of DN 05255-2025 for a period of 18
+- Filing 2025-07-08 (): https://www.floridapsc.com/pscfiles/library/filings/2025/05484-2025/05484-2025.pdf Order PSC-2025-0260-CFO-EI granting Duke Energy's request for confidential treatment of DN 04436-2025 for a period of 18
+- Filing 2025-07-07 (read): https://www.floridapsc.com/pscfiles/library/filings/2025/05476-2025/05476-2025.pdf GCL/Augspurger - Staff's prehearing statement.
+- Filing 2025-07-07 (read): https://www.floridapsc.com/pscfiles/library/filings/2025/05473-2025/05473-2025.pdf Duke Energy (Triplett) - Notice of service of [responses] to staff's 2nd set of interrogatories (Nos. 6-10).
+- Filing 2025-07-07 (read): https://www.floridapsc.com/pscfiles/library/filings/2025/05451-2025/05451-2025.pdf ENG/Davis - Copy of memo dated 7/7/25 to GCL/ Augspurger, providing recommendation on confidential DN 05255-2025; and at
+- Filing 2025-07-07 (read): https://www.floridapsc.com/pscfiles/library/filings/2025/05445-2025/05445-2025.pdf Duke Energy (Triplett) - Prehearing statement.
+- Filing 2025-07-07 (): https://www.floridapsc.com/pscfiles/library/filings/2025/05443-2025/05443-2025.pdf Duke Energy (Triplett) - Notice of filing verified affidavit in support of request for confidential classification [of D
+- Filing 2025-07-07 (read): https://www.floridapsc.com/pscfiles/library/filings/2025/05431-2025/05431-2025.pdf Duke Energy (Triplett) - Notice of filing notices of final hearing published in newspapers in areas where proposed line 
+- Filing 2025-07-01 (): https://www.floridapsc.com/pscfiles/library/filings/2025/05343-2025/05343-2025.pdf GCL/Augspurger - Copy of certificate of service of staff’s 3rd set of interrogatories to Duke Energy (Nos. 11-14).
+- Filing 2025-06-26 (): https://www.floridapsc.com/ClerkOffice/DocketFiling?docketNo=20250078 Duke Energy (Triplett) - (CONFIDENTIAL) Exh A [to request for confidential classification]; information provided in resp
+- Filing 2025-06-26 (): https://www.floridapsc.com/pscfiles/library/filings/2025/05254-2025/05254-2025.pdf Duke Energy (Triplett) - Letter dated 6/23/25, forwarding confidential DN 05255-2025.
+- Filing 2025-06-25 (): https://www.floridapsc.com/pscfiles/library/filings/2025/05218-2025/05218-2025.pdf GCL/Augspurger - Copy of certificate of service of staff’s 2nd set of interrogatories to Duke Energy (Nos. 6-10).
+- Filing 2025-06-23 (): https://www.floridapsc.com/pscfiles/library/filings/2025/05134-2025/05134-2025.pdf Duke Energy (Triplett) - Request for confidential classification [of DN 05255-2025] information provided in response to 
+- Filing 2025-06-23 (read): https://www.floridapsc.com/pscfiles/library/filings/2025/05133-2025/05133-2025.pdf Duke Energy (Triplett) - Notice of service of response to staff's 1st set of interrogatories (Nos. 1-5).
+
+### 20250113
+- Title: Petition for a limited proceeding to approve large load tariff, by Duke Energy Florida, LLC.
+- Address: https://www.floridapsc.com/ClerkOffice/DocketFiling?docketNo=20250113
+- Utility or filer: Duke Energy Florida, LLC; filed 2025-09-05; status Revised CASR Due
+- Found by: title scan
+- Megawatts: If yes, does this include data center members whose current or planned initial load is less than 100 MW?
+- Megawatts: Does it include data center member(s) who intend to take service at or over 100MW?
+- Megawatts: DEF proposes a new customer class and optional rate schedule LLC-1 that would be applicable to customers with a billing demand of 1,000 kW or more requesting transmission level service.
+- In service: FILED 4/27/2026 DOCUMENT NO. 02428-2026 State of Florida FPSC - COMMISSION CLERK Public Service Commission Capital Circle Office Center • 2540 Shumard Oak Boulevard Tallahassee, Florida 32399-0850 -M-E-M-O-R-A-N-D-U-M- DATE:
+- In service: Petition for a limited proceeding to approve large load tariff, by Duke Energy Florida, LLC On April 20, 2026, Duke Energy Florida, LLC filed a status report (Document No. 02266-2026) stating the withdrawal of its petition in the above referenced docket and requested that the Commission close the docket.
+- In service: FILED 4/20/2026 DOCUMENT NO. 02266-2026 FPSC - COMMISSION CLERK DUKE ENERGY® FLORIDA Dianne M.
+- Retirements: FILED 4/27/2026 DOCUMENT NO. 02428-2026 State of Florida FPSC - COMMISSION CLERK Public Service Commission Capital Circle Office Center • 2540 Shumard Oak Boulevard Tallahassee, Florida 32399-0850 -M-E-M-O-R-A-N-D-U-M- DATE:
+- Retirements: Petition for a limited proceeding to approve large load tariff, by Duke Energy Florida, LLC On April 20, 2026, Duke Energy Florida, LLC filed a status report (Document No. 02266-2026) stating the withdrawal of its petition in the above referenced docket and requested that the Commission close the docket.
+- Retirements: FILED 4/20/2026 DOCUMENT NO. 02266-2026 FPSC - COMMISSION CLERK DUKE ENERGY® FLORIDA Dianne M.
+- Filing 2026-10-21 (): https://www.floridapsc.com/pscfiles/library/filings/2026/07460-2026/07460-2026.pdf ECO/Colson - Memo dated 10/21/26 to CLK/Teitzman, with attached inventory of confidential documents by responsible divis
+- Filing 2026-07-10 (): https://www.floridapsc.com/pscfiles/library/filings/2026/04161-2026/04161-2026.pdf ECO/Colson - Memo dated 7/10/26 to CLK/Teitzman, with attached inventory of confidential documents in dockets closed dur
+- Filing 2026-06-08 (): https://www.floridapsc.com/pscfiles/library/filings/2026/03390-2026/03390-2026.pdf ECO/Colson - Memo dated 5/8/24 to CLK/Teitzman, with attached inventory of confidential documents in dockets [closed] du
+- Filing 2026-04-27 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/02428-2026/02428-2026.pdf ECO/Guffey - Memo dated 4/27/26 to CLK/Teitzman, advising Duke Energy filed a status report (DN 02266-2026) stating the 
+- Filing 2026-04-20 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/02266-2026/02266-2026.pdf Duke Energy (Triplett) - Letter dated 4/20/26, with attached status report; advises utility is withdrawing its petition 
+- Filing 2026-04-17 (): https://www.floridapsc.com/pscfiles/library/filings/2026/02239-2026/02239-2026.pdf ECO/Colson - Memo dated 4/17/26 to CLK/Teitzman, with attached inventory of confidential documents by responsible divisi
+- Filing 2026-04-02 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/01975-2026/01975-2026.pdf Duke Energy (Bernier) - Response in opposition to Seminole's motion for leave to reply to Duke Energy's response in oppo
+- Filing 2026-03-31 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/01902-2026/01902-2026.pdf FIPUG (Moyle) - Response to Citizens' motion to compel [response to all of 1st set of interrogatories (Nos. 1-11) and 1s
+- Filing 2026-03-27 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/01826-2026/01826-2026.pdf Seminole (Galbraith) - Motion for leave to reply to response of Duke Energy in opposition to petition to intervene; with
+- Filing 2026-03-24 (): https://www.floridapsc.com/pscfiles/library/filings/2026/01753-2026/01753-2026.pdf OPC (Trierweiler) - Citizens' motion to compel [FIPUG to respond to all of 1st set of interrogatories (Nos. 1-11) and 1s
+- Filing 2026-03-24 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/01750-2026/01750-2026.pdf Duke Energy (Triplett) - Response in opposition to Seminole's petition to intervene.
+- Filing 2026-03-23 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/01725-2026/01725-2026.pdf OPC (Trierweiler) - Response in opposition to FIPUG's motion for protective order [DN 01575-2026].
+- Filing 2026-03-20 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/01687-2026/01687-2026.pdf FAR notice (to be published 3/23/26) of CANCELLATION of prehearing conference scheduled for 3/24/26, and hearing schedul
+- Filing 2026-03-19 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/01649-2026/01649-2026.pdf Order PSC-2026-0068-PCO-EI granting Duke Energy’s motion for temporary abatement of procedural schedule.
+- Filing 2026-03-18 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/01631-2026/01631-2026.pdf Seminole Electric Cooperative, Inc. [Seminole] (Galbraith) - Petition to intervene.
+- Filing 2026-03-17 (): https://www.floridapsc.com/pscfiles/library/filings/2026/01599-2026/01599-2026.pdf Nucor (Lavanga) - Notice of service of responses and objections to OPC's 1st set of interrogatories (Nos. 1-6) and 1st r
+- Filing 2026-03-17 (): https://www.floridapsc.com/pscfiles/library/filings/2026/01598-2026/01598-2026.pdf White Springs (Brew, Newman) - Notice of service of objections and responses to OPC's 1st set of interrogatories (Nos. 1
+- Filing 2026-03-16 (): https://www.floridapsc.com/pscfiles/library/filings/2026/01576-2026/01576-2026.pdf Duke Energy (Triplett) - Motion for temporary abatement of procedural schedule.
+- Filing 2026-03-16 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/01575-2026/01575-2026.pdf FIPUG (Moyle) - Motion for protective order concerning OPC's 1st set of interrogatories [(Nos. 1-11)] and 1st request fo
+- Filing 2026-03-16 (): https://www.floridapsc.com/pscfiles/library/filings/2026/01571-2026/01571-2026.pdf Duke Energy (Triplett) - Notice of service of response to staff's 5th set of interrogatories (Nos. 68-73).
+- Filing 2026-03-13 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/01548-2026/01548-2026.pdf ENG/Davis - Copy of memo dated 1/13/26 to GCL/Davis, providing recommendation on confidential DN 00103-2026; and attache
+- Filing 2026-03-13 (): https://www.floridapsc.com/pscfiles/library/filings/2026/01543-2026/01543-2026.pdf FAR notice (to be published 3/16/26) of prehearing and hearing; prehearing to be held 3/24/26 in Tallahassee; hearing to
+- Filing 2026-03-13 (): https://www.floridapsc.com/pscfiles/library/filings/2026/01540-2026/01540-2026.pdf GCL/Thompson - Copy of certificate of service of staff’s 2nd request for PODs to Duke Energy (Nos. 4-5).
+- Filing 2026-03-13 (): https://www.floridapsc.com/pscfiles/library/filings/2026/01539-2026/01539-2026.pdf GCL/Thompson - Copy of certificate of service of staff’s 6th set of interrogatories to Duke Energy (Nos. 74-75).
+- Filing 2026-03-13 (): https://www.floridapsc.com/pscfiles/library/filings/2026/01529-2026/01529-2026.pdf OPC (Trierweiler, Rehwinkel) - Citizens' notice of withdrawal of counsel [for Mary A. Wessling].
+
+### 20260020
+- Title: Petition for determination of need for Andytown-Oasis transmission lines project in Broward and Miami-Dade Counties, by Florida Power & Light Company.
+- Address: https://www.floridapsc.com/ClerkOffice/DocketFiling?docketNo=20260020
+- Utility or filer: Florida Power & Light Company; filed 2026-02-09; status Final Order
+- Found by: title scan
+- Matches Lauderdale power station: name in the docket title or a filing title
+- Megawatts: FPL utilized the 2025 Ten-Year Site Plan forecast (which incorporated 732 MW of large load), adjusted from the P50 used in the Ten-Year Site Plan to the P80, and then ultimately allocated the system values on a substation 15 Id. at 2. 16 Id. at 8.
+- Megawatts: (TR 35) While previous assessments in 2023 and 2024 indicated no immediate concerns, the 2025 review, performed in May-September 2025, forecasted a summer peak load of 7,200 MW by 2033 in Miami-Dade County.
+- Megawatts: (EXH 192 MPN H21) However, a potential discrepancy exists regarding the availability of these resources, as Yanes also stated that the 7,200 MW peak forecast already incorporates the full volume of Commission-approved DSM goals.
+- In service: FILED 10/21/2026 DOCUMENT NO. 07459-2026 FPSC - COMMISSION CLERK State of Florida Commissioners:
+- In service: Clark Commission Clerk Mike La Rosa (850)413-6770 Bobby Payne Anna Ortega Public Service Commission October 21, 2026 John A.
+- In service: PSC-2026-0344-FOF-EL This appeal was filed on behalf of the Environmental Defense Fund, Inc.
+- Retirements: FILED 10/21/2026 DOCUMENT NO. 07459-2026 FPSC - COMMISSION CLERK State of Florida Commissioners:
+- Retirements: Clark Commission Clerk Mike La Rosa (850)413-6770 Bobby Payne Anna Ortega Public Service Commission October 21, 2026 John A.
+- Retirements: PSC-2026-0344-FOF-EL This appeal was filed on behalf of the Environmental Defense Fund, Inc.
+- Filing 2026-10-21 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/07459-2026/07459-2026.pdf Copy of letter dated 10/21/26 to Supreme Court/Tomasino forwarding a certified copy of a revised notice of administrativ
+- Filing 2026-10-21 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/07458-2026/07458-2026.pdf EDF (Wright) - Revised notice of administrative appeal [of Order PSC-2026-0344-FOF-EI]. [CLK note: See DN 07345-2026 for
+- Filing 2026-10-15 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/07348-2026/07348-2026.pdf Copy of letter dated 10/15/26 to Supreme Court/Tomasino forwarding a certified copy of a notice of administrative appeal
+- Filing 2026-10-14 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/07345-2026/07345-2026.pdf EDF (Wright) - Notice of administrative appeal [of Order PSC-2026-0344-FOF-EI]. [CLK note: See DN 07458-2026 for revised
+- Filing 2026-10-13 (): https://www.floridapsc.com/pscfiles/library/filings/2026/07323-2026/07323-2026.pdf ENG/Adams - Memo dated 10/13/26 to CLK/Teitzman, with attached inventory of confidential documents by responsible divisi
+- Filing 2026-09-30 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/07087-2026/07087-2026.pdf Final Order PSC-2026-0344-FOF-EI denying EDF’s motion for reconsideration and request for oral argument; docket to remai
+- Filing 2026-09-24 (): https://www.floridapsc.com/pscfiles/library/filings/2026/07000-2026/07000-2026.pdf TRANSCRIPT - 9/10/26 Commission conference, Item 16.
+- Filing 2026-09-10 (): https://www.floridapsc.com/pscfiles/library/filings/2026/06275-2026/06275-2026.pdf Vote sheet from 9/10/26 Commission conference, Item 16.
+- Filing 2026-08-27 (): https://www.floridapsc.com/pscfiles/library/filings/2026/05913-2026/05913-2026.pdf RECOM for 9/10/26 Commission conference, Item 16, from GCL and ENG staff.
+- Filing 2026-07-24 (): https://www.floridapsc.com/pscfiles/library/filings/2026/04630-2026/04630-2026.pdf ENG/Adams - Memo dated 7/24/26 to CLK/Teitzman, with attached inventory of confidential documents by responsible divisio
+- Filing 2026-06-30 (): https://www.floridapsc.com/pscfiles/library/filings/2026/03856-2026/03856-2026.pdf CLK/Holmes - Notification to FPL/Cox of unaccepted e-filing because it is a duplicate of DN 03819-2026 (ID#45623).
+- Filing 2026-06-29 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/03820-2026/03820-2026.pdf Copy of letter dated 6/29/26 to Supreme Court/Tomasino forwarding a certified copy of a notice of administrative appeal 
+- Filing 2026-06-29 (): https://www.floridapsc.com/pscfiles/library/filings/2026/03819-2026/03819-2026.pdf FPL (Cox) - Letter dated 6/29/26, with attached revised public version of [confidential] DN 02265-2026. [CLK note: See D
+- Filing 2026-06-29 (): https://www.floridapsc.com/pscfiles/library/filings/2026/03818-2026/03818-2026.pdf FPL (Cox) - Letter dated 6/29/26, with attached revised public version of [confidential] DN 02125-2026. [CLK note: See D
+- Filing 2026-06-29 (): https://www.floridapsc.com/pscfiles/library/filings/2026/03817-2026/03817-2026.pdf FPL (Cox) - Letter dated 6/29/26, with attached revised public version of [confidential] DN 02031-2026. [CLK note: See D
+- Filing 2026-06-29 (): https://www.floridapsc.com/pscfiles/library/filings/2026/03816-2026/03816-2026.pdf FPL (Cox) - Letter dated 6/29/26, with attached revised public version of [confidential] DN 01959-2026. [CLK note: See D
+- Filing 2026-06-29 (): https://www.floridapsc.com/pscfiles/library/filings/2026/03815-2026/03815-2026.pdf FPL (Cox) - Letter dated 6/29/26, with attached revised public version of [confidential] DN 01692-2026. [CLK note: See D
+- Filing 2026-06-29 (): https://www.floridapsc.com/pscfiles/library/filings/2026/03814-2026/03814-2026.pdf FPL (Cox) - Letter dated 6/29/26, with attached revised public version of [confidential] DN 01501-2026. [CLK note: See D
+- Filing 2026-06-29 (): https://www.floridapsc.com/pscfiles/library/filings/2026/03805-2026/03805-2026.pdf EDF (Wright) - Notice of administrative appeal [of PSC-2026-0179-FOF-EI].
+- Filing 2026-06-16 (): https://www.floridapsc.com/pscfiles/library/filings/2026/03559-2026/03559-2026.pdf OPC (Rehwinkel) - Citizens' notice of withdrawal of counsel [of Patricia A. Christensen].
+- Filing 2026-06-12 (): https://www.floridapsc.com/pscfiles/library/filings/2026/03515-2026/03515-2026.pdf FPL (Cox) - Response in opposition to EDF's request for oral argument.
+- Filing 2026-06-12 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/03514-2026/03514-2026.pdf FPL (Cox) - Response in opposition to the motion of EDF for reconsideration of the Commission's Final Order [PSC-2026-01
+- Filing 2026-06-08 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/03384-2026/03384-2026.pdf EDF (Wright) - Request for oral argument on motion for reconsideration [of Order PSC-2026-0179-FOF-EI].
+- Filing 2026-06-08 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/03383-2026/03383-2026.pdf EDF (Wright) - Motion for reconsideration of Order PSC-2026-0179-FOF-EI. [CLK note: Docket reopened and placed in active
+- Filing 2026-06-01 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/03235-2026/03235-2026.pdf Final Order PSC-2026-0179-FOF-EI approving FPL’s determination of need for electrical transmission lines; docket to be c
+
+### 20260053
+- Title: Review of the 2024-2025 outage of Tampa Electric Company's Bayside Steam Turbine Unit 2.
+- Address: https://www.floridapsc.com/ClerkOffice/DocketFiling?docketNo=20260053
+- Utility or filer: not shown; filed 2026-04-06; status Close Docket or Revise CASR
+- Found by: seed
+- Why it is a seed: Review of the 2024-2025 outage of Tampa Electric's Bayside steam turbine unit 2 (Bayside is a GEM plant).
+- Matches H L Culbreath Bayside power station: name in the docket title or a filing title
+- Megawatts: TECO has stated that it expects three solar projects representing 166.5 MW to go into service by December 2026, but would not impact rates due to the proposed base rate freeze through 2027.
+- In service: FILED 8/24/2026 DOCUMENT NO. 05435-2026 FPSC - COMMISSION CLERK BEFORE THE FLORIDA PUBLIC SERVICE COMMISSION In re:
+- In service: Review of the 2024-2025 outage of DOCKET NO. 20260053-EI Tampa Electric Company's Bayside Steam Turbine Unit 2.
+- In service: PSC-2026-0297-FOF-EI assets, by Tampa Electric Company.
+- Retirements: FILED 8/24/2026 DOCUMENT NO. 05435-2026 FPSC - COMMISSION CLERK BEFORE THE FLORIDA PUBLIC SERVICE COMMISSION In re:
+- Retirements: Review of the 2024-2025 outage of DOCKET NO. 20260053-EI Tampa Electric Company's Bayside Steam Turbine Unit 2.
+- Retirements: PSC-2026-0297-FOF-EI assets, by Tampa Electric Company.
+- Filing 2026-10-12 (): https://www.floridapsc.com/pscfiles/library/filings/2026/07295-2026/07295-2026.pdf CLK/Teitzman - Copy of letter dated 10/6/26 to TECO/Means, returning confidential DNs 02635-2026 and 03094-2026, with no
+- Filing 2026-10-12 (): https://www.floridapsc.com/pscfiles/library/filings/2026/07294-2026/07294-2026.pdf CLK/Teitzman - Copy of letter dated 10/8/26 to TECO/Wahlen, returning confidential DN 03472-2026, with noted 10/12/26 re
+- Filing 2026-09-17 (): https://www.floridapsc.com/pscfiles/library/filings/2026/06756-2026/06756-2026.pdf ENG/Adams - Memo dated 9/17/26 to CLK/Teitzman, with attached inventory of confidential documents in dockets closed duri
+- Filing 2026-08-24 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/05435-2026/05435-2026.pdf Final Order PSC-2026-0297-FOF-EI approving TECO’s 2026 Bayside agreement; Dockets 20260053-EI and 20260062-EI to be clos
+- Filing 2026-08-13 (): https://www.floridapsc.com/pscfiles/library/filings/2026/05192-2026/05192-2026.pdf TRANSCRIPT - Volume 1 Pages 1 - 102 of 8/4/26 hearing
+- Filing 2026-07-24 (): https://www.floridapsc.com/pscfiles/library/filings/2026/04630-2026/04630-2026.pdf ENG/Adams - Memo dated 7/24/26 to CLK/Teitzman, with attached inventory of confidential documents by responsible divisio
+- Filing 2026-07-16 (): https://www.floridapsc.com/pscfiles/library/filings/2026/04399-2026/04399-2026.pdf CORRESPONDENCE-Parties & Interested Persons: CLK/Menasco - Notification of ineligible e-filing to FIPUG/Moyle because it
+- Filing 2026-07-16 (): https://www.floridapsc.com/pscfiles/library/filings/2026/04397-2026/04397-2026.pdf FIPUG (Moyle) - Letter dated 7/16/26, requesting to be excused from the hearing scheduled on 8/4/26, to consider TECO’s 
+- Filing 2026-07-15 (): https://www.floridapsc.com/pscfiles/library/filings/2026/04369-2026/04369-2026.pdf FAR notice (to be published 7/15/26) of hearing to be held 8/4/26, immediately following the 9:30 agenda conference; Rm 
+- Filing 2026-07-15 (): https://www.floridapsc.com/pscfiles/library/filings/2026/04347-2026/04347-2026.pdf Notice of hearing - Hearing to be held 8/4/26, immediately following the 9:30 a.m. Agenda Conference, Rm 148, Betty Easl
+- Filing 2026-07-08 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/03976-2026/03976-2026.pdf Order PSC-2026-0243-PCO-EI establishing procedure.
+- Filing 2026-07-07 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/03924-2026/03924-2026.pdf TECO (Means) - Letter dated 7/7/26, with attached [response] to staff’s second data request (No. 1).
+- Filing 2026-07-01 (): https://www.floridapsc.com/pscfiles/library/filings/2026/03876-2026/03876-2026.pdf TECO/Means - Letter dated 7/1/26 advising that TECO has conferred with parties to Docket 20260001, including SACE, White
+- Filing 2026-06-30 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/03860-2026/03860-2026.pdf GCL/Brownless - Copy of letter dated 6/30/26 to TECO/Wahlen, Means, and Jones titled “staff’s second data request;” info
+- Filing 2026-06-16 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/03550-2026/03550-2026.pdf TECO (Wahlen) - Motion to approve the 2026 Bayside agreement; with attached stipulation and settlement agreement.
+- Filing 2026-06-11 (): https://www.floridapsc.com/pscfiles/library/filings/2026/03475-2026/03475-2026.pdf TECO (Wahlen) - Letter dated 6/11/26, forwarding confidential DN 03472-2026.
+- Filing 2026-06-11 (): https://www.floridapsc.com/ClerkOffice/DocketFiling?docketNo=20260053 TECO (Wahlen) - (CONFIDENTIAL) USB containing certain highlighted information in supplemental response to data request N
+- Filing 2026-06-11 (): https://www.floridapsc.com/pscfiles/library/filings/2026/03471-2026/03471-2026.pdf TECO (Wahlen) - Request for confidential classification [of DN 03472-2026] and request for temporary protective order; r
+- Filing 2026-06-11 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/03465-2026/03465-2026.pdf TECO (Wahlen) - Letter dated 6/11/26, with attached [redacted] supplemental response to staff's first data request No. 5
+- Filing 2026-05-27 (): https://www.floridapsc.com/pscfiles/library/filings/2026/03139-2026/03139-2026.pdf Order PSC-2026-0176-CFO-EI granting TECO's request for confidential classification (of DN 02635-2026) for a period of 18
+- Filing 2026-05-26 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/03106-2026/03106-2026.pdf TECO (Means) - Letter dated 5/26/26, with attached response to staff's first data request (Nos. 1-6) dated 4/27/26.
+- Filing 2026-05-22 (): https://www.floridapsc.com/ClerkOffice/DocketFiling?docketNo=20260053 TECO (Means) - (CONFIDENTIAL) USB containing certain highlighted information in responses to OPC's 3rd request for PODs 
+- Filing 2026-05-22 (): https://www.floridapsc.com/pscfiles/library/filings/2026/03093-2026/03093-2026.pdf TECO (Means) - Letter dated 5/22/26, forwarding confidential DN 03094-2026.
+- Filing 2026-05-22 (): https://www.floridapsc.com/pscfiles/library/filings/2026/03092-2026/03092-2026.pdf TECO (Means) - Request for confidential classification [of DN 03094-2026] and request for temporary protective order; re
+- Filing 2026-05-22 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/03087-2026/03087-2026.pdf TECO (Means) - Notice of service of [responses] to OPC's 3rd set of interrogatories (Nos. 3-6) and 3rd request for PODs 
+
+### 20260064
+- Title: Petition for a limited proceeding to approve large load tariff, by Duke Energy Florida, LLC.
+- Address: https://www.floridapsc.com/ClerkOffice/DocketFiling?docketNo=20260064
+- Utility or filer: Duke Energy Florida, LLC; filed 2026-09-16; status Close Docket
+- Found by: title scan
+- Megawatts: In the Motion, OPC contends that FIPUG failed to establish affected members under Florida Home Builders because FIPUG did not identify any member by name, and FIPUG does not represent the existing 50 MW large-load customer taking service from DEF.
+- Megawatts: Subsection (2)(d) of the new statute defines large load users as “customers with an anticipated monthly peak load of 50 megawatts (MW) or more, calculated as the highest average load over a 15-minute interval at a single location.” DEF’s proposed tariff, however, applies only to customers with an anticipated monthly peak of 50 MW or more of firm load.
+- Megawatts: Consequently, any potential or existing customers that would qualify under the statute (e.g., a customer taking or requesting 100 MW of interruptible load) would not be subject to any provisions or protections provided in the proposed tariffs.
+- In service: FILED 11/20/2026 DOCUMENT NO. 08011-2026 FPSC - COMMISSION CLERK BEFORE THE FLORIDA PUBLIC SERVICE COMMISSION In re:
+- In service: PSC-2026-0417-FOF-EI Florida, LLC._ ISSUED:
+- In service: November 20, 2026 The following Commissioners participated in the disposition of this matter:
+- Retirements: FILED 11/20/2026 DOCUMENT NO. 08011-2026 FPSC - COMMISSION CLERK BEFORE THE FLORIDA PUBLIC SERVICE COMMISSION In re:
+- Retirements: PSC-2026-0417-FOF-EI Florida, LLC._ ISSUED:
+- Retirements: November 20, 2026 The following Commissioners participated in the disposition of this matter:
+- Filing 2026-12-09 (): https://www.floridapsc.com/pscfiles/library/filings/2026/08291-2026/08291-2026.pdf CORRESPONDENCE-Consumers & Representatives: COM/La Rosa - From 6 consumers.
+- Filing 2026-12-09 (): https://www.floridapsc.com/pscfiles/library/filings/2026/08290-2026/08290-2026.pdf CORRESPONDENCE-Consumers & Representatives: COM/La Rosa - From 10 consumers.
+- Filing 2026-12-09 (): https://www.floridapsc.com/pscfiles/library/filings/2026/08289-2026/08289-2026.pdf CORRESPONDENCE-Consumers & Representatives: COM/La Rosa - From 10 consumers.
+- Filing 2026-12-09 (): https://www.floridapsc.com/pscfiles/library/filings/2026/08288-2026/08288-2026.pdf CORRESPONDENCE-Consumers & Representatives: COM/La Rosa - From 12 consumers.
+- Filing 2026-12-07 (): https://www.floridapsc.com/pscfiles/library/filings/2026/08251-2026/08251-2026.pdf CORRESPONDENCE-Consumers & Representatives: COM/Branum - From 15 consumers.
+- Filing 2026-12-07 (): https://www.floridapsc.com/pscfiles/library/filings/2026/08249-2026/08249-2026.pdf CORRESPONDENCE-Consumers & Representatives: COM/La Rosa - From 10 consumers.
+- Filing 2026-12-07 (): https://www.floridapsc.com/pscfiles/library/filings/2026/08248-2026/08248-2026.pdf CORRESPONDENCE-Consumers & Representatives: COM/La Rosa - From 10 consumers.
+- Filing 2026-12-07 (): https://www.floridapsc.com/pscfiles/library/filings/2026/08247-2026/08247-2026.pdf CORRESPONDENCE-Consumers & Representatives: COM/La Rosa - From 10 consumers.
+- Filing 2026-12-07 (): https://www.floridapsc.com/pscfiles/library/filings/2026/08246-2026/08246-2026.pdf CORRESPONDENCE-Consumers & Representatives: COM/La Rosa - From 9 consumers.
+- Filing 2026-12-07 (): https://www.floridapsc.com/pscfiles/library/filings/2026/08245-2026/08245-2026.pdf CORRESPONDENCE-Consumers & Representatives: COM/La Rosa - From 10 consumers.
+- Filing 2026-12-07 (): https://www.floridapsc.com/pscfiles/library/filings/2026/08239-2026/08239-2026.pdf CORRESPONDENCE-Consumers & Representatives: COM/Branum - From 21 consumers.
+- Filing 2026-12-07 (): https://www.floridapsc.com/pscfiles/library/filings/2026/08238-2026/08238-2026.pdf CORRESPONDENCE-Consumers & Representatives: COM/Branum - From 29 consumers.
+- Filing 2026-12-03 (): https://www.floridapsc.com/pscfiles/library/filings/2026/08206-2026/08206-2026.pdf CORRESPONDENCE-Consumers & Representatives: COM/Slaton - From 10 consumers.
+- Filing 2026-12-03 (): https://www.floridapsc.com/pscfiles/library/filings/2026/08205-2026/08205-2026.pdf CORRESPONDENCE-Consumers & Representatives: COM/La Rosa - From 11 consumers.
+- Filing 2026-12-02 (): https://www.floridapsc.com/pscfiles/library/filings/2026/08169-2026/08169-2026.pdf CORRESPONDENCE-Consumers & Representatives: COM/Branum - From 4 consumers.
+- Filing 2026-12-02 (): https://www.floridapsc.com/pscfiles/library/filings/2026/08167-2026/08167-2026.pdf CORRESPONDENCE-Consumers & Representatives: CLK/Sims - Notification to Amber Woods that comments will be placed in docke
+- Filing 2026-12-01 (): https://www.floridapsc.com/pscfiles/library/filings/2026/08154-2026/08154-2026.pdf CORRESPONDENCE-Consumers & Representatives: COM/Branum - From 4 consumers.
+- Filing 2026-11-30 (): https://www.floridapsc.com/pscfiles/library/filings/2026/08123-2026/08123-2026.pdf CORRESPONDENCE-Consumers & Representatives: COM/Smith - From 17 consumers.
+- Filing 2026-11-30 (): https://www.floridapsc.com/pscfiles/library/filings/2026/08122-2026/08122-2026.pdf CORRESPONDENCE-Consumers & Representatives: COM/Smith - From 21 consumers.
+- Filing 2026-11-30 (): https://www.floridapsc.com/pscfiles/library/filings/2026/08121-2026/08121-2026.pdf CORRESPONDENCE-Consumers & Representatives: COM/Smith - From 19 consumers.
+- Filing 2026-11-30 (): https://www.floridapsc.com/pscfiles/library/filings/2026/08120-2026/08120-2026.pdf CORRESPONDENCE-Consumers & Representatives: COM/Smith - From 20 consumers.
+- Filing 2026-11-30 (): https://www.floridapsc.com/pscfiles/library/filings/2026/08119-2026/08119-2026.pdf CORRESPONDENCE-Consumers & Representatives: COM/Smith - From 34 consumers.
+- Filing 2026-11-30 (): https://www.floridapsc.com/pscfiles/library/filings/2026/08118-2026/08118-2026.pdf CORRESPONDENCE-Consumers & Representatives: COM/Smith - From 21 consumers.
+- Filing 2026-11-30 (): https://www.floridapsc.com/pscfiles/library/filings/2026/08117-2026/08117-2026.pdf CORRESPONDENCE-Consumers & Representatives: COM/Smith - From 26 consumers.
+- Filing 2026-11-30 (): https://www.floridapsc.com/pscfiles/library/filings/2026/08113-2026/08113-2026.pdf CORRESPONDENCE-Consumers & Representatives: COM/Branum - From 7 consumers.
+
+### 20260087
+- Title: Petition for determination of need for a new combined cycle generating unit and onsite associated facilities located at St. Johns River Power Park Unit 3 in Duval County, by JEA.
+- Address: https://www.floridapsc.com/ClerkOffice/DocketFiling?docketNo=20260087
+- Utility or filer: JEA; filed 2026-06-04; status Revised CASR Due
+- Found by: seed
+- Why it is a seed: JEA's petition for a determination of need for a 675 MW combined cycle unit at the St. Johns River Power Park site (docket 20260087-EM; the commission found need in August 2026).
+- Matches JEA Power Island power station: name in the docket title or a filing title
+- Megawatts: The expected planning reserve margin deficits continue to increase over the planning horizon, growing to 222 MW in 2033 and 802 MW in 2035, driven primarily by increased seasonal peak demand, continued load growth, expiration of existing power purchase agreements (PPAs), and the planned retirement of generating resources.
+- Megawatts: SJRPP Unit 3 is a 1x1 dualfuel generating unit consisting of one combustion turbine (CT) generator, one heat recovery steam generator (HRSG), and one steam turbine (ST) generator, with a 582 MW (summer) / 678 MW (winter) generating capability.
+- Megawatts: Regarding renewables, JEA currently has contracts in place for approximately 329 MW from renewable energy sources, including 314 MW from solar and 15 MW from landfill gas-toenergy via PPAs.
+- In service: FILED 9/9/2026 DOCUMENT NO. 06239-2026 FPSC - COMMISSION CLERK BEFORE THE FLORIDA PUBLIC SERVICE COMMISSION In re:
+- In service: PSC-2026-0323-FOF-EM associated facilities located at St.
+- In service: September 9, 2026 Power Park Unit 3 in Duval County, by JEA.
+- Retirements: FILED 9/9/2026 DOCUMENT NO. 06239-2026 FPSC - COMMISSION CLERK BEFORE THE FLORIDA PUBLIC SERVICE COMMISSION In re:
+- Retirements: PSC-2026-0323-FOF-EM associated facilities located at St.
+- Retirements: September 9, 2026 Power Park Unit 3 in Duval County, by JEA.
+- Filing 2026-10-21 (): https://www.floridapsc.com/pscfiles/library/filings/2026/07457-2026/07457-2026.pdf CLK/Teitzman - Copy of letter dated 10/21/26 to JEA/Humphrey, returning confidential DN 03971-2026; with noted 10/21/26 
+- Filing 2026-10-13 (): https://www.floridapsc.com/pscfiles/library/filings/2026/07323-2026/07323-2026.pdf ENG/Adams - Memo dated 10/13/26 to CLK/Teitzman, with attached inventory of confidential documents by responsible divisi
+- Filing 2026-09-09 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/06239-2026/06239-2026.pdf Final Order PSC-2026-0323-FOF-EM approving determination of need for JEA’s St. Johns River Power Park Unit 3 combined cy
+- Filing 2026-09-04 (not downloaded: 53 MB is over the 40 MB cap (address kept)): https://www.floridapsc.com/pscfiles/library/filings/2026/06174-2026/06174-2026.pdf Hearing Exhibits 1-46 from 8/18/26 hearing.
+- Filing 2026-09-01 (): https://www.floridapsc.com/pscfiles/library/filings/2026/06054-2026/06054-2026.pdf TRANSCRIPT - Vol 1, Pages 1-139 for 8/18/26 hearing.
+- Filing 2026-08-18 (): https://www.floridapsc.com/pscfiles/library/filings/2026/05268-2026/05268-2026.pdf CORRESPONDENCE-Consumers & Representatives: Robert Preston Meadows - Consumer comments.
+- Filing 2026-08-14 (): https://www.floridapsc.com/pscfiles/library/filings/2026/05205-2026/05205-2026.pdf Order PSC-2026-0278-CFO-EM granting JEA's request for confidential classification (of DN 03971-2026) for a period of 18 
+- Filing 2026-08-13 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/05190-2026/05190-2026.pdf TRANSCRIPT - 8/4/26 Prehearing Conference
+- Filing 2026-08-11 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/05105-2026/05105-2026.pdf JEA (Humphrey) - Notice of filing proposed stipulations.
+- Filing 2026-08-11 (): https://www.floridapsc.com/pscfiles/library/filings/2026/05102-2026/05102-2026.pdf CORRESPONDENCE-Parties & Interested Persons: CLK/Holmes - Confirmation to Bud Para that they have been added as an inter
+- Filing 2026-08-11 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/05086-2026/05086-2026.pdf Prehearing Order PSC-2026-0260-PHO-WS.
+- Filing 2026-07-28 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/04716-2026/04716-2026.pdf JEA (Humphrey) - Prehearing statement.
+- Filing 2026-07-28 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/04711-2026/04711-2026.pdf GCL/Hixon - Staff’s prehearing statement.
+- Filing 2026-07-27 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/04706-2026/04706-2026.pdf JEA (Humphrey) - Letter dated 7/27/26, with attached revised Exh JB-2, (need study), reflecting the revisions made via p
+- Filing 2026-07-27 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/04697-2026/04697-2026.pdf ECO/Wu - Copy of memo dated 7/8/26 to GCL/Hixon, providing recommendation on confidential DN 03971-2026; and attached me
+- Filing 2026-07-24 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/04622-2026/04622-2026.pdf JEA (Humphrey) - Notice of service of responses to staff’s 3rd set of interrogatories (Nos. 18-20).
+- Filing 2026-07-22 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/04574-2026/04574-2026.pdf Corrected FAR Notice (to be published 7/23/26) of prehearing and hearing; prehearing to be held 8/4/26 in Tallahassee; h
+- Filing 2026-07-22 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/04567-2026/04567-2026.pdf Notice of Commission hearing and prehearing - Hearing to be held 8/18/26, immediately following the internal affairs con
+- Filing 2026-07-21 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/04561-2026/04561-2026.pdf FAR notice (to be published 7/22/26) of prehearing and hearing; prehearing to be held 8/4/26 in Tallahassee; hearing to 
+- Filing 2026-07-17 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/04457-2026/04457-2026.pdf JEA (Humphrey) - Letter dated 7/17/26, with attached errata sheets for testimony and exhibits of Jody B. Brooks, Hua Fan
+- Filing 2026-07-16 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/04412-2026/04412-2026.pdf JEA (Humphrey) - Notice of service of amended response to staff’s 2nd set of interrogatories (No. 11 only).
+- Filing 2026-07-15 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/04386-2026/04386-2026.pdf JEA (Humphrey) - Amended response to staff’s 2nd set of interrogatories (No. 17 only).
+- Filing 2026-07-15 (): https://www.floridapsc.com/pscfiles/library/filings/2026/04385-2026/04385-2026.pdf GCL/Hixon - Copy of certificate of service of staff’s 3rd set of interrogatories to JEA (Nos. 18-20).
+- Filing 2026-07-10 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/04132-2026/04132-2026.pdf JEA (Humphrey) - Notice of filing newspaper notice of proceeding [Commission hearing and prehearing]; with attached affi
+- Filing 2026-07-08 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/03982-2026/03982-2026.pdf JEA (Humphrey) - Notice of service of affidavit [of James Stancin, Bradley Kushner, Melinda Fischer, Brian Pippin, and D
+
+### 20260143
+- Title: Petition for determination of need for Avon Park to Vandolah transmission line in Highlands and Hardee Counties, by Duke Energy Florida, LLC.
+- Address: https://www.floridapsc.com/ClerkOffice/DocketFiling?docketNo=20260143
+- Utility or filer: Duke Energy Florida, LLC; filed 2026-09-18; status Close Docket or Revise CASR
+- Found by: title scan
+- Matches Fort Myers power station: named 72 times in the filings read, check the docket is about this plant
+- Matches Gulf Clean Energy Center: named 10 times in the filings read, check the docket is about this plant
+- Matches Lansing Smith Generating Plant: named 13 times in the filings read, check the docket is about this plant
+- Matches Riviera power station: named 11 times in the filings read, check the docket is about this plant
+- Matches Vandolah power station: named 162 times in the filings read, check the docket is about this plant
+- Megawatts: MA-4 Page 12 of 139 Holmes Creek Area HOLMES CREEK GUM CREEK Solar TORRENT 50MW Q358A 115kV GUM CREEK C Incremental CHIPLEY 24.5MW Q599 LEGEND:
+- Megawatts: Existing Planned Projects Cluster Project Lansing Smith Area Point of Interconnect Point of Change of Ownership A Lansing Smith 200MW BESS 1 Q620 ~0.26mi B 200MW A B U3B and U3ST Collector LANSING SMITH U3A Collector Docket No: 20260143-EI Duke Energy Florida Witness:
+- Megawatts: Myers CTs online at 0MW to demonstrate that the additional inertia and dynamic voltage support was sufficient to stabilize the system. 3.
+- In service: FILED 12/8/2026 DOCUMENT NO. 08258-2026 FPSO - COMMISSION CLERK BEFORE THE FLORIDA PUBLIC SERVICE COMMISSION PROCEEDINGS :
+- In service: Tuesday, November 17, 2026 TIME :
+- In service: Yes, Commissioner, by notice 12 published on October 15, 2026, this time and 13 place was set for a prehearing conference in 14 docket number 20260143-EI.
+- Retirements: FILED 12/8/2026 DOCUMENT NO. 08258-2026 FPSO - COMMISSION CLERK BEFORE THE FLORIDA PUBLIC SERVICE COMMISSION PROCEEDINGS :
+- Retirements: Tuesday, November 17, 2026 TIME :
+- Retirements: Yes, Commissioner, by notice 12 published on October 15, 2026, this time and 13 place was set for a prehearing conference in 14 docket number 20260143-EI.
+- Filing 2026-12-08 (): https://www.floridapsc.com/pscfiles/library/filings/2026/08263-2026/08263-2026.pdf Duke Energy (Bernier) - Post-hearing statement of issues, positions, and brief in support.
+- Filing 2026-12-08 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/08258-2026/08258-2026.pdf TRANSCRIPT - 11/17/26 Prehearing conference.
+- Filing 2026-12-03 (): https://www.floridapsc.com/pscfiles/library/filings/2026/08210-2026/08210-2026.pdf TRANSCRIPT - Vol 1, Pgs 1-118 of 12/2/26 hearing.
+- Filing 2026-11-30 (): https://www.floridapsc.com/pscfiles/library/filings/2026/08124-2026/08124-2026.pdf CORRESPONDENCE-Consumers & Representatives: COM/Smith - From Jeff Kintziger.
+- Filing 2026-11-30 (): https://www.floridapsc.com/pscfiles/library/filings/2026/08115-2026/08115-2026.pdf FAR notice (to be published 12/1/26) of special Commission conference to be held 12/15/26, immediately following the FCG
+- Filing 2026-11-24 (): https://www.floridapsc.com/pscfiles/library/filings/2026/08087-2026/08087-2026.pdf GCL/Stiller - Staff’s notice of intent to seek and motion for official recognition [of the One Big Beautiful Bill Act, P
+- Filing 2026-11-24 (): https://www.floridapsc.com/pscfiles/library/filings/2026/08086-2026/08086-2026.pdf Duke Energy (Bernier) - Request for confidential classification [of DN 07978-2026] regarding response to staff’s 5th set
+- Filing 2026-11-23 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/08068-2026/08068-2026.pdf Duke Energy (Bernier) - Notice of service of verified affidavit [of Michael Alexander in support of response to staff’s 
+- Filing 2026-11-23 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/08049-2026/08049-2026.pdf Duke Energy (Bernier) - Notice of service of second supplemental response to staff’s 3rd set of interrogatories (Nos. 21
+- Filing 2026-11-23 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/08048-2026/08048-2026.pdf Prehearing Order PSC-2026-0430-PHO-EI.
+- Filing 2026-11-23 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/08043-2026/08043-2026.pdf Duke Energy (Bernier) - Notice of service of supplemental response to staff’s 3rd request for PODs (No. 9).
+- Filing 2026-11-18 (): https://www.floridapsc.com/pscfiles/library/filings/2026/07981-2026/07981-2026.pdf Duke Energy (Bernier) - Request for confidential classification [of DN 07752-2026]; includes redacted version. [re Certa
+- Filing 2026-11-18 (): https://www.floridapsc.com/pscfiles/library/filings/2026/07980-2026/07980-2026.pdf Duke Energy (Bernier) - Request for confidential classification [of DN 07662-2026]; includes redacted version. [re Certa
+- Filing 2026-11-18 (): https://www.floridapsc.com/ClerkOffice/DocketFiling?docketNo=20260143 Duke Energy (Bernier) - (CONFIDENTIAL) Information and documents provided in response to staff’s 5th set of interrogator
+- Filing 2026-11-18 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/07977-2026/07977-2026.pdf Duke Energy (Bernier) - Letter dated 11/17/26, forwarding confidential DN 07978-2026. Information and documents provided
+- Filing 2026-11-17 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/07965-2026/07965-2026.pdf Duke Energy (Bernier) - Notice of intent to request confidential classification [of DN 07978-2026] regarding response to
+- Filing 2026-11-17 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/07964-2026/07964-2026.pdf Duke Energy (Bernier) - Notice of service of responses and objections to staff’s 5th set of interrogatories (Nos. 26-45)
+- Filing 2026-11-17 (): https://www.floridapsc.com/pscfiles/library/filings/2026/07932-2026/07932-2026.pdf Duke Energy (Bernier) - Notice of withdrawal of counsel [Dianne M. Triplett].
+- Filing 2026-11-16 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/07899-2026/07899-2026.pdf Duke Energy (Bernier) - Notice of service of verified affidavits [in support of interrogatory responses submitted to GCL
+- Filing 2026-11-16 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/07897-2026/07897-2026.pdf Duke Energy (Bernier) - Notice of filing notices of final hearing published in newspapers in areas where proposed line c
+- Filing 2026-11-12 (): https://www.floridapsc.com/pscfiles/library/filings/2026/07841-2026/07841-2026.pdf GCL/Marquez - Copy of certificate of service of staff’s 4th request for PODs to Duke Energy (No. 10).
+- Filing 2026-11-12 (): https://www.floridapsc.com/pscfiles/library/filings/2026/07840-2026/07840-2026.pdf GCL/Marquez - Copy of certificate of service of staff’s 5th set of interrogatories to Duke Energy (Nos. 26-45).
+- Filing 2026-11-09 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/07778-2026/07778-2026.pdf Duke Energy (Bernier) - Prehearing statement.
+- Filing 2026-11-09 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/07777-2026/07777-2026.pdf Duke Energy (Bernier) - Notice of service of supplemental response to staff’s 3rd set of interrogatories (Nos. 21-23).
+- Filing 2026-11-09 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/07774-2026/07774-2026.pdf GCL/Marquez - Staff's prehearing statement.
+
+### 20260146
+- Title: Petition for approval of large load customer tariffs, by Tampa Electric Company.
+- Address: https://www.floridapsc.com/ClerkOffice/DocketFiling?docketNo=20260146
+- Utility or filer: Tampa Electric Company; filed 2026-09-30; status Revised CASR Due
+- Found by: title scan
+- Matches Big Bend Station: named 12 times in the filings read, check the docket is about this plant
+- Megawatts: We levelized the revenue requirements by calculating the 21 present value of the planned annual revenue requirements 22 associated with the incremental generation and 23 transmission costs required to serve 1,000 MW of 24 incremental load over the 20-year minimum service term for 25 rate schedule LLCS-1 using the WACC described above as the 10 1 discount rate.
+- Megawatts: (ii) incremental 17 variable O&M associated with operating those resources; 18 (iii) fixed O&M associated with 600 MW of batteries;
+- Megawatts: Our revenue requirement amounts reflect the benefit 13 1 of federal investment tax credits associated with 600 MW 2 of batteries included in the New Generation portfolio.
+- In service: FILED 11/24/2026 A Ausley DOCUMENT NO. 08078-2026 FPSC - COMMISSION CLERK Attorneys and Counselors at Law McMullen ausley.com November 24, 2026 VIA:
+- In service: SEPTEMBER 30, 2026 REVISED:
+- In service: NOVEMBER 24, 2026 ORIGINAL SHEET NO. 6.860 Continued from Sheet No. 6.855 + Incremental PPA Charge:
+- Retirements: FILED 11/24/2026 A Ausley DOCUMENT NO. 08078-2026 FPSC - COMMISSION CLERK Attorneys and Counselors at Law McMullen ausley.com November 24, 2026 VIA:
+- Retirements: SEPTEMBER 30, 2026 REVISED:
+- Retirements: NOVEMBER 24, 2026 ORIGINAL SHEET NO. 6.860 Continued from Sheet No. 6.855 + Incremental PPA Charge:
+- Filing 2026-12-04 (): https://www.floridapsc.com/pscfiles/library/filings/2026/08222-2026/08222-2026.pdf GCL/Brownless - Copy of certificate of service of staff’s 1st request for PODs to TECO (Nos. 1-2).
+- Filing 2026-12-04 (): https://www.floridapsc.com/pscfiles/library/filings/2026/08221-2026/08221-2026.pdf GCL/Brownless - Copy of certificate of service of staff’s 1st set of interrogatories to TECO (Nos. 1-16).
+- Filing 2026-11-24 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/08078-2026/08078-2026.pdf TECO (Means) - Letter dated 11/24/26, with attached revised Bates pages 26, 33, 40, 54, 96, 103, 110, and 124 of Exh 1 t
+- Filing 2026-11-23 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/08038-2026/08038-2026.pdf Order PSC-2026-0423-PCO-EI acknowledging intervention by OPC; parties shall furnish copies of all testimony, exhibits, p
+- Filing 2026-11-20 (): https://www.floridapsc.com/pscfiles/library/filings/2026/08018-2026/08018-2026.pdf Office of Public Counsel [OPC] (Trierweiler) - Notice of intervention.
+- Filing 2026-11-20 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/08006-2026/08006-2026.pdf Order PSC-2026-0414-PCO-EI suspending tariff; docket to remain open pending Commission's decision on TECO’s proposed tar
+- Filing 2026-11-16 (): https://www.floridapsc.com/pscfiles/library/filings/2026/07881-2026/07881-2026.pdf TRANSCRIPT - 11/3/26 Commission conference, Item 9.
+- Filing 2026-11-03 (): https://www.floridapsc.com/pscfiles/library/filings/2026/07695-2026/07695-2026.pdf Vote sheet from 11/3/26 Commission conference, Item 9.
+- Filing 2026-11-03 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/07681-2026/07681-2026.pdf Order PSC-2026-0399-PCO-EI establishing procedure.
+- Filing 2026-10-29 (): https://www.floridapsc.com/pscfiles/library/filings/2026/07603-2026/07603-2026.pdf CORRESPONDENCE-Consumers & Representatives: CLK/Sims - Notification to Alfonso Lopez that comments will be placed in doc
+- Filing 2026-10-22 (): https://www.floridapsc.com/pscfiles/library/filings/2026/07470-2026/07470-2026.pdf RECOM for 11/3/26 Commission conference, Item 9, from ECO and GCL staff.
+- Filing 2026-10-05 (): https://www.floridapsc.com/pscfiles/library/filings/2026/07160-2026/07160-2026.pdf CORRESPONDENCE-Consumers & Representatives: Acknowledgement letter.
+- Filing 2026-09-30 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/07099-2026/07099-2026.pdf TECO (Wahlen) - Direct testimony of Stewart Miller and Exh SM-1.
+- Filing 2026-09-30 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/07098-2026/07098-2026.pdf TECO (Wahlen) - Direct testimony of Jose Aponte and Exhibit No. JA-1.
+- Filing 2026-09-30 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/07097-2026/07097-2026.pdf TECO (Wahlen) - Direct Testimony of Penelope Rusk and Exh PR-1. [CLK note: See DN 08078-2026 for revised Bates pages 49,
+- Filing 2026-09-30 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/07096-2026/07096-2026.pdf Tampa Electric Company [TECO] (Wahlen) - Petition for approval of large load customer tariffs. [CLK note: See DN 08078-2
+
+### 20260148
+- Title: Petition for authority to implement large load service tariff, by Florida Public Utilities Company.
+- Address: https://www.floridapsc.com/ClerkOffice/DocketFiling?docketNo=20260148
+- Utility or filer: Florida Public Utilities Company; filed 2026-10-01; status Revised CASR Due
+- Found by: title scan
+- Megawatts: Can FPUC’s Purchase Power Agreement with Florida Power & Light Company accommodate buying power for 50 megawatt (MW) or greater of incremental demand?
+- Megawatts: The existing Purchased Power Agreement would not allow the purchase of an additional 50 MW’s of power without the renegotiating of the current Wholesale Power Agreement, Network Integrated Transmission Services agreement and Network Operating agreements.
+- Megawatts: Were a customer with a 50 MW or greater load to request service in FPUC’s Northeast Division, would FPUC construct generation or purchase the additional power?
+- In service: FILED 12/4/2026 DOCUMENT NO. 08232-2026 G Gunster FPSC - COMMISSION CLERK Writer’s Direct Dial Number:
+- In service: (850) 521-1706 Writer’s E-Mail Address: [email removed] December 4, 2026 BY E-PORTAL Mr.
+- In service: FILED 11/24/2026 DOCUMENT NO. 08074-2026 FPSC - COMMISSION CLERK BEFORE THE FLORIDA PUBLIC SERVICE COMMISSION In re:
+- Retirements: FILED 12/4/2026 DOCUMENT NO. 08232-2026 G Gunster FPSC - COMMISSION CLERK Writer’s Direct Dial Number:
+- Retirements: (850) 521-1706 Writer’s E-Mail Address: [email removed] December 4, 2026 BY E-PORTAL Mr.
+- Retirements: FILED 11/24/2026 DOCUMENT NO. 08074-2026 FPSC - COMMISSION CLERK BEFORE THE FLORIDA PUBLIC SERVICE COMMISSION In re:
+- Filing 2026-12-04 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/08232-2026/08232-2026.pdf FPUC (Keating) - Letter dated 12/4/26, with attached response to staff's first data request.
+- Filing 2026-11-24 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/08074-2026/08074-2026.pdf Order PSC-2026-0435-PCO-EI suspending tariff; docket to remain open pending Commission's decision on FPUC's proposed tar
+- Filing 2026-11-20 (): https://www.floridapsc.com/pscfiles/library/filings/2026/08019-2026/08019-2026.pdf Office of Public Counsel [OPC] (Trierweiler) - Notice of intervention.
+- Filing 2026-11-18 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/07982-2026/07982-2026.pdf GCL/Bloom - Copy of letter dated 11/18/26 to FPUC/Keating titled “staff’s first data request;” information requested by 
+- Filing 2026-11-16 (): https://www.floridapsc.com/pscfiles/library/filings/2026/07882-2026/07882-2026.pdf TRANSCRIPT - 11/3/26 Commission conference, Item 10.
+- Filing 2026-11-03 (): https://www.floridapsc.com/pscfiles/library/filings/2026/07696-2026/07696-2026.pdf Vote sheet from 11/3/26 Commission conference, Item 10.
+- Filing 2026-10-22 (): https://www.floridapsc.com/pscfiles/library/filings/2026/07472-2026/07472-2026.pdf RECOM for 11/3/26 Commission conference, Item 10, from ECO and GCL staff.
+- Filing 2026-10-05 (): https://www.floridapsc.com/pscfiles/library/filings/2026/07162-2026/07162-2026.pdf CORRESPONDENCE-Consumers & Representatives: Acknowledgement letter.
+- Filing 2026-10-01 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/07117-2026/07117-2026.pdf Florida Public Utilities Company [FPUC] (Keating) - Petition for authority to implement large load service tariff.
+
+### 20260149
+- Title: Petition of approval of limited tariff revision and to find existing large load contract service tariff is in compliance, pursuant to Section 366.043(8), Florida Statutes, by Florida Power & Light Company.
+- Address: https://www.floridapsc.com/ClerkOffice/DocketFiling?docketNo=20260149
+- Utility or filer: Florida Power & Light Company; filed 2026-10-01; status Revised CASR Due
+- Found by: title scan
+- Megawatts: (i) has projected new or incremental load of 50 MW or more at a Single Location; and (ii) has a projected Load Factor of 85% or more at a Single Location.
+- Megawatts: WHEREAS, the Customer seeks retail electric service for a proposed facility projected to have new or incremental load of 50 MW or more at a Single Location and a projected Load Factor of 85% or more at a Single Location (hereinafter, “Customer Facility”);
+- In service: FILED 11/23/2026 DOCUMENT NO. 08037-2026 FPSO - COMMISSION CLERK BEFORE THE FLORIDA PUBLIC SERVICE COMMISSION In re:
+- In service: PSC-2026-0422-PCO-EI service tariff is in compliance, pursuant to ISSUED:
+- In service: November 23, 2026 Section 366.043(8), Florida Statutes, by Florida Power & Light Company._ ORDER ACKNOWLEDGING INTERVENTION BY THE COMMISSION:
+- Retirements: FILED 11/23/2026 DOCUMENT NO. 08037-2026 FPSO - COMMISSION CLERK BEFORE THE FLORIDA PUBLIC SERVICE COMMISSION In re:
+- Retirements: PSC-2026-0422-PCO-EI service tariff is in compliance, pursuant to ISSUED:
+- Retirements: November 23, 2026 Section 366.043(8), Florida Statutes, by Florida Power & Light Company._ ORDER ACKNOWLEDGING INTERVENTION BY THE COMMISSION:
+- Filing 2026-11-23 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/08037-2026/08037-2026.pdf Order PSC-2026-0422-PCO-EI acknowledging intervention by OPC; parties shall furnish copies of all testimony, exhibits, p
+- Filing 2026-11-20 (): https://www.floridapsc.com/pscfiles/library/filings/2026/08017-2026/08017-2026.pdf Office of Public Counsel [OPC] (Trierweiler) - Notice of intervention.
+- Filing 2026-11-20 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/08007-2026/08007-2026.pdf Order PSC-2026-0415-PCO-EI suspending tariff; docket to remain open pending Commission's decision on FPL’s proposed tari
+- Filing 2026-11-16 (): https://www.floridapsc.com/pscfiles/library/filings/2026/07883-2026/07883-2026.pdf TRANSCRIPT - 11/3/26 Commission conference, Item 11.
+- Filing 2026-11-06 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/07754-2026/07754-2026.pdf Order PSC-2026-0403-PCO-EI establishing procedure.
+- Filing 2026-11-03 (): https://www.floridapsc.com/pscfiles/library/filings/2026/07697-2026/07697-2026.pdf Vote sheet from 11/3/26 Commission conference, Item 11.
+- Filing 2026-10-22 (): https://www.floridapsc.com/pscfiles/library/filings/2026/07471-2026/07471-2026.pdf RECOM for 11/3/26 Commission conference, Item 11, from ECO and GCL staff.
+- Filing 2026-10-05 (): https://www.floridapsc.com/pscfiles/library/filings/2026/07163-2026/07163-2026.pdf CORRESPONDENCE-Consumers & Representatives: Acknowledgement letter.
+- Filing 2026-10-01 (read): https://www.floridapsc.com/pscfiles/library/filings/2026/07123-2026/07123-2026.pdf Florida Power & Light Company [FPL] (Wright) - Petition of approval of limited tariff revision and to find existing larg
+
+### DEP-SITING
+- Title: Florida DEP Siting Coordination Office: power plant applications and modifications in process. Applications in Process Certified Facilities Information Certified Facilities Map Contacts Frequently Asked Questions Opportunities for Public Involvement Renewable Energy Permitting Rights of Way and Eminent Domain Statutes and Rules To Become a Party Information Department Search Information DEP Enterprise Information Portal EDMS (Electronic Document Management System) All Siting-Coordination-Office content Scroll for More Quick Links Applications in Process Power Plants Transmission Lines Natural Gas Pipelines JEA St. Johns River Power Park Unit 3 Power Plant Project None at this time None at this time Modifications in Process Certified Facility Name Received Date Modification Petition (Requested by Licensee) Description Status Hardee Power Plant (PA89-25) Mod J 1/21/2022 * Petition Revise Ground Water Monitoring Plan; Approve a Water Quality Monitoring Exemption for Iron Under Review South Broward Resource Recovery Facility (PA85-21) Mod I 4/5/2024 * Petition Approval to utilize bottom ash for beneficial use on-site (pilot project) Under Review Big Bend Power Station (PA79-12) Mod V 6/11/2026 * Petition Authorization for location, construction, and operation of Unit 4 Big Bend 
+- Address: https://floridadep.gov/water/siting-coordination-office/content/projects-process
+- Utility or filer: not shown; filed date not shown; status in process
+- Found by: siting office page
+- Matches Big Bend Station: name in the docket title or a filing title
+- Matches Hardee power station: name in the docket title or a filing title
+- Matches JEA Power Island power station: name in the docket title or a filing title
+- Filing  (read): http://publicfiles.dep.state.fl.us/Siting/Outgoing/Web/renew_resource_permitting.pdf Renewable Energy Permitting
+- Filing  (not downloaded: 275 MB is over the 40 MB cap (address kept)): https://publicfiles.dep.state.fl.us/Siting/Outgoing/TECO_Big_Bend/Mod_V_Unit4_Modernization/20260608_BB_Unit4_Mod_V_Petition.pdf Petition
+

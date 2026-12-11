@@ -1,0 +1,218 @@
+{
+ "meta": {
+  "plant_id": "L100001047844",
+  "plant_name": "Steele Energy Station",
+  "state": "Minnesota",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T13:00:00-05:00",
+  "done": true,
+  "urls_attempted": 8,
+  "urls_verified": 7
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001054590",
+   "unit_name": "1",
+   "findings": {
+    "Turbine/Engine Technology": {
+     "value": "gas turbine",
+     "refs": [
+      "https://www.house.mn.gov/comm/docs/Lnw9_SXvn0egkDabxBDW7g.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.house.mn.gov/comm/docs/Lnw9_SXvn0egkDabxBDW7g.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This is the technology of the planned plant.\n\nTechnology:\n- Open the Southern Minnesota Municipal Power Agency fact sheet at https://www.house.mn.gov/comm/docs/Lnw9_SXvn0egkDabxBDW7g.pdf and go to page 1. Under Steele Energy Station, Overview, the first paragraph says 'a new 49 MW natural gas combustion turbine power plant on the west side of Owatonna'. A combustion turbine is a gas turbine.\n- The turbine maker and model are not named in the fact sheet or in the state Senate memo. I did not find them."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Start year",
+    "Backup Power",
+    "Operator(s)",
+    "Status Detail"
+   ],
+   "notes": "The unit stays pre-construction. The newest document is an April 6, 2026 agency memo to the state House that calls the plant a new 49 MW plant to be built in Owatonna and says it is in the early design stage. I found no start year, turbine model or later construction report. No document I read says whether the plant is for backup power, so I left Backup Power alone."
+  }
+ ],
+ "plant_findings": {
+  "Latitude": {
+   "value": "44.08430",
+   "refs": [
+    "https://www.house.mn.gov/comm/docs/Lnw9_SXvn0egkDabxBDW7g.pdf",
+    "https://www.google.com/maps/search/?api=1&query=44.08430,-93.26720"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.house.mn.gov/comm/docs/Lnw9_SXvn0egkDabxBDW7g.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=44.08430,-93.26720",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "This moves the point about 3.1 km west of the current point, to the corner named in the fact sheet.\n\nLocation:\n- Open https://www.house.mn.gov/comm/docs/Lnw9_SXvn0egkDabxBDW7g.pdf page 1. Under Location & Site Plan it reads 'NW 32nd Ave. & SW 8th St. in Owatonna'.\n- The existing Owatonna Energy Station sits at 44.08525, -93.26237 in the EIA-860M table for October 2026, and 32nd Avenue Northwest geocodes near longitude -93.267. The satellite picture at that corner shows a road crossing and industrial lots. Imagery date is unknown. The exact parcel is not shown, so the point is approximate."
+  },
+  "Longitude": {
+   "value": "-93.26720",
+   "refs": [
+    "https://www.house.mn.gov/comm/docs/Lnw9_SXvn0egkDabxBDW7g.pdf",
+    "https://www.google.com/maps/search/?api=1&query=44.08430,-93.26720"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.house.mn.gov/comm/docs/Lnw9_SXvn0egkDabxBDW7g.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=44.08430,-93.26720",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "This is the longitude of the road corner named in the fact sheet. See the Latitude note."
+  },
+  "Location accuracy": {
+   "value": "approximate",
+   "refs": [
+    "https://www.house.mn.gov/comm/docs/Lnw9_SXvn0egkDabxBDW7g.pdf",
+    "https://www.google.com/maps/search/?api=1&query=44.08430,-93.26720"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.house.mn.gov/comm/docs/Lnw9_SXvn0egkDabxBDW7g.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=44.08430,-93.26720",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "The fact sheet names a road corner, not a parcel or an address, and no coordinates are published. So the point stays approximate."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100001054590",
+   "concern_type": "identity",
+   "question": "Is EIA plant 2003 Owatonna the same site as Steele Energy Station?",
+   "finding": "No. EIA plant 2003 is the older Owatonna power plant, with a 19 MW combustion turbine from 1982 and two retired steam units. Steele Energy Station is a new 49 MW plant that the 2026 agency memo and the 2025 Senate summary say is still to be built, so it has no EIA plant code yet.",
+   "recommendation": "Do not link plant 2003 to Steele Energy Station. Leave Other IDs blank until EIA lists the new plant.",
+   "note": "Sources:\n- The fact sheet at https://www.house.mn.gov/comm/docs/Lnw9_SXvn0egkDabxBDW7g.pdf page 1 calls Steele a new plant and separates it from the existing Owatonna Energy Station.\n- The March 26, 2025 Senate summary at https://www.lrl.mn.gov/archive/minutes/senate/2025/taxes/20250327/Taxes_20250327_SF2615-Summary.pdf says SF 2615 gives a tax exemption for 'a proposed power plant to be built in Owatonna'.\n- The EIA-860M table for October 2026 lists plant 2003 Owatonna with generator 7 as operating, and plant 60254 Owatonna Energy Station with four 9.7 MW engines. Neither is Steele.",
+   "refs": [
+    "https://www.house.mn.gov/comm/docs/Lnw9_SXvn0egkDabxBDW7g.pdf",
+    "https://www.lrl.mn.gov/archive/minutes/senate/2025/taxes/20250327/Taxes_20250327_SF2615-Summary.pdf"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001054590",
+   "concern_type": "duplicate",
+   "question": "Is the Austin Energy Station the same project as Steele Energy Station?",
+   "finding": "No. The agency fact sheet describes two separate 49 MW gas plants, Steele Energy Station in Owatonna and Austin Energy Station in Austin on the site of the former Northeast Power Plant. The April 2026 memo asks for tax exemptions for both.",
+   "recommendation": "Keep Steele as its own plant. Consider adding Austin Energy Station as a new announced 49 MW gas plant if no GEM row exists.",
+   "note": "Open https://www.house.mn.gov/comm/docs/Lnw9_SXvn0egkDabxBDW7g.pdf page 1. The Austin section says SMMPA 'is exploring the possible construction of a new 49 MW natural gas combustion turbine power plant in Austin'. The memo on page 2, dated April 6, 2026, names both plants.",
+   "refs": [
+    "https://www.house.mn.gov/comm/docs/Lnw9_SXvn0egkDabxBDW7g.pdf"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001054590",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "When did Steele Energy Station reach the pre-construction step?",
+   "finding": "I could not find a dated filing or permit application for this plant. The Public Utilities Commission docket ET9/M-26-146 for Steele exists, but its filing list could not be read.",
+   "recommendation": "Ask the project manager to open docket ET9/M-26-146 and date the first filing, or leave the step undated.",
+   "note": "Where I looked:\n- The commission eFiling search at https://efiling.web.commerce.state.mn.us/documents?doSearch=true&dockets=26-146&pageSize=1000 loaded through a real browser but answered 'We're unable to search documents at this time'.\n- The agency fact sheet at https://www.house.mn.gov/comm/docs/Lnw9_SXvn0egkDabxBDW7g.pdf, the Senate memo at https://assets.senate.mn/committees/2025-2026/1019_Committee_on_Taxes/SF2615-SES%20Tax%20Exemption%20Memo%20Map%20Sen%20Tax%20(002).pdf and the Senate summary at https://www.lrl.mn.gov/archive/minutes/senate/2025/taxes/20250327/Taxes_20250327_SF2615-Summary.pdf give no permit or construction dates.\n- The queue harvest found no queue entry.",
+   "refs": [
+    "https://www.house.mn.gov/comm/docs/Lnw9_SXvn0egkDabxBDW7g.pdf",
+    "https://assets.senate.mn/committees/2025-2026/1019_Committee_on_Taxes/SF2615-SES%20Tax%20Exemption%20Memo%20Map%20Sen%20Tax%20(002).pdf",
+    "https://www.lrl.mn.gov/archive/minutes/senate/2025/taxes/20250327/Taxes_20250327_SF2615-Summary.pdf"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.house.mn.gov/comm/docs/Lnw9_SXvn0egkDabxBDW7g.pdf",
+   "used_for": [
+    "Turbine/Engine Technology",
+    "Latitude",
+    "Longitude"
+   ],
+   "outcome": "verified",
+   "note": "Agency fact sheet and April 2026 memo."
+  },
+  {
+   "url": "https://assets.senate.mn/committees/2025-2026/1019_Committee_on_Taxes/SF2615-SES%20Tax%20Exemption%20Memo%20Map%20Sen%20Tax%20(002).pdf",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Existing source, names the plant and 49 MW."
+  },
+  {
+   "url": "https://www.lrl.mn.gov/archive/minutes/senate/2025/taxes/20250327/Taxes_20250327_SF2615-Summary.pdf",
+   "used_for": [
+    "identity"
+   ],
+   "outcome": "verified",
+   "note": "Senate summary March 2025."
+  },
+  {
+   "url": "https://www.power-eng.com/gas/turbines/caterpillar-natural-gas-fired-power-plant-planned-for-minnesota/",
+   "outcome": "verified",
+   "used_for": [
+    "identity"
+   ],
+   "note": "2015 story about the existing Owatonna Energy Station, not Steele."
+  },
+  {
+   "url": "https://efiling.web.commerce.state.mn.us/documents?doSearch=true&dockets=26-146&pageSize=1000",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "blocked",
+   "note": "Opened in the commission's real-browser session; the page loaded but its search said it was unable to search documents."
+  }
+ ],
+ "location": {
+  "method": "site_reference",
+  "location_route": "The agency fact sheet names the road corner NW 32nd Ave and SW 8th St in Owatonna, and I placed the point at that corner.",
+  "moved_m": 3100,
+  "control_points": [],
+  "fit_m": null,
+  "image": "work/sweep_MN/maps/L100001047844_1.png",
+  "needs_review": true,
+  "review_note": "The corner could not be tied to a parcel, and GEM's current point is 3.1 km away on the east side of Owatonna."
+ }
+}

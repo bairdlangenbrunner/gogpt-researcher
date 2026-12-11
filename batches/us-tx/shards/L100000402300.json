@@ -1,0 +1,251 @@
+{
+ "meta": {
+  "plant_id": "L100000402300",
+  "plant_name": "Nichols power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T10:47:32-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403561",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://s202.q4cdn.com/586283047/files/doc_downloads/2026/02/SPS-12-31-25-10-K-As-Filed-2-25-26.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://s202.q4cdn.com/586283047/files/doc_downloads/2026/02/SPS-12-31-25-10-K-As-Filed-2-25-26.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Open the EIA monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating. The row for plant 3484, generator 1 reads: status OP, nameplate 113.6 MW, operating year 1960, planned retirement year 2028. I read this in the downloaded file.\n\nOwner filing:\n- Open the Southwestern Public Service 10-K for 2025 at https://s202.q4cdn.com/586283047/files/doc_downloads/2026/02/SPS-12-31-25-10-K-As-Filed-2-25-26.pdf, in Item 2 Properties, the table of generating stations at December 31, 2025. The row reads 'Nichols-Amarillo, TX, 3 Units, Natural Gas, 1960 - 1968, 457' MW. So the plant is still listed as in service. I found no retirement, mothballing or sale notice."
+    },
+    "Planned retire": {
+     "value": "2028",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating. The row for plant 3484, generator 1 reads: status OP, nameplate 113.6 MW, operating year 1960, planned retirement year 2028. I read this in the downloaded file.\n\nThe planned retirement year is 2028; the database had none for this unit, so this fills a blank. I found no utility filing that gives a different date. The human adds a new scheduled event for the year."
+    },
+    "Notes": {
+     "value": "RN100224641",
+     "refs": [
+      "https://data.texas.gov/resource/5eqq-7nad.json?ref_num_txt=RN100224641"
+     ],
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/5eqq-7nad.json?ref_num_txt=RN100224641",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This adds the Texas environmental agency's regulated entity number for the plant to Notes.\n\nRegulated entity number:\n- Open the Central Registry open data record at https://data.texas.gov/resource/5eqq-7nad.json?ref_num_txt=RN100224641 and find the row with ref_num_txt RN100224641.\n- The row reads reg_ent_name NICHOLS STATION POWER PLANT, address 7201 N LAKESIDE DR, AMARILLO, county POTTER, description STEAM ELECTRIC GENERATING FACILITY, principal Southwestern Public Service Company, and Title V permit PG0040T.\n- The registry lists other customers at the same site, such as a railway company, but the site is the Nichols plant.\n- The agency's own pages were down on December 10, 2026, so I used the open data copy."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Unit is still operating in both the EIA table and the owner's 2025 annual report. No document I found states whether this unit is a backup unit. The EIA table and the owner filings describe it only as a unit that serves the grid, which fits the current value of no, but none says so in words. I did not change the value."
+  },
+  {
+   "gem_unit_id": "G100000403562",
+   "unit_name": "2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://s202.q4cdn.com/586283047/files/doc_downloads/2026/02/SPS-12-31-25-10-K-As-Filed-2-25-26.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://s202.q4cdn.com/586283047/files/doc_downloads/2026/02/SPS-12-31-25-10-K-As-Filed-2-25-26.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Open the EIA monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating. The row for plant 3484, generator 2 reads: status OP, nameplate 113.6 MW, operating year 1962, planned retirement year 2027. I read this in the downloaded file.\n\nOwner filing:\n- Open the Southwestern Public Service 10-K for 2025 at https://s202.q4cdn.com/586283047/files/doc_downloads/2026/02/SPS-12-31-25-10-K-As-Filed-2-25-26.pdf, in Item 2 Properties, the table of generating stations at December 31, 2025. The row reads 'Nichols-Amarillo, TX, 3 Units, Natural Gas, 1960 - 1968, 457' MW. So the plant is still listed as in service. I found no retirement, mothballing or sale notice."
+    },
+    "Planned retire": {
+     "value": "2027",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating. The row for plant 3484, generator 2 reads: status OP, nameplate 113.6 MW, operating year 1962, planned retirement year 2027. I read this in the downloaded file.\n\nThe planned retirement year is 2027, which matches the database, so the plan still holds according to this file. I found no utility filing that gives a different date. The human adds a new scheduled event for the year."
+    },
+    "Notes": {
+     "value": "RN100224641",
+     "refs": [
+      "https://data.texas.gov/resource/5eqq-7nad.json?ref_num_txt=RN100224641"
+     ],
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/5eqq-7nad.json?ref_num_txt=RN100224641",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This adds the Texas environmental agency's regulated entity number for the plant to Notes.\n\nRegulated entity number:\n- Open the Central Registry open data record at https://data.texas.gov/resource/5eqq-7nad.json?ref_num_txt=RN100224641 and find the row with ref_num_txt RN100224641.\n- The row reads reg_ent_name NICHOLS STATION POWER PLANT, address 7201 N LAKESIDE DR, AMARILLO, county POTTER, description STEAM ELECTRIC GENERATING FACILITY, principal Southwestern Public Service Company, and Title V permit PG0040T.\n- The registry lists other customers at the same site, such as a railway company, but the site is the Nichols plant.\n- The agency's own pages were down on December 10, 2026, so I used the open data copy."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Unit is still operating in both the EIA table and the owner's 2025 annual report. No document I found states whether this unit is a backup unit. The EIA table and the owner filings describe it only as a unit that serves the grid, which fits the current value of no, but none says so in words. I did not change the value."
+  },
+  {
+   "gem_unit_id": "G100000403563",
+   "unit_name": "3",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://s202.q4cdn.com/586283047/files/doc_downloads/2026/02/SPS-12-31-25-10-K-As-Filed-2-25-26.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://s202.q4cdn.com/586283047/files/doc_downloads/2026/02/SPS-12-31-25-10-K-As-Filed-2-25-26.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Open the EIA monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating. The row for plant 3484, generator 3 reads: status OP, nameplate 247.5 MW, operating year 1968, planned retirement year 2030. I read this in the downloaded file.\n\nOwner filing:\n- Open the Southwestern Public Service 10-K for 2025 at https://s202.q4cdn.com/586283047/files/doc_downloads/2026/02/SPS-12-31-25-10-K-As-Filed-2-25-26.pdf, in Item 2 Properties, the table of generating stations at December 31, 2025. The row reads 'Nichols-Amarillo, TX, 3 Units, Natural Gas, 1960 - 1968, 457' MW. So the plant is still listed as in service. I found no retirement, mothballing or sale notice."
+    },
+    "Planned retire": {
+     "value": "2030",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating. The row for plant 3484, generator 3 reads: status OP, nameplate 247.5 MW, operating year 1968, planned retirement year 2030. I read this in the downloaded file.\n\nThe planned retirement year is 2030, which matches the database, so the plan still holds according to this file. I found no utility filing that gives a different date. The human adds a new scheduled event for the year."
+    },
+    "Notes": {
+     "value": "RN100224641",
+     "refs": [
+      "https://data.texas.gov/resource/5eqq-7nad.json?ref_num_txt=RN100224641"
+     ],
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/5eqq-7nad.json?ref_num_txt=RN100224641",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This adds the Texas environmental agency's regulated entity number for the plant to Notes.\n\nRegulated entity number:\n- Open the Central Registry open data record at https://data.texas.gov/resource/5eqq-7nad.json?ref_num_txt=RN100224641 and find the row with ref_num_txt RN100224641.\n- The row reads reg_ent_name NICHOLS STATION POWER PLANT, address 7201 N LAKESIDE DR, AMARILLO, county POTTER, description STEAM ELECTRIC GENERATING FACILITY, principal Southwestern Public Service Company, and Title V permit PG0040T.\n- The registry lists other customers at the same site, such as a railway company, but the site is the Nichols plant.\n- The agency's own pages were down on December 10, 2026, so I used the open data copy."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Unit is still operating in both the EIA table and the owner's 2025 annual report. No document I found states whether this unit is a backup unit. The EIA table and the owner filings describe it only as a unit that serves the grid, which fits the current value of no, but none says so in words. I did not change the value."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Planned retire"
+   ],
+   "outcome": "verified",
+   "note": "Loaded and read in python."
+  },
+  {
+   "url": "https://s202.q4cdn.com/586283047/files/doc_downloads/2026/02/SPS-12-31-25-10-K-As-Filed-2-25-26.pdf",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Item 2 table lists Nichols 3 units."
+  },
+  {
+   "url": "https://data.texas.gov/resource/5eqq-7nad.json?ref_num_txt=RN100224641",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "verified",
+   "note": "Central Registry open data, used because TCEQ sites were down."
+  }
+ ]
+}

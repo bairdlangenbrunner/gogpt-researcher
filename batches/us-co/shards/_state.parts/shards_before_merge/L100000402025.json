@@ -1,0 +1,153 @@
+{
+ "meta": {
+  "plant_id": "L100000402025",
+  "plant_name": "Spindle Hill energy center",
+  "state": "Colorado",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:57:26-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403026",
+   "unit_name": "GEN1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AVAJDYe3bLLtlth1jiuObNnUN6k43GZkiDQa%C3%89SUogB9wbAVmhQP68a7KHpkUgigq6xlJPBQ4RMzJKFVwA8hVrc4%3D/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AVAJDYe3bLLtlth1jiuObNnUN6k43GZkiDQa%C3%89SUogB9wbAVmhQP68a7KHpkUgigq6xlJPBQ4RMzJKFVwA8hVrc4%3D/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Still operating, no retirement or sale found.\n\nWhere to look:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 56445, generator GEN1. The row reads status Operating, nameplate 210.0 MW, operating year 2007, no planned retirement.\n- Open the Colorado air permit renewal application filed on 2025-12-02 at https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AVAJDYe3bLLtlth1jiuObNnUN6k43GZkiDQa%C3%89SUogB9wbAVmhQP68a7KHpkUgigq6xlJPBQ4RMzJKFVwA8hVrc4%3D/. It is for operating permit 08OPWE311 and describes two General Electric 7FA simple cycle turbines at the Spindle Hill Energy Center, so the plant was still holding an operating permit in December 2025.\n- No retirement, mothballing or ownership change turned up in either document."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AVAJDYe3bLLtlth1jiuObNnUN6k43GZkiDQa%C3%89SUogB9wbAVmhQP68a7KHpkUgigq6xlJPBQ4RMzJKFVwA8hVrc4%3D/"
+     ],
+     "verifications": [
+      {
+       "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AVAJDYe3bLLtlth1jiuObNnUN6k43GZkiDQa%C3%89SUogB9wbAVmhQP68a7KHpkUgigq6xlJPBQ4RMzJKFVwA8hVrc4%3D/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The permit says this turbine is a peaking plant, so it is not a backup unit.\n\nWhere to look:\n- Open the Colorado air permit renewal application at https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AVAJDYe3bLLtlth1jiuObNnUN6k43GZkiDQa%C3%89SUogB9wbAVmhQP68a7KHpkUgigq6xlJPBQ4RMzJKFVwA8hVrc4%3D/. In the Turbine Characteristics section for turbine CT-01 and the matching section for the second turbine, the Purpose of Equipment box checked is 'Electrical Generation - Peaking Load'. The 'Backup Load' box is not checked.\n- The same section calls each unit a '174 MW Dual-Fuel Simple Cycle Combustion Turbine', with a General Electric 7FA turbine, and gives April 2007 as the date operation began.\n- The permit's capacity figure is 174 MW. The database shows 210 MW, which is the EIA nameplate figure, so I left capacity alone."
+    }
+   },
+   "not_found": [],
+   "notes": "Both checks are done. The unit is still operating and the permit describes it as peaking load, so Backup Power stays no with the permit as its source. A planned 199 MW battery named Spindle BESS appears in the same EIA table. It is storage and is out of scope."
+  },
+  {
+   "gem_unit_id": "G100000403027",
+   "unit_name": "GEN2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AVAJDYe3bLLtlth1jiuObNnUN6k43GZkiDQa%C3%89SUogB9wbAVmhQP68a7KHpkUgigq6xlJPBQ4RMzJKFVwA8hVrc4%3D/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AVAJDYe3bLLtlth1jiuObNnUN6k43GZkiDQa%C3%89SUogB9wbAVmhQP68a7KHpkUgigq6xlJPBQ4RMzJKFVwA8hVrc4%3D/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Still operating, no retirement or sale found.\n\nWhere to look:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 56445, generator GEN2. The row reads status Operating, nameplate 210.0 MW, operating year 2007, no planned retirement.\n- Open the Colorado air permit renewal application filed on 2025-12-02 at https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AVAJDYe3bLLtlth1jiuObNnUN6k43GZkiDQa%C3%89SUogB9wbAVmhQP68a7KHpkUgigq6xlJPBQ4RMzJKFVwA8hVrc4%3D/. It is for operating permit 08OPWE311 and describes two General Electric 7FA simple cycle turbines at the Spindle Hill Energy Center, so the plant was still holding an operating permit in December 2025.\n- No retirement, mothballing or ownership change turned up in either document."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AVAJDYe3bLLtlth1jiuObNnUN6k43GZkiDQa%C3%89SUogB9wbAVmhQP68a7KHpkUgigq6xlJPBQ4RMzJKFVwA8hVrc4%3D/"
+     ],
+     "verifications": [
+      {
+       "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AVAJDYe3bLLtlth1jiuObNnUN6k43GZkiDQa%C3%89SUogB9wbAVmhQP68a7KHpkUgigq6xlJPBQ4RMzJKFVwA8hVrc4%3D/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The permit says this turbine is a peaking plant, so it is not a backup unit.\n\nWhere to look:\n- Open the Colorado air permit renewal application at https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AVAJDYe3bLLtlth1jiuObNnUN6k43GZkiDQa%C3%89SUogB9wbAVmhQP68a7KHpkUgigq6xlJPBQ4RMzJKFVwA8hVrc4%3D/. In the Turbine Characteristics section for turbine CT-01 and the matching section for the second turbine, the Purpose of Equipment box checked is 'Electrical Generation - Peaking Load'. The 'Backup Load' box is not checked.\n- The same section calls each unit a '174 MW Dual-Fuel Simple Cycle Combustion Turbine', with a General Electric 7FA turbine, and gives April 2007 as the date operation began.\n- The permit's capacity figure is 174 MW. The database shows 210 MW, which is the EIA nameplate figure, so I left capacity alone."
+    }
+   },
+   "not_found": [],
+   "notes": "Both checks are done. The unit is still operating and the permit describes it as peaking load, so Backup Power stays no with the permit as its source. A planned 199 MW battery named Spindle BESS appears in the same EIA table. It is storage and is out of scope."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000403026",
+   "concern_type": "Owner(s)",
+   "question": "Is Invenergy Services LLC the right owner of Spindle Hill?",
+   "finding": "The EIA-860M table for October 2026 names Invenergy Services LLC as the owner. The air permit renewal application of 2025-12-02 names Spindle Hill Energy LLC as the company, with an Invenergy contact.",
+   "recommendation": "Leave the owner as it is. If the team wants the holding company, ask the project manager whether Spindle Hill Energy LLC should replace it, since no sale document was found.",
+   "note": "Open the permit application at https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AVAJDYe3bLLtlth1jiuObNnUN6k43GZkiDQa%C3%89SUogB9wbAVmhQP68a7KHpkUgigq6xlJPBQ4RMzJKFVwA8hVrc4%3D/ and read the Company Name line, which reads 'Spindle Hill Energy LLC'. EIA table: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 56445, Entity Name column. No document shows a closed sale, so no change is proposed.",
+   "refs": [
+    "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AVAJDYe3bLLtlth1jiuObNnUN6k43GZkiDQa%C3%89SUogB9wbAVmhQP68a7KHpkUgigq6xlJPBQ4RMzJKFVwA8hVrc4%3D/",
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {
+    "Owner(s)": "Spindle Hill Energy LLC [100%]"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026, plant 56445, generators GEN1 and GEN2 listed as operating."
+  },
+  {
+   "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AVAJDYe3bLLtlth1jiuObNnUN6k43GZkiDQa%C3%89SUogB9wbAVmhQP68a7KHpkUgigq6xlJPBQ4RMzJKFVwA8hVrc4%3D/",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Permit renewal application for 08OPWE311, filed 2025-12-02. Read from the harvested copy and run through the verifier."
+  }
+ ]
+}

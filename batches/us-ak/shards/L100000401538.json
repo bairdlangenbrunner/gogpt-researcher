@@ -1,0 +1,156 @@
+{
+ "meta": {
+  "plant_id": "L100000401538",
+  "plant_name": "Southcentral power project",
+  "state": "Alaska",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T17:17:54-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 5
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402040",
+   "unit_name": "CC10",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, header row 3. Plant 57036, generators 1 to 4 (unit code CC10), status OP, nameplate 48.8, 48.8, 48.8 and 57.5 MW, which total 203.9 MW, operating year 2013, fuel NG.\n- The planned retirement year and month columns are blank, and the unit is not on the Retired sheet. So the unit is still operating and no retirement is announced there.\n- Not found: a mothballing, retirement or owner change in any other document."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.powermag.com/southcentral-power-project-anchorage-alaska/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.powermag.com/southcentral-power-project-anchorage-alaska/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power:\n- Open the Power magazine profile at https://www.powermag.com/southcentral-power-project-anchorage-alaska/. It says the plant is a combined cycle plant tied to the Chugach dispatch center through SCADA with full automatic generation control, which is grid generation.\n- The profile does not say anything about backup or standby use. So the value stays no. The evidence is indirect, so confidence is medium."
+    }
+   },
+   "not_found": [],
+   "notes": "Still operating in the October 2026 EIA table, with no planned retirement. The owner question and the missing air permit are raised as questions."
+  }
+ ],
+ "plant_findings": {
+  "Owner(s)": {
+   "value": "Chugach Electric Association Inc [100%]",
+   "refs": [
+    "https://www.adn.com/business-economy/energy/2026/12/03/chugach-electric-inks-deal-with-hilcorp-to-extend-gas-supply-providing-temporary-relief-to-regions-crisis/",
+    "https://www.akbizmag.com/industry/energy/chugach-electric-completes-acquisition-of-mlp/"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.adn.com/business-economy/energy/2026/12/03/chugach-electric-inks-deal-with-hilcorp-to-extend-gas-supply-providing-temporary-relief-to-regions-crisis/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Anchorage Daily News story of December 4, 2026 on the Chugach and Hilcorp gas deal. The lead photo caption reads 'The natural gas-fired power plant Southcentral Power Project, owned by Chugach Electric'."
+    },
+    {
+     "url": "https://www.akbizmag.com/industry/energy/chugach-electric-completes-acquisition-of-mlp/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Alaska Business story headed 'Chugach Electric Completes Acquisition of ML&P', October 2020. It says Anchorage Municipal Light and Power customers became Chugach members."
+    }
+   ],
+   "tier": "medium",
+   "independent": true,
+   "note": "This moves the 30 percent share that Anchorage Municipal Light and Power held to Chugach.\n\nOwner:\n- Open the Anchorage Daily News story of December 4, 2026 at https://www.adn.com/business-economy/energy/2026/12/03/chugach-electric-inks-deal-with-hilcorp-to-extend-gas-supply-providing-temporary-relief-to-regions-crisis/. The caption under the lead photo reads 'The natural gas-fired power plant Southcentral Power Project, owned by Chugach Electric'. It names no other owner.\n- Open the Alaska Business story at https://www.akbizmag.com/industry/energy/chugach-electric-completes-acquisition-of-mlp/. Its headline reads 'Chugach Electric Completes Acquisition of ML&P'. The sale closed on October 30, 2020, and Municipal Light and Power no longer exists as a utility.\n- The federal 2024 annual generator survey, owner schedule, still lists Anchorage Municipal Light and Power at 30 percent for plant 57036. That entry looks carried over from before the sale, so the change also has a question card.\n- The database already holds Chugach Electric Association Inc, so no new owner is needed."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100000402040",
+   "concern_type": "Owner(s)",
+   "question": "Is Chugach now the sole owner of the Southcentral Power Project?",
+   "finding": "A December 2026 Anchorage Daily News story calls the plant owned by Chugach Electric, and Chugach bought Anchorage Municipal Light and Power in October 2020. The federal 2024 owner schedule still lists Municipal Light and Power at 30 percent.",
+   "recommendation": "Accept the change to Chugach Electric Association Inc at 100 percent. Reject it only if a Chugach financial report shows the 30 percent share went elsewhere.",
+   "note": "The Anchorage Daily News story is at https://www.adn.com/business-economy/energy/2026/12/03/chugach-electric-inks-deal-with-hilcorp-to-extend-gas-supply-providing-temporary-relief-to-regions-crisis/, photo caption. The Alaska Business story on the closing is at https://www.akbizmag.com/industry/energy/chugach-electric-completes-acquisition-of-mlp/. The federal owner schedule is in the 2024 annual survey at https://www.eia.gov/electricity/data/eia860/, sheet Ownership, plant 57036, generators 1 to 4, which list Chugach at 70 percent and Municipal Light and Power at 30 percent. Chugach stopped filing annual reports with the Securities and Exchange Commission in February 2021, so its last report there, for the third quarter of 2020, still describes the shared plant. A 2013 Anchorage Daily News story gives the original 70 and 30 percent split: https://adn.com/alaska-news/article/southcentral-power-project-under-utility-control/2013/02/08.",
+   "refs": [
+    "https://www.adn.com/business-economy/energy/2026/12/03/chugach-electric-inks-deal-with-hilcorp-to-extend-gas-supply-providing-temporary-relief-to-regions-crisis/",
+    "https://www.akbizmag.com/industry/energy/chugach-electric-completes-acquisition-of-mlp/",
+    "https://adn.com/alaska-news/article/southcentral-power-project-under-utility-control/2013/02/08"
+   ],
+   "proposed_value": {
+    "Owner(s)": "Chugach Electric Association Inc [100%]"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read plant 57036 rows."
+  },
+  {
+   "url": "https://www.powermag.com/southcentral-power-project-anchorage-alaska/",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Page text read through fetch.py."
+  },
+  {
+   "url": "https://www.akbizmag.com/industry/energy/chugach-electric-completes-acquisition-of-mlp/",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Used in a question only."
+  },
+  {
+   "url": "https://adn.com/alaska-news/article/southcentral-power-project-under-utility-control/2013/02/08",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Used in a question only."
+  },
+  {
+   "url": "https://www.adn.com/business-economy/energy/2026/12/03/chugach-electric-inks-deal-with-hilcorp-to-extend-gas-supply-providing-temporary-relief-to-regions-crisis/",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Merge step."
+  },
+  {
+   "url": "https://www.akbizmag.com/industry/energy/chugach-electric-completes-acquisition-of-mlp/",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Merge step."
+  }
+ ]
+}

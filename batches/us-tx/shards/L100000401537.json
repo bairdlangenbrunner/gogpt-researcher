@@ -1,0 +1,53 @@
+{
+ "meta": {
+  "plant_id": "L100000401537",
+  "plant_name": "Hidalgo energy center",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T10:54:18-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401955",
+   "unit_name": "CC1",
+   "findings": {},
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The EIA-860M table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), Operating sheet, lists plant 55545 generators CTG1, CTG2 and STG1 as operating, nameplate 176.6, 176.6 and 198.1 MW, operating year 2000, no planned retirement. Calpine's first quarter 2026 portfolio list (https://www.calpine.com/wp-content/uploads/2026/02/CPN-PORT-1_Q12026.pdf) shows Hidalgo Energy Center as combined cycle with a 78.5% interest, matching the owners already recorded. No retirement, mothballing or sale was found. I found no document that states whether the unit is backup power, so Backup Power is left as it is."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Loaded; rows read for plant 55545."
+  },
+  {
+   "url": "https://www.calpine.com/wp-content/uploads/2026/02/CPN-PORT-1_Q12026.pdf",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Lists Hidalgo Energy Center, combined cycle, 78.5%."
+  },
+  {
+   "url": "https://www.calpine.com/hidalgo-energy-center",
+   "used_for": [],
+   "outcome": "dead",
+   "note": "Live page returns 404; Wayback copy exists at web.archive.org/web/20240805032136/https://www.calpine.com/hidalgo-energy-center."
+  }
+ ]
+}

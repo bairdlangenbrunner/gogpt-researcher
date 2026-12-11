@@ -1,0 +1,177 @@
+{
+ "meta": {
+  "plant_id": "L100000401908",
+  "plant_name": "Ennis Power Company power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T10:59:22-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401850",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating) shows GT1 and ST1 at plant code 55223 with status (OP) Operating and no planned retirement.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2002,
+       "period": "May",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "Both rows show operating month 5, year 2002."
+      }
+     ]
+    },
+    "Capacity (MW)": {
+     "value": "418.0",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating) shows GT1 285.0 MW and ST1 133.0 MW nameplate, a total of 418.0 MW."
+    },
+    "CHP": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating) shows sector IPP Non-CHP."
+    },
+    "Turbine/Engine Technology": {
+     "value": "combined cycle",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating) shows technology Natural Gas Fired Combined Cycle."
+    },
+    "Start year": {
+     "value": "2002",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating) shows operating year 2002."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Latest Activity"
+   ],
+   "notes": "The unit is still operating, with no retirement, mothball or owner change in the October 2026 EIA table. Backup Power: I searched the EIA-860M table for October 2026 and the Central Registry open data. Neither has a field or sentence that says whether the units are backup or routine power, so no document states the value."
+  }
+ ],
+ "plant_findings": {
+  "Notes": {
+   "value": "RN100212430",
+   "refs": [
+    "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN100212430"
+   ],
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN100212430",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "This adds the Texas Commission on Environmental Quality regulated entity number on a new line at the top of Notes, above the existing text, which stays as it is.\n\nWhere to read it:\n- Open https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN100212430. This is the state's Central Registry open data, returned as JSON. The record names ENNIS POWER in Ennis, Ellis County, company ENNIS POWER COMPANY LLC, regulated entity number RN100212430. New Source Review permit 106006 is among the permits listed.\n- The agency's own websites were down after a cyber incident on December 10, 2026, so the open data was used instead."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100000401850",
+   "concern_type": "existence",
+   "question": "Are the two ERCOT gas queue entries in Ellis County new units at Ennis Power?",
+   "finding": "ERCOT entries 28INR0100 (Digital Ranch Gas, 378 MW, owner MCV 1 LLC) and 29INR0264 (Victory Ellis Gas, 465.92 MW, owner Victory Ellis LLC) are in Ellis County. Neither names Ennis Power Company or its owner.",
+   "recommendation": "Treat them as separate projects and leave this plant alone. Settle them in the Texas queue answers.",
+   "note": "The harvest matched them only by county. Their owners and project names differ from this plant. I did not open the ERCOT report at https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933 again. Public Utility Commission dockets 53101 and 55351 for Ennis Power Company were not opened, so I cannot say what they cover.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)",
+    "CHP",
+    "Turbine/Engine Technology",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026, plant 55223."
+  },
+  {
+   "url": "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN100212430",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "verified",
+   "note": "Central Registry open data."
+  }
+ ]
+}

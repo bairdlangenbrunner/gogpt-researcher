@@ -1,0 +1,313 @@
+[
+ {
+  "id": "dep-titlev-list",
+  "role": "permit_record",
+  "name": "Maine DEP Title V (major source) air license list, every finalized license and amendment",
+  "url": "https://www.maine.gov/tools/whatsnew/index.php?topic=DEP+Title+V",
+  "what": "The complete public list of major source air licenses (9 pages on 2026-12-10): facility, county, town, license number linked to the PDF under /dep/ftp/AIR/licenses/titlev/, and date effective. scopes/us-me/harvest_permits.py reads every page, matches facilities to GEM plants and downloads the newest licenses. Searched by name for every GEM plant and every lead. The searchable front page is https://www.maine.gov/dep/air/licensing/major-source-list.html.",
+  "proof": {
+   "kind": "table",
+   "expect": "Facility Name",
+   "min_rows": 8
+  }
+ },
+ {
+  "id": "dep-minor-list",
+  "role": "permit_record",
+  "name": "Maine DEP Chapter 115 (minor source) air license list, every finalized license and amendment",
+  "url": "https://www.maine.gov/tools/whatsnew/index.php?topic=DEP+Minor+Source",
+  "what": "The complete public list of minor source air licenses (15 pages on 2026-12-10), same columns, PDFs under /dep/ftp/AIR/licenses/ch115/. Data center emergency generator fleets and small peakers sit here (for example JGT2 Redevelopment, license A-1177-71-A-N, a synthetic minor source). harvest_permits.py reads every page. The front page is https://www.maine.gov/dep/air/licensing/minor-source-list.html.",
+  "proof": {
+   "kind": "table",
+   "expect": "Facility Name",
+   "min_rows": 8
+  }
+ },
+ {
+  "id": "dep-license-pdf",
+  "role": "permit_record",
+  "name": "One Maine DEP air license PDF (proof that license documents download)",
+  "url": "https://www.maine.gov/dep/ftp/AIR/licenses/titlev/A0333NSR07M.pdf",
+  "what": "A sample license PDF from the Title V list. Every license address on the lists has the same form, a direct PDF with a text layer.",
+  "proof": {
+   "kind": "pdf"
+  }
+ },
+ {
+  "id": "dep-project-folders",
+  "role": "permit_record",
+  "name": "Maine DEP major project folders (application files for large site law and air projects)",
+  "url": "https://www.maine.gov/dep/ftp/projects/",
+  "what": "An Apache directory of project folders (jay-data, twin-energy, hartland-solar, sprague-searsport, kingfish, three-corners and others). The jay-data folder held the JGT2 Redevelopment data center plan set and balance sheet on 2026-12-10. harvest_permits.py lists the folders and the sweep opens the folder of every lead. Files are direct PDFs.",
+  "proof": {
+   "kind": "html",
+   "expect": "Index of /dep/ftp/projects"
+  }
+ },
+ {
+  "id": "dep-major-projects",
+  "role": "permit_record",
+  "name": "Maine DEP Major Projects Before the Department",
+  "url": "https://www.maine.gov/dep/projects.html",
+  "what": "The Department's list of significant proposals (land, waste, spills, air), each with a project page. Lists JGT2 Redevelopment, LLC, Data Center, Jay and Twin Energy, LLC, Rumford and Roxbury. harvest_permits.py reads the page.",
+  "proof": {
+   "kind": "html",
+   "expect": "Major Projects"
+  }
+ },
+ {
+  "id": "dep-air-data",
+  "role": "permit_record",
+  "name": "Maine DEP air emissions inventory data folder",
+  "url": "https://www.maine.gov/dep/ftp/AIR/DATA/",
+  "what": "Annual emissions inventory files by source (source number, fuel, throughput). Cross-checks which units a licensed plant runs.",
+  "proof": {
+   "kind": "html",
+   "expect": "Index of"
+  }
+ },
+ {
+  "id": "dep-comment",
+  "role": "permit_notices",
+  "name": "Maine DEP Opportunity for Comment (draft air licenses and other items open for comment)",
+  "url": "https://www.maine.gov/dep/comment/index.html",
+  "what": "Every DEP item open for public comment, with air items linking to /dep/air/permits/comment.html?id=... (a draft Part 70 renewal for ReGenerate Stratton LLC was listed on 2026-12-10). The notice feed shows only items at the comment stage, so the license lists above are the complete record. harvest_permits.py reads the page; the email list at /dep/subscribe/index.html sends the same notices.",
+  "proof": {
+   "kind": "html",
+   "expect": "Opportunity for Comment"
+  }
+ },
+ {
+  "id": "dep-bep",
+  "role": "permit_notices",
+  "name": "Maine Board of Environmental Protection agendas and decisions (appeals and major site law and air items)",
+  "url": "https://www.maine.gov/dep/bep/index.html",
+  "what": "The Board hears appeals and takes major projects (the Jay data center site location amendment can reach it). Agendas and packets are PDF links.",
+  "proof": {
+   "kind": "html",
+   "expect": "Board"
+  }
+ },
+ {
+  "id": "mpuc-cqm-case",
+  "name": "Maine Public Utilities Commission CQM case page (case 2026-00142, the data center inquiry)",
+  "url": "https://mpuc-cms.maine.gov/CQM.Public.WebUI/Common/CaseMaster.aspx?CaseNumber=2026-00142",
+  "what": "Every Commission case, with the filings table. Case 2026-00142 is the informal investigation of large data centers opened 2026-05-27 (comments by Versant, Unitil, Summit Natural Gas and others). scopes/us-me/harvest_psc.py walks the case list since 2025-01-01, keeps generation, large load, power contract and plant owner cases, and reads each case page and filing page.",
+  "proof": {
+   "kind": "html",
+   "expect": "Case Title"
+  },
+  "human_wall": "The documents attached to a filing open through a browser popup (OpenDocument, ViewDoc.aspx) that returned an empty page to curl, a cookie session and the Chrome page load on 2026-12-10. A person, or the supervised Chrome step, opens a filing page (MatterFilingItem.aspx) and clicks the document title to save a PDF for any case the sweep needs. The case and filing addresses themselves are citable."
+ },
+ {
+  "id": "mpuc-case-list",
+  "name": "Maine PUC case list (all cases started since a date)",
+  "url": "https://mpuc-cms.maine.gov/CQM.Public.WebUI/Common/AdvanceSearch.aspx?MC=1&FRM=0&SDF=01/01/2026",
+  "what": "The grid of every case started since the date, 20 a page, newest first, with type, utility, status and title. The form's title field does not filter, so harvest_psc.py pages through with the Next postback.",
+  "proof": {
+   "kind": "table",
+   "expect": "Case Title",
+   "min_rows": 5
+  }
+ },
+ {
+  "id": "maine-lupc",
+  "role": "local_records",
+  "name": "Maine Land Use Planning Commission (unorganized territory permits and rezonings)",
+  "url": "https://www.maine.gov/dacf/lupc/",
+  "what": "Permits and rezonings for the unorganized townships (northern and western Maine), where wind, solar and some gas or data center sites sit. Not scripted.",
+  "proof": {
+   "kind": "html",
+   "expect": "Land Use Planning Commission"
+  },
+  "human_wall": "The Commission's project and hearing lists are separate pages that were not scripted. A person searches the Commission's applications and hearing notices by project name for each lead in an unorganized township."
+ },
+ {
+  "id": "local-westbrook",
+  "role": "local_records",
+  "name": "Westbrook city council and boards (CivicPlus Agenda Center)",
+  "url": "https://www.westbrookmaine.gov/AgendaCenter",
+  "what": "scopes/us-me/harvest_local.py reads every agenda, packet and minutes file since 2024-01-01 (about 70 meeting rows on the first page alone) and searches each for every GEM plant and lead name. Westbrook Energy Center is the GEM plant here.",
+  "proof": {
+   "kind": "html",
+   "expect": "Agenda"
+  }
+ },
+ {
+  "id": "local-veazie",
+  "role": "local_records",
+  "name": "Veazie town council and boards (CivicPlus Agenda Center)",
+  "url": "https://www.veazie.net/AgendaCenter",
+  "what": "Veazie holds the Maine Independence station (Casco Bay Energy). Read by harvest_local.py.",
+  "proof": {
+   "kind": "html",
+   "expect": "Agenda"
+  }
+ },
+ {
+  "id": "local-wiscasset",
+  "role": "local_records",
+  "name": "Wiscasset select board and boards (CivicPlus Agenda Center)",
+  "url": "https://www.wiscasset.gov/AgendaCenter",
+  "what": "Wiscasset (the former Maine Yankee and Wiscasset Mill sites). Read by harvest_local.py.",
+  "proof": {
+   "kind": "html",
+   "expect": "Agenda"
+  }
+ },
+ {
+  "id": "local-lewiston",
+  "role": "local_records",
+  "name": "Lewiston city council and boards (CivicPlus Agenda Center)",
+  "url": "https://www.lewistonmaine.gov/AgendaCenter",
+  "what": "Lewiston, on the Androscoggin River near the Jay and Rumford mills. Read by harvest_local.py.",
+  "proof": {
+   "kind": "html",
+   "expect": "Agenda"
+  }
+ },
+ {
+  "id": "local-jay",
+  "role": "local_records",
+  "name": "Jay select board and planning board documents (JGT2 data center, former Androscoggin mill)",
+  "url": "https://www.jay-maine.org/planning-board",
+  "what": "The Jay planning board page lists agenda and minutes PDFs under wp-content/uploads. The JGT2 Redevelopment data center and the mill's three gas turbines (GEM: Androscoggin energy center, retired) are the leads. Read by harvest_local.py; the select board page is opened by name.",
+  "proof": {
+   "kind": "html",
+   "expect": "Planning"
+  }
+ },
+ {
+  "id": "local-rumford",
+  "role": "local_records",
+  "name": "Rumford select board and planning board documents (Rumford Power, the paper mill)",
+  "url": "https://rumfordme.org/planning-board/",
+  "what": "Rumford's WordPress page lists planning board files. Twin Energy, LLC (Rumford and Roxbury) is a DEP major project in the town. Read by harvest_local.py.",
+  "proof": {
+   "kind": "html",
+   "expect": "Planning"
+  }
+ },
+ {
+  "id": "local-bucksport",
+  "role": "local_records",
+  "name": "Bucksport town council and planning board agendas and minutes (Bucksport Generation, former mill site)",
+  "url": "https://www.bucksportmaine.gov/government/boards___committees/planning_board/agendas___minutes.php",
+  "what": "Revize pages with document links under /Document_Center/. Read by harvest_local.py, which finds no links in the static page (see the human wall).",
+  "proof": {
+   "kind": "html",
+   "expect": "Planning Board"
+  },
+  "human_wall": "The page loads but its agenda and minutes list is drawn by scripts, so curl and harvest_local.py find no file links on 2026-12-10. A person, or the supervised Chrome step, opens the planning board and town council agenda pages and saves the files that name Bucksport Generation or a lead."
+ },
+ {
+  "id": "local-yarmouth",
+  "role": "local_records",
+  "name": "Yarmouth planning board agendas and backup materials (Wyman station site)",
+  "url": "https://yarmouth.me.us/government/boards_and_committees/planning_board/index.php",
+  "what": "The page that lists Planning Board Agendas and Backup Materials. Read by harvest_local.py.",
+  "proof": {
+   "kind": "html",
+   "expect": "Planning Board"
+  },
+  "human_wall": "Orrington, Baileyville, Portland, South Portland and Auburn were not scripted: orringtonmaine.org and orringtonmaine.gov did not connect through curl or the fetch ladder, auburnmaine.gov answers /AgendaCenter 404, and Portland posts agendas on another host. A person or the Chrome step opens each town's meeting page and searches it for the leads in its town."
+ },
+ {
+  "id": "market ISO-NE",
+  "name": "ISO New England interconnection request queue (public queue file and the older IRTT report)",
+  "url": "https://www.iso-ne.com/system-planning/interconnection-service/interconnection-request-queue/",
+  "what": "No pull_queues.py reader exists for ISO New England, so scopes/us-me/read_isone_queue.py reads the public workbook https://www.iso-ne.com/static-assets/documents/100042/interconnection-cluster-public-queue.xlsx (sheet Public Queue, header row 3; no sign-in) and lists every Maine row. On 2026-12-10 Maine held 16 requests, all solar, wind or battery (including a 150 MW solar request at the Androscoggin Energy Center 115 kV substation in Oxford County, C2026-L-004, and 800 MW and 400 MW wind requests at a proposed Haynesville 345 kV substation in Aroostook County). No gas or oil request. Older requests are in the IRTT report at https://irtt.iso-ne.com/reports/external. Batteries are never staged.",
+  "proof": {
+   "kind": "html",
+   "expect": "Interconnection"
+  }
+ },
+ {
+  "id": "iso-ne-queue-file",
+  "name": "ISO New England public queue workbook (Maine rows)",
+  "url": "https://www.iso-ne.com/static-assets/documents/100042/interconnection-cluster-public-queue.xlsx",
+  "what": "The workbook itself, read by read_isone_queue.py.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "iso-ne-celt",
+  "name": "ISO New England 2026 CELT forecast and large load forecast",
+  "url": "https://www.iso-ne.com/about/where-we-are-going/regional-electricity-outlook/celt-report/",
+  "what": "Regional planning context: the 2026 to 2035 forecast, the first large load (data center) forecast and the Regional Energy Shortfall Threshold reports. Not a plan for one state. Read for the New England gas fleet outlook and for large load totals by state.",
+  "proof": {
+   "kind": "html",
+   "expect": "CELT"
+  }
+ },
+ {
+  "id": "maine-doer",
+  "name": "Maine Department of Energy Resources (Maine Energy Plan, Data Center Advisory Council)",
+  "url": "https://www.maine.gov/energy/datacentercouncil",
+  "what": "The Data Center Advisory Council (created by executive order 2026-04-29) meeting slides, energy and economy papers and the DOER letter asking utilities how a large data center would get electric or gas service. The Maine Energy Plan 2025 and the January 2027 update are on https://www.maine.gov/energy/studies-reports-working-groups/current-studies-working-groups/energyplan2040.",
+  "proof": {
+   "kind": "html",
+   "expect": "Data Center"
+  }
+ },
+ {
+  "id": "epa-echo",
+  "name": "EPA ECHO air facility list for Maine, as a cross-check",
+  "url": "https://echodata.epa.gov/echo/air_rest_services.get_facilities",
+  "what": "harvest_permits.py reads the Maine power facility list (11 rows on 2026-12-10, among them Bucksport Generation, Casco Bay Energy, FPL Energy Wyman, Rumford Power and Westbrook Energy Center). A cross-check on the DEP lists, never the only record.",
+  "proof": {
+   "kind": "json",
+   "expect": "Results"
+  }
+ },
+ {
+  "id": "eia-860m",
+  "name": "EIA-860M monthly generator inventory",
+  "url": "https://www.eia.gov/electricity/data/eia860m/",
+  "what": "match_ids.py joins the newest monthly file to the export and lists EIA plants GEM lacks (gate ids_followup).",
+  "proof": {
+   "kind": "html",
+   "expect": "860M"
+  }
+ },
+ {
+  "id": "data-centers",
+  "name": "Data center backup generator fleets and on-site gas",
+  "url": "https://www.maine.gov/dep/projects.html",
+  "what": "data_center_fleets.py --state Maine lists every data center site from the permit harvest, ECHO and the local records with its summed backup engine nameplate. The lead is the JGT2 Redevelopment data center at the former Androscoggin mill in Jay: two 3.25 MW diesel standby generators in the November 2026 air license application, and the mill's existing gas turbines. A site at 50 MW or more, or with generators and an unknown size, is an add and is answered in coverage.json under data_centers.",
+  "proof": {
+   "kind": "html",
+   "expect": "Data Center"
+  }
+ },
+ {
+  "id": "captive-lng",
+  "name": "Captive LNG workbook and the LNG tracker download",
+  "url": "https://globalenergymonitor.org/projects/global-gas-infrastructure-tracker/",
+  "what": "captive_lng.py --state Maine joins the LNG team's workbook to Maine plants and writes work/captive_me.json. Do not cite the tracker page.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "irp-plans",
+  "name": "Maine resource plans",
+  "url": "https://www.maine.gov/energy/studies-reports-working-groups/current-studies-working-groups/energyplan2040",
+  "what": "Use scopes/us-me/irp_plans.json. Maine's utilities (CMP, Versant) are wires companies with no generation, and generation owners file no plan with the Commission, so the planning documents are the state energy plan, ISO-NE planning and the data center inquiry filings. Gaps are listed in the file.",
+  "proof": {
+   "kind": "html",
+   "expect": "Energy"
+  }
+ },
+ {
+  "id": "business-registry",
+  "name": "Maine Secretary of State corporate records (apps3.web.maine.gov ICRS)",
+  "url": "https://apps3.web.maine.gov/nei-sos-icrs/ICRS?MainPage=x",
+  "what": "Owner names and project company officers for a new project (for example JGT2 Redevelopment, LLC). Not scripted.",
+  "proof": {
+   "kind": "html"
+  },
+  "human_wall": "The search is a form with a CAPTCHA. A person looks up each project company a lead names."
+ }
+]

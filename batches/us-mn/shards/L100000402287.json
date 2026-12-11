@@ -1,0 +1,145 @@
+{
+ "meta": {
+  "plant_id": "L100000402287",
+  "plant_name": "Mankato energy center",
+  "state": "Minnesota",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T13:45:55-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402000",
+   "unit_name": "MKST",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://comment.pca.state.mn.us/mankato-energy-center-air-permit"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://comment.pca.state.mn.us/mankato-energy-center-air-permit",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Operating status check.\n\nStatus:\n- Open the EIA-860M file for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating. Plant 56104, generators CTG1, CTG2 and STG1 read Status OP and no planned retirement year.\n- The Minnesota Pollution Control Agency public notice at https://comment.pca.state.mn.us/mankato-energy-center-air-permit describes a draft air permit that reissues the permit for the facility, whose main processes are combined cycle gas turbines."
+    },
+    "Owner(s)": {
+     "value": "MEC Holdings LLC [100%]",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://puc.eip.mn.gov/web/project/26158"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://puc.eip.mn.gov/web/project/26158",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Replacement source for the dead Onward Energy link.\n\nOwner:\n- In the EIA-860M file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, the Entity Name for plant 56104 reads MEC Holdings, LLC.\n- A Public Utilities Commission project page at https://puc.eip.mn.gov/web/project/26158, in the Applicant field and the project description, says Mankato Energy Center, LLC is a wholly owned subsidiary of Onward Energy Holdings, LLC. That page is about a battery project at the site, but it shows who controls the entity.\n- No single document names MEC Holdings LLC and states the 100 percent share, so this is medium."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://comment.pca.state.mn.us/mankato-energy-center-air-permit"
+     ],
+     "verifications": [
+      {
+       "url": "https://comment.pca.state.mn.us/mankato-energy-center-air-permit",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power.\n\nWhat the document says:\n- The Minnesota Pollution Control Agency notice at https://comment.pca.state.mn.us/mankato-energy-center-air-permit says the facility is a power generation facility whose main processes are combined cycle gas turbines. It does not describe any use as backup power for a single site.\n- The earlier air permit lists a small 2.5 MW emergency diesel engine, which serves the plant itself.\n- No document says the word no. The value is an inference."
+    }
+   },
+   "not_found": [],
+   "notes": "Still operating. No retirement, mothballing or sale found. EIA capacities of 188.7, 192.1 and 360.0 MW sum to 740.8 MW, matching GEM."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Read the file, plant 56104."
+  },
+  {
+   "url": "https://comment.pca.state.mn.us/mankato-energy-center-air-permit",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Agency public notice page."
+  },
+  {
+   "url": "https://puc.eip.mn.gov/web/project/26158",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Commission project page for the battery docket."
+  },
+  {
+   "url": "https://webapp.pca.state.mn.us/wimn/site/95792/owners",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "failed",
+   "note": "The link checker's real Chrome step opened this address on December 9, 2026, but what it returned does not show the value (it holds the agency's check page or an empty frame). The same record was read from the copy the Chrome harvest saved, so it is not cited as a link."
+  },
+  {
+   "url": "https://www.onwardenergy.com/view-all-projects/",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "dead",
+   "note": "Brief lists it as gone. Replacement above. The Wayback Machine lookup on December 9, 2026 found saved copies; one is listed below as verified."
+  },
+  {
+   "url": "https://web.archive.org/web/20240613223816/https://www.onwardenergy.com/view-all-projects/",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy of the Onward Energy project list from June 2024. The link checker passed it on \"Mankato\". The live page is gone."
+  }
+ ]
+}

@@ -1,0 +1,455 @@
+{
+ "meta": {
+  "task": "tn-datacenters-permits",
+  "model": "claude-sonnet-5-5",
+  "generated": "2026-12-10T12:50:25",
+  "done": true,
+  "urls_attempted": 32,
+  "urls_verified": 30,
+  "searched": [
+   "Read news coverage of the Shelby County Health Department permit for xAI Colossus 1 (15 Solar SMT-130 turbines, July 2, 2025) and a clean energy group's April 2025 comment letter that quotes the application and the health department review.",
+   "Read the December 15, 2025 news report on the Memphis and Shelby County Air Pollution Control Board dismissing the appeal of the Colossus 1 permit as moot.",
+   "Searched for a Shelby County permit for the second xAI site at 5420 Tulane Road and found only the Mississippi plant at Southaven that is meant to power it.",
+   "Read the Project River reports from NewsChannel 9, the Third Act Tennessee summary, and the September 15, 2026 Cleveland Planning Commission minutes.",
+   "Read the Hixson Data Center reports for McMinnville and the Tennessee Lookout and WSMV stories on the McMinnville moratorium.",
+   "Read the Tennessee Lookout story on the 2026 self-generation law for data centers.",
+   "Read a December 2024 Wayback copy of the Tennessee Division of Air Pollution Control notice for two emergency generator sets at the Meta data center in Gallatin.",
+   "Read the current Shelby County Health Department public notice page and its December 1, 2026 notice, the Nashville public health notices of November 2026, the Chattanooga-Hamilton County notices of July and October 2026, and the Knox County November 18, 2026 board agenda.",
+   "Read the EPA Region 4 Tennessee permitting page, its proposed Title V permits page and its PSD applications page.",
+   "Queried the EPA ECHO air facility service for 27 Tennessee Valley Authority facilities.",
+   "Read the Tennessee air permit viewer pages for Woolhawk LLC (the Meta data center in Gallatin): permit 482434, the two exemption permits, and downloaded the permit, the emission summary, the calculations and the application of permit 482434.",
+   "Searched the Tennessee air permit viewer for Woolhawk, Meta Platforms, Google, data center, Datacenter, Hixson and Wright; only Woolhawk is a data center, and no Project River or Hixson permit exists.",
+   "Read the permit pages and document lists of all 13 permits at the 12 Tennessee Valley Authority sites the harvest could not match, and opened four of them to check the equipment.",
+   "Read the Cleveland Planning Commission minutes of September 15, 2026 and the Gallatin City Council agenda of November 3, 2026 for local records."
+  ]
+ },
+ "newplants": [],
+ "newunits": [],
+ "monitor": [
+  {
+   "plant_name": "Meta Gallatin Data Center power station",
+   "gem_plant_id": "",
+   "watch_case": "under_threshold",
+   "recheck_by": "2027-06",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Woolhawk LLC [100%]",
+   "capacity_mw": "45.5",
+   "refs": {
+    "links": [
+     "https://dataviewers.tdec.tn.gov/dataviewers/BGAPC.GET_DOCUMENTS?p_file=615244303598874104",
+     "https://dataviewers.tdec.tn.gov/dataviewers/BGAPC.GET_DOCUMENTS?p_file=615495340600259800"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://dataviewers.tdec.tn.gov/dataviewers/BGAPC.GET_DOCUMENTS?p_file=615244303598874104",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Tennessee Division of Air Pollution Control permit 482434 of October 4, 2024 for Woolhawk LLC, One Meta Loop, Gallatin. Section V, source 01, says 15 emergency generator engines (12 in Group 1, 1 in Group 2, 2 in Group 3) back up the data center and burn diesel or renewable diesel. Table 2 on page 11 gives each engine's carbon monoxide limit of 25.04, 8.53 and 20.95 pounds per hour at 3.5 grams per kilowatt hour."
+    },
+    {
+     "url": "https://dataviewers.tdec.tn.gov/dataviewers/BGAPC.GET_DOCUMENTS?p_file=615495340600259800",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Permit summary of October 4, 2024. The first page says Group 1 falls from 21 to 12 engines, Group 2 from 2 to 1, and two Group 3 engines are added. The emission table lists 12 Group 1, one Group 2 and two Group 3 engines."
+    }
+   ],
+   "researcher_notes": "This is a data center backup engine fleet at the Meta campus in Gallatin, Sumner County. Permit 482434 of October 4, 2024 covers 15 diesel emergency engines (Section V, source 01). The permit keeps each engine's rating confidential, so the nameplate is worked out from Table 2 on page 11. Each engine's carbon monoxide limit divided by the 3.5 grams per kilowatt hour standard gives 3,245 kilowatts for each of the 12 Group 1 engines, 1,105 kilowatts for the Group 2 engine and 2,715 kilowatts for each of the 2 Group 3 engines. The sum is about 45.5 megawatts. That is engine output, so the electrical figure is a little lower. It is under the 50 megawatt line, so the site is watched, not added. A first permit allowed 23 engines but 10 were never installed and were dropped in 2024. The campus is built in stages, with 4 of up to 12 buildings reported, so a later permit could take the sum over 50 megawatts. Recheck the Tennessee air permit viewer for facility 83-0526 in June 2027. Searched the viewer by the names Meta Platforms and Woolhawk. The permit page is https://dataviewers.tdec.tn.gov/dataviewers/f?p=19031:34051:::::P34051_PERMIT_ID:99205."
+  },
+  {
+   "plant_name": "Hixson Data Center power station",
+   "gem_plant_id": "",
+   "watch_case": "under_threshold",
+   "recheck_by": "2027-06",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "",
+   "capacity_mw": "25",
+   "refs": {
+    "links": [
+     "https://baxtel.com/news/25mw-ai-data-center-planned-for-mcminnville",
+     "https://tennesseelookout.com/2026/06/15/local-tennessee-officials-are-putting-data-center-plans-on-ice-to-consider-regulations/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://baxtel.com/news/25mw-ai-data-center-planned-for-mcminnville",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A Baxtel news story on the 25 MW Hixson Data Center in McMinnville, Warren County. It says the campus will include diesel backup generators and 30 MW of Bloom Energy solid oxide fuel cells that run on natural gas, and a 25MW battery system."
+    },
+    {
+     "url": "https://tennesseelookout.com/2026/06/15/local-tennessee-officials-are-putting-data-center-plans-on-ice-to-consider-regulations/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A Tennessee Lookout story of June 15, 2026. It says the McMinnville data center would have a 25 megawatt output powered by natural gas and diesel generators and that McMinnville passed an 18 month moratorium on June 9."
+    }
+   ],
+   "researcher_notes": "The Hixson Data Center is a proposed 25 MW campus in McMinnville. The developer's site, as quoted by Baxtel, names natural gas and diesel generators and fuel cells, but no generator count or size. The campus is under 50 MW, has no air permit (searched the Tennessee air permit viewer for Hixson, none) and McMinnville passed an 18 month moratorium on data center permits on June 9, 2026. Recheck in June 2027 for a generator count, an air permit or the end of the moratorium."
+  }
+ ],
+ "qa": [],
+ "coverage": {
+  "sources": {
+   "tdec-air-viewer": {
+    "status": "searched",
+    "how": "Searched the viewer by name for Woolhawk, Meta Platforms, Google, data center, Datacenter, Hixson and Wright, then read the permit pages of Woolhawk and of the 12 Tennessee Valley Authority sites the harvest left unmatched, and downloaded the Woolhawk permit, summary, calculations and application.",
+    "found": "Woolhawk LLC has permit 482434 for 15 diesel emergency engines, about 45.5 MW. No permit exists for Project River or Hixson. The 12 unmatched TVA sites hold only small emergency engines, an air curtain incinerator, paint booths, a concrete plant, startup boilers and a propane generator of 43.5 horsepower. None is a gas or oil plant. The viewer gave a captcha at 9:15 and again at 10:45 for the harvester, and answered only after that.",
+    "read": [
+     "https://dataviewers.tdec.tn.gov/dataviewers/f?p=19031:34051:::::P34051_PERMIT_ID:99205",
+     "https://dataviewers.tdec.tn.gov/dataviewers/f?p=19031:34051:::::P34051_PERMIT_ID:99620",
+     "https://dataviewers.tdec.tn.gov/dataviewers/f?p=19031:34051:::::P34051_PERMIT_ID:100592",
+     "https://dataviewers.tdec.tn.gov/dataviewers/f?p=19031:34051:::::P34051_PERMIT_ID:99128",
+     "https://dataviewers.tdec.tn.gov/dataviewers/f?p=19031:34051:::::P34051_PERMIT_ID:98708",
+     "https://dataviewers.tdec.tn.gov/dataviewers/f?p=19031:34051:::::P34051_PERMIT_ID:99842",
+     "https://dataviewers.tdec.tn.gov/dataviewers/f?p=19031:34051:::::P34051_PERMIT_ID:67866",
+     "https://dataviewers.tdec.tn.gov/dataviewers/BGAPC.GET_DOCUMENTS?p_file=615244303598874104"
+    ],
+    "date": "2026-12-10"
+   },
+   "tdec-air-notices": {
+    "status": "searched",
+    "how": "Read the notice list and a Wayback copy of the Woolhawk notice.",
+    "found": "The only data center notice is Woolhawk, two more emergency engines in 2024. No notice names a gas or oil plant.",
+    "read": [
+     "https://web.archive.org/web/20241220085944/https://www.tn.gov/content/dam/tn/environment/air/documents/publicnotices/apc_ppo-woolhawk-llc-982434.pdf",
+     "scopes/us-tn/work/permits/_notices.md"
+    ],
+    "date": "2026-12-10"
+   },
+   "schd-permit-record": {
+    "status": "searched",
+    "how": "Read the public notice page and the December 1, 2026 notice, and took the Colossus 1 application figures from a clean energy group's comment letter and the appeal story. The department posts no archive and no search.",
+    "found": "No xAI or Allen permit file is posted. The notice lists only a tissue machine upgrade and a 750 kW diesel engine at a gas storage site. A public records request is the only way to read the Colossus 1 permit file.",
+    "read": [
+     "https://www.shelbytnhealth.com/310/Air-Pollution-Control-Public-Notices",
+     "https://www.shelbytnhealth.com/DocumentCenter/View/7987",
+     "https://cleanenergy.org/wp-content/uploads/SACE-SCHD-xAI-Comments-2025-04-30.pdf",
+     "https://www.yahoo.com/news/articles/memphis-board-dismisses-appeal-xai-221643600.html"
+    ],
+    "date": "2026-12-10",
+    "human_wall": "A person sends a Tennessee Public Records Act request to the Shelby County Health Department Pollution Control Section for the xAI and Allen permit files."
+   },
+   "schd-notices": {
+    "status": "searched",
+    "how": "Read the notice page and the December 1, 2026 notice.",
+    "found": "No generation plant in the current notices.",
+    "read": [
+     "https://www.shelbytnhealth.com/DocumentCenter/View/7987"
+    ],
+    "date": "2026-12-10"
+   },
+   "knox-air-permits": {
+    "status": "searched",
+    "how": "Read the Knox County board agenda of November 18, 2026 and the notice list.",
+    "found": "No power plant or data center item. Knox County holds no GEM plant.",
+    "read": [
+     "https://www.knoxcounty.org/airquality/pdfs/notices2026/20261118KCAPCBoardMeetingAgenda.pdf"
+    ],
+    "date": "2026-12-10"
+   },
+   "knox-air-notices": {
+    "status": "searched",
+    "how": "Read the notice list.",
+    "found": "No generation notice in 2026.",
+    "read": [
+     "scopes/us-tn/work/permits/_notices.md"
+    ],
+    "date": "2026-12-10"
+   },
+   "apcb-permits": {
+    "status": "searched",
+    "how": "Read the Chattanooga-Hamilton County notices of July and October 2026.",
+    "found": "A butane and propane transfer terminal and a gasoline station only.",
+    "read": [
+     "https://apcb.org/rail-renewables-llc-notice-of-public-comment-period-and-opportunity-for-public-hearing/",
+     "https://apcb.org/surya-group-llc-notice-of-public-comment-period-and-opportunity-for-public-hearing-for-a-proposed-permitting-action/"
+    ],
+    "date": "2026-12-10"
+   },
+   "apcb-notices": {
+    "status": "searched",
+    "how": "Read the same two notices.",
+    "found": "No generation plant.",
+    "read": [
+     "https://apcb.org/public-notice-announcements/"
+    ],
+    "date": "2026-12-10"
+   },
+   "nashville-air-permits": {
+    "status": "searched",
+    "how": "Read the Nashville public health notices of November 6 and 13, 2026.",
+    "found": "A Vanderbilt boiler is in the Title V notice. The construction notices attach lists that were not read.",
+    "read": [
+     "https://www.nashville.gov/departments/health/news/public-notice-part-70-operating-permit"
+    ],
+    "date": "2026-12-10"
+   },
+   "nashville-air-notices": {
+    "status": "searched",
+    "how": "Read the same notices.",
+    "found": "No generation plant found; attached lists not read.",
+    "read": [
+     "https://www.nashville.gov/departments/health/news/public-notice-applications-construct-or-modify-air-pollution-source-104"
+    ],
+    "date": "2026-12-10"
+   },
+   "epa-echo": {
+    "status": "searched",
+    "how": "Queried the EPA ECHO air service for Tennessee Valley Authority facilities and for Woolhawk.",
+    "found": "27 TVA facilities with industry codes; Woolhawk is registry 110071435102. ECHO gives no equipment lists.",
+    "read": [
+     "https://echodata.epa.gov/echo/air_rest_services.get_facilities?output=JSON&p_st=TN&p_fn=Tennessee%20Valley%20Authority"
+    ],
+    "date": "2026-12-10"
+   },
+   "epa-region4-title5": {
+    "status": "searched",
+    "how": "Read the EPA Region 4 Tennessee page, its proposed Title V permits page and its PSD applications page.",
+    "found": "No Tennessee proposed Title V permit or PSD application for a gas or oil plant is listed.",
+    "read": [
+     "https://www.epa.gov/caa-permitting/clean-air-act-permitting-tennessee",
+     "https://www.epa.gov/caa-permitting/region-4-proposed-title-v-permits-and-state-contacts",
+     "https://www.epa.gov/caa-permitting/psd-permit-activity-region-4"
+    ],
+    "date": "2026-12-10"
+   },
+   "data-centers": {
+    "status": "searched",
+    "how": "Searched news for Tennessee data centers with on-site gas or diesel generation and read the self-generation law story.",
+    "found": "Colossus 1, Project River, Meta Gallatin, Hixson and the Mississippi plant for xAI. Project MidSpan in Bradley County names 300 MW of power but no generation.",
+    "read": [
+     "https://tennesseelookout.com/2026/04/28/tennessee-bill-gives-data-centers-ability-to-self-power-with-limited-regulation/",
+     "https://tennesseelookout.com/2026/06/15/local-tennessee-officials-are-putting-data-center-plans-on-ice-to-consider-regulations/",
+     "https://thirdact.org/tennessee/2026/11/14/tn-data-center-spotlight-on-bradley-county-projects/"
+    ],
+    "date": "2026-12-10"
+   },
+   "xai-record": {
+    "status": "searched",
+    "how": "Read the xAI permit coverage and the December 2025 appeal ruling.",
+    "found": "15 permitted turbines at Colossus 1; the second site is powered from Mississippi.",
+    "read": [
+     "https://techcrunch.com/2025/07/03/xai-gets-permits-for-15-natural-gas-generators-at-memphis-data-center/",
+     "https://cleanenergy.org/wp-content/uploads/SACE-SCHD-xAI-Comments-2025-04-30.pdf",
+     "https://www.yahoo.com/news/articles/memphis-board-dismisses-appeal-xai-221643600.html"
+    ],
+    "date": "2026-12-10"
+   },
+   "local-records": {
+    "status": "searched",
+    "how": "Read the local records harvest, then opened Cleveland, Gallatin and Bradley County records by hand.",
+    "found": "Records name Project River and a Gallatin data center moratorium. No local record names a gas or oil unit count.",
+    "read": [
+     "batches/us-tn/harvest/local_records.json",
+     "https://www.clevelandtn.gov/AgendaCenter/ViewFile/Minutes/_09152026-870",
+     "https://www.gallatintn.gov/AgendaCenter/ViewFile/Agenda/_11032026-1008"
+    ],
+    "date": "2026-12-10"
+   },
+   "local-cleveland": {
+    "status": "searched",
+    "how": "Read the Cleveland Planning Commission minutes of September 15, 2026 and the council and board of zoning appeals agendas.",
+    "found": "The minutes say Project River was held for a special meeting on September 21 with no vote. No later record.",
+    "read": [
+     "https://www.clevelandtn.gov/AgendaCenter/ViewFile/Minutes/_09152026-870"
+    ],
+    "date": "2026-12-10"
+   },
+   "local-bradley": {
+    "status": "searched",
+    "how": "Read news reports of the April 20, 2026 county rule and the lawsuit; the county site was not reached.",
+    "found": "Bradley County adopted a 3,000 foot setback for data centers on April 20, 2026.",
+    "read": [
+     "https://www.timesfreepress.com/news/2026/apr/20/bradley-county-commission-approves-strict-data/"
+    ],
+    "date": "2026-12-10"
+   },
+   "local-gallatin": {
+    "status": "searched",
+    "how": "Read the Gallatin City Council agenda of November 3, 2026.",
+    "found": "A 6 month moratorium on new data center applications, second reading.",
+    "read": [
+     "https://www.gallatintn.gov/AgendaCenter/ViewFile/Agenda/_11032026-1008"
+    ],
+    "date": "2026-12-10"
+   },
+   "local-sumner": {
+    "status": "searched",
+    "how": "Read the same Gallatin agenda and the harvest.",
+    "found": "Moratorium only; no generator record.",
+    "read": [
+     "https://www.gallatintn.gov/AgendaCenter/ViewFile/Agenda/_11032026-1008"
+    ],
+    "date": "2026-12-10"
+   },
+   "shelby-agenda-center": {
+    "status": "blocked",
+    "how": "Opened the Agenda Center page through browser impersonation; the commission agenda files were not read. Took commission actions on xAI from news.",
+    "found": "The page loads but lists no category the script could follow.",
+    "read": [
+     "https://www.shelbycountytn.gov/AgendaCenter"
+    ],
+    "date": "2026-12-10",
+    "human_wall": "A person reads the Shelby County Commission agendas for 2026 at the Agenda Center."
+   },
+   "local-haywood": {
+    "status": "blocked",
+    "how": "Tried haywoodcountytn.org and haywoodcountytn.gov through the fetch ladder.",
+    "found": "Neither connects.",
+    "read": [
+     "https://www.haywoodcountytn.org"
+    ],
+    "date": "2026-12-10",
+    "human_wall": "A person finds the Haywood County commission minutes page."
+   }
+  },
+  "queues": {},
+  "ids_followup": {},
+  "data_centers": {
+   "wright-family-100-cleveland": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001089353",
+    "note": "Project River power station is already in GEM as announced at 1,000 MW of natural gas, which agrees with NewsChannel 9, where the developer says two natural gas plants would provide 1,000 megawatts, with 500 megawatts of biomass and TVA as backup. No Tennessee air permit exists: the Tennessee air permit viewer search for Wright returned only a Wright Brothers quarry. No Cleveland record gives a unit count. The developers asked Cleveland on September 18, 2026 to delay action, so the plant stays announced. Biomass is out of scope. Backup Power no in GEM is right because the gas plants are the primary supply.",
+    "checked": "2026-12-10"
+   },
+   "x-ai-corp-100-memphis": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001047326",
+    "note": "Colossus 1 power station agrees with the Shelby County permit of July 2, 2025: 15 Solar SMT-130 turbines. A clean energy group's April 30, 2025 letter quotes the application as 15 turbines at 16.48 MW each, about 247.2 MW, for continuous power (GEM has 247.5). So Backup Power no is right even though the Chamber of Commerce calls them backup. The permit file itself is not online and the Shelby County Health Department posts no archive, so a public records request is the only way to read it. The appeal was dismissed as moot on December 15, 2025. The site is 3231 Paul R. Lowry Road.",
+    "checked": "2026-12-10"
+   },
+   "x-ai-tulane-road-memphis": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The second xAI site at 5420 Tulane Road, Memphis has no Shelby County turbine permit. News reports say its power comes from the permitted plant at Stanton Road in Southaven, Mississippi (41 turbines, March 2026), which belongs in the Mississippi batch. Searched news and the Shelby County notice page.",
+    "checked": "2026-12-10"
+   },
+   "woolhawk-meta-gallatin": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "summed_nameplate_mw": 45.5,
+    "watch_name": "Meta Gallatin Data Center power station",
+    "note": "Tennessee permit 482434 of October 4, 2024 covers 15 diesel backup engines at One Meta Loop, Gallatin. Counted from Section V, source 01 (12 + 1 + 2) and the emission summary. Ratings are confidential, so the sum comes from Table 2 on page 11: about 45.5 MW of engine output, under 50 MW. Watched for a later permit.",
+    "checked": "2026-12-10"
+   },
+   "hixson-mcminnville": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "summed_nameplate_mw": 25.0,
+    "watch_name": "Hixson Data Center power station",
+    "note": "A proposed 25 MW campus in McMinnville with natural gas, diesel generators and fuel cells. No permit, no generator count, and a city moratorium since June 9, 2026. Watched.",
+    "checked": "2026-12-10"
+   }
+  },
+  "irp_plans": {}
+ },
+ "source_log": [
+  {
+   "url": "https://techcrunch.com/2025/07/03/xai-gets-permits-for-15-natural-gas-generators-at-memphis-data-center/",
+   "used_for": [
+    "data center evidence"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://cleanenergy.org/wp-content/uploads/SACE-SCHD-xAI-Comments-2025-04-30.pdf",
+   "used_for": [
+    "data center evidence"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.yahoo.com/news/articles/memphis-board-dismisses-appeal-xai-221643600.html",
+   "used_for": [
+    "data center evidence"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://memphischamber.com/blog/press-release/greater-memphis-chamber-commends-shelby-county-health-departments-approval-of-xais-environmentally-advanced-backup-power-system/",
+   "used_for": [
+    "data center evidence"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://newschannel9.com/news/local/bradley-county-family-proposes-113b-data-center-project-west-of-cleveland-project-river-wright-brothers-lower-river-road-forestry-jobs-utility-bills-opposition-environmental-concerns-noise-concerns-data-center-issues-midterms-political-liability-growth",
+   "used_for": [
+    "data center evidence"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://newschannel9.com/news/local/project-river-developers-ask-cleveland-to-pause-action-on-113b-campus-amid-backlash",
+   "used_for": [
+    "data center evidence"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://thirdact.org/tennessee/2026/11/14/tn-data-center-spotlight-on-bradley-county-projects/",
+   "used_for": [
+    "data center evidence"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://baxtel.com/news/25mw-ai-data-center-planned-for-mcminnville",
+   "used_for": [
+    "data center evidence"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://tennesseelookout.com/2026/06/15/local-tennessee-officials-are-putting-data-center-plans-on-ice-to-consider-regulations/",
+   "used_for": [
+    "data center evidence"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://web.archive.org/web/20241220085944/https://www.tn.gov/content/dam/tn/environment/air/documents/publicnotices/apc_ppo-woolhawk-llc-982434.pdf",
+   "used_for": [
+    "data center evidence"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://dataviewers.tdec.tn.gov/dataviewers/BGAPC.GET_DOCUMENTS?p_file=615244303598874104",
+   "used_for": [
+    "Meta Gallatin engine count"
+   ],
+   "outcome": "verified",
+   "note": "Read through the browser clearance."
+  },
+  {
+   "url": "https://www.haywoodcountytn.org",
+   "used_for": [
+    "local records"
+   ],
+   "outcome": "blocked",
+   "note": "No connection."
+  }
+ ]
+}

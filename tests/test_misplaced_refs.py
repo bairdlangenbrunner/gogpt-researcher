@@ -216,3 +216,14 @@ def test_repair_moves_or_drops_identity_refs(tmp_path):
     assert out["L1:G2:other-name-s"]["refs"] == {EVIDENCE_KEY: [OLD]}
     assert gate_headers({"newunits": list(out.values())}, HEADER) == []
     assert gate_orphans({"newunits": list(out.values())}) == []
+
+
+def test_refs_shape_checked_in_every_lane():
+    """Idaho, 2026-12-09: entity records with a refs list passed the gates and crashed the build."""
+    bad = {"record_id": "L1:entity:x", "entity_name": "X", "refs": ["https://example.com/a"]}
+    out = gate_headers({"entity": [bad]}, HEADER)
+    assert any("not a mapping" in m for _, m in out)
+    loose = {"record_id": "L1:entity:y", "entity_name": "Y", "refs": {EVIDENCE_KEY: "https://example.com/a"}}
+    assert any("must be a list" in m for _, m in gate_headers({"entity": [loose]}, HEADER))
+    good = {"record_id": "L1:entity:z", "entity_name": "Z", "refs": {EVIDENCE_KEY: ["https://example.com/a"]}}
+    assert gate_headers({"entity": [good]}, HEADER) == []

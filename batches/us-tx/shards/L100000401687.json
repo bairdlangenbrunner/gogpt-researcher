@@ -1,0 +1,190 @@
+{
+ "meta": {
+  "plant_id": "L100000401687",
+  "plant_name": "Green Power 2 power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T10:57:41-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401939",
+   "unit_name": "CC2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This re-checks the operating status.\n\nStatus:\n- Open the EIA monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant code 55470, Green Power 2.\n- Generators ST1, TR1, TR2 and TR3 are marked '(OP) Operating', unit code CC2, operating year 2003. Their sizes add to 611 MW, which matches GEM.\n- No planned retirement year is shown and no retirement or owner change was found."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power is no.\n\nWhere to look:\n- Open the EIA monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, rows for plant code 55470.\n- Generators ST1, TR1, TR2 and TR3 are marked '(OP) Operating' and the sector is 'Industrial CHP'.\n- The sector column reads Industrial CHP, which is a combined heat and power plant that supplies a site. It is not listed as an emergency or backup unit.\n\nWhat was not found:\n- No document uses the words backup power for this unit. The no value rests on the EIA classification and on the unit running as regular supply."
+    }
+   },
+   "not_found": [],
+   "notes": "The combined cycle block is still operating in the October 2026 EIA table."
+  },
+  {
+   "gem_unit_id": "G100000409440",
+   "unit_name": "CC2-ST805",
+   "findings": {
+    "Status": {
+     "value": "mothballed",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This re-checks the mothballed status.\n\nStatus:\n- Open the EIA monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant code 55470, generator ST805, 250 MW.\n- Its status reads '(OS) Out of service and NOT expected to return to service in next calendar year'. That matches mothballed.\n- It is not back in operation and EIA does not list it as retired, so the status is unchanged and no retired year is given."
+    },
+    "Status Detail": {
+     "value": "December 2020: Unit CC2-ST805, the 250 MW steam turbine, was reported out of service and not expected to return to service in the next calendar year. It stays mothballed.\nhttps://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2020.xlsx",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2020.xlsx",
+      "https://www.eia.gov/electricity/data/eia860m/archive/xls/november_generator2020.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2020.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/november_generator2020.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Date of the mothballed step.\n\nWhere to look:\n- Open the EIA monthly table for December 2020 at https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2020.xlsx, sheet Operating, plant 55470, generator ST805. The status reads '(OS) Out of service and NOT expected to return to service in next calendar year'.\n- Open the table for November 2020 at https://www.eia.gov/electricity/data/eia860m/archive/xls/november_generator2020.xlsx, same row. The status reads '(OP) Operating'. The tables for January through October 2020 also read operating.\n- So the unit first shows as out of service in the December 2020 table. The exact day is not given.\n- The older database note says July 2021. That was the later file the first researcher read, not the first month the status appeared.\n\nA person should add this line above the existing Status Detail text.",
+     "milestones": [
+      {
+       "status": "mothballed",
+       "year": 2020,
+       "period": "December",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2020.xlsx",
+        "https://www.eia.gov/electricity/data/eia860m/archive/xls/november_generator2020.xlsx"
+       ],
+       "note": "EIA first reports ST805 out of service in the December 2020 monthly table, after reporting it operating in November 2020."
+      }
+     ]
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power is no.\n\nWhere to look:\n- Open the EIA monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, rows for plant code 55470.\n- Generator ST805 is out of service and the sector is 'Industrial CHP'.\n- The sector column reads Industrial CHP, which is a combined heat and power plant that supplies a site. It is not listed as an emergency or backup unit.\n\nWhat was not found:\n- No document uses the words backup power for this unit. The no value rests on the EIA classification and on the unit running as regular supply."
+    }
+   },
+   "not_found": [
+    "Retired year (not applicable while mothballed)"
+   ],
+   "notes": "ST805 is still out of service in October 2026. EIA's wording says it is not expected to return, but it has not been listed as retired."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000409440",
+   "concern_type": "Status",
+   "question": "Should CC2-ST805 move from mothballed to retired?",
+   "finding": "The EIA table for October 2026 still lists ST805 in the Operating sheet as out of service and not expected to return to service in the next calendar year. It has been in that state since December 2020, nearly six years. No owner document announcing a retirement was found.",
+   "recommendation": "Leave the status as mothballed. Revisit only if EIA moves the generator to its Retired sheet or the owner files a retirement.",
+   "note": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 55470, generator ST805. A change to retired needs two independent publishers and none was found.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Loaded; rows read from the downloaded file."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2020.xlsx",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "First table showing ST805 out of service."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/november_generator2020.xlsx",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Last table showing ST805 operating."
+  },
+  {
+   "url": "https://www.interconnection.fyi/eia/project/55470-st805",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "not relevant",
+   "note": "Existing lead site; redirects to the plant page and is not cited."
+  }
+ ]
+}

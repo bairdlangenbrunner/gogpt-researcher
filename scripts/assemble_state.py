@@ -161,7 +161,7 @@ from build_review_package import (_split_urls, additive_value, inline_value,  # 
                                   ref_col_for, validated_tier, value_cols_for)
 from geo import distance_m, fmt5, parse_coord, pin_link, pin_point, valid_point  # noqa: E402
 from paths import gogpt_scoped_csv  # noqa: E402
-from schema_constants import (ADDITIVE_TEXT_COLUMNS, EVIDENCE_KEY, INLINE_SOURCE_COLUMNS,  # noqa: E402
+from schema_constants import (ADDITIVE_TEXT_COLUMNS, EVIDENCE_KEY, IDENTITY_COLUMNS, INLINE_SOURCE_COLUMNS,  # noqa: E402
                               LOCATION_METHODS, RESEARCH_FIELDS, is_data_source_column,
                               milestone_label)
 from review_app.checklist import (  # noqa: E402
@@ -283,6 +283,10 @@ def values_equal(field: str, gem, research) -> bool:
         return norm_fuel(gem) == norm_fuel(research)
     if field == "Turbine/Engine Technology":
         return norm_tech(gem) == norm_tech(research)
+    if field in IDENTITY_COLUMNS:
+        # A name fix that only removes a double space or changes case is a real
+        # edit (the validation report asks for it); Alaska, 2026-12-09, lost one.
+        return str(gem).strip() == str(research).strip()
     return ws(gem).lower() == ws(research).lower()
 
 
@@ -460,6 +464,11 @@ def build_action(kind, field, value, current, target, ref_col, n_urls,
         # Status Detail carries its own link (Baird 2026-10-08)
         s += (" The source link is part of this text. Do not add it to the "
               "Status Data Source box.")
+    elif n_urls and ref_col == EVIDENCE_KEY and field == "Notes":
+        # Notes has no Data Source box (schema_constants.SOURCELESS_TEXT_COLUMNS)
+        s += (f" {link_phrase(n_urls).capitalize()} {'are' if n_urls > 1 else 'is'} where "
+              "the number comes from. Notes has no Data Source box, so there is "
+              "no link to add.")
     elif n_urls and ref_col == EVIDENCE_KEY:
         # a name has no Data Source box (schema_constants.IDENTITY_COLUMNS)
         s += (f" {link_phrase(n_urls).capitalize()} {'are' if n_urls > 1 else 'is'} the "
@@ -1267,6 +1276,7 @@ class Assembler:
         qa and monitor items may name an existing plant with gem_plant_id;
         otherwise gem_plant_id is blank and the record_id starts with
         us-<postal>:plant (a state) or <country-slug>:plant (a country).
+        entities items (a new owner named by a scope-wide add) become entity records.
         newplants items are full new-plant records (record_id us-<postal>:new:
         <plant slug>); newunits items name their plant with gem_plant_id. A new
         row without values and verified refs becomes a watch item. meta.
@@ -1316,6 +1326,12 @@ class Assembler:
                     (p.get("plant_name") for p in self.index["plants"] if p["plant_id"] == pid), pid)
                 rec = self.passthrough(pid, name, lane, item, i)
             self.lanes[lane].append(rec)
+        for i, item in enumerate(st.get("entities") or []):
+            # a new owner named by a scope-wide add has no GEM plant yet, so it keys on the scope
+            pid = ws(item.get("gem_plant_id")) or self.tag
+            rec = self.passthrough(pid, item.get("plant_name") or wide, "entity", dict(item), i)
+            rec["gem_plant_id"] = ws(item.get("gem_plant_id"))
+            self.lanes["entity"].append(rec)
         summary = (st.get("meta") or {}).get("irp_summary")
         if isinstance(summary, dict):
             self.irp_summary = {ws(k): ws(v) for k, v in summary.items() if ws(v)}
@@ -1371,8 +1387,8 @@ class Assembler:
             rec["record_id"] = f"{pid}:{uid or 'plant'}:monitor-{i + 1}"
             reason = ws(rec.get("monitor_reason")) or ws(rec.pop("item", ""))
             if not reason:
-                first = re.split(r"(?<=[.!?])\s+", ws(rec.get("researcher_notes")), 1)[0]
-                reason = first[:200]
+                # the note's whole first sentence, never clipped mid-word (Baird 2026-12-10)
+                reason = re.split(r"(?<=[.!?])\s+(?=[A-Z0-9])", ws(rec.get("researcher_notes")), 1)[0]
             rec.pop("item", None)
             rec["monitor_reason"] = reason
             rec.setdefault("recheck_by", "")

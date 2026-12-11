@@ -1,0 +1,108 @@
+{
+ "meta": {
+  "plant_id": "L100000409202",
+  "plant_name": "Antelope power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T10:48:38-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 5
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000414311",
+   "unit_name": "IC",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026, sheet Operating, lists plant 57865, generators E01 to E18, Golden Spread Electric Cooperative, status OP Operating, 9.3 MW each, operating year 2011."
+    },
+    "Equipment Manufacturer/Model": {
+     "value": "W\u00e4rtsil\u00e4 20V34SG",
+     "refs": [
+      "https://www.wartsila.com/energy/references/north-am-caribbean/antelope-station-texas-usa"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.wartsila.com/energy/references/north-am-caribbean/antelope-station-texas-usa",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the W\u00e4rtsil\u00e4 reference page at https://www.wartsila.com/energy/references/north-am-caribbean/antelope-station-texas-usa. The summary table row 'Type' reads 'W\u00e4rtsil\u00e4 20V34SG peak load/stand-by & emergency power plant' and the 'How' row reads '18X20V34SG'. The page text also says 'consists of 18 W\u00e4rtsil\u00e4 34SG generating sets'."
+    },
+    "Capacity Per Engine": {
+     "value": "9.3",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Each of generators E01 to E18 shows a nameplate of 9.3 MW in the October 2026 EIA-860M table, sheet Operating. 18 times 9.3 is 167.4 MW, matching the database."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Planned retire"
+   ],
+   "notes": "The unit is still operating per EIA. The W\u00e4rtsil\u00e4 page calls the plant a peak load, stand-by and emergency power plant. That is the maker's sales wording for a grid peaking plant, not a statement that the engines are backup for a data center or site, so I left Backup Power at no. Searched the EIA-860M and EIA-860 tables, which carry no backup power field, and found no document that states it for this unit."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Loaded with the repo fetcher and read with pandas."
+  },
+  {
+   "url": "https://www.wartsila.com/energy/references/north-am-caribbean/antelope-station-texas-usa",
+   "used_for": [
+    "Equipment Manufacturer/Model"
+   ],
+   "outcome": "verified",
+   "note": "Passes for 34SG, 18 and Antelope."
+  },
+  {
+   "url": "https://gsec.coop/plants",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Owner plant page names Antelope Station; not cited."
+  }
+ ]
+}

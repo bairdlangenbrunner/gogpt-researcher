@@ -1,0 +1,166 @@
+{
+ "meta": {
+  "plant_id": "L100001047663",
+  "plant_name": "Hank Nikkels  power plant 1",
+  "state": "Alaska",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T17:23:04-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001054301",
+   "unit_name": "1",
+   "findings": {
+    "Start year": {
+     "value": "2007",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://dec.alaska.gov/Applications/Air/airtoolsweb/Home/ViewAttachment/17171206/8hQCxmvBJ8x1PBzxDDv2Bg2"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://dec.alaska.gov/Applications/Air/airtoolsweb/Home/ViewAttachment/17171206/8hQCxmvBJ8x1PBzxDDv2Bg2",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Start year:\n- Open the EIA table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 75, generator 3R. Operating Year reads 2007 and Operating Month reads 8. Status is OP and nameplate is 48.9 MW.\n- Open the DEC statement of basis at https://dec.alaska.gov/Applications/Air/airtoolsweb/Home/ViewAttachment/17171206/8hQCxmvBJ8x1PBzxDDv2Bg2. The text says the owner \"started up EU ID 3A in 2007\". Emission unit 3A is the replacement turbine for old unit 3.\n- GEM shows 1962. The 1962 date belongs to old units 1 and 2, which EIA lists as retired in December 2016. Old unit 3 ran from 1968 to August 2004. So 2007 is right for this unit. This is an edit to the existing value."
+    },
+    "Equipment Manufacturer/Model": {
+     "value": "GE LM2500+",
+     "refs": [
+      "https://dec.alaska.gov/Applications/Air/airtoolsweb/Home/ViewAttachment/17171205/Fi5ck4fkwkPhcsIxLrYmcQ2"
+     ],
+     "verifications": [
+      {
+       "url": "https://dec.alaska.gov/Applications/Air/airtoolsweb/Home/ViewAttachment/17171205/Fi5ck4fkwkPhcsIxLrYmcQ2",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the Title V air permit AQ0202TVP05P at https://dec.alaska.gov/Applications/Air/airtoolsweb/Home/ViewAttachment/17171205/Fi5ck4fkwkPhcsIxLrYmcQ2 and find the emission unit table. The row for 3A reads \"GE LM2500+ Natural Gas 30 MW 2007\"."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power:\n- Open the EIA monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, and find Plant 75, generator 3R, status OP, nameplate 48.9 MW, operating year 2007. The Sector column reads \"Electric Utility\" and the unit serves the grid, not a data center or a single site.\n- No document states Backup Power in words. The value no fits what the table shows, so this is a medium finding."
+    }
+   },
+   "not_found": [
+    "Major area (prefecture, district)"
+   ],
+   "notes": "The unit is still operating in the October 2026 EIA table, with no planned retirement. A web search found no retirement or owner news. EIA also lists unit 4 at 27.0 MW as out of service and not expected to return, and a 2 MW black start engine. Neither is in GEM and both are under the size threshold."
+  }
+ ],
+ "plant_findings": {
+  "Plant name": {
+   "value": "Hank Nikkels power plant 1",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "Validation fix for the double space in the project name:\n- GEM's name has two spaces between Nikkels and power. Change it to one space. The EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx names the plant Hank Nikkels Plant 1, plant code 75."
+  },
+  "City": {
+   "value": "Anchorage",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "City:\n- Open the EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 75. The County column reads Anchorage and the point is 61.2221, -149.8661, inside the Municipality of Anchorage. Chugach Electric is based in Anchorage.\n- No document gave a street address, so Major area stays blank. I left the coordinates alone because GEM marks them exact."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100001054301",
+   "concern_type": "Capacity (MW)",
+   "question": "Should unit 3R stay at 48.9 MW when the air permit says 30 MW?",
+   "finding": "The EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx gives 48.9 MW nameplate for plant 75 generator 3R. The DEC Title V permit at https://dec.alaska.gov/Applications/Air/airtoolsweb/Home/ViewAttachment/17171205/Fi5ck4fkwkPhcsIxLrYmcQ2 lists emission unit 3A, a GE LM2500+, at 30 MW.",
+   "recommendation": "Leave 48.9 MW as is, since GEM records the EIA nameplate. If the unit is wanted under 50 MW anyway, no change is needed.",
+   "note": "The permit figure is a rating in the permit table. EIA gives the generator nameplate.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://dec.alaska.gov/Applications/Air/airtoolsweb/Home/ViewAttachment/17171205/Fi5ck4fkwkPhcsIxLrYmcQ2"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Start year",
+    "Backup Power",
+    "City",
+    "Plant name"
+   ],
+   "outcome": "verified",
+   "note": "Read plant 75 rows."
+  },
+  {
+   "url": "https://dec.alaska.gov/Applications/Air/airtoolsweb/Home/ViewAttachment/17171205/Fi5ck4fkwkPhcsIxLrYmcQ2",
+   "used_for": [
+    "Equipment Manufacturer/Model"
+   ],
+   "outcome": "verified",
+   "note": "Title V permit."
+  },
+  {
+   "url": "https://dec.alaska.gov/Applications/Air/airtoolsweb/Home/ViewAttachment/17171206/8hQCxmvBJ8x1PBzxDDv2Bg2",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Statement of basis says 3A started up in 2007."
+  }
+ ]
+}

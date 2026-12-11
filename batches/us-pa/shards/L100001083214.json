@@ -1,0 +1,127 @@
+{
+ "meta": {
+  "plant_id": "L100001083214",
+  "plant_name": "Midland Data Center power station",
+  "state": "Pennsylvania",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T10:59:57-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001093918",
+   "unit_name": "1",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://assets.ctfassets.net/o03ihmgd94o7/7t30aIjWtDJ2phdGVjjzr/79dc0ef83ebfe255b7a1b52091f9e96a/Western_PA_Data_Center_Sites.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://assets.ctfassets.net/o03ihmgd94o7/7t30aIjWtDJ2phdGVjjzr/79dc0ef83ebfe255b7a1b52091f9e96a/Western_PA_Data_Center_Sites.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup power:\n- The sales flyer for the Midland site at https://assets.ctfassets.net/o03ihmgd94o7/7t30aIjWtDJ2phdGVjjzr/79dc0ef83ebfe255b7a1b52091f9e96a/Western_PA_Data_Center_Sites.pdf says, on the Site 3 Midland page, 'Phase 1 pre-design on 80 acres ... to support a 1 GW natural gas solution with (2) 500 MW natural gas power plants with one designated as back-up power'.\n- The Power Plants row on the Site 3 Details page says '500 MW of primary and 500 MW of back up'.\n- This unit is the primary plant, so the box stays no."
+    }
+   },
+   "not_found": [
+    "Turbine/Engine Technology (no source names the design; searched the sales flyer, web news and trackers)",
+    "Equipment Manufacturer/Model (none named)",
+    "Latest Activity",
+    "Status Detail date for the announced step"
+   ],
+   "notes": "The flyer says phase one is two 500 MW natural gas plants, one primary and one backup. No technology, turbine maker, owner or date was found."
+  },
+  {
+   "gem_unit_id": "G100001093919",
+   "unit_name": "2",
+   "findings": {
+    "Backup Power": {
+     "value": "yes",
+     "refs": [
+      "https://assets.ctfassets.net/o03ihmgd94o7/7t30aIjWtDJ2phdGVjjzr/79dc0ef83ebfe255b7a1b52091f9e96a/Western_PA_Data_Center_Sites.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://assets.ctfassets.net/o03ihmgd94o7/7t30aIjWtDJ2phdGVjjzr/79dc0ef83ebfe255b7a1b52091f9e96a/Western_PA_Data_Center_Sites.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup power:\n- The sales flyer for the Midland site at https://assets.ctfassets.net/o03ihmgd94o7/7t30aIjWtDJ2phdGVjjzr/79dc0ef83ebfe255b7a1b52091f9e96a/Western_PA_Data_Center_Sites.pdf says, on the Site 3 Midland page, 'Phase 1 pre-design on 80 acres ... to support a 1 GW natural gas solution with (2) 500 MW natural gas power plants with one designated as back-up power'.\n- The Power Plants row on the Site 3 Details page says '500 MW of primary and 500 MW of back up'.\n- The flyer does not say which of the two plants is the backup. I assume unit 2 is, so the box should be yes. Please check."
+    }
+   },
+   "not_found": [
+    "Turbine/Engine Technology (no source names the design; searched the sales flyer, web news and trackers)",
+    "Equipment Manufacturer/Model (none named)",
+    "Latest Activity",
+    "Status Detail date for the announced step"
+   ],
+   "notes": "The flyer says phase one is two 500 MW natural gas plants, one primary and one backup. No technology, turbine maker, owner or date was found."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001093918",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a dated source for when the Midland data center was announced?",
+   "finding": "I searched the sales flyer at https://assets.ctfassets.net/o03ihmgd94o7/7t30aIjWtDJ2phdGVjjzr/79dc0ef83ebfe255b7a1b52091f9e96a/Western_PA_Data_Center_Sites.pdf, news searches and the data center tracker pages and found no date for the announcement. The flyer itself has no date, though it quotes news from March 2025.",
+   "recommendation": "Leave the announced step undated unless the project manager knows the date. I found nothing to enter.",
+   "note": "Also searched for the technology and a Pennsylvania DEP air permit under the owner name and Midland. The permit harvest found none. The Midland Borough Data Center listing on a tracker site at https://morethanjustparks.com/data-center-tracker/midland-borough-data-center-fezzik-energy-pa--47d57577-9f69-4f70-8dc3-4acbc6f37277 was withdrawn from that site in September 2026 for re-checking, so the project's existence rests on the sales flyer alone.",
+   "refs": [
+    "https://assets.ctfassets.net/o03ihmgd94o7/7t30aIjWtDJ2phdGVjjzr/79dc0ef83ebfe255b7a1b52091f9e96a/Western_PA_Data_Center_Sites.pdf"
+   ],
+   "sibling_unit_ids": [
+    "G100001093919"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001093918",
+   "concern_type": "location",
+   "question": "Is the Midland point near the real site?",
+   "finding": "The flyer at https://assets.ctfassets.net/o03ihmgd94o7/7t30aIjWtDJ2phdGVjjzr/79dc0ef83ebfe255b7a1b52091f9e96a/Western_PA_Data_Center_Sites.pdf gives the address as 'O Midland Ave, Midland, Pennsylvania' on a 234 acre site. Satellite imagery of the current point shows cleared slag ground on a former mill site beside the Ohio River. I could not tie the point to a named parcel.",
+   "recommendation": "Leave the point as approximate. Do not change it.",
+   "note": "Geocoding Midland Avenue gave a point 1.4 km east, which is a street and not the site, so the point was not moved.",
+   "refs": [
+    "https://assets.ctfassets.net/o03ihmgd94o7/7t30aIjWtDJ2phdGVjjzr/79dc0ef83ebfe255b7a1b52091f9e96a/Western_PA_Data_Center_Sites.pdf"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://assets.ctfassets.net/o03ihmgd94o7/7t30aIjWtDJ2phdGVjjzr/79dc0ef83ebfe255b7a1b52091f9e96a/Western_PA_Data_Center_Sites.pdf",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Existing source. Sales flyer. Says one 500 MW plant is primary and one is backup."
+  },
+  {
+   "url": "https://morethanjustparks.com/data-center-tracker/midland-borough-data-center-fezzik-energy-pa--47d57577-9f69-4f70-8dc3-4acbc6f37277",
+   "used_for": [
+    "context"
+   ],
+   "outcome": "not relevant",
+   "note": "The page loads and says the tracker removed this listing in September 2026 pending review of its sourcing, so it cannot be cited."
+  }
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "meta": {
+  "plant_id": "L100000402071",
+  "plant_name": "Trinidad (TX) power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T11:16:13-05:00",
+  "done": true,
+  "urls_attempted": 6,
+  "urls_verified": 5
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403143",
+   "unit_name": "6",
+   "findings": {
+    "Status": {
+     "value": "retired",
+     "refs": [
+      "https://www.spglobal.com/energy/en/news-research/latest-news/natural-gas/120120-luminant-to-retire-55-year-old-235-mw-gas-fired-plant-at-trinidad-texas",
+      "https://www.athensreview.com/news/trinidad-plant-closes/article_a51f3af6-a2f7-11eb-b3ab-3b24cbfbb1ff.html",
+      "https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/122320-ercot-oks-retirement-of-235-mw-gas-fired-plant-likely-with-little-price-impact"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.spglobal.com/energy/en/news-research/latest-news/natural-gas/120120-luminant-to-retire-55-year-old-235-mw-gas-fired-plant-at-trinidad-texas",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.athensreview.com/news/trinidad-plant-closes/article_a51f3af6-a2f7-11eb-b3ab-3b24cbfbb1ff.html",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      },
+      {
+       "url": "https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/122320-ercot-oks-retirement-of-235-mw-gas-fired-plant-likely-with-little-price-impact",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "This is about whether Trinidad unit 6 is retired.\n\nStatus:\n- Open the S&P Global article from December 1, 2020 at https://www.spglobal.com/energy/en/news-research/latest-news/natural-gas/120120-luminant-to-retire-55-year-old-235-mw-gas-fired-plant-at-trinidad-texas. It says Luminant told ERCOT that it would retire its 235 MW gas-fired Trinidad Power Plant on April 29, 2021.\n- Open the Athens Daily Review article from April 23, 2021 at https://www.athensreview.com/news/trinidad-plant-closes/article_a51f3af6-a2f7-11eb-b3ab-3b24cbfbb1ff.html. Its headline is 'Trinidad plant closes' and it says the official retirement date of the Trinidad Power Plant is near.\n- Open the S&P Global article from December 23, 2020 at https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/122320-ercot-oks-retirement-of-235-mw-gas-fired-plant-likely-with-little-price-impact. It says ERCOT cleared the retirement to go ahead as planned.\n\nWhy the EIA table differs:\n- The EIA monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx still lists plant 3507, generator 6, as operating, 239.3 MW, operating year 1965. I read that row in the Operating sheet. It has not been updated for the 2021 retirement, so I do not treat it as proof the unit runs.\n- The Retired sheet of the same file has no Trinidad rows, which fits EIA not having recorded the retirement.\n\nResult: the current status of retired is right. I found no report of the unit returning to service.",
+     "milestones": [
+      {
+       "status": "retired",
+       "year": 2021,
+       "period": "April",
+       "sources": [
+        "https://www.spglobal.com/energy/en/news-research/latest-news/natural-gas/120120-luminant-to-retire-55-year-old-235-mw-gas-fired-plant-at-trinidad-texas",
+        "https://www.athensreview.com/news/trinidad-plant-closes/article_a51f3af6-a2f7-11eb-b3ab-3b24cbfbb1ff.html"
+       ],
+       "note": "Luminant told ERCOT the plant would retire on April 29, 2021, and the local newspaper reported the closure that month"
+      }
+     ]
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Operator(s)",
+    "Latest Activity"
+   ],
+   "notes": "Backup Power: no document I found states whether this unit was a backup unit. The EIA table lists it as an independent power producer with no combined heat and power, and the news reports describe a rarely run grid plant. I did not change the value or add a source. The Texas environmental agency's regulated entity number for this plant was not found because its sites were down on December 10, 2026 and the open data lists only name matches that do not clearly belong to this plant."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000403143",
+   "concern_type": "Notes",
+   "question": "Which TCEQ regulated entity number belongs to the retired Trinidad plant in Henderson County?",
+   "finding": "The harvest lists twelve numbers matched by name only, and none is in Henderson County or clearly tied to Luminant. TCEQ sites were down on December 10, 2026, so I could not open the Central Registry or Records Online.",
+   "recommendation": "Look up the plant's address, 1320 McEntire Road, Trinidad, in the TCEQ Central Registry when the site is back, and add the number to Notes above the existing text.",
+   "note": "No Notes line was staged because no number could be confirmed.",
+   "refs": []
+  },
+  {
+   "gem_unit_id": "G100000403143",
+   "concern_type": "existence",
+   "question": "Is ERCOT request 18INR0009 a new gas plant at the Trinidad site that GEM lacks?",
+   "finding": "The harvest shows ERCOT request 18INR0009 for 1,173.5 MW of gas, active, in service October 2028, tapping the Stryker to Trinidad 345 kV line. I could not open the ERCOT report page to read the row, so I do not know the developer or whether it is at the retired plant site.",
+   "recommendation": "Open the ERCOT generation interconnection report at https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933, read the row for 18INR0009, and add it as a new plant if the project is in Henderson County.",
+   "note": "The plant list for Henderson County should also be checked for a possible duplicate before adding.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read plant 3507 rows in the Operating sheet. Unit 6 is listed operating, which is stale."
+  },
+  {
+   "url": "https://www.spglobal.com/energy/en/news-research/latest-news/natural-gas/120120-luminant-to-retire-55-year-old-235-mw-gas-fired-plant-at-trinidad-texas",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Loaded through browser rendering."
+  },
+  {
+   "url": "https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/122320-ercot-oks-retirement-of-235-mw-gas-fired-plant-likely-with-little-price-impact",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Loaded through browser rendering."
+  },
+  {
+   "url": "https://www.athensreview.com/news/trinidad-plant-closes/article_a51f3af6-a2f7-11eb-b3ab-3b24cbfbb1ff.html",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Existing source, loads."
+  },
+  {
+   "url": "https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933",
+   "used_for": [
+    "queue"
+   ],
+   "outcome": "failed",
+   "note": "The page loaded without the request number; the report list is script driven."
+  }
+ ]
+}

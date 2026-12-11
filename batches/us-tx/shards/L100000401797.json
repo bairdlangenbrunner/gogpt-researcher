@@ -1,0 +1,120 @@
+{
+ "meta": {
+  "plant_id": "L100000401797",
+  "plant_name": "Ty Cooke power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T11:09:51-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402586",
+   "unit_name": "2",
+   "findings": {
+    "Status": {
+     "value": "retired",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the sheet named Retired. The row for Plant 3602 (Ty Cooke), generator 2, reads 53.6 MW nameplate, Natural Gas Steam Turbine, operating year 1978, retirement month 10 and retirement year 2023. GEM says operating. The same sheet lists all five generators at the plant as retired, and none appears on the Operating sheet. This is a single source for a status change, so confidence is medium.",
+     "milestones": [
+      {
+       "status": "retired",
+       "year": 2023,
+       "period": "October",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "EIA-860M Retired sheet shows retirement month 10, year 2023"
+      }
+     ]
+    },
+    "Retired year": {
+     "value": "2023",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The same EIA-860M Retired sheet row for generator 2 gives retirement year 2023."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Second source for the retirement"
+   ],
+   "notes": "EIA lists this unit as retired in October 2023. I could not find a second publisher that says so. A September 2025 Lubbock Lights article at https://lubbocklights.com/what-happens-to-lubbocks-power-plants-we-have-answer-for-one-of-them/ says the city utility went out for bids to sell the Ty Cooke Station and that the sale of assets has been underway for several years, but it does not say whether the units run. I found no document that states Backup Power."
+  }
+ ],
+ "plant_findings": {},
+ "location": null,
+ "qa": [
+  {
+   "gem_unit_id": "G100000402586",
+   "concern_type": "Status",
+   "question": "Is Ty Cooke unit 2 retired, as EIA shows, and is the plant being sold?",
+   "finding": "The EIA-860M table for October 2026 lists unit 2 as retired in October 2023, with all other units at the plant also retired. A Lubbock Lights article from September 2025 says Lubbock Power and Light took bids for the station and a buyer, Adakon Energy Solutions, was negotiating.",
+   "recommendation": "Accept the retired status with a retired year of 2023 once a second source is found, for example a Lubbock Power and Light notice. Add the pending sale to Notes at the top and flag it for the possible-updates sheet.",
+   "note": "Source for the sale: https://lubbocklights.com/what-happens-to-lubbocks-power-plants-we-have-answer-for-one-of-them/ , the paragraph that begins 'Lubbock Power and Light (LP&L) went out for bids on the Ty Cooke Station'. The Texas Commission on Environmental Quality Central Registry lists regulated entity RN102545142 as 'ALEX TY COOKE GENERATING STATION' in Lubbock County, company Lubbock Power and Light Production Dept. I could not load the registry page because the agency sites were down on December 10, 2026, so I did not stage the number. A person can add RN102545142 to Notes on its own line after checking it.",
+   "refs": [
+    "https://lubbocklights.com/what-happens-to-lubbocks-power-plants-we-have-answer-for-one-of-them/"
+   ],
+   "proposed_value": {
+    "Status": "retired",
+    "Retired year": "2023"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Retired year"
+   ],
+   "outcome": "verified",
+   "note": "Loaded; Excel file, row read from the Retired sheet."
+  },
+  {
+   "url": "https://lubbocklights.com/what-happens-to-lubbocks-power-plants-we-have-answer-for-one-of-them/",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Names the station and the pending sale."
+  },
+  {
+   "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN102545142",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "blocked",
+   "note": "Agency site down after the cyber incident; no Wayback copy found."
+  }
+ ]
+}

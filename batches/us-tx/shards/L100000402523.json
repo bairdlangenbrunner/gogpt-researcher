@@ -1,0 +1,185 @@
+{
+ "meta": {
+  "plant_id": "L100000402523",
+  "plant_name": "Baytown energy center",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T10:50:30-05:00",
+  "done": true,
+  "urls_attempted": 8,
+  "urls_verified": 6
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401884",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026, sheet Operating, lists plant 55327, Baytown Energy Center, generators CTG1, CTG2, CTG3 and STG1 under unit code CC1, all '(OP) Operating', owner Baytown Energy Center LLC, operating June 2002, with no planned retirement. The nameplates are 219.3 MW three times plus 275.0 MW, which sum to 932.9 MW, matching GEM's 933 MW. The Retired sheet has no Baytown rows. No retirement, mothballing or owner change was found.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2002,
+       "period": "June",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "EIA-860M lists operating June 2002"
+      }
+     ]
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://web.archive.org/web/20240726163420/https://www.calpine.com/operations/power-operations/plant-locations/texas/baytown"
+     ],
+     "verifications": [
+      {
+       "url": "https://web.archive.org/web/20240726163420/https://www.calpine.com/operations/power-operations/plant-locations/texas/baytown",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "A saved copy of the Calpine plant page, https://web.archive.org/web/20240726163420/https://www.calpine.com/operations/power-operations/plant-locations/texas/baytown, says the plant supplies the adjacent Covestro plant and sells the rest into ERCOT. That is routine power and steam, not emergency engines, so Backup Power stays no. The live Calpine page now returns 404, so this is a saved copy."
+    },
+    "CCS attachment?": {
+     "value": "yes",
+     "refs": [
+      "https://www.energy.gov/sites/default/files/2024-07/Baytown_CCS_Factsheet_0.pdf",
+      "https://worldoil.com/news/2025/4/23/exxonmobil-calpine-sign-ccs-agreement-for-power-generation-project/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.energy.gov/sites/default/files/2024-07/Baytown_CCS_Factsheet_0.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://worldoil.com/news/2025/4/23/exxonmobil-calpine-sign-ccs-agreement-for-power-generation-project/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "This replaces the dead Houston.org link. The Department of Energy fact sheet, https://www.energy.gov/sites/default/files/2024-07/Baytown_CCS_Factsheet_0.pdf, describes the Baytown Carbon Capture and Storage Project, awarded in July 2024 to a Calpine subsidiary. A World Oil article from April 23, 2025, https://worldoil.com/news/2025/4/23/exxonmobil-calpine-sign-ccs-agreement-for-power-generation-project/, says ExxonMobil agreed to transport and store the captured carbon dioxide. These are two separate publishers."
+    },
+    "Notes": {
+     "value": "RN100226067",
+     "refs": [
+      "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100226067"
+     ],
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100226067",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Texas Commission on Environmental Quality Central Registry open data, https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100226067, lists regulated entity RN100226067 named BAYTOWN ENERGY CENTER at 8605 FM 1405 RD, Baytown, Chambers County, customer BAYTOWN COGENERATION LP. Add the line RN100226067 above the existing note, which stays word for word. The other RNs the harvest listed by name belong to unrelated sites and should be ignored. The registry customer name differs from GEM's owner, Baytown Energy Center LLC, which is likely an older entity name."
+    }
+   },
+   "not_found": [],
+   "notes": "The unit is still operating. No retirement, mothballing or owner change was found."
+  }
+ ],
+ "plant_findings": {
+  "Captive industry use": {
+   "value": "both",
+   "refs": [
+    "https://www.energy.gov/sites/default/files/2024-07/Baytown_CCS_Factsheet_0.pdf"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.energy.gov/sites/default/files/2024-07/Baytown_CCS_Factsheet_0.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "This replaces the dead Houston.org link. The Department of Energy fact sheet, https://www.energy.gov/sites/default/files/2024-07/Baytown_CCS_Factsheet_0.pdf, names Covestro as the project's primary power and steam off-taker, and the Calpine page says the plant supplies the adjacent Covestro plant. The value both for Captive industry use is unchanged."
+  }
+ },
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026, plant 55327."
+  },
+  {
+   "url": "https://web.archive.org/web/20240726163420/https://www.calpine.com/operations/power-operations/plant-locations/texas/baytown",
+   "used_for": [
+    "Backup Power",
+    "Captive industry use"
+   ],
+   "outcome": "verified",
+   "note": "Live page 404; saved copy cited."
+  },
+  {
+   "url": "https://www.energy.gov/sites/default/files/2024-07/Baytown_CCS_Factsheet_0.pdf",
+   "used_for": [
+    "CCS attachment?",
+    "Captive industry use"
+   ],
+   "outcome": "verified",
+   "note": "DOE fact sheet."
+  },
+  {
+   "url": "https://worldoil.com/news/2025/4/23/exxonmobil-calpine-sign-ccs-agreement-for-power-generation-project/",
+   "used_for": [
+    "CCS attachment?"
+   ],
+   "outcome": "verified",
+   "note": "World Oil article."
+  },
+  {
+   "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100226067",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "verified",
+   "note": "Central Registry row."
+  },
+  {
+   "url": "https://www.houston.org/news/calpine-selected-advance-major-carbon-capture-project-baytown-facility-0",
+   "used_for": [
+    "CCS attachment?",
+    "Captive industry use"
+   ],
+   "outcome": "dead",
+   "note": "Existing link; kept in the database, replaced by the two links above. Brief says saved copy lacks the value."
+  }
+ ]
+}

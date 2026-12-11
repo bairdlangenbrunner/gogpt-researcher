@@ -1,5 +1,5 @@
 {
-  "_about": "Queue settings for pull_queues.py --state KS. name is the State/Province value in the GEM export; markets are the queues read (all of Kansas is in SPP: Evergy, Sunflower Electric, Kansas Electric Power Cooperative, Midwest Energy, Kansas Power Pool and the Kansas City Board of Public Utilities); owner and shared_owner are only used for MISO, which does not reach Kansas, so both are empty; pjm_states is empty; known is hand-checked patterns, GEM plant id to regexes that name that plant in a point of interconnection, project name or developer, empty until the first Kansas queue run is checked. Every match still says check.",
+  "_about": "Queue settings for pull_queues.py --state KS (checked against the script 2026-12-10; the SPP reader is a plain GET of the open CSV at opsportal.spp.org/Studies/GenerateActiveCSV and needs no login). name is the State/Province value in the GEM export. markets are the queues read: all of Kansas is in SPP (Evergy, Sunflower Electric, Kansas Electric Power Cooperative, Midwest Energy, Kansas Power Pool and the Kansas City Board of Public Utilities). owner and shared_owner are only used for MISO, which does not reach Kansas, so both are empty; pjm_states is empty. known is hand-checked patterns, GEM plant id to regexes that name that plant in a point of interconnection, project name or developer; each is checked against the 2026-12-10 queue and every match still says check. Chisholm Trail is the old Viola site on the Viola 345 kV substation. McNew is the Reno County 345 kV substation 1443 request. Sherlock is the Holcomb site near Garden City.",
   "state": "KS",
   "name": "Kansas",
   "markets": [
@@ -8,5 +8,92 @@
   "owner": "",
   "shared_owner": "",
   "pjm_states": [],
-  "known": {}
+  "known": {
+    "L100001043000": [
+      "viola"
+    ],
+    "L100001023601": [
+      "#?1443",
+      "reno county 345",
+      "mc ?new"
+    ],
+    "L100000401931": [
+      "hutchinson"
+    ],
+    "L100001088900": [
+      "holcomb",
+      "sherlock"
+    ],
+    "L100000103922": [
+      "jeff?rey"
+    ],
+    "L100000401615": [
+      "clifton"
+    ],
+    "L100000401930": [
+      "emporia"
+    ],
+    "L100001023564": [
+      "winfield",
+      "\\bkpp\\b"
+    ],
+    "L100000103927": [
+      "riverton"
+    ],
+    "L100000103926": [
+      "quindaro"
+    ],
+    "L100000103925": [
+      "nearman"
+    ],
+    "L100000103924": [
+      "lawrence"
+    ],
+    "L100000401936": [
+      "gardner"
+    ],
+    "L100000401933": [
+      "gordon evans"
+    ],
+    "L100000409209": [
+      "goodman"
+    ],
+    "L100000409259": [
+      "rubart"
+    ],
+    "L100000401782": [
+      "chanute"
+    ],
+    "L100000401935": [
+      "osawatomie"
+    ],
+    "L100000401799": [
+      "mcpherson|johns[- ]manville"
+    ],
+    "L100000401800": [
+      "mcpherson|johns[- ]manville"
+    ],
+    "L100000401614": [
+      "cimarron"
+    ],
+    "L100000401616": [
+      "fort dodge"
+    ],
+    "L100000401617": [
+      "great bend"
+    ],
+    "L100000402306": [
+      "garden city"
+    ],
+    "L100000401792": [
+      "\\bkaw\\b"
+    ],
+    "L100000409214": [
+      "coffeyville"
+    ],
+    "L100001088911": [
+      "crooked creek",
+      "benedict"
+    ]
+  }
 }

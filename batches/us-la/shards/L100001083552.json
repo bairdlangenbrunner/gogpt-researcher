@@ -1,0 +1,168 @@
+{
+ "meta": {
+  "plant_id": "L100001083552",
+  "plant_name": "Pointe Coupee power station",
+  "state": "Louisiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:18:34-05:00",
+  "done": true,
+  "urls_attempted": 6,
+  "urls_verified": 5
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001094546",
+   "unit_name": "1",
+   "findings": {},
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Backup Power",
+    "Start year",
+    "Latest Activity",
+    "Major area (prefecture, district)"
+   ],
+   "notes": "The EIA-860M table for October 2026 lists this unit as planned, with operation expected in 2031. The status stays pre-construction. I found no turbine make or model, and no document that states whether backup power is included. Backup Power stays no, unchanged."
+  },
+  {
+   "gem_unit_id": "G100001094547",
+   "unit_name": "2",
+   "findings": {},
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Backup Power",
+    "Start year",
+    "Latest Activity",
+    "Major area (prefecture, district)"
+   ],
+   "notes": "The EIA-860M table for October 2026 lists this unit as planned, with operation expected in 2031. The status stays pre-construction. I found no turbine make or model, and no document that states whether backup power is included. Backup Power stays no, unchanged."
+  },
+  {
+   "gem_unit_id": "G100001094548",
+   "unit_name": "3",
+   "findings": {},
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Backup Power",
+    "Start year",
+    "Latest Activity",
+    "Major area (prefecture, district)"
+   ],
+   "notes": "The EIA-860M table for October 2026 lists this unit as planned, with operation expected in 2031. The status stays pre-construction. I found no turbine make or model, and no document that states whether backup power is included. Backup Power stays no, unchanged."
+  }
+ ],
+ "plant_findings": {
+  "City": {
+   "value": "New Roads",
+   "refs": [
+    "https://edms.deq.louisiana.gov/app/doc/view?doc=15325201"
+   ],
+   "verifications": [
+    {
+     "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15325201",
+     "ok": true,
+     "contains_value": false,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "Open the air permit letter at https://edms.deq.louisiana.gov/app/doc/view?doc=15325201 and read page 1. Its subject block reads 'Point Coupee Power Station, New Roads, Pointe Coupee Parish' for Entergy Louisiana, with agency interest number 250611. The harvested permit index for this plant also lists the address 10431 Cajun II Rd, New Roads, LA 70760.\n\nCity:\n- The nearest city is New Roads.\n- The page is a scan read by text recognition, so the name was checked by eye in the saved text and was not matched automatically."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100001094546",
+   "concern_type": "Capacity (MW)",
+   "question": "Should unit capacity be 780.3 MW instead of 613.8 MW?",
+   "finding": "The EIA-860M table for October 2026 lists plant 69944 with a combustion turbine of 469.3 MW and a steam turbine of 311.0 MW for each of units PC01, PC02 and PC03. That is 780.3 MW nameplate per unit and 2,340.9 MW for the plant. GEM shows 613.8 MW per unit.",
+   "recommendation": "Check the Louisiana Public Service Commission docket U-37882 filing for the per-unit figure. If it states net output near 613.8 MW keep GEM as is, otherwise change each unit to 780.3 MW.",
+   "note": "Source: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx , sheet Planned, plant 69944, generators PC1A and PC1B nameplate 469.3 and 311.0 MW. I did not open the commission filing because the docket documents were not reachable in this run.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {
+    "Capacity (MW)": "780.3"
+   }
+  },
+  {
+   "gem_unit_id": "G100001094546",
+   "concern_type": "location",
+   "question": "Is the permit address a better point than GEM's exact point?",
+   "finding": "The Louisiana air permit record for agency interest 250611 gives the point 30.72615, -91.366636 on Cajun II Road. GEM and EIA both use 30.739, -91.377, about 1.7 km away. A July 2026 email from the permit consultant says the site is a greenfield site on LA-981 just past the Big Cajun II power station.",
+   "recommendation": "Leave GEM's point alone for now. Ask the project manager whether to move it to the permit point once the permit is final.",
+   "note": "Email at https://edms.deq.louisiana.gov/app/doc/view?doc=15331147 page 1. Permit index list is in the harvest for this plant. I did not run the satellite look.",
+   "refs": [
+    "https://edms.deq.louisiana.gov/app/doc/view?doc=15331147"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001094546",
+   "concern_type": "Status",
+   "question": "Is the Pointe Coupee air permit application recent enough to note in Status Detail?",
+   "finding": "Entergy Louisiana filed a Title V air permit initial application on April 7, 2026 for agency interest 250611, and added modeling information in August 2026. The IEEFA report of November 2026 says the commission case U-37882 filed March 25, 2026 was still pending.",
+   "recommendation": "Add a Status Detail line on top for each unit noting the April 2026 air permit application and the pending commission case, with the links in the note.",
+   "note": "Permit list: https://edms.deq.louisiana.gov/app/doc/view?doc=15179153 (390 pages, not read in full). IEEFA report: https://ieefa.org/sites/default/files/2026-11/Entergy%27s%20Natural%20Gas%20Buildout_November%202026.pdf page 5, paragraph starting 'In March 2026, Entergy filed another application'. This is not a status change.",
+   "refs": [
+    "https://ieefa.org/sites/default/files/2026-11/Entergy%27s%20Natural%20Gas%20Buildout_November%202026.pdf",
+    "https://edms.deq.louisiana.gov/app/doc/view?doc=15325201"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Planned sheet, plant 69944, three units, planned operation October to December 2031."
+  },
+  {
+   "url": "https://ieefa.org/sites/default/files/2026-11/Entergy%27s%20Natural%20Gas%20Buildout_November%202026.pdf",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Names three Pointe Coupee plants and case U-37882."
+  },
+  {
+   "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15325201",
+   "used_for": [
+    "City"
+   ],
+   "outcome": "verified",
+   "note": "Passes on the agency interest number. The scan text names New Roads."
+  },
+  {
+   "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15331147",
+   "used_for": [
+    "Location"
+   ],
+   "outcome": "verified",
+   "note": "Passes on the number 250611."
+  },
+  {
+   "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15179153",
+   "used_for": [
+    "Turbine model",
+    "Backup Power"
+   ],
+   "outcome": "failed",
+   "note": "The 390 page application loads only as page images through the fetcher. Not read. Turbine model and engine counts remain unchecked."
+  },
+  {
+   "url": "https://www.entergy.com/news/entergy-louisiana-receives-lpsc-approval-for-major-infrastructure-investments-to-support-metas-data-center-and-improve-reliability",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "not relevant",
+   "note": "Covers the first three plants, not Pointe Coupee."
+  }
+ ]
+}

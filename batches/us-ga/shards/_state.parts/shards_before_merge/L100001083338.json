@@ -1,0 +1,70 @@
+{
+ "meta": {
+  "plant_id": "L100001083338",
+  "plant_name": "Georgia Power IRP CC power station 1",
+  "state": "Georgia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T23:41:31-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 0
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001094129",
+   "unit_name": "1 IRP",
+   "findings": {},
+   "not_found": [
+    "Equipment Manufacturer/Model: the plan lists no turbine model for placeholder resources",
+    "Backup Power: no document describes duty for a placeholder",
+    "City: the plan names no site",
+    "Status Detail date: the plan names no month for this step",
+    "Latitude/Longitude: no site named"
+   ],
+   "notes": "This is a stand-in plant for a combined cycle resource in Georgia Power's 2025 resource plan. No site, turbine model or owner detail beyond the plan is public, so nothing could be filled."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001094129",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a dated announcement for this placeholder combined cycle unit?",
+   "finding": "I searched and found no document that dates this unit's announcement or names a site, turbine, or city. The commission filing and the 2025 plan list it only as a future resource without a site.",
+   "recommendation": "Leave the unit as it is. Resolve it to a named project only if the 2025 certification filings or a queue entry name one.",
+   "note": "Searched: the Georgia Power resource plan filing at https://psc.ga.gov/search/facts-document/?documentId=221233 (a bundle of files; the verifier could not find '630' in the page text), the harvested copies of the plan and the certification filings, the Georgia Power queue listing for this county-less plant, and a web search for a 630 MW combined cycle unit with a 2037 date. None named this unit. The statewide resource-plan review covers the plan tables in full.",
+   "refs": [
+    "https://psc.ga.gov/search/facts-document/?documentId=221233"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001094129",
+   "concern_type": "location",
+   "question": "Where is the Georgia Power placeholder combined cycle plant 1 sited?",
+   "finding": "No document places it. GEM's point is a placeholder.",
+   "recommendation": "Leave the point as it is and keep the plant as a placeholder.",
+   "note": "Searched the plan, certification filings and queue harvest. No address or county appears.",
+   "refs": [
+    "https://psc.ga.gov/search/facts-document/?documentId=221233"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://psc.ga.gov/search/facts-document/?documentId=221233",
+   "used_for": [
+    "Capacity (MW)",
+    "Status"
+   ],
+   "outcome": "failed",
+   "note": "The page is a file bundle. The verifier did not find 630 in its text. The statewide agent reads the plan tables."
+  }
+ ]
+}

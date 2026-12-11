@@ -1,0 +1,315 @@
+
+
+<!DOCTYPE html>
+
+<html>
+<head><title>
+
+</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><link rel="icon" href="/images/2012/favicon.ico" type="image/x-icon" /><link rel="shortcut icon" href="/images/2012/favicon.ico" type="image/x-icon" /><link rel="stylesheet" href="/css/2012/reset.css" type="text/css" media="all" /><link rel="stylesheet" href="/css/2012/typography.css" type="text/css" media="all" /><link rel="stylesheet" href="/css/2012/puco.css" type="text/css" media="all" /><link rel="stylesheet" href="/css/2012/print.css" type="text/css" media="print" /><link rel="stylesheet" href="/css/2012/dis.css" type="text/css" media="all" />
+    <script type="text/javascript" src="/scripts/jquery-3.6.0.js"></script>
+    <script type="text/javascript" src="/scripts/jquery-ui.js"></script>
+    <link rel="stylesheet" href="/Content/jquery-ui.css" /><link rel="stylesheet" href="/css/Site.css" />
+    <script>            
+        document.createElement("footer");
+        document.createElement("header");
+    </script>
+    <script language="JavaScript" type="text/javascript">
+
+        //remove the word "search" from the search bar when the user selects the textbox
+        function clearSearch() {
+            var box = document.getElementById("SearchCriteria");
+            if (box.value == "search" || box.value == undefined) {
+                box.value = "";
+            }
+        }
+        function clearCaseLookup() {
+            var box = document.getElementById("case_search");
+            if (box.value == "00-0000" || box.value == undefined) {
+                box.value = "";
+            }
+        }
+
+    </script>
+
+    <!-- Google tag (gtag.js) --> 
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-QK0Z5GPSDH"></script> 
+    <script> 
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-QK0Z5GPSDH');
+    </script>
+
+
+    <script type="text/javascript">
+        var appInsights = window.appInsights || function (config) { function r(config) { t[config] = function () { var i = arguments; t.queue.push(function () { t[config].apply(t, i) }) } } var t = { config: config }, u = document, e = window, o = "script", s = u.createElement(o), i, f; s.src = config.url || "https://az416426.vo.msecnd.net/scripts/a/ai.0.js"; u.getElementsByTagName(o)[0].parentNode.appendChild(s); try { t.cookie = u.cookie } catch (h) { } for (t.queue = [], i = ["Event", "Exception", "Metric", "PageView", "Trace", "Dependency"]; i.length;) r("track" + i.pop()); return r("setAuthenticatedUserContext"), r("clearAuthenticatedUserContext"), config.disableExceptionTracking || (i = "onerror", r("_" + i), f = e[i], e[i] = function (config, r, u, e, o) { var s = f && f(config, r, u, e, o); return s !== !0 && t["_" + i](config, r, u, e, o), s }), t }({ instrumentationKey: "9e6cfea2-0a80-4d82-8374-53f7cc04db6c" }); window.appInsights = appInsights; appInsights.trackPageView();
+    </script>
+
+</head>
+<body>
+
+    <div id="container" class="sysPuco">
+        <header class="clearfix">
+            <hgroup id="mainlogo">
+                <h1><a href="https://puco.ohio.gov">PUCO</a></h1>
+            </hgroup>
+            <div id="search">
+                <nav>
+                    <div id="ohiodotgov">
+                        <a href="http://www.ohio.gov" id="ohiodotgovlink">Ohio.Gov</a>
+                        <ul class="navUtility">
+                            <li><a href="http://www.ohio.gov/agencies">State Agencies</a></li>
+                            <li class="last"><a href="http://www.ohio.gov/services">Online Services</a></li>
+                        </ul>
+                    </div>
+                </nav>
+                <form action="https://puco.ohio.gov/wps/portal/gov/puco/search/" id="searchForm">
+                    <fieldset>
+                        <input aria-label="search PUCO web site" type="text" name="search_query" id="txtKeywords" class="text" value="Search PUCO Website" onfocus="this.value=(this.value=='Search PUCO Website') ? '' : this.value;" onblur="this.value=(this.value=='') ? 'Search PUCO Website' : this.value;" />
+                        <input type="image" src="/images/2012/search_sm.png" value="Go" alt="submit search" aria-label="submit search PUCO web site" />
+                    </fieldset>
+                </form>
+                <form action="../../CaseRecord.aspx" method="get" name="Search" id="caselookupform" title="Search By Case Number">
+                    <fieldset>
+                        <label for="txtCaseLookup">Case Lookup</label>
+                        <input type="text" name="CaseNo" id="txtCaseLookup" title="Enter a case number to find it in DIS" value="00-0000" onfocus="this.value=(this.value=='00-0000') ? '' : this.value;" onblur="this.value=(this.value=='') ? '00-0000' : this.value;" />
+                        <input src="/images/2012/search_sm.png" value="submit" alt="Search" align="top" type="image" />
+                    </fieldset>
+                </form>
+            </div>
+            <div id="followusbuttons"></div>
+            <nav id="navbarContainer">
+                <ul id="navPrimary">
+                    <li class="first"><a href="https://puco.ohio.gov/wps/portal/gov/puco/about-us">About</a>
+                    </li>
+                    <li><a href="https://puco.ohio.gov/wps/portal/gov/puco/utilities/electricity/">Electricity</a>
+                    </li>
+                    <li><a href="https://puco.ohio.gov/wps/portal/gov/puco/utilities/gas/">Natural Gas</a>
+                    </li>
+                    <li><a href="https://puco.ohio.gov/wps/portal/gov/puco/utilities/telecom/ ">Telecom</a>
+                    </li>
+                    <li><a href="https://puco.ohio.gov/wps/portal/gov/puco/utilities/water/">Water</a>
+                    </li>
+                    <li><a href="https://puco.ohio.gov/wps/portal/gov/puco/transportation/railroad/">Railroad</a>
+                    </li>
+                    <li><a href="https://puco.ohio.gov/wps/portal/gov/puco/transportation/trucking/">Motor Carrier</a>
+                    </li>
+                    <li><a href="https://puco.ohio.gov/wps/portal/gov/puco/help-center/contact-us">Contact Us</a>
+                    </li>
+                    <li class="last">
+                        <a href="https://puco.ohio.gov/wps/portal/gov/puco/about-us/resources/puco-community2/puco-community">Community</a>
+                    </li>
+                </ul>
+            </nav>
+            <a name="main"></a>
+        </header>
+
+    </div>
+    <div id="content" class="clearfix">
+        
+    <script>
+        document.createElement("article");
+
+        document.createElement("hgroup");
+        document.createElement("nav");
+        document.createElement("aside");
+    </script>
+
+    <!-- InstanceBeginEditable name="HeaderRegion" -->
+    <title>DIS - Document Record</title>
+
+    <!-- InstanceEndEditable -->
+
+    <a href="#content" class="sr-only sr-only-focusable">Skip to main content</a>
+    <div id="container" class="sysPuco">
+        <div id="content" class="clearfix">
+            <nav>
+                <ul id="crumbList">
+                    <li class="first"><a href="https://puco.ohio.gov">PUCO</a></li>
+                    <li class=""><span class="navArrow">&raquo;&nbsp;</span><a href="https://dis.puc.state.oh.us">DIS</a></li>
+                    <span class="navArrow">&raquo;</span> Document Record 
+						  &nbsp;<!-- InstanceEndEditable -->
+                </ul>
+            </nav>
+            <article>
+                <div id="titlearea">
+                    <!-- InstanceBeginEditable name="Page Title" -->
+                    <!--	<h1>Public Utilities Commission <span>Page Title Here</span></h1>   -->
+                    <!-- InstanceEndEditable -->
+                </div>
+                <div id="bodyarea">
+                    <!-- InstanceBeginEditable name="PrimaryContentRegion" -->
+                    <form method="post" action="./DocumentRecord.aspx?DocID=d950b79e-6cdc-4109-b1b4-bf4dece26a3a" id="form1">
+<div class="aspNetHidden">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="x" />
+</div>
+
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="D86824B5" />
+</div>
+                        <div>
+                            <table width="100%">
+                                <tr>
+                                    <td>
+                                        <table width="100%">
+                                            <tr>
+                                                <td>
+                                                    <h1>Document Record</h1>
+                                                </td>
+                                            </tr>
+                                            
+                                        </table>
+                                        <span id="ContentPlaceHolderMaster_lblError" style="color:#C00000;font-family:Arial, Helvetica, sans-serif;font-size:Small;font-weight:bold;"></span></td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <table width="100%">
+                                            <tr>
+                                                <th class="metainfotitle" scope="row">Date Filed:&nbsp;</th>
+                                                <td>
+                                                    <span id="ContentPlaceHolderMaster_lblDocDateFiled" style="font-family:Arial, Helvetica, sans-serif;font-size:Small;">8/4/2026 3:25:41 PM</span></td>
+                                                <td style="text-align: center">
+                                                    
+                                                    <a href="ViewImage.aspx?CMID=A1001001A26H04B52543G04528">View Document</a>
+                                                    
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <th class="metainfotitle" scope="row">Document Type:&nbsp;</th>
+                                                <td>
+                                                    <span id="ContentPlaceHolderMaster_lblDocType" style="font-family:Arial, Helvetica, sans-serif;font-size:Small;">NO-Notice</span></td>
+                                                <td rowspan="4" style="text-align: center">
+                                                    
+                                                    <a href="ViewImage.aspx?CMID=A1001001A26H04B52543G04528">
+                                                        <img src="https://dis.puc.state.oh.us/images/adobe-pdf-logo.png" alt="View Document" style="width: 125px; height: 125px" /></a>
+                                                    
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <th class="metainfotitle" scope="row">Link to Document:&nbsp;</th>
+                                                <td>
+                                                    
+                                                    <a href="ViewImage.aspx?CMID=A1001001A26H04B52543G04528">View Document</a>
+                                                    
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <th class="metainfotitle" scope="row">Number of pages:&nbsp;</th>
+                                                <td>
+                                                    <span id="ContentPlaceHolderMaster_lblNoOfPages" style="font-family:Arial, Helvetica, sans-serif;font-size:Small;">284</span></td>
+                                            </tr>
+
+                                            <tr>
+                                                <th class="metainfotitle" scope="row">Case Numbers:&nbsp;</th>
+                                                <td>
+                                                    
+                                                            <table border="0">
+                                                        
+                                                            <tr>
+                                                                <td>
+                                                                    <a id="ContentPlaceHolderMaster_rptCaseNumbers_hlCaseScreen_0" href="CaseRecord.aspx?CaseNo=23-0045" target="_self" style="font-family:Arial, Helvetica, sans-serif;font-size:Small;">23-0045-EL-BGN</a></td>
+                                                            </tr>
+                                                        
+                                                            </table>
+                                                        
+
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <th class="metainfotitle" scope="row">Summary:&nbsp;</th>
+                                                <td colspan="2">
+                                                    
+                                                            <table border="0">
+                                                        
+                                                            <tr>
+                                                                <td>
+                                                                    Notice of Compliance with Conditions 33 and 34 electronically filed by Megan S. Zemke on behalf of Herrnstein, Kara.</td>
+                                                            </tr>
+
+
+
+                                                        
+                                                            </table>
+                                                        
+
+                                                </td>
+                                            </tr>
+
+
+
+
+                                            <tr>
+                                                <th class="metainfotitle" scope="row">Source File(s):&nbsp;</th>
+                                                <td colspan="2">
+
+
+
+                                                    
+
+                                                    
+                                                </td>
+                                            </tr>
+
+
+
+
+                                        </table>
+                                    </td>
+                                </tr>
+
+
+
+                            </table>
+
+
+
+                        </div>
+                    </form>
+                    <!-- InstanceEndEditable -->
+                    <!-- InstanceBeginEditable name="SecondaryContentRegion" -->
+                    &nbsp;<!-- InstanceEndEditable -->
+                </div>
+            </article>
+        </div>
+    </div>
+
+
+
+    </div>
+    <div>
+        <footer>
+            <div class="wrap clearfix footerbox">
+                <div class="footerleft">
+                    <a href="https://puco.ohio.gov">PUCO.Ohio.gov</a>
+                </div>
+                <div class="footerright">
+                    <ul class="navUtility">
+                        <li><a href="/">DIS Home</a></li>
+                        <li><a href="https://puco.ohio.gov/wps/portal/gov/puco/help-center/privacy-notice-and-policies">Privacy Notice</a></li>
+                        <li class="last"><a href="https://puco.ohio.gov/wps/portal/gov/puco/help-center/contact-us">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="wrap clearfix footerbox">
+                <div class="footerleft">
+                    <a href="http://www.ohio.gov">Ohio.gov</a>
+                </div>
+                <div class="footerright">
+                    <ul class="navUtility">
+                        <li><a href="http://www.ohio.gov/agencies">State Agencies</a></li>
+                        <li class="last"><a href="http://www.ohio.gov/services">Online Services</a></li>
+                    </ul>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+</body>
+</html>
+

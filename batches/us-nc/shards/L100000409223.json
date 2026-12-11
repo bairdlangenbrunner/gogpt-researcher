@@ -1,0 +1,141 @@
+{
+ "meta": {
+  "plant_id": "L100000409223",
+  "plant_name": "Rosemary Power Station",
+  "state": "North Carolina",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T09:51:03-05:00",
+  "done": true,
+  "urls_attempted": 6,
+  "urls_verified": 6
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000414067",
+   "unit_name": "G785",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=f31ae3af-d8c5-4ae0-b34d-9591ed5eb221"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=f31ae3af-d8c5-4ae0-b34d-9591ed5eb221",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Still operating.\n\nEIA-860M:\n- Open the EIA-860M file for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating. Plant ID 50555, generators GEN1, GEN2 and GEN3, each marked '(OP) Operating', operating year 1990, with no planned retirement year.\n\nDominion plan:\n- Open Dominion's 2026 Integrated Resource Plan at https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=f31ae3af-d8c5-4ae0-b34d-9591ed5eb221 and go to about page 250, the table of existing generation for Dominion Energy North Carolina. Rosemary is listed as in service, 1990, 86 MW summer. The retirement table in Appendix 4K-6, 'Potential Unit Retirements', does not list Rosemary. A footnote on about page 34 says there have been no new notices to retire or deactivate company units since the 2023 plan.\n\nNo news of a sale or retirement was found in a web search.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 1990,
+       "period": "November",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "EIA-860M lists operating month 11 and year 1990 for all three generators"
+      }
+     ]
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=f31ae3af-d8c5-4ae0-b34d-9591ed5eb221",
+      "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=81971&dbid=0&repo=AirQuality"
+     ],
+     "verifications": [
+      {
+       "url": "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=f31ae3af-d8c5-4ae0-b34d-9591ed5eb221",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=81971&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Backup Power stays no.\n\nDuty of the plant:\n- Dominion's 2026 Integrated Resource Plan at https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=f31ae3af-d8c5-4ae0-b34d-9591ed5eb221, about page 250, the table of existing generation for Dominion Energy North Carolina. The row reads 'Rosemary NC Peak Light Oil 1990 86'. So Dominion counts it as a peaking plant that sells to the grid, not as backup for a single site.\n- The air permit from September 2022 at https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=81971&dbid=0&repo=AirQuality , Section 1, describes the plant as 'combined cycle combustion turbine' units with a steam cycle, owned by Dominion Energy. It names no host facility that the plant backs up."
+    }
+   },
+   "not_found": [
+    "Planned retire",
+    "Retired year"
+   ],
+   "notes": "No retirement, mothballing, planned retirement or owner change was found. The owner in the export is Virginia Electric and Power Co, and the EIA file lists the same owner under the name Virginia Electric & Power Co."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000414067",
+   "concern_type": "Fuel",
+   "question": "Should Rosemary list natural gas as a fuel as well as fuel oil?",
+   "finding": "The 2022 air permit says both combustion turbines burn 'natural gas/No. 2 fuel oil'. GEM and the EIA table list fuel oil only.",
+   "recommendation": "Add 'fossil gas: natural gas' to the fuel of unit G785 with the air permit as the source.",
+   "note": "Open the permit at https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=81971&dbid=0&repo=AirQuality and go to Section 1, the table of permitted emission sources. Source ES1-CT1 reads 'One General Electric, Frame 7 natural gas/No. 2 fuel oil-fired combined cycle combustion turbine (1,136 million Btu per hour heat input when firing natural gas...'. Source ES2-CT2 is a Frame 6 turbine described the same way. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists energy source code DFO only, so the EIA does not show gas. Dominion's 2026 resource plan lists Rosemary as a light oil peaking unit. The air permit is the only document found that names gas.",
+   "refs": [
+    "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=81971&dbid=0&repo=AirQuality"
+   ],
+   "proposed_value": {
+    "Fuel": "fossil liquids: fuel oil, fossil gas: natural gas"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "October 2026 EIA-860M, plant 50555, read in python from the local copy."
+  },
+  {
+   "url": "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=f31ae3af-d8c5-4ae0-b34d-9591ed5eb221",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Dominion 2026 plan, North Carolina part; Rosemary listed as peak duty, light oil, and absent from retirements."
+  },
+  {
+   "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=81971&dbid=0&repo=AirQuality",
+   "used_for": [
+    "Backup Power",
+    "Fuel"
+   ],
+   "outcome": "verified",
+   "note": "Title V air permit 06586T22, September 2022."
+  },
+  {
+   "url": "https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2025/appendix-b-decdep-system-overview-web.pdf?rev=5f5c850e6b4647f8abba8a9384d8e327",
+   "used_for": [
+    "Belews Creek thread"
+   ],
+   "outcome": "verified",
+   "note": "Duke 2025 plan appendix B."
+  }
+ ]
+}

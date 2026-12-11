@@ -1,0 +1,174 @@
+{
+ "meta": {
+  "plant_id": "L100000407409",
+  "plant_name": "Montville power station",
+  "state": "Connecticut",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T15:53:54-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000409561",
+   "unit_name": "5",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (released November 24, 2026), sheet Operating, lists this unit as operating. Plant 546, generator 5, status OP, nameplate 75.0 MW, operating year 1954. I found no retirement, planned retirement, mothballing or sale notice. This matches GEM's current status, so there is no change."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://portal.ct.gov/-/media/deep/air/permits/titlev/montville_power/p-1070043tv.pdf?rev=dfe996c20bfd41a3bdb6eb4ab9684bd5&hash=679C88B856B8D2EE3165BED72B98EFC9"
+     ],
+     "verifications": [
+      {
+       "url": "https://portal.ct.gov/-/media/deep/air/permits/titlev/montville_power/p-1070043tv.pdf?rev=dfe996c20bfd41a3bdb6eb4ab9684bd5&hash=679C88B856B8D2EE3165BED72B98EFC9",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Connecticut Title V operating permit 107-0043-TV for Montville Power, issued October 1, 2025 (the PDF at https://portal.ct.gov/-/media/deep/air/permits/titlev/montville_power/p-1070043tv.pdf?rev=dfe996c20bfd41a3bdb6eb4ab9684bd5&hash=679C88B856B8D2EE3165BED72B98EFC9) describes the station as producing electricity for sale, with two steam boilers and two diesel generators. Units 5 and 6 are the main generating units, not backup equipment. The permit lists Units 10 and 11 as emergency engines, which are separate. So Backup Power stays no."
+    },
+    "Owner(s)": {
+     "value": "Generation Bridge LLC [100%]",
+     "refs": [
+      "https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF",
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Generation Bridge annual report of February 20, 2026, item 2: 'Generation Bridge LLC owns ... Montville Generating Station Units 5, 6, 10 and 11'."
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Federal monthly generator list for October 2026, Operating sheet, plant 546 Montville Station: Entity Name 'Montville Power LLC', the project company."
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Owner.\n\n- The Generation Bridge annual report to the Connecticut Siting Council of February 20, 2026, at https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF, item 2, says Generation Bridge LLC owns Montville Generating Station Units 5, 6, 10 and 11. Its footnote 1 says Alpha Generation is a partnership owned by an ArcLight affiliate that manages the plants, and that its formation 'did not impact the asset ownership structure'. So Alpha Generation is the manager, not the owner.\n- The federal monthly generator list for October 2026, plant 546, names the project company Montville Power LLC.\n- Generation Bridge LLC is already an entity in GEM. GEM's current value is Alpha Generation LLC."
+    }
+   },
+   "not_found": [],
+   "notes": "Operating. No retirement found. The owner is corrected from the manager to the owning company. The same EIA table lists two 2.7 MW diesel engines, generators 10 and 11, as standby units. They are far below the threshold and GEM does not hold them. Capacity: the federal list gives 75.0 MW nameplate, which GEM holds. The 2025 Title V permit says unit 5 is capable of producing 82 MW; that is a permit capability, not nameplate, so 75 MW stays."
+  },
+  {
+   "gem_unit_id": "G100000414227",
+   "unit_name": "6",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (released November 24, 2026), sheet Operating, lists this unit as operating. Plant 546, generator 6, status OP, nameplate 414.9 MW, operating year 1971. I found no retirement, planned retirement, mothballing or sale notice. This matches GEM's current status, so there is no change."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://portal.ct.gov/-/media/deep/air/permits/titlev/montville_power/p-1070043tv.pdf?rev=dfe996c20bfd41a3bdb6eb4ab9684bd5&hash=679C88B856B8D2EE3165BED72B98EFC9"
+     ],
+     "verifications": [
+      {
+       "url": "https://portal.ct.gov/-/media/deep/air/permits/titlev/montville_power/p-1070043tv.pdf?rev=dfe996c20bfd41a3bdb6eb4ab9684bd5&hash=679C88B856B8D2EE3165BED72B98EFC9",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Connecticut Title V operating permit 107-0043-TV for Montville Power, issued October 1, 2025 (the PDF at https://portal.ct.gov/-/media/deep/air/permits/titlev/montville_power/p-1070043tv.pdf?rev=dfe996c20bfd41a3bdb6eb4ab9684bd5&hash=679C88B856B8D2EE3165BED72B98EFC9) describes the station as producing electricity for sale, with two steam boilers and two diesel generators. Units 5 and 6 are the main generating units, not backup equipment. The permit lists Units 10 and 11 as emergency engines, which are separate. So Backup Power stays no."
+    },
+    "Owner(s)": {
+     "value": "Generation Bridge LLC [100%]",
+     "refs": [
+      "https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF",
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Generation Bridge annual report of February 20, 2026, item 2: 'Generation Bridge LLC owns ... Montville Generating Station Units 5, 6, 10 and 11'."
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Federal monthly generator list for October 2026, Operating sheet, plant 546 Montville Station: Entity Name 'Montville Power LLC', the project company."
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Owner.\n\n- The Generation Bridge annual report to the Connecticut Siting Council of February 20, 2026, at https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF, item 2, says Generation Bridge LLC owns Montville Generating Station Units 5, 6, 10 and 11. Its footnote 1 says Alpha Generation is a partnership owned by an ArcLight affiliate that manages the plants, and that its formation 'did not impact the asset ownership structure'. So Alpha Generation is the manager, not the owner.\n- The federal monthly generator list for October 2026, plant 546, names the project company Montville Power LLC.\n- Generation Bridge LLC is already an entity in GEM. GEM's current value is Alpha Generation LLC."
+    }
+   },
+   "not_found": [],
+   "notes": "Operating. No retirement found. The owner is corrected from the manager to the owning company. The same EIA table lists two 2.7 MW diesel engines, generators 10 and 11, as standby units. They are far below the threshold and GEM does not hold them."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Loaded; rows read from the downloaded file."
+  },
+  {
+   "url": "https://portal.ct.gov/-/media/deep/air/permits/titlev/montville_power/p-1070043tv.pdf?rev=dfe996c20bfd41a3bdb6eb4ab9684bd5&hash=679C88B856B8D2EE3165BED72B98EFC9",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Title V permit text read."
+  }
+ ]
+}

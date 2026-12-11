@@ -1,0 +1,93 @@
+{
+ "meta": {
+  "plant_id": "L100000402525",
+  "plant_name": "Plaquemine cogeneration plant",
+  "state": "Louisiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:24:00-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401921",
+   "unit_name": "CC2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2024,
+       "period": "December",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "The last two steam units, ST6 and ST7, began operating in December 2024 per the EIA table."
+      }
+     ],
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 55419, Plaquemine Cogeneration Plant, owner Dow Chemical Co, lists generators G500, G600, G700, G800, ST5, ST6 and ST7, all with status Operating. The first five began operation in March 2004 and ST6 and ST7 in December 2024. The Planned Retirement Year column is blank for all seven. So the unit is still operating and no retirement, mothballing or owner change is shown."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Planned retire",
+    "Retired year"
+   ],
+   "notes": "Still operating in the October 2026 EIA table. I found no document that states whether the plant has a backup power role, so Backup Power could not be sourced."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401921",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Can Backup Power no be sourced for the Plaquemine unit?",
+   "finding": "The EIA table for October 2026 lists the plant as Industrial CHP and says nothing about backup power. The Louisiana air permit for Title V permit 2203-V14 at https://edms.deq.louisiana.gov/app/doc/view?doc=15125849 is a scanned file and the page text did not load for a search.",
+   "recommendation": "Leave Backup Power as no. Open permit 2203-V14 by hand and look for a statement that the plant is an emergency or standby source if a source link is wanted.",
+   "note": "I looked in the EIA table and the Louisiana Department of Environmental Quality permit viewer. Nothing was found that states the value. The MISO queue entries J4109, J4166 and J4190 named in the brief connect to other sites and do not name this plant.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read the Operating sheet for plant 55419."
+  },
+  {
+   "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15125849",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "failed",
+   "note": "Viewer text did not contain the search words cogeneration or emergency."
+  }
+ ]
+}

@@ -1,0 +1,853 @@
+{
+ "sources": {
+  "irp-plans": {
+   "status": "searched",
+   "how": "Read every plan in the plan list in full from the saved text, then opened the Commission portal docket pages and filing lists for the 2027 cycle dockets and the cooperative dockets, which found three cooperative plans the first harvest had missed. Viewed the Cleco portfolio tables as page images because the scan dropped a row.",
+   "found": "Eleven plans read. Six name gas additions, all either already in GEM or generic with no site. Dixie, Jefferson Davis and Pointe Coupee own no generation. Concordia's plan is sealed. No new project GEM lacks was found; the Nelson 6 gas conversion is raised as a question.",
+   "read": [
+    "batches/us-la/harvest/irp_plans.json",
+    "scopes/us-la/work/irp/",
+    "batches/us-la/harvest/plan_reads/",
+    "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/DocketDetails?docketId=32573",
+    "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/DocketDetails?docketId=32574",
+    "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/DocketDetails?docketId=32634",
+    "https://lus.org/about/reports/irp-capital-projects/"
+   ],
+   "date": "2026-12-10"
+  },
+  "nola-council-utility": {
+   "status": "searched",
+   "how": "Opened the council docket page for UD-23-01 and the harvest copy of UD-26-01 and the other open utility dockets.",
+   "found": "The council accepted Entergy New Orleans' 2024 plan by Resolution R-25-629 on December 18, 2025, and UD-23-01 is now a closed docket. UD-26-01 is a rulemaking on distributed energy in the plan rules. The other council utility dockets are about storm costs, customer protections and the gas sale and hold no generation.",
+   "read": [
+    "https://council.nola.gov/committees/smart-and-sustainable-cities-committee/dockets/in-re-2024-triennial-integrated-resource-plan-of-e/",
+    "https://council.nola.gov/committees/utility-cable-telecommunications-and-technology/dockets/resolution-and-order-establishing-rulemaking-t-(1)/",
+    "batches/us-la/harvest/psc_dockets.json"
+   ],
+   "date": "2026-12-10"
+  },
+  "ldeq-edms-ai": {
+   "status": "searched",
+   "how": "Searched the EDMS agency interest lookup by quoted name for Meta, Hyperion, Laidley, Richland Parish Data, Crusoe, Hut 8, River Bend Data, Amazon Data Services, Cameron Generation, Plaquemines Generation, Venture Global, RDIV, NextEra, ExxonMobil Low Carbon, Pointe Coupee, Clean Hydrogen Works, Magnolia Power, Westlake, Waterford, CP2 LNG, Commonwealth LNG and Woodside Louisiana.",
+   "found": "Found the agency interest numbers for every data center site, including three the harvest missed: Amazon SHV200 (253090), Amazon Stateline (252808) and RDIV (252416).",
+   "read": [
+    "https://edms.deq.louisiana.gov/edmsv2/aiSearch/filter"
+   ],
+   "date": "2026-12-10"
+  },
+  "ldeq-edms-docs": {
+   "status": "searched",
+   "how": "Listed every permit document of 40 agency interests through documentSearch/filter and read 40 documents by downloading their page images from the viewer and running tesseract, to as many as 60 pages each.",
+   "found": "Read the equipment tables of the Laidley, Hut 8, Amazon, RDIV, Cameron and Plaquemines applications that the first-pages harvest had called empty.",
+   "read": [
+    "https://edms.deq.louisiana.gov/edmsv2/documentSearch/filter",
+    "https://edms.deq.louisiana.gov/app/ImageProvider.ashx"
+   ],
+   "date": "2026-12-10"
+  },
+  "ldeq-air-issued": {
+   "status": "searched",
+   "how": "Read scopes/us-la/work/permits/_issued_power.md and the unmatched list in batches/us-la/harvest/facilities.json (241 facilities) and checked each power-like name against GEM's Louisiana plants and the EIA-860M October 2026 file.",
+   "found": "One new utility project found, SWEPCO Benton; the rest are older plants, industrial units or already in GEM.",
+   "read": [
+    "scopes/us-la/work/permits/_issued_power.md",
+    "batches/us-la/harvest/facilities.json"
+   ],
+   "date": "2026-12-10"
+  },
+  "ldeq-public-notices": {
+   "status": "searched",
+   "how": "Read scopes/us-la/work/permits/_notices.md for data center and power facilities and followed the notice for Laidley permit 2460-00035-01 (documents 15247722, 15247724, 15308488).",
+   "found": "The Laidley notice carries the proposed permit and the Sierra Club comments.",
+   "read": [
+    "scopes/us-la/work/permits/_notices.md",
+    "https://edms.deq.louisiana.gov/app/doc/view?doc=15247724"
+   ],
+   "date": "2026-12-10"
+  },
+  "ldeq-permit-status": {
+   "status": "searched",
+   "how": "Checked the latest permit and application documents of each site for a final decision.",
+   "found": "Laidley -00 final July 2025; Hut 8 -00 final December 2025; Franklin Farms and Waterford Units 5 and 6 final; the Amazon, Cameron, Plaquemines and RDIV applications are pending.",
+   "read": [
+    "https://edms.deq.louisiana.gov/edmsv2/documentSearch/filter"
+   ],
+   "date": "2026-12-10"
+  },
+  "data-centers": {
+   "status": "searched",
+   "how": "Read batches/us-la/briefs/_data_centers.md and scopes/us-la/work/permits/_data_centers.json, then re-read each site from its permit documents. Web searches for Meta Hyperion, Hut 8 River Bend, Amazon Benton, Venture Global's campuses, Crusoe Ponchatoula and ExxonMobil NextEra.",
+   "found": "Ten site entries became adds (nine new plants, since the two Hut 8 files are one project), one is below threshold, two have no generators, one is not a data center, one found nothing, and four are already in GEM.",
+   "read": [
+    "batches/us-la/briefs/_data_centers.md",
+    "scopes/us-la/work/permits/_data_centers.json"
+   ],
+   "date": "2026-12-10"
+  },
+  "itep-board": {
+   "status": "searched",
+   "how": "Read the harvest file and then opened every Board of Commerce and Industry agenda, minutes and approved-applications file from October 2025 to December 2026 (agendas of Oct 22 and Dec 3 2025, Feb 25, Apr 22, Jun 24, Sep 23 and Dec 2 2026, matching minutes, and the approved new applications lists), searched for power, generation, turbine, cogeneration, data center and megawatt.",
+   "found": "No new gas or oil generating project. Items that touch GEM plants are CP2 LNG, Commonwealth LNG (start date extended to December 31, 2031), Plaquemines, Woodside, Sabine Pass, and an Air Products steam turbine generator restart at Convent, which is a steam unit on a hydrogen plant and not a gas turbine. Data centers do not appear in the lists.",
+   "read": [
+    "https://admin.opportunitylouisiana.gov/wp-content/uploads/2026/04/CI-Board-Agenda-PUBVer-Apr-22-2026.pdf",
+    "https://admin.opportunitylouisiana.gov/wp-content/uploads/2026/02/CI-Board-AgendaPUBVer-FEB-25-2026.pdf"
+   ],
+   "date": "2026-12-10"
+  },
+  "local-ascension": {
+   "status": "searched",
+   "how": "Listed every Ascension Parish Council and planning event since 2024-01-01 through the CivicClerk events API (60 events) and downloaded and searched all 120 agenda, packet and minutes files as text for generator, power plant, megawatt, Cayman, One Nuclear, Hyperion and data center.",
+   "found": "No record names a power plant or a generator fleet. On November 19, 2026 the council paused data center approvals until its January 21, 2027 meeting while it considers a High Impact Development Facility zoning rule. One Nuclear's Project Cayman, announced in the parish by press release on August 31, 2026, does not appear in any council file.",
+   "read": [
+    "https://ascensionparishla.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=10245,plainText=false)",
+    "https://ascensionparishla.api.civicclerk.com/v1/Events"
+   ],
+   "date": "2026-12-10"
+  },
+  "local-ebr": {
+   "status": "searched",
+   "how": "Read the harvest file for the East Baton Rouge Metro Council and Planning Commission (461 file links listed, 23 read) and searched its text for the plant names, leads and generator terms.",
+   "found": "No gas or oil generating project and no data center generator fleet. ExxonMobil Baton Rouge items are routine.",
+   "read": [
+    "https://www.brla.gov/AgendaCenter"
+   ],
+   "date": "2026-12-10"
+  },
+  "local-index-parishes": {
+   "status": "searched",
+   "how": "Read the harvest file covering Plaquemines, St. James, Jefferson, Lafayette, Cameron, Bossier, St. Charles, Terrebonne, Caddo and New Orleans council indexes and the files it read (30 per body), then searched web news for plants named in other documents.",
+   "found": "St. Charles Coastal Zone Advisory Committee agendas of November 10 and December 8, 2026 list Entergy's permit request for Waterford Advanced Power Station Unit 6, a 750 MW combined cycle plant, already in GEM as Waterford unit 6. St. James has a 135 MW battery request and no gas. Terrebonne has a consultant packet about nine 9.3 MW gas generators (79.2 MW) at Houma, which is an existing mothballed plant. Cameron and Plaquemines items concern Venture Global and Cheniere roads, pipelines and tax agreements. Bossier packets show no generation item. Lafayette and New Orleans pages need a script and were not scripted by the harvester; the New Orleans utility dockets are in the commission harvest.",
+   "read": [
+    "batches/us-la/harvest/local_records.json",
+    "https://www.plaqueminesparish.gov/AgendaCenter",
+    "https://cameronpj.org/december-14-2026-agenda-meeting/",
+    "https://www.stjamesla.com/AgendaCenter/ViewFile/Agenda/_11302026-674"
+   ],
+   "date": "2026-12-10"
+  },
+  "local-calcasieu": {
+   "status": "blocked",
+   "how": "The listed address calcasieuparish.gov is the wrong domain. The police jury's real site is calcasieu.gov. Its agenda archive page lists only 2012 to 2014 files and current minutes sit in an MCC Weblink repository that redirects to a login form. Read nine Govly summaries of 2026 police jury and zoning meetings instead.",
+   "found": "The Govly summaries (January 22, February 5, April 9, June 4, June 16, June 18, July 2, August 18 and August 20, 2026) mention no power plant, generator fleet, LNG project or data center. The full agendas were not read.",
+   "read": [
+    "https://www.calcasieu.gov/government/police-jury/pj-minutes-and-agendas",
+    "https://app.govly.com/public/meetings/72139"
+   ],
+   "date": "2026-12-10",
+   "access": "Tried: fetch.py ladder (curl, browser fingerprint, Chrome) on calcasieuparish.gov (status 000 by https, http, bare host); Wayback and archive.today (no copy); host variant calcasieu.gov (works, but the agenda archive holds only 2012 to 2014 and the news page); MCC Weblink login at weblink.mccinnovations.com (login form, no anonymous view); showpublishedimage files (403 Access Denied); Govly summaries (read). A person opens the Weblink repository in a browser and searches the 2024 to 2026 minutes for LNG, power plant, generator and data center."
+  },
+  "local-richland": {
+   "status": "blocked",
+   "how": "richlandparish.org is a parked domain. richlandpj.org and richlandparishpolicejury.com give no connection and Wayback holds only the parked page. Read local news about the police jury instead.",
+   "found": "News from WAFB (May 12, 2026) and Richland Today report that the police jury wants Entergy plants held to 50 to 60 decibels outside the fence, hired a consultant for a first zoning study due by year end, and paused RV parks. No agenda or minutes are online. Entergy's plants for Meta are in the state commission dockets read in full.",
+   "read": [
+    "https://www.wafb.com/2026/05/12/metas-27-billion-ai-data-center-is-transforming-rural-louisiana/"
+   ],
+   "date": "2026-12-10",
+   "access": "Tried: fetch.py ladder (curl, browser fingerprint, Chrome) on richlandparish.org (parked redirect); host variants richlandpj.org and richlandparishpolicejury.com (status 000); Wayback availability lookup (April 16, 2026 snapshot is the parked page); web searches for the police jury name, Meta, Hyperion and zoning (news only). A person asks the Richland Parish Police Jury clerk for 2025 and 2026 agendas."
+  },
+  "lpsc-valence": {
+   "status": "searched",
+   "how": "Read the commission harvest (262 dockets) and the 62 unmatched dockets, listed all filings of the key dockets through the portal's own Docket_Documents form post, and read the Cleco change of control order, the Entergy certification application and the Cleco large load testimony.",
+   "found": "Meta Hyperion: Entergy's seven new 754 MW combined cycle plants in U-37882 (four in Richland Parish, three near Big Cajun), already in GEM at different capacities; U-37425 holds Franklin Farms and Waterford 6, in GEM. Cleco U-38035 asks to certify a 756 MW combined cycle plant for the Applied Digital data center in Rapides Parish, probably the GEM Cleco placeholder plant 1. U-37963: the commission approved Cleco's sale to Pine JV Holdings (Stonepeak 75 percent, Bernhard 25 percent) on November 18, 2026; no closing notice found. U-37801 is Entergy's purchase of the existing Cottonwood plant in Newton County, Texas, outside Louisiana. U-37463 Hallsville is in Texas. The other unmatched dockets are resource plans, transmission, rates, solar, short-term capacity contracts and the SWEPCO Brantley Branch battery (not tracked). Benton Unit 1 for SWEPCO was found outside the dockets.",
+   "read": [
+    "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=xJ6poNDXT8g%3D",
+    "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=PApWhMLmYIc%3D",
+    "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=CtaDTTp9I8o%3D",
+    "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/DocketDetails?docketId=32834",
+    "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/DocketDetails?docketId=32914",
+    "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/DocketDetails?docketId=32728"
+   ],
+   "date": "2026-12-10"
+  },
+  "lpsc-pdf": {
+   "status": "searched",
+   "how": "Opened the PDF filings above through ViewFile?fileId= addresses and verified them. The harvester skipped some files over 25 MB, including the Staff testimony of Jonathan Bourg in U-38035 (32 MB).",
+   "found": "The files read answer the questions above. Large exhibits sealed as confidential were not opened. The public version of the Cleco application and Entergy application give the plant counts and megawatts.",
+   "read": [
+    "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=xJ6poNDXT8g%3D",
+    "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=PApWhMLmYIc%3D",
+    "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=CtaDTTp9I8o%3D",
+    "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=i0LkBf6bqsU%3D"
+   ],
+   "date": "2026-12-10"
+  },
+  "queues-miso": {
+   "status": "searched",
+   "how": "Opened the open JSON file https://www.misoenergy.org/api/giqueue/getprojects with a plain request, 4,124 projects, and matched every key in needs_answer by project number.",
+   "found": "26 requests needed an answer: 1 add (J4110), 4 already in the database (J1246, J2791, J4205, R1048), 1 in another state (S1133), 3 zero megawatt rows below threshold (R5079, R5095, R5091) and 17 that show no fuel, closed as fuel not published with evidence.",
+   "read": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/"
+   ],
+   "date": "2026-12-10"
+  },
+  "queues-spp": {
+   "status": "searched",
+   "how": "Opened the CSV https://opsportal.spp.org/Studies/GenerateActiveCSV with a plain request, updated 2026-12-09, 1,018 requests, 12 in Louisiana.",
+   "found": "One request needed an answer, GEN-2024-379 in Bossier Parish at 1,694 MW nameplate; it is staged as a new announced plant. The other three gas requests are already matched to Arsenal Hill.",
+   "read": [
+    "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+   ],
+   "date": "2026-12-10"
+  },
+  "eia-860m": {
+   "status": "searched",
+   "how": "Downloaded the October 2026 EIA-860M workbook (released November 24, 2026) and read the Operating, Planned and Retired sheets for the nine plant numbers.",
+   "found": "Six industrial or municipal plants have no unit at 50 MW, so they are below the threshold; the three Richland Parish plant numbers are already in the database as Richland Parish power station, units 1 to 4.",
+   "read": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "date": "2026-12-10"
+  }
+ },
+ "queues": {
+  "MISO J4175": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO's queue file shows no fuel and hides the state for this row. The transmission owner is Entergy Louisiana, so the site is in Louisiana. Row J4175: 770 MW, DPP-2026 study cycle, queued 2025-10-07, in service 2029-09-01. A size this large fits a combined cycle plant, and Entergy has seven Meta data center plants that the database already holds as Richland Parish (4 units) and Pointe Coupee (3 units), but no public document ties this request to one of them. Searched Entergy news, the IEEFA November 2026 report and the commission list; none names MISO request numbers. No new plant is staged because the fuel is not shown."
+  },
+  "MISO J4178": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO's queue file shows no fuel and hides the state for this row. The transmission owner is Entergy Louisiana, so the site is in Louisiana. Row J4178: 755 MW, DPP-2026, queued 2025-10-07, in service 2030-01-02. Entergy's combined cycle blocks are about 754 MW, so it may be one of the Meta plants already in the database, but no public document says so. No new plant is staged because the fuel is not shown."
+  },
+  "MISO J4185": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO's queue file shows no fuel and hides the state for this row. The transmission owner is Entergy Louisiana, so the site is in Louisiana. Row J4185: 755 MW, DPP-2026, queued 2025-10-07, in service 2030-01-02. Same size and dates as J4178, so the pair may be two Meta plant units already in the database; no public document confirms it. No new plant is staged because the fuel is not shown."
+  },
+  "MISO J4302": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO's queue file shows no fuel and hides the state for this row. Row J4302: 300 MW, DPP-2026, queued 2026-09-08, in service 2030-10-01, transmission owner Cleco Power, so the site is in Cleco's Louisiana area. Searched Cleco's press releases and the commission docket U-38035; they name only the 756 MW Delta Forge plant. No new plant is staged because the fuel is not shown."
+  },
+  "MISO J4312": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO's queue file shows no fuel and hides the state for this row. Row J4312: 200 MW, DPP-2026, queued 2026-09-05, in service 2030-10-01, transmission owner Cleco Power. Same date as J4302, so possibly a pair of one project, but no public document names either. No new plant is staged because the fuel is not shown."
+  },
+  "MISO J4308": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO's queue file shows no fuel and hides the state for this row. Row J4308: 185 MW, DPP-2026, queued 2026-09-09, in service 2030-05-31, transmission owner Cleco Power. No public document names it. No new plant is staged because the fuel is not shown."
+  },
+  "MISO J4299": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO's queue file shows no fuel and hides the state for this row. Row J4299: 770 MW, DPP-2026, queued 2026-09-09, in service 2031-05-02, transmission owner Cleco Power. This may be the 756 MW Cleco plant for Applied Digital, which the merge treats as an update of GEM plant L100001064292 (Cleco Power 2025 IRP power station 1); no document ties the request number to it, so the queue row is not cited."
+  },
+  "MISO J4506": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO's queue file shows no fuel and hides the state for this row. The transmission owner is Entergy Louisiana, so the site is in Louisiana. Row J4506: 450 MW, DPP-2026, queued 2026-09-09, in service 2028-02-01. An in-service date only 15 months after the queue date is too short for a new gas plant, so it is more likely a battery, solar or a unit addition. No fuel is shown and no public document names it."
+  },
+  "MISO J4320": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO's queue file shows no fuel and hides the state for this row. Row J4320: 300 MW, DPP-2026, queued 2026-09-09, in service 2029-03-01, transmission owner Cleco Power. No public document names it. No new plant is staged because the fuel is not shown."
+  },
+  "MISO J4110": {
+   "decision": "add",
+   "record_id": "us-la:new:lafayette-rork-sellers-road-power-station",
+   "plant_id": "",
+   "evidence": "Row J4110: Gas, Combustion Turbine (Simple Cycle), 400 MW, Lafayette County, point of interconnection Rork - Sellers Road 230.0kV, Cleco Power as transmission owner, queued 2025-10-07, in service 2030-06-30, status Active. It is not the Lafayette Utilities System plants the harvest listed as near matches, because their owner differs and they have their own rows. Staged as a new announced plant. Staged as the add Lafayette Rork-Sellers Road power station with the owner blank, because the queue names Cleco only as the transmission owner."
+  },
+  "MISO J1246": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000407863",
+   "evidence": "Row J1246: Gas, Combined Cycle, 725.2 MW, Iberville Parish, point of interconnection Bayou Labutte 500kV Substation, status Done with a signed interconnection agreement of 2022-04-06, queued 2019-04-29. The same parish, size, technology and timing match the Magnolia combined cycle plant of Kindle Energy, which the database holds as unit 1 of the Kindle Energy-Magnolia Power LLC Project at 694 MW, operating. A trade press report says the plant was completed in 2026. The match rests on those facts, not on a document that names both."
+  },
+  "MISO J4307": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO's queue file shows no fuel and hides the state for this row. The transmission owner is Entergy Louisiana, so the site is in Louisiana. Row J4307: 720 MW, DPP-2026, queued 2026-09-09, in service 2031-12-01. No public document names it. No new plant is staged because the fuel is not shown."
+  },
+  "MISO J4205": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000402420",
+   "evidence": "Row J4205: Hybrid fuel, Combustion Turbine (Simple Cycle), 0 MW, Orleans Parish, Entergy New Orleans, point of interconnection Sullivan Station, a zero megawatt interconnection agreement. Sullivan Station is the site of the New Orleans power station, which the database holds as unit 1 of 129.5 MW. The row adds no gas capacity, so there is nothing to stage."
+  },
+  "MISO R5079": {
+   "decision": "below_threshold",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO's queue file shows no fuel and hides the state for this row. Row R5079: 0 MW, Entergy Louisiana, queued 2025-11-25, in service 2027-04-01, no study cycle. A zero megawatt request adds no capacity, so nothing reaches 50 MW."
+  },
+  "MISO R5095": {
+   "decision": "below_threshold",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO's queue file shows no fuel and hides the state for this row. Row R5095: 0 MW, Entergy Louisiana, queued 2026-01-03, no cycle (NO_CYCLE). A zero megawatt request adds no capacity."
+  },
+  "MISO S1137": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO's queue file shows no fuel and hides the state for this row. Row S1137: 150 MW, Louisiana, Entergy Louisiana, surplus interconnection service study, queued 2025-12-05, in service 2028-06-01. Surplus service lets an existing site use spare grid capacity, so it is usually not a new plant. No public document names the site. No new plant is staged."
+  },
+  "MISO J2791": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100001023566",
+   "evidence": "Row J2791: Gas, Combustion Turbine (Simple Cycle), Lafayette Utilities System, Lafayette County, point of interconnection Doc Bonin 69kV, phase 1 study 243.1 MW. This is the Bonin Generating Station expansion, which the database holds as unit 4, 240 MW, pre-construction, owner Lafayette Utilities System."
+  },
+  "MISO R1004": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO's queue file shows no fuel and hides the state for this row. Row R1004: 0 MW, De Soto Parish, Cleco Power, point of interconnection Dolet Hills 345 kV, status Done, queued 2020-12-30. The Dolet Hills lignite plant is retired in the database, so this is a reuse of its grid connection. It shows no capacity and no fuel, so no plant is staged."
+  },
+  "MISO R5091": {
+   "decision": "below_threshold",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO's queue file shows no fuel and hides the state for this row. Row R5091: 0 MW, Entergy Louisiana, queued 2026-01-09, in service 2027-11-14. A zero megawatt request adds no capacity."
+  },
+  "MISO S1133": {
+   "decision": "other_state",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "Row S1133: 0 MW surplus service request whose county is Sangamon and whose point of interconnection is the Chatham Main to North Auburn 138 kV line of Ameren, which is in Illinois. The owner field says Entergy Louisiana, which looks like a data entry mix up. It is not a Louisiana plant."
+  },
+  "MISO R5097": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "L100000401919",
+   "evidence": "MISO's queue file shows no fuel and hides the state for this row. Row R5097: 0 MW, Morehouse Parish, Entergy Louisiana, point of interconnection Sterlington - Bastrop 115 kV, queued 2026-02-04, in service 2027-12-01. It sits at the Sterlington power station, which the database holds as unit PB01-7A, 59 MW, operating. A zero megawatt request adds no capacity, so nothing is staged. A person who knows MISO could say if it is a change to the existing unit."
+  },
+  "MISO J4236": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO's queue file shows no fuel and hides the state for this row. Row J4236: 400 MW, DPP-2026, queued 2026-03-20, in service 2031-06-30, transmission owner Cleco Power. No public document names it. No new plant is staged because the fuel is not shown."
+  },
+  "MISO J4219": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO's queue file shows no fuel and hides the state for this row. The transmission owner is Entergy Louisiana, so the site is in Louisiana. Row J4219: 1,500 MW, DPP-2026, queued 2026-02-24, in service 2031-06-30. The size could be two large combined cycle blocks, but no public document names it, so no plant is staged."
+  },
+  "MISO R1048": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000402525",
+   "evidence": "Row R1048: 1,231.73 MW winter capacity, Iberville County, Entergy Louisiana, point of interconnection Dow Meter Point, queued 2024-05-13. It is the grid connection of a Dow plant, most likely the Plaquemine cogeneration plant, which the database holds as unit CC2, 1,084.8 MW, operating, owner The Dow Chemical Co. The row is a replacement or service request for an existing connection. This match is a best reading of the point name and size; no document names both."
+  },
+  "MISO S1076": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO's queue file shows no fuel and hides the state for this row. Row S1076: 80 MW, Tangipahoa Parish, Entergy Louisiana, surplus interconnection service study, point of interconnection Amite 115kV, queued 2025-01-07, in service 2027-08-31. Surplus service lets an existing site use spare grid capacity. No database plant sits in Tangipahoa Parish and no public document names a project. No plant is staged."
+  },
+  "MISO J544": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "Row J544: 98.1 MW, Louisiana, legacy request with status LEGACY: Done and a post agreement status of In Service, in service 2018-09-01, no owner and no fuel shown. It is an old completed request, so any plant is already running; MISO gives no name to match with a database plant. Searched the other MISO fields and found nothing that names the plant."
+  },
+  "SPP GEN-2024-379": {
+   "decision": "add",
+   "record_id": "us-la:new:benton-power-station",
+   "plant_id": "",
+   "evidence": "Row GEN-2024-379 in the Southwest Power Pool active queue file read on 2026-12-10: Bossier Parish, gas, thermal, nameplate 1,694.135 MW, capacity 1,350 MW, Longwood to El Dorado 345 kV line, AEP as transmission owner, queued 2025-03-01, in service 2030-05-01, commercial operation 2031-12-15. The merge folded it into the Benton power station add rather than a second plant: SWEPCO is AEP's utility, its Benton combined cycle in Bossier Parish is about 1.3 GW gross, and its gas supply request asks for test fuel from April 30, 2030, one day before the queue's in-service date. No document names the request, so the Benton record's capacity comes from the modeling protocol."
+  }
+ },
+ "ids_followup": {
+  "10319": {
+   "decision": "below_threshold",
+   "gem_plant_id": "",
+   "evidence": "Federal generator file for October 2026, sheet Operating, rows 8478 to 8480: BASF Corporation, Geismar, Ascension Parish, sector industrial combined heat and power. GEN1 is a 35.7 MW gas turbine of 1985 and GEN2 a 41.2 MW gas turbine of 1998, both with prime mover code GT, the code for a simple cycle turbine. GEN3 is a 7.2 MW steam turbine of 2005 with code ST. A combined cycle block would carry the codes CT and CA and a shared unit code; these rows have neither, so the turbines are separate units and none reaches 50 MW. Even GEN2 with GEN3 would be 48.4 MW. Kept below threshold. The Geismar cogeneration power station in GEM is the Air Liquide plant, federal plant 56787."
+  },
+  "1439": {
+   "decision": "below_threshold",
+   "gem_plant_id": "",
+   "evidence": "EIA-860M October 2026 file, sheet Operating, rows 2336 to 2338: Terrebonne Parish Consolidated Government, Houma, units 14 (12.6 MW, 1967), 15 (25.5 MW, 1972) and 16 (40.8 MW, 1977), natural gas steam turbines, all out of service and not expected to return in the next calendar year. Together 78.9 MW but no unit reaches 50 MW. The seven small engines on sheet Retired, rows 5130 to 5136, are all under 5 MW. No database plant matches."
+  },
+  "50846": {
+   "decision": "below_threshold",
+   "gem_plant_id": "",
+   "evidence": "EIA-860M October 2026 file, sheet Operating, rows 9815 to 9819: Atalco Gramercy LLC, Atlantic Alumina Gramercy, St. James. GT3 16 MW, GT4 24.7 MW, ST1 18.7 MW, ST2 18.7 MW, ST3 7.2 MW, all gas and operating. Total 85.3 MW but the largest unit is 24.7 MW. Three older turbines are retired on sheet Retired. No database plant matches."
+  },
+  "52175": {
+   "decision": "below_threshold",
+   "gem_plant_id": "",
+   "evidence": "EIA-860M October 2026 file, sheet Operating, rows 10141 to 10143: CITGO Petroleum Corp, refinery powerhouse, Calcasieu. GEN1 25 MW (out of service), GEN2 25 MW and GEN3 25 MW, steam turbines burning other gases, which means refinery gas. Total 75 MW, each unit 25 MW, so no unit reaches 50 MW. No database plant matches."
+  },
+  "54518": {
+   "decision": "below_threshold",
+   "gem_plant_id": "",
+   "evidence": "Federal generator file for October 2026, sheet Operating, rows 10532 to 10535: Formosa Plastics Corp, East Baton Rouge Parish, industrial combined heat and power. GT2 38 MW (standby) and GT3 38.8 MW are gas turbines with prime mover code GT, and ST1 and ST2 are 12 MW steam turbines with code ST. No row carries the combined cycle codes CT and CA or a shared unit code, so the federal file does not show a combined cycle block, and each unit is under 50 MW. GT1, 38.2 MW, is retired on sheet Retired, row 5366. Kept below threshold."
+  },
+  "56248": {
+   "decision": "below_threshold",
+   "gem_plant_id": "",
+   "evidence": "EIA-860M October 2026 file, sheet Operating, rows 12907 and 12908: Shell Chemical LP - Geismar, Ascension. Units 101G and 201G, gas combustion turbines of 40 MW each, operating since 2002. Total 80 MW, no unit reaches 50 MW. No database plant matches."
+  },
+  "69449": {
+   "decision": "already_in_gem",
+   "gem_plant_id": "L100001083551",
+   "evidence": "EIA-860M October 2026 file, sheet Planned, rows 2061 to 2064: Entergy Louisiana, Richland Parish Power Station 1&2, combined cycle blocks 1A 469.3 MW plus 1B 311 MW and 2A 469.3 MW plus 2B 311 MW, planned operation March 2030, so 780.3 MW per block and 1,560.6 MW in total. The database holds this as Richland Parish power station units 1 and 2, 780.3 MW each, pre-construction."
+  },
+  "69649": {
+   "decision": "already_in_gem",
+   "gem_plant_id": "L100001083551",
+   "evidence": "EIA-860M October 2026 file, sheet Planned, rows 2104 and 2105: Richland Parish Power Station 3, 3A 469.3 MW plus 3B 311 MW, planned October 2030. The database holds this as Richland Parish power station unit 3, 780.3 MW, pre-construction."
+  },
+  "69650": {
+   "decision": "already_in_gem",
+   "gem_plant_id": "L100001083551",
+   "evidence": "EIA-860M October 2026 file, sheet Planned, rows 2106 and 2107: Richland Parish Power Station 4, 4A 469.3 MW plus 4B 311 MW, planned October 2030. The database holds this as Richland Parish power station unit 4, 780.3 MW, pre-construction."
+  }
+ },
+ "data_centers": {
+  "crusoe-industries-llc-cr-ponchatoula": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "LDEQ holds one document for agency interest 252944, a stormwater no-exposure certificate of November 4, 2026 (document 15436190, 1 page), which names no generators. A web search for Crusoe, Ponchatoula and PON 1 found nothing, and Crusoe's gas turbine projects found are in Texas. No air permit application exists yet. The merge also opened the Tangipahoa Parish Council agendas and minutes page (https://tangipahoa.org/government/council/agendas-minutes/) on 2026-12-10; it lists agenda and packet files only from October 2022 to February 2023, so no parish council record for this site is posted. Two web searches for Crusoe, Ponchatoula and Tangipahoa Parish found no data center or generator news.",
+   "checked": "2026-12-10"
+  },
+  "hut-8-dc-llc-river-bend-st-francisville": {
+   "decision": "add",
+   "record_id": "us-la:new:hut-8-river-bend-data-center-power-station",
+   "plant_id": "",
+   "note": "The LDEQ file for agency interest 253058 holds only a wastewater treatment application of November 2026 (documents 15437629, 15446170). The same project's air permit is under agency interest 246311 (Jacobs for Hut 8), which names 26 diesel generators of 3,000 kW, 78 MW. Added as one plant.",
+   "checked": "2026-12-10"
+  },
+  "jacobs-project-managemen-st-francisville": {
+   "decision": "add",
+   "record_id": "us-la:new:hut-8-river-bend-data-center-power-station",
+   "plant_id": "",
+   "note": "Permit 3160-00021-00 (document 15039083, issued December 23, 2025) allowed twelve 3,000 kW diesel emergency generators. The application of October 23, 2026 (document 15414935) changes it to 26 generators of 3,000 kW, 78 MW. I read the inventory and the application text by OCR.",
+   "checked": "2026-12-10"
+  },
+  "enchanted-rock-llc-pauli-baton-rouge": {
+   "decision": "below_threshold",
+   "record_id": "",
+   "plant_id": "",
+   "note": "The application (document 15347464, pages 2 to 4 of the OCR text) says 3 identical natural gas rich-burn engines of 670 horsepower, 450 kW each, 1,350 kWe in all, at 5959 South Sherwood Forest Boulevard. Summed nameplate 1.35 MW. The permit is a state permit, minor source, and the engines are not emergency engines.",
+   "checked": "2026-12-10"
+  },
+  "amazon-benton": {
+   "decision": "add",
+   "record_id": "us-la:new:amazon-benton-data-center-power-station",
+   "plant_id": "",
+   "note": "Application received November 25, 2026 (document 15444007, Table 1 on page 4): 156 + 6 + 1 + 1 = 164 diesel generators, 434.75 MW. The harvest said no generators because it read only the cover letters.",
+   "checked": "2026-12-10"
+  },
+  "amazon-shreveport": {
+   "decision": "add",
+   "record_id": "us-la:new:amazon-shreveport-stateline-data-center-power-station",
+   "plant_id": "",
+   "note": "Application received October 13, 2026 (document 15418357, Table 1 on page 4): 156 + 2 + 6 + 1 + 1 = 166 diesel generators, 436.4 MW. The harvest matched this site to a request form only.",
+   "checked": "2026-12-10"
+  },
+  "cameron-generation-llc-c-cameron": {
+   "decision": "add",
+   "record_id": "us-la:new:venture-global-cameron-campus-data-center-no-1-power-station",
+   "plant_id": "",
+   "note": "Initial Title V and PSD application of October 15, 2026 (document 15395109, section 1): five gas combustion turbines and two steam turbines, 720 MW, a power island for a data center on the Calcasieu ship channel. Not a backup fleet.",
+   "checked": "2026-12-10"
+  },
+  "cameron-generation-llc-c-cameron-2": {
+   "decision": "add",
+   "record_id": "us-la:new:venture-global-cameron-campus-data-center-no-2-power-station",
+   "plant_id": "",
+   "note": "Initial Title V and PSD application of October 15, 2026 (document 15394113, section 1.2.1): three power islands of 720 MW, fifteen combustion turbines and six steam turbines, 2,160 MW.",
+   "checked": "2026-12-10"
+  },
+  "plaquemines-generation-l-point-celeste": {
+   "decision": "add",
+   "record_id": "us-la:new:venture-global-plaquemines-campus-data-center-no-1-power-station",
+   "plant_id": "",
+   "note": "Initial Title V application of October 30, 2026 (document 15429117, section 1.1): four power islands, twenty combustion turbines and eight steam turbines, 2,880 MW. An earlier application of January 2024 was withdrawn on November 5, 2024 (document 14581350).",
+   "checked": "2026-12-10"
+  },
+  "halliburton-energy-servi-lafayette": {
+   "decision": "not_data_center",
+   "record_id": "",
+   "plant_id": "",
+   "note": "The permit renewal (document 15208641, 60 pages by OCR) is for a Halliburton oilfield service facility on East Gloria Switch Road; section 'Stationary diesel-fired engines' says none at the facility. The name matched on the word 'switch', not a data center. No Lafayette Parish council or planning records were opened, because the state permit shows the site is an oilfield service yard with no engines, not a data center.",
+   "checked": "2026-12-10"
+  },
+  "laidley-data-center-rayville": {
+   "decision": "add",
+   "record_id": "us-la:new:meta-richland-parish-data-center-power-station",
+   "plant_id": "",
+   "note": "Final permit 2460-00035-00 issued July 23, 2025 (document 14862865, pages 3 and 8 to 10): 24 diesel generators of 3 MW and 7 of 500 kW, 75.5 MW, plus a fire pump. This is Meta's Hyperion data center. The proposed change 2460-00035-01 (document 15247724) keeps 31 generators at 75.0 MW and adds 44 gas boilers. The Entergy plants serving it are separate and already in GEM.",
+   "checked": "2026-12-10"
+  },
+  "richland-parish-data-cen-rayville": {
+   "decision": "no_generators",
+   "record_id": "",
+   "plant_id": "",
+   "note": "Permit 2460-00038-00 (document 15146397, page 3) is for U.S. Engineering Construction LLC, which will use sixteen skid-mounted boilers, 28 and 99 million BTU an hour, burning natural gas or propane to commission equipment at the Richland Parish Data Center site on Jaggers Lane. No generators or engines. The Richland Parish Police Jury posts no agenda, minutes or zoning records online: its domain is parked and two other addresses gave no connection, so the access ledger asks a person to request them from the clerk. WAFB news of May 12, 2026 on the police jury's zoning study was read instead and names no generators.",
+   "checked": "2026-12-10"
+  },
+  "delhi-town-of-delhi-rich-rayville": {
+   "decision": "no_generators",
+   "record_id": "",
+   "plant_id": "",
+   "note": "The LDEQ file for agency interest 245197 is a temporary wastewater treatment plant for the town of Delhi serving the data center. It lists no generators. The Richland Parish Police Jury posts no agenda, minutes or zoning records online: its domain is parked and two other addresses gave no connection, so the access ledger asks a person to request them from the clerk. WAFB news of May 12, 2026 on the police jury's zoning study was read instead and names no generators.",
+   "checked": "2026-12-10"
+  },
+  "rdiv-renewables-resource-rayville": {
+   "decision": "add",
+   "record_id": "us-la:new:rdiv-west-richland-data-center-power-station",
+   "plant_id": "",
+   "note": "Title V application of September 2026 (document 15371277, equipment list on page 39 and the description on OCR page 69): 1,368 natural gas generator engines of 773.103 horsepower, 1,057,605 horsepower in all, until grid power arrives. Capacity blank because only horsepower is given. This is a different site from GEM's Richland Parish power station.",
+   "checked": "2026-12-10"
+  },
+  "exxon-mobil-corp-50-next-exxonmobil-next": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100001043010",
+   "note": "No Louisiana Department of Environmental Quality facility or permit exists for the ExxonMobil and NextEra plant; the agency interest lists for NextEra and ExxonMobil Low Carbon show only well sites. The plant check on this plant already asks whether any source puts it in Louisiana, so no second question was raised.",
+   "checked": "2026-12-10"
+  },
+  "entergy-louisiana-llc-10-pointe-coupee-p": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100001083552",
+   "note": "The Title V initial application of April 7, 2026 (agency interest 250611, document 15179153) describes three identical 1x1 combined cycle units, each a Mitsubishi M501JAC at 750 MWe, with an emergency generator for each. Three units agree with GEM; the per-unit MW and the turbine maker differ from GEM's 613.8 MW and 'not found'. A question is filed. Backup Power no is right. The capacity question on this plant gathers the permit, commission and federal figures.",
+   "checked": "2026-12-10"
+  },
+  "entergy-louisiana-llc-10-holly-ridge": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100001042995",
+   "note": "Title V permit 2460-00034-V0 issued December 23, 2025 (agency interest 245286, document 15039089): two combined cycle units, each a Mitsubishi M501JAC, 1,500 MW, with two standby generators and two diesel fire pumps. Two units agree with GEM; the permit says 1,500 MW against GEM's 1,560. A question is filed. The 1,500 MW permit figure is a rounded station figure; the plant check keeps 780.3 MW per unit from the federal file, and the merge raised no question.",
+   "checked": "2026-12-10"
+  },
+  "entergy-louisiana-llc-10-killona": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000401920",
+   "note": "Title V initial permit 2520-00190-V0 for Waterford Advanced Power Station Units 5 and 6, issued October 2, 2026 (agency interest 248424, document 15380019): two 750 MW Mitsubishi MS501JAC combustion turbines in combined cycle, 1,500 MW. GEM has units 5 and 6 at 750 MW each, Mitsubishi M501JAC. They agree. Backup Power no is right.",
+   "checked": "2026-12-10"
+  }
+ },
+ "irp_plans": {
+  "plan Entergy Louisiana, LLC": {
+   "plan_read": "batches/us-la/harvest/plan_reads/ell.json",
+   "pages": "2023 report pages 1 to 182: chapter 5 results on 86 to 91, chapter 6 reference plan on 95 to 97. Preferred Portfolio 1 table on page 88, alternative portfolios on 89 and 91, appendix pages 17 to 20. 2027 filings pages 1 to 49 and 1 to 48, planned resources on page 11.",
+   "evidence": "Read the 2023 plan in full including all three portfolios. Portfolio 1, the reference plan, adds a 1,102 MW combined cycle in 2031 and a 549 MW one in 2033, table 16 on page 88. Portfolio 2 adds no gas, table 17 on page 89. Portfolio 3 adds 2,204 MW and 549 MW of combined cycle, table 18 on page 91. The 2027 cycle filings list Franklin Farms 1 and 2, Waterford 5 and 6, Westlake, Magnolia and a Nelson 6 gas conversion as planned resources.",
+   "additions": [
+    {
+     "what": "Two-on-one combined cycle 1,102 MW in 2031",
+     "plant_id": "L100000401920",
+     "record_id": ""
+    },
+    {
+     "what": "One-on-one combined cycle 549 MW in 2033",
+     "plant_id": "L100001080978",
+     "record_id": ""
+    },
+    {
+     "what": "Franklin Farms combined cycle units 1 and 2",
+     "plant_id": "L100001042995",
+     "record_id": ""
+    },
+    {
+     "what": "Waterford 5 and 6",
+     "plant_id": "L100000401920",
+     "record_id": ""
+    },
+    {
+     "what": "Westlake combined cycle",
+     "plant_id": "L100001080978",
+     "record_id": ""
+    },
+    {
+     "what": "Magnolia tolling agreement",
+     "plant_id": "L100000407863",
+     "record_id": ""
+    },
+    {
+     "what": "Nelson 6 gas conversion",
+     "plant_id": "L100000103958",
+     "record_id": ""
+    }
+   ],
+   "options": [
+    {
+     "what": "Portfolio 3 extra two-on-one combined cycle in 2033 and one-on-one in 2041",
+     "plant_id": "",
+     "why_not": "Portfolio 3 was an alternative that Entergy Louisiana did not choose, and no site is named."
+    },
+    {
+     "what": "Generic 2027 cycle options: combined cycle 733 or 1,466 MW, engines 110 or 150 MW, turbine 422 MW",
+     "plant_id": "",
+     "why_not": "They are cost assumptions in the data filing and name no site or project."
+    }
+   ],
+   "date": "2026-12-10",
+   "newer_checked": "Opened the Commission docket for the 2027 cycle, U-37764, and its 52 filings through September 18, 2026. The ruling of September 18, 2026 sets the draft plan for April 17, 2027 and the final plan for November 17, 2027. No draft report exists yet, so the 2023 plan and the January and April 2026 data filings are the newest. The link the harvest flagged is the docket page, which only mentions the 2025 request.",
+   "names_checked": "No unmatched site names. Every named project matched a GEM plant. Nelson 6 gas conversion matched no GEM unit and is raised as a question.",
+   "read_by_hand": "Document 11 returned a server error from the portal today and its saved text is a badly garbled scan; it was searched for gas and oil words and gave nothing readable, so it is listed as not readable. It sits in the 2023 filing next to the demand side data tables."
+  },
+  "plan Entergy New Orleans, LLC": {
+   "plan_read": "batches/us-la/harvest/plan_reads/eno.json",
+   "pages": "Report pages 1 to 373; executive summary pages 11 to 13, scenarios on 54, portfolio results on pages 62 to 66, action plan on 77. Advisors report pages 1 to 42. Reply comments pages 1 to 11.",
+   "evidence": "Read the 2024 plan and the advisors report. The plan names no preferred portfolio because the city rules do not ask for one. The optimized portfolios add wind, battery and demand side programs, and gas only in some cases: a 431 MW frame turbine, 129 MW of engines, a 104 MW aeroderivative unit and up to 863 MW in Scenario 2, all pages 63 and 64. The council accepted the plan by Resolution R-25-629 on December 18, 2025.",
+   "additions": [
+    {
+     "what": "Existing New Orleans Power Station 128.5 MW",
+     "plant_id": "L100000402420",
+     "record_id": ""
+    }
+   ],
+   "options": [
+    {
+     "what": "431 MW frame turbine, 129 MW of engines, 104 MW aeroderivative, 863 MW frame turbines",
+     "plant_id": "",
+     "why_not": "These are modeled options with no site, and the council accepted a plan that commits to none of them."
+    }
+   ],
+   "date": "2026-12-10",
+   "newer_checked": "Opened the council page for docket UD-23-01. It says the council adopted Resolution R-25-629 accepting the 2024 plan on December 18, 2025, and no 2027 plan has been filed. UD-26-01 is a rulemaking on distributed energy in the plan rules, Resolution R-26-220, not a plan.",
+   "names_checked": "No unmatched names."
+  },
+  "plan Cleco Power LLC": {
+   "plan_read": "batches/us-la/harvest/plan_reads/cleco.json",
+   "pages": "Interim plan pages 1 to 74: Section 7 resource options page 52, Section 8 results pages 57 to 70, preferred portfolio tables 8.3 and 8.5 on pages 60 and 62, action plan page 70. Addendum pages 1 to 9.",
+   "evidence": "Read the interim plan in full including portfolios 1, 2, 2a, 3 and 4. The preferred Portfolio 2 repowers Rodemacher 2 to gas by 2027, co-fires Madison 3 with gas by 2030, and adds a combined cycle in 2033, a combustion turbine in 2038, a combined cycle in 2039 and a combustion turbine in 2046, table 8.5 on page 62. The 2038 turbine sits in the OCR text only as an unlabeled row, so the table image was checked by eye. Table 7.1 on page 52 gives the sizes as 665 MW for the combined cycle and 230 MW for the turbine.",
+   "additions": [
+    {
+     "what": "Rodemacher 2 repowered to gas, 2027",
+     "plant_id": "L100000103957",
+     "record_id": ""
+    },
+    {
+     "what": "Madison 3 co-fired with gas, 2030",
+     "plant_id": "L100000103957",
+     "record_id": ""
+    },
+    {
+     "what": "Combined cycle 665 MW, 2033",
+     "plant_id": "L100001064292",
+     "record_id": ""
+    },
+    {
+     "what": "Combustion turbine 230 MW, 2038",
+     "plant_id": "L100001083561",
+     "record_id": ""
+    },
+    {
+     "what": "Combined cycle 665 MW, 2039",
+     "plant_id": "L100001064301",
+     "record_id": ""
+    },
+    {
+     "what": "Combustion turbine 230 MW, 2046",
+     "plant_id": "L100001064302",
+     "record_id": ""
+    }
+   ],
+   "options": [
+    {
+     "what": "Portfolio 1 turbines and combined cycle with carbon capture",
+     "plant_id": "",
+     "why_not": "Portfolio 1 was an alternative that Cleco did not choose, and no site is named."
+    },
+    {
+     "what": "Portfolios 2a, 3 and 4 combined cycle and turbine options",
+     "plant_id": "",
+     "why_not": "They are alternatives that Cleco did not choose, and no site is named."
+    },
+    {
+     "what": "2021 plan addendum: three 237 MW turbines or a 237 MW turbine plus a 412 MW combined cycle",
+     "plant_id": "",
+     "why_not": "The addendum compared options for replacing Madison 3 and Cleco chose co-firing instead."
+    }
+   ],
+   "date": "2026-12-10",
+   "newer_checked": "Opened the 2027 cycle docket I-37765 and its 36 filings. The data assumptions of February 26, 2026 are filed under seal and are 68 MB, so they were listed and not read. The updated schedule of October 27, 2026, read in full, sets the draft plan for May 31, 2027 and the final plan for December 31, 2027. The sealed data filing could not be read.",
+   "names_checked": "No unmatched names. The 2038 combustion turbine the earlier sweep could not find is in Table 8.5 on PDF page 62 and Table 8.3 on PDF page 60 and matches Cleco Power 2025 IRP power station 4 at 230 MW.",
+   "read_by_hand": "Documents 3 to 7 are the same portal error page and carry no plan text. The interim plan itself, document 2, was read in full, and its Table 8.3 and 8.5 images were viewed by eye."
+  },
+  "plan Southwestern Electric Power Company": {
+   "plan_read": "batches/us-la/harvest/plan_reads/swepco.json",
+   "pages": "2023 Louisiana plan pages 1 to 80: preferred plan section 8.5 on pages 41 to 45, portfolios on pages 25 to 28. Appendix volumes 1 and 2. 2027 cycle inputs all pages.",
+   "evidence": "Read the Louisiana plan, which covers SWEPCO's whole system. The preferred plan adds 700 MW of solar, 600 MW of wind, 3.36 GW of gas turbines, 400 MW of storage and 480 MW of early turbines, and converts Welsh units 1 and 3 in Texas in 2028, page 42. No gas site is named in Louisiana. The 2027 cycle inputs list Louisiana units Arsenal Hill 5, Lieberman 3 and 4 and Stall with retirement years and the Hallsville turbine in Texas.",
+   "additions": [
+    {
+     "what": "Gas turbines added by 2043, state not named",
+     "plant_id": "L100001063526",
+     "record_id": ""
+    },
+    {
+     "what": "Early gas turbines 480 MW",
+     "plant_id": "L100001063528",
+     "record_id": ""
+    },
+    {
+     "what": "Gas turbines 240 MW",
+     "plant_id": "L100001063527",
+     "record_id": ""
+    }
+   ],
+   "options": [
+    {
+     "what": "Combined cycle 550 MW in other portfolios",
+     "plant_id": "",
+     "why_not": "The other portfolios are alternatives SWEPCO did not choose, and no site or state is named."
+    }
+   ],
+   "date": "2026-12-10",
+   "newer_checked": "Opened the 2027 cycle docket I-37811 with 21 filings. Only preliminary data inputs of February 4, 2026, staff comments and intervenor comments exist, and no draft plan has been filed. The February 2025 Arkansas report that the placeholder plants cite was not in the Louisiana harvest and is an Arkansas filing, not a Louisiana plan.",
+   "names_checked": "No unmatched names."
+  },
+  "plan 1803 Electric Cooperative, Inc.": {
+   "plan_read": "batches/us-la/harvest/plan_reads/1803.json",
+   "pages": "Plan report pages 1 to 35; resource options on page 17, results on pages 28 to 32, action plan on page 33.",
+   "evidence": "Read the full plan. The reference case adds 500 MW of peaking capacity, 400 MW of it a gas turbine, page 28. The other scenarios add the same 400 MW block, pages 29 to 31. 1803 plans a request for proposals for winter capacity and names no site. It holds a 409 MW tolling agreement with the Magnolia plant, page 8.",
+   "additions": [
+    {
+     "what": "Magnolia tolling agreement 409 MW",
+     "plant_id": "L100000407863",
+     "record_id": ""
+    }
+   ],
+   "options": [
+    {
+     "what": "Generic 400 MW gas combustion turbine block",
+     "plant_id": "",
+     "why_not": "The plan models a block with no site and 1803 has not issued a request for proposals that names a project."
+    }
+   ],
+   "date": "2026-12-10",
+   "newer_checked": "Opened docket I-38052, which holds the cooperative's July 29, 2026 request to start its next plan and the August 28, 2026 data inputs filed under seal. No new plan report exists.",
+   "names_checked": "No unmatched names."
+  },
+  "plan Concordia Electric Cooperative, Inc.": {
+   "plan_read": "batches/us-la/harvest/plan_reads/concordia.json",
+   "pages": "All 3 public pages. The report itself was filed under seal.",
+   "evidence": "The public file is a cover letter and routing slip. The plan was filed confidential, so no resource list could be read. Entergy Louisiana's 2023 plan, page 96 footnote 52, says Concordia signed long-term supply agreements with NextEra Energy Marketing and Mondu Solar in docket U-36514, so it is not expected to build gas.",
+   "additions": [],
+   "options": [],
+   "date": "2026-12-10",
+   "read_by_hand": "The sealed report cannot be read by anyone but the Commission. Asked for nothing further; a person could ask the Commission for the public summary."
+  },
+  "plan Southwest Louisiana Electric Membership Corporation": {
+   "plan_read": "batches/us-la/harvest/plan_reads/slemco.json",
+   "pages": "Pages 1 to 66; resource options on pages 40 to 44, conclusions on pages 60 to 61.",
+   "evidence": "Read the plan. SLEMCO considered combustion turbines and market purchases, page 44, and chose a 25-year solar contract and a 9.75-year full requirements contract, page 61. No gas build is planned.",
+   "additions": [],
+   "options": [
+    {
+     "what": "Combustion turbines considered for peaking",
+     "plant_id": "",
+     "why_not": "The plan only says they could add value and chose purchased contracts instead."
+    }
+   ],
+   "date": "2026-12-10",
+   "newer_checked": "Opened docket I-37864, the March 2, 2026 request to start the next cycle and its sealed data inputs of April 2, 2026. No new plan exists."
+  },
+  "plan Dixie Electric Membership Corporation": {
+   "plan_read": "batches/us-la/harvest/plan_reads/dixie.json",
+   "pages": "All 8 pages of the simplified plan, docket I-37466.",
+   "evidence": "Read the simplified plan. Dixie owns no generation and buys all its power from NextEra Energy Marketing under a full requirements agreement, so it adds no gas. A new plan cycle was requested on March 2, 2026 under docket I-37860 and holds no plan report yet.",
+   "additions": [],
+   "options": [],
+   "date": "2026-12-10"
+  },
+  "plan Jefferson Davis Electric Cooperative, Inc.": {
+   "plan_read": "batches/us-la/harvest/plan_reads/jdec.json",
+   "pages": "All 8 pages of the simplified plan, docket I-37465.",
+   "evidence": "Read the simplified plan. Jefferson Davis does not own generation resources and buys its power from a supplier rather than generating it, so it adds no gas. A new plan cycle was requested on March 2, 2026 under docket I-37858 and holds no plan report yet.",
+   "additions": [],
+   "options": [],
+   "date": "2026-12-10"
+  },
+  "plan Pointe Coupee Electric Membership Corporation": {
+   "plan_read": "batches/us-la/harvest/plan_reads/pcemc.json",
+   "pages": "All 38 pages of the simplified plan, docket I-37481.",
+   "evidence": "Read the simplified plan. It lists a NextEra Energy Marketing full requirements contract, a 25 MW offtake from the 150 MW Mondu Solar project and renewal of the Southwestern Power Administration hydro contract in 2032. It adds no gas.",
+   "additions": [],
+   "options": [],
+   "date": "2026-12-10"
+  },
+  "plan Lafayette Utilities System": {
+   "plan_read": "batches/us-la/harvest/plan_reads/lus.json",
+   "pages": "2020 plan pages 1 to 422: executive summary pages 2 and 16 to 17, scenarios pages 34 to 38 and 54 to 58. 2025 consulting engineer report pages 25 to 26, 62 to 63 and 71 to 73.",
+   "evidence": "Read the 2020 plan and the 2025 consulting engineer report. The 2020 plan recommends a simple cycle gas turbine of about 227 MW at the Bonin site in 2028 to replace Rodemacher 2, Path 1 in Table 9-1 on page 58. The 2025 report says Bonin 4 is one turbine of about 225 MW expected in 2028 and under way. The same report says Lafayette and the other Rodemacher 2 owners agreed to retire that unit in 2027.",
+   "additions": [
+    {
+     "what": "Bonin simple cycle turbine, about 227 MW in 2028",
+     "plant_id": "L100001023566",
+     "record_id": ""
+    }
+   ],
+   "options": [
+    {
+     "what": "Combined cycle share of 207 MW, Rodemacher 2 gas conversion, 180 MW of engines",
+     "plant_id": "",
+     "why_not": "They were alternative power supply paths in the 2020 plan that Lafayette did not choose."
+    }
+   ],
+   "date": "2026-12-10",
+   "newer_checked": "Opened lus.org/about/reports/irp-capital-projects. The page was last edited April 16, 2026, and lists only the 2020 plan, the stakeholder sessions and a menu link to the consultant report. The 2026 the harvest flagged is that edit date. No newer plan exists, and the 2025 consulting engineer report is the newest filing.",
+   "names_checked": "The one unmatched name, Conversion Engine Plant, is the label for Path 4 in Table 9-1 on page 58, a 180 MW reciprocating engine option Lafayette did not choose. It is not a project."
+  }
+ },
+ "dedup": {
+  "us-la:new:meta-richland-parish-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "GEM's Richland Parish power station (L100001083551) is Entergy's combined cycle plants about 3 miles away; the data center's diesel fleet is not in it."
+  },
+  "us-la:new:hut-8-river-bend-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "No GEM plant in West Feliciana Parish except the St Francisville Mill power station, a paper mill."
+  },
+  "us-la:new:amazon-benton-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "No GEM plant in Bossier Parish; Benton is the SWEPCO plant proposed nearby, a separate add."
+  },
+  "us-la:new:amazon-shreveport-stateline-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "GEM's Arsenal Hill, J Lamar Stall and Lieberman are utility plants elsewhere in Caddo and Bossier; none sits on Stateline Road."
+  },
+  "us-la:new:rdiv-west-richland-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "GEM's Richland Parish and Franklin Farms power stations are Entergy plants at other sites; no other add in Richland Parish uses engines."
+  },
+  "us-la:new:venture-global-cameron-campus-data-center-no-1-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "GEM's CP2 LNG Terminal power station is the LNG terminal's own power island; the data center power islands are separate and the earlier data center application was withdrawn."
+  },
+  "us-la:new:venture-global-cameron-campus-data-center-no-2-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Separate from Cameron Campus Data Center No. 1 and from the CP2 LNG Terminal power station."
+  },
+  "us-la:new:venture-global-plaquemines-campus-data-center-no-1-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "GEM's Plaquemines LNG Terminal power station is the terminal's own generation; the data center is a separate application."
+  },
+  "us-la:new:benton-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Searched the unfiltered export for Bossier and Caddo Parish plants. The nearest are Lieberman (21 km), J Lamar Stall (24 km) and Arsenal Hill (24 km), all operating utility plants at other sites. The SWEPCO 2024 IRP placeholders 4, 5 and 6 are simple cycle turbine blocks of 240, 240 and 480 MW for 2037 to 2040 with no named site, while Benton is a 1.3 GW combined cycle for 2031, so they are different resources. Amazon's Benton data center fleet, another add in this batch, is a diesel backup fleet about 1 km away on Highway 3, a separate plant. The two Benton records from the records and permits searches were merged into this one."
+  },
+  "us-la:new:project-cayman-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Nearest GEM plants are Clean Hydrogen Works LA-2 (Ascension, 6.6 km, 2,740 MW hydrogen facility) and Geismar cogeneration (11 km). No same-county gas add in this run."
+  },
+  "us-la:new:lafayette-rork-sellers-road-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Checked Lafayette Parish plants in the export: Bonin (unit 4, 240 MW, Lafayette Utilities System), Hargis-Hebert and T J Labbe (two 50 MW units each). All are owned by Lafayette Utilities System, not Cleco, and Bonin has its own queue row J2791. The Cleco placeholder plants have no site and different sizes. No other add here is in Lafayette Parish."
+  }
+ }
+}

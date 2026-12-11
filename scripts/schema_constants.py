@@ -191,6 +191,12 @@ IDENTITY_COLUMNS = ("Country/Area", "Plant name", "Plant Name in Local Language 
                     "Other Name(s)", "Unit name")
 EVIDENCE_KEY = "links"
 
+# Free-text columns with no Data Source column of their own. The Texas rule
+# (Dan O'Beirne 2026-11-24, Baird 2026-12-09) stages TCEQ RN and ERCOT INR lines
+# in Notes; their evidence goes under EVIDENCE_KEY like a name's, never under an
+# invented "Notes Data Source" (Texas merge, 2026-12-11).
+SOURCELESS_TEXT_COLUMNS = ("Notes",)
+
 # --- A finding is never keyed on a Data Source column -------------------------
 # A research finding names the VALUE column (Fuel, Status, Location accuracy)
 # and carries its link in `refs`; the assembler pairs the link with the Data

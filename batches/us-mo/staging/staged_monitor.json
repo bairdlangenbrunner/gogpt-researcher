@@ -1,0 +1,367 @@
+{
+  "meta": {
+    "lane": "monitor",
+    "scope": {
+      "country": "United States",
+      "state": "Missouri",
+      "postal": "mo",
+      "kind": "state",
+      "slug": "missouri",
+      "quarter": "q4-2026",
+      "csv": "scripts/gem_export_gogpt_scoped.csv"
+    },
+    "generated": "2026-12-10T13:06:07-05:00",
+    "mode": "update",
+    "counts": {
+      "records": 10
+    }
+  },
+  "records": [
+    {
+      "plant_name": "Columbia Energy Center",
+      "gem_plant_id": "",
+      "watch_case": "under_threshold",
+      "recheck_by": "2027-12",
+      "monitor_kind": "new_to_tracker",
+      "irp": false,
+      "owner": "City of Columbia",
+      "capacity_mw": "48",
+      "refs": {
+        "links": [
+          "https://dnr.mo.gov/sites/dnr/files/vfc/2019/02/main/columbiaenergyctr2015op.pdf",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.como.gov/Council/Minutes/documents/2009_sep18_worksession_presentation2.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2019/02/main/columbiaenergyctr2015op.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Missouri Department of Natural Resources Part 70 operating permit for Columbia Energy Center, issued 2015. Page 1 says the plant is 'four simple-cycle, 48-Megawatt (MW) combustion turbine generators' with 'total electrical output capacity' of 192 MW. The equipment table for EU0010 to EU0040 gives the maker and model as 'General Electric/PG6581(B)', the GE Frame 6B."
+        },
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "EIA-860M file for October 2026, sheet Planned, plant ID 69890 Marshall Energy Center: UNIT1 and UNIT2 23.1 MW each, under construction and more than 50 percent complete, planned 2026; UNIT3 and UNIT4 38 MW each, regulatory approvals received and not under construction, planned 2028; natural gas fired combustion turbine."
+        },
+        {
+          "url": "https://www.como.gov/Council/Minutes/documents/2009_sep18_worksession_presentation2.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "City of Columbia council work session presentation of September 18, 2009: Columbia Energy Center consists of four simple cycle combustion turbines, 144 MW net, located within Columbia city limits, run only about 400 hours since installation in 2001."
+        }
+      ],
+      "researcher_notes": "Columbia Energy Center at 4902 Peabody Road, Columbia, Boone County, is four simple cycle gas turbines owned by the City of Columbia. GEM does not have it.\n\nWhy it is a watch item and not an add:\n- The state operating permit at https://dnr.mo.gov/sites/dnr/files/vfc/2019/02/main/columbiaenergyctr2015op.pdf, page 1, calls them 'four simple-cycle, 48-Megawatt (MW) combustion turbine generators', 192 MW in all. The equipment table gives the model 'General Electric/PG6581(B)', the GE Frame 6B, a heavy frame turbine.\n- The EIA monthly generator file for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 55447, lists CT01 to CT04 at 40.7 MW each, operating since 2001.\n- Each frame turbine is its own unit under 50 MW. Only engine and aircraft-type turbine sets are summed, so the plant stays out.\n\nCheck again if the city uprates or replaces the turbines. The 2021 Columbia Water and Light plan found an uprate cost more than new capacity.\n\nLocal records: a City of Columbia council work session presentation of September 18, 2009 at https://www.como.gov/Council/Minutes/documents/2009_sep18_worksession_presentation2.pdf describes the same four simple cycle turbines, 144 MW net, and the city's purchase of the plant. The Boone County Commission meetings since the batch start date, seven files, were read and none names the plant or new generators.",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-mo:plant:monitor-1",
+      "monitor_reason": "Columbia Energy Center at 4902 Peabody Road, Columbia, Boone County, is four simple cycle gas turbines owned by the City of Columbia."
+    },
+    {
+      "plant_name": "Unionville power station",
+      "gem_plant_id": "",
+      "watch_case": "under_threshold",
+      "recheck_by": "2027-12",
+      "monitor_kind": "new_to_tracker",
+      "irp": false,
+      "owner": "Associated Electric Cooperative Inc",
+      "capacity_mw": "26.6",
+      "refs": {
+        "links": [
+          "https://dnr.mo.gov/sites/dnr/files/vfc/2019/02/main/aeci-unionville2016opf.pdf",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2019/02/main/aeci-unionville2016opf.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Missouri Department of Natural Resources Part 70 operating permit of 2016 for the Associated Electric Cooperative Unionville Power Station. Page 1 says 'two simple cycle General Electric (GE) 22.5 megawatts (MW) combustion turbine units'. The equipment table lists EP-02 and EP-03, 'Distillate Fuel Oil Fired, 22.5 MW Simple Cycle Combustion Turbine', model 'GE MS 5000', 1976."
+        },
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "EIA-860M file for October 2026, sheet Planned, plant ID 69890 Marshall Energy Center: UNIT1 and UNIT2 23.1 MW each, under construction and more than 50 percent complete, planned 2026; UNIT3 and UNIT4 38 MW each, regulatory approvals received and not under construction, planned 2028; natural gas fired combustion turbine."
+        }
+      ],
+      "researcher_notes": "Associated Electric Cooperative runs two oil-fired gas turbines at 18895 State Highway 5, Unionville, Putnam County. GEM does not have the plant.\n\nWhy it is a watch item and not an add:\n- The state operating permit of 2016 at https://dnr.mo.gov/sites/dnr/files/vfc/2019/02/main/aeci-unionville2016opf.pdf, page 1, says 'two simple cycle General Electric (GE) 22.5 megawatts (MW) combustion turbine units'. The equipment table gives the model 'GE MS 5000', a frame turbine, fired on distillate oil, built 1976.\n- The EIA monthly generator file for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 6563, lists generators 1 and 2 at 26.6 MW each, 53.2 MW in all.\n- Each frame turbine is its own unit under 50 MW. Only engine and aircraft-type turbine sets are summed, so the plant stays out.\n\nA new Part 70 operating permit application has been pending since June 2026. Check it when issued.\n\nLocal records: Putnam County, Missouri posts no county commission agendas or minutes online. A search for Putnam County commission records on the plant returned only Putnam County, West Virginia. A person can ask the Putnam County clerk for commission minutes that name the plant.",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-mo:plant:monitor-2",
+      "monitor_reason": "Associated Electric Cooperative runs two oil-fired gas turbines at 18895 State Highway 5, Unionville, Putnam County."
+    },
+    {
+      "plant_name": "Project Spade Data Center New Florence",
+      "gem_plant_id": "",
+      "watch_case": "under_threshold",
+      "recheck_by": "2027-03",
+      "monitor_kind": "new_to_tracker",
+      "irp": false,
+      "owner": "Kinetic Site Ventures LLC",
+      "capacity_mw": "35.0",
+      "refs": {
+        "links": [
+          "https://dnr.mo.gov/sites/dnr/files/vfc/2026/09/main/project-spade-data-center-new-florence-construction-application-submitted-july-2026-new.pdf",
+          "https://www.newstribune.com/news/2026/jun/24/new-florence-balances-data-center-concerns/"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2026/09/main/project-spade-data-center-new-florence-construction-application-submitted-july-2026-new.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Pending Division of Air Quality application 2026-07-034 by Kinetic Site Ventures LLC. Page 1 says eleven (11) 3-megawatt diesel generators, four (4) 500-kW diesel generators and two 597 bhp firewater pumps; Form 1.2 lists EP01 to EP11 at 3.0 MW and EP12 to EP15 at 500 kW."
+        },
+        {
+          "url": "https://www.newstribune.com/news/2026/jun/24/new-florence-balances-data-center-concerns/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Jefferson City News Tribune article of June 24, 2026 on the two New Florence data centers. It quotes Montgomery County Presiding Commissioner Ryan Poston and reports the Montgomery County Commission's personal property tax abatement for Amazon."
+        }
+      ],
+      "researcher_notes": "The harvest counted 30 engines and 70 MW. The permit table says 11 generators of 3.0 MW (33.0 MW) and 4 of 500 kW (2.0 MW), which is 35.0 MW. The two firewater pumps are 597 horsepower each, mechanical, and are not counted. The applicant address in the form is Google's Mountain View office, so this is a Google site. It is under the 50 MW threshold. Watch for a revised application, because the project is a greenfield campus of which this is the first permit.\n\nLocal records: Montgomery County's site posts no county commission agenda or minutes archive, so no county record could be read online. A News Tribune article of June 24, 2026 at https://www.newstribune.com/news/2026/jun/24/new-florence-balances-data-center-concerns/ reports the Montgomery County Commission's tax decisions on the two New Florence campuses and names no generator plant.",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-mo:plant:monitor-3",
+      "monitor_reason": "The harvest counted 30 engines and 70 MW."
+    },
+    {
+      "plant_name": "Fulton Energy Center",
+      "gem_plant_id": "",
+      "watch_case": "under_threshold",
+      "recheck_by": "2027-06",
+      "monitor_kind": "new_to_tracker",
+      "irp": true,
+      "owner": "Missouri Joint Municipal Electric Utility Commission",
+      "capacity_mw": "16",
+      "refs": {
+        "links": [
+          "https://mpua.org/page/buildingmopower",
+          "https://cdn.ymaws.com/mpua.org/resource/collection/80C6E64F-F5C5-4EB9-A216-5943C87AB18B/MJMEUC_Audit_2025.pdf",
+          "https://web.archive.org/web/20250214091732/https://fultonmo.gov/wp-content/uploads/2025/01/PUB-Minutes-08.26.2024.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://mpua.org/page/buildingmopower",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Building MO Power page of the Missouri Public Utility Alliance, December 2026 update. It describes Marshall Energy Center, the Fulton Energy Center with one Titan 130, the Hannibal Energy Center with four Titan 350 units, the Central Missouri Project of two Titan 350 units at 31 MW summer and 43 MW winter each, and a Dogwood expansion of two new simple cycle units."
+        },
+        {
+          "url": "https://cdn.ymaws.com/mpua.org/resource/collection/80C6E64F-F5C5-4EB9-A216-5943C87AB18B/MJMEUC_Audit_2025.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "MJMEUC 2025 audit report, page 12. Marshall phase 1 is two Solar Titan 250 turbines at 24 MW winter each and phase 2 is two Solar Titan 350 turbines at 43 MW winter each. The Northeast project is one Titan 130 at 16 MW in Fulton and up to four Titan 350 in Hannibal, phase 1 two Titan 350 at 43 MW each, all dual fuel, phase 1 in service December 2028, phase 2 date unknown."
+        },
+        {
+          "url": "https://web.archive.org/web/20250214091732/https://fultonmo.gov/wp-content/uploads/2025/01/PUB-Minutes-08.26.2024.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Saved copy of the City of Fulton Public Utility Board minutes of August 26, 2024. The superintendent 'reported conversations with MPUA, Columbia, Kirkwood, and Hannibal are ongoing and a few other cities have shown interest in joining to bring generation to Missouri.'"
+        }
+      ],
+      "researcher_notes": "One Solar Titan 130 turbine rated at 16 MW in winter in Fulton, Callaway County. The 2025 audit report page 12 gives the rating and the alliance page of December 2026 says groundbreaking was June 10, 2026 and commercial operation is targeted for December 2027. It is one unit at one site, well below 50 MW, so it is a watch item. The Department of Natural Resources lists a pending de minimis air permit 2026-05-029 for this site. Check again when the permit is issued or the plant is enlarged.\n\nLocal records: a saved copy of the City of Fulton Public Utility Board minutes of August 26, 2024 at https://web.archive.org/web/20250214091732/https://fultonmo.gov/wp-content/uploads/2025/01/PUB-Minutes-08.26.2024.pdf records talks with the alliance, Columbia, Kirkwood and Hannibal 'to bring generation to Missouri' and gives no size larger than the one turbine.",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-mo:plant:monitor-4",
+      "monitor_reason": "One Solar Titan 130 turbine rated at 16 MW in winter in Fulton, Callaway County."
+    },
+    {
+      "plant_name": "Central Missouri Project",
+      "gem_plant_id": "",
+      "watch_case": "not_committed",
+      "recheck_by": "2027-06",
+      "monitor_kind": "new_to_tracker",
+      "irp": true,
+      "owner": "Missouri Joint Municipal Electric Utility Commission",
+      "capacity_mw": "86",
+      "refs": {
+        "links": [
+          "https://mpua.org/page/buildingmopower"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://mpua.org/page/buildingmopower",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Building MO Power page of the Missouri Public Utility Alliance, December 2026 update. It describes Marshall Energy Center, the Fulton Energy Center with one Titan 130, the Hannibal Energy Center with four Titan 350 units, the Central Missouri Project of two Titan 350 units at 31 MW summer and 43 MW winter each, and a Dogwood expansion of two new simple cycle units."
+        }
+      ],
+      "researcher_notes": "The alliance page of December 2026 says a consultant is looking for about 30 acres for a copy of the Hannibal plant, possibly in two phases of two Solar Titan 350 turbines at 31 MW in summer and 43 MW in winter each, dual fuel. No site, owner approval or date is given, so the project is only an option for now. Check again for a site and a permit.",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-mo:plant:monitor-5",
+      "monitor_reason": "The alliance page of December 2026 says a consultant is looking for about 30 acres for a copy of the Hannibal plant, possibly in two phases of two Solar Titan 350 turbines at 31 MW in summer and 43 MW in winter each, dual fuel."
+    },
+    {
+      "plant_name": "Evergy Metro 2026 IRP large load contingency gas options",
+      "gem_plant_id": "",
+      "watch_case": "not_committed",
+      "recheck_by": "2027-03",
+      "monitor_kind": "new_to_tracker",
+      "irp": true,
+      "owner": "Evergy Metro Inc",
+      "capacity_mw": "",
+      "refs": {
+        "links": [
+          "https://efis.psc.mo.gov/Document/Display/876123"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://efis.psc.mo.gov/Document/Display/876123",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Evergy Missouri Metro May 2026 annual update. Page 4 lists a simple cycle in 2031 and a half combined cycle in 2032, then simple cycles in 2035 and 2038, half combined cycles in 2040 and 2042 and an engine unit in 2044. Page 115, section 12.3, gives 440 MW for Mullin Creek 2 in 2031 and for the 2035 and 2038 simple cycles, 355 MW for each half combined cycle and 148 MW for the engine unit in 2044. Section 12.3 says the 2032 half combined cycle is likely jointly owned with Missouri West."
+        }
+      ],
+      "researcher_notes": "Evergy Missouri Metro's May 2026 update tests higher large load cases. Plan ECAA with 1.5 GW of added load selects half combined cycles of 355 MW in 2031, 2032, 2033, 2036, 2038, 2039 and 2042 on top of the preferred plan, simple cycles of 440 MW in 2034 and 2035 and the 2044 engine unit, per section 10 page 108. Plans DCAA and CCAA add fewer. None is the preferred plan. Check again at the next plan due in March 2027.",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-mo:plant:monitor-6",
+      "monitor_reason": "Evergy Missouri Metro's May 2026 update tests higher large load cases."
+    },
+    {
+      "plant_name": "Evergy Missouri West 2026 IRP large load contingency gas options",
+      "gem_plant_id": "",
+      "watch_case": "not_committed",
+      "recheck_by": "2027-03",
+      "monitor_kind": "new_to_tracker",
+      "irp": true,
+      "owner": "Evergy Missouri West Inc",
+      "capacity_mw": "",
+      "refs": {
+        "links": [
+          "https://efis.psc.mo.gov/Document/Display/876130"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://efis.psc.mo.gov/Document/Display/876130",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Evergy Missouri West May 2026 annual update. Page 113, section 12.3.2 and 12.3.3: a half combined cycle of 355 MW in 2036 and another of 355 MW in 2040; Jeffrey 2 converts to gas in 2035; Lake Road 4 and 6 retire in March 2038. Page 114 section 12.4.1 describes two 710 MW combined cycles, Viola and McNew, shared 50/50 with Evergy Kansas Central. Section 11 contingency plans add half combined cycles in higher large load cases."
+        }
+      ],
+      "researcher_notes": "Evergy Missouri West's May 2026 update tests Plan FDAA with 1.5 GW of added load, which adds half combined cycles of 355 MW in 2031, 2032, 2033, 2034 and 2036, a simple cycle in 2035 and a half combined cycle in 2040 on top of the preferred plan, per section 11. None is the preferred plan. Check again at the next plan due in March 2027.",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-mo:plant:monitor-7",
+      "monitor_reason": "Evergy Missouri West's May 2026 update tests Plan FDAA with 1.5 GW of added load, which adds half combined cycles of 355 MW in 2031, 2032, 2033, 2034 and 2036, a simple cycle in 2035 and a half combined cycle in 2040 on top of the preferred plan, per section 11."
+    },
+    {
+      "plant_name": "Liberty distributed engine additions 2041 to 2044",
+      "gem_plant_id": "",
+      "watch_case": "under_threshold",
+      "recheck_by": "2030-06",
+      "monitor_kind": "new_to_tracker",
+      "irp": true,
+      "owner": "Empire District Electric Co",
+      "capacity_mw": "24",
+      "refs": {
+        "links": [
+          "https://efis.psc.mo.gov/Document/Display/868469",
+          "https://efis.psc.mo.gov/Document/Display/853617"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://efis.psc.mo.gov/Document/Display/868469",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Liberty 2026 annual update, filed March 2026 in EO-2026-0230. Table 6.1 on page 23 lists a 240 MW gas frame combustion turbine in 2029 and another in 2036 and engines of 24 MW in 2041, 8 MW in 2042, 8 MW in 2043 and 10 MW in 2044. Page 14 says the new 250 MW F-class turbine at State Line is in case EA-2025-0299 and is expected in the third quarter of 2030."
+        },
+        {
+          "url": "https://efis.psc.mo.gov/Document/Display/853617",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Liberty October 2025 notice of change in preferred plan, table 2: Gas Frame CT of 240 MW in 2029 and 2036 and engines in 2041 to 2044."
+        }
+      ],
+      "researcher_notes": "Liberty's updated plan adds distributed gas engines of 24 MW in 2041, 8 MW in 2042, 8 MW in 2043 and 10 MW in 2044, a total of 50 MW at unnamed sites, per the March 2026 annual update table 6.1 on page 23. No single addition reaches 50 MW and no site is known. Check again at the next full plan. The largest single addition is 24 MW in 2041, so capacity is given as 24 MW.\n\nLocal records: the plan names no site, so there is no city or county planning record to open yet.",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-mo:plant:monitor-8",
+      "monitor_reason": "Liberty's updated plan adds distributed gas engines of 24 MW in 2041, 8 MW in 2042, 8 MW in 2043 and 10 MW in 2044, a total of 50 MW at unnamed sites, per the March 2026 annual update table 6.1 on page 23."
+    },
+    {
+      "plant_name": "Columbia Water and Light reciprocating engine peaker",
+      "gem_plant_id": "",
+      "watch_case": "under_threshold",
+      "recheck_by": "2027-12",
+      "monitor_kind": "new_to_tracker",
+      "irp": true,
+      "owner": "City of Columbia (Missouri)",
+      "capacity_mw": "18",
+      "refs": {
+        "links": [
+          "https://www.como.gov/wp-content/uploads/2021/09/CWL-2021-Integrated-Resource-Plan.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.como.gov/wp-content/uploads/2021/09/CWL-2021-Integrated-Resource-Plan.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Columbia Water and Light 2021 plan, summary: some scenarios select an 18 MW reciprocating engine gas peaker in 2030."
+        }
+      ],
+      "researcher_notes": "The 2021 consultant plan for Columbia Water and Light selects an 18 MW reciprocating engine gas peaker in 2030 in some scenarios, including the High Regulation scenario, and no larger gas plant. It is a scenario result, not a decision, and is below 50 MW. A newer plan was not found. Check city council records for a newer plan.",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-mo:plant:monitor-9",
+      "monitor_reason": "The 2021 consultant plan for Columbia Water and Light selects an 18 MW reciprocating engine gas peaker in 2030 in some scenarios, including the High Regulation scenario, and no larger gas plant."
+    },
+    {
+      "plant_name": "Sikeston Board of Municipal Utilities regional combined cycle",
+      "gem_plant_id": "",
+      "watch_case": "not_committed",
+      "recheck_by": "2027-06",
+      "monitor_kind": "new_to_tracker",
+      "irp": true,
+      "owner": "Sikeston Board of Municipal Utilities",
+      "capacity_mw": "",
+      "refs": {
+        "links": [
+          "https://www.sikestonbmu.org/cmsAdmin/uploads/3/sikeston-presentation_townhall-3_updated-12-2-2024.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.sikestonbmu.org/cmsAdmin/uploads/3/sikeston-presentation_townhall-3_updated-12-2-2024.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Sikeston Board of Municipal Utilities town hall deck of December 2, 2024, read by optical character recognition. Page 8 says a regionally owned combined cycle gas turbine is Sikeston's best option and a decision on the preferred alternative is expected in 2025."
+        }
+      ],
+      "researcher_notes": "The Sikeston Board of Municipal Utilities December 2024 power supply deck, page 8, says a regionally owned combined cycle gas turbine is its best option, with a decision expected in 2025. No decision, size or site was found. The deck says a plant would take five years to build. Check board minutes and the Missouri Public Utility Alliance for a decision.",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-mo:plant:monitor-10",
+      "monitor_reason": "The Sikeston Board of Municipal Utilities December 2024 power supply deck, page 8, says a regionally owned combined cycle gas turbine is its best option, with a decision expected in 2025."
+    }
+  ]
+}

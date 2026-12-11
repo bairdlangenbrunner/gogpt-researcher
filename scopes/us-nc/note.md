@@ -41,3 +41,12 @@ Scope tag `us-nc`. The scoped export pulled on 2026-11-24 holds 91 unit rows at 
 - The Duke interconnection queue is read from the national Berkeley Lab workbook, with a manual look at Duke's own posting.
 - Possible new plants to settle: Blewett (70 MW oil, Anson County), Archer Daniels Midland Southport (52.5 MW standby turbines) and two outside list combined cycle rows.
 - Whether the Dominion plan reading is split with the Virginia batch is Baird's call.
+
+## Found while building the readers (2026-12-10)
+
+- A 255 MW simple cycle turbine at 198 Energy Way, Hamlet, Richmond County, is in NCUC docket E-2 Sub 1420 (filed 2026-12-03). GEM does not list it.
+- A request for 860 MW at 749 Blewett Falls Road, Lilesville, Anson County, is in docket EC-67 Sub 58 (filed 2026-10-13). GEM does not list it.
+- Docket E-7 Sub 1368 (filed 2026-09-28) asks for a 2,730 MW gas plant in Davie County, and E-7 Sub 1330 covers the 850 MW Buck expansion at Dukeville Road.
+- The Duke 2025 Carolinas Resource Plan is docket E-100 Sub 207. Docket E-100 Sub 208 is about large loads.
+- The state's air permit list names data center sites GEM lacks: Amazon Hamlet (Facility ID 7700104), Apple Maiden, Microsoft Catawba sites, T5 Kings Mountain and Compass.
+

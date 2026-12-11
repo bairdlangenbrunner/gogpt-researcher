@@ -1,0 +1,1209 @@
+{
+  "meta": {
+    "lane": "qa",
+    "scope": {
+      "country": "United States",
+      "state": "Missouri",
+      "postal": "mo",
+      "kind": "state",
+      "slug": "missouri",
+      "quarter": "q4-2026",
+      "csv": "scripts/gem_export_gogpt_scoped.csv"
+    },
+    "generated": "2026-12-10T13:06:07-05:00",
+    "mode": "update",
+    "counts": {
+      "records": 49
+    }
+  },
+  "records": [
+    {
+      "gem_unit_id": "G100001101262",
+      "concern_type": "Status",
+      "question": "Has construction of the Amazon New Florence campus started, so the status should be construction?",
+      "finding": "A data center directory page says construction began in April 2026 and lists several buildings as under construction. No primary document confirms this. The air permit for the generators is still pending.",
+      "recommendation": "Leave the status as pre-construction. Change it to construction only after a second independent report, such as a county record or an Amazon statement, gives a start of work.",
+      "refs": {
+        "links": [
+          "https://baxtel.com/campus/amazon-project-green-campus"
+        ]
+      },
+      "proposed_value": {
+        "Status": "construction"
+      },
+      "gem_plant_id": "L100001088998",
+      "plant_name": "Amazon Data Services STL100 Data Center power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The directory page is https://baxtel.com/campus/amazon-project-green-campus. Its text says 'Construction began in April 2026, and Amazon targets its first facility to be operational in 2027.' The Amazon announcement at https://www.aboutamazon.com/news/company-news/amazon-data-center-missouri-new-jobs mentions thousands of construction jobs but gives no start date. I did not find a second publisher.",
+      "record_id": "L100001088998:G100001101262:qa-status-1",
+      "checks": [
+        10,
+        39
+      ]
+    },
+    {
+      "gem_unit_id": "G100001101262",
+      "concern_type": "other",
+      "question": "Should the 7 auxiliary engines in the New Florence permit be counted in the engine total?",
+      "finding": "The permit lists 483 engines, 476 of 2.75 MW and 7 smaller ones, for 1,316.3 MW. GEM shows 476 engines and 1,309 MW.",
+      "recommendation": "Leave GEM as is, because the 2.75 MW engines are the main fleet and the difference is 7.3 MW. If the reviewer wants the full fleet, change capacity to 1316.3 and say so in Notes.",
+      "refs": {
+        "links": [
+          "https://dnr.mo.gov/sites/dnr/files/vfc/2026/05/main/amazon-data-center-new-florence-complete-application-may-2026.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001088998",
+      "plant_name": "Amazon Data Services STL100 Data Center power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Open https://dnr.mo.gov/sites/dnr/files/vfc/2026/05/main/amazon-data-center-new-florence-complete-application-may-2026.pdf and see Table 1 on page 3 of the calculations section, which gives Total 483. The permit also does not say how many construction phases there are. Amazon's directory entry says 17 buildings in two phases, and Amalia Llano's note already records that.",
+      "record_id": "L100001088998:G100001101262:qa-other-2"
+    },
+    {
+      "gem_unit_id": "G100001072452",
+      "concern_type": "Capacity (MW)",
+      "question": "Should Ameren 2023 IRP power station 1 change from 600 MW in 2037 to the 800 MW simple cycle in 2042 that Ameren's 2026 plan selects?",
+      "finding": "The placeholder holds 600 MW as a gas turbine in 2037 from the 2023 plan. The 2026 plan has no 600 MW unit. It has three 800 MW simple cycles after 2040, listed as SC 2043, SC 2043 and SC 2045 in table 9.6, and table 9.5 on page 9 sizes a simple cycle at 800 MW.",
+      "recommendation": "Edit this record to 800 MW, start year 2042 and cite the 2026 plan, chapter 10 page 19 and table 9.6. Keep the name and keep the IRP box ticked.",
+      "refs": {
+        "links": [
+          "https://www.ameren.com/-/media/files/our-company/irp/2026/ch9.ashx",
+          "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "800",
+        "Start year": "2042"
+      },
+      "irp": true,
+      "gem_plant_id": "L100001063085",
+      "plant_name": "Ameren 2023 IRP power station 1",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "This placeholder came from Ameren's 2023 plan as changed in February 2025. Ameren's 2026 plan no longer lists a unit of this size and year. The picture tables of the 2026 plan were rendered and read for this card.\n\nWhere to find the new values:\n- Open chapter 9 at https://www.ameren.com/-/media/files/our-company/irp/2026/ch9.ashx and go to page 12. Table 9.6, row M, the preferred plan, reads 'SC300 2030, CC2100 2032, CC 2033, CC 2036, Nuke 2040, CC 2043, SC 2043, SC 2043, SC 2045'.\n- Table 9.5 on page 9 of the same chapter sizes a combined cycle at 1,400 MW and a simple cycle at 800 MW.\n- Open chapter 10 at https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx and go to page 19 and Table 10.4 on page 20. They give the same additions by the end of each year. The plan's years count from the start of the year, so a unit listed for 2043 is in service by the end of 2042.\n\nHow the records fit together:\n- This record becomes the first of the two simple cycles the plan lists as SC 2043.\n- The other plan units are new records in this batch: the 300 MW simple cycle with no site, a 1,400 MW combined cycle by the end of 2032, a 1,400 MW combined cycle by the end of 2042 and the third 800 MW simple cycle in 2044. West Alton, Castle Bluff and Big Hollow are already in GEM.\n- The plan names no site for this unit, so the point stays approximate.\n\nAmalia Llano last updated this unit on October 27, 2026 and kept it announced. The status does not change.",
+      "record_id": "L100001063085:G100001072452:qa-capacity-mw-1",
+      "checks": [
+        10,
+        37
+      ]
+    },
+    {
+      "gem_unit_id": "G100001072453",
+      "concern_type": "Capacity (MW)",
+      "question": "Should Ameren 2023 IRP power station 2 change from 600 MW in 2042 to the 800 MW simple cycle in 2042 that Ameren's 2026 plan selects?",
+      "finding": "The placeholder holds 600 MW as a gas turbine in 2042. The 2026 plan has two 800 MW simple cycles in 2043 in table 9.6, so one of them lines up with this record.",
+      "recommendation": "Edit this record to 800 MW, start year 2042 and cite the 2026 plan, chapter 10 page 19 and table 9.6. Keep the name and keep the IRP box ticked.",
+      "refs": {
+        "links": [
+          "https://www.ameren.com/-/media/files/our-company/irp/2026/ch9.ashx",
+          "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "800",
+        "Start year": "2042"
+      },
+      "irp": true,
+      "gem_plant_id": "L100001063086",
+      "plant_name": "Ameren 2023 IRP power station 2",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "This placeholder came from Ameren's 2023 plan as changed in February 2025. Ameren's 2026 plan no longer lists a unit of this size and year. The picture tables of the 2026 plan were rendered and read for this card.\n\nWhere to find the new values:\n- Open chapter 9 at https://www.ameren.com/-/media/files/our-company/irp/2026/ch9.ashx and go to page 12. Table 9.6, row M, the preferred plan, reads 'SC300 2030, CC2100 2032, CC 2033, CC 2036, Nuke 2040, CC 2043, SC 2043, SC 2043, SC 2045'.\n- Table 9.5 on page 9 of the same chapter sizes a combined cycle at 1,400 MW and a simple cycle at 800 MW.\n- Open chapter 10 at https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx and go to page 19 and Table 10.4 on page 20. They give the same additions by the end of each year. The plan's years count from the start of the year, so a unit listed for 2043 is in service by the end of 2042.\n\nHow the records fit together:\n- This record becomes the second of the two simple cycles the plan lists as SC 2043.\n- The other plan units are new records in this batch: the 300 MW simple cycle with no site, a 1,400 MW combined cycle by the end of 2032, a 1,400 MW combined cycle by the end of 2042 and the third 800 MW simple cycle in 2044. West Alton, Castle Bluff and Big Hollow are already in GEM.\n- The plan names no site for this unit, so the point stays approximate.\n\nAmalia Llano last updated this unit on October 27, 2026 and kept it announced. The status does not change.",
+      "record_id": "L100001063086:G100001072453:qa-capacity-mw-1",
+      "checks": [
+        10,
+        37
+      ]
+    },
+    {
+      "gem_unit_id": "G100001072454",
+      "concern_type": "Capacity (MW)",
+      "question": "Should Ameren 2023 IRP power station 3 change from 1,200 MW combined cycle in 2036 to the 1,400 MW combined cycle in 2035 that Ameren's 2026 plan selects?",
+      "finding": "The placeholder holds 1,200 MW as a combined cycle in 2036, tied to the old Labadie retirement. The 2026 plan has 1,400 MW combined cycles by the end of 2032, 2035 and 2042, and keeps Labadie coal to 2042. Table 9.5 on page 9 sizes a combined cycle at 1,400 MW.",
+      "recommendation": "Edit this record to 1,400 MW and start year 2035 and cite the 2026 plan, chapter 10 page 19 and table 10.4. Remove the Labadie remark from Status Detail only by adding a new dated line above it, because Status Detail is additive.",
+      "refs": {
+        "links": [
+          "https://www.ameren.com/-/media/files/our-company/irp/2026/ch9.ashx",
+          "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "1400",
+        "Start year": "2035"
+      },
+      "irp": true,
+      "gem_plant_id": "L100001063087",
+      "plant_name": "Ameren 2023 IRP power station 3",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "This placeholder came from Ameren's 2023 plan as changed in February 2025. Ameren's 2026 plan no longer lists a unit of this size and year. The picture tables of the 2026 plan were rendered and read for this card.\n\nWhere to find the new values:\n- Open chapter 9 at https://www.ameren.com/-/media/files/our-company/irp/2026/ch9.ashx and go to page 12. Table 9.6, row M, the preferred plan, reads 'SC300 2030, CC2100 2032, CC 2033, CC 2036, Nuke 2040, CC 2043, SC 2043, SC 2043, SC 2045'.\n- Table 9.5 on page 9 of the same chapter sizes a combined cycle at 1,400 MW and a simple cycle at 800 MW.\n- Open chapter 10 at https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx and go to page 19 and Table 10.4 on page 20. They give the same additions by the end of each year. The plan's years count from the start of the year, so a unit listed for 2043 is in service by the end of 2042.\n\nHow the records fit together:\n- This record becomes the combined cycle the plan lists as CC 2036, one of the two 1,400 MW plants due by the end of 2035.\n- The other plan units are new records in this batch: the 300 MW simple cycle with no site, a 1,400 MW combined cycle by the end of 2032, a 1,400 MW combined cycle by the end of 2042 and the third 800 MW simple cycle in 2044. West Alton, Castle Bluff and Big Hollow are already in GEM.\n- The plan names no site for this unit, so the point stays approximate.\n\nAmalia Llano last updated this unit on October 27, 2026 and kept it announced. The status does not change.",
+      "record_id": "L100001063087:G100001072454:qa-capacity-mw-1",
+      "checks": [
+        10,
+        37
+      ]
+    },
+    {
+      "gem_unit_id": "G100001054677",
+      "concern_type": "Status",
+      "question": "Is the Big Hollow status construction, as GEM holds, not proposed as EIP shows?",
+      "finding": "The Leader newspaper reported on June 3, 2026 that Ameren held its official groundbreaking on Monday, June 1, 2026. The Oil and Gas Watch page is a script-built page that could not be read.",
+      "recommendation": "Keep the status as construction on all four units. No change is needed.",
+      "refs": {
+        "links": [
+          "https://www.myleaderpaper.com/news/ameren-breaks-ground-for-big-hollow-gas-fired-plant/article_cf2839c1-295e-4e54-99f5-6b2a801b58a9.html"
+        ]
+      },
+      "gem_plant_id": "L100001047875",
+      "plant_name": "Big Hollow Energy Center",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Open https://www.myleaderpaper.com/news/ameren-breaks-ground-for-big-hollow-gas-fired-plant/article_cf2839c1-295e-4e54-99f5-6b2a801b58a9.html and read the first paragraph, which says Ameren held an official groundbreaking ceremony Monday for Big Hollow. The Oil and Gas Watch page at https://oilandgaswatch.org/facility/rec_d4f1u58q7easr8ra1edg did not load its text for the reader, so its stated reason for proposed was not seen. It likely predates the groundbreaking.",
+      "record_id": "L100001047875:G100001054677:qa-status-1",
+      "checks": [
+        10,
+        37,
+        38,
+        49
+      ]
+    },
+    {
+      "gem_unit_id": "G100001054677",
+      "concern_type": "duplicate",
+      "question": "Does the Sierra Club 800 MW planned Big Hollow row duplicate these four units?",
+      "finding": "The Ameren filing at https://efis.psc.mo.gov/Document/Display/837646 says the project is approximately 800 MW made of four 7FA.04 units, which matches the four 200 MW units GEM holds. No separate second project was found.",
+      "recommendation": "Treat the row as the same plant. No unit needs to be added.",
+      "refs": {
+        "links": [
+          "https://efis.psc.mo.gov/Document/Display/837646"
+        ]
+      },
+      "gem_plant_id": "L100001047875",
+      "plant_name": "Big Hollow Energy Center",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Paragraph 7 of the filing gives the 800 MW total and four units. The Ameren 2025 plan change report at https://s21.q4cdn.com/448935352/files/doc_downloads/2025/03/25-02-28-2025-Change-in-Preferred-Plan-Report-Public.pdf does not name Big Hollow, so the plan gives no extra unit. The Sierra Club data was not cited.",
+      "record_id": "L100001047875:G100001054677:qa-duplicate-2"
+    },
+    {
+      "gem_unit_id": "G100001054677",
+      "concern_type": "Capacity (MW)",
+      "question": "Should unit capacity stay 200 MW when the filing gives 170 MW summer on gas?",
+      "finding": "Paragraph 7 of https://efis.psc.mo.gov/Document/Display/837646 says each unit has a net summer capability of about 170 MW on natural gas and about 200 MW on cold winter days on fuel oil.",
+      "recommendation": "Leave capacity at 200 MW. The 200 MW is the higher stated figure, and the filing gives no nameplate rating.",
+      "refs": {
+        "links": [
+          "https://efis.psc.mo.gov/Document/Display/837646"
+        ]
+      },
+      "gem_plant_id": "L100001047875",
+      "plant_name": "Big Hollow Energy Center",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The 800 MW total in the same paragraph equals four times 200 MW.",
+      "record_id": "L100001047875:G100001054677:qa-capacity-mw-3",
+      "checks": [
+        10,
+        37,
+        49
+      ]
+    },
+    {
+      "gem_unit_id": "G100001017963",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Does Unit 3 at Blue Valley have carbon capture, which the validation report says has no source?",
+      "finding": "I found no document about carbon capture at Blue Valley. The EIA table, the 2010 and 2017 operating permits and the 2015 news story never mention it.",
+      "recommendation": "Leave the value as no and add the EIA table as the source if the web form allows it. A retired 1965 steam unit with no capture equipment in its permits is a safe no.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://dnr.mo.gov/sites/dnr/files/vfc/2020/08/main/indeppwrlght-blueval2017op.pd_.pdf",
+          "https://web.archive.org/web/20160202111057/http://www.pennenergy.com/articles/pennenergy/2015/10/utility-pondering-future-of-aging-coal-fired-power-plant.html"
+        ]
+      },
+      "gem_plant_id": "L100000104014",
+      "plant_name": "Blue Valley Power Plant",
+      "country": "United States",
+      "unit_name": "Unit 3, timepoint 2",
+      "fields": {},
+      "researcher_notes": "Where I looked:\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Retired sheet, plant 2132.\n- The Missouri air operating permit from 2017 at https://dnr.mo.gov/sites/dnr/files/vfc/2020/08/main/indeppwrlght-blueval2017op.pd_.pdf, which lists every emission unit and has no capture system.\n- The 2015 Associated Press story at https://web.archive.org/web/20160202111057/http://www.pennenergy.com/articles/pennenergy/2015/10/utility-pondering-future-of-aging-coal-fired-power-plant.html.\nI found no document that states there is no capture. Absence from the equipment list is the only evidence.",
+      "record_id": "L100000104014:G100001017963:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100001092933",
+      "concern_type": "Owner(s)",
+      "question": "Should the owner of Blue Valley Phase I be IPP Truman LLC instead of Independence Power Partners LP?",
+      "finding": "The air permit at https://dnr.mo.gov/sites/dnr/files/vfc/2026/07/main/independence-pwer-station-072026-012.pdf names the permit holder as IPP Truman LLC at 4851 Lyndon B. Johnson Freeway, Dallas. The news story at https://www.govtech.com/artificial-intelligence/independence-mo-to-reopen-old-power-plant-for-ai-data-center says Independence Power Partners finances the rebuild. The database shows Independence Power Partners LP.",
+      "recommendation": "Ask the project manager whether IPP Truman LLC belongs to Independence Power Partners LP, and leave the owner as it is until that is known. If it does, change both phases to IPP Truman LLC [100%].",
+      "refs": {
+        "links": [
+          "https://dnr.mo.gov/sites/dnr/files/vfc/2026/07/main/independence-pwer-station-072026-012.pdf",
+          "https://www.govtech.com/artificial-intelligence/independence-mo-to-reopen-old-power-plant-for-ai-data-center"
+        ]
+      },
+      "proposed_value": {
+        "Owner(s)": "IPP Truman LLC [100%]"
+      },
+      "gem_plant_id": "L100000104014",
+      "plant_name": "Blue Valley Power Plant",
+      "country": "United States",
+      "unit_name": "Phase I",
+      "fields": {},
+      "researcher_notes": "The permit certificate on page 1 says 'Owner or Operator: IPP Truman LLC'. The Project Description on page 10 says 'Independence Power Partners (IPP) Truman LLC is proposing to construct'. I could not find a document that states the ownership link between the two names, so I did not change the owner.",
+      "record_id": "L100000104014:G100001092933:qa-owner-s-2",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001092933",
+      "concern_type": "other",
+      "question": "Is the data center permit check for Blue Valley settled, with 267.5 MW of turbines permitted?",
+      "finding": "The newest permit is 072026-012 at https://dnr.mo.gov/sites/dnr/files/vfc/2026/07/main/independence-pwer-station-072026-012.pdf, site 095-0431, issued July 31, 2026. It covers fifteen Solar Titan 130 turbines at 17.8 MW, which is 267.5 MW, burning pipeline natural gas only, plus one 500 kW diesel emergency generator. The harvest figure of 1,182 MW and dual fuel is not in this permit.",
+      "recommendation": "Leave the fifteen engines at 17.8 MW each, and read the harvest's 1,182 MW as both phases plus the retired unit. Check the Missouri air permit list again in 2027 for a Phase 2 permit.",
+      "refs": {
+        "links": [
+          "https://dnr.mo.gov/sites/dnr/files/vfc/2026/07/main/independence-pwer-station-072026-012.pdf",
+          "https://dnr.mo.gov/air/business-industry/air-permits/independence-power-partners-station-1-072026-012",
+          "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+        ]
+      },
+      "gem_plant_id": "L100000104014",
+      "plant_name": "Blue Valley Power Plant",
+      "country": "United States",
+      "unit_name": "Phase I",
+      "fields": {},
+      "researcher_notes": "Phase 2, the 850 MW combined-cycle unit, has no permit in the Missouri Department of Natural Resources lists as of December 10, 2026.\n\nThe Southwest Power Pool active request list was downloaded as a spreadsheet from https://opsportal.spp.org/Studies/GenerateActiveCSV on December 10, 2026 and its rows were read:\n- Row GEN-2024-206: 226.3 MW gas, City of Independence, Blue Valley 161 kV, in service May 2026. It matches Phase I.\n- Row GEN-2024-207: 778.6 MW gas, City of Independence, Blue Valley to Blumil 161 kV, in service May 2029. It matches Phase II.\n- Row GEN-2025-SR18: 50 MW surplus thermal request by Independence Power and Light at Blue Valley 161 kV, interconnection agreement signed, in service November 2029. It is more output sent through the same connection, not a separate plant.\nThe queue sizes are grid output figures and differ from the permit and plan sizes, so no capacity changes. The city's Blue Valley and Independence meetings had no records in the harvest.",
+      "record_id": "L100000104014:G100001092933:qa-other-3"
+    },
+    {
+      "gem_unit_id": "G100001101228",
+      "concern_type": "Capacity (MW)",
+      "question": "Should Unit 2 stay at 710 MW when Evergy Metro and Missouri West each own half?",
+      "finding": "The filing at https://efis.psc.mo.gov/Document/Display/888853 calls the plant a 710 MW unit owned 50 percent each by Evergy Missouri Metro and Evergy Missouri West. Each share corresponds to 355 MW.",
+      "recommendation": "Leave 710 MW. Capacity is the whole unit, and ownership is already split 50 and 50.",
+      "refs": {
+        "links": [
+          "https://efis.psc.mo.gov/Document/Display/888853",
+          "https://efis.psc.mo.gov/Document/Display/888868"
+        ]
+      },
+      "gem_plant_id": "L100001088986",
+      "plant_name": "Buchanan Bluffs Energy Center",
+      "country": "United States",
+      "unit_name": "Unit 2",
+      "fields": {},
+      "researcher_notes": "The filing says 'The 710-MW Buchanan Bluffs Energy Center Unit 2' in the paragraph about the power island equipment. The testimony at https://efis.psc.mo.gov/Document/Display/888868 says each unit has a 'nominal output of 710 MW'.",
+      "record_id": "L100001088986:G100001101228:qa-capacity-mw-1",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001028313",
+      "concern_type": "Status",
+      "question": "Should the EIA-860M planned status for Castle Bluff be ignored in favor of construction?",
+      "finding": "The October 2026 EIA-860M file lists generators 1 to 3 at plant 67576 as planned for 2027 with approvals not initiated. Ameren's 2026 resource plan and a 2026 Public Service Commission filing both say the plant is under construction.",
+      "recommendation": "Leave the status as construction. Revisit if the 2027 start slips or EIA changes its listing.",
+      "refs": {
+        "links": [
+          "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx",
+          "https://efis.psc.mo.gov/Document/Display/877316"
+        ]
+      },
+      "gem_plant_id": "L100001023661",
+      "plant_name": "Castle Bluff Energy Center",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Sources: Ameren Missouri 2026 resource plan chapter 10 at https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx and the Commission filing at https://efis.psc.mo.gov/Document/Display/877316. The Energy Information Administration file is the October 2026 monthly generator file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx. The Oil and Gas Watch (proposed) and Sierra Club (planned) lists were not cited and were not opened as sources.",
+      "record_id": "L100001023661:G100001028313:qa-status-1",
+      "checks": [
+        10,
+        37,
+        38,
+        49
+      ],
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001072598",
+      "concern_type": "Status",
+      "question": "Should Evergy Metro 2025 IRP power station 3, a 2025 plan unit for 2033 that the May 2026 plan drops, become the 440 MW simple cycle in 2035?",
+      "finding": "Evergy Missouri Metro's May 2026 plan update no longer selects a half combined cycle in 2033. Page 4 says 'SCGTs are selected in 2035 and 2038, ½ CCGTs are selected in 2040 and 2042', and page 115 repeats it. GEM holds this record as a 355 MW combined cycle in 2033.",
+      "recommendation": "Reuse this record for the 440 MW simple cycle in 2035 and cite page 115 of the May 2026 update; keep it announced. If the project manager prefers not to reuse old records, cancel it with the year 2026 instead.",
+      "refs": {
+        "links": [
+          "https://efis.psc.mo.gov/Document/Display/876123"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "440",
+        "Start year": "2035",
+        "Turbine/Engine Technology": "gas turbine"
+      },
+      "irp": true,
+      "gem_plant_id": "L100001063205",
+      "plant_name": "Evergy Metro 2025 IRP power station 3",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Open the May 2026 update at https://efis.psc.mo.gov/Document/Display/876123.\n\nWhere to find it:\n- Page 4, Executive Summary: 'SCGTs are selected in 2035 and 2038, ½ CCGTs are selected in 2040 and 2042'.\n- Page 115, section 12.3.3, lists the preferred plan year by year: Mullin Creek 2 in 2031, a half combined cycle of 355 MW in 2032, simple cycles of 440 MW in 2035 and 2038, half combined cycles of 355 MW in 2040 and 2042, and a 148 MW engine unit in 2044.\n\nHow the records fit together:\n- The 2032 half combined cycle is Buchanan Bluffs unit 2, already in GEM.\n- The 2040 unit is Evergy Metro 2025 IRP power station 6, which matches and stays as it is.\n- Placeholders 3, 4 and 5 can carry the 2035, 2038 and 2042 units. The 2044 engine unit is a new record in this batch.\n- The Status Detail line on this record already records that the 2026 plan drops the 2033 unit.\n\nThe plan names no site, so the point stays approximate. Amalia Llano last updated this unit on October 27, 2026.",
+      "record_id": "L100001063205:G100001072598:qa-status-1",
+      "checks": [
+        10,
+        37
+      ]
+    },
+    {
+      "gem_unit_id": "G100001072600",
+      "concern_type": "Status",
+      "question": "Should Evergy Metro 2025 IRP power station 4, a 2025 plan unit for 2037 that the May 2026 plan drops, become the 440 MW simple cycle in 2038?",
+      "finding": "Evergy Missouri Metro's May 2026 plan update no longer selects a half combined cycle in 2037. Page 4 says 'SCGTs are selected in 2035 and 2038, ½ CCGTs are selected in 2040 and 2042', and page 115 repeats it. GEM holds this record as a 355 MW combined cycle in 2037.",
+      "recommendation": "Reuse this record for the 440 MW simple cycle in 2038 and cite page 115 of the May 2026 update; keep it announced. If the project manager prefers not to reuse old records, cancel it with the year 2026 instead.",
+      "refs": {
+        "links": [
+          "https://efis.psc.mo.gov/Document/Display/876123"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "440",
+        "Start year": "2038",
+        "Turbine/Engine Technology": "gas turbine"
+      },
+      "irp": true,
+      "gem_plant_id": "L100001063207",
+      "plant_name": "Evergy Metro 2025 IRP power station 4",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Open the May 2026 update at https://efis.psc.mo.gov/Document/Display/876123.\n\nWhere to find it:\n- Page 4, Executive Summary: 'SCGTs are selected in 2035 and 2038, ½ CCGTs are selected in 2040 and 2042'.\n- Page 115, section 12.3.3, lists the preferred plan year by year: Mullin Creek 2 in 2031, a half combined cycle of 355 MW in 2032, simple cycles of 440 MW in 2035 and 2038, half combined cycles of 355 MW in 2040 and 2042, and a 148 MW engine unit in 2044.\n\nHow the records fit together:\n- The 2032 half combined cycle is Buchanan Bluffs unit 2, already in GEM.\n- The 2040 unit is Evergy Metro 2025 IRP power station 6, which matches and stays as it is.\n- Placeholders 3, 4 and 5 can carry the 2035, 2038 and 2042 units. The 2044 engine unit is a new record in this batch.\n- The Status Detail line on this record already records that the 2026 plan drops the 2037 unit.\n\nThe plan names no site, so the point stays approximate. Amalia Llano last updated this unit on October 27, 2026.",
+      "record_id": "L100001063207:G100001072600:qa-status-1",
+      "checks": [
+        10,
+        37
+      ]
+    },
+    {
+      "gem_unit_id": "G100001072601",
+      "concern_type": "Status",
+      "question": "Should Evergy Metro 2025 IRP power station 5, a 2025 plan unit for 2039 that the May 2026 plan drops, become the 355 MW half combined cycle in 2042?",
+      "finding": "Evergy Missouri Metro's May 2026 plan update no longer selects a half combined cycle in 2039. Page 4 says 'SCGTs are selected in 2035 and 2038, ½ CCGTs are selected in 2040 and 2042', and page 115 repeats it. GEM holds this record as a 355 MW combined cycle in 2039.",
+      "recommendation": "Reuse this record for the 355 MW half combined cycle in 2042 and cite page 115 of the May 2026 update; keep it announced. If the project manager prefers not to reuse old records, cancel it with the year 2026 instead.",
+      "refs": {
+        "links": [
+          "https://efis.psc.mo.gov/Document/Display/876123"
+        ]
+      },
+      "proposed_value": {
+        "Start year": "2042"
+      },
+      "irp": true,
+      "gem_plant_id": "L100001063208",
+      "plant_name": "Evergy Metro 2025 IRP power station 5",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Open the May 2026 update at https://efis.psc.mo.gov/Document/Display/876123.\n\nWhere to find it:\n- Page 4, Executive Summary: 'SCGTs are selected in 2035 and 2038, ½ CCGTs are selected in 2040 and 2042'.\n- Page 115, section 12.3.3, lists the preferred plan year by year: Mullin Creek 2 in 2031, a half combined cycle of 355 MW in 2032, simple cycles of 440 MW in 2035 and 2038, half combined cycles of 355 MW in 2040 and 2042, and a 148 MW engine unit in 2044.\n\nHow the records fit together:\n- The 2032 half combined cycle is Buchanan Bluffs unit 2, already in GEM.\n- The 2040 unit is Evergy Metro 2025 IRP power station 6, which matches and stays as it is.\n- Placeholders 3, 4 and 5 can carry the 2035, 2038 and 2042 units. The 2044 engine unit is a new record in this batch.\n- The Status Detail line on this record already records that the 2026 plan drops the 2039 unit.\n\nThe plan names no site, so the point stays approximate. Amalia Llano last updated this unit on October 27, 2026.",
+      "record_id": "L100001063208:G100001072601:qa-status-1",
+      "checks": [
+        10,
+        37
+      ]
+    },
+    {
+      "gem_unit_id": "G100001072603",
+      "concern_type": "location",
+      "question": "Can the point for this plan option be placed at a real site?",
+      "finding": "Neither the 2026 plan at https://efis.psc.mo.gov/Document/Display/876123 nor the 2025 plan at https://www.efis.psc.mo.gov/Document/Display/822210?utm names a site for this half combined cycle.",
+      "recommendation": "Leave the approximate point as it is until a certificate case, air permit or county record names a site. Re-check when Evergy files a certificate of convenience and necessity.",
+      "refs": {
+        "links": [
+          "https://efis.psc.mo.gov/Document/Display/876123",
+          "https://www.efis.psc.mo.gov/Document/Display/822210?utm"
+        ]
+      },
+      "gem_plant_id": "L100001063210",
+      "plant_name": "Evergy Metro 2025 IRP power station 6",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Searched: both resource plan updates, the Missouri Public Service Commission case list in the harvest for this batch, the SPP queue rows, and the local records harvest. None names a site for this unit. GEM's point is 39.20405, -93.44149. City is blank for the same reason.",
+      "record_id": "L100001063210:G100001072603:qa-location-1",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001072608",
+      "concern_type": "location",
+      "question": "Can the point for this plan option be placed at a real site?",
+      "finding": "Neither the 2026 plan at https://efis.psc.mo.gov/Document/Display/876130 nor the 2025 plan at https://efis.psc.mo.gov/Document/Display/822222 names a site for this half combined cycle.",
+      "recommendation": "Leave the approximate point as it is until a certificate case, air permit or county record names a site. Re-check when Evergy files a certificate of convenience and necessity.",
+      "refs": {
+        "links": [
+          "https://efis.psc.mo.gov/Document/Display/876130",
+          "https://efis.psc.mo.gov/Document/Display/822222"
+        ]
+      },
+      "gem_plant_id": "L100001063215",
+      "plant_name": "Evergy Missouri West 2025 IRP power station 1",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Searched: both resource plan updates, the Missouri Public Service Commission case list in the harvest for this batch, the SPP queue rows, and the local records harvest. None names a site for this unit. GEM's point is 38.33972, -92.48987. City is blank for the same reason.",
+      "record_id": "L100001063215:G100001072608:qa-location-1",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001072550",
+      "concern_type": "location",
+      "question": "Where will Liberty's second 240 MW gas turbine, due 2036, be built?",
+      "finding": "No document I found names a site for the 2036 turbine. GEM's point at 36.83201, -93.80856 is approximate and no source places it.",
+      "recommendation": "Leave the point as it is and keep City blank. Check again when Liberty files a certificate request for the 2036 unit.",
+      "refs": {
+        "links": [
+          "https://efis.psc.mo.gov/Document/Display/853822",
+          "https://psc.mo.gov/Electric/PSC_Approves_Agreement_and_Grants_Permission_for_Liberty_to_Construct_New_Gas_Generation_Facility__--_pr-26-80"
+        ]
+      },
+      "gem_plant_id": "L100001063162",
+      "plant_name": "Liberty 2025 IRP power station 2",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Location:\n- The first 240 MW turbine, due 2029, has a Missouri Public Service Commission order dated June 17, 2026 at https://psc.mo.gov/Electric/PSC_Approves_Agreement_and_Grants_Permission_for_Liberty_to_Construct_New_Gas_Generation_Facility__--_pr-26-80. It approves about 250 MW at Liberty's State Line Power Station in Joplin. That is a different unit from this one.\n- The October 2025 plan update at https://efis.psc.mo.gov/Document/Display/853822 gives no site for the 2036 turbine.\n- I did not find an address, a parcel or an air permit for it, so I could not run the satellite check.",
+      "record_id": "L100001063162:G100001072550:qa-location-1"
+    },
+    {
+      "gem_unit_id": "G100001054396",
+      "concern_type": "Status",
+      "question": "Should the Energy Integrity Project's proposed status for McCartney be ignored?",
+      "finding": "The Energy Integrity Project page lists McCartney as proposed. The October 2026 EIA table and a July 2026 news report both show the three turbines under construction.",
+      "recommendation": "Keep construction. No change to GEM is needed.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.ksmu.org/news/2026-07-29/city-utilities-has-finished-building-its-first-zinc-battery-energy-storage-system"
+        ]
+      },
+      "gem_plant_id": "L100000401817",
+      "plant_name": "McCartney power station",
+      "country": "United States",
+      "unit_name": "MGS3",
+      "fields": {},
+      "researcher_notes": "The EIP page at https://oilandgaswatch.org/facility/rec_d4f1u5oq7easr8ra1ff0 is drawn by scripts and returned no readable text, so I could not see its own source documents.",
+      "record_id": "L100000401817:G100001054396:qa-status-1",
+      "checks": [
+        10,
+        37,
+        38,
+        49
+      ]
+    },
+    {
+      "gem_unit_id": "G100001048431",
+      "concern_type": "Owner(s)",
+      "question": "Should the owner of Mullin Creek unit MC1 be Evergy Missouri West instead of Evergy Inc?",
+      "finding": "The commission order of July 31, 2025 says Evergy Missouri West will build and own 100% of Mullin Creek #1. The EIA-860M table for October 2026 also lists Evergy Missouri West. The air permit application names Evergy Inc as applicant.",
+      "recommendation": "Change the owner of MC1 from Evergy Inc [100%] to Evergy Missouri West Inc [100%], the existing entity, citing finding 10 of the July 31, 2025 order.",
+      "refs": {
+        "links": [
+          "https://efis.psc.mo.gov/Document/Display/841814",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {
+        "Owner(s)": "Evergy Missouri West Inc [100%]"
+      },
+      "gem_plant_id": "L100001042998",
+      "plant_name": "Mullin Creek Generating Station",
+      "country": "United States",
+      "unit_name": "MC1",
+      "fields": {},
+      "researcher_notes": "Where to check:\n- Open https://efis.psc.mo.gov/Document/Display/841814 and find finding 10. It says 'Evergy Missouri West will build and own 100% of Mullin Creek #1'.\n- The last researcher kept Evergy Inc because the air permit application names it. The commission order is a closer statement of who holds the plant.\n- The entity Evergy Missouri West exists in the entity system.\n- Evergy Missouri West's May 2026 plan update at https://efis.psc.mo.gov/Document/Display/876130, page 111, also lists Mullin Creek 1 at 440 MW in 2030 as a Missouri West unit.",
+      "record_id": "L100001042998:G100001048431:qa-owner-s-1",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001096471",
+      "concern_type": "Owner(s)",
+      "question": "Should the owner of Mullin Creek unit MC2 be Evergy Metro instead of Evergy Inc?",
+      "finding": "The commission order of December 9, 2026 finds that Mullin Creek #2 will be 100% owned by Evergy Metro. The air permit application names Evergy Inc as applicant.",
+      "recommendation": "Change the owner of MC2 from Evergy Inc [100%] to Evergy Metro Inc [100%], the existing entity, citing finding 7 of the December 9, 2026 order.",
+      "refs": {
+        "links": [
+          "https://efis.psc.mo.gov/Document/Display/902006"
+        ]
+      },
+      "proposed_value": {
+        "Owner(s)": "Evergy Metro Inc [100%]"
+      },
+      "gem_plant_id": "L100001042998",
+      "plant_name": "Mullin Creek Generating Station",
+      "country": "United States",
+      "unit_name": "MC2",
+      "fields": {},
+      "researcher_notes": "Where to check:\n- Open https://efis.psc.mo.gov/Document/Display/902006 and find finding 7. It says 'Mullin Creek #2 will be 100% owned by Evergy Metro'.\n- No sale has closed here. It is the stated ownership of a new build, so it is asked here rather than changed.\n- The entity Evergy Metro exists in the entity system.\n- Evergy Missouri Metro's May 2026 plan update at https://efis.psc.mo.gov/Document/Display/876123, page 115, lists Mullin Creek 2 as a Metro unit.",
+      "record_id": "L100001042998:G100001096471:qa-owner-s-2",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001096471",
+      "concern_type": "Start year",
+      "question": "Should Mullin Creek MC2 keep Amalia Llano's start year of 2030, when the May 2026 plan update says 2031?",
+      "finding": "Amalia Llano set the start year of MC2 to 2030 this cycle. Evergy Missouri Metro's May 2026 plan update, page 115, puts Mullin Creek 2 in service in 2031. The commission's report and order of December 9, 2026, finding 6, gives an estimated in-service date of December 2030.",
+      "recommendation": "Keep 2030, because the December 9, 2026 order is newer than the May 2026 plan and states December 2030; add the order as a start year source.",
+      "refs": {
+        "links": [
+          "https://efis.psc.mo.gov/Document/Display/902006",
+          "https://efis.psc.mo.gov/Document/Display/876123"
+        ]
+      },
+      "proposed_value": {
+        "Start year": "2030"
+      },
+      "irp": true,
+      "gem_plant_id": "L100001042998",
+      "plant_name": "Mullin Creek Generating Station",
+      "country": "United States",
+      "unit_name": "MC2",
+      "fields": {},
+      "researcher_notes": "Where to find each value:\n- Open the commission's report and order of December 9, 2026 in case EA-2026-0154 at https://efis.psc.mo.gov/Document/Display/902006. Finding 6 says the estimated in-service date is December 2030.\n- Open the May 2026 plan update at https://efis.psc.mo.gov/Document/Display/876123 and go to page 115, section 12.3.3. It lists 'Mullin Creek 2' as a 440 MW simple cycle in 2031.\n- Evergy Missouri West's May 2026 update at https://efis.psc.mo.gov/Document/Display/876130, page 111, lists Mullin Creek 1 at 440 MW in 2030.\n\nThe plans give 440 MW for each turbine and GEM holds 443 MW from the air permit application. The permit figure is the equipment size, so it stays.",
+      "record_id": "L100001042998:G100001096471:qa-start-year-3",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001054678",
+      "concern_type": "scope",
+      "question": "Should West Alton be three 700 MW combined cycle units instead of one 2,100 MW unit?",
+      "finding": "The application describes three combined cycle units, each about 700 MW with a single advanced-class turbine. GEM has one unit of 2,100 MW.",
+      "recommendation": "Ask the project manager whether to split it into three units of about 700 MW each, using the application at https://efis.psc.mo.gov/Document/Display/884080 on PDF page 4.",
+      "refs": {
+        "links": [
+          "https://efis.psc.mo.gov/Document/Display/884080",
+          "https://efis.psc.mo.gov/Document/Display/884089",
+          "https://www.ameren.com/-/media/files/our-company/irp/2026/ch6.ashx"
+        ]
+      },
+      "gem_plant_id": "L100001047876",
+      "plant_name": "West Alton Energy Center",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "GEM treats each combined cycle block as one unit, and here each of the three blocks is its own turbine, generator and steam turbine. The direct testimony at https://efis.psc.mo.gov/Document/Display/884089 on PDF page 5 gives the same layout.\n- Ameren's 2026 plan, chapter 6 page 18 at https://www.ameren.com/-/media/files/our-company/irp/2026/ch6.ashx, also calls it a 3-unit, 2,100 MW combined cycle.",
+      "record_id": "L100001047876:G100001054678:qa-scope-1",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001054678",
+      "concern_type": "CCS attachment?",
+      "question": "Should West Alton keep carbon capture yes and hydrogen as a fuel, when the application describes a plain gas plant?",
+      "finding": "The July 2026 application and the testimony describe a natural gas combined cycle and never mention carbon capture or hydrogen. Ameren's 2026 plan, chapter 9 page 14, only assumes that every combined cycle cuts 95 percent of its carbon from 2045 through some mix of hydrogen, renewable gas, carbon capture, offsets or less running.",
+      "recommendation": "Leave carbon capture and hydrogen as they are for now, and add the chapter 9 page 14 sentence to the Notes box; recheck when Ameren files a design for the 2045 change.",
+      "refs": {
+        "links": [
+          "https://www.ameren.com/-/media/files/our-company/irp/2026/ch9.ashx",
+          "https://efis.psc.mo.gov/Document/Display/884080",
+          "https://efis.psc.mo.gov/Document/Display/884089"
+        ]
+      },
+      "gem_plant_id": "L100001047876",
+      "plant_name": "West Alton Energy Center",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Where to find it:\n- Open chapter 9 of the 2026 plan at https://www.ameren.com/-/media/files/our-company/irp/2026/ch9.ashx and go to page 14. It says 'All CCs are assumed to have 95% of their CO2 emissions eliminated beginning in 2045. This may be achieved through some combination of alternative fuels (e.g., hydrogen, renewable natural gas), carbon capture and sequestration, purchased offsets, or reduced operation.'\n- The application at https://efis.psc.mo.gov/Document/Display/884080 and the testimony at https://efis.psc.mo.gov/Document/Display/884089 were searched for hydrogen, carbon capture and fuel oil. Neither names them.\n\nSo the plan keeps both as options for 2045 and the building application does not include them.",
+      "record_id": "L100001047876:G100001054678:qa-ccs-attachment-2",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001101196",
+      "concern_type": "existence",
+      "question": "Does the Nodaway County moratorium put White Cloud Acres at risk of stopping?",
+      "finding": "The county presentation at https://nodawaycountymo.us/wp-content/uploads/2026/10/White_Cloud_Acres_Nodaway_County_Public_Information_Presentation_1_.pdf says a six-month moratorium began July 21, 2026 and ends January 21, 2027, and may be extended six months. The permit application is still pending.",
+      "recommendation": "Leave the status as pre-construction and check again after January 21, 2027.",
+      "refs": {
+        "links": [
+          "https://nodawaycountymo.us/wp-content/uploads/2026/10/White_Cloud_Acres_Nodaway_County_Public_Information_Presentation_1_.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001088958",
+      "plant_name": "White Cloud Acres power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "No source says the project is cancelled.",
+      "record_id": "L100001088958:G100001101196:qa-existence-1"
+    },
+    {
+      "gem_unit_id": "G100000402615",
+      "concern_type": "Planned retire",
+      "question": "Should the James River gas turbines' planned retirement move from 2037 to 2038?",
+      "finding": "City Utilities' 2025 resource plan overview says the James River gas turbines retire in 2038; figure 22 on page 22 shows 161 MW leaving in 2038. GEM shows a planned retirement of 2037 for GT1 and GT2.",
+      "recommendation": "Change Planned retire for GT1 and GT2 from 2037 to 2038 as a new scheduled event, citing page 22 of the 2025 plan overview.",
+      "refs": {
+        "links": [
+          "https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId="
+        ]
+      },
+      "proposed_value": {
+        "Planned retire": "2038"
+      },
+      "irp": true,
+      "gem_plant_id": "L100000104019",
+      "plant_name": "James River power station",
+      "country": "United States",
+      "unit_name": "GT1",
+      "fields": {},
+      "researcher_notes": "Open the 2025 plan overview at https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId=.\n\nWhere to find it:\n- Page 22 lists the expected retirements. Figure 22 on that page, a picture, was rendered and read. It shows 161 MW of James River turbines leaving in 2038.\n- A paragraph near the end of the resource plan section says the additions 'will defer the need for capacity expansion investment until 2038, when the James River CTs and JTEC steam units are scheduled to retire'. Another line says the additions meet needs 'through 2037', which is probably where 2037 came from.\n\nThe plan is a utility plan, so the year is a scheduled event, Event Year 2038, Source Year 2025.",
+      "record_id": "L100000104019:G100000402615:qa-planned-retire-1",
+      "checks": [
+        21,
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000402617",
+      "concern_type": "Capacity (MW)",
+      "question": "Is 57 and 52 MW right for GT1 and GT2 when the permit says 51.57 MW each?",
+      "finding": "EIA lists nameplate of 57.0 MW and 52.0 MW. The air permit lists each unit as two Pratt & Whitney FT4C twin pac halves with 51.57 MW nameplate combined and 56 MW peak.",
+      "recommendation": "Leave as is, because the EIA nameplate is the figure GEM uses and the permit is a nominal figure.",
+      "refs": {
+        "links": [
+          "https://dnr.mo.gov/sites/dnr/files/vfc/2025/05/main/springfield-city-utilities-john-twitty-energy-center-op2022-004a.pdf",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000104029",
+      "plant_name": "John Twitty Energy Center",
+      "country": "United States",
+      "unit_name": "GT1",
+      "fields": {},
+      "researcher_notes": "Permit at https://dnr.mo.gov/sites/dnr/files/vfc/2025/05/main/springfield-city-utilities-john-twitty-energy-center-op2022-004a.pdf entries E41/E42 and E43/E44. EIA-860M October 2026 plant 6195 generators GT1 and GT2.",
+      "record_id": "L100000104029:G100000402617:qa-capacity-mw-1"
+    },
+    {
+      "gem_unit_id": "G100000402617",
+      "concern_type": "Planned retire",
+      "question": "Should the John Twitty gas turbines' planned retirement move from 2032 to 2033?",
+      "finding": "City Utilities' 2025 resource plan overview says the John Twitty gas turbines retire in 2033; figure 22 on page 22 shows 106 MW leaving in 2033. GEM shows a planned retirement of 2032 for GT1 and GT2.",
+      "recommendation": "Change Planned retire for GT1 and GT2 from 2032 to 2033 as a new scheduled event, citing page 22 of the 2025 plan overview.",
+      "refs": {
+        "links": [
+          "https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId="
+        ]
+      },
+      "proposed_value": {
+        "Planned retire": "2033"
+      },
+      "irp": true,
+      "gem_plant_id": "L100000104029",
+      "plant_name": "John Twitty Energy Center",
+      "country": "United States",
+      "unit_name": "GT1",
+      "fields": {},
+      "researcher_notes": "Open the 2025 plan overview at https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId=.\n\nWhere to find it:\n- Page 22 lists the expected retirements. Figure 22 on that page, a picture, was rendered and read. It shows 106 MW of John Twitty turbines leaving in 2033.\n- GEM's 2032 is the last full year of service if the turbines retire early in 2033. The plan gives the year only, so 2033 is the retirement year as written.\n\nThe plan is a utility plan, so the year is a scheduled event, Event Year 2033, Source Year 2025.",
+      "record_id": "L100000104029:G100000402617:qa-planned-retire-2",
+      "checks": [
+        21,
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100001017901",
+      "concern_type": "Start year",
+      "question": "Should the start year of converted Unit 4 at Lake Road change from 2018 to 2016, when the boiler switched to gas?",
+      "finding": "An Environmental Protection Agency letter of August 29, 2016 says the boiler, which the utility calls Unit 6, was permanently converted from coal to natural gas as of April 15, 2016. GEM shows 2018 for the converted unit and EIA gives 1966, the year the original steam unit started.",
+      "recommendation": "Change Start year of Unit 4, timepoint 2 from 2018 to 2016 and cite the Environmental Protection Agency letter, page 2.",
+      "refs": {
+        "links": [
+          "https://19january2021snapshot.epa.gov/sites/static/files/2018-09/documents/lake_road_petition_response_08-22-16.pdf",
+          "https://19january2021snapshot.epa.gov/sites/static/files/2019-11/documents/32_kansas_city_power_and_light-lake_road_facility_aco_apcp-2015-118.pdf",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {
+        "Start year": "2016"
+      },
+      "gem_plant_id": "L100000104021",
+      "plant_name": "Lake Road (MO) power station",
+      "country": "United States",
+      "unit_name": "Unit 4, timepoint 2",
+      "fields": {},
+      "researcher_notes": "The converted unit in GEM is the 90 MW turbine generator that boiler 6 feeds. The utility's documents call it Unit 6 after the boiler, and GEM and EIA call it generator 4.\n\nWhere to find it:\n- Open the Environmental Protection Agency letter at https://19january2021snapshot.epa.gov/sites/static/files/2018-09/documents/lake_road_petition_response_08-22-16.pdf and go to page 2. It says 'Lake Road Unit 6 has been permanently converted from coal-firing to natural gas-firing, as of April 15, 2016'. Page 1 says the boiler serves a generator of 90 megawatts.\n- The 2015 state agreement at https://19january2021snapshot.epa.gov/sites/static/files/2019-11/documents/32_kansas_city_power_and_light-lake_road_facility_aco_apcp-2015-118.pdf, paragraphs 3 to 10 on page 2, set April 16, 2016 as the date coal burning had to stop.\n- The EIA monthly generator file for October 2026, Operating sheet, plant 2098, generator 4, shows operating year 1966, which is the original unit.\n\nNo document found gives 2018. The 2016 trade article already in GEM's source box loads only as a page header from a saved copy, so it could not be read.",
+      "record_id": "L100000104021:G100001017901:qa-start-year-1",
+      "checks": [
+        38
+      ]
+    },
+    {
+      "gem_unit_id": "G100001017901",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document that states Unit 4 has no carbon capture?",
+      "finding": "I searched the Missouri air permit, the EIA table and the Evergy plan for carbon capture at Lake Road and found none mentioned.",
+      "recommendation": "Leave carbon capture at no, since the 2024 air permit, the EIA table and the Evergy Missouri West 2026 plan show no capture equipment or plan.",
+      "refs": {
+        "links": [
+          "https://dnr.mo.gov/sites/dnr/files/vfc/2024/06/main/evergy-lake-road-generating-station-st-joseph-op062024-001.pdf",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://efis.psc.mo.gov/Document/Display/876130"
+        ]
+      },
+      "gem_plant_id": "L100000104021",
+      "plant_name": "Lake Road (MO) power station",
+      "country": "United States",
+      "unit_name": "Unit 4, timepoint 2",
+      "fields": {},
+      "researcher_notes": "A page that is silent cannot serve as a source for no, so no value is proposed.",
+      "record_id": "L100000104021:G100001017901:qa-validation-2",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100000403039",
+      "concern_type": "other",
+      "question": "Do the St. Joseph council agendas say anything about the Lake Road plant?",
+      "finding": "The harvested St. Joseph agendas from September and October 2026 discuss data center zoning contracts and the sale of an old animal shelter on Lower Lake Road. They do not mention the power plant.",
+      "recommendation": "Take no action on the plant from those agendas.",
+      "refs": {},
+      "gem_plant_id": "L100000104021",
+      "plant_name": "Lake Road (MO) power station",
+      "country": "United States",
+      "unit_name": "5",
+      "fields": {},
+      "researcher_notes": "Opened https://www.stjosephmo.gov/AgendaCenter/ViewFile/Agenda/_10122026-3394 and https://www.stjosephmo.gov/AgendaCenter/ViewFile/Agenda/_09282026-3389 text through the harvest. The bills named are 266-26, 270-26 and 271-26.",
+      "record_id": "L100000104021:G100000403039:qa-other-3"
+    },
+    {
+      "gem_unit_id": "G100000414084",
+      "concern_type": "Planned retire",
+      "question": "Should Fairgrounds power station get a planned retirement year of 2032 from Ameren's 2026 plan?",
+      "finding": "Ameren's 2026 plan, chapter 4 table 4.4 on page 14, lists this unit at 55 MW, oil, with a retirement time frame of 12/31/2032. GEM shows no planned retirement.",
+      "recommendation": "Add a planned retirement of 2032 as a new scheduled event, citing chapter 4 page 14 of the 2026 plan.",
+      "refs": {
+        "links": [
+          "https://www.ameren.com/-/media/files/our-company/irp/2026/ch4.ashx"
+        ]
+      },
+      "proposed_value": {
+        "Planned retire": "2032"
+      },
+      "irp": true,
+      "gem_plant_id": "L100000409240",
+      "plant_name": "Fairgrounds power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Open chapter 4 of Ameren Missouri's 2026 resource plan at https://www.ameren.com/-/media/files/our-company/irp/2026/ch4.ashx.\n\nWhere to find it:\n- Page 13 names Fairgrounds, Mexico, Moberly and Moreau as older oil units that retire.\n- Table 4.4 on page 14 is a picture table. It was rendered and read. The row for Fairgrounds gives a retirement time frame of '12/31/2032'.\n\nThe plan treats the date as a planning assumption that depends on a review of the unit's condition. GEM has no planned retirement for this unit. A planned retirement is added as a new scheduled event, Event Year 2032, Source Year 2026.",
+      "record_id": "L100000409240:G100000414084:qa-planned-retire-1",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000403034",
+      "concern_type": "Capacity (MW)",
+      "question": "Should capacity for Greenwood unit 1 change from 65.0 MW to 71.2 MW?",
+      "finding": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 6074, generator 1, gives a nameplate capacity of 71.2 MW. GEM shows 65.0 MW.",
+      "recommendation": "Change capacity to 71.2 MW if the reviewer agrees the EIA nameplate figure is the one to record. Add the October 2026 EIA-860M file as the source.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "71.2"
+      },
+      "gem_plant_id": "L100000402030",
+      "plant_name": "Greenwood (MO) power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "This update only asked for an operating check and Backup Power, so the capacity was not changed in the findings. The same 71.2 MW appears on all four turbines. A fifth generator at the plant, number 5, is a 3.0 MW solar unit, which this tracker does not cover.",
+      "record_id": "L100000402030:G100000403034:qa-capacity-mw-1"
+    },
+    {
+      "gem_unit_id": "G100000403035",
+      "concern_type": "Capacity (MW)",
+      "question": "Should capacity for Greenwood unit 2 change from 65.0 MW to 71.2 MW?",
+      "finding": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 6074, generator 2, gives a nameplate capacity of 71.2 MW. GEM shows 65.0 MW.",
+      "recommendation": "Change capacity to 71.2 MW if the reviewer agrees the EIA nameplate figure is the one to record. Add the October 2026 EIA-860M file as the source.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "71.2"
+      },
+      "gem_plant_id": "L100000402030",
+      "plant_name": "Greenwood (MO) power station",
+      "country": "United States",
+      "unit_name": "2",
+      "fields": {},
+      "researcher_notes": "This update only asked for an operating check and Backup Power, so the capacity was not changed in the findings. The same 71.2 MW appears on all four turbines. A fifth generator at the plant, number 5, is a 3.0 MW solar unit, which this tracker does not cover.",
+      "record_id": "L100000402030:G100000403035:qa-capacity-mw-2"
+    },
+    {
+      "gem_unit_id": "G100000403036",
+      "concern_type": "Capacity (MW)",
+      "question": "Should capacity for Greenwood unit 3 change from 65.0 MW to 71.2 MW?",
+      "finding": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 6074, generator 3, gives a nameplate capacity of 71.2 MW. GEM shows 65.0 MW.",
+      "recommendation": "Change capacity to 71.2 MW if the reviewer agrees the EIA nameplate figure is the one to record. Add the October 2026 EIA-860M file as the source.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "71.2"
+      },
+      "gem_plant_id": "L100000402030",
+      "plant_name": "Greenwood (MO) power station",
+      "country": "United States",
+      "unit_name": "3",
+      "fields": {},
+      "researcher_notes": "This update only asked for an operating check and Backup Power, so the capacity was not changed in the findings. The same 71.2 MW appears on all four turbines. A fifth generator at the plant, number 5, is a 3.0 MW solar unit, which this tracker does not cover.",
+      "record_id": "L100000402030:G100000403036:qa-capacity-mw-3"
+    },
+    {
+      "gem_unit_id": "G100000403037",
+      "concern_type": "Capacity (MW)",
+      "question": "Should capacity for Greenwood unit 4 change from 65.0 MW to 71.2 MW?",
+      "finding": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 6074, generator 4, gives a nameplate capacity of 71.2 MW. GEM shows 65.0 MW.",
+      "recommendation": "Change capacity to 71.2 MW if the reviewer agrees the EIA nameplate figure is the one to record. Add the October 2026 EIA-860M file as the source.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "71.2"
+      },
+      "gem_plant_id": "L100000402030",
+      "plant_name": "Greenwood (MO) power station",
+      "country": "United States",
+      "unit_name": "4",
+      "fields": {},
+      "researcher_notes": "This update only asked for an operating check and Backup Power, so the capacity was not changed in the findings. The same 71.2 MW appears on all four turbines. A fifth generator at the plant, number 5, is a 3.0 MW solar unit, which this tracker does not cover.",
+      "record_id": "L100000402030:G100000403037:qa-capacity-mw-4"
+    },
+    {
+      "gem_unit_id": "G100000402469",
+      "concern_type": "Capacity (MW)",
+      "question": "Should the Holden unit capacity stay at 107 MW when the air permit says 121 MW?",
+      "finding": "The EIA-860M table for October 2026 lists each unit at 107.1 MW nameplate. The state air permit lists each turbine as 121 MW.",
+      "recommendation": "Leave the capacity as it is. The 107.1 MW figure is the EIA nameplate and matches GEM within rounding.",
+      "refs": {
+        "links": [
+          "https://dnr.mo.gov/sites/dnr/files/vfc/2025/08/main/aeci-holden-power-plant-op082025-001.pdf",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100000401726",
+      "plant_name": "Holden power station",
+      "country": "United States",
+      "unit_name": "11",
+      "fields": {},
+      "researcher_notes": "EIA table: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 7848, generators 11, 12 and 13, 'Nameplate Capacity (MW)' 107.1. Permit: https://dnr.mo.gov/sites/dnr/files/vfc/2025/08/main/aeci-holden-power-plant-op082025-001.pdf, page 1, Installation Description, 'three 121 MW simple-cycle dual fuel combustion turbines'. The permit figure is likely a maximum rating, not the nameplate.",
+      "record_id": "L100000401726:G100000402469:qa-capacity-mw-1"
+    },
+    {
+      "gem_unit_id": "G100000414076",
+      "concern_type": "Planned retire",
+      "question": "Should Mexico power station get a planned retirement year of 2032 from Ameren's 2026 plan?",
+      "finding": "Ameren's 2026 plan, chapter 4 table 4.4 on page 14, lists this unit at 54 MW, oil, with a retirement time frame of 12/31/2032. GEM shows no planned retirement.",
+      "recommendation": "Add a planned retirement of 2032 as a new scheduled event, citing chapter 4 page 14 of the 2026 plan.",
+      "refs": {
+        "links": [
+          "https://www.ameren.com/-/media/files/our-company/irp/2026/ch4.ashx"
+        ]
+      },
+      "proposed_value": {
+        "Planned retire": "2032"
+      },
+      "irp": true,
+      "gem_plant_id": "L100000409232",
+      "plant_name": "Mexico power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Open chapter 4 of Ameren Missouri's 2026 resource plan at https://www.ameren.com/-/media/files/our-company/irp/2026/ch4.ashx.\n\nWhere to find it:\n- Page 13 names Fairgrounds, Mexico, Moberly and Moreau as older oil units that retire.\n- Table 4.4 on page 14 is a picture table. It was rendered and read. The row for Mexico gives a retirement time frame of '12/31/2032'.\n\nThe plan treats the date as a planning assumption that depends on a review of the unit's condition. GEM has no planned retirement for this unit. A planned retirement is added as a new scheduled event, Event Year 2032, Source Year 2026.",
+      "record_id": "L100000409232:G100000414076:qa-planned-retire-1",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000414075",
+      "concern_type": "Planned retire",
+      "question": "Should Moberly power station get a planned retirement year of 2032 from Ameren's 2026 plan?",
+      "finding": "Ameren's 2026 plan, chapter 4 table 4.4 on page 14, lists this unit at 54 MW, oil, with a retirement time frame of 12/31/2032. GEM shows no planned retirement.",
+      "recommendation": "Add a planned retirement of 2032 as a new scheduled event, citing chapter 4 page 14 of the 2026 plan.",
+      "refs": {
+        "links": [
+          "https://www.ameren.com/-/media/files/our-company/irp/2026/ch4.ashx"
+        ]
+      },
+      "proposed_value": {
+        "Planned retire": "2032"
+      },
+      "irp": true,
+      "gem_plant_id": "L100000409231",
+      "plant_name": "Moberly power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Open chapter 4 of Ameren Missouri's 2026 resource plan at https://www.ameren.com/-/media/files/our-company/irp/2026/ch4.ashx.\n\nWhere to find it:\n- Page 13 names Fairgrounds, Mexico, Moberly and Moreau as older oil units that retire.\n- Table 4.4 on page 14 is a picture table. It was rendered and read. The row for Moberly gives a retirement time frame of '12/31/2032'.\n\nThe plan treats the date as a planning assumption that depends on a review of the unit's condition. GEM has no planned retirement for this unit. A planned retirement is added as a new scheduled event, Event Year 2032, Source Year 2026.",
+      "record_id": "L100000409231:G100000414075:qa-planned-retire-1",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000414074",
+      "concern_type": "Planned retire",
+      "question": "Should Moreau power station get a planned retirement year of 2032 from Ameren's 2026 plan?",
+      "finding": "Ameren's 2026 plan, chapter 4 table 4.4 on page 14, lists this unit at 54 MW, oil, with a retirement time frame of 12/31/2032. GEM shows no planned retirement.",
+      "recommendation": "Add a planned retirement of 2032 as a new scheduled event, citing chapter 4 page 14 of the 2026 plan.",
+      "refs": {
+        "links": [
+          "https://www.ameren.com/-/media/files/our-company/irp/2026/ch4.ashx"
+        ]
+      },
+      "proposed_value": {
+        "Planned retire": "2032"
+      },
+      "irp": true,
+      "gem_plant_id": "L100000409230",
+      "plant_name": "Moreau power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Open chapter 4 of Ameren Missouri's 2026 resource plan at https://www.ameren.com/-/media/files/our-company/irp/2026/ch4.ashx.\n\nWhere to find it:\n- Page 13 names Fairgrounds, Mexico, Moberly and Moreau as older oil units that retire.\n- Table 4.4 on page 14 is a picture table. It was rendered and read. The row for Moreau gives a retirement time frame of '12/31/2032'.\n\nThe plan treats the date as a planning assumption that depends on a review of the unit's condition. GEM has no planned retirement for this unit. A planned retirement is added as a new scheduled event, Event Year 2032, Source Year 2026.",
+      "record_id": "L100000409230:G100000414074:qa-planned-retire-1",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000414149",
+      "concern_type": "Capacity (MW)",
+      "question": "Should units 13 to 18 at Northeast be 71.2 MW instead of 64.7 MW?",
+      "finding": "The EIA-860M table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), Operating sheet, plant 2081, lists generators 13 to 18 at 71.2 MW and generators 11 and 12 at 55.4 MW. GEM shows 64.7 MW and 50.0 MW. The Missouri air permit OP082022-005 (https://dnr.mo.gov/sites/dnr/files/vfc/2022/09/main/evergy-northeast-station-kansas-city-op082022-005.pdf) calls every turbine 50 Megawatt (1000 MMBtu/hr) in its equipment list.",
+      "recommendation": "Ask the project manager whether the EIA nameplate figures should replace GEM's values. Leave as is until then, since the permit rates are fuel input based sizes.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://dnr.mo.gov/sites/dnr/files/vfc/2022/09/main/evergy-northeast-station-kansas-city-op082022-005.pdf"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "71.2"
+      },
+      "gem_plant_id": "L100000409246",
+      "plant_name": "Northeast (MO) power station",
+      "country": "United States",
+      "unit_name": "13",
+      "fields": {},
+      "researcher_notes": "It is asked here as a question rather than changed. A ninth generator, number 19 at 2.0 MW, is listed by EIA and is an emergency unit below the tracker threshold.",
+      "record_id": "L100000409246:G100000414149:qa-capacity-mw-1"
+    },
+    {
+      "gem_unit_id": "G100000403040",
+      "concern_type": "Capacity (MW)",
+      "question": "Should unit 3 capacity be 88.9 MW rather than 85 MW?",
+      "finding": "The EIA-860M table for October 2026 lists nameplate capacity of 88.9 MW for generator 3. GEM shows 85.0 MW. The state air permit calls the turbine a 74 MW unit, which is a heat input based figure.",
+      "recommendation": "Change Capacity to 88.9 MW if the project manager agrees that the EIA nameplate is the figure to record. Otherwise leave it as is.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "88.9"
+      },
+      "gem_plant_id": "L100000402032",
+      "plant_name": "Ralph Green power station",
+      "country": "United States",
+      "unit_name": "3",
+      "fields": {},
+      "researcher_notes": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet, plant 2092, generator 3. The Nameplate Capacity column reads 88.9 and the Net Summer Capacity column reads 65.8.\n\nThe permit at https://oembed-dnr.mo.gov/sites/dnr/files/vfc/2025/09/main/evergy-inc-ralph-green-station-pleasant-hill-op092025-005.pdf says 'a 74 MW simple cycle combustion turbine'.\n\nThe Southwest Power Pool queue entry GEN-2008-129 at https://opsportal.spp.org/Studies/GIActive lists a 72 MW combustion turbine in service May 2009 at the Pleasant Hill 161 kV point. It also matched South Harper in the pre-sweep search, so I did not treat it as evidence for this unit.",
+      "record_id": "L100000402032:G100000403040:qa-capacity-mw-1"
+    },
+    {
+      "gem_unit_id": "G100000403040",
+      "concern_type": "Fuel",
+      "question": "Should unit 3 fuel add fuel oil to natural gas?",
+      "finding": "The 2025 and 2022 state air permits say the turbine burns natural gas and No. 2 fuel oil. GEM lists natural gas only.",
+      "recommendation": "Add fossil liquids: fuel oil to the Fuel field if the project manager agrees, using the 2025 permit as the source.",
+      "refs": {
+        "links": [
+          "https://oembed-dnr.mo.gov/sites/dnr/files/vfc/2025/09/main/evergy-inc-ralph-green-station-pleasant-hill-op092025-005.pdf"
+        ]
+      },
+      "proposed_value": {
+        "Fuel": "fossil gas: natural gas, fossil liquids: fuel oil"
+      },
+      "gem_plant_id": "L100000402032",
+      "plant_name": "Ralph Green power station",
+      "country": "United States",
+      "unit_name": "3",
+      "fields": {},
+      "researcher_notes": "Open https://oembed-dnr.mo.gov/sites/dnr/files/vfc/2025/09/main/evergy-inc-ralph-green-station-pleasant-hill-op092025-005.pdf and read the installation description. It says the turbine 'combusts natural gas and fuel oil no. 2'. The EIA-860M sheet I read shows only natural gas as the energy source, so I did not propose a change.",
+      "record_id": "L100000402032:G100000403040:qa-fuel-2"
+    },
+    {
+      "gem_unit_id": "G100001017900",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Does Unit 1, timepoint 2 have carbon capture attached?",
+      "finding": "I found no document that mentions carbon capture at Meramec. The state operating permit OP2016-040, the EIA-860M table for October 2026 and the EIA article on 2022 retirements list no such equipment.",
+      "recommendation": "Leave the value as no. No source states it, and none shows capture equipment, so there is nothing to add as a source.",
+      "refs": {
+        "links": [
+          "https://dnr.mo.gov/sites/dnr/files/vfc/2019/02/main/amerenmo-meramec-2016op.pdf",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.eia.gov/todayinenergy/detail.php?id=50838"
+        ]
+      },
+      "gem_plant_id": "L100000104022",
+      "plant_name": "Meramec Power Plant",
+      "country": "United States",
+      "unit_name": "Unit 1, timepoint 2",
+      "fields": {},
+      "researcher_notes": "I opened https://dnr.mo.gov/sites/dnr/files/vfc/2019/02/main/amerenmo-meramec-2016op.pdf and searched its text for capture and carbon. I read the Retired sheet of https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx for Plant ID 2104. I read https://www.eia.gov/todayinenergy/detail.php?id=50838. None mentions carbon capture. The plant retired in December 2022.",
+      "record_id": "L100000104022:G100001017900:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100001017902",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Does Unit 2, timepoint 2 have carbon capture attached?",
+      "finding": "I found no document that mentions carbon capture at Meramec. The state operating permit OP2016-040, the EIA-860M table for October 2026 and the EIA article on 2022 retirements list no such equipment.",
+      "recommendation": "Leave the value as no. No source states it, and none shows capture equipment, so there is nothing to add as a source.",
+      "refs": {
+        "links": [
+          "https://dnr.mo.gov/sites/dnr/files/vfc/2019/02/main/amerenmo-meramec-2016op.pdf",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.eia.gov/todayinenergy/detail.php?id=50838"
+        ]
+      },
+      "gem_plant_id": "L100000104022",
+      "plant_name": "Meramec Power Plant",
+      "country": "United States",
+      "unit_name": "Unit 2, timepoint 2",
+      "fields": {},
+      "researcher_notes": "I opened https://dnr.mo.gov/sites/dnr/files/vfc/2019/02/main/amerenmo-meramec-2016op.pdf and searched its text for capture and carbon. I read the Retired sheet of https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx for Plant ID 2104. I read https://www.eia.gov/todayinenergy/detail.php?id=50838. None mentions carbon capture. The plant retired in December 2022.",
+      "record_id": "L100000104022:G100001017902:qa-validation-2"
+    },
+    {
+      "gem_plant_id": "",
+      "plant_name": "Marshall Energy Center",
+      "concern_type": "capacity-threshold",
+      "question": "Should Marshall Energy Center be left out because each of its turbines is under 50 MW?",
+      "finding": "The plant has four packaged Solar Titan turbines of 23.1, 23.1, 38 and 38 MW, 122.2 MW at one site. No single unit reaches 50 MW. This batch sums engine and small packaged turbine sets at one plant against 50 MW.",
+      "recommendation": "Keep Marshall Energy Center as an add under the summed-set rule; drop it only if the project manager says each unit must reach 50 MW on its own.",
+      "researcher_notes": "The sources and where each size sits are in the notes of the new plant record for Marshall Energy Center. Frame turbines under 50 MW, such as the GE Frame 6B units at Columbia Energy Center and the GE MS 5000 units at Unionville, were kept off and put on the watch list instead.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "EIA-860M file for October 2026, sheet Planned, plant ID 69890 Marshall Energy Center: UNIT1 and UNIT2 23.1 MW each, under construction and more than 50 percent complete, planned 2026; UNIT3 and UNIT4 38 MW each, regulatory approvals received and not under construction, planned 2028; natural gas fired combustion turbine."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-mo:plant:qa-capacity-threshold-1"
+    },
+    {
+      "gem_plant_id": "",
+      "plant_name": "Hannibal Energy Center",
+      "concern_type": "capacity-threshold",
+      "question": "Should Hannibal Energy Center be left out because each of its turbines is under 50 MW?",
+      "finding": "The plant has four packaged Solar Titan 350 turbines of 38 MW each, 152 MW, or 76 MW for the two units in EIA's list at one site. No single unit reaches 50 MW. This batch sums engine and small packaged turbine sets at one plant against 50 MW.",
+      "recommendation": "Keep Hannibal Energy Center as an add under the summed-set rule; drop it only if the project manager says each unit must reach 50 MW on its own.",
+      "researcher_notes": "The sources and where each size sits are in the notes of the new plant record for Hannibal Energy Center. Frame turbines under 50 MW, such as the GE Frame 6B units at Columbia Energy Center and the GE MS 5000 units at Unionville, were kept off and put on the watch list instead.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "EIA-860M file for October 2026, sheet Planned, plant ID 69890 Marshall Energy Center: UNIT1 and UNIT2 23.1 MW each, under construction and more than 50 percent complete, planned 2026; UNIT3 and UNIT4 38 MW each, regulatory approvals received and not under construction, planned 2028; natural gas fired combustion turbine."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-mo:plant:qa-capacity-threshold-2"
+    },
+    {
+      "gem_plant_id": "",
+      "plant_name": "Chillicothe power station",
+      "concern_type": "capacity-threshold",
+      "question": "Should Chillicothe power station be left out because each of its turbines is under 50 MW?",
+      "finding": "The plant has two 40 MW twin turbine units, each driven by two turbine engines, 80 MW at one site. No single unit reaches 50 MW. This batch sums engine and small packaged turbine sets at one plant against 50 MW.",
+      "recommendation": "Keep Chillicothe power station as an add under the summed-set rule; drop it only if the project manager says each unit must reach 50 MW on its own.",
+      "researcher_notes": "The sources and where each size sits are in the notes of the new plant record for Chillicothe power station. Frame turbines under 50 MW, such as the GE Frame 6B units at Columbia Energy Center and the GE MS 5000 units at Unionville, were kept off and put on the watch list instead.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "EIA-860M file for October 2026, sheet Planned, plant ID 69890 Marshall Energy Center: UNIT1 and UNIT2 23.1 MW each, under construction and more than 50 percent complete, planned 2026; UNIT3 and UNIT4 38 MW each, regulatory approvals received and not under construction, planned 2028; natural gas fired combustion turbine."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-mo:plant:qa-capacity-threshold-3"
+    }
+  ]
+}

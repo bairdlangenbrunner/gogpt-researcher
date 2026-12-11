@@ -1,0 +1,133 @@
+{
+ "meta": {
+  "plant_id": "L100000104252",
+  "plant_name": "Harrison power station",
+  "state": "West Virginia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T08:20:36-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001053208",
+   "unit_name": "Unit 4",
+   "findings": {
+    "Status Detail": {
+     "value": "Oct 1, 2025: Mon Power and Potomac Edison filed their resource plan, which keeps the Harrison coal plant running through the ten-year plan and explores one new 1,200 MW gas combined-cycle unit, so Unit 4 is shelved.",
+     "refs": [
+      "https://www.firstenergycorp.com/newsroom/news_articles/mp-pe-submit-plan-to-support-power-needs-in-wv.html",
+      "https://www.powermag.com/firstenergy-plan-calls-for-new-gas-fired-plant-continued-coal-fired-generation/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.firstenergycorp.com/newsroom/news_articles/mp-pe-submit-plan-to-support-power-needs-in-wv.html",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.powermag.com/firstenergy-plan-calls-for-new-gas-fired-plant-continued-coal-fired-generation/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "irp": true,
+     "milestones": [
+      {
+       "status": "shelved",
+       "year": 2025,
+       "period": "October",
+       "sources": [
+        "https://www.firstenergycorp.com/newsroom/news_articles/mp-pe-submit-plan-to-support-power-needs-in-wv.html"
+       ],
+       "note": "The FirstEnergy release on the plan is dated October 1, 2025."
+      }
+     ],
+     "note": "This dates the shelved step.\n\nWhere to find it:\n- Open https://www.firstenergycorp.com/newsroom/news_articles/mp-pe-submit-plan-to-support-power-needs-in-wv.html . The release, last modified October 1, 2025, lists 'Keeping the Fort Martin Power Station and Harrison Power Station operational through the IRP's 10-year planning period' and 'Exploring the addition of a 1,200-megawatt natural gas combined-cycle unit to be operational around 2031'.\n- Open https://www.powermag.com/firstenergy-plan-calls-for-new-gas-fired-plant-continued-coal-fired-generation/ . The Power magazine article says the plan keeps the 1,984 MW Harrison station running.\n- The release does not say where the new unit goes. A 2026 certificate filing described in the brief places a 1,200 MW unit at Fort Martin, not Harrison."
+    },
+    "Status": {
+     "value": "shelved",
+     "refs": [
+      "https://www.firstenergycorp.com/newsroom/news_articles/mp-pe-submit-plan-to-support-power-needs-in-wv.html",
+      "https://www.powermag.com/firstenergy-plan-calls-for-new-gas-fired-plant-continued-coal-fired-generation/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.firstenergycorp.com/newsroom/news_articles/mp-pe-submit-plan-to-support-power-needs-in-wv.html",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.powermag.com/firstenergy-plan-calls-for-new-gas-fired-plant-continued-coal-fired-generation/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "irp": true,
+     "note": "Status stays shelved. Both documents show no Harrison gas unit in the preferred plan, and the plan keeps the coal units instead.\n\nWhere to find it:\n- https://www.firstenergycorp.com/newsroom/news_articles/mp-pe-submit-plan-to-support-power-needs-in-wv.html , bullet list in the release body.\n- https://www.powermag.com/firstenergy-plan-calls-for-new-gas-fired-plant-continued-coal-fired-generation/ , the section titled 'Keeping 3 GW of Coal-Fired Power Online'.\n\nEIP's page at https://oilandgaswatch.org/facility/rec_d4f1u5gq7easr8ra1f4g lists the plant as proposed. The page is built by scripts and showed no text to me, so I could not read what it relies on. EIP is a lead site, so I did not use it."
+    }
+   },
+   "not_found": [
+    "Turbine/Engine Technology (no document names the design for a Harrison unit)",
+    "Equipment Manufacturer/Model",
+    "Backup Power",
+    "Latest Activity (no newer report than October 2025 about Harrison)"
+   ],
+   "notes": "Shelved is supported by the 2025 resource plan. No source gives a technology, turbine model or backup power for this unit, since the plan describes the new unit only as a 1,200 MW combined cycle unit and the later certificate case puts it at Fort Martin."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001053208",
+   "concern_type": "existence",
+   "question": "Should Harrison Unit 4 be marked cancelled, since the new 1,200 MW unit went to Fort Martin?",
+   "finding": "The October 2025 plan names no site for the new unit. The brief says a February 2026 certificate filing puts a 1,200 MW combined cycle plant at Fort Martin. GEM's Unit 4 is 2,000 MW at Harrison and has no source naming that size at Harrison after the 2025 plan.",
+   "recommendation": "Keep it shelved for now, and ask the project manager whether to cancel it once the Fort Martin certificate order is reconciled.",
+   "note": "Plan release: https://www.firstenergycorp.com/newsroom/news_articles/mp-pe-submit-plan-to-support-power-needs-in-wv.html . I did not open the certificate case itself, which belongs to the Fort Martin plant.",
+   "refs": [
+    "https://www.firstenergycorp.com/newsroom/news_articles/mp-pe-submit-plan-to-support-power-needs-in-wv.html"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.firstenergycorp.com/newsroom/news_articles/mp-pe-submit-plan-to-support-power-needs-in-wv.html",
+   "used_for": [
+    "Status",
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Read in full."
+  },
+  {
+   "url": "https://www.powermag.com/firstenergy-plan-calls-for-new-gas-fired-plant-continued-coal-fired-generation/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read the section on coal plants and the gas unit."
+  },
+  {
+   "url": "https://oilandgaswatch.org/facility/rec_d4f1u5gq7easr8ra1f4g",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "failed",
+   "note": "fetch.py returned only the page shell, built by scripts. Not read."
+  }
+ ]
+}

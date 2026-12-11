@@ -1,0 +1,41 @@
+{
+ "_about": "Queue settings for pull_queues.py --state HI. name is the State/Province value in the GEM export. Hawaii has no organized electricity market, no regional transmission organization and no public interconnection queue file: each island grid (Oahu, Maui, Molokai and Lanai, Hawaii Island, Kauai) is separate, so markets is empty and pull_queues.py has nothing to read. The utilities post the projects they have under procurement or contract: Hawaiian Electric's renewable project status board (https://www.hawaiianelectric.com/documents/clean_energy_hawaii/clean_energy_facts/renewable_project_status_board.pdf), its competitive bidding pages and the 2026 IGP RFP, and KIUC's generation portfolio page; coverage.json source queues-none says what a person asks. owner, shared_owner and pjm_states are empty; known holds the hand-checked name patterns for the nine GEM plants so a matched row is flagged when a queue file appears. Written 2026-12-10. If Hawaiian Electric or KIUC post a queue file, add a reader before the next cycle.",
+ "state": "HI",
+ "name": "Hawaii",
+ "markets": [],
+ "owner": "",
+ "shared_owner": "",
+ "pjm_states": [],
+ "known": {
+  "L100000409218": [
+   "campbell"
+  ],
+  "L100000409220": [
+   "hamakua"
+  ],
+  "L100000409250": [
+   "kahe"
+  ],
+  "L100000409221": [
+   "kalaeloa"
+  ],
+  "L100000409226": [
+   "keahole"
+  ],
+  "L100000409206": [
+   "maalaea"
+  ],
+  "L100001083293": [
+   "jera",
+   "kalaeloa.*(gas|lng)"
+  ],
+  "L100001047665": [
+   "port allen"
+  ],
+  "L100000409249": [
+   "waiau"
+  ]
+ },
+ "known_set": "2026-12-10, no queue exists",
+ "known_names": {}
+}

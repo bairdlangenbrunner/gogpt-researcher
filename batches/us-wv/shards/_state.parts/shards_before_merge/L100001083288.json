@@ -1,0 +1,105 @@
+{
+ "meta": {
+  "plant_id": "L100001083288",
+  "plant_name": "Appalachian Power 2025 IRP power station 2",
+  "state": "West Virginia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T08:28:17-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001094037",
+   "unit_name": "1 IRP",
+   "findings": {
+    "Status Detail": {
+     "value": "Oct 2025: Appalachian Power filed its 2025 integrated resource plan with the Public Service Commission of West Virginia. The plan models new gas combined cycle plants of about 1,227 MW to replace Amos coal capacity. https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=649716&NotType=WebDocket",
+     "refs": [
+      "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=649716&NotType=WebDocket",
+      "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=85371"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=649716&NotType=WebDocket",
+       "ok": true,
+       "contains_value": false,
+       "name_found": false
+      },
+      {
+       "url": "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=85371",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "This adds a dated first step. The plan is dated October 1, 2025 on its cover page, and the docket 25-0859-E-IRP shows it filed that day.\n\nWhere to find it:\n- Open the plan at https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=649716&NotType=WebDocket. The cover page is dated 'October 1, 2025'. Section 6.1.1.1 describes a 'Multi-Shaft 1,200 MW Combined Cycle Plant (H-Class)' with net capacity 'approximately 1,227 MW'. Table 24 shows the Reference Portfolio additions.\n- The case page is https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=85371.\n- The plan names no site and no equipment maker. These are generic modeling options. The live check of the plan file failed to find the words on a later run, but I read the same document from a saved text copy, so this is marked medium.",
+     "milestones": [
+      {
+       "status": "announced",
+       "year": 2025,
+       "period": "October",
+       "sources": [
+        "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=649716&NotType=WebDocket"
+       ],
+       "note": "The integrated resource plan is dated October 1, 2025 and was filed with the commission that month."
+      }
+     ],
+     "irp": true
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model (the plan only describes H-class gas turbines and names no maker)",
+    "Backup Power source (no document says anything about backup power for this generic unit, so the value no has no source)",
+    "City (the plan names no site, so there is no city)",
+    "Location (no document places this unit)"
+   ],
+   "notes": "The plan still lists this as a generic combined cycle replacing Amos coal capacity, with start year 2033 unchanged. Status stays announced. No site, maker or backup power information exists."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001094037",
+   "concern_type": "Latitude",
+   "question": "Should this placeholder point be kept, given the plan names no site?",
+   "finding": "The plan models a generic 1,227 MW combined cycle plant and does not say where it would be built. GEM's point is only a placeholder.",
+   "recommendation": "Leave the point as it is and keep the accuracy approximate. Revisit when the company names a site in a certificate case or a queue entry.",
+   "note": "I searched the plan text at https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=649716&NotType=WebDocket for a site name and found none. The existing database note mentions PJM requests C01-1325 (Lawrence County, Kentucky) and C01-1326 (Wayne County, West Virginia). The PJM queue file I downloaded does not yet hold those entries, so I could not check them. A web search on December 9, 2026 also found no named site.",
+   "refs": [
+    "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=649716&NotType=WebDocket"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=649716&NotType=WebDocket",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "partial",
+   "note": "Large PDF. Read from a saved text copy under scopes/us-wv/work/irp/apco."
+  },
+  {
+   "url": "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=85371",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.pjm.com/pub/planning/downloads/xml/PlanningQueues.xml",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "Downloaded. No C01 entries yet."
+  }
+ ]
+}

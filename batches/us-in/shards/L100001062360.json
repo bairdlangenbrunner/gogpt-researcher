@@ -1,0 +1,109 @@
+{
+ "meta": {
+  "plant_id": "L100001062360",
+  "plant_name": "WVPA 2023 IRP power station 2",
+  "state": "Indiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T22:51:14-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001071618",
+   "unit_name": "1 IRP",
+   "findings": {
+    "Status Detail": {
+     "value": "Wabash Valley Power Association published its 2023 Integrated Resource Plan in May 2024. The preferred plan adds a natural gas combined cycle plant. https://www.in.gov/iurc/files/WVPA-2023-Integrated-Resource-Plan-Redacted.pdf",
+     "refs": [
+      "https://www.in.gov/iurc/files/WVPA-2023-Integrated-Resource-Plan-Redacted.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.in.gov/iurc/files/WVPA-2023-Integrated-Resource-Plan-Redacted.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "irp": true,
+     "milestones": [
+      {
+       "status": "announced",
+       "year": 2024,
+       "period": "May",
+       "sources": [
+        "https://www.in.gov/iurc/files/WVPA-2023-Integrated-Resource-Plan-Redacted.pdf"
+       ],
+       "note": "The cover of the plan is dated May 2024 and the preferred plan includes combined cycle capacity."
+      }
+     ],
+     "note": "Open the plan at https://www.in.gov/iurc/files/WVPA-2023-Integrated-Resource-Plan-Redacted.pdf and see the cover page, which reads '2023 Integrated Resource Plan, May 2024'.\n\nAnnounced date:\n- The plan's preferred resource plan adds natural gas combined cycle (NGCC) capacity. The section on the preferred plan says '360 MWs of NGCC' are added from 2034 to 2037. This is about page 123 of the file.\n- Table 5-7, Preferred Resource Plan Winter, lists the NGCC column rising to 729 MW in 2038.\n- The plan does not name a site. So the dated step is the month the plan was published, May 2024."
+    }
+   },
+   "not_found": [
+    "City",
+    "Equipment Manufacturer/Model",
+    "Backup Power",
+    "Location accuracy"
+   ],
+   "notes": "This is a placeholder for a combined cycle plant in the Wabash Valley Power Association 2023 resource plan. The plan names no site, turbine maker or city, so those fields stay blank."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001071618",
+   "concern_type": "existence",
+   "question": "Is this placeholder still needed after Wabash Valley bought other capacity?",
+   "finding": "The Wabash Valley 2023 plan added a 360 MW combined cycle plant in 2034 to 2037. The US IRPs tab says the 360 MW need was met by a 50% share of the 720 MW St. Joseph Energy Center in March 2025. Wabash Valley also petitioned in November 2026 to buy the existing 234 MW Montpelier simple cycle plant.",
+   "recommendation": "Ask the project manager whether to cancel this placeholder or leave it. No document says the combined cycle plant was dropped, so leave it as announced until someone confirms.",
+   "note": "Open the November 2026 petition at https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/c9b78b5a-0be9-f111-84e7-001dd80072e8/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=Verified%20Petition_FINAL_11.25.26(7692904.1).pdf and see the first page, which reads 'purchase and acquisition of a 234 megawatt (\u201cMW\u201d) simple cycle combustion turbine natural gas-fired generating facility (the \u201cMontpelier Plant\u201d)'. That plant is already in the tracker as Montpelier Electric generating station. A pending purchase is not an ownership change. Add it to Notes for that plant and the possible-updates sheet. The plan itself is at https://www.in.gov/iurc/files/WVPA-2023-Integrated-Resource-Plan-Redacted.pdf.",
+   "refs": [
+    "https://www.in.gov/iurc/files/WVPA-2023-Integrated-Resource-Plan-Redacted.pdf",
+    "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/c9b78b5a-0be9-f111-84e7-001dd80072e8/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=Verified%20Petition_FINAL_11.25.26(7692904.1).pdf"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001071618",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Can the missing City, Backup Power source and equipment source be filled for this placeholder?",
+   "finding": "The plan names no site, city or turbine maker, and nothing says the unit is a backup unit.",
+   "recommendation": "Leave City, Equipment Manufacturer/Model and Backup Power blank. Nothing was found, so there is nothing to source until a site is chosen.",
+   "note": "I read the plan at https://www.in.gov/iurc/files/WVPA-2023-Integrated-Resource-Plan-Redacted.pdf, the Indiana commission case 46505 petition at https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/c9b78b5a-0be9-f111-84e7-001dd80072e8/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=Verified%20Petition_FINAL_11.25.26(7692904.1).pdf, and the air permit harvest, which matched no facility. I did not find any of these three values.",
+   "refs": [
+    "https://www.in.gov/iurc/files/WVPA-2023-Integrated-Resource-Plan-Redacted.pdf",
+    "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/c9b78b5a-0be9-f111-84e7-001dd80072e8/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=Verified%20Petition_FINAL_11.25.26(7692904.1).pdf"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.in.gov/iurc/files/WVPA-2023-Integrated-Resource-Plan-Redacted.pdf",
+   "used_for": [
+    "Status Detail",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Loaded and shows May 2024 and NGCC."
+  },
+  {
+   "url": "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/c9b78b5a-0be9-f111-84e7-001dd80072e8/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=Verified%20Petition_FINAL_11.25.26(7692904.1).pdf",
+   "used_for": [
+    "qa"
+   ],
+   "outcome": "verified",
+   "note": "Montpelier purchase petition."
+  }
+ ]
+}

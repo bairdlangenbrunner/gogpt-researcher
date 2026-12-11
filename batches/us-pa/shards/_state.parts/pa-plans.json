@@ -1,0 +1,228 @@
+{
+ "meta": {
+  "task": "pa-plans",
+  "model": "claude-sonnet-5-5",
+  "generated": "2026-12-10T11:04:05",
+  "done": true,
+  "urls_attempted": 13,
+  "urls_verified": 13,
+  "searched": [
+   "Read the PJM 2026 load forecast report for named generation; none named.",
+   "Read the PJM 2025 Regional Transmission Expansion Plan and Pennsylvania state report; fuel totals only, no named Pennsylvania gas project.",
+   "Read the Pennsylvania Public Utility Commission Electric Power Outlook 2023-2028 and found and read the 2025-2030 edition of August 2026.",
+   "Read the large load model tariff orders, letters and generator comments in docket M-2025-3054271 for named generation.",
+   "Searched for resource plans from Allegheny Electric Cooperative and municipal systems; none found."
+  ],
+  "irp_summary": {
+   "PJM load forecast": "PJM's January 2026 load forecast names no power plants and no Pennsylvania gas projects.",
+   "PJM regional transmission plan": "PJM's 2025 transmission plan lists Pennsylvania gas requests only as a total of 328.6 MW in 2 projects with no names.",
+   "Pennsylvania Public Utility Commission": "The Commission's August 2026 Electric Power Outlook names no planned gas or oil plant and notes a federal hold on the Eddystone 3 and 4 retirement until August 22, 2026.",
+   "Pennsylvania utilities": "Pennsylvania utilities own no plants and file no resource plans."
+  }
+ },
+ "newplants": [],
+ "newunits": [],
+ "monitor": [],
+ "qa": [
+  {
+   "gem_plant_id": "L100000104140",
+   "plant_name": "Eddystone Generating Station",
+   "concern_type": "retirement_date",
+   "question": "Did Eddystone units 3 and 4 retire after the Department of Energy order that held them open until August 22, 2026?",
+   "finding": "GEM's Status Detail says the units are to retire in August 2026 and shows both as operating. The Pennsylvania Public Utility Commission's August 2026 Electric Power Outlook says the deactivation was postponed until August 22, 2026 by a Department of Energy emergency order of May 21, 2026. It does not say what happened after that date.",
+   "recommendation": "Check PJM deactivation notices and Department of Energy 202(c) orders dated after August 22, 2026, then set the status and retired year, or add a note that a later order extended operation.",
+   "researcher_notes": "The sentence sits in footnote 53 on PDF page 26 of the 2025-2030 Electric Power Outlook. The plant agent for Eddystone should read PJM's deactivation list for the later outcome. This note only reports what the planning document says.",
+   "refs": [
+    "https://www.puc.pa.gov/media/4014/2026-epo-2025-2030_final_8-25-26.pdf"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.puc.pa.gov/media/4014/2026-epo-2025-2030_final_8-25-26.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Footnote 53 on PDF page 26: Eddystone 3 & 4 generation plants deactivation had been postponed until August 22, 2026, due to the U.S. Department of Energy enacting an emergency order on May 21, 2026."
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "sources": {
+   "irp-plans": {
+    "status": "searched",
+    "how": "Pennsylvania has no resource plan law and its electric distribution companies own no plants, so no utility plan exists. Read the three planning documents on the harvest list in full, found the newer 2025-2030 Electric Power Outlook of August 2026 and read it too, and searched for plans from Allegheny Electric Cooperative and the municipal systems (the harvest search found none).",
+    "found": "No plan names a planned gas or oil plant in Pennsylvania. The queue is given only as a fuel total (329 MW of active gas requests, no names). The August 2026 Outlook footnotes a Department of Energy hold on Eddystone 3 and 4 (question raised). West Point Facility (Merck, 66 MW gas) is in the Outlook's plant table and not in the GEM export.",
+    "read": [
+     "batches/us-pa/harvest/irp_plans.json",
+     "batches/us-pa/harvest/plan_reads/pjm-load-forecast.json",
+     "batches/us-pa/harvest/plan_reads/pjm-rtep.json",
+     "batches/us-pa/harvest/plan_reads/puc-electric-power-outlook.json",
+     "batches/us-pa/harvest/plan_reads/puc-electric-power-outlook-2026.json",
+     "https://www.pjm.com/-/media/DotCom/library/reports-notices/load-forecast/2026-load-report.pdf",
+     "https://www.pjm.com/-/media/DotCom/library/reports-notices/2025-rtep/2025-rtep-report.pdf",
+     "https://www.pjm.com/-/media/DotCom/library/reports-notices/state-specific-reports/2025/pennsylvania.pdf",
+     "https://www.puc.pa.gov/media/3124/2024-epo-2023-2028-7-2024_final.pdf",
+     "https://www.puc.pa.gov/media/4014/2026-epo-2025-2030_final_8-25-26.pdf"
+    ],
+    "date": "2026-12-10"
+   },
+   "pjm-rtep": {
+    "status": "searched",
+    "how": "Read the 2025 Regional Transmission Expansion Plan by full-text scan and closely read the Reliability Resource Initiative, deactivation and Pennsylvania summary pages, plus the 36-page Pennsylvania state report.",
+    "found": "The plan lists generation by fuel totals only. Pennsylvania active gas requests are 2 projects and 328.6 MW with no names. Two small Pennsylvania-area deactivations (Warren Evergreen CT1 at 5 MW and Morris Road 1 D oil at 2 MW) are below the threshold. No new gas or oil plant is named.",
+    "read": [
+     "https://www.pjm.com/-/media/DotCom/library/reports-notices/2025-rtep/2025-rtep-report.pdf",
+     "https://www.pjm.com/-/media/DotCom/library/reports-notices/state-specific-reports/2025/pennsylvania.pdf",
+     "batches/us-pa/harvest/plan_reads/pjm-rtep.json"
+    ],
+    "date": "2026-12-10"
+   },
+   "puc-large-load": {
+    "status": "searched",
+    "how": "Opened the docket page for M-2025-3054271 (about 330 documents), read the model tariff orders and tentative orders in full, read the four August 2026 large load adjustment letters, and searched the generator, data center and utility comments (Homer City Redevelopment, NRG, Vistra, Cogentrix, Constellation, Talen, Amazon, Google, Vantage, Data Center Coalition, Emerald AI, Mainspring) for named generation. The Homer City letter is an image and was read by character recognition.",
+    "found": "The orders set rules (a large load is 50 MW alone or 100 MW combined) and name no generating plant. Homer City Redevelopment mentions a 7-unit combined cycle project that GEM already has (L100000104145). NRG describes four new combined cycle projects of over 5 GW for ERCOT and PJM with no site named. No add comes from this docket.",
+    "read": [
+     "https://www.puc.pa.gov/docket/M-2025-3054271",
+     "https://www.puc.pa.gov/pcdocs/1901687.pdf",
+     "https://www.puc.pa.gov/pcdocs/1929842.pdf",
+     "https://www.puc.pa.gov/pcdocs/1889267.pdf",
+     "https://www.puc.pa.gov/pcdocs/1882177.pdf",
+     "https://www.puc.pa.gov/pcdocs/1882399.pdf",
+     "batches/us-pa/harvest/plan_reads/puc-large-load.json"
+    ],
+    "date": "2026-12-10"
+   }
+  },
+  "irp_plans": {
+   "plan PJM Interconnection (load forecast)": {
+    "evidence": "Read the 2026 PJM Load Forecast Report (37 pages, posted January 14, 2026). It forecasts load by transmission zone and states how large loads are counted; it lists no generating plant, no gas or oil resource and no Pennsylvania site, so there is nothing to add. The one gas hit is a sentence on page 6 about firm commitments for large loads.",
+    "pages": "1 to 37; executive summary pages 6 to 8; zone tables follow",
+    "additions": [],
+    "options": [],
+    "newer_checked": "PJM posts one load forecast report a year and the January 2026 edition is the newest; the next is due January 2027. Searched pjm.com on 2026-12-10 and found no later edition."
+   },
+   "plan PJM Interconnection (transmission expansion plan)": {
+    "evidence": "Read the 2025 Regional Transmission Expansion Plan report (362 pages) and the 2025 Pennsylvania State Infrastructure Report (36 pages). Generation appears only as fuel totals: Pennsylvania has 2 active gas interconnection requests totaling 328.6 MW (Table 6.50, report page 247) with no names, and the Reliability Resource Initiative picked six new gas projects across all of PJM (report page 27) with no Pennsylvania site named. Two Pennsylvania-area deactivations are tiny (Warren Evergreen CT1 5 MW, Morris Road 1 D oil 2 MW). No preferred or alternative portfolio of named plants exists in this plan. Named queue requests are handled in the PJM queue answers of this batch.",
+    "pages": "Report pages 27 to 28 (Reliability Resource Initiative), 74 to 76 (deactivations), 247 to 249 (Pennsylvania); state report pages 3, 6 and 7",
+    "additions": [],
+    "options": [],
+    "newer_checked": "The 2026 plan is due about February 2027. Searched pjm.com and found only the 2025 report on 2026-12-10."
+   },
+   "plan Pennsylvania Public Utility Commission (Electric Power Outlook)": {
+    "evidence": "Read the Electric Power Outlook for Pennsylvania 2023-2028 (July 2024, 73 pages). It describes the market, the PJM queue by fuel (Table B-1, page 59: 3 active gas requests, 95 MW, no names) and lists existing plants (Table C-2). It names no planned gas or oil plant. This edition is two editions old: the August 2026 edition for 2025-2030 was also read, see the answer under plan Pennsylvania Public Utility Commission (Electric Power Outlook 2025-2030).",
+    "pages": "1 to 73; Table B-1 on report page 59; Table C-2 on report pages 62 to 67",
+    "additions": [],
+    "options": [],
+    "newer_checked": "A web search of 2026-12-10 found the Commission's Electric Power Outlook for Pennsylvania 2025-2030 (August 2026) at puc.pa.gov/media/4014. It was downloaded and read; it replaces this edition and names no planned gas or oil plant either.",
+    "names_checked": "Gans Plant is Allegheny Energy Units 8 and 9, part of GEM plant Allegheny Energy power station (L100000402302). Fairless Works Energy Center is GEM Fairless energy center (L100000401897). Hill Top Energy Center is GEM Hill Top energy center (L100000401639). Lackawanna Energy Center is GEM Lackawanna energy center. Temple SEGF Plant is a 16 MW campus plant, below the 50 MW threshold, so no record."
+   },
+   "plan Pennsylvania Public Utility Commission (Electric Power Outlook 2025-2030)": {
+    "evidence": "Read the Electric Power Outlook for Pennsylvania 2025-2030 (August 2026, 82 pages). It reports 329 MW of active gas interconnection requests with no names (page 26), describes PJM's Reliability Resource Initiative and the bring-your-own-generation proposals (page 4), and lists existing plants in Table C-2. It names no planned gas or oil plant. Footnote 53 on page 26 says the Eddystone 3 and 4 deactivation was postponed to August 22, 2026 by a Department of Energy order; that is raised as a question on Eddystone. Table C-2 lists West Point Facility (Merck, 66 MW gas) which is not in the GEM export; it belongs to EIA plant 52149 in the batch's id answers.",
+    "pages": "1 to 82; pages 4, 23, 26 to 27, 69 and 72 to 77 read closely",
+    "additions": [],
+    "options": []
+   },
+   "plan Pennsylvania Public Utility Commission (large load proceeding)": {
+    "evidence": "Read the model tariff orders (1901687, 1929842, 1933623, 1940149), the October 2026 tentative order (1952506), the four August 2026 letters and the generator and data center comments in docket M-2025-3054271. They set a 50 MW or 100 MW large load definition and name no generating project. Homer City Redevelopment's comments mention a 7-unit combined cycle example for its site, already in GEM; NRG describes four combined cycle projects of over 5 GW with no site named.",
+    "pages": "Orders 57, 129, 3, 11 and 17 pages; comments read in full or searched",
+    "additions": [
+     {
+      "what": "Homer City Redevelopment seven combined cycle units",
+      "plant_id": "L100000104145"
+     }
+    ],
+    "options": []
+   }
+  }
+ },
+ "source_log": [
+  {
+   "url": "https://www.pjm.com/-/media/DotCom/library/reports-notices/load-forecast/2026-load-report.pdf",
+   "used_for": [
+    "irp-plans"
+   ],
+   "outcome": "verified",
+   "note": "2026 load forecast, read"
+  },
+  {
+   "url": "https://www.pjm.com/-/media/DotCom/library/reports-notices/2025-rtep/2025-rtep-report.pdf",
+   "used_for": [
+    "irp-plans"
+   ],
+   "outcome": "verified",
+   "note": "2025 RTEP, read"
+  },
+  {
+   "url": "https://www.pjm.com/-/media/DotCom/library/reports-notices/state-specific-reports/2025/pennsylvania.pdf",
+   "used_for": [
+    "irp-plans"
+   ],
+   "outcome": "verified",
+   "note": "PA state report, read"
+  },
+  {
+   "url": "https://www.puc.pa.gov/media/3124/2024-epo-2023-2028-7-2024_final.pdf",
+   "used_for": [
+    "irp-plans"
+   ],
+   "outcome": "verified",
+   "note": "EPO 2023-2028, read"
+  },
+  {
+   "url": "https://www.puc.pa.gov/media/4014/2026-epo-2025-2030_final_8-25-26.pdf",
+   "used_for": [
+    "irp-plans"
+   ],
+   "outcome": "verified",
+   "note": "EPO 2025-2030, read; footnote 53 Eddystone"
+  },
+  {
+   "url": "https://www.puc.pa.gov/docket/M-2025-3054271",
+   "used_for": [
+    "irp-plans"
+   ],
+   "outcome": "verified",
+   "note": "large load docket"
+  },
+  {
+   "url": "https://www.puc.pa.gov/pcdocs/1929842.pdf",
+   "used_for": [
+    "irp-plans"
+   ],
+   "outcome": "verified",
+   "note": "model tariff order"
+  },
+  {
+   "url": "https://www.puc.pa.gov/pcdocs/1901687.pdf",
+   "used_for": [
+    "irp-plans"
+   ],
+   "outcome": "verified",
+   "note": "tentative order"
+  },
+  {
+   "url": "https://www.puc.pa.gov/pcdocs/1889267.pdf",
+   "used_for": [
+    "irp-plans"
+   ],
+   "outcome": "verified",
+   "note": "Homer City comments, image, OCR"
+  },
+  {
+   "url": "https://www.puc.pa.gov/pcdocs/1882177.pdf",
+   "used_for": [
+    "irp-plans"
+   ],
+   "outcome": "verified",
+   "note": "NRG comments"
+  },
+  {
+   "url": "https://www.puc.pa.gov/pcdocs/1882399.pdf",
+   "used_for": [
+    "irp-plans"
+   ],
+   "outcome": "verified",
+   "note": "Vistra comments"
+  }
+ ]
+}

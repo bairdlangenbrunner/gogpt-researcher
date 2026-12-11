@@ -1,0 +1,88 @@
+{
+  "_about": "Queue settings for pull_queues.py --state NJ. name is the State/Province value in the GEM export; markets are the queues read (all of New Jersey is in PJM: PSE&G, JCP&L, Atlantic City Electric, Rockland Electric (Orange and Rockland) and the municipal utilities (Vineland, Sayreville and others)); owner and shared_owner are only used for MISO, which does not reach New Jersey, so both are empty; pjm_states is the PJM State values kept; known is hand-checked patterns, GEM plant id to regexes that name that plant in a point of interconnection, project name or developer. Every match still says check. Written 2026-12-09 before the first run; known patterns were set 2026-12-09 from the first run's points of interconnection (PJM names points like Sewaren 230 kV and Bergen 138 kV after the plant's own substation). Active entries on 2026-12-09 to settle: C01-1086 Sewaren 230 kV 1,389 MW, C01-1495 Linden 345 kV 750 MW, C01-1493 Sewaren 45 MW, AH1-715 and AH1-722 Linden, AH1-703 and AB2-092 Bergen, C01-1075 Parlin 102 MW, C01-1397 Mickleton 44 MW, AH1-701 Valero 69 kV 20 MW (Paulsboro).",
+  "state": "NJ",
+  "name": "New Jersey",
+  "markets": [
+    "PJM"
+  ],
+  "owner": "",
+  "shared_owner": "",
+  "pjm_states": [
+    "NJ"
+  ],
+  "known": {
+    "L100000402212": [
+      "bergen (138|230)",
+      "bergen generating"
+    ],
+    "L100000402216": [
+      "linden (138|230|345)",
+      "linden generating",
+      "linden [567]"
+    ],
+    "L100000402481": [
+      "linden cogen",
+      "cogen tech"
+    ],
+    "L100000402217": [
+      "sewaren"
+    ],
+    "L100000401655": [
+      "parlin"
+    ],
+    "L100000401603": [
+      "red oak"
+    ],
+    "L100000402367": [
+      "west deptford"
+    ],
+    "L100000402215": [
+      "kearny"
+    ],
+    "L100000401585": [
+      "newark energy center"
+    ],
+    "L100000402213": [
+      "burlington (138|230|generating)"
+    ],
+    "L100000401973": [
+      "gilbert"
+    ],
+    "L100000401582": [
+      "lakewood cogeneration"
+    ],
+    "L100000401583": [
+      "ocean peaking"
+    ],
+    "L100000401770": [
+      "cumberland (1|2|unit|230|energy)"
+    ],
+    "L100000401813": [
+      "clayville"
+    ],
+    "L100000401814": [
+      "howard m"
+    ],
+    "L100000401772": [
+      "sherman av"
+    ],
+    "L100000401552": [
+      "eagle point"
+    ],
+    "L100000402387": [
+      "woodbridge energy",
+      "raritan river 230"
+    ],
+    "L100000401974": [
+      "sayreville facility",
+      "sayreville 1-2-3"
+    ],
+    "L100000401743": [
+      "bayonne (138|345|energy)"
+    ],
+    "L100000104052": [
+      "deepwater",
+      "churchtown"
+    ]
+  }
+}

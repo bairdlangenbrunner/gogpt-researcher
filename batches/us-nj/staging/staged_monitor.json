@@ -1,0 +1,127 @@
+{
+  "meta": {
+    "lane": "monitor",
+    "scope": {
+      "country": "United States",
+      "state": "New Jersey",
+      "postal": "nj",
+      "kind": "state",
+      "slug": "new-jersey",
+      "quarter": "q4-2026",
+      "csv": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/scripts/gem_export_gogpt_scoped.csv"
+    },
+    "generated": "2026-12-09T16:45:07-05:00",
+    "mode": "update",
+    "counts": {
+      "records": 3
+    }
+  },
+  "records": [
+    {
+      "gem_unit_id": "G100000402551",
+      "monitor_kind": "new_to_tracker",
+      "monitor_reason": "A 20 MW gas and oil request at the Valero Paulsboro refinery is under the 50 MW bar and no engine count is known.",
+      "recheck_by": "2027-06",
+      "watch_case": "under_threshold",
+      "capacity_mw": 20,
+      "refs": {},
+      "gem_plant_id": "L100000401771",
+      "plant_name": "Mickleton Station",
+      "country": "United States",
+      "unit_name": "MICK",
+      "fields": {},
+      "researcher_notes": "The queue list in the brief has entry AH1-701 (moved to transition cycle 2), natural gas and oil, 20 MW, status Active, queued April 2025, point of interconnection Valero 69 kV. It is in the PJM queue file at https://www.pjm.com/planning/service-requests/serial-service-request-status. It is not at the Mickleton plant. Nothing found says it is an engine set that sums to 50 MW. Local records: Gloucester County's commissioner agendas and minutes for 2026, 137 files, and West Deptford Township's 54 planning and council files were read for the batch and name no generator project at the Valero refinery.",
+      "record_id": "L100000401771:G100000402551:monitor-1"
+    },
+    {
+      "plant_name": "Paulsboro Refinery power station",
+      "gem_plant_id": "",
+      "watch_case": "under_threshold",
+      "recheck_by": "2027-03",
+      "monitor_kind": "new_to_tracker",
+      "irp": false,
+      "owner": "Paulsboro Refining Company",
+      "capacity_mw": "30.5",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "EIA monthly generator file for October 2026, Operating sheet, plant ID 50628, Paulsboro Refinery, owner Paulsboro Refining Company LLC, Gloucester County. GEN1 is a 30.5 MW natural gas fired combustion turbine, GEN2 and GEN3 are 15 MW steam turbines on other gases, GEN4 is an 18 MW petroleum coke unit out of service. The verifier passed on Paulsboro Refinery."
+        }
+      ],
+      "researcher_notes": "The EIA monthly generator file for October 2026, https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant ID 50628, lists the Paulsboro Refinery cogeneration plant of Paulsboro Refining Company LLC in Gloucester County with four units: GEN1, a 30.5 megawatt natural gas combustion turbine from 1991; GEN2 and GEN3, 15 megawatt steam turbines on other gases from 1982 and 1991; and GEN4, an 18 megawatt petroleum coke unit out of service and not expected back next year. Each unit is under the 50 megawatt bar, and they are not an identical engine or turbine set, so the plant is below the threshold. The 78.5 megawatt plant total only counts if the steam turbines on refinery gas and the petroleum coke unit are summed with the gas turbine. No other document gives the plant's units. Gloucester County's commissioner agendas and minutes for 2026, 137 files, were read and name no new generator at the refinery. Recheck if the refinery adds a turbine.",
+      "monitor_reason": "Every unit is under 50 MW and the units are mixed fuels and designs, so they are not one set.",
+      "record_id": "us-nj:plant:monitor-1",
+      "country": "United States",
+      "fields": {}
+    },
+    {
+      "plant_name": "Sentinel South Brunswick Data Center power station",
+      "gem_plant_id": "",
+      "watch_case": "under_threshold",
+      "recheck_by": "2027-06",
+      "monitor_kind": "new_to_tracker",
+      "irp": false,
+      "owner": "Sentinel Data Centers",
+      "capacity_mw": 43.4,
+      "monitor_reason": "The state's draft air permit covers 12 diesel backup generators of 3,620 kW, 43.4 MW, under the 50 MW bar; residents and officials say 20 are planned, which would be 72.4 MW.",
+      "refs": {
+        "links": [
+          "https://web.archive.org/web/20261117184654/https://dep.nj.gov/wp-content/uploads/boss/public-notices/19525-pcp250001-draftpermit.pdf",
+          "https://web.archive.org/web/20261117184654/https://dep.nj.gov/wp-content/uploads/boss/public-notices/19525-pcp250001-publicnotice.pdf",
+          "https://southbrunswicktownnj.iqm2.com/Citizens/FileOpen.aspx?Type=15&ID=2238",
+          "https://thedigestonline.com/news/south-brunswick-data-center-diesel-generator-permit/",
+          "https://baxtel.com/data-center/sentinel-princeton-nurseries"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://web.archive.org/web/20261117184654/https://dep.nj.gov/wp-content/uploads/boss/public-notices/19525-pcp250001-draftpermit.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Saved copy of November 17, 2026 of the state's draft preconstruction permit for PN-DC1, program interest 19525, activity PCP250001. The source description reads 'Twelve (12) 3,620 kW diesel-fired generators', each limited to 28 hours a year of testing, and the equipment table lists twelve 3,620 kW Caterpillar emergency generators, E1 to E12. The verifier passed on 3,620 kW and Caterpillar."
+        },
+        {
+          "url": "https://web.archive.org/web/20261117184654/https://dep.nj.gov/wp-content/uploads/boss/public-notices/19525-pcp250001-publicnotice.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Saved copy of the state's public notice for the PN-DC1 draft permit: a proposed data center at 4405 Route 1, South Brunswick, twelve diesel-fired emergency generators, hearing September 23, 2026, comments due November 9, 2026."
+        },
+        {
+          "url": "https://southbrunswicktownnj.iqm2.com/Citizens/FileOpen.aspx?Type=15&ID=2238",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "South Brunswick Township Planning Board minutes of May 28, 2025, page 2: File 24-023, WRV Nurseries So. Bruns. Owner, LLC, Block 99 Lot 14.04, 4405 US Route 1, final site plan for a 341,273 square foot data center on 142.877 acres; the motion to approve passed 7 to 0. No generator figures are given."
+        },
+        {
+          "url": "https://thedigestonline.com/news/south-brunswick-data-center-diesel-generator-permit/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "New Jersey Digest article of October 15, 2026 on the draft permit for 12 backup generators and residents' claim of 20."
+        },
+        {
+          "url": "https://baxtel.com/data-center/sentinel-princeton-nurseries",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Baxtel listing for the Sentinel data center on the former Princeton Nurseries land."
+        }
+      ],
+      "researcher_notes": "The Sentinel data center for Bloomberg at 4405 Route 1 in South Brunswick, Middlesex County, is the facility the state calls PN-DC1. The state's draft air permit, read in its saved copy of November 17, 2026, https://web.archive.org/web/20261117184654/https://dep.nj.gov/wp-content/uploads/boss/public-notices/19525-pcp250001-draftpermit.pdf, covers twelve 3,620 kW Caterpillar diesel emergency generators, which is 43.4 MW, below the 50 MW bar. The source description is in the section Description of Source Activity and the twelve units are in the equipment table. The public notice, https://web.archive.org/web/20261117184654/https://dep.nj.gov/wp-content/uploads/boss/public-notices/19525-pcp250001-publicnotice.pdf, gives the address, the September 23, 2026 hearing and the November 9, 2026 comment deadline. South Brunswick Township Planning Board minutes of May 28, 2025, https://southbrunswicktownnj.iqm2.com/Citizens/FileOpen.aspx?Type=15&ID=2238, page 2, record the 7 to 0 vote approving the final site plan for the 341,273 square foot data center by WRV Nurseries So. Bruns. Owner, LLC, Block 99 Lot 14.04; the April 23, 2025 minutes adopt the preliminary site plan resolution. Neither names a generator count or size. A New Jersey Digest article of October 15, 2026, https://thedigestonline.com/news/south-brunswick-data-center-diesel-generator-permit/, reports that residents and Princeton officials say 20 generators are planned. Twenty of the same size would be 72.4 MW and would be an add. Recheck the state's final permit and any permit change for more generators by the date given.",
+      "record_id": "us-nj:plant:monitor-2",
+      "country": "United States",
+      "fields": {}
+    }
+  ]
+}

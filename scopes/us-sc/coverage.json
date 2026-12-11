@@ -1,0 +1,365 @@
+[
+ {
+  "id": "scdes-decisions",
+  "role": "permit_record",
+  "name": "SCDES Bureau of Air Quality department decisions (each construction permit that went to public notice: decision, response to comments, permit, statement of basis)",
+  "url": "https://des.sc.gov/programs/bureau-air-quality/air-quality-department-decisions",
+  "what": "scopes/us-sc/harvest_permits.py reads the page, downloads every decision folder's PDFs and matches each to a GEM plant (Valara Holdings high performance compute center is the data center example: five simple cycle 17 MW turbines). Files land in scopes/us-sc/work/permits/ and batches/us-sc/harvest/facilities.json. Searched by name for every GEM plant and every lead, never only the notice feed.",
+  "proof": {
+   "kind": "html",
+   "expect": "Department Decision"
+  }
+ },
+ {
+  "id": "scdes-decision-pdf",
+  "role": "other",
+  "name": "A department decision statement of basis (Valara Holdings, opened as a PDF)",
+  "url": "https://des.sc.gov/sites/des/files/Documents/BAQ/Valara/StatementofBasis.pdf",
+  "what": "Proof that a decision PDF downloads and has a text layer.",
+  "proof": {
+   "kind": "pdf",
+   "expect": "Valara"
+  }
+ },
+ {
+  "id": "scdes-epermitting-notices",
+  "role": "permit_notices",
+  "name": "SCDES ePermitting public notices (JSON call of the Angular app: every open notice with program area, site, county, address, dates and its documents)",
+  "url": "https://epermitting.des.sc.gov/ext/ncore/ss/publicnoticeslist?queryParams=%7B%22filter%22%3A%5B%5D%7D",
+  "what": "scopes/us-sc/harvest_permits.py reads publicnoticeslist, then publicnoticedocuments?publicNoticeId=<id> for each air notice, and downloads each draft permit and statement of basis from /ext/ncore/downloadpdf/<document id>. The list keeps only notices still open, so it is a lead list and the decisions page and ECHO list are the record.",
+  "proof": {
+   "kind": "json",
+   "expect": "siteName"
+  }
+ },
+ {
+  "id": "scdes-epermitting-search",
+  "role": "permit_notices",
+  "name": "SCDES ePermitting public notice search page (the site the JSON call belongs to)",
+  "url": "https://epermitting.des.sc.gov/ext/ncore/external/publicnotice/search",
+  "what": "The Angular page itself, for a person who wants to search notices by program, county or applicant.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "scdes-nsite-explorer",
+  "role": "permit_record",
+  "name": "SCDES nSITE Explorer (facility profile with permits, documents and compliance history for every permitted site), behind ePermitting",
+  "url": "https://epermitting.des.sc.gov/ext/nsite/",
+  "what": "The permit-by-permit record of every air facility. Read by hand in the sweep for each GEM plant and lead (search the facility, open Permits and Documents). harvest_permits.py cannot read it: its data calls answer 400 and 404 from outside the app.",
+  "proof": {
+   "kind": "html"
+  },
+  "human_wall": "The nSITE Explorer is a React app whose search call (ss/explorersites) answers 404 and whose site header call answers 400 to plain requests (tried: the fetch ladder, host variants, the call with and without Referer, the app's own routes). A person opens https://epermitting.des.sc.gov/ext/nsite/ in a browser, searches each GEM plant and lead by name, and saves the permit documents, or sends SCDES Bureau of Air Quality records a request for the permit file by facility number."
+ },
+ {
+  "id": "epa-echo-air-sc",
+  "role": "permit_record",
+  "name": "EPA ECHO air facility list for South Carolina (SIC codes 4911, 4931, 4932, 4939, 4961, 4991, 7374)",
+  "url": "https://echodata.epa.gov/echo/air_rest_services.get_facilities?output=JSON&p_st=SC&p_sic=4911",
+  "what": "The second facility list: state source ID, address, county, SIC and compliance dates for every South Carolina air facility with a power or data processing code. harvest_permits.py reads get_facilities and get_qid and lists those that match no GEM plant in _unmatched.md.",
+  "proof": {
+   "kind": "json",
+   "expect": "QueryRows"
+  }
+ },
+ {
+  "id": "scdes-tracker",
+  "role": "other",
+  "name": "SCDES Environmental Application Tracker (applications received or decided in the last two years)",
+  "url": "https://apps.dhec.sc.gov/Environment/EnvironmentalApplicationTracker/",
+  "what": "Tried 2026-12-10: the search posts to Search.aspx and returns a CSV, but it holds water, land, health and coastal rows only. A search for the Air program returns an empty file (air applications moved to ePermitting). Not a source for air permits; listed so the sweep does not retry it.",
+  "proof": {
+   "kind": "html",
+   "expect": "Application Tracker"
+  }
+ },
+ {
+  "id": "scdes-public-notices-map",
+  "role": "permit_notices",
+  "name": "SCDES environmental public notices map and list (apps.des.sc.gov/PublicNotices, gis.des.sc.gov/publicnotice)",
+  "url": "https://apps.des.sc.gov/PublicNotices/",
+  "what": "The same notices as the ePermitting list, with a map search by address. Open for any plant or lead address.",
+  "proof": {
+   "kind": "html",
+   "expect": "Public Notice"
+  }
+ },
+ {
+  "id": "psc-dms",
+  "role": "commission_docket",
+  "name": "South Carolina Public Service Commission Docket Management System (every electric docket, matter and order, with PDF attachments)",
+  "url": "https://dms.psc.sc.gov/Web",
+  "what": "scopes/us-sc/harvest_psc.py scans docket page ids 118450 to 119950 (March 2023 to December 2026, 8 pages at a time), keeps every electric docket whose title names a certificate, resource plan, plant or large load, then reads the seed dockets in full (Canadys 2025-323-E, Santee Cooper 2026-18-E, Dominion 2026-9-E, Duke 2026-8-E and 2026-10-E, the Duke, North Carolina Electric Membership and Central Anderson County plant 2025-250-E, Santee Cooper's turbines 2025-246-E, the large load docket 2026-138-E) and downloads their filings. The docket search form needs a reCAPTCHA token, so it is not used. Outputs: batches/us-sc/harvest/psc_dockets.json and .md, psc_index.json.",
+  "proof": {
+   "kind": "html",
+   "expect": "Docket"
+  }
+ },
+ {
+  "id": "psc-dms-canadys",
+  "role": "commission_docket",
+  "name": "DMS docket 2025-323-E: Santee Cooper and Dominion Energy South Carolina joint application for the Canadys advanced class combined cycle plant",
+  "url": "https://dms.psc.sc.gov/Web/Dockets/Detail/119564",
+  "what": "The certificate application under the Utility Facility Siting Act, with testimony, orders and the hearing notice (Colleton County hearing). Read in full by harvest_psc.py.",
+  "proof": {
+   "kind": "html",
+   "expect": "2025-323-E"
+  }
+ },
+ {
+  "id": "psc-dms-anderson",
+  "role": "commission_docket",
+  "name": "DMS docket 2025-250-E: Duke Energy Carolinas, North Carolina Electric Membership Corporation and Central Electric Power Cooperative joint certificate application for a new combined cycle plant",
+  "url": "https://dms.psc.sc.gov/Web/Dockets/Detail/119473",
+  "what": "Check whether this is the 1,365 MW Anderson County plant (GEM's Anderson Natural Gas Plant Project, Central Electric Power Cooperative, status pre-construction, Amalia Llano edit of 2026-11-07). The same project is in North Carolina Utilities Commission docket E-7 Sub 1357.",
+  "proof": {
+   "kind": "html",
+   "expect": "2025-250-E"
+  }
+ },
+ {
+  "id": "psc-dms-attachment",
+  "role": "other",
+  "name": "A DMS filed document (Duke Energy Carolinas and Duke Energy Progress 2025 CPRE rebuttal testimony, opened as a PDF)",
+  "url": "https://dms.psc.sc.gov/Attachments/Matter/1a10534e-5720-452d-bc62-864d891bdb5d",
+  "what": "Proof that a filed attachment downloads with no sign-in.",
+  "proof": {
+   "kind": "pdf"
+  }
+ },
+ {
+  "id": "psc-ors",
+  "role": "other",
+  "name": "South Carolina Office of Regulatory Staff (testimony, reports and the energy office's data on utilities)",
+  "url": "https://ors.sc.gov/",
+  "what": "The Commission's staff agency files testimony in every certificate and plan docket; its site lists energy cases and the electric utility data. Read the energy pages for any docket the DMS scan missed.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "duke-crp",
+  "role": "resource_plan",
+  "name": "Duke Energy Carolinas Resource Plan page (2025 plan: summary, chapters, appendices, South Carolina plan update)",
+  "url": "https://www.duke-energy.com/our-company/about-us/irp-carolinas",
+  "what": "irp_plans.py downloads every document listed in scopes/us-sc/irp_plans.json (the South Carolina 2026 filings in dockets 2026-8-E and 2026-10-E); scopes/us-nc/duke_lib.py (imported, not copied) lists the page's PDFs so a newer plan shows.",
+  "proof": {
+   "kind": "html",
+   "expect": "Resource Plan"
+  }
+ },
+ {
+  "id": "duke-sc-irp-update",
+  "role": "resource_plan",
+  "name": "Duke Energy 2025 South Carolina integrated resource plan update (PDF)",
+  "url": "https://www.duke-energy.com/-/media/pdfs/our-company/2025-sc-irp-update.pdf",
+  "what": "The South Carolina version of the plan, read again here for South Carolina portfolios.",
+  "proof": {
+   "kind": "pdf"
+  }
+ },
+ {
+  "id": "santee-irp",
+  "role": "resource_plan",
+  "name": "Santee Cooper integrated resource plan page and the 2026 triennial plan (docket 2026-18-E)",
+  "url": "https://www.santeecooper.com/about/integrated-resource-plan/",
+  "what": "The plan PDF (https://www.santeecooper.com/About/_pdfs/Santee-Cooper-2026-Triennial-IRP.pdf), the notice of filing, and the stakeholder process page with 12 working group meetings and four general notice meetings. Read every alternative portfolio.",
+  "proof": {
+   "kind": "html",
+   "expect": "Integrated Resource Plan"
+  }
+ },
+ {
+  "id": "santee-irp-pdf",
+  "role": "resource_plan",
+  "name": "Santee Cooper 2026 Triennial IRP (PDF)",
+  "url": "https://www.santeecooper.com/About/_pdfs/Santee-Cooper-2026-Triennial-IRP.pdf",
+  "what": "The plan itself.",
+  "proof": {
+   "kind": "pdf"
+  }
+ },
+ {
+  "id": "santee-board",
+  "role": "resource_plan",
+  "name": "Santee Cooper board of directors meetings (schedule, agendas, minutes, board packets)",
+  "url": "https://www.santeecooper.com/about/leadership/board-meetings/",
+  "what": "A state agency: its board packets name new gas plants, the Canadys and Winyah decisions and large-load contracts before the Commission sees them. Read the 2025 and 2026 meetings for every plant and lead.",
+  "proof": {
+   "kind": "html",
+   "expect": "Board"
+  }
+ },
+ {
+  "id": "santee-canadys",
+  "role": "other",
+  "name": "Canadys Station project site (Santee Cooper and Dominion Energy South Carolina)",
+  "url": "https://canadysstation.com/",
+  "what": "Project description, schedule and the Colleton County hearing notice.",
+  "proof": {
+   "kind": "html",
+   "expect": "Canadys"
+  }
+ },
+ {
+  "id": "santee-generation-projects",
+  "role": "other",
+  "name": "Santee Cooper generation projects page",
+  "url": "https://www.santeecooper.com/community/generation-projects/",
+  "what": "Lists the Canadys and aeroderivative turbine projects and the Commission hearing notices.",
+  "proof": {
+   "kind": "html",
+   "expect": "Generation"
+  }
+ },
+ {
+  "id": "dominion-sc",
+  "role": "resource_plan",
+  "name": "Dominion Energy South Carolina integrated resource plan (docket 2026-9-E)",
+  "url": "https://dms.psc.sc.gov/Web/Dockets/Detail/119499",
+  "what": "The plan filing (the 2026 plan, submitted 2026-03-31) is read from the Commission docket, since Dominion's own pages for it return 404.",
+  "proof": {
+   "kind": "html",
+   "expect": "2026-9-E"
+  }
+ },
+ {
+  "id": "cepc",
+  "role": "resource_plan",
+  "name": "Central Electric Power Cooperative (owner of the Anderson County plant share, supplier to 20 cooperatives)",
+  "url": "https://cepci.org/",
+  "what": "No resource plan is published on the site. Read the news and board pages for Anderson County, Canadys and Santee Cooper contract news.",
+  "proof": {
+   "kind": "html",
+   "expect": "Central"
+  }
+ },
+ {
+  "id": "pmpa",
+  "role": "resource_plan",
+  "name": "Piedmont Municipal Power Agency",
+  "url": "https://www.pmpa.com/",
+  "what": "Joint action agency of ten South Carolina cities. No plan published; read the about and news pages.",
+  "proof": {
+   "kind": "html",
+   "expect": "Piedmont"
+  }
+ },
+ {
+  "id": "lbnl-queued-up",
+  "role": "queue",
+  "name": "Berkeley Lab Queued Up interconnection queue workbook (Duke, Dominion and Santee Cooper rows for South Carolina)",
+  "url": "https://emp.lbl.gov/queues",
+  "what": "The three South Carolina queues are read from this workbook through pull_queues.py (lbnl_entities in scopes/us-sc/queues.json, entities Duke, Dominion and S-C, state SC). The file runs about a year behind (requests through the end of 2025), so it is a lead list.",
+  "proof": {
+   "kind": "html",
+   "expect": "Queued Up"
+  }
+ },
+ {
+  "id": "duke-oasis",
+  "role": "queue",
+  "name": "Duke Energy Carolinas and Duke Energy Progress generator interconnection queue (OATI OASIS)",
+  "url": "https://www.oasis.oati.com/DUK/",
+  "what": "The posted queue for Duke's South Carolina requests.",
+  "proof": {
+   "kind": "html",
+   "expect": "OASIS",
+   "insecure": true
+  },
+  "human_wall": "The OASIS page is a framed OATI application with the queue behind a script session and no public file (the same wall North Carolina found: oasis.oati.com/DUK answers a 455 byte stub). A person opens the queue in a browser and exports it, or asks Duke. The Berkeley Lab workbook covers requests through 2025."
+ },
+ {
+  "id": "desc-oasis",
+  "role": "queue",
+  "name": "Dominion Energy South Carolina generator interconnection queue (OATI OASIS, provider SCEG)",
+  "url": "https://www.oasis.oati.com/SCEG/",
+  "what": "The posted queue for Dominion Energy South Carolina.",
+  "proof": {
+   "kind": "html",
+   "expect": "OASIS",
+   "insecure": true
+  },
+  "human_wall": "Framed OATI application with no public file. A person opens the queue in a browser and exports it, or asks Dominion Energy South Carolina. The Berkeley Lab workbook covers requests through 2025."
+ },
+ {
+  "id": "santee-oasis",
+  "role": "queue",
+  "name": "Santee Cooper generator interconnection queue (OATI OASIS, provider SCPA)",
+  "url": "https://www.oasis.oati.com/SCPA/",
+  "what": "The posted queue for Santee Cooper.",
+  "proof": {
+   "kind": "html",
+   "expect": "OASIS",
+   "insecure": true
+  },
+  "human_wall": "The OATI provider code is not confirmed: oasis.oati.com/SCPA answers 404 on 2026-12-10 and Santee Cooper's transmission page names no queue address. A person asks Santee Cooper transmission planning for its interconnection queue posting address and export. The Berkeley Lab workbook (entity S-C) covers requests through 2025."
+ },
+ {
+  "id": "local-records",
+  "role": "local_records",
+  "name": "South Carolina county and city meeting records (scopes/us-sc/harvest_local.py)",
+  "url": "https://georgetowncosc.portal.civicclerk.com/",
+  "what": "South Carolina has a state siting act for utilities only, so a data center campus or a merchant plant first appears on a county council, planning commission or development board agenda. harvest_local.py reads nine CivicClerk tenants through their JSON call (beaufortcosc, georgetowncosc, jaspercosc, pickenscosc, yorkcosc, lancastercosc, columbiasc, florencesc, spartanburgsc) and 11 index pages (Berkeley, Colleton, Cherokee, Darlington, Spartanburg, Aiken, Orangeburg, Greenville, Richland, Dorchester and Anderson counties), writing batches/us-sc/harvest/local_records.md. Open every body that sits in a county with a GEM plant, an in-development project or a data center lead (Berkeley, Colleton, Lexington, Aiken and Anderson counties are named leads).",
+  "proof": {
+   "sample": "https://georgetowncosc.api.civicclerk.com/v1/Events?$top=1",
+   "kind": "json",
+   "expect": "value"
+  }
+ },
+ {
+  "id": "local-berkeley",
+  "role": "local_records",
+  "name": "Berkeley County Council agendas and minutes",
+  "url": "https://agendas.berkeleycountysc.gov/meeting_list.php",
+  "what": "Berkeley County holds Bushy Park, Hagood and the Cross and Canadys corridor; data center campuses are proposed there. Opens through the Chrome clearance step.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "local-colleton",
+  "role": "local_records",
+  "name": "Colleton County Council agendas and minutes",
+  "url": "https://colletoncounty.org/county-council/agendas-minutes",
+  "what": "Canadys power station and the Colleton County hearing for docket 2025-323-E.",
+  "proof": {
+   "kind": "html",
+   "expect": "Agenda"
+  }
+ },
+ {
+  "id": "local-anderson",
+  "role": "local_records",
+  "name": "Anderson County Council",
+  "url": "https://www.andersoncountysc.org/work-live/about/about-anderson-county/county-council/",
+  "what": "Anderson natural gas plant project, Rainey, Lee.",
+  "proof": {
+   "kind": "html",
+   "expect": "Council"
+  }
+ },
+ {
+  "id": "sc-news",
+  "role": "other",
+  "name": "South Carolina energy news: Post and Courier, The State, SC Daily Gazette, Utility Dive",
+  "url": "https://scdailygazette.com/",
+  "what": "Starts a search for a plant, data center or utility project; a value resting only on a news story stays yellow.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "eia-860m",
+  "role": "other",
+  "name": "EIA 860M monthly generator inventory (South Carolina plants, planned and retired units)",
+  "url": "https://www.eia.gov/electricity/data/eia860m/",
+  "what": "The ID join (match_ids.py) reads the newest file in work/eia/.",
+  "proof": {
+   "kind": "html",
+   "expect": "860M"
+  }
+ }
+]

@@ -1,0 +1,511 @@
+{
+ "meta": {
+  "plant_id": "L100000104133",
+  "plant_name": "Brunner Island power station",
+  "state": "Pennsylvania",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T10:59:37-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001017935",
+   "unit_name": "Unit 1, timepoint 2",
+   "findings": {
+    "Capacity (MW)": {
+     "value": "363.3",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. The row for plant 3140, generator 1 reads: Plant 3140, generator 1, status OP, nameplate 363.3 MW, Natural Gas Steam Turbine, operating year 1961, planned retirement year 2035. The value matches what the database already holds, so this only adds the source. In the Excel file, the verifier cannot match text, so I read the row from the downloaded file."
+    },
+    "Turbine/Engine Technology": {
+     "value": "steam turbine",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The same EIA-860M row for generator 1 in the Operating sheet gives Technology as Natural Gas Steam Turbine. The dropdown value is steam turbine. This matches the database value and adds the source."
+    },
+    "Planned retire": {
+     "value": "2035",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The same EIA-860M row for generator 1 has Planned Retirement Year 2035 and Month 6. The projected year matches the database. The human adds nothing new since the scheduled retirement event already exists."
+    },
+    "Start year": {
+     "value": "2028",
+     "refs": [
+      "https://www.talenenergy.com/plant/brunner-island-steam-electric-station/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.talenenergy.com/plant/brunner-island-steam-electric-station/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the Talen Energy plant page at https://www.talenenergy.com/plant/brunner-island-steam-electric-station/. It says the plant has committed to stop burning coal completely by the end of 2028. That is the conversion year already in the database."
+    },
+    "Conversion/replacement?": {
+     "value": "conversion",
+     "refs": [
+      "https://witf.org/2018/02/15/brunner_island_agrees_to_stop_using_coal_after_facing_lawsuit"
+     ],
+     "verifications": [
+      {
+       "url": "https://witf.org/2018/02/15/brunner_island_agrees_to_stop_using_coal_after_facing_lawsuit",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "A WITF article from February 15, 2018 at https://witf.org/2018/02/15/brunner_island_agrees_to_stop_using_coal_after_facing_lawsuit reports that Talen Energy agreed in a legal settlement with the Sierra Club to stop burning coal at Brunner Island, with natural gas in its place by the end of 2028. That supports the value conversion."
+    },
+    "Status Detail": {
+     "value": "February 2018: Talen Energy and the Sierra Club settled a lawsuit. Under the settlement the plant will stop burning coal and run on natural gas by the end of 2028. Source: https://witf.org/2018/02/15/brunner_island_agrees_to_stop_using_coal_after_facing_lawsuit",
+     "refs": [
+      "https://witf.org/2018/02/15/brunner_island_agrees_to_stop_using_coal_after_facing_lawsuit"
+     ],
+     "verifications": [
+      {
+       "url": "https://witf.org/2018/02/15/brunner_island_agrees_to_stop_using_coal_after_facing_lawsuit",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "A WITF article from February 15, 2018 at https://witf.org/2018/02/15/brunner_island_agrees_to_stop_using_coal_after_facing_lawsuit reports the settlement. The announcement step in the status history had no date. This gives February 2018. A second page, a Power Engineering article at https://www.power-eng.com/coal/brunner-island-to-dump-coal-go-gas-as-part-of-legal-settlement/, also reports the settlement and mentions 2028.",
+     "milestones": [
+      {
+       "status": "announced",
+       "year": 2018,
+       "period": "February",
+       "sources": [
+        "https://witf.org/2018/02/15/brunner_island_agrees_to_stop_using_coal_after_facing_lawsuit"
+       ],
+       "note": "Talen Energy and the Sierra Club announced the settlement to end coal burning by the end of 2028"
+      }
+     ]
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Latest Activity",
+    "Backup Power source"
+   ],
+   "notes": "The October 2026 EIA table lists generator 1 as operating since 1961. That row describes the existing coal and gas unit. This database record is the planned gas-only unit after the 2028 conversion, so the status stays announced. I found no turbine maker or model and no document on backup power."
+  },
+  {
+   "gem_unit_id": "G100001017936",
+   "unit_name": "Unit 2, timepoint 2",
+   "findings": {
+    "Capacity (MW)": {
+     "value": "405.0",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. The row for plant 3140, generator 2 reads: Plant 3140, generator 2, status OP, nameplate 405.0 MW, Natural Gas Steam Turbine, operating year 1965, planned retirement year 2035. The value matches what the database already holds, so this only adds the source. In the Excel file, the verifier cannot match text, so I read the row from the downloaded file."
+    },
+    "Turbine/Engine Technology": {
+     "value": "steam turbine",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The same EIA-860M row for generator 2 in the Operating sheet gives Technology as Natural Gas Steam Turbine. The dropdown value is steam turbine. This matches the database value and adds the source."
+    },
+    "Planned retire": {
+     "value": "2035",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The same EIA-860M row for generator 2 has Planned Retirement Year 2035 and Month 6. The projected year matches the database. The human adds nothing new since the scheduled retirement event already exists."
+    },
+    "Start year": {
+     "value": "2028",
+     "refs": [
+      "https://www.talenenergy.com/plant/brunner-island-steam-electric-station/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.talenenergy.com/plant/brunner-island-steam-electric-station/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the Talen Energy plant page at https://www.talenenergy.com/plant/brunner-island-steam-electric-station/. It says the plant has committed to stop burning coal completely by the end of 2028. That is the conversion year already in the database."
+    },
+    "Conversion/replacement?": {
+     "value": "conversion",
+     "refs": [
+      "https://witf.org/2018/02/15/brunner_island_agrees_to_stop_using_coal_after_facing_lawsuit"
+     ],
+     "verifications": [
+      {
+       "url": "https://witf.org/2018/02/15/brunner_island_agrees_to_stop_using_coal_after_facing_lawsuit",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "A WITF article from February 15, 2018 at https://witf.org/2018/02/15/brunner_island_agrees_to_stop_using_coal_after_facing_lawsuit reports that Talen Energy agreed in a legal settlement with the Sierra Club to stop burning coal at Brunner Island, with natural gas in its place by the end of 2028. That supports the value conversion."
+    },
+    "Status Detail": {
+     "value": "February 2018: Talen Energy and the Sierra Club settled a lawsuit. Under the settlement the plant will stop burning coal and run on natural gas by the end of 2028. Source: https://witf.org/2018/02/15/brunner_island_agrees_to_stop_using_coal_after_facing_lawsuit",
+     "refs": [
+      "https://witf.org/2018/02/15/brunner_island_agrees_to_stop_using_coal_after_facing_lawsuit"
+     ],
+     "verifications": [
+      {
+       "url": "https://witf.org/2018/02/15/brunner_island_agrees_to_stop_using_coal_after_facing_lawsuit",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "A WITF article from February 15, 2018 at https://witf.org/2018/02/15/brunner_island_agrees_to_stop_using_coal_after_facing_lawsuit reports the settlement. The announcement step in the status history had no date. This gives February 2018. A second page, a Power Engineering article at https://www.power-eng.com/coal/brunner-island-to-dump-coal-go-gas-as-part-of-legal-settlement/, also reports the settlement and mentions 2028.",
+     "milestones": [
+      {
+       "status": "announced",
+       "year": 2018,
+       "period": "February",
+       "sources": [
+        "https://witf.org/2018/02/15/brunner_island_agrees_to_stop_using_coal_after_facing_lawsuit"
+       ],
+       "note": "Talen Energy and the Sierra Club announced the settlement to end coal burning by the end of 2028"
+      }
+     ]
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Latest Activity",
+    "Backup Power source"
+   ],
+   "notes": "The October 2026 EIA table lists generator 2 as operating since 1965. That row describes the existing coal and gas unit. This database record is the planned gas-only unit after the 2028 conversion, so the status stays announced. I found no turbine maker or model and no document on backup power."
+  },
+  {
+   "gem_unit_id": "G100001017937",
+   "unit_name": "Unit 3, timepoint 2",
+   "findings": {
+    "Capacity (MW)": {
+     "value": "847.8",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. The row for plant 3140, generator 3 reads: Plant 3140, generator 3, status OP, nameplate 847.8 MW, Natural Gas Steam Turbine, operating year 1969, planned retirement year 2035. The value matches what the database already holds, so this only adds the source. In the Excel file, the verifier cannot match text, so I read the row from the downloaded file."
+    },
+    "Turbine/Engine Technology": {
+     "value": "steam turbine",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The same EIA-860M row for generator 3 in the Operating sheet gives Technology as Natural Gas Steam Turbine. The dropdown value is steam turbine. This matches the database value and adds the source."
+    },
+    "Planned retire": {
+     "value": "2035",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The same EIA-860M row for generator 3 has Planned Retirement Year 2035 and Month 6. The projected year matches the database. The human adds nothing new since the scheduled retirement event already exists."
+    },
+    "Start year": {
+     "value": "2028",
+     "refs": [
+      "https://www.talenenergy.com/plant/brunner-island-steam-electric-station/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.talenenergy.com/plant/brunner-island-steam-electric-station/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the Talen Energy plant page at https://www.talenenergy.com/plant/brunner-island-steam-electric-station/. It says the plant has committed to stop burning coal completely by the end of 2028. That is the conversion year already in the database."
+    },
+    "Conversion/replacement?": {
+     "value": "conversion",
+     "refs": [
+      "https://witf.org/2018/02/15/brunner_island_agrees_to_stop_using_coal_after_facing_lawsuit"
+     ],
+     "verifications": [
+      {
+       "url": "https://witf.org/2018/02/15/brunner_island_agrees_to_stop_using_coal_after_facing_lawsuit",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "A WITF article from February 15, 2018 at https://witf.org/2018/02/15/brunner_island_agrees_to_stop_using_coal_after_facing_lawsuit reports that Talen Energy agreed in a legal settlement with the Sierra Club to stop burning coal at Brunner Island, with natural gas in its place by the end of 2028. That supports the value conversion."
+    },
+    "Status Detail": {
+     "value": "February 2018: Talen Energy and the Sierra Club settled a lawsuit. Under the settlement the plant will stop burning coal and run on natural gas by the end of 2028. Source: https://witf.org/2018/02/15/brunner_island_agrees_to_stop_using_coal_after_facing_lawsuit",
+     "refs": [
+      "https://witf.org/2018/02/15/brunner_island_agrees_to_stop_using_coal_after_facing_lawsuit"
+     ],
+     "verifications": [
+      {
+       "url": "https://witf.org/2018/02/15/brunner_island_agrees_to_stop_using_coal_after_facing_lawsuit",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "A WITF article from February 15, 2018 at https://witf.org/2018/02/15/brunner_island_agrees_to_stop_using_coal_after_facing_lawsuit reports the settlement. The announcement step in the status history had no date. This gives February 2018. A second page, a Power Engineering article at https://www.power-eng.com/coal/brunner-island-to-dump-coal-go-gas-as-part-of-legal-settlement/, also reports the settlement and mentions 2028.",
+     "milestones": [
+      {
+       "status": "announced",
+       "year": 2018,
+       "period": "February",
+       "sources": [
+        "https://witf.org/2018/02/15/brunner_island_agrees_to_stop_using_coal_after_facing_lawsuit"
+       ],
+       "note": "Talen Energy and the Sierra Club announced the settlement to end coal burning by the end of 2028"
+      }
+     ]
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Latest Activity",
+    "Backup Power source"
+   ],
+   "notes": "The October 2026 EIA table lists generator 3 as operating since 1969. That row describes the existing coal and gas unit. This database record is the planned gas-only unit after the 2028 conversion, so the status stays announced. I found no turbine maker or model and no document on backup power."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001017935",
+   "concern_type": "Status",
+   "question": "Should unit 1 stay announced when EIA lists generator 1 as operating?",
+   "finding": "The October 2026 EIA-860M table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists plant 3140 generators 1, 2 and 3 as operating since 1961, 1965 and 1969. These are the existing dual-fuel steam units. The database record is the planned gas-only conversion, which Talen says will happen by the end of 2028 at https://www.talenenergy.com/plant/brunner-island-steam-electric-station/.",
+   "recommendation": "Leave the status as announced. Operating belongs to the earlier unit record for the same boiler.",
+   "note": "The earlier unit records G100000101070, G100000101071 and G100000101072 carry the operating history. The source questions on carbon capture, capacity and technology for those earlier records are answered in the separate validation question on this plant.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.talenenergy.com/plant/brunner-island-steam-electric-station/"
+   ],
+   "proposed_value": {}
+  },
+  {
+   "gem_unit_id": "G100001017936",
+   "concern_type": "Status",
+   "question": "Should unit 2 stay announced when EIA lists generator 2 as operating?",
+   "finding": "The October 2026 EIA-860M table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists plant 3140 generators 1, 2 and 3 as operating since 1961, 1965 and 1969. These are the existing dual-fuel steam units. The database record is the planned gas-only conversion, which Talen says will happen by the end of 2028 at https://www.talenenergy.com/plant/brunner-island-steam-electric-station/.",
+   "recommendation": "Leave the status as announced. Operating belongs to the earlier unit record for the same boiler.",
+   "note": "The earlier unit records G100000101070, G100000101071 and G100000101072 carry the operating history. The source questions on carbon capture, capacity and technology for those earlier records are answered in the separate validation question on this plant.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.talenenergy.com/plant/brunner-island-steam-electric-station/"
+   ],
+   "proposed_value": {}
+  },
+  {
+   "gem_unit_id": "G100001017937",
+   "concern_type": "Status",
+   "question": "Should unit 3 stay announced when EIA lists generator 3 as operating?",
+   "finding": "The October 2026 EIA-860M table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists plant 3140 generators 1, 2 and 3 as operating since 1961, 1965 and 1969. These are the existing dual-fuel steam units. The database record is the planned gas-only conversion, which Talen says will happen by the end of 2028 at https://www.talenenergy.com/plant/brunner-island-steam-electric-station/.",
+   "recommendation": "Leave the status as announced. Operating belongs to the earlier unit record for the same boiler.",
+   "note": "The earlier unit records G100000101070, G100000101071 and G100000101072 carry the operating history. The source questions on carbon capture, capacity and technology for those earlier records are answered in the separate validation question on this plant.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.talenenergy.com/plant/brunner-island-steam-electric-station/"
+   ],
+   "proposed_value": {}
+  },
+  {
+   "gem_unit_id": "G100001017937",
+   "concern_type": "Planned retire",
+   "question": "Does the 2035 retirement still hold for the Brunner Island units?",
+   "finding": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx still shows planned retirement June 2035 for all three generators. I found no newer filing that changes it.",
+   "recommendation": "Leave the 2035 planned retirement as is.",
+   "note": "The Talen page at https://www.talenenergy.com/plant/brunner-island-steam-electric-station/ speaks only of ending coal by 2028 and does not give a retirement year.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {}
+  },
+  {
+   "gem_unit_id": "G100001017937",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a document for the open validation items on the earlier Brunner Island unit records?",
+   "finding": "The validation report names the earlier unit records G100000101070, G100000101071 and G100000101072 for carbon capture, capacity and technology sources. The October 2026 EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx states capacity and steam turbine technology for generators 1 to 3. I found no document that gives a carbon capture value.",
+   "recommendation": "Add the EIA October 2026 file as the capacity and technology source on the earlier records. No document mentions carbon capture, so leave that value as it is.",
+   "note": "I looked at the EIA table and the Talen plant page at https://www.talenenergy.com/plant/brunner-island-steam-electric-station/ and searched for carbon capture at Brunner Island. Neither page mentions it, and no source states a carbon capture value. The earlier records are not in this plant's unit list, so this question is filed against the new records and lists the earlier ones as siblings.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.talenenergy.com/plant/brunner-island-steam-electric-station/"
+   ],
+   "proposed_value": {},
+   "sibling_unit_ids": [
+    "G100000101070",
+    "G100000101071",
+    "G100000101072"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Capacity (MW)",
+    "Turbine/Engine Technology",
+    "Planned retire"
+   ],
+   "outcome": "verified",
+   "note": "Excel file read directly."
+  },
+  {
+   "url": "https://www.talenenergy.com/plant/brunner-island-steam-electric-station/",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Page states 2028."
+  },
+  {
+   "url": "https://witf.org/2018/02/15/brunner_island_agrees_to_stop_using_coal_after_facing_lawsuit",
+   "used_for": [
+    "Status Detail",
+    "Conversion/replacement?"
+   ],
+   "outcome": "verified",
+   "note": "February 2018 settlement."
+  },
+  {
+   "url": "https://www.power-eng.com/coal/brunner-island-to-dump-coal-go-gas-as-part-of-legal-settlement/",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Second report of settlement."
+  },
+  {
+   "url": "https://sierraclub.org/press-releases/2018/02/talen-energy-agrees-end-coal-burning-brunner-island-facility",
+   "used_for": [],
+   "outcome": "failed",
+   "note": "HTTP 302 in verifier."
+  }
+ ]
+}

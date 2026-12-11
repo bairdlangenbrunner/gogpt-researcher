@@ -1,0 +1,155 @@
+{
+ "meta": {
+  "plant_id": "L100000407391",
+  "plant_name": "Shell Deer Park power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T11:08:01-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000409581",
+   "unit_name": "GEN4",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 50304, Shell Deer Park, generator GEN4, shows status OP, which means operating, nameplate 88.2 MW, natural gas combustion turbine, operating since April 1995. The Planned Retirement columns are blank. No retirement, mothballing or owner change was found."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The same EIA-860M sheet lists generator GEN4 with status OP, operating. A backup unit would carry status SB, standby or backup. So the table supports Backup Power no. The table has no Backup Power column, so this is implied."
+    }
+   },
+   "not_found": [],
+   "notes": "EIA lists generator GEN4 at 88.2 MW. GEM shows 88.0 MW, which agrees within rounding, so no capacity change is reported."
+  },
+  {
+   "gem_unit_id": "G100000409580",
+   "unit_name": "GEN5",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 50304, Shell Deer Park, generator GEN5, shows status OP, which means operating, nameplate 94.0 MW, natural gas combustion turbine, operating since April 1995. The Planned Retirement columns are blank. No retirement, mothballing or owner change was found."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The same EIA-860M sheet lists generator GEN5 with status OP, operating. A backup unit would carry status SB, standby or backup. So the table supports Backup Power no. The table has no Backup Power column, so this is implied."
+    }
+   },
+   "not_found": [],
+   "notes": "EIA lists generator GEN5 at 94.0 MW, the same as GEM."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000409581",
+   "concern_type": "other",
+   "question": "Is TCEQ regulated entity RN102198041 the Shell Deer Park power plant?",
+   "finding": "The Texas Central Registry lists RN102198041 as SHELL DEER PARK at HWY 225 GATE 19, run by Kellogg Brown and Root, with a business of engineering and management services, so it is not the power plant. The registry lists two sites at 5900 Highway 225 for Deer Park Refining Limited Partnership: RN111372785 Deer Park Oil Refinery and RN100211879 Shell Chemical.",
+   "recommendation": "Do not add RN102198041 to Notes. Once the TCEQ site is back, check which of RN111372785 or RN100211879 holds the air permit for the cogeneration units, then add that number as a new top line in Notes.",
+   "note": "I opened the open data rows for https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN111372785&$limit=5 and https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100211879&$limit=5 and for RN102198041 at https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN102198041 . The open data lists the sites and the permit numbers but not which unit sits under which permit. The TCEQ site was down on December 10, 2026, so I could not read the permit documents. The harvest file scopes/us-tx/work/permits/L100000407391.md lists RN102198041 as a match by name and county only.",
+   "refs": [
+    "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN111372785&$limit=5",
+    "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100211879&$limit=5"
+   ],
+   "proposed_value": {}
+  },
+  {
+   "gem_unit_id": "G100000409581",
+   "concern_type": "Owner(s)",
+   "question": "Should the owner stay Deer Park Refining LP when EIA names Deer Park Refinery Limited Partnership?",
+   "finding": "The EIA-860M table for October 2026 gives the entity name as Deer Park Refinery Limited Partnership (DPRLP). GEM shows Deer Park Refining LP at 100 percent. The entity system already holds Deer Park Refining with the abbreviation DPRLP.",
+   "recommendation": "Leave the owner as it is. DPRLP is the abbreviation of the entity already in the system, so EIA and GEM name the same company.",
+   "note": "The name is on the Operating sheet of https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, in the Entity Name column for plant 50304. I ran the entity lookup on December 11, 2026: Deer Park Refining exists as entity 100000002798 with the abbreviation DPRLP, and Deer Park Refinery Limited Partnership has no entry of its own. The registry also lists the principal for the refinery sites as Deer Park Refining Limited Partnership. I found no sale.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Read plants 50304 rows in the Operating sheet."
+  },
+  {
+   "url": "https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "The three queue entries named in the brief are Enchanted Rock NEWPP, the NET Power demonstration plant and Mirage. They are other Harris County projects, not this plant."
+  },
+  {
+   "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN102198041",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "verified",
+   "note": "Registry row exists but is an engineering services site, so the number was not staged."
+  }
+ ]
+}

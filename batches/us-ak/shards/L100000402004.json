@@ -1,0 +1,80 @@
+{
+ "meta": {
+  "plant_id": "L100000402004",
+  "plant_name": "Soldotna power station",
+  "state": "Alaska",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T17:17:54-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402990",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, header row 3. Plant 57206, generator 1, status OP, nameplate 50.0 MW, operating month April, operating year 2014, fuel NG, prime mover GT.\n- The planned retirement year and month columns are blank, and the unit is not on the Retired sheet. So the unit is still operating and no retirement is announced there.\n- Not found: a mothballing, retirement or owner change in any other document."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://dec.alaska.gov/Applications/Air/airtoolsweb/Home/ViewAttachment/17019118/hE1CEahtlwGgF0mkoSF2bA2"
+     ],
+     "verifications": [
+      {
+       "url": "https://dec.alaska.gov/Applications/Air/airtoolsweb/Home/ViewAttachment/17019118/hE1CEahtlwGgF0mkoSF2bA2",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power:\n- Open the Alaska Electric and Energy Cooperative air operating permit AQ1189TVP02 at https://dec.alaska.gov/Applications/Air/airtoolsweb/Home/ViewAttachment/17019118/hE1CEahtlwGgF0mkoSF2bA2. The equipment table lists the Combustion Turbine at 49 MW (401.4 MMBtu/hr) as the plant's generating unit.\n- The same table marks only a small Kohler 14 horsepower propane generator as 'Standby'. The turbine itself is not described as standby or backup.\n- No document calls the turbine backup power for a single site. So the value stays no. The evidence is indirect, so confidence is medium.\n\nOther notes:\n- The permit expired on 2026-11-05 and a renewal application AQ1189TVP03A was received on 2026-04-24. It is being drafted. The plant is still operating.\n- The permit lists 49 MW and EIA lists 50.0 MW nameplate. GEM keeps 50.0 MW."
+    }
+   },
+   "not_found": [],
+   "notes": "Still operating in the October 2026 EIA table with no planned retirement. The air permit renewal is under way. The statewide search opened every Regulatory Commission of Alaska docket since 2024 that touches generation, plans or gas supply, and none names a Homer Electric unit at Soldotna. The federal table lists a 50 MW gas turbine, Soldotna unit 2, on its Canceled or Postponed sheet. It was already on that sheet in December 2016, at https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2016.xlsx, plant 57206, generator 2. It was cancelled before 2020, so GEM does not track it."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read plant 57206 rows. Generator 2 (50 MW gas turbine) is on the Canceled or Postponed sheet, which is not in GEM and not a unit."
+  },
+  {
+   "url": "https://dec.alaska.gov/Applications/Air/airtoolsweb/Home/ViewAttachment/17019118/hE1CEahtlwGgF0mkoSF2bA2",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Read through the fetch ladder."
+  }
+ ]
+}

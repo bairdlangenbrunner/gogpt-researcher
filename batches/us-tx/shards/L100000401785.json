@@ -1,0 +1,138 @@
+{
+ "meta": {
+  "plant_id": "L100000401785",
+  "plant_name": "Spencer power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T11:06:29-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402569",
+   "unit_name": "4",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [],
+     "note": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists plant 4266, generator 4, on the Operating sheet with status (OP) Operating, nameplate 61.1 MW and operating year 1966. No planned retirement month or year is filled in. This agrees with GEM, so the unit is still operating with no retirement announced."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Planned retire"
+   ],
+   "notes": "The October 2026 EIA table shows this unit operating with no planned retirement. I found no document that states whether the unit serves as backup power, so Backup Power stays as it is. A web search found no retirement, mothballing or sale announcement for this unit."
+  },
+  {
+   "gem_unit_id": "G100000402570",
+   "unit_name": "5",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [],
+     "note": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists plant 4266, generator 5, on the Operating sheet with status (OP) Operating, nameplate 65.4 MW and operating year 1973. No planned retirement month or year is filled in. This agrees with GEM, so the unit is still operating with no retirement announced."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Planned retire"
+   ],
+   "notes": "The October 2026 EIA table shows this unit operating with no planned retirement. I found no document that states whether the unit serves as backup power, so Backup Power stays as it is. A web search found no retirement, mothballing or sale announcement for this unit."
+  }
+ ],
+ "plant_findings": {
+  "Notes": {
+   "value": "RN100214766",
+   "refs": [
+    "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN100214766"
+   ],
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN100214766",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "milestones": [],
+   "note": "Texas rule: the TCEQ regulated entity number goes in Notes as a new line above the existing text. Notes is blank now. Open the Texas Central Registry open data at https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN100214766. The row with ref_num_txt RN100214766 is named 'SPENCER STATION'. The TCEQ website itself was down on December 10, 2026 after a cyber incident, so the registry page at TCEQ could not be opened and the open data copy was used."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100000402569",
+   "concern_type": "Owner(s)",
+   "question": "Is the City of Denton, not the City of Garland, the owner of Spencer?",
+   "finding": "GEM lists City of Garland (Texas) [100%] on both units. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx also names City of Garland, in the Entity Name column, plant 4266. The Texas Central Registry row at https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN100214766 names the company as CITY OF DENTON, at 1701 Spencer Rd, Denton, and trade press describes Spencer Station as Denton's plant.",
+   "recommendation": "Ask the project manager to confirm the owner. If Denton is confirmed, change Owner(s) to City of Denton [100%] on both units with an owner source.",
+   "note": "I did not change the owner because a change needs a dated source from two publishers. The EIA name looks like an error in the EIA table. The Power Engineering article at https://www.power-eng.com/operations-maintenance/denton-sets-divestiture/ describes the 176 MW Spencer Station as a Denton asset.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {
+    "Owner(s)": "City of Denton [100%]"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026, Operating sheet, read with python."
+  },
+  {
+   "url": "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN100214766",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "verified",
+   "note": "Texas Central Registry open data, RN row."
+  },
+  {
+   "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&ref_no=RN100214766",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "blocked",
+   "note": "TCEQ site down after the December 10, 2026 cyber incident. No Wayback snapshot found. The registry open data was used instead. A person can retry the TCEQ page after the site returns."
+  }
+ ]
+}

@@ -1,0 +1,769 @@
+{
+ "sources": {
+  "ndep-onbase-air": {
+   "status": "searched",
+   "how": "Searched the state document search by facility number for every data center facility and downloaded permits, notices and applications; read scanned pages with optical character recognition. The complete permit record systems are the state document search for every county except Clark and Washoe, the Clark County Title V and authority to construct lists, and the Northern Nevada Public Health notices for Washoe County. Went through the 92 unmatched state facilities and the Clark and ECHO lists. Gas and oil items of 50 MW or more were opened. The three sites the permit harvest could not read are MECP1 Reno 1 LLC, Switch Ltd and Vantage NV1. Each was found by hand in the state record and read; Switch Las Vegas was read from the Clark County Title V permit.",
+   "found": "Amazon, South Valley, Peru Ridge, Vantage, MECP1, NOVVA, Silver Slate, Switch Tahoe Reno, Colovore, Microsoft and Tract records read; adds proposed for the first eight. State search read by facility number; Clark lists read; Washoe notices list read but permit files sit behind a session. TRI Peaking six 60 MW gas turbines, watch item. Ely Energy Center is a coal plant. Brunswick sits in the Fort Churchill joint permit set with no generating unit found. Beowawe, Brady, Jersey Valley and Salt Wells are geothermal. Toquop, Granite Fox, White Pine and Sunrise Station hold only old monitoring reports or retired boilers. High Desert A0007 is a printing plant. Mosey Energy Center is a solar and battery project. Eagle Rock Energy 1 is a surface disturbance permit with no generation named. MECP1 add of 126 generators; Switch Tahoe Reno add and Switch Las Vegas add of 124 generators, 267.6 MW; Vantage NV1 add of 88 generators, 308 MW. Tract Capital Management surface disturbance AP16294737 holds no engines. Stella, facility A2775, is a gas turbine plant already in GEM with no data center named. Mark IV Capital in Fernley has no permit and is a watch item.",
+   "read": [
+    "batches/us-nv/harvest/facilities.json",
+    "scopes/us-nv/work/permits/_data_centers.json",
+    "https://ndep-onbase.nv.gov/api/CustomQuery/KeywordSearch query 113",
+    "batches/us-nv/harvest/air_permits.md",
+    "scopes/us-nv/work/permits/_notices.md",
+    "scopes/us-nv/work/permits/_unmatched.md",
+    "https://ndep-onbase.nv.gov/api/Document/AS2fd0IrNV95gOSR%C3%89D6D462X5NDAP4%C3%81QaRYTnW9ydw%C3%89Tn6FcuNBF%C3%81RF%C3%819I2pA0RjHCdnQV0BNwNQhHzg0%C3%89pTRDk%3D/",
+    "https://www.clarkcountynv.gov/assets/documents/government/departments/environment_and_sustainability/division_of_air_quality/permitting/16304-20250515-per.pdf",
+    "https://ndep-onbase.nv.gov/api/Document/AVZuUmkKOBJbotuKgC2wcfRNcXOvDpbL60lVz0XUXHoC2G%C3%89yvbTCOdEOm7I%C3%89BhrBWLZ8%C3%81xI70xo8UURWtuYzakg%3D/",
+    "https://ndep-onbase.nv.gov/api/Document/AR7ySwf6zARHmHuS7iBBorz1cmxTy0UH4cnRSB7xsNoab%C3%89je7XjH%C3%81wqAKaMfrk4AKWhE1V3mVkFbRGrLYT45Jtk%3D/"
+   ],
+   "date": "2026-12-10"
+  },
+  "ndep-notices": {
+   "status": "searched",
+   "how": "Read the notice lists from the harvest. The live state notice page timed out for the harvest on December 9; the public notice documents were read from the state document search instead.",
+   "found": "Public notices for Amazon, Vantage, Silver Slate, Switch and Colovore were read.",
+   "read": [
+    "scopes/us-nv/work/permits/_notices.md"
+   ],
+   "date": "2026-12-10"
+  },
+  "clark-air-title-v": {
+   "status": "searched",
+   "how": "Read the Title V permit for source 16304 and parsed the active authority to construct page of 918 rows; the page lists gas stations and similar sources only.",
+   "found": "Switch Las Vegas, 124 generators, 267.6 MW. No data center or power source appears in the authority to construct list.",
+   "read": [
+    "https://www.clarkcountynv.gov/assets/documents/government/departments/environment_and_sustainability/division_of_air_quality/permitting/16304-20250515-per.pdf",
+    "https://www.clarkcountynv.gov/government/departments/environment_and_sustainability/division_of_air_quality/permitting/active-atos"
+   ],
+   "date": "2026-12-10"
+  },
+  "clark-air-atos": {
+   "status": "searched",
+   "how": "Parsed the Clark County active authority to construct page, 918 rows, for data center, generator, turbine and power plant entries.",
+   "found": "The list holds gas stations and similar small sources only. No data center or power plant appears. Switch Las Vegas generators are in its Title V permit, which was read.",
+   "read": [
+    "https://www.clarkcountynv.gov/assets/documents/government/departments/environment_and_sustainability/division_of_air_quality/permitting/16304-20250515-per.pdf",
+    "https://www.clarkcountynv.gov/government/departments/environment_and_sustainability/division_of_air_quality/permitting/active-atos"
+   ],
+   "date": "2026-12-10"
+  },
+  "washoe-air-nnph": {
+   "status": "searched",
+   "how": "Read the Northern Nevada Public Health air quality public notices list for Washoe County. Washoe County holds no GEM gas plant and no data center lead in this batch; the Tracy queue request lists Washoe County and was answered from the NV Energy queue.",
+   "found": "No gas or oil generating permit and no data center generator fleet appears in the notices list. The individual permit files sit behind a session that was not scripted; no lead in Washoe County needs one.",
+   "read": [
+    "batches/us-nv/harvest/air_permits.md",
+    "scopes/us-nv/work/permits/_notices.md"
+   ],
+   "date": "2026-12-10"
+  },
+  "puc-onbase-dockets": {
+   "status": "searched",
+   "how": "Listed every filing in every docket since January 2025 (16,374 filings) and searched the filer and note text for generation words. Opened the opening filing of each docket that looked like a generation, large load or permit item. Read the opening application of August 7, 2025 and the order of November 20, 2025 granting it. Read the commission order of September 18, 2026. Read the order of September 17, 2026 and the combined filing for the two dockets. Opened the opening filing or order of each remaining unmatched docket and read its title and first pages.",
+   "found": "Other generation or load items found: 26-05026 (Amazon), 26-05027 (Fleet Data Centers for Peru Ridge and South Valley), 26-05028 (Vantage), 26-05030 (VIP Landco and Prologis) are large load service agreements; 26-06016 is Nexus Fulcrum, already in GEM; 26-06023 is a clean energy supply agreement with Callisto Enterprises, not gas; 25-04029, 21-06046, 26-11015, 26-11016 are solar; 26-01036 and 26-02004 are a battery petition; 25-11016 is a battery petition; 25-01036 is a telecom registration; 24-09022 is Copia's Reine Bess 230 kV generation tie line notice, a transmission line for the Copia data center project that GEM holds as Monarch Data Center power station. The opening filings of 25-12008, 26-04007, 25-08014, 25-10001, 25-11018, 25-12001, 26-01023, 26-05029, 20-12032 and 26-12005 returned no document from the portal on three tries, and none has a gas, oil, turbine or generating word in its filer or note text, so none looks like a gas or oil plant. No add from the sweep. Sierra Pacific's permit to construct the 400 MW Valmy Capacity Project, two new 200 MW natural gas combustion turbines at North Valmy, Humboldt County. These are North Valmy GT1 and GT2, already in GEM. The per-plant file for North Valmy covers the unit values. No add. Reno Power NR 1, LLC petitioned for an advisory opinion on the utility's line extension tariff for the Peru Shelf master planned community. It is a tariff dispute about the Gosling 345 kV switching station, not a generating project. The commission denied the petition. No gas or oil plant is named. No add. 26-04026 is SV RNO Property Owner 1's permit for a temporary 144 MW natural gas plant (South Valley) and 26-04027 is PR RNO Property Owner 1's permit for a temporary 218 MW natural gas plant (Peru Ridge), both in Storey County. Both are already in GEM as South Valley power station and Peru Ridge self-generation power station, and the per-plant files cover them. No add. 19-04011 is Copper Mountain Solar 5. 21-03016 is the Arida Solar Project, 370 MW photovoltaic. 21-06007 is upgrades to the Mohave Substation and the Arida-Mohave 500 kV line. 25-10025 is NV Energy's amendment to join the Extended Day-Ahead Market. 25-10028 is the first amendment to the 2024 plan, a 150 MW battery contract (read under the resource plans). 25-11011 is Great Basin Transmission's 500 kV line from Robinson Summit in White Pine County to Idaho. 26-02012 and 26-02018 are the Arc Switchyard (500 kV) in Clark County. 26-03004 is the Arida 2a Solar Project with batteries. 26-03027 is a wildfire insurance deferred debit petition. 26-06001 is Lux Solar Center. 26-06017 is Estuary Development Partners' Coyote Energy Project, 1,200 MW solar in Lincoln County. None is a gas or oil generating project. No add.",
+   "read": [
+    "batches/us-nv/work_scope/nv-plans/D/sweep_rows.json",
+    "https://puc-onbase.nv.gov/api/Document/AayQXJpA0hKJd6kyz076d5k%C3%89jQfdBpb1jgMW0zPA5UOdzhvsuwwTPBzgaNaBByRGUZsNW4yBmHXOv69Vo0rVdMg%3D/",
+    "https://puc-onbase.nv.gov/api/Document/ATtCxztaTAVLgqtuW9g%C3%89DVYW%C3%89J21GeS7ej5R8NOtMhhNHRmH0A5X58x1V7vwmm0wY42xr%C3%89v1Q1lcr8wlH4CBVxo%3D/",
+    "https://puc-onbase.nv.gov/api/Document/AURR%C3%899brnMkivdUeq%C3%89hNcoQ5oooU4mVttUyMvbl4%C3%89vrGECOUWU6QWm4qPMXNNIHENCqDIHYOA%C3%81X2v0Gkt7OXGek%3D/",
+    "19-04011, 21-03016, 21-06007, 25-10025, 25-10028, 25-11011, 26-02012, 26-02018, 26-03004, 26-03027, 26-06001 and 26-06017 on puc-onbase.nv.gov (opening filings saved under batches/us-nv/work_scope/nv-plans/D/docs)"
+   ],
+   "date": "2026-12-10"
+  },
+  "puc-filed-pdf": {
+   "status": "searched",
+   "how": "Opened the filed documents of the gas dockets: the Valmy application and order in 25-08009, the Reno Power order in 25-09008 and the Fleet Data Centers order in 26-04026 and 26-04027.",
+   "found": "Sierra Pacific's permit to construct the 400 MW Valmy Capacity Project, two new 200 MW natural gas combustion turbines at North Valmy, Humboldt County. These are North Valmy GT1 and GT2, already in GEM. The per-plant file for North Valmy covers the unit values. No add. Reno Power NR 1, LLC petitioned for an advisory opinion on the utility's line extension tariff for the Peru Shelf master planned community. It is a tariff dispute about the Gosling 345 kV switching station, not a generating project. The commission denied the petition. No gas or oil plant is named. No add. 26-04026 is SV RNO Property Owner 1's permit for a temporary 144 MW natural gas plant (South Valley) and 26-04027 is PR RNO Property Owner 1's permit for a temporary 218 MW natural gas plant (Peru Ridge), both in Storey County. Both are already in GEM as South Valley power station and Peru Ridge self-generation power station, and the per-plant files cover them. No add.",
+   "read": [
+    "https://puc-onbase.nv.gov/api/Document/AayQXJpA0hKJd6kyz076d5k%C3%89jQfdBpb1jgMW0zPA5UOdzhvsuwwTPBzgaNaBByRGUZsNW4yBmHXOv69Vo0rVdMg%3D/",
+    "https://puc-onbase.nv.gov/api/Document/ATtCxztaTAVLgqtuW9g%C3%89DVYW%C3%89J21GeS7ej5R8NOtMhhNHRmH0A5X58x1V7vwmm0wY42xr%C3%89v1Q1lcr8wlH4CBVxo%3D/",
+    "https://puc-onbase.nv.gov/api/Document/AURR%C3%899brnMkivdUeq%C3%89hNcoQ5oooU4mVttUyMvbl4%C3%89vrGECOUWU6QWm4qPMXNNIHENCqDIHYOA%C3%81X2v0Gkt7OXGek%3D/"
+   ],
+   "date": "2026-12-10"
+  },
+  "epa-echo": {
+   "status": "searched",
+   "how": "Read the EPA ECHO list of Nevada electric services air facilities with the unmatched state facilities, and opened every gas or oil item of 50 MW or more.",
+   "found": "TRI Peaking six 60 MW gas turbines, watch item. Ely Energy Center is a coal plant. Brunswick sits in the Fort Churchill joint permit set with no generating unit found. Beowawe, Brady, Jersey Valley and Salt Wells are geothermal. Toquop, Granite Fox, White Pine and Sunrise Station hold only old monitoring reports or retired boilers. High Desert A0007 is a printing plant. Mosey Energy Center is a solar and battery project. Eagle Rock Energy 1 is a surface disturbance permit with no generation named.",
+   "read": [
+    "scopes/us-nv/work/permits/_unmatched.md"
+   ],
+   "date": "2026-12-10"
+  },
+  "local-planning-records": {
+   "status": "searched",
+   "how": "Fetched the Lyon County, City of Fernley, Storey County, Henderson, North Las Vegas agenda pages through the fetch ladder and the Clark and Washoe Legistar service. Read titles for leads. Read Fernley Reporter and Nevada Independent coverage from November 2025 to October 2026 and matched it to the Stella air permit.",
+   "found": "Lyon County held a data center ordinance workshop on August 3, 2026. Storey County lists a Colovore ribbon cutting on September 9, 2026 and a Tract groundbreaking on May 19, 2026, and a Microsoft data center plan on December 3, 2026. Clark County development agreements name NV LAS NAP 14-16 LLC. No generator fleet is named in any title. Fernley, Henderson and North Las Vegas pages had no lead terms in the listed titles. The Mark IV plant is the Stella power station already in GEM. Answered with a question and a watch item.",
+   "read": [
+    "https://www.lyon-county.org/AgendaCenter",
+    "https://www.storeycounty.org/AgendaCenter",
+    "https://www.cityoffernley.org/AgendaCenter",
+    "https://www.cityofhenderson.com/government/public-meeting-agendas/city-council",
+    "https://www.cityofnorthlasvegas.com/our-city/meetings-and-agendas",
+    "https://clark.legistar1.com/clark/meetings/2026/11/3037_A_Clark_County_Zoning_Commission__26-11-18_Zoning_Agenda.pdf",
+    "batches/us-nv/harvest/local_records.json",
+    "https://thenevadaindependent.com/article/fernley-commissioners-step-down-over-power-plant-brouhaha-after-lawyers-lean-in",
+    "https://www.fernleyreporter.com/article/5593,council-approves-zone-change-master-plan-amendment-for-site-of-proposed-power-plant",
+    "https://www.fernleyreporter.com/article/5720,council-to-consider-ordinance-to-establish-utility-district-within-victory-logistics-district",
+    "https://www.fernleyreporter.com/article/5851,power-district-review-validates-key-pieces-of-fernley-proposal",
+    "https://www.fernleyreporter.com/article/5356,mark-iv-tells-planning-commission-power-plant-could-generate-millions-for-fernley",
+    "https://www.lyon-county.org/AgendaCenter/ViewFile/Agenda/_08062026-2081",
+    "https://www.lyon-county.org/AgendaCenter/ViewFile/Minutes/_08062026-2081"
+   ],
+   "date": "2026-12-10"
+  },
+  "queues-lbnl": {
+   "status": "searched",
+   "how": "Read the workbook tab 03. Complete Queue Data row by row for the 19 NVE requests on the list. Berkeley Lab file filtered to Nevada: CAISO 11 gas or oil rows, all withdrawn; LADWP, WAPA none. None is on the needs_answer list.",
+   "found": "Matches in the OASIS list. No live request.",
+   "read": [
+    "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx"
+   ],
+   "date": "2026-12-10"
+  },
+  "queues-nvenergy": {
+   "status": "searched",
+   "how": "Opened NV Energy's own OASIS public folder (provider NEVP) with the OATI folder listing call, found Generator Interconnection Requests, Generator Interconnection Queue, and downloaded the PDF Interconnection Request Queue as of November 12, 2026 (14 pages, 549 request rows). Read every gas, turbine and natural gas row. Read the Navajo-Crystal queue PDF as of July 14, 2026 posted in the NV Energy OASIS folder.",
+   "found": "New July 2026 requests missing from the Berkeley Lab file: 26-00448 (250.67 MW, Valmy), 26-00450, 26-00462 and 26-00463 (Walker River, which NV Energy's plan calls the former Fort Churchill substation, 401.51, 401.51 and 436.52 MW, matching Fort Churchill Additions 1 to 3 already in GEM), 26-00472 (569 MW, Mackay) and 26-00507 (95 MW, Pabco). 26-00480 (500 MW, Opal) is withdrawn. NC5-002 is a transmission-to-transmission request.",
+   "read": [
+    "https://www.oasis.oati.com/woa/docs/NEVP/NEVPdocs/3.5.1_Queue_Status_-_11-12-2026.pdf",
+    "https://www.oasis.oati.com/woa/docs/NEVP/NEVPdocs/Navajo-Crystal_Interconnection_Queue_Status_-_07-14-2026.pdf"
+   ],
+   "date": "2026-12-10"
+  },
+  "irp-plans": {
+   "status": "searched",
+   "how": "Read the plan list in the brief and every plan on it: NV Energy's 2026 joint plan, the 2024 plan's first amendment and the LADWP LA100 Plan. See irp_plans for how each was read.",
+   "found": "No gas site outside Fort Churchill and Valmy is named. The Apex owner is settled from the LADWP plan.",
+   "read": [
+    "https://puc-onbase.nv.gov/api/Document/AQfYkcLDJuF%C3%81hXX3zONSIRWBWZq5Sf%C3%89CVPqA7cZkYcvPyXrxCXwJFzSxDibPCRr7EKmugWVzRpBGiFWZQTa1HFY%3D/",
+    "https://puc-onbase.nv.gov/api/Document/ATA3XoUU8RS7VSJhxMxvztmRShvff9GGc9aQ1juRV%C3%892sLllJzxwhcT6oWXZ5h8P3o%C3%89IPTH7B%C3%89%C3%89Gv9731kQ%C3%81A01A%3D/",
+    "https://puc-onbase.nv.gov/api/Document/ATTMCVXY%C3%81gQXJe91riu1gcVL6N8RHxvgrmfwFkDcX%C3%89ggrmnIzZfa3Puw%C3%89EmjPXoGABlV4DGUYHvd4VhY%C3%898SrO6c%3D/",
+    "https://www.ladwp.com/sites/default/files/2026-06/LA100%20Planr.pdf",
+    "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-10.pdf",
+    "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-2.pdf",
+    "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-3.pdf",
+    "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-4.pdf",
+    "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-41.pdf",
+    "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-5.pdf",
+    "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-6.pdf",
+    "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-7.pdf",
+    "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf",
+    "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-9.pdf",
+    "https://www.power-eng.com/gas/turbines/nevada-regulators-approve-400-mw-gas-fired-peaker/",
+    "https://www.swenergy.org/nevada-public-utilities-commission-authorizes-more-gas/"
+   ],
+   "date": "2026-12-10"
+  },
+  "nve-2026-irp-volume": {
+   "status": "searched",
+   "how": "Read Volume 8, the supply plan, at the generation, retirement, Valmy, Fort Churchill and Sun Peak pages, and opened the Table GEN-1 page image on page 12.",
+   "found": "Fort Churchill Additions 1 to 3, the Valmy peakers and the Valmy ownership split; retirement dates raised as questions.",
+   "read": [
+    "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf"
+   ],
+   "date": "2026-12-10"
+  },
+  "eia-860m-planned": {
+   "status": "searched",
+   "how": "Read the Planned, Operating, Retired and Canceled or Postponed sheets of the October 2026 file for every Nevada row burning gas, oil or coal.",
+   "found": "The only planned gas units are North Valmy CT3 and CT4, both in GEM. No planned oil unit. Unmatched operating rows are Brunswick (6 MW) and CityCenter (8.6 MW).",
+   "read": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "work/eia/october_generator2026.xlsx"
+   ],
+   "date": "2026-12-10"
+  },
+  "coal-to-gas-conversions": {
+   "status": "searched",
+   "how": "Checked each Nevada coal plant in the export and searched the news for a gas conversion.",
+   "found": "North Valmy units 1 and 2 and TS Power Plant are in GEM and covered by their per-plant files. Reid Gardner is retired, demolished and now holds a battery. Mohave (Nevada) closed in 2005 with no conversion found. Toquop is a cancelled coal project. No further conversion exists.",
+   "read": [
+    "https://thenevadaindependent.com/article/site-of-the-nations-dirtiest-coal-plant-is-now-part-of-nevadas-clean-energy-transition"
+   ],
+   "date": "2026-12-10"
+  },
+  "cleanview-planned-gas": {
+   "status": "searched",
+   "how": "Opened the Cleanview planned gas page for Nevada.",
+   "found": "It lists two planned plants, both North Valmy at 208 MW for 2028. Nothing new.",
+   "read": [
+    "https://cleanview.co/power-projects/planned/natural-gas-power-plants/nevada"
+   ],
+   "date": "2026-12-10"
+  },
+  "interconnection-fyi-nevada": {
+   "status": "searched",
+   "how": "Opened the interconnection.fyi Nevada page.",
+   "found": "It repeats the federal monthly file. No planned gas plant beyond North Valmy.",
+   "read": [
+    "https://www.interconnection.fyi/eia/projects/state/NV"
+   ],
+   "date": "2026-12-10"
+  },
+  "commission-new-proposed-generation": {
+   "status": "searched",
+   "how": "The current commission addresses answer 404. Found the July 2025 edition through the Wayback Machine and read its gas rows.",
+   "found": "Gas rows are plant upgrades at Chuck Lenzie, Harry Allen, Tracy and Silverhawk, the Silverhawk Capacity Project of 440 MW (the Silverhawk units 3 and 4, operating since July 2024) and the Valmy Simple-Cycle Project of 411 MW (North Valmy GT1 and GT2). Nothing new. The biennial report address also answers 404.",
+   "read": [
+    "https://web.archive.org/web/20260403023317/https://www.puc.nv.gov/siteassets/puc.nv.gov/content/utilities/electric/NewProposedGenerationJuly2025.pdf"
+   ],
+   "date": "2026-12-10"
+  },
+  "news-2025-2026-nevada-gas": {
+   "status": "searched",
+   "how": "Searched news for 2025 and 2026 gas and oil projects in Nevada.",
+   "found": "Fleet Data Centers (Peru Ridge and South Valley), Switch with Nexus Fulcrum (510 MW), Copia Power Monarch (500 MW) and Mark IV Capital at Fernley. All four are in GEM already (Mark IV is the Stella power station). No other plant found. Great Basin pipeline delivery points name no plant.",
+   "read": [
+    "https://nevadacurrent.com/2026/10/26/third-data-center-gas-plant-seeks-approval-as-gas-pipeline-expansion-advances/",
+    "https://thenevadaindependent.com/article/fernley-commissioners-step-down-over-power-plant-brouhaha-after-lawyers-lean-in",
+    "https://www.fernleyreporter.com/article/5593,council-approves-zone-change-master-plan-amendment-for-site-of-proposed-power-plant",
+    "https://www.fernleyreporter.com/article/5720,council-to-consider-ordinance-to-establish-utility-district-within-victory-logistics-district",
+    "https://www.fernleyreporter.com/article/5851,power-district-review-validates-key-pieces-of-fernley-proposal"
+   ],
+   "date": "2026-12-10"
+  },
+  "mark-iv-fernley": {
+   "status": "searched",
+   "how": "Read Fernley Reporter and Nevada Independent coverage from November 2025 to October 2026 and matched it to the Stella air permit.",
+   "found": "The Mark IV plant is the Stella power station already in GEM. Answered with a question and a watch item.",
+   "read": [
+    "https://thenevadaindependent.com/article/fernley-commissioners-step-down-over-power-plant-brouhaha-after-lawyers-lean-in",
+    "https://www.fernleyreporter.com/article/5593,council-approves-zone-change-master-plan-amendment-for-site-of-proposed-power-plant",
+    "https://www.fernleyreporter.com/article/5720,council-to-consider-ordinance-to-establish-utility-district-within-victory-logistics-district",
+    "https://www.fernleyreporter.com/article/5851,power-district-review-validates-key-pieces-of-fernley-proposal",
+    "https://www.fernleyreporter.com/article/5356,mark-iv-tells-planning-commission-power-plant-could-generate-millions-for-fernley"
+   ],
+   "date": "2026-12-10"
+  }
+ },
+ "queues": {
+  "NVE 25-00401": {
+   "decision": "watch",
+   "record_id": "us-nv:plant:monitor-5",
+   "plant_id": "",
+   "evidence": "Lyon County, Cattail 525 kV, 500 MW of solar, battery and gas turbine together, in study. Gas share not given. Proposed as a watch item named NV Energy queue 25-00401 Cattail 525 kV. May be the Monarch Data Center project but no document ties them. Source: NV Energy request list of November 12, 2026 (row 25-00401) and Berkeley Lab file, sheet 03. Complete Queue Data, row 13644."
+  },
+  "NVE 25-00402": {
+   "decision": "add",
+   "record_id": "us-nv:new:nv-energy-queue-25-00402-saguaro-138-kv-power-station",
+   "plant_id": "",
+   "evidence": "Clark County, Saguaro 138 kV, 194 MW gas turbine with battery, in study, in service wanted May 31, 2028. Proposed as unit 1 of the Saguaro 138 kV queue plant with capacity blank because the gas share is not given. NV Energy request list November 12, 2026; Berkeley Lab file, sheet 03. Complete Queue Data, row 13645."
+  },
+  "NVE 25-00415": {
+   "decision": "add",
+   "record_id": "us-nv:new:nv-energy-queue-25-00402-saguaro-138-kv-power-station",
+   "plant_id": "",
+   "evidence": "Clark County, Saguaro 138 kV, 156 MW gas turbine with battery, in study, in service wanted May 31, 2028. Proposed as unit 2 of the Saguaro 138 kV queue plant with capacity blank. Berkeley Lab file, sheet 03. Complete Queue Data, row 13656."
+  },
+  "NVE 25-00419": {
+   "decision": "add",
+   "record_id": "us-nv:new:nv-energy-queue-25-00419-tracy-345-kv-power-station",
+   "plant_id": "",
+   "evidence": "Washoe County, Tracy 345 kV, 600 MW gas turbine, in study. Berkeley Lab row 13659; NV Energy list row 25-00419."
+  },
+  "NVE 25-00422": {
+   "decision": "add",
+   "record_id": "us-nv:new:nv-energy-queue-25-00422-harry-allen-red-butte-345-kv-power-station",
+   "plant_id": "",
+   "evidence": "Lincoln County, Harry Allen-Red Butte 345 kV, 600 MW gas turbine, in study. Berkeley Lab row 13662."
+  },
+  "NVE 25-00426": {
+   "decision": "add",
+   "record_id": "us-nv:new:nv-energy-queue-25-00426-wildhorse-120-kv-power-station",
+   "plant_id": "",
+   "evidence": "Storey County, Wildhorse 120 kV, 400 MW gas turbine, in study. Berkeley Lab row 13664. Not Tracy: the point of interconnection is Wildhorse, not Tracy."
+  },
+  "NVE 25-00427": {
+   "decision": "withdrawn",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "Storey County, Mallard 500 kV, 1,000 MW gas turbine. The NV Energy list of November 12, 2026 shows it as Withdrawn. Berkeley Lab row 13665 showed it active. Not Tracy."
+  },
+  "NVE 25-00428": {
+   "decision": "add",
+   "record_id": "us-nv:new:nv-energy-queue-25-00422-harry-allen-red-butte-345-kv-power-station",
+   "plant_id": "",
+   "evidence": "Lincoln County, Harry Allen-Red Butte 345 kV, in study. NV Energy list shows 470 MW; Berkeley Lab row 13666 shows 600 MW. Proposed as unit 2 of the Harry Allen-Red Butte plant at 470 MW."
+  },
+  "NVE 25-00430": {
+   "decision": "add",
+   "record_id": "us-nv:new:nv-energy-queue-25-00430-mackay-345-kv-power-station",
+   "plant_id": "",
+   "evidence": "Storey County, Mackay 345 kV, 570 MW gas turbine, in study. Berkeley Lab row 13667. Not Tracy: the point is Mackay."
+  },
+  "NVE Company 224": {
+   "decision": "add",
+   "record_id": "us-nv:new:nv-energy-queue-company-224-harry-allen-500-kv-power-station",
+   "plant_id": "",
+   "evidence": "Clark County, Harry Allen 500 kV, 600 MW gas turbine with solar and battery, agreement executed, in service wanted December 31, 2030. Gas share not given. Watch item named NV Energy queue Company 224 Harry Allen 500 kV. Berkeley Lab row 13800. Proposed as a new plant with capacity blank, because a queue entry naming a gas turbine is enough for an add."
+  },
+  "NVE Company 230": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000401584",
+   "evidence": "222 MW gas turbine at Harry Allen 500 kV, executed agreement, in service February 19, 2024. Matches the Silverhawk peaker turbines (two 224 MW units in the Clark County air permit review). Berkeley Lab row 13806."
+  },
+  "NVE Company 231": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000401584",
+   "evidence": "Same as Company 230: the second Silverhawk peaker turbine. Berkeley Lab row 13807."
+  },
+  "NVE Company 258": {
+   "decision": "watch",
+   "record_id": "us-nv:plant:monitor-9",
+   "plant_id": "",
+   "evidence": "Clark County, Saguaro 138 kV, 104 MW gas turbine with battery, executed then suspended. Watch item named NV Energy queue Company 258 Saguaro 138 kV. Berkeley Lab row 13834."
+  },
+  "NVE Company NQ": {
+   "decision": "add",
+   "record_id": "us-nv:new:nv-energy-queue-company-nq-robinson-summit-500-kv-power-station",
+   "plant_id": "",
+   "evidence": "White Pine County, Robinson Summit 500 kV, 600 MW gas turbine with solar and battery, agreement executed. Gas share not given and no document names the project. Watch item named NV Energy queue Company NQ Robinson Summit 500 kV. Berkeley Lab row 14050. Proposed as a new plant with capacity blank, because a queue entry naming a gas turbine is enough for an add."
+  },
+  "NVE Company NW": {
+   "decision": "watch",
+   "record_id": "us-nv:plant:monitor-6",
+   "plant_id": "",
+   "evidence": "White Pine County, Robinson Summit 500 kV, 600 MW gas turbine with solar and battery, agreement executed. Gas share not given and no document names the project. Watch item named NV Energy queue Company NW Robinson Summit 500 kV. Berkeley Lab row 14056."
+  },
+  "NVE Company NX": {
+   "decision": "watch",
+   "record_id": "us-nv:plant:monitor-7",
+   "plant_id": "",
+   "evidence": "White Pine County, Robinson Summit 500 kV, 600 MW gas turbine with solar and battery, agreement executed. Gas share not given and no document names the project. Watch item named NV Energy queue Company NX Robinson Summit 500 kV. Berkeley Lab row 14057."
+  },
+  "NVE Company NV": {
+   "decision": "watch",
+   "record_id": "us-nv:plant:monitor-8",
+   "plant_id": "",
+   "evidence": "Humboldt County, Valmy 345 kV, 600 MW gas turbine with solar and battery, agreement executed. Gas share not given and no document names the project. Watch item named NV Energy queue Company NV Valmy 345 kV. Berkeley Lab row 14055."
+  },
+  "NVE Company QF": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000104045",
+   "evidence": "Humboldt County, Valmy 345 kV, 218.3 MW gas turbine, in service wanted November 18, 2026. This is one of the two North Valmy peakers (GT1 and GT2). Berkeley Lab row 14116. The queue size differs from GEM's 205.5 MW; see the question on North Valmy."
+  },
+  "NVE Company QG": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000104045",
+   "evidence": "Humboldt County, Valmy 345 kV, 218.3 MW gas turbine, in service wanted November 18, 2026. This is one of the two North Valmy peakers (GT1 and GT2). Berkeley Lab row 14117. The queue size differs from GEM's 205.5 MW; see the question on North Valmy."
+  },
+  "N-C NC5-002": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "Navajo-Crystal request NC5-002, 499 MW, Clark County, South Crystal 525 kV switchyard, requested May 26, 2017. The Navajo-Crystal list gives its type as N/A T-T, a transmission-to-transmission request, not a generator. The Berkeley Lab file row 13178 shows fuel as Other. Source: Navajo-Crystal Interconnection Queue Status as of July 14, 2026."
+  },
+  "NVE 26-00450": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000402274",
+   "evidence": "Not on the needs_answer list because it is newer than the Berkeley Lab file. Lyon/NV Walker River 345kV, 401.51 MW, 12/1/2029, Gas Turbine, In Study. NV Energy's plan calls Walker River the former Fort Churchill substation, and the plan's Fort Churchill Additions 1, 2 and 3 are 401, 401 and 421 MW, so this is the Fort Churchill power station additions already in GEM."
+  },
+  "NVE 26-00462": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000402274",
+   "evidence": "Not on the needs_answer list because it is newer than the Berkeley Lab file. Lyon/NV Walker River 345kV, 401.51 MW, 12/1/2030, Gas Turbine, In Study. NV Energy's plan calls Walker River the former Fort Churchill substation, and the plan's Fort Churchill Additions 1, 2 and 3 are 401, 401 and 421 MW, so this is the Fort Churchill power station additions already in GEM."
+  },
+  "NVE 26-00463": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000402274",
+   "evidence": "Not on the needs_answer list because it is newer than the Berkeley Lab file. Lyon/NV Walker River 345kV, 436.52 MW, 12/1/2031, Gas Turbine, In Study. NV Energy's plan calls Walker River the former Fort Churchill substation, and the plan's Fort Churchill Additions 1, 2 and 3 are 401, 401 and 421 MW, so this is the Fort Churchill power station additions already in GEM."
+  },
+  "NVE 26-00448": {
+   "decision": "add",
+   "record_id": "us-nv:new:nv-energy-queue-26-00448-valmy-345-kv-power-station",
+   "plant_id": "",
+   "evidence": "Valmy 345 kV, 250.67 MW natural gas, July 30, 2026, newer than the Berkeley Lab file."
+  },
+  "NVE 26-00472": {
+   "decision": "watch",
+   "record_id": "us-nv:plant:monitor-4",
+   "plant_id": "",
+   "evidence": "Mackay 345 kV, 569 MW, probable refiling of 25-00430; watch item."
+  },
+  "NVE 26-00507": {
+   "decision": "add",
+   "record_id": "us-nv:new:nv-energy-queue-26-00507-pabco-69-kv-power-station",
+   "plant_id": "",
+   "evidence": "Pabco 69 kV, 95 MW natural gas, July 30, 2026."
+  }
+ },
+ "ids_followup": {
+  "6510": {
+   "decision": "below_threshold",
+   "evidence": "EIA-860M for October 2026, sheet Operating: Brunswick Carson City, three diesel units of 2.0 MW each, built in 1960, planned retirement 2028. The total is 6 MW, far under 50 MW. The 2026 NV Energy plan also names a Brunswick Diesel Plant, which the plan agent settles.",
+   "gem_plant_id": ""
+  },
+  "57348": {
+   "decision": "below_threshold",
+   "evidence": "EIA-860M for October 2026, sheet Operating: CityCenter Central Plant Cogen Units, two gas turbines of 4.3 MW each in Clark County. The total is 8.6 MW, under 50 MW.",
+   "gem_plant_id": ""
+  },
+  "55642": {
+   "decision": "not_a_current_project",
+   "evidence": "EIA-860M for October 2026, sheet Canceled or Postponed: Moapa Paiute Energy Center, three 212 MW turbines and a 574 MW steam unit, owner Calpine. An EJMap facility page lists it as closed with all four units withdrawn. The project dates from the early 2000s, and GEM tracks cancelled units only from 2020. No newer filing was found.",
+   "gem_plant_id": ""
+  },
+  "55494": {
+   "decision": "retired_before_2020",
+   "evidence": "EIA-860M for October 2026, sheet Retired: Tri Center Naniwa Energy in Storey County, six gas turbines of 62 to 64 MW. Two retired in 2008 and four in 2017. GEM tracks retirements from 2020 forward, so none is added.",
+   "gem_plant_id": ""
+  },
+  "2326": {
+   "decision": "retired_before_2020",
+   "evidence": "EIA-860M for October 2026, sheet Retired: Sunrise in Clark County, units retired in 2011.",
+   "gem_plant_id": ""
+  },
+  "6514, 6509, 6530, 6533": {
+   "decision": "retired_before_2020",
+   "evidence": "EIA-860M for October 2026, sheet Retired: Gabbs (2013), Battle Mountain (2011), Valley Road (2011) and Winnemucca (2011). All are diesel or small turbine units retired before 2020.",
+   "gem_plant_id": ""
+  },
+  "8224": {
+   "decision": "already_in_gem",
+   "evidence": "EIA-860M for October 2026, sheet Planned: North Valmy generators CT3 and CT4, 208 MW each, planned 2028. These are North Valmy GT1 and GT2 in GEM. The per-plant agent handles capacity and status.",
+   "gem_plant_id": "L100000104045"
+  },
+  "Sierra Club list: NPC CT1, SPPC CT1, NPC CT2, NPC CT3": {
+   "decision": "resource_plan_item",
+   "evidence": "The Sierra Club list is reference only and is not cited. The four rows look like unsited combustion turbine blocks of NV Energy's resource plan (840, 420, 420 and 4,596 MW). They name no site. The plan agent settles them against the 2026 NV Energy plan.",
+   "gem_plant_id": ""
+  },
+  "54271, 55841, 56224": {
+   "decision": "already_in_gem",
+   "evidence": "Saguaro, Silverhawk and TS Power Plant are in GEM. Their EIA questions are answered in the per-plant files.",
+   "gem_plant_id": ""
+  }
+ },
+ "data_centers": {
+  "amazon-amazon-data-services-inc": {
+   "decision": "add",
+   "record_id": "us-nv:new:amazon-tahoe-reno-data-center-power-station",
+   "plant_id": "",
+   "note": "Permit AP7374-4768 issued March 3, 2026: 358 diesel generators, 1,212.8 MW.",
+   "checked": "2026-12-10"
+  },
+  "colovore-reno-1-llc-colovore-reno-1-llc": {
+   "decision": "below_threshold",
+   "record_id": "",
+   "plant_id": "",
+   "note": "Class II permit AP7374-5002 issued January 26, 2026 lists 5 generators at 3,490 kW, 17.45 MW. The permit text is at the state record for facility A2675.",
+   "checked": "2026-12-10"
+  },
+  "former-elko-powerhouse-s-former-elko-pow": {
+   "decision": "no_generators",
+   "record_id": "",
+   "plant_id": "",
+   "note": "A state record for a former Elko powerhouse soil cleanup, class 3, with one document on file and no engines or turbines. It is not a data center. Elko County and City of Elko planning agendas were not needed: the state record shows a soil cleanup case, not a data center or a generator site.",
+   "checked": "2026-12-10"
+  },
+  "mecp1-rno1-mecp1-rno1": {
+   "decision": "add",
+   "record_id": "us-nv:new:mecp1-reno-1-data-center-power-station",
+   "plant_id": "",
+   "note": "Permit AP7374-4772: 126 diesel generators of 4,706 horsepower, capacity blank.",
+   "checked": "2026-12-10"
+  },
+  "novva-reno-novva-reno": {
+   "decision": "add",
+   "record_id": "us-nv:new:novva-reno-data-center-power-station",
+   "plant_id": "",
+   "note": "Permit AP7374-4667: 40 generators of 4,332 horsepower and one 1,391 kW house generator.",
+   "checked": "2026-12-10"
+  },
+  "novva-reno-llc-novva-reno-llc": {
+   "decision": "add",
+   "record_id": "us-nv:new:novva-reno-data-center-power-station",
+   "plant_id": "",
+   "note": "Name change amendment of March 2025 for the same permit as NOVVA Reno; covered by the same add.",
+   "checked": "2026-12-10"
+  },
+  "nexus-fulcrum-llc-100-nexus-fulcrum-powe": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100001084862",
+   "note": "The 510.3 MW gas plant is in GEM. The state record for facility A0921 holds the plant permits and is read by the per plant agent. Switch own diesel backup fleets are proposed as separate adds.",
+   "checked": "2026-12-10"
+  },
+  "peru-ridge-technology-pa-peru-ridge-tech": {
+   "decision": "add",
+   "record_id": "us-nv:new:peru-ridge-data-center-backup-power-station",
+   "plant_id": "",
+   "note": "The Peru Ridge application package, PDF page 8, lists 82 diesel backup engines of 3.0 MW, 246 MW, and 2 substation engines, 248.5 MW in all, proposed as a separate backup plant.",
+   "checked": "2026-12-10"
+  },
+  "fleet-data-centers-100-peru-ridge-self-g": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100001090338",
+   "note": "GEM 218 MW matches 136 Jenbacher engines of about 1.6 MW in the application. The backup fleet is a separate add.",
+   "checked": "2026-12-10"
+  },
+  "rno-018-rno-018": {
+   "decision": "no_generators",
+   "record_id": "",
+   "plant_id": "",
+   "note": "Microsoft surface area disturbance permit only, class SAD; no engines. Microsoft also appears in the Storey County planning list of December 3, 2026 for a data center at 425 Battery Blvd with no generator named. Storey County planning records were opened: the December 3, 2026 planning agenda names the Microsoft data center at 425 Battery Blvd with no generator.",
+   "checked": "2026-12-10"
+  },
+  "silver-slate-llc-silver-slate-llc": {
+   "decision": "add",
+   "record_id": "us-nv:new:silver-slate-data-center-power-station",
+   "plant_id": "",
+   "note": "Permit AP7374-4057 and the Class I permit AP7374-4671 of December 9, 2025; at least 144 diesel generators, ratings redacted.",
+   "checked": "2026-12-10"
+  },
+  "silver-slate-llc-silver-slate-llc-2": {
+   "decision": "add",
+   "record_id": "us-nv:new:silver-slate-data-center-power-station",
+   "plant_id": "",
+   "note": "Addendum 2 of the Class I application AP7374-4672; covered by the same add.",
+   "checked": "2026-12-10"
+  },
+  "silver-slate-silver-slate-llc": {
+   "decision": "add",
+   "record_id": "us-nv:new:silver-slate-data-center-power-station",
+   "plant_id": "",
+   "note": "Class I permit AP7374-4671 and its surface disturbance form; covered by the same add.",
+   "checked": "2026-12-10"
+  },
+  "south-valley-technology-south-valley-tec": {
+   "decision": "add",
+   "record_id": "us-nv:new:south-valley-data-center-backup-power-station",
+   "plant_id": "",
+   "note": "Application AP73745094: 106 diesel backup engines of 3.0 MW, 318 MW, plus 2 substation engines, 320.5 MW in all, proposed as a separate backup plant. The 4 black start engines belong to the prime plant.",
+   "checked": "2026-12-10"
+  },
+  "fleet-data-centers-100-south-valley-powe": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100001090335",
+   "note": "GEM 144 MW matches 90 Jenbacher engines of about 1.6 MW. The backup fleet is a separate add.",
+   "checked": "2026-12-10"
+  },
+  "copia-power-devco-llc-10-mason-valley": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100001080993",
+   "note": "The 500 MW plant is in GEM. No state or county air permit exists for it, and the Lyon County commission held a data center ordinance workshop on August 3, 2026. No backup engine fleet was found.",
+   "checked": "2026-12-10"
+  }
+ },
+ "irp_plans": {
+  "plan Nevada Power Company and Sierra Pacific Power Company (NV Energy)": {
+   "status": "read",
+   "how": "Read NV Energy's own text copies. Volumes 2 to 10 were read in full at the application, summary, testimony, supply plan, generation, economic analysis and gas supply parts, and the Table GEN-1 picture on Volume 8 page 12 was opened as an image. Volumes 11 to 41 were not read from start to end: every page was searched for gas, oil, combustion turbine, peaker, conversion, portfolio and the name of every NV Energy plant, and only the pages that matched were read. Every alternative portfolio, Obsidian, Ward, Wildhorse, Granite, Burro, No Open Position and Low Carbon, was checked for the site and size of each gas addition.",
+   "found": "The preferred Obsidian plan adds three gas projects at Fort Churchill: 401 MW in June 2030, 401 MW in June 2031 and 421 MW in June 2032, all matched to GEM Fort Churchill Additions 1 to 3. The approved Valmy peakers (two units of about 200 MW, June 2028) match GEM North Valmy GT1 and GT2. No gas site outside Fort Churchill and Valmy is named. One unsited 2034 placeholder is a watch item.",
+   "read": [
+    "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-2.pdf",
+    "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-3.pdf",
+    "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-4.pdf",
+    "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-5.pdf",
+    "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-6.pdf",
+    "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-7.pdf",
+    "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf",
+    "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-9.pdf",
+    "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-10.pdf",
+    "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-41.pdf"
+   ],
+   "date": "2026-12-10",
+   "evidence": "Volume 2 pages 43 to 45 and 100 to 102 name the Obsidian plan with Fort Churchill Additions 1, 2 and 3 and the table of 802 MW aeroderivative and 421 MW frame turbines by year. Volume 8 pages 5 to 8 describe all five plans, pages 22 to 30 describe each Fort Churchill project with turbine counts, costs and schedules, and page 16 describes the Valmy Simple-Cycle Plant. Table GEN-1, page 12, lists every existing unit with planning retirement dates. Volume 9 page 124 says all new thermal in the Wildhorse case is at Fort Churchill.",
+   "pages": "Volume 1 all 22 pages; Volume 2 pages 4 to 7, 10, 31, 36, 38 to 56, 64 to 72, 91, 95 to 109, 228, 243, 246; Volume 8 pages 5 to 54, 57, 58, 64, 89 to 164 by match; Volume 9 pages 5 to 51, 70 to 73, 95 to 162 by match; Volume 6 pages 3 to 46 by match; full page lists are in batches/us-nv/harvest/plan_reads/nv-energy-2026.json.",
+   "read_by_hand": "All text volumes loaded. Table GEN-1 (Volume 8 page 12) is a picture and was read by eye. The Volume 10 table pictures on pages 2 to 18 were not opened because Volume 8 page 12 carries the same summary; the unit by unit confidential table GEN-1 is redacted.",
+   "newer_checked": "The 2026 plan filed May 6, 2026 is the newest. The commission must rule by December 2, 2026. The 2024 plan and its 2025 first amendment are read by another task.",
+   "names_checked": [
+    "Fort Churchill Generation Station (Volume 2 page 45): the existing GEM plant Fort Churchill power station, L100000402274. The three Additions are GEM units Addition 1, 2 and 3 - Peaker.",
+    "Fort Churchill Aeroderivative Plant (Volume 4 page 82) and Fourt Churchill Generation Station (Volume 6 page 46): the same Fort Churchill Additions 1 and 2. Fourt is a spelling slip in the plan.",
+    "Valmy Simple Cycle Plant (Volume 2 page 65, Volume 8 pages 16 and 38): GEM North Valmy Station GT1 and GT2, L100000104045. The plan calls them Valmy Units 3 and 4.",
+    "Brunswick Diesel Plant (Volume 8 page 9): six megawatts, three diesel engines in Carson City, black start unit. Below the 50 MW threshold, so no GEM record is needed and none is proposed.",
+    "Silverhawk Peaker Project: built, in service 2024, GEM Silverhawk power station units 3 and 4. Not a gap.",
+    "Desert Star: searched all 41 volumes. The plan does not name it, so it is not a NV Energy owned plant and the plan says nothing about a 2027 retirement. Nevada Cogeneration Associates, Apex, Western 102 and Saguaro are also third party plants; only Saguaro appears, as a transmission interconnection agreement (Volume 9 page 70)."
+   ],
+   "additions": [
+    {
+     "what": "Fort Churchill Additions 1, 401 MW nominal, June 2030",
+     "plant_id": "L100000402274"
+    },
+    {
+     "what": "Fort Churchill Additions 2, 401 MW nominal, June 2031",
+     "plant_id": "L100000402274"
+    },
+    {
+     "what": "Fort Churchill Additions 3, 421 MW nominal, June 2032",
+     "plant_id": "L100000402274"
+    },
+    {
+     "what": "Valmy Simple-Cycle Plant, two units of about 200 MW, June 2028",
+     "plant_id": "L100000104045"
+    }
+   ],
+   "options": [
+    {
+     "what": "Ward plan, the alternate: 601 MW aeroderivative in 2030, 421 MW frame in 2031 and 421 MW frame in 2032, all at Fort Churchill",
+     "why_not": "An alternative plan the company does not request. The site is already in GEM, so nothing to add."
+    },
+    {
+     "what": "Wildhorse plan: eight aeroderivative turbines in 2030, four frame turbines in 2031, two frame turbines in 2032",
+     "why_not": "An alternative plan, all at Fort Churchill. The site is already in GEM."
+    },
+    {
+     "what": "No Open Position plan: the Wildhorse gas plus 421 MW of frame turbines in 2032",
+     "why_not": "An alternative plan, at Fort Churchill. The site is already in GEM."
+    },
+    {
+     "what": "Granite and Burro cases (a small combined cycle in 2032, eight aeroderivative turbines in 2029)",
+     "why_not": "Test cases that the plan does not select, with no site beyond Fort Churchill."
+    },
+    {
+     "what": "Future 2034 firm capacity placeholder with $13.041 million of early funding",
+     "why_not": "No site or size. Proposed as a watch item with watch case not_committed."
+    },
+    {
+     "what": "Brunswick Diesel Plant, 6 MW, Carson City",
+     "why_not": "Below the 50 MW threshold: a 6 MW diesel plant in Carson City."
+    }
+   ]
+  },
+  "plan NV Energy, 2024 plan and first amendment (superseded, read for the gas units it approved)": {
+   "status": "read",
+   "how": "Read the three commission volumes of the 2025 first amendment from scans by character recognition, with the generating unit table viewed as an image. The original 2024 plan volumes are held in the commission harvest only as cover pages of text, so they were not read page by page; the gas units the 2024 plan approved were taken from the final order coverage in a press release and a trade article. Volume 3 of the amendment is a scan with no text layer whose address never passed the verifier; it was read by character recognition only and is not cited anywhere in this batch.",
+   "found": "The first amendment approves no gas unit. It is a request for one 150 MW battery contract. The gas units the 2024 plan approved are the two North Valmy turbines (December 20, 2024 final order) and, from a 2023 order, the 400 MW Silverhawk peaker, now operating as Silverhawk 3 and 4. Alternatives are the Base Case and the Dodge Flat Plan, which differ only by the battery.",
+   "read": [
+    "https://puc-onbase.nv.gov/api/Document/ATA3XoUU8RS7VSJhxMxvztmRShvff9GGc9aQ1juRV%C3%892sLllJzxwhcT6oWXZ5h8P3o%C3%89IPTH7B%C3%89%C3%89Gv9731kQ%C3%81A01A%3D/",
+    "https://puc-onbase.nv.gov/api/Document/AQfYkcLDJuF%C3%81hXX3zONSIRWBWZq5Sf%C3%89CVPqA7cZkYcvPyXrxCXwJFzSxDibPCRr7EKmugWVzRpBGiFWZQTa1HFY%3D/",
+    "https://puc-onbase.nv.gov/api/Document/ATTMCVXY%C3%81gQXJe91riu1gcVL6N8RHxvgrmfwFkDcX%C3%89ggrmnIzZfa3Puw%C3%89EmjPXoGABlV4DGUYHvd4VhY%C3%898SrO6c%3D/",
+    "https://www.swenergy.org/nevada-public-utilities-commission-authorizes-more-gas/",
+    "https://www.power-eng.com/gas/turbines/nevada-regulators-approve-400-mw-gas-fired-peaker/"
+   ],
+   "date": "2026-12-10",
+   "evidence": "The commission's three volumes of the first amendment (docket 25-10028, filed October 27 and 28, 2025) were read from scans that had to be read by character recognition, so page numbers are PDF page numbers of the scan; the printed stamp on each page is one lower. Volume 1 (260 pages): application, narrative, testimony. The amendment asks for one thing only, a 4-hour 150 MW battery contract at Dodge Flat in Washoe County for July 1, 2027 (pages 12, 19, 23 to 27). It approves no gas unit and no gas change. Gas appears only as existing fleet, price forecasts and placeholder firm dispatchable gas turbines that the model may choose: Base Case 210 MW and 419 MW gas turbine placeholders from 2039, 628 MW in 2045, 3,352 MW of turbines and 1,200 MW of combined cycle in 2050 (pages 84 to 93). The Dodge Flat Case and Dodge Flat Plan reach the same total of firm dispatchable placeholders (pages 89 to 93, 102, 103). Existing gas capacity in the plan is 7,248 MW in 2030 falling to 851 MW by 2050 (pages 88 and 102). Volume 2 (341 pages): load forecast LF-1 (pages 4 to 85), the battery contract exhibits (pages 87 to 322) and the generating unit table GEN-1 (pages 323 to 341, read as images). GEN-1 page 1 (PDF page 325) lists the fleet with in-service and planned retirement years: Valmy 1 and 2 coal retire in 2025, Brunswick diesel 5 MW retires in 2028, Fort Churchill 1 and 2 and Tracy 3 retire in 2038, Tracy 4 and 5 and Tracy 8, 9 and 10 in 2049 and 2048, Silverhawk 3 and 4 (218 and 224 MW net, in service 2024) retire in 2054, Clark 4 in 2035, Clark 5 and 6 in 2044, Clark 7 to 9 in 2043, Clark 11 to 22 in 2049, Harry Allen 3 and 4 in 2046, Sun Peak 3 to 5 in 2041. Volume 3 (243 pages): technical appendices ECON-1 to ECON-9 (pages 2 to 243): notice, model description, average generation costs by unit, production cost summaries, loads and resources tables and candidate resource tables. The pages are redacted number tables; they list Valmy 3 and Valmy 4 as modeled units from the redacted cost tables (pages 20 to 24) but give no capacity or site detail. The amendment does not contain the original 2024 plan. The two Valmy gas turbines were approved by the commission's final order on the 2024 plan on December 20, 2024, according to a press release of the Southwest Energy Efficiency Project of that date. The 400 MW Silverhawk peaker was approved in March 2023 and is built as Silverhawk units 3 and 4 (GEN-1 lists them in service 2024).",
+   "pages": {
+    "volume 1 (commission scan)": "12, 19, 23 to 27, 29 to 35, 77 to 93, 102, 103, 108",
+    "volume 2 (commission scan)": "4 to 10, 325 to 341",
+    "volume 3 (commission scan)": "4, 14 to 24, 39 to 47, 50 to 54"
+   },
+   "read_by_hand": "Commission scans were read page by page from character recognition text, and the unit table page was viewed as an image.",
+   "newer_checked": "The 2026 joint plan (docket 26-05007, filed May 6, 2026) is newer and is read by another part of this task. This 2024 plan and its first amendment are older and are read only for the gas units they approved.",
+   "names_checked": [
+    "Silverhawk 3 and 4: the 400 MW peaker approved March 2023, built, in GEM as operating units 3 and 4",
+    "North Valmy two gas turbines: approved in the December 2024 final order, in GEM as pre-construction units GT1 and GT2",
+    "North Valmy units 1 and 2 gas conversion: in GEM as timepoint 2 units",
+    "No other gas unit is approved in the amendment"
+   ],
+   "additions": [
+    {
+     "what": "North Valmy simple cycle peakers, two units of about 200 MW, approved December 20, 2024",
+     "plant_id": "L100000104045"
+    },
+    {
+     "what": "Silverhawk 400 MW peaker, approved in 2023, now Silverhawk units 3 and 4",
+     "plant_id": "L100000401584"
+    }
+   ],
+   "options": []
+  },
+  "plan Los Angeles Department of Water and Power": {
+   "status": "read",
+   "how": "Searched every page of the 667 page LA100 Plan for Nevada, Apex, Mohave, Clark County, Las Vegas and the other Nevada plant names and read each page that matched, including Appendix E pages 539 to 549. The plan was not read from start to end.",
+   "found": "LADWP buys all of the output of Apex Generating Station in Clark County, which GEM already has. The plan builds no Nevada gas and converts or retires all gas by 2035 in its preferred pathway.",
+   "read": [
+    "https://www.ladwp.com/sites/default/files/2026-06/LA100%20Planr.pdf"
+   ],
+   "date": "2026-12-10",
+   "evidence": "Read the LA100 Plan (667 pages) by searching every page for Nevada, Apex, Mohave, Clark County, Las Vegas, Harry Allen, Chuck Lenzie, Silverhawk, Eldorado and out-of-basin, and reading each page that matched: PDF pages 8, 21, 22, 46, 73, 132, 193 to 196, 235, 244, 258, 259, 285, 377, 392, 539 to 549, 554, 574 to 577. The only Nevada gas plant is Apex Generating Station in Clark County. Appendix E page 543 says the Southern California Public Power Authority bought Apex on March 26, 2014 and LADWP is the sole participant and purchaser of its power. Table E-2 on page 544 lists Apex units 1A and 1B at 203,150 kW and the steam unit at 237,600 kW generator nameplate, a net maximum capacity of 577,500 kW and a net dependable capacity of 482,600 kW, in service 2003. Page 543 describes two 7FA.03 gas turbines and one D-11 steam turbine. The plan builds no Nevada gas. The LA100 Pathway retires or converts all natural gas generation, in-basin and out-of-basin, to green hydrogen by 2035 (pages 46, 285, 377). The SB100 Benchmark, a comparison case only, keeps out-of-basin gas running through 2045 (page 132). Other Nevada resources are Hoover Dam hydro, Moapa Southern Paiute Solar and a Nevada geothermal portfolio (pages 21, 22, 73, 194, 196). Mohave is a shut-down coal plant, closed in 2005 (pages 485, 546, 574). Intermountain Power Project is in Utah.",
+   "pages": {
+    "LA100 Plan": "8, 21, 22, 46, 73, 132, 193 to 196, 235, 244, 258, 259, 285, 377, 392, 539 to 549, 554, 574 to 577"
+   },
+   "read_by_hand": "Commission scans were read page by page from character recognition text, and the unit table page was viewed as an image.",
+   "newer_checked": "The LA100 Plan signed in January 2026 is the newest. LADWP says its advisory group started the next update on August 13, 2026.",
+   "names_checked": [
+    "Apex Generating Station, Clark County: in GEM as Apex generating station L100000402050, operating combined cycle unit CC1 at 601 MW",
+    "No other LADWP Nevada gas or oil resource in the plan",
+    "Chuck Lenzie, Harry Allen, Silverhawk and Higgins are not named in the plan"
+   ],
+   "additions": [],
+   "options": []
+  }
+ },
+ "dedup": {
+  "us-nv:new:amazon-tahoe-reno-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Amazon's 358 diesel backup generators under permit AP7374-4768, facility A2648. Nexus Fulcrum is a 510 MW gas prime plant for Switch with its own permit A0921 and Siemens turbines; Western 102 and Tracy are utility and mine plants with their own permits. None holds diesel backup engines. The other Tahoe Reno Industrial Center adds in this batch are different permit holders with their own state facility numbers and addresses: Amazon A2648 at 3800 Peru Drive, Vantage A2540, MECP1 A2652 at 3000 USA Parkway, NOVVA A2569 at 3399 Peru Drive, Silver Slate A2164 at 7400 USA Parkway, Switch A1896 at 1 Superloop Circle, South Valley A2745 at 8990 USA Parkway and Peru Ridge A2622 at 2220 Peru Drive. The Wildhorse and Mackay queue requests are grid generators with no site named, not data center fleets."
+  },
+  "us-nv:new:south-valley-data-center-backup-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Same site as GEM's South Valley power station, L100001090335, but not the same plant: GEM's record is the 144 MW prime plant of 90 Jenbacher gas engines, and this record is only the 106 diesel backup engines and 2 substation engines in the same application, so nothing is counted twice. Nexus Fulcrum is a 510 MW gas prime plant for Switch with its own permit A0921 and Siemens turbines; Western 102 and Tracy are utility and mine plants with their own permits. None holds diesel backup engines. The other Tahoe Reno Industrial Center adds in this batch are different permit holders with their own state facility numbers and addresses: Amazon A2648 at 3800 Peru Drive, Vantage A2540, MECP1 A2652 at 3000 USA Parkway, NOVVA A2569 at 3399 Peru Drive, Silver Slate A2164 at 7400 USA Parkway, Switch A1896 at 1 Superloop Circle, South Valley A2745 at 8990 USA Parkway and Peru Ridge A2622 at 2220 Peru Drive. The Wildhorse and Mackay queue requests are grid generators with no site named, not data center fleets."
+  },
+  "us-nv:new:peru-ridge-data-center-backup-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Same site as GEM's Peru Ridge self-generation power station, L100001090338, but not the same plant: GEM's record is the 218 MW prime plant of 136 Jenbacher gas engines, and this record is only the 82 diesel backup engines and 2 substation engines in the same application, so nothing is counted twice. Nexus Fulcrum is a 510 MW gas prime plant for Switch with its own permit A0921 and Siemens turbines; Western 102 and Tracy are utility and mine plants with their own permits. None holds diesel backup engines. The other Tahoe Reno Industrial Center adds in this batch are different permit holders with their own state facility numbers and addresses: Amazon A2648 at 3800 Peru Drive, Vantage A2540, MECP1 A2652 at 3000 USA Parkway, NOVVA A2569 at 3399 Peru Drive, Silver Slate A2164 at 7400 USA Parkway, Switch A1896 at 1 Superloop Circle, South Valley A2745 at 8990 USA Parkway and Peru Ridge A2622 at 2220 Peru Drive. The Wildhorse and Mackay queue requests are grid generators with no site named, not data center fleets."
+  },
+  "us-nv:new:switch-las-vegas-data-center-backup-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Las Vegas generating station, L100000402120, shares only the words Las Vegas: it is NV Energy's combined cycle plant in North Las Vegas, while this record is Switch's diesel backup fleet at 7135 South Decatur Boulevard under Clark County permit source 16304. The Pabco and Saguaro queue requests are grid generators elsewhere in Clark County."
+  },
+  "us-nv:new:vantage-tahoe-reno-nv1-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Vantage NV1 diesel backup fleet under permit AP7374-4749, facility A2540, southeast of USA Parkway and Electric Avenue. Nexus Fulcrum is a 510 MW gas prime plant for Switch with its own permit A0921 and Siemens turbines; Western 102 and Tracy are utility and mine plants with their own permits. None holds diesel backup engines. The other Tahoe Reno Industrial Center adds in this batch are different permit holders with their own state facility numbers and addresses: Amazon A2648 at 3800 Peru Drive, Vantage A2540, MECP1 A2652 at 3000 USA Parkway, NOVVA A2569 at 3399 Peru Drive, Silver Slate A2164 at 7400 USA Parkway, Switch A1896 at 1 Superloop Circle, South Valley A2745 at 8990 USA Parkway and Peru Ridge A2622 at 2220 Peru Drive. The Wildhorse and Mackay queue requests are grid generators with no site named, not data center fleets."
+  },
+  "us-nv:new:mecp1-reno-1-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "MECP1 Reno 1 diesel backup fleet under permit AP7374-4772, facility A2652, 3000 USA Parkway. Nexus Fulcrum is a 510 MW gas prime plant for Switch with its own permit A0921 and Siemens turbines; Western 102 and Tracy are utility and mine plants with their own permits. None holds diesel backup engines. The other Tahoe Reno Industrial Center adds in this batch are different permit holders with their own state facility numbers and addresses: Amazon A2648 at 3800 Peru Drive, Vantage A2540, MECP1 A2652 at 3000 USA Parkway, NOVVA A2569 at 3399 Peru Drive, Silver Slate A2164 at 7400 USA Parkway, Switch A1896 at 1 Superloop Circle, South Valley A2745 at 8990 USA Parkway and Peru Ridge A2622 at 2220 Peru Drive. The Wildhorse and Mackay queue requests are grid generators with no site named, not data center fleets."
+  },
+  "us-nv:new:novva-reno-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "NOVVA Reno diesel backup fleet under permit AP7374-4667, facility A2569, 3399 Peru Drive, 0.3 km from the Nexus Fulcrum point. Nexus Fulcrum is a 510 MW gas prime plant for Switch with its own permit A0921 and Siemens turbines; Western 102 and Tracy are utility and mine plants with their own permits. None holds diesel backup engines. The other Tahoe Reno Industrial Center adds in this batch are different permit holders with their own state facility numbers and addresses: Amazon A2648 at 3800 Peru Drive, Vantage A2540, MECP1 A2652 at 3000 USA Parkway, NOVVA A2569 at 3399 Peru Drive, Silver Slate A2164 at 7400 USA Parkway, Switch A1896 at 1 Superloop Circle, South Valley A2745 at 8990 USA Parkway and Peru Ridge A2622 at 2220 Peru Drive. The Wildhorse and Mackay queue requests are grid generators with no site named, not data center fleets."
+  },
+  "us-nv:new:silver-slate-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Silver Slate diesel backup fleet under permits AP7374-4057 and AP7374-4671, facility A2164, 7400 USA Parkway. Nexus Fulcrum is a 510 MW gas prime plant for Switch with its own permit A0921 and Siemens turbines; Western 102 and Tracy are utility and mine plants with their own permits. None holds diesel backup engines. The other Tahoe Reno Industrial Center adds in this batch are different permit holders with their own state facility numbers and addresses: Amazon A2648 at 3800 Peru Drive, Vantage A2540, MECP1 A2652 at 3000 USA Parkway, NOVVA A2569 at 3399 Peru Drive, Silver Slate A2164 at 7400 USA Parkway, Switch A1896 at 1 Superloop Circle, South Valley A2745 at 8990 USA Parkway and Peru Ridge A2622 at 2220 Peru Drive. The Wildhorse and Mackay queue requests are grid generators with no site named, not data center fleets."
+  },
+  "us-nv:new:switch-tahoe-reno-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Switch's diesel backup fleet under permit AP7375-3672, facility A1896, 1 Superloop Circle. Nexus Fulcrum, 1.3 km away, is Switch's separate 510 MW gas prime plant under facility A0921, so the backup engines are not in that record. The other Tahoe Reno Industrial Center adds in this batch are different permit holders with their own state facility numbers and addresses: Amazon A2648 at 3800 Peru Drive, Vantage A2540, MECP1 A2652 at 3000 USA Parkway, NOVVA A2569 at 3399 Peru Drive, Silver Slate A2164 at 7400 USA Parkway, Switch A1896 at 1 Superloop Circle, South Valley A2745 at 8990 USA Parkway and Peru Ridge A2622 at 2220 Peru Drive. The Wildhorse and Mackay queue requests are grid generators with no site named, not data center fleets."
+  },
+  "us-nv:new:nv-energy-queue-25-00419-tracy-345-kv-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Tracy power station, L100000402275, matches by name and point only because the request connects at the Tracy 345 kV substation and the point was placed there. GEM's Tracy units are operating, and NV Energy's 2026 plan names no new unit at Tracy. The Fort Churchill Additions are requests 26-00450, 26-00462 and 26-00463 at Walker River. Western 102 is a 117.6 MW engine plant for Nevada Gold Mines and Nexus Fulcrum is Switch's 510 MW plant, neither at a 600 MW size."
+  },
+  "us-nv:new:nv-energy-queue-25-00422-harry-allen-red-butte-345-kv-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Harry Allen power station is in Clark County at the Harry Allen substation; these requests are on the Harry Allen to Red Butte line in Lincoln County. The 2026 plan's Obsidian gas additions are all at Fort Churchill. No GEM plant in Lincoln County."
+  },
+  "us-nv:new:nv-energy-queue-25-00426-wildhorse-120-kv-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "No GEM plant connects at Wildhorse 120 kV. Nexus Fulcrum, 510 MW, Peru Ridge, 218 MW, and South Valley, 144 MW, differ in size from 400 MW. The Mackay request is a different point and size. The data center adds in Storey County are diesel backup fleets, not grid requests."
+  },
+  "us-nv:new:nv-energy-queue-25-00430-mackay-345-kv-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "No GEM plant connects at Mackay 345 kV. Nexus Fulcrum, 510 MW, differs from 570 MW and filed its own commission docket 26-06016. Request 26-00472 at the same point is a watch item as a probable refiling of this one. The data center adds in Storey County are diesel backup fleets."
+  },
+  "us-nv:new:nv-energy-queue-26-00448-valmy-345-kv-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "North Valmy GT1 and GT2 are requests Company QF and QG at 218.3 MW for November 2026; this request is 250.67 MW for December 2030, so neither size nor date matches."
+  },
+  "us-nv:new:nv-energy-queue-26-00507-pabco-69-kv-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "No GEM plant connects at Pabco 69 kV. The Clark County plants Clark, Sun Peak, Las Vegas, Saguaro and Nevada Cogeneration have their own operating units and none has a 95 MW request for March 2027."
+  },
+  "us-nv:new:nv-energy-queue-25-00402-saguaro-138-kv-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Saguaro power station, L100000401664, is the operating 127 MW combined cycle plant at the same substation; these are new requests in study for May 2028, so they are not that unit. Company 258 at the same point is a suspended request on the watch list."
+  },
+  "us-nv:new:nv-energy-queue-company-224-harry-allen-500-kv-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Harry Allen power station and Silverhawk share the Harry Allen substation: Silverhawk's peakers are requests Company 230 and 231 at 222 MW for 2024 and Harry Allen's units are operating, while this is a 600 MW hybrid request for December 2030. The other Clark County queue adds, Pabco and Saguaro, are at other substations."
+  },
+  "us-nv:new:nv-energy-queue-company-nq-robinson-summit-500-kv-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "No GEM gas plant is in White Pine County. Requests Company NW and NX at the same point are watch items as possible refilings of this request, not separate adds."
+  }
+ }
+}

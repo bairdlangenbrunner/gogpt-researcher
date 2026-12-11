@@ -1,0 +1,144 @@
+[
+ {
+  "id": "deq-issued-permits",
+  "role": "permit_record",
+  "name": "Idaho DEQ issued permits table (every air permit to construct, Tier I and Tier II operating permit, with the document links; air quality rock crusher and dairy registrations are in the same table)",
+  "url": "https://www.deq.idaho.gov/permits/issued-permits-and-water-quality-certifications/",
+  "what": "Use scopes/us-id/work/permits/<plant_id>.md and _unmatched.md from scopes/us-id/harvest_permits.py. It reads all of DEQ's issued rows (about 1,770 on 2026-12-09, 769 of them air), matches each GEM plant by its hand-checked permit numbers (Bennett Mountain P-2025.0035 and T1-2021.0037, Evander Andrews P-2020.0004 and T1-2019.0037, Langley Gulch P-2009.0092 and T1-2018.0023, Rathdrum P-2014.0014 and T1-2019.0036) and lists every power-like or data center air permit that matches no plant (QLEVR Data Centers Boise P-2026.0025 issued 2026-11-12, Idaho Falls Power P-2023.0039, Pico Energy P-2010.0050, Kootenai Electric Fighting Creek and others). Peregrine, South Hills and the Kindle Energy site have no permit yet. Read 2026-12-09 with no login.",
+  "proof": {
+   "kind": "html",
+   "expect": "Air - Tier I"
+  }
+ },
+ {
+  "id": "deq-leia-documents",
+  "role": "permit_record",
+  "name": "DEQ LEIA document system (permit, statement of basis, permit letter and application PDFs behind each issued row)",
+  "url": "https://www2.deq.idaho.gov/admin/LEIA/api/document/download/9246",
+  "what": "The PDFs behind the issued table. harvest_permits.py opens a LEIA folder through its JSON listing (a session cookie plus the token from api/Security/GetSecurityModel) and downloads the permit and statement of basis of each matched plant and of the first power-like permits that match no plant (api/document/download/<id>). Read 2026-12-09 with no login. The sample is the Bennett Mountain 2026 permit to construct for nine 18 MW engines.",
+  "proof": {
+   "kind": "pdf",
+   "sample": "https://www2.deq.idaho.gov/admin/LEIA/api/document/download/9246"
+  }
+ },
+ {
+  "id": "deq-notices",
+  "role": "permit_notices",
+  "name": "DEQ public comment notices (WordPress posts: draft permits to construct, Tier I renewals, hearings)",
+  "url": "https://www.deq.idaho.gov/wp-json/wp/v2/posts?search=permit%20to%20construct&per_page=5&_fields=id,date,link,title",
+  "what": "harvest_permits.py reads the notice posts through DEQ's WordPress JSON for nine search terms since 2024-01-01 and keeps those about air permits (batches/us-id/harvest/facilities.json notices and _notices.md). Only permits that go to public notice appear. The page https://www.deq.idaho.gov/public-comment-opportunities/ lists the notices open now. The issued table above is the record.",
+  "proof": {
+   "kind": "json",
+   "expect": "link"
+  }
+ },
+ {
+  "id": "ipuc-cases",
+  "name": "Idaho Public Utilities Commission electric cases (certificates for plants, resource plans, power purchase agreements, large loads, tariffs)",
+  "url": "https://puc.idaho.gov/Case/Index/electric?closed=0&pn=1&ps=100&sc=1&sd=1",
+  "what": "Use batches/us-id/harvest/psc_dockets.json and .md from scopes/us-id/harvest_psc.py. It lists the Idaho Power, Avista and PacifiCorp electric cases of 2024, 2025 and 2026, open and closed, plus description searches (data center, large load, natural gas, power plant, generating, peaker, retire, resource plan, tolling), reads each case page and the filed documents of every generation, certificate, plan or large-load case, and the seeds IPC-E-26-04 (South Hills and Peregrine certificates, filed 2026-03-11), IPC-E-25-29 (Bennett Mountain expansion), IPC-E-25-23 (2025 resource plan), IPC-E-25-28, IPC-E-25-08 and IPC-E-26-30. Static pages, no login.",
+  "proof": {
+   "kind": "html",
+   "expect": "IPC-E"
+  }
+ },
+ {
+  "id": "ipuc-case-files",
+  "name": "IPUC filed documents (Laserfiche WebLink at lf-puc.idaho.gov)",
+  "url": "https://lf-puc.idaho.gov/WebLink/ElectronicFile.aspx?docid=156095&dbid=0",
+  "what": "Every document link on a case page is a DocView address on lf-puc.idaho.gov (cite that address); the PDF itself comes from ElectronicFile.aspx?docid=<id>&dbid=0. The sample is the redacted application in IPC-E-26-04. harvest_psc.py reads at most six documents per case (application, orders, notices, company testimony, staff papers); public comments and petitions to intervene are skipped.",
+  "proof": {
+   "kind": "pdf",
+   "sample": "https://lf-puc.idaho.gov/WebLink/ElectronicFile.aspx?docid=156095&dbid=0"
+  }
+ },
+ {
+  "id": "epa-echo",
+  "name": "EPA ECHO air facility list for Idaho electric power facilities",
+  "url": "https://echodata.epa.gov/echo/air_rest_services.get_facilities?output=JSON&p_st=ID&p_sic=4911&p_act=Y",
+  "what": "A cross-check of the permit lists, never a citation for a plant value. get_facilities answers with a query id and get_qid pages through the rows. harvest_permits.py reads the active SIC 4911 facilities (10 on 2026-12-09) and lists any the issued table did not cover.",
+  "proof": {
+   "kind": "json",
+   "expect": "Results"
+  }
+ },
+ {
+  "id": "queues-lbnl",
+  "name": "Berkeley Lab interconnection queue file (Idaho Power, PacifiCorp, Avista and Bonneville entries for Idaho)",
+  "url": "https://emp.lbl.gov/queues",
+  "what": "Read by pull_queues.py --state ID for the entities IP (674 Idaho rows), PacifiCorp (126), Avista (24) and BPA (35) through the file's end of 2025. Requests filed after that are missing, so each utility's own queue below is also read by hand. The gas row to answer first is PacifiCorp T2-040 (Power County, 400 MW, active, queued 2025-09-10), which sits next to the Power County Plant lead, and C4-030 (Power County, 400 MW, withdrawn).",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "queues-idaho-power",
+  "name": "Idaho Power generator interconnection queue (OASIS) and redacted study reports",
+  "url": "https://idahopower.com/about-us/working-with-us/generator-interconnection/generator-interconnection-study-reports/",
+  "what": "The queue itself is on OATI OASIS (https://www.oasis.oati.com/ipco/), a script page. The public file is the list of redacted study reports on idahopower.com (each PDF names the request number, megawatts, fuel and point of interconnection). Answer under queues as market Idaho Power: open the study report page and the OASIS queue and list every gas or oil request, or write that none is posted.",
+  "proof": {
+   "kind": "html",
+   "expect": "Redacted"
+  },
+  "human_wall": "The OASIS queue page for Idaho Power needs a browser session and no script reaches its table. A person opens https://www.oasis.oati.com/ipco/ (Generator Interconnection, Queue) and lists every gas or oil request in the queue with its number, megawatts, point of interconnection and date, then compares the list with the redacted study reports. No script signs in."
+ },
+ {
+  "id": "queues-pacificorp",
+  "name": "PacifiCorp (Rocky Mountain Power) generator interconnection queue (OASIS PPW)",
+  "url": "https://www.oasis.oati.com/PPW/",
+  "what": "PacifiCorp keeps one queue for its three western states on OATI OASIS and posts cluster study reports on its transmission pages. No script reads it. Answer under queues as market PacifiCorp using the Berkeley Lab rows plus a by-hand look at the OASIS page for requests filed after 2025.",
+  "proof": {
+   "kind": "html"
+  },
+  "human_wall": "A person opens PacifiCorp's OASIS queue page (https://www.oasis.oati.com/PPW/) in a browser, filters to Idaho points of interconnection and lists every gas or oil request, or writes that none is posted. The page is a script shell for curl. No script signs in."
+ },
+ {
+  "id": "irp-plans",
+  "name": "Idaho resource plans: Idaho Power 2025 plan, Avista 2025 plan, PacifiCorp 2025 plan and update, and the municipal and cooperative utilities",
+  "url": "https://docs.idahopower.com/pdfs/AboutUs/PlanningForFuture/2025IRP/2025%20IRP%20Final.pdf",
+  "what": "Use scopes/us-id/irp_plans.json, read in full by irp_plans.py. The Idaho Power plan (IPC-E-25-23, acknowledged by Order 36937 on 2026-02-17) names the gas the placeholder units stand for, and the Avista plan (AVU-E-24-13) names a 90 MW gas turbine in Idaho and a Rathdrum upgrade.",
+  "proof": {
+   "kind": "pdf",
+   "sample": "https://docs.idahopower.com/pdfs/AboutUs/PlanningForFuture/2025IRP/2025%20IRP%20Final.pdf"
+  }
+ },
+ {
+  "id": "local-planning-records",
+  "role": "local_records",
+  "name": "County and city meeting records (agendas, packets, minutes, conditional use permits, rezonings, development agreements, data center ordinances)",
+  "url": "https://www.powercounty.gov/AgendaCenter",
+  "what": "Use batches/us-id/harvest/local_records.md from scopes/us-id/harvest_local.py: the Power County Agenda Center, Elmore County commissioner agendas and minutes and planning and zoning agendas (WordPress pages of loose PDFs), the Kuna council agenda and packet archives, Bannock County meetings, the Mountain Home council page and Ada County's commissioner agenda and public hearing file browser (about 1,700 files since 2024; the newest 40 are read each run). Every file since 2024-01-01 is searched for each GEM plant, lead and power or data center term. Opened for every lead and every in-development plant.",
+  "proof": {
+   "kind": "html",
+   "expect": "Agenda"
+  },
+  "human_wall": "Canyon County, Nampa and Caldwell, Kootenai County and Rathdrum, Bonneville County and Idaho Falls, Bingham County and Blackfoot, Cassia County and Burley (the TerraVolt campus near Declo), American Falls and Mountain Home beyond its one council page have no archive a script reaches (cityofnampa.us answers a Cloudflare 403, kcgov.us and bonnevillecountyid.gov do not connect, rathdrum.org fails its TLS name check). A person, or the sweep by hand for the leads in each county only, opens each body's meeting page and searches for the plant or lead name."
+ },
+ {
+  "id": "eia-860m",
+  "name": "EIA-860M newest monthly generator file",
+  "url": "https://www.eia.gov/electricity/data/eia860m/",
+  "what": "Read the Operating, Planned, Retired and Canceled or Postponed sheets for Idaho in the newest file (work/eia/) and account for every gas or oil plant of 50 MW or more that GEM does not list.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "data-centers",
+  "name": "Idaho data center gas generation and backup fleets",
+  "url": "https://cleanview.co/data-centers/idaho",
+  "what": "Use work/permits/_data_centers.md from data_center_fleets.py --state Idaho, then the news and filings for the Rhea data center on BLM land in southern Ada County (gas plant of up to about 450 MW in the early design), the Gemstone campus at Kuna, the TerraVolt campus near Declo in Cassia County (200 to 240 MW behind the meter) and QLEVR Data Centers in Boise (air permit P-2026.0025). Cleanview is a lead site and never the only support for a value.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "state-news",
+  "name": "Idaho news for power plant and data center announcements (Idaho Capital Sun, Idaho Statesman, East Idaho News, Idaho Press, Post Register, Coeur d'Alene Press)",
+  "url": "https://idahocapitalsun.com/?s=natural+gas",
+  "what": "Search each for gas plant, power plant, data center and generator since 2024-01-01 and chase every story to the primary document.",
+  "proof": {
+   "kind": "html"
+  }
+ }
+]

@@ -1,0 +1,115 @@
+{
+ "meta": {
+  "plant_id": "L100001082563",
+  "plant_name": "NIPSCO 2024 IRP power station 1",
+  "state": "Indiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T22:48:58-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001092948",
+   "unit_name": "1 IRP",
+   "findings": {
+    "Status Detail": {
+     "value": "December 2024: NIPSCO filed its 2024 resource plan with the Indiana Utility Regulatory Commission on December 9, 2024. The plan lists a new gas combined cycle plant of 1,950 MW and a gas peaking plant of 200 MW, built only if new data center load is contracted.",
+     "refs": [
+      "https://www.in.gov/iurc/files/NIPSCO-2024-Integrated-Resource-Plan-Document.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.in.gov/iurc/files/NIPSCO-2024-Integrated-Resource-Plan-Document.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The cover letter on page 1 of the plan is dated December 9, 2024 and is addressed to the commission. The mid-term action table on pages 17 and 18 lists 'Resources planned only if new hyperscaler data center load is contracted' with 'Gas CCGT (1,950 MW)'.",
+     "milestones": [
+      {
+       "status": "announced",
+       "year": 2024,
+       "period": "December",
+       "sources": [
+        "https://www.in.gov/iurc/files/NIPSCO-2024-Integrated-Resource-Plan-Document.pdf"
+       ],
+       "note": "NIPSCO filed the 2024 resource plan on December 9, 2024 (cover letter, page 1)."
+      }
+     ]
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Backup Power",
+    "City",
+    "Start year"
+   ],
+   "notes": "This is a placeholder made from the plan, with no site and no equipment. The plan names no turbine maker and no backup power. I searched the full plan text for a site and found only the Schahfer peaker, which is a different unit."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001092948",
+   "concern_type": "Start year",
+   "question": "Is the start year 2034 or 2035 for this NIPSCO plan unit?",
+   "finding": "The plan's mid-term action table covers 2030 to 2034, and the table after it (pages 17 and 18) says 'by 2035' for Gas CCGT (1,950 MW). The Oil and Gas Watch site shows 2035. GEM shows 2034.",
+   "recommendation": "Change the start year to 2035 if the team follows the 'by 2035' table, otherwise leave 2034.",
+   "note": "Open https://www.in.gov/iurc/files/NIPSCO-2024-Integrated-Resource-Plan-Document.pdf and go to pages 17 and 18. The table titled with the mid-term actions lists the gas resources. These are planned only if new data center load is contracted.",
+   "refs": [
+    "https://www.in.gov/iurc/files/NIPSCO-2024-Integrated-Resource-Plan-Document.pdf"
+   ],
+   "proposed_value": {
+    "Start year": "2035"
+   }
+  },
+  {
+   "gem_unit_id": "G100001092948",
+   "concern_type": "location",
+   "question": "Where is this NIPSCO plan unit sited?",
+   "finding": "The plan names no site for it. GEM's point is a placeholder. NIPSCO's later filing for an 859 MW plant at its Malden site shows a different project.",
+   "recommendation": "Leave the point and leave City blank until NIPSCO names a site.",
+   "note": "I read the plan at https://www.in.gov/iurc/files/NIPSCO-2024-Integrated-Resource-Plan-Document.pdf and found no site for this resource, so City, Local area and Major area stay blank.",
+   "refs": [],
+   "proposed_value": {}
+  },
+  {
+   "gem_unit_id": "G100001092948",
+   "concern_type": "Capacity (MW)",
+   "question": "Does the 1,091 MW unit now overlap the 859 MW Malden project?",
+   "finding": "The Status Detail says NIPSCO submitted an 859 MW plant at its Malden site to the grid operator, and GEM reduced this unit from 1,950 to 1,091 MW. A web search found an infrasure.ai entry for the Malden project in the MISO queue and a GEM wiki page for it, which I may not cite.",
+   "recommendation": "Check that a separate Malden record exists and keep this unit at 1,091 MW.",
+   "note": "I did not open the MISO queue entry. The plan table is at https://www.in.gov/iurc/files/NIPSCO-2024-Integrated-Resource-Plan-Document.pdf page 17 to 18 with 1,950 MW.",
+   "refs": [
+    "https://www.in.gov/iurc/files/NIPSCO-2024-Integrated-Resource-Plan-Document.pdf"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "Northern Indiana Public Service Company LLC",
+   "role": "owner",
+   "lookup_result": "Already the owner in GEM, so no new entity."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.in.gov/iurc/files/NIPSCO-2024-Integrated-Resource-Plan-Document.pdf",
+   "used_for": [
+    "Status Detail",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Read the full plan text with pdftotext."
+  }
+ ]
+}

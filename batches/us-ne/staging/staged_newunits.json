@@ -1,0 +1,523 @@
+{
+  "meta": {
+    "lane": "newunits",
+    "scope": {
+      "country": "United States",
+      "state": "Nebraska",
+      "postal": "ne",
+      "kind": "state",
+      "slug": "nebraska",
+      "quarter": "q4-2026",
+      "csv": "scripts/gem_export_gogpt_scoped.csv"
+    },
+    "generated": "2026-12-10T14:10:01-05:00",
+    "mode": "update",
+    "counts": {
+      "records": 10
+    }
+  },
+  "records": [
+    {
+      "gem_plant_id": "L100000402172",
+      "plant_name": "Cass County power station",
+      "unit_name": "CT-6",
+      "fields": {
+        "Fuel": "fossil gas: natural gas",
+        "Status": "announced",
+        "Capacity (MW)": "272.7",
+        "Turbine/Engine Technology": "gas turbine"
+      },
+      "refs": {
+        "Fuel Data Source": [
+          "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+        ],
+        "Status Data Source": [
+          "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+        ],
+        "Capacity Data Source": [
+          "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+        ],
+        "Turbine/Engine Technology Data Source": [
+          "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Southwest Power Pool active queue download, last updated 12/9/2026. Row GEN-2023-079: Cass County, Nebraska, transmission owner OPPD, capacity 272.7 MW, fuel type Gas Turbine, Substation 3740 345 kV, request received 10/2/2023, commercial operation date 2/1/2032, status IA FULLY EXECUTED/ON SCHEDULE."
+        }
+      ],
+      "milestones": [
+        {
+          "status": "announced",
+          "year": "2023",
+          "period": "October",
+          "sources": [
+            "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+          ]
+        }
+      ],
+      "not_found": {
+        "Start year": "The queue row gives only a commercial operation date of 2/1/2032, which is a scheduled event for a person to add. Searched the OPPD board packets, the Power Review Board applications and orders and the 2026 Load and Capability Report; none gives a start year for this request."
+      },
+      "irp": false,
+      "checks": [],
+      "researcher_notes": "This unit is known only from the grid operator's queue, which is enough for an add at announced status. Open https://opsportal.spp.org/Studies/GenerateActiveCSV and find the row for GEN-2023-079. It reads: Cass County, transmission owner OPPD, capacity 272.7 MW, fuel type Gas Turbine, Substation 3740 345 kV, request received 10/2/2023, commercial operation date 2/1/2032, status IA FULLY EXECUTED/ON SCHEDULE. The point of interconnection, Substation 3740 345 kV, is the Cass County Station substation, where GEM already holds CT-1 to CT-5. The Power Review Board order on PRB-4021-G and PRB-4022-G approved three turbines there, which are CT-3 to CT-5 and match requests GEN-2020-038, GEN-2023-077 and GEN-2023-078, so this request is one more unit. The 2026 Load and Capability Report, Table 9 on page 40, lists OPPD studied resources Future CT 1 in 2032 and Future CT 2 and Future CT 3 in 2035 at 300.0 MW each, which fits the 2032 and 2035 dates of these requests. The interconnection agreement is fully executed, which under the manual's ladder can mean pre-construction, but no permit, Power Review Board application or board approval exists for a fourth Cass County turbine, so the status is announced from the queue. The unit is named CT-6 for the review; rename it when OPPD names the unit.",
+      "country": "United States",
+      "record_id": "L100000402172:new:ct-6"
+    },
+    {
+      "gem_plant_id": "L100000402172",
+      "plant_name": "Cass County power station",
+      "unit_name": "CT-7",
+      "fields": {
+        "Fuel": "fossil gas: natural gas",
+        "Status": "announced",
+        "Capacity (MW)": "303.0",
+        "Turbine/Engine Technology": "unknown"
+      },
+      "refs": {
+        "Fuel Data Source": [
+          "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+        ],
+        "Status Data Source": [
+          "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+        ],
+        "Capacity Data Source": [
+          "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Southwest Power Pool active queue download, last updated 12/9/2026. Row GEN-2024-211: Cass County, Nebraska, transmission owner OPPD, capacity 303 MW, fuel type Gas, Substation 3740 345 kV, request received 3/1/2025, commercial operation date 2/1/2035, status DISIS STAGE."
+        }
+      ],
+      "milestones": [
+        {
+          "status": "announced",
+          "year": "2025",
+          "period": "March",
+          "sources": [
+            "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+          ]
+        }
+      ],
+      "not_found": {
+        "Start year": "The queue row gives only a commercial operation date of 2/1/2035, which is a scheduled event for a person to add. Searched the OPPD board packets, the Power Review Board applications and orders and the 2026 Load and Capability Report; none gives a start year for this request.",
+        "Turbine/Engine Technology": "The queue row says only Thermal and Gas. Searched the OPPD board packets, the Power Review Board applications, orders and minutes, the 2026 Load and Capability Report and the resource plans; none names a turbine, engine or plant design for this request, so the technology is unknown."
+      },
+      "irp": false,
+      "checks": [],
+      "researcher_notes": "This unit is known only from the grid operator's queue, which is enough for an add at announced status. Open https://opsportal.spp.org/Studies/GenerateActiveCSV and find the row for GEN-2024-211. It reads: Cass County, transmission owner OPPD, capacity 303 MW, fuel type Gas, Substation 3740 345 kV, request received 3/1/2025, commercial operation date 2/1/2035, status DISIS STAGE. The point of interconnection, Substation 3740 345 kV, is the Cass County Station substation, where GEM already holds CT-1 to CT-5. The Power Review Board order on PRB-4021-G and PRB-4022-G approved three turbines there, which are CT-3 to CT-5 and match requests GEN-2020-038, GEN-2023-077 and GEN-2023-078, so this request is one more unit. The 2026 Load and Capability Report, Table 9 on page 40, lists OPPD studied resources Future CT 1 in 2032 and Future CT 2 and Future CT 3 in 2035 at 300.0 MW each, which fits the 2032 and 2035 dates of these requests. The unit is named CT-7 for the review; rename it when OPPD names the unit.",
+      "country": "United States",
+      "record_id": "L100000402172:new:ct-7"
+    },
+    {
+      "gem_plant_id": "L100000402172",
+      "plant_name": "Cass County power station",
+      "unit_name": "CT-8",
+      "fields": {
+        "Fuel": "fossil gas: natural gas",
+        "Status": "announced",
+        "Capacity (MW)": "303.0",
+        "Turbine/Engine Technology": "unknown"
+      },
+      "refs": {
+        "Fuel Data Source": [
+          "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+        ],
+        "Status Data Source": [
+          "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+        ],
+        "Capacity Data Source": [
+          "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Southwest Power Pool active queue download, last updated 12/9/2026. Row GEN-2024-212: Cass County, Nebraska, transmission owner OPPD, capacity 303 MW, fuel type Gas, Substation 3740 345 kV, request received 3/1/2025, commercial operation date 2/1/2035, status DISIS STAGE."
+        }
+      ],
+      "milestones": [
+        {
+          "status": "announced",
+          "year": "2025",
+          "period": "March",
+          "sources": [
+            "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+          ]
+        }
+      ],
+      "not_found": {
+        "Start year": "The queue row gives only a commercial operation date of 2/1/2035, which is a scheduled event for a person to add. Searched the OPPD board packets, the Power Review Board applications and orders and the 2026 Load and Capability Report; none gives a start year for this request.",
+        "Turbine/Engine Technology": "The queue row says only Thermal and Gas. Searched the OPPD board packets, the Power Review Board applications, orders and minutes, the 2026 Load and Capability Report and the resource plans; none names a turbine, engine or plant design for this request, so the technology is unknown."
+      },
+      "irp": false,
+      "checks": [],
+      "researcher_notes": "This unit is known only from the grid operator's queue, which is enough for an add at announced status. Open https://opsportal.spp.org/Studies/GenerateActiveCSV and find the row for GEN-2024-212. It reads: Cass County, transmission owner OPPD, capacity 303 MW, fuel type Gas, Substation 3740 345 kV, request received 3/1/2025, commercial operation date 2/1/2035, status DISIS STAGE. The point of interconnection, Substation 3740 345 kV, is the Cass County Station substation, where GEM already holds CT-1 to CT-5. The Power Review Board order on PRB-4021-G and PRB-4022-G approved three turbines there, which are CT-3 to CT-5 and match requests GEN-2020-038, GEN-2023-077 and GEN-2023-078, so this request is one more unit. The 2026 Load and Capability Report, Table 9 on page 40, lists OPPD studied resources Future CT 1 in 2032 and Future CT 2 and Future CT 3 in 2035 at 300.0 MW each, which fits the 2032 and 2035 dates of these requests. The unit is named CT-8 for the review; rename it when OPPD names the unit.",
+      "country": "United States",
+      "record_id": "L100000402172:new:ct-8"
+    },
+    {
+      "gem_plant_id": "L100000402172",
+      "plant_name": "Cass County power station",
+      "unit_name": "CT-9",
+      "fields": {
+        "Fuel": "fossil gas: natural gas",
+        "Status": "announced",
+        "Capacity (MW)": "360.0",
+        "Turbine/Engine Technology": "unknown"
+      },
+      "refs": {
+        "Fuel Data Source": [
+          "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+        ],
+        "Status Data Source": [
+          "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+        ],
+        "Capacity Data Source": [
+          "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Southwest Power Pool active queue download, last updated 12/9/2026. Row GEN-2024-213: Cass County, Nebraska, transmission owner OPPD, capacity 360 MW, fuel type Gas, Substation 3740 345 kV, request received 3/1/2025, commercial operation date 2/1/2035, status DISIS STAGE."
+        }
+      ],
+      "milestones": [
+        {
+          "status": "announced",
+          "year": "2025",
+          "period": "March",
+          "sources": [
+            "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+          ]
+        }
+      ],
+      "not_found": {
+        "Start year": "The queue row gives only a commercial operation date of 2/1/2035, which is a scheduled event for a person to add. Searched the OPPD board packets, the Power Review Board applications and orders and the 2026 Load and Capability Report; none gives a start year for this request.",
+        "Turbine/Engine Technology": "The queue row says only Thermal and Gas. Searched the OPPD board packets, the Power Review Board applications, orders and minutes, the 2026 Load and Capability Report and the resource plans; none names a turbine, engine or plant design for this request, so the technology is unknown."
+      },
+      "irp": false,
+      "checks": [],
+      "researcher_notes": "This unit is known only from the grid operator's queue, which is enough for an add at announced status. Open https://opsportal.spp.org/Studies/GenerateActiveCSV and find the row for GEN-2024-213. It reads: Cass County, transmission owner OPPD, capacity 360 MW, fuel type Gas, Substation 3740 345 kV, request received 3/1/2025, commercial operation date 2/1/2035, status DISIS STAGE. The point of interconnection, Substation 3740 345 kV, is the Cass County Station substation, where GEM already holds CT-1 to CT-5. The Power Review Board order on PRB-4021-G and PRB-4022-G approved three turbines there, which are CT-3 to CT-5 and match requests GEN-2020-038, GEN-2023-077 and GEN-2023-078, so this request is one more unit. The 2026 Load and Capability Report, Table 9 on page 40, lists OPPD studied resources Future CT 1 in 2032 and Future CT 2 and Future CT 3 in 2035 at 300.0 MW each, which fits the 2032 and 2035 dates of these requests. The unit is named CT-9 for the review; rename it when OPPD names the unit.",
+      "country": "United States",
+      "record_id": "L100000402172:new:ct-9"
+    },
+    {
+      "gem_plant_id": "L100001048166",
+      "plant_name": "Princeton Road Station",
+      "unit_name": "GEN-2024-017",
+      "fields": {
+        "Fuel": "fossil gas: natural gas",
+        "Status": "announced",
+        "Capacity (MW)": "62.0",
+        "Turbine/Engine Technology": "unknown"
+      },
+      "refs": {
+        "Fuel Data Source": [
+          "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+        ],
+        "Status Data Source": [
+          "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+        ],
+        "Capacity Data Source": [
+          "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Southwest Power Pool active queue download, last updated 12/9/2026. Row GEN-2024-017: Lancaster County, Nebraska, transmission owner NPPD, capacity 62 MW, fuel type Gas, Olive Creek 345 kV Substation, request received 10/30/2024, commercial operation date 12/31/2030, status DISIS STAGE."
+        }
+      ],
+      "milestones": [
+        {
+          "status": "announced",
+          "year": "2024",
+          "period": "October",
+          "sources": [
+            "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+          ]
+        }
+      ],
+      "not_found": {
+        "Start year": "The queue row gives only a commercial operation date of 12/31/2030, which is a scheduled event for a person to add. Searched the NPPD board packets, the Power Review Board applications and orders and the 2026 Load and Capability Report; none gives a start year for this request.",
+        "Turbine/Engine Technology": "The queue row says only Thermal and Gas. Searched the NPPD board packets, the Power Review Board applications, orders and minutes, the 2026 Load and Capability Report and the resource plans; none names a turbine, engine or plant design for this request, so the technology is unknown."
+      },
+      "irp": false,
+      "checks": [],
+      "researcher_notes": "This unit is known only from the grid operator's queue, which is enough for an add at announced status. Open https://opsportal.spp.org/Studies/GenerateActiveCSV and find the row for GEN-2024-017. It reads: Lancaster County, transmission owner NPPD, capacity 62 MW, fuel type Gas, Olive Creek 345 kV Substation, request received 10/30/2024, commercial operation date 12/31/2030, status DISIS STAGE. The point of interconnection, the Olive Creek 345 kV substation, is the one named in NPPD's Princeton Road Station application PRB-4061-G, so the request is staged as a unit of Princeton Road Station. Princeton Road Phase 1 holds request GEN-2023-224 for its two turbines, and Phase 2 is the 717 MW that NPPD moved from Beatrice in August 2026. No NPPD board item, Power Review Board filing or resource plan names a project for this October 2024 request; one question on the plant asks about the group. The unit is named GEN-2024-017 for the review; rename it when NPPD names the unit.",
+      "country": "United States",
+      "record_id": "L100001048166:new:gen-2024-017"
+    },
+    {
+      "gem_plant_id": "L100001048166",
+      "plant_name": "Princeton Road Station",
+      "unit_name": "GEN-2024-020",
+      "fields": {
+        "Fuel": "fossil gas: natural gas",
+        "Status": "announced",
+        "Capacity (MW)": "392.1",
+        "Turbine/Engine Technology": "unknown"
+      },
+      "refs": {
+        "Fuel Data Source": [
+          "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+        ],
+        "Status Data Source": [
+          "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+        ],
+        "Capacity Data Source": [
+          "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Southwest Power Pool active queue download, last updated 12/9/2026. Row GEN-2024-020: Lancaster County, Nebraska, transmission owner NPPD, capacity 392.14 MW, fuel type Gas, Olive Creek 345 kV Substation, request received 10/30/2024, commercial operation date 12/31/2030, status DISIS STAGE."
+        }
+      ],
+      "milestones": [
+        {
+          "status": "announced",
+          "year": "2024",
+          "period": "October",
+          "sources": [
+            "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+          ]
+        }
+      ],
+      "not_found": {
+        "Start year": "The queue row gives only a commercial operation date of 12/31/2030, which is a scheduled event for a person to add. Searched the NPPD board packets, the Power Review Board applications and orders and the 2026 Load and Capability Report; none gives a start year for this request.",
+        "Turbine/Engine Technology": "The queue row says only Thermal and Gas. Searched the NPPD board packets, the Power Review Board applications, orders and minutes, the 2026 Load and Capability Report and the resource plans; none names a turbine, engine or plant design for this request, so the technology is unknown."
+      },
+      "irp": false,
+      "checks": [],
+      "researcher_notes": "This unit is known only from the grid operator's queue, which is enough for an add at announced status. Open https://opsportal.spp.org/Studies/GenerateActiveCSV and find the row for GEN-2024-020. It reads: Lancaster County, transmission owner NPPD, capacity 392.14 MW, fuel type Gas, Olive Creek 345 kV Substation, request received 10/30/2024, commercial operation date 12/31/2030, status DISIS STAGE. The point of interconnection, the Olive Creek 345 kV substation, is the one named in NPPD's Princeton Road Station application PRB-4061-G, so the request is staged as a unit of Princeton Road Station. Princeton Road Phase 1 holds request GEN-2023-224 for its two turbines, and Phase 2 is the 717 MW that NPPD moved from Beatrice in August 2026. No NPPD board item, Power Review Board filing or resource plan names a project for this October 2024 request; one question on the plant asks about the group. The unit is named GEN-2024-020 for the review; rename it when NPPD names the unit.",
+      "country": "United States",
+      "record_id": "L100001048166:new:gen-2024-020"
+    },
+    {
+      "gem_plant_id": "L100001048166",
+      "plant_name": "Princeton Road Station",
+      "unit_name": "GEN-2024-021",
+      "fields": {
+        "Fuel": "fossil gas: natural gas",
+        "Status": "announced",
+        "Capacity (MW)": "541.8",
+        "Turbine/Engine Technology": "unknown"
+      },
+      "refs": {
+        "Fuel Data Source": [
+          "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+        ],
+        "Status Data Source": [
+          "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+        ],
+        "Capacity Data Source": [
+          "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Southwest Power Pool active queue download, last updated 12/9/2026. Row GEN-2024-021: Lancaster County, Nebraska, transmission owner NPPD, capacity 541.8 MW, fuel type Gas, Olive Creek 345 kV Substation, request received 10/30/2024, commercial operation date 12/31/2030, status DISIS STAGE."
+        }
+      ],
+      "milestones": [
+        {
+          "status": "announced",
+          "year": "2024",
+          "period": "October",
+          "sources": [
+            "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+          ]
+        }
+      ],
+      "not_found": {
+        "Start year": "The queue row gives only a commercial operation date of 12/31/2030, which is a scheduled event for a person to add. Searched the NPPD board packets, the Power Review Board applications and orders and the 2026 Load and Capability Report; none gives a start year for this request.",
+        "Turbine/Engine Technology": "The queue row says only Thermal and Gas. Searched the NPPD board packets, the Power Review Board applications, orders and minutes, the 2026 Load and Capability Report and the resource plans; none names a turbine, engine or plant design for this request, so the technology is unknown."
+      },
+      "irp": false,
+      "checks": [],
+      "researcher_notes": "This unit is known only from the grid operator's queue, which is enough for an add at announced status. Open https://opsportal.spp.org/Studies/GenerateActiveCSV and find the row for GEN-2024-021. It reads: Lancaster County, transmission owner NPPD, capacity 541.8 MW, fuel type Gas, Olive Creek 345 kV Substation, request received 10/30/2024, commercial operation date 12/31/2030, status DISIS STAGE. The point of interconnection, the Olive Creek 345 kV substation, is the one named in NPPD's Princeton Road Station application PRB-4061-G, so the request is staged as a unit of Princeton Road Station. Princeton Road Phase 1 holds request GEN-2023-224 for its two turbines, and Phase 2 is the 717 MW that NPPD moved from Beatrice in August 2026. No NPPD board item, Power Review Board filing or resource plan names a project for this October 2024 request; one question on the plant asks about the group. The unit is named GEN-2024-021 for the review; rename it when NPPD names the unit.",
+      "country": "United States",
+      "record_id": "L100001048166:new:gen-2024-021"
+    },
+    {
+      "gem_plant_id": "L100000402113",
+      "plant_name": "Beatrice power station",
+      "unit_name": "GEN-2024-019",
+      "fields": {
+        "Fuel": "fossil gas: natural gas",
+        "Status": "announced",
+        "Capacity (MW)": "62.0",
+        "Turbine/Engine Technology": "unknown"
+      },
+      "refs": {
+        "Fuel Data Source": [
+          "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+        ],
+        "Status Data Source": [
+          "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+        ],
+        "Capacity Data Source": [
+          "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Southwest Power Pool active queue download, last updated 12/9/2026. Row GEN-2024-019: Gage County, Nebraska, transmission owner NPPD, capacity 62 MW, fuel type Gas, New Beatrice Power Station 345 kV Substation, request received 10/30/2024, commercial operation date 12/31/2030, status DISIS STAGE."
+        }
+      ],
+      "milestones": [
+        {
+          "status": "announced",
+          "year": "2024",
+          "period": "October",
+          "sources": [
+            "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+          ]
+        }
+      ],
+      "not_found": {
+        "Start year": "The queue row gives only a commercial operation date of 12/31/2030, which is a scheduled event for a person to add. Searched the NPPD board packets, the Power Review Board applications and orders and the 2026 Load and Capability Report; none gives a start year for this request.",
+        "Turbine/Engine Technology": "The queue row says only Thermal and Gas. Searched the NPPD board packets, the Power Review Board applications, orders and minutes, the 2026 Load and Capability Report and the resource plans; none names a turbine, engine or plant design for this request, so the technology is unknown."
+      },
+      "irp": false,
+      "checks": [],
+      "researcher_notes": "This unit is known only from the grid operator's queue, which is enough for an add at announced status. Open https://opsportal.spp.org/Studies/GenerateActiveCSV and find the row for GEN-2024-019. It reads: Gage County, transmission owner NPPD, capacity 62 MW, fuel type Gas, New Beatrice Power Station 345 kV Substation, request received 10/30/2024, commercial operation date 12/31/2030, status DISIS STAGE. The point of interconnection is NPPD's New Beatrice Power Station substation, so the request is staged as a unit of Beatrice power station. The 717 MW pair GEN-2023-222 and GEN-2023-223 at the same substation is the Phase 2 that moved to Princeton Road; this October 2024 request is a separate one. A fourth request of the round, GEN-2024-018 at 31 MW, is below the 50 MW threshold and is not staged. One question on Princeton Road Station asks about the whole group. The unit is named GEN-2024-019 for the review; rename it when NPPD names the unit.",
+      "country": "United States",
+      "record_id": "L100000402113:new:gen-2024-019"
+    },
+    {
+      "gem_plant_id": "L100000402113",
+      "plant_name": "Beatrice power station",
+      "unit_name": "GEN-2024-022",
+      "fields": {
+        "Fuel": "fossil gas: natural gas",
+        "Status": "announced",
+        "Capacity (MW)": "392.1",
+        "Turbine/Engine Technology": "unknown"
+      },
+      "refs": {
+        "Fuel Data Source": [
+          "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+        ],
+        "Status Data Source": [
+          "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+        ],
+        "Capacity Data Source": [
+          "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Southwest Power Pool active queue download, last updated 12/9/2026. Row GEN-2024-022: Gage County, Nebraska, transmission owner NPPD, capacity 392.14 MW, fuel type Gas, New Beatrice Power Station 345 kV, request received 10/30/2024, commercial operation date 12/31/2030, status DISIS STAGE."
+        }
+      ],
+      "milestones": [
+        {
+          "status": "announced",
+          "year": "2024",
+          "period": "October",
+          "sources": [
+            "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+          ]
+        }
+      ],
+      "not_found": {
+        "Start year": "The queue row gives only a commercial operation date of 12/31/2030, which is a scheduled event for a person to add. Searched the NPPD board packets, the Power Review Board applications and orders and the 2026 Load and Capability Report; none gives a start year for this request.",
+        "Turbine/Engine Technology": "The queue row says only Thermal and Gas. Searched the NPPD board packets, the Power Review Board applications, orders and minutes, the 2026 Load and Capability Report and the resource plans; none names a turbine, engine or plant design for this request, so the technology is unknown."
+      },
+      "irp": false,
+      "checks": [],
+      "researcher_notes": "This unit is known only from the grid operator's queue, which is enough for an add at announced status. Open https://opsportal.spp.org/Studies/GenerateActiveCSV and find the row for GEN-2024-022. It reads: Gage County, transmission owner NPPD, capacity 392.14 MW, fuel type Gas, New Beatrice Power Station 345 kV, request received 10/30/2024, commercial operation date 12/31/2030, status DISIS STAGE. The point of interconnection is NPPD's New Beatrice Power Station substation, so the request is staged as a unit of Beatrice power station. The 717 MW pair GEN-2023-222 and GEN-2023-223 at the same substation is the Phase 2 that moved to Princeton Road; this October 2024 request is a separate one. A fourth request of the round, GEN-2024-018 at 31 MW, is below the 50 MW threshold and is not staged. One question on Princeton Road Station asks about the whole group. The unit is named GEN-2024-022 for the review; rename it when NPPD names the unit.",
+      "country": "United States",
+      "record_id": "L100000402113:new:gen-2024-022"
+    },
+    {
+      "gem_plant_id": "L100000402113",
+      "plant_name": "Beatrice power station",
+      "unit_name": "GEN-2024-023",
+      "fields": {
+        "Fuel": "fossil gas: natural gas",
+        "Status": "announced",
+        "Capacity (MW)": "270.9",
+        "Turbine/Engine Technology": "unknown"
+      },
+      "refs": {
+        "Fuel Data Source": [
+          "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+        ],
+        "Status Data Source": [
+          "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+        ],
+        "Capacity Data Source": [
+          "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Southwest Power Pool active queue download, last updated 12/9/2026. Row GEN-2024-023: Gage County, Nebraska, transmission owner NPPD, capacity 270.9 MW, fuel type Gas, New Beatrice Power Station 345 kV, request received 10/30/2024, commercial operation date 12/31/2030, status DISIS STAGE."
+        }
+      ],
+      "milestones": [
+        {
+          "status": "announced",
+          "year": "2024",
+          "period": "October",
+          "sources": [
+            "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+          ]
+        }
+      ],
+      "not_found": {
+        "Start year": "The queue row gives only a commercial operation date of 12/31/2030, which is a scheduled event for a person to add. Searched the NPPD board packets, the Power Review Board applications and orders and the 2026 Load and Capability Report; none gives a start year for this request.",
+        "Turbine/Engine Technology": "The queue row says only Thermal and Gas. Searched the NPPD board packets, the Power Review Board applications, orders and minutes, the 2026 Load and Capability Report and the resource plans; none names a turbine, engine or plant design for this request, so the technology is unknown."
+      },
+      "irp": false,
+      "checks": [],
+      "researcher_notes": "This unit is known only from the grid operator's queue, which is enough for an add at announced status. Open https://opsportal.spp.org/Studies/GenerateActiveCSV and find the row for GEN-2024-023. It reads: Gage County, transmission owner NPPD, capacity 270.9 MW, fuel type Gas, New Beatrice Power Station 345 kV, request received 10/30/2024, commercial operation date 12/31/2030, status DISIS STAGE. The point of interconnection is NPPD's New Beatrice Power Station substation, so the request is staged as a unit of Beatrice power station. The 717 MW pair GEN-2023-222 and GEN-2023-223 at the same substation is the Phase 2 that moved to Princeton Road; this October 2024 request is a separate one. A fourth request of the round, GEN-2024-018 at 31 MW, is below the 50 MW threshold and is not staged. One question on Princeton Road Station asks about the whole group. The unit is named GEN-2024-023 for the review; rename it when NPPD names the unit.",
+      "country": "United States",
+      "record_id": "L100000402113:new:gen-2024-023"
+    }
+  ]
+}

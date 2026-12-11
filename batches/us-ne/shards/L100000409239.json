@@ -1,0 +1,104 @@
+{
+ "meta": {
+  "plant_id": "L100000409239",
+  "plant_name": "Hebron power station",
+  "state": "Nebraska",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:49:27-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000414083",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status check:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating. The row reads: Plant 2266, generator 1, status OP, nameplate 56.7 MW, operating June 1973, no planned retirement.\n- The 2026 Load and Capability Report at https://powerreview.nebraska.gov/sites/default/files/doc/2026%20Load%20%26%20Capability%20Report%20%28FINAL%29.pdf also lists the unit as existing (Status E).\n- A web search found no retirement, mothballing or owner change announced for this unit."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://powerreview.nebraska.gov/sites/default/files/doc/2026%20Load%20%26%20Capability%20Report%20%28FINAL%29.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://powerreview.nebraska.gov/sites/default/files/doc/2026%20Load%20%26%20Capability%20Report%20%28FINAL%29.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup Power stays no.\n\nSource:\n- Open the 2026 Load and Capability Report from the Nebraska Power Review Board at https://powerreview.nebraska.gov/sites/default/files/doc/2026%20Load%20%26%20Capability%20Report%20%28FINAL%29.pdf and go to PDF page 103, the utility appendix table of existing resources.\n- The row reads: NPPD   Hebron   E   P   GT   DFO   1973. The Duty Cycle column shows P. The legend on PDF page 110 says P means Peaking.\n- A unit that serves the grid as a peaking resource and is listed as an existing market resource is not backup power for a site."
+    }
+   },
+   "not_found": [
+    "Retired year",
+    "Planned retire"
+   ],
+   "notes": "The unit is still operating as a peaking unit. No retirement notice was found in the EIA table, the 2026 Load and Capability Report or a web search."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000414083",
+   "concern_type": "scope",
+   "question": "Should Hebron be two units because the air permit lists turbines 1A and 1B?",
+   "finding": "The air permit issued May 27, 2026 at https://ecmp.nebraska.gov/PublicAccess/api/Document/AbemFKjfJFeUfZUt1vvhfNc0AklGRb0bx7rrJfMBAYdtYAS4ornw2rQIel1t571nQTYwv%C3%81HCywffEljjZBa00ZE%3D/?ViewerMode=PDF lists two simple-cycle turbines, emission units 1A and 1B, both built in 1973. GEM and the EIA table list one generator of 56.7 MW.",
+   "recommendation": "Keep one 56.7 MW unit, as the EIA table and the Load and Capability Report both list one generator.",
+   "note": "Open the permit PDF at the link in the finding. The table of contents lists Internal Combustion Turbines EP-1A and EP-1B, and the permit basis table says units 1A and 1B were both built in 1973. The permit gives no megawatt rating for either. Two gas turbines driving one generator, a twin-pack set, would explain one 56.7 MW generator with two permitted turbines. The EIA-860M table for October 2026, sheet Operating, plant 2266, lists one generator, ID 1, 56.7 MW, and the Load and Capability Report lists one Hebron row. Ask for a split only if a document shows two generators.",
+   "refs": [
+    "https://ecmp.nebraska.gov/PublicAccess/api/Document/AbemFKjfJFeUfZUt1vvhfNc0AklGRb0bx7rrJfMBAYdtYAS4ornw2rQIel1t571nQTYwv%C3%81HCywffEljjZBa00ZE%3D/?ViewerMode=PDF"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://powerreview.nebraska.gov/sites/default/files/doc/2026%20Load%20%26%20Capability%20Report%20%28FINAL%29.pdf",
+   "used_for": [
+    "Backup Power",
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Fetched through the repo fetcher. The text names the plant and the Peaking duty cycle."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Excel file read directly with pandas."
+  },
+  {
+   "url": "https://ecmp.nebraska.gov/PublicAccess/api/Document/AbemFKjfJFeUfZUt1vvhfNc0AklGRb0bx7rrJfMBAYdtYAS4ornw2rQIel1t571nQTYwv%C3%81HCywffEljjZBa00ZE%3D/?ViewerMode=PDF",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Class I operating permit OP25R1-038 issued May 27, 2026 to the Hebron Peaking Unit."
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "meta": {
+  "plant_id": "L100001063085",
+  "plant_name": "Ameren 2023 IRP power station 1",
+  "state": "Missouri",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T09:38:20-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001072452",
+   "unit_name": "1 IRP",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://s21.q4cdn.com/448935352/files/doc_downloads/2025/03/25-02-28-2025-Change-in-Preferred-Plan-Report-Public.pdf",
+      "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+     ],
+     "verifications": [
+      {
+       "url": "https://s21.q4cdn.com/448935352/files/doc_downloads/2025/03/25-02-28-2025-Change-in-Preferred-Plan-Report-Public.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "irp": true,
+     "note": "Backup Power stays no, but the plan only implies it.\n\nWhere to find it:\n- Open https://s21.q4cdn.com/448935352/files/doc_downloads/2025/03/25-02-28-2025-Change-in-Preferred-Plan-Report-Public.pdf and go to page 3. The bullets list this unit as new gas generation that Ameren Missouri adds to serve customers, with no mention of backup duty.\n- Open https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx and go to page 23. It says Ameren's new simple cycle units provide 'periodic generation during times of peak demand', which is grid duty and not backup for a single site.\n- No document describes this specific unit's duty because it has no design yet."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Latitude",
+    "Longitude",
+    "City",
+    "Operator(s)",
+    "CHP"
+   ],
+   "notes": "Status, capacity, fuel, technology, start year and owner were checked against Ameren's February 2025 change report and the 2026 plan and were left as they are. The 2026 plan does not name a turbine maker, a site, an operator or a city for this unit."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001072452",
+   "concern_type": "Start year",
+   "question": "Does Ameren's 2026 plan still include the Ameren 2023 IRP power station 1 placeholder unit?",
+   "finding": "The February 2025 change to the preferred plan added a 600 MW combustion turbine by the end of 2037. Ameren's 2026 plan picks a different Plan M with combined cycle units in 2033, 2036 and 2043 and simple cycle units in 2043 and 2045, and its text no longer gives this unit's size and year.",
+   "recommendation": "Leave the unit as announced with the current values. Ask the project manager whether to keep the 2023 placeholder units or replace them with the 2026 plan's units once Ameren names sizes and sites.",
+   "note": "Open the 2025 report at https://s21.q4cdn.com/448935352/files/doc_downloads/2025/03/25-02-28-2025-Change-in-Preferred-Plan-Report-Public.pdf and go to page 3. The bullets on new gas generation give the sizes and years now in GEM.\n\nOpen the 2026 plan chapter 9 at https://www.ameren.com/-/media/files/our-company/irp/2026/ch9.ashx and go to page 13. Table 9.6 row M reads 'SC300 2030, CC2100 2032, CC 2033, CC 2036, Nuke 2040, CC 2043, SC 2043, SC 2043, SC 2045'.\n\nOpen chapter 10 at https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx and go to page 23. It says the plan adds 800 MW of simple cycle at Castle Bluff, 800 MW at Big Hollow, 300 MW at an unchosen site, 2,100 MW of combined cycle at West Alton and 1,400 MW more by the end of 2032.\n\nThe sizes of the later units are in Table 9.5, which is a picture in the file, so I could not read them. No site is named for these later units.",
+   "refs": [
+    "https://s21.q4cdn.com/448935352/files/doc_downloads/2025/03/25-02-28-2025-Change-in-Preferred-Plan-Report-Public.pdf",
+    "https://www.ameren.com/-/media/files/our-company/irp/2026/ch9.ashx",
+    "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001072452",
+   "concern_type": "location",
+   "question": "Where will Ameren 2023 IRP power station 1 be built?",
+   "finding": "Neither the 2025 change report nor the 2026 plan names a site for this unit. The GEM point comes from a placeholder and is approximate.",
+   "recommendation": "Leave the point and the approximate accuracy as they are until Ameren names a site in a certificate case.",
+   "note": "I read the resource plan pages above and searched the harvested Missouri Public Service Commission case list and the air permit list for this unit. The air permit harvest found no site for it. The MISO queue entries for Ameren that the harvest lists are for named sites such as Sioux, Castle Bluff and Big Hollow, not this unit. City, county and local area stay blank because no document places the unit. I did not run a satellite look because there is no site to check.",
+   "refs": [
+    "https://s21.q4cdn.com/448935352/files/doc_downloads/2025/03/25-02-28-2025-Change-in-Preferred-Plan-Report-Public.pdf"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://s21.q4cdn.com/448935352/files/doc_downloads/2025/03/25-02-28-2025-Change-in-Preferred-Plan-Report-Public.pdf",
+   "used_for": [
+    "Status",
+    "Capacity (MW)",
+    "Start year",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Existing source. Page 3 gives the placeholder sizes and years."
+  },
+  {
+   "url": "https://www.ameren.com/-/media/files/our-company/irp/2026/ch9.ashx",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Ameren 2026 plan, chapter 9, Table 9.6 row M on page 13."
+  },
+  {
+   "url": "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Ameren 2026 plan, chapter 10, pages 18 and 23."
+  }
+ ]
+}

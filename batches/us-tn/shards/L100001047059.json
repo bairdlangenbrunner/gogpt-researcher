@@ -1,0 +1,1887 @@
+{
+ "meta": {
+  "plant_id": "L100001047059",
+  "plant_name": "Kingston Energy Complex",
+  "state": "Tennessee",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T09:35:26-05:00",
+  "done": true,
+  "urls_attempted": 13,
+  "urls_verified": 10
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001053424",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "construction",
+     "refs": [
+      "https://www.timesfreepress.com/news/2026/jul/28/tva-must-order-gas-turbines-seven-years-ahead-as/",
+      "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.timesfreepress.com/news/2026/jul/28/tva-must-order-gas-turbines-seven-years-ahead-as/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Status: construction is confirmed by a state agency order.\n\nWhere to find it:\n- Open the Tennessee Department of Environment and Conservation consent order of August 21, 2026 at https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf and go to section XII. It says 'TVA is currently constructing KIG pursuant to Permit Number 981915' and that construction delays will prevent completion by December 31, 2027.\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx (Planned sheet, plant 3407) still lists this generator as 'Planned for installation, but regulatory approvals not initiated', planned for December 2027. The table lags the state permit, which was issued in November 2024, so the order is the better evidence.\n\nCourt ruling:\n- A federal court in eastern Tennessee vacated TVA's environmental approval on August 31, 2026, as reported by the Southern Environmental Law Center on September 8, 2026 at https://www.selc.org/press-release/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-the-law/.\n- The Sixth Circuit Court of Appeals stayed that order on October 16, 2026, so construction continues. See the Climate Litigation Database entry at https://www.climatecasechart.com/collections/appalachian-voices-v-tennessee-valley-authority_2d92ff, entry dated 10/16/2026.\n\nThis is a change from operating. A Times Free Press article of July 28, 2026 at https://www.timesfreepress.com/news/2026/jul/28/tva-must-order-gas-turbines-seven-years-ahead-as/ has a photo caption saying crews are installing the first of 16 GE Vernova generators. The state order is a second, independent publisher.",
+     "irp": false,
+     "milestones": [
+      {
+       "status": "construction",
+       "year": 2025,
+       "period": "May",
+       "sources": [
+        "https://www.yahoo.com/news/tva-planning-future-kingston-gas-205949220.html"
+       ],
+       "note": "A WATE report of May 27, 2025 says construction is underway on the new Kingston gas plant."
+      }
+     ]
+    },
+    "Start year": {
+     "value": "2028",
+     "refs": [
+      "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+      "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Start year changes to 2028. TVA's annual report on Form 10-K filed November 13, 2026, in the Capacity section under natural gas units, reads 'TVA is constructing the Kingston Gas Plant (\"KIG\") which is a 1,500 MW combined cycle and aeroderivative plant that is expected to be operational by the end of CY 2028.' The Sixth Circuit opinion of October 16, 2026, page 4, says TVA cannot complete the project before December 2028. GEM shows 2025 for this unit, which no source supports. The EIA monthly generator file of October 2026 still shows December 2027 and lags TVA's report.",
+     "irp": false
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup Power: this unit is not a backup unit.\n\nWhere to find it:\n- Open the Tennessee Department of Environment and Conservation consent order of August 21, 2026 at https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf and go to page 4, where it quotes Condition G18 of air permit 981915.\n- The quoted text says the permit 'allows the construction of a combined cycle (CC) facility (KIG) at the Kingston Fossil Plant for peak load and intermediate/base load electric power generation' with 16 aeroderivative simple-cycle combustion turbines.\n- That describes routine grid duty, not standby duty, so Backup Power stays no.\n- The same text lists a separate black-start emergency engine and a fire pump engine. Those are not units in GEM.",
+     "irp": false
+    },
+    "Status Detail": {
+     "value": "Dec 2026: A federal court in Knoxville vacated TVA's environmental impact statement and decision for the Kingston gas plant on August 31, 2026. The Sixth Circuit stayed that order on October 16, 2026, so construction continues. Its opinion says the project is about half finished and cannot be completed before December 2028. TVA's annual report filed November 13, 2026 says the plant is expected to be operational by the end of 2028.\n\nhttps://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf\nhttps://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/\nhttps://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+     "refs": [
+      "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+      "https://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/",
+      "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "This is the new line for the top of Status Detail. The status itself does not change. The Sixth Circuit opinion in Appalachian Voices v. Tennessee Valley Authority, No. 26-5836, decided October 16, 2026, says on page 2 that the district court vacated TVA's decision and that the court grants TVA's motion to stay. Page 4 reads 'TVA now estimates that it cannot complete the project before December 2028. It is about half finished.' The district court order of August 31, 2026 is sealed, so it is described from the opinion and from the Center for Biological Diversity release of September 8, 2026. TVA's annual report on Form 10-K, Capacity section, reads 'TVA is constructing the Kingston Gas Plant ... expected to be operational by the end of CY 2028'.",
+     "irp": false
+    }
+   },
+   "not_found": [
+    "Latest Activity"
+   ],
+   "notes": "Status, Backup Power and the court ruling were checked. Latest Activity is not filled because the project is moving, with construction continuing under the Sixth Circuit stay."
+  },
+  {
+   "gem_unit_id": "G100001053433",
+   "unit_name": "10",
+   "findings": {
+    "Status": {
+     "value": "construction",
+     "refs": [
+      "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status: construction is confirmed by a state agency order.\n\nWhere to find it:\n- Open the Tennessee Department of Environment and Conservation consent order of August 21, 2026 at https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf and go to section XII. It says 'TVA is currently constructing KIG pursuant to Permit Number 981915' and that construction delays will prevent completion by December 31, 2027.\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx (Planned sheet, plant 3407) still lists this generator as 'Planned for installation, but regulatory approvals not initiated', planned for December 2027. The table lags the state permit, which was issued in November 2024, so the order is the better evidence.\n\nCourt ruling:\n- A federal court in eastern Tennessee vacated TVA's environmental approval on August 31, 2026, as reported by the Southern Environmental Law Center on September 8, 2026 at https://www.selc.org/press-release/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-the-law/.\n- The Sixth Circuit Court of Appeals stayed that order on October 16, 2026, so construction continues. See the Climate Litigation Database entry at https://www.climatecasechart.com/collections/appalachian-voices-v-tennessee-valley-authority_2d92ff, entry dated 10/16/2026.",
+     "irp": false
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup Power: this unit is not a backup unit.\n\nWhere to find it:\n- Open the Tennessee Department of Environment and Conservation consent order of August 21, 2026 at https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf and go to page 4, where it quotes Condition G18 of air permit 981915.\n- The quoted text says the permit 'allows the construction of a combined cycle (CC) facility (KIG) at the Kingston Fossil Plant for peak load and intermediate/base load electric power generation' with 16 aeroderivative simple-cycle combustion turbines.\n- That describes routine grid duty, not standby duty, so Backup Power stays no.\n- The same text lists a separate black-start emergency engine and a fire pump engine. Those are not units in GEM.",
+     "irp": false
+    },
+    "Status Detail": {
+     "value": "Dec 2026: A federal court in Knoxville vacated TVA's environmental impact statement and decision for the Kingston gas plant on August 31, 2026. The Sixth Circuit stayed that order on October 16, 2026, so construction continues. Its opinion says the project is about half finished and cannot be completed before December 2028. TVA's annual report filed November 13, 2026 says the plant is expected to be operational by the end of 2028.\n\nhttps://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf\nhttps://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/\nhttps://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+     "refs": [
+      "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+      "https://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/",
+      "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "This is the new line for the top of Status Detail. The status itself does not change. The Sixth Circuit opinion in Appalachian Voices v. Tennessee Valley Authority, No. 26-5836, decided October 16, 2026, says on page 2 that the district court vacated TVA's decision and that the court grants TVA's motion to stay. Page 4 reads 'TVA now estimates that it cannot complete the project before December 2028. It is about half finished.' The district court order of August 31, 2026 is sealed, so it is described from the opinion and from the Center for Biological Diversity release of September 8, 2026. TVA's annual report on Form 10-K, Capacity section, reads 'TVA is constructing the Kingston Gas Plant ... expected to be operational by the end of CY 2028'.",
+     "irp": false
+    },
+    "Start year": {
+     "value": "2028",
+     "refs": [
+      "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+      "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Start year changes to 2028. TVA's annual report on Form 10-K filed November 13, 2026, in the Capacity section under natural gas units, reads 'TVA is constructing the Kingston Gas Plant (\"KIG\") which is a 1,500 MW combined cycle and aeroderivative plant that is expected to be operational by the end of CY 2028.' The Sixth Circuit opinion of October 16, 2026, page 4, says TVA cannot complete the project before December 2028. GEM shows 2027, set by Amalia Llano on November 4, 2026; the annual report is newer and disagrees. The EIA monthly generator file of October 2026 still shows December 2027 and lags TVA's report.",
+     "irp": false
+    }
+   },
+   "not_found": [
+    "Latest Activity"
+   ],
+   "notes": "Status, Backup Power and the court ruling were checked. Latest Activity is not filled because the project is moving, with construction continuing under the Sixth Circuit stay."
+  },
+  {
+   "gem_unit_id": "G100001053434",
+   "unit_name": "11",
+   "findings": {
+    "Status": {
+     "value": "construction",
+     "refs": [
+      "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status: construction is confirmed by a state agency order.\n\nWhere to find it:\n- Open the Tennessee Department of Environment and Conservation consent order of August 21, 2026 at https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf and go to section XII. It says 'TVA is currently constructing KIG pursuant to Permit Number 981915' and that construction delays will prevent completion by December 31, 2027.\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx (Planned sheet, plant 3407) still lists this generator as 'Planned for installation, but regulatory approvals not initiated', planned for December 2027. The table lags the state permit, which was issued in November 2024, so the order is the better evidence.\n\nCourt ruling:\n- A federal court in eastern Tennessee vacated TVA's environmental approval on August 31, 2026, as reported by the Southern Environmental Law Center on September 8, 2026 at https://www.selc.org/press-release/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-the-law/.\n- The Sixth Circuit Court of Appeals stayed that order on October 16, 2026, so construction continues. See the Climate Litigation Database entry at https://www.climatecasechart.com/collections/appalachian-voices-v-tennessee-valley-authority_2d92ff, entry dated 10/16/2026.",
+     "irp": false
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup Power: this unit is not a backup unit.\n\nWhere to find it:\n- Open the Tennessee Department of Environment and Conservation consent order of August 21, 2026 at https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf and go to page 4, where it quotes Condition G18 of air permit 981915.\n- The quoted text says the permit 'allows the construction of a combined cycle (CC) facility (KIG) at the Kingston Fossil Plant for peak load and intermediate/base load electric power generation' with 16 aeroderivative simple-cycle combustion turbines.\n- That describes routine grid duty, not standby duty, so Backup Power stays no.\n- The same text lists a separate black-start emergency engine and a fire pump engine. Those are not units in GEM.",
+     "irp": false
+    },
+    "Status Detail": {
+     "value": "Dec 2026: A federal court in Knoxville vacated TVA's environmental impact statement and decision for the Kingston gas plant on August 31, 2026. The Sixth Circuit stayed that order on October 16, 2026, so construction continues. Its opinion says the project is about half finished and cannot be completed before December 2028. TVA's annual report filed November 13, 2026 says the plant is expected to be operational by the end of 2028.\n\nhttps://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf\nhttps://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/\nhttps://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+     "refs": [
+      "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+      "https://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/",
+      "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "This is the new line for the top of Status Detail. The status itself does not change. The Sixth Circuit opinion in Appalachian Voices v. Tennessee Valley Authority, No. 26-5836, decided October 16, 2026, says on page 2 that the district court vacated TVA's decision and that the court grants TVA's motion to stay. Page 4 reads 'TVA now estimates that it cannot complete the project before December 2028. It is about half finished.' The district court order of August 31, 2026 is sealed, so it is described from the opinion and from the Center for Biological Diversity release of September 8, 2026. TVA's annual report on Form 10-K, Capacity section, reads 'TVA is constructing the Kingston Gas Plant ... expected to be operational by the end of CY 2028'.",
+     "irp": false
+    },
+    "Start year": {
+     "value": "2028",
+     "refs": [
+      "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+      "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Start year changes to 2028. TVA's annual report on Form 10-K filed November 13, 2026, in the Capacity section under natural gas units, reads 'TVA is constructing the Kingston Gas Plant (\"KIG\") which is a 1,500 MW combined cycle and aeroderivative plant that is expected to be operational by the end of CY 2028.' The Sixth Circuit opinion of October 16, 2026, page 4, says TVA cannot complete the project before December 2028. GEM shows 2027, set by Amalia Llano on November 4, 2026; the annual report is newer and disagrees. The EIA monthly generator file of October 2026 still shows December 2027 and lags TVA's report.",
+     "irp": false
+    }
+   },
+   "not_found": [
+    "Latest Activity"
+   ],
+   "notes": "Status, Backup Power and the court ruling were checked. Latest Activity is not filled because the project is moving, with construction continuing under the Sixth Circuit stay."
+  },
+  {
+   "gem_unit_id": "G100001053435",
+   "unit_name": "12",
+   "findings": {
+    "Status": {
+     "value": "construction",
+     "refs": [
+      "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status: construction is confirmed by a state agency order.\n\nWhere to find it:\n- Open the Tennessee Department of Environment and Conservation consent order of August 21, 2026 at https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf and go to section XII. It says 'TVA is currently constructing KIG pursuant to Permit Number 981915' and that construction delays will prevent completion by December 31, 2027.\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx (Planned sheet, plant 3407) still lists this generator as 'Planned for installation, but regulatory approvals not initiated', planned for December 2027. The table lags the state permit, which was issued in November 2024, so the order is the better evidence.\n\nCourt ruling:\n- A federal court in eastern Tennessee vacated TVA's environmental approval on August 31, 2026, as reported by the Southern Environmental Law Center on September 8, 2026 at https://www.selc.org/press-release/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-the-law/.\n- The Sixth Circuit Court of Appeals stayed that order on October 16, 2026, so construction continues. See the Climate Litigation Database entry at https://www.climatecasechart.com/collections/appalachian-voices-v-tennessee-valley-authority_2d92ff, entry dated 10/16/2026.",
+     "irp": false
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup Power: this unit is not a backup unit.\n\nWhere to find it:\n- Open the Tennessee Department of Environment and Conservation consent order of August 21, 2026 at https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf and go to page 4, where it quotes Condition G18 of air permit 981915.\n- The quoted text says the permit 'allows the construction of a combined cycle (CC) facility (KIG) at the Kingston Fossil Plant for peak load and intermediate/base load electric power generation' with 16 aeroderivative simple-cycle combustion turbines.\n- That describes routine grid duty, not standby duty, so Backup Power stays no.\n- The same text lists a separate black-start emergency engine and a fire pump engine. Those are not units in GEM.",
+     "irp": false
+    },
+    "Status Detail": {
+     "value": "Dec 2026: A federal court in Knoxville vacated TVA's environmental impact statement and decision for the Kingston gas plant on August 31, 2026. The Sixth Circuit stayed that order on October 16, 2026, so construction continues. Its opinion says the project is about half finished and cannot be completed before December 2028. TVA's annual report filed November 13, 2026 says the plant is expected to be operational by the end of 2028.\n\nhttps://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf\nhttps://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/\nhttps://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+     "refs": [
+      "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+      "https://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/",
+      "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "This is the new line for the top of Status Detail. The status itself does not change. The Sixth Circuit opinion in Appalachian Voices v. Tennessee Valley Authority, No. 26-5836, decided October 16, 2026, says on page 2 that the district court vacated TVA's decision and that the court grants TVA's motion to stay. Page 4 reads 'TVA now estimates that it cannot complete the project before December 2028. It is about half finished.' The district court order of August 31, 2026 is sealed, so it is described from the opinion and from the Center for Biological Diversity release of September 8, 2026. TVA's annual report on Form 10-K, Capacity section, reads 'TVA is constructing the Kingston Gas Plant ... expected to be operational by the end of CY 2028'.",
+     "irp": false
+    },
+    "Start year": {
+     "value": "2028",
+     "refs": [
+      "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+      "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Start year changes to 2028. TVA's annual report on Form 10-K filed November 13, 2026, in the Capacity section under natural gas units, reads 'TVA is constructing the Kingston Gas Plant (\"KIG\") which is a 1,500 MW combined cycle and aeroderivative plant that is expected to be operational by the end of CY 2028.' The Sixth Circuit opinion of October 16, 2026, page 4, says TVA cannot complete the project before December 2028. GEM shows 2027, set by Amalia Llano on November 4, 2026; the annual report is newer and disagrees. The EIA monthly generator file of October 2026 still shows December 2027 and lags TVA's report.",
+     "irp": false
+    }
+   },
+   "not_found": [
+    "Latest Activity"
+   ],
+   "notes": "Status, Backup Power and the court ruling were checked. Latest Activity is not filled because the project is moving, with construction continuing under the Sixth Circuit stay."
+  },
+  {
+   "gem_unit_id": "G100001053436",
+   "unit_name": "13",
+   "findings": {
+    "Status": {
+     "value": "construction",
+     "refs": [
+      "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status: construction is confirmed by a state agency order.\n\nWhere to find it:\n- Open the Tennessee Department of Environment and Conservation consent order of August 21, 2026 at https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf and go to section XII. It says 'TVA is currently constructing KIG pursuant to Permit Number 981915' and that construction delays will prevent completion by December 31, 2027.\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx (Planned sheet, plant 3407) still lists this generator as 'Planned for installation, but regulatory approvals not initiated', planned for December 2027. The table lags the state permit, which was issued in November 2024, so the order is the better evidence.\n\nCourt ruling:\n- A federal court in eastern Tennessee vacated TVA's environmental approval on August 31, 2026, as reported by the Southern Environmental Law Center on September 8, 2026 at https://www.selc.org/press-release/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-the-law/.\n- The Sixth Circuit Court of Appeals stayed that order on October 16, 2026, so construction continues. See the Climate Litigation Database entry at https://www.climatecasechart.com/collections/appalachian-voices-v-tennessee-valley-authority_2d92ff, entry dated 10/16/2026.",
+     "irp": false
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup Power: this unit is not a backup unit.\n\nWhere to find it:\n- Open the Tennessee Department of Environment and Conservation consent order of August 21, 2026 at https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf and go to page 4, where it quotes Condition G18 of air permit 981915.\n- The quoted text says the permit 'allows the construction of a combined cycle (CC) facility (KIG) at the Kingston Fossil Plant for peak load and intermediate/base load electric power generation' with 16 aeroderivative simple-cycle combustion turbines.\n- That describes routine grid duty, not standby duty, so Backup Power stays no.\n- The same text lists a separate black-start emergency engine and a fire pump engine. Those are not units in GEM.",
+     "irp": false
+    },
+    "Status Detail": {
+     "value": "Dec 2026: A federal court in Knoxville vacated TVA's environmental impact statement and decision for the Kingston gas plant on August 31, 2026. The Sixth Circuit stayed that order on October 16, 2026, so construction continues. Its opinion says the project is about half finished and cannot be completed before December 2028. TVA's annual report filed November 13, 2026 says the plant is expected to be operational by the end of 2028.\n\nhttps://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf\nhttps://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/\nhttps://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+     "refs": [
+      "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+      "https://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/",
+      "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "This is the new line for the top of Status Detail. The status itself does not change. The Sixth Circuit opinion in Appalachian Voices v. Tennessee Valley Authority, No. 26-5836, decided October 16, 2026, says on page 2 that the district court vacated TVA's decision and that the court grants TVA's motion to stay. Page 4 reads 'TVA now estimates that it cannot complete the project before December 2028. It is about half finished.' The district court order of August 31, 2026 is sealed, so it is described from the opinion and from the Center for Biological Diversity release of September 8, 2026. TVA's annual report on Form 10-K, Capacity section, reads 'TVA is constructing the Kingston Gas Plant ... expected to be operational by the end of CY 2028'.",
+     "irp": false
+    },
+    "Start year": {
+     "value": "2028",
+     "refs": [
+      "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+      "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Start year changes to 2028. TVA's annual report on Form 10-K filed November 13, 2026, in the Capacity section under natural gas units, reads 'TVA is constructing the Kingston Gas Plant (\"KIG\") which is a 1,500 MW combined cycle and aeroderivative plant that is expected to be operational by the end of CY 2028.' The Sixth Circuit opinion of October 16, 2026, page 4, says TVA cannot complete the project before December 2028. GEM shows 2027, set by Amalia Llano on November 4, 2026; the annual report is newer and disagrees. The EIA monthly generator file of October 2026 still shows December 2027 and lags TVA's report.",
+     "irp": false
+    }
+   },
+   "not_found": [
+    "Latest Activity"
+   ],
+   "notes": "Status, Backup Power and the court ruling were checked. Latest Activity is not filled because the project is moving, with construction continuing under the Sixth Circuit stay."
+  },
+  {
+   "gem_unit_id": "G100001053437",
+   "unit_name": "14",
+   "findings": {
+    "Status": {
+     "value": "construction",
+     "refs": [
+      "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status: construction is confirmed by a state agency order.\n\nWhere to find it:\n- Open the Tennessee Department of Environment and Conservation consent order of August 21, 2026 at https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf and go to section XII. It says 'TVA is currently constructing KIG pursuant to Permit Number 981915' and that construction delays will prevent completion by December 31, 2027.\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx (Planned sheet, plant 3407) still lists this generator as 'Planned for installation, but regulatory approvals not initiated', planned for December 2027. The table lags the state permit, which was issued in November 2024, so the order is the better evidence.\n\nCourt ruling:\n- A federal court in eastern Tennessee vacated TVA's environmental approval on August 31, 2026, as reported by the Southern Environmental Law Center on September 8, 2026 at https://www.selc.org/press-release/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-the-law/.\n- The Sixth Circuit Court of Appeals stayed that order on October 16, 2026, so construction continues. See the Climate Litigation Database entry at https://www.climatecasechart.com/collections/appalachian-voices-v-tennessee-valley-authority_2d92ff, entry dated 10/16/2026.",
+     "irp": false
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup Power: this unit is not a backup unit.\n\nWhere to find it:\n- Open the Tennessee Department of Environment and Conservation consent order of August 21, 2026 at https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf and go to page 4, where it quotes Condition G18 of air permit 981915.\n- The quoted text says the permit 'allows the construction of a combined cycle (CC) facility (KIG) at the Kingston Fossil Plant for peak load and intermediate/base load electric power generation' with 16 aeroderivative simple-cycle combustion turbines.\n- That describes routine grid duty, not standby duty, so Backup Power stays no.\n- The same text lists a separate black-start emergency engine and a fire pump engine. Those are not units in GEM.",
+     "irp": false
+    },
+    "Status Detail": {
+     "value": "Dec 2026: A federal court in Knoxville vacated TVA's environmental impact statement and decision for the Kingston gas plant on August 31, 2026. The Sixth Circuit stayed that order on October 16, 2026, so construction continues. Its opinion says the project is about half finished and cannot be completed before December 2028. TVA's annual report filed November 13, 2026 says the plant is expected to be operational by the end of 2028.\n\nhttps://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf\nhttps://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/\nhttps://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+     "refs": [
+      "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+      "https://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/",
+      "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "This is the new line for the top of Status Detail. The status itself does not change. The Sixth Circuit opinion in Appalachian Voices v. Tennessee Valley Authority, No. 26-5836, decided October 16, 2026, says on page 2 that the district court vacated TVA's decision and that the court grants TVA's motion to stay. Page 4 reads 'TVA now estimates that it cannot complete the project before December 2028. It is about half finished.' The district court order of August 31, 2026 is sealed, so it is described from the opinion and from the Center for Biological Diversity release of September 8, 2026. TVA's annual report on Form 10-K, Capacity section, reads 'TVA is constructing the Kingston Gas Plant ... expected to be operational by the end of CY 2028'.",
+     "irp": false
+    },
+    "Start year": {
+     "value": "2028",
+     "refs": [
+      "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+      "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Start year changes to 2028. TVA's annual report on Form 10-K filed November 13, 2026, in the Capacity section under natural gas units, reads 'TVA is constructing the Kingston Gas Plant (\"KIG\") which is a 1,500 MW combined cycle and aeroderivative plant that is expected to be operational by the end of CY 2028.' The Sixth Circuit opinion of October 16, 2026, page 4, says TVA cannot complete the project before December 2028. GEM shows 2027, set by Amalia Llano on November 4, 2026; the annual report is newer and disagrees. The EIA monthly generator file of October 2026 still shows December 2027 and lags TVA's report.",
+     "irp": false
+    }
+   },
+   "not_found": [
+    "Latest Activity"
+   ],
+   "notes": "Status, Backup Power and the court ruling were checked. Latest Activity is not filled because the project is moving, with construction continuing under the Sixth Circuit stay."
+  },
+  {
+   "gem_unit_id": "G100001053438",
+   "unit_name": "15",
+   "findings": {
+    "Status": {
+     "value": "construction",
+     "refs": [
+      "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status: construction is confirmed by a state agency order.\n\nWhere to find it:\n- Open the Tennessee Department of Environment and Conservation consent order of August 21, 2026 at https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf and go to section XII. It says 'TVA is currently constructing KIG pursuant to Permit Number 981915' and that construction delays will prevent completion by December 31, 2027.\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx (Planned sheet, plant 3407) still lists this generator as 'Planned for installation, but regulatory approvals not initiated', planned for December 2027. The table lags the state permit, which was issued in November 2024, so the order is the better evidence.\n\nCourt ruling:\n- A federal court in eastern Tennessee vacated TVA's environmental approval on August 31, 2026, as reported by the Southern Environmental Law Center on September 8, 2026 at https://www.selc.org/press-release/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-the-law/.\n- The Sixth Circuit Court of Appeals stayed that order on October 16, 2026, so construction continues. See the Climate Litigation Database entry at https://www.climatecasechart.com/collections/appalachian-voices-v-tennessee-valley-authority_2d92ff, entry dated 10/16/2026.",
+     "irp": false
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup Power: this unit is not a backup unit.\n\nWhere to find it:\n- Open the Tennessee Department of Environment and Conservation consent order of August 21, 2026 at https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf and go to page 4, where it quotes Condition G18 of air permit 981915.\n- The quoted text says the permit 'allows the construction of a combined cycle (CC) facility (KIG) at the Kingston Fossil Plant for peak load and intermediate/base load electric power generation' with 16 aeroderivative simple-cycle combustion turbines.\n- That describes routine grid duty, not standby duty, so Backup Power stays no.\n- The same text lists a separate black-start emergency engine and a fire pump engine. Those are not units in GEM.",
+     "irp": false
+    },
+    "Status Detail": {
+     "value": "Dec 2026: A federal court in Knoxville vacated TVA's environmental impact statement and decision for the Kingston gas plant on August 31, 2026. The Sixth Circuit stayed that order on October 16, 2026, so construction continues. Its opinion says the project is about half finished and cannot be completed before December 2028. TVA's annual report filed November 13, 2026 says the plant is expected to be operational by the end of 2028.\n\nhttps://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf\nhttps://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/\nhttps://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+     "refs": [
+      "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+      "https://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/",
+      "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "This is the new line for the top of Status Detail. The status itself does not change. The Sixth Circuit opinion in Appalachian Voices v. Tennessee Valley Authority, No. 26-5836, decided October 16, 2026, says on page 2 that the district court vacated TVA's decision and that the court grants TVA's motion to stay. Page 4 reads 'TVA now estimates that it cannot complete the project before December 2028. It is about half finished.' The district court order of August 31, 2026 is sealed, so it is described from the opinion and from the Center for Biological Diversity release of September 8, 2026. TVA's annual report on Form 10-K, Capacity section, reads 'TVA is constructing the Kingston Gas Plant ... expected to be operational by the end of CY 2028'.",
+     "irp": false
+    },
+    "Start year": {
+     "value": "2028",
+     "refs": [
+      "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+      "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Start year changes to 2028. TVA's annual report on Form 10-K filed November 13, 2026, in the Capacity section under natural gas units, reads 'TVA is constructing the Kingston Gas Plant (\"KIG\") which is a 1,500 MW combined cycle and aeroderivative plant that is expected to be operational by the end of CY 2028.' The Sixth Circuit opinion of October 16, 2026, page 4, says TVA cannot complete the project before December 2028. GEM shows 2027, set by Amalia Llano on November 4, 2026; the annual report is newer and disagrees. The EIA monthly generator file of October 2026 still shows December 2027 and lags TVA's report.",
+     "irp": false
+    }
+   },
+   "not_found": [
+    "Latest Activity"
+   ],
+   "notes": "Status, Backup Power and the court ruling were checked. Latest Activity is not filled because the project is moving, with construction continuing under the Sixth Circuit stay."
+  },
+  {
+   "gem_unit_id": "G100001053439",
+   "unit_name": "16",
+   "findings": {
+    "Status": {
+     "value": "construction",
+     "refs": [
+      "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status: construction is confirmed by a state agency order.\n\nWhere to find it:\n- Open the Tennessee Department of Environment and Conservation consent order of August 21, 2026 at https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf and go to section XII. It says 'TVA is currently constructing KIG pursuant to Permit Number 981915' and that construction delays will prevent completion by December 31, 2027.\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx (Planned sheet, plant 3407) still lists this generator as 'Planned for installation, but regulatory approvals not initiated', planned for December 2027. The table lags the state permit, which was issued in November 2024, so the order is the better evidence.\n\nCourt ruling:\n- A federal court in eastern Tennessee vacated TVA's environmental approval on August 31, 2026, as reported by the Southern Environmental Law Center on September 8, 2026 at https://www.selc.org/press-release/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-the-law/.\n- The Sixth Circuit Court of Appeals stayed that order on October 16, 2026, so construction continues. See the Climate Litigation Database entry at https://www.climatecasechart.com/collections/appalachian-voices-v-tennessee-valley-authority_2d92ff, entry dated 10/16/2026.",
+     "irp": false
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup Power: this unit is not a backup unit.\n\nWhere to find it:\n- Open the Tennessee Department of Environment and Conservation consent order of August 21, 2026 at https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf and go to page 4, where it quotes Condition G18 of air permit 981915.\n- The quoted text says the permit 'allows the construction of a combined cycle (CC) facility (KIG) at the Kingston Fossil Plant for peak load and intermediate/base load electric power generation' with 16 aeroderivative simple-cycle combustion turbines.\n- That describes routine grid duty, not standby duty, so Backup Power stays no.\n- The same text lists a separate black-start emergency engine and a fire pump engine. Those are not units in GEM.",
+     "irp": false
+    },
+    "Status Detail": {
+     "value": "Dec 2026: A federal court in Knoxville vacated TVA's environmental impact statement and decision for the Kingston gas plant on August 31, 2026. The Sixth Circuit stayed that order on October 16, 2026, so construction continues. Its opinion says the project is about half finished and cannot be completed before December 2028. TVA's annual report filed November 13, 2026 says the plant is expected to be operational by the end of 2028.\n\nhttps://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf\nhttps://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/\nhttps://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+     "refs": [
+      "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+      "https://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/",
+      "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "This is the new line for the top of Status Detail. The status itself does not change. The Sixth Circuit opinion in Appalachian Voices v. Tennessee Valley Authority, No. 26-5836, decided October 16, 2026, says on page 2 that the district court vacated TVA's decision and that the court grants TVA's motion to stay. Page 4 reads 'TVA now estimates that it cannot complete the project before December 2028. It is about half finished.' The district court order of August 31, 2026 is sealed, so it is described from the opinion and from the Center for Biological Diversity release of September 8, 2026. TVA's annual report on Form 10-K, Capacity section, reads 'TVA is constructing the Kingston Gas Plant ... expected to be operational by the end of CY 2028'.",
+     "irp": false
+    },
+    "Start year": {
+     "value": "2028",
+     "refs": [
+      "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+      "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Start year changes to 2028. TVA's annual report on Form 10-K filed November 13, 2026, in the Capacity section under natural gas units, reads 'TVA is constructing the Kingston Gas Plant (\"KIG\") which is a 1,500 MW combined cycle and aeroderivative plant that is expected to be operational by the end of CY 2028.' The Sixth Circuit opinion of October 16, 2026, page 4, says TVA cannot complete the project before December 2028. GEM shows 2027, set by Amalia Llano on November 4, 2026; the annual report is newer and disagrees. The EIA monthly generator file of October 2026 still shows December 2027 and lags TVA's report.",
+     "irp": false
+    }
+   },
+   "not_found": [
+    "Latest Activity"
+   ],
+   "notes": "Status, Backup Power and the court ruling were checked. Latest Activity is not filled because the project is moving, with construction continuing under the Sixth Circuit stay."
+  },
+  {
+   "gem_unit_id": "G100001053425",
+   "unit_name": "2",
+   "findings": {
+    "Status": {
+     "value": "construction",
+     "refs": [
+      "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status: construction is confirmed by a state agency order.\n\nWhere to find it:\n- Open the Tennessee Department of Environment and Conservation consent order of August 21, 2026 at https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf and go to section XII. It says 'TVA is currently constructing KIG pursuant to Permit Number 981915' and that construction delays will prevent completion by December 31, 2027.\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx (Planned sheet, plant 3407) still lists this generator as 'Planned for installation, but regulatory approvals not initiated', planned for December 2027. The table lags the state permit, which was issued in November 2024, so the order is the better evidence.\n\nCourt ruling:\n- A federal court in eastern Tennessee vacated TVA's environmental approval on August 31, 2026, as reported by the Southern Environmental Law Center on September 8, 2026 at https://www.selc.org/press-release/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-the-law/.\n- The Sixth Circuit Court of Appeals stayed that order on October 16, 2026, so construction continues. See the Climate Litigation Database entry at https://www.climatecasechart.com/collections/appalachian-voices-v-tennessee-valley-authority_2d92ff, entry dated 10/16/2026.",
+     "irp": false
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup Power: this unit is not a backup unit.\n\nWhere to find it:\n- Open the Tennessee Department of Environment and Conservation consent order of August 21, 2026 at https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf and go to page 4, where it quotes Condition G18 of air permit 981915.\n- The quoted text says the permit 'allows the construction of a combined cycle (CC) facility (KIG) at the Kingston Fossil Plant for peak load and intermediate/base load electric power generation' with 16 aeroderivative simple-cycle combustion turbines.\n- That describes routine grid duty, not standby duty, so Backup Power stays no.\n- The same text lists a separate black-start emergency engine and a fire pump engine. Those are not units in GEM.",
+     "irp": false
+    },
+    "Status Detail": {
+     "value": "Dec 2026: A federal court in Knoxville vacated TVA's environmental impact statement and decision for the Kingston gas plant on August 31, 2026. The Sixth Circuit stayed that order on October 16, 2026, so construction continues. Its opinion says the project is about half finished and cannot be completed before December 2028. TVA's annual report filed November 13, 2026 says the plant is expected to be operational by the end of 2028.\n\nhttps://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf\nhttps://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/\nhttps://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+     "refs": [
+      "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+      "https://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/",
+      "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "This is the new line for the top of Status Detail. The status itself does not change. The Sixth Circuit opinion in Appalachian Voices v. Tennessee Valley Authority, No. 26-5836, decided October 16, 2026, says on page 2 that the district court vacated TVA's decision and that the court grants TVA's motion to stay. Page 4 reads 'TVA now estimates that it cannot complete the project before December 2028. It is about half finished.' The district court order of August 31, 2026 is sealed, so it is described from the opinion and from the Center for Biological Diversity release of September 8, 2026. TVA's annual report on Form 10-K, Capacity section, reads 'TVA is constructing the Kingston Gas Plant ... expected to be operational by the end of CY 2028'.",
+     "irp": false
+    },
+    "Start year": {
+     "value": "2028",
+     "refs": [
+      "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+      "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Start year changes to 2028. TVA's annual report on Form 10-K filed November 13, 2026, in the Capacity section under natural gas units, reads 'TVA is constructing the Kingston Gas Plant (\"KIG\") which is a 1,500 MW combined cycle and aeroderivative plant that is expected to be operational by the end of CY 2028.' The Sixth Circuit opinion of October 16, 2026, page 4, says TVA cannot complete the project before December 2028. GEM shows 2027, set by Amalia Llano on November 4, 2026; the annual report is newer and disagrees. The EIA monthly generator file of October 2026 still shows December 2027 and lags TVA's report.",
+     "irp": false
+    }
+   },
+   "not_found": [
+    "Latest Activity"
+   ],
+   "notes": "Status, Backup Power and the court ruling were checked. Latest Activity is not filled because the project is moving, with construction continuing under the Sixth Circuit stay."
+  },
+  {
+   "gem_unit_id": "G100001053426",
+   "unit_name": "3",
+   "findings": {
+    "Status": {
+     "value": "construction",
+     "refs": [
+      "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status: construction is confirmed by a state agency order.\n\nWhere to find it:\n- Open the Tennessee Department of Environment and Conservation consent order of August 21, 2026 at https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf and go to section XII. It says 'TVA is currently constructing KIG pursuant to Permit Number 981915' and that construction delays will prevent completion by December 31, 2027.\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx (Planned sheet, plant 3407) still lists this generator as 'Planned for installation, but regulatory approvals not initiated', planned for December 2027. The table lags the state permit, which was issued in November 2024, so the order is the better evidence.\n\nCourt ruling:\n- A federal court in eastern Tennessee vacated TVA's environmental approval on August 31, 2026, as reported by the Southern Environmental Law Center on September 8, 2026 at https://www.selc.org/press-release/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-the-law/.\n- The Sixth Circuit Court of Appeals stayed that order on October 16, 2026, so construction continues. See the Climate Litigation Database entry at https://www.climatecasechart.com/collections/appalachian-voices-v-tennessee-valley-authority_2d92ff, entry dated 10/16/2026.",
+     "irp": false
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup Power: this unit is not a backup unit.\n\nWhere to find it:\n- Open the Tennessee Department of Environment and Conservation consent order of August 21, 2026 at https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf and go to page 4, where it quotes Condition G18 of air permit 981915.\n- The quoted text says the permit 'allows the construction of a combined cycle (CC) facility (KIG) at the Kingston Fossil Plant for peak load and intermediate/base load electric power generation' with 16 aeroderivative simple-cycle combustion turbines.\n- That describes routine grid duty, not standby duty, so Backup Power stays no.\n- The same text lists a separate black-start emergency engine and a fire pump engine. Those are not units in GEM.",
+     "irp": false
+    },
+    "Status Detail": {
+     "value": "Dec 2026: A federal court in Knoxville vacated TVA's environmental impact statement and decision for the Kingston gas plant on August 31, 2026. The Sixth Circuit stayed that order on October 16, 2026, so construction continues. Its opinion says the project is about half finished and cannot be completed before December 2028. TVA's annual report filed November 13, 2026 says the plant is expected to be operational by the end of 2028.\n\nhttps://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf\nhttps://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/\nhttps://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+     "refs": [
+      "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+      "https://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/",
+      "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "This is the new line for the top of Status Detail. The status itself does not change. The Sixth Circuit opinion in Appalachian Voices v. Tennessee Valley Authority, No. 26-5836, decided October 16, 2026, says on page 2 that the district court vacated TVA's decision and that the court grants TVA's motion to stay. Page 4 reads 'TVA now estimates that it cannot complete the project before December 2028. It is about half finished.' The district court order of August 31, 2026 is sealed, so it is described from the opinion and from the Center for Biological Diversity release of September 8, 2026. TVA's annual report on Form 10-K, Capacity section, reads 'TVA is constructing the Kingston Gas Plant ... expected to be operational by the end of CY 2028'.",
+     "irp": false
+    },
+    "Start year": {
+     "value": "2028",
+     "refs": [
+      "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+      "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Start year changes to 2028. TVA's annual report on Form 10-K filed November 13, 2026, in the Capacity section under natural gas units, reads 'TVA is constructing the Kingston Gas Plant (\"KIG\") which is a 1,500 MW combined cycle and aeroderivative plant that is expected to be operational by the end of CY 2028.' The Sixth Circuit opinion of October 16, 2026, page 4, says TVA cannot complete the project before December 2028. GEM shows 2027, set by Amalia Llano on November 4, 2026; the annual report is newer and disagrees. The EIA monthly generator file of October 2026 still shows December 2027 and lags TVA's report.",
+     "irp": false
+    }
+   },
+   "not_found": [
+    "Latest Activity"
+   ],
+   "notes": "Status, Backup Power and the court ruling were checked. Latest Activity is not filled because the project is moving, with construction continuing under the Sixth Circuit stay."
+  },
+  {
+   "gem_unit_id": "G100001053427",
+   "unit_name": "4",
+   "findings": {
+    "Status": {
+     "value": "construction",
+     "refs": [
+      "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status: construction is confirmed by a state agency order.\n\nWhere to find it:\n- Open the Tennessee Department of Environment and Conservation consent order of August 21, 2026 at https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf and go to section XII. It says 'TVA is currently constructing KIG pursuant to Permit Number 981915' and that construction delays will prevent completion by December 31, 2027.\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx (Planned sheet, plant 3407) still lists this generator as 'Planned for installation, but regulatory approvals not initiated', planned for December 2027. The table lags the state permit, which was issued in November 2024, so the order is the better evidence.\n\nCourt ruling:\n- A federal court in eastern Tennessee vacated TVA's environmental approval on August 31, 2026, as reported by the Southern Environmental Law Center on September 8, 2026 at https://www.selc.org/press-release/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-the-law/.\n- The Sixth Circuit Court of Appeals stayed that order on October 16, 2026, so construction continues. See the Climate Litigation Database entry at https://www.climatecasechart.com/collections/appalachian-voices-v-tennessee-valley-authority_2d92ff, entry dated 10/16/2026.",
+     "irp": false
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup Power: this unit is not a backup unit.\n\nWhere to find it:\n- Open the Tennessee Department of Environment and Conservation consent order of August 21, 2026 at https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf and go to page 4, where it quotes Condition G18 of air permit 981915.\n- The quoted text says the permit 'allows the construction of a combined cycle (CC) facility (KIG) at the Kingston Fossil Plant for peak load and intermediate/base load electric power generation' with 16 aeroderivative simple-cycle combustion turbines.\n- That describes routine grid duty, not standby duty, so Backup Power stays no.\n- The same text lists a separate black-start emergency engine and a fire pump engine. Those are not units in GEM.",
+     "irp": false
+    },
+    "Status Detail": {
+     "value": "Dec 2026: A federal court in Knoxville vacated TVA's environmental impact statement and decision for the Kingston gas plant on August 31, 2026. The Sixth Circuit stayed that order on October 16, 2026, so construction continues. Its opinion says the project is about half finished and cannot be completed before December 2028. TVA's annual report filed November 13, 2026 says the plant is expected to be operational by the end of 2028.\n\nhttps://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf\nhttps://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/\nhttps://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+     "refs": [
+      "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+      "https://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/",
+      "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "This is the new line for the top of Status Detail. The status itself does not change. The Sixth Circuit opinion in Appalachian Voices v. Tennessee Valley Authority, No. 26-5836, decided October 16, 2026, says on page 2 that the district court vacated TVA's decision and that the court grants TVA's motion to stay. Page 4 reads 'TVA now estimates that it cannot complete the project before December 2028. It is about half finished.' The district court order of August 31, 2026 is sealed, so it is described from the opinion and from the Center for Biological Diversity release of September 8, 2026. TVA's annual report on Form 10-K, Capacity section, reads 'TVA is constructing the Kingston Gas Plant ... expected to be operational by the end of CY 2028'.",
+     "irp": false
+    },
+    "Start year": {
+     "value": "2028",
+     "refs": [
+      "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+      "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Start year changes to 2028. TVA's annual report on Form 10-K filed November 13, 2026, in the Capacity section under natural gas units, reads 'TVA is constructing the Kingston Gas Plant (\"KIG\") which is a 1,500 MW combined cycle and aeroderivative plant that is expected to be operational by the end of CY 2028.' The Sixth Circuit opinion of October 16, 2026, page 4, says TVA cannot complete the project before December 2028. GEM shows 2027, set by Amalia Llano on November 4, 2026; the annual report is newer and disagrees. The EIA monthly generator file of October 2026 still shows December 2027 and lags TVA's report.",
+     "irp": false
+    }
+   },
+   "not_found": [
+    "Latest Activity"
+   ],
+   "notes": "Status, Backup Power and the court ruling were checked. Latest Activity is not filled because the project is moving, with construction continuing under the Sixth Circuit stay."
+  },
+  {
+   "gem_unit_id": "G100001053428",
+   "unit_name": "5",
+   "findings": {
+    "Status": {
+     "value": "construction",
+     "refs": [
+      "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status: construction is confirmed by a state agency order.\n\nWhere to find it:\n- Open the Tennessee Department of Environment and Conservation consent order of August 21, 2026 at https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf and go to section XII. It says 'TVA is currently constructing KIG pursuant to Permit Number 981915' and that construction delays will prevent completion by December 31, 2027.\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx (Planned sheet, plant 3407) still lists this generator as 'Planned for installation, but regulatory approvals not initiated', planned for December 2027. The table lags the state permit, which was issued in November 2024, so the order is the better evidence.\n\nCourt ruling:\n- A federal court in eastern Tennessee vacated TVA's environmental approval on August 31, 2026, as reported by the Southern Environmental Law Center on September 8, 2026 at https://www.selc.org/press-release/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-the-law/.\n- The Sixth Circuit Court of Appeals stayed that order on October 16, 2026, so construction continues. See the Climate Litigation Database entry at https://www.climatecasechart.com/collections/appalachian-voices-v-tennessee-valley-authority_2d92ff, entry dated 10/16/2026.",
+     "irp": false
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup Power: this unit is not a backup unit.\n\nWhere to find it:\n- Open the Tennessee Department of Environment and Conservation consent order of August 21, 2026 at https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf and go to page 4, where it quotes Condition G18 of air permit 981915.\n- The quoted text says the permit 'allows the construction of a combined cycle (CC) facility (KIG) at the Kingston Fossil Plant for peak load and intermediate/base load electric power generation' with 16 aeroderivative simple-cycle combustion turbines.\n- That describes routine grid duty, not standby duty, so Backup Power stays no.\n- The same text lists a separate black-start emergency engine and a fire pump engine. Those are not units in GEM.",
+     "irp": false
+    },
+    "Status Detail": {
+     "value": "Dec 2026: A federal court in Knoxville vacated TVA's environmental impact statement and decision for the Kingston gas plant on August 31, 2026. The Sixth Circuit stayed that order on October 16, 2026, so construction continues. Its opinion says the project is about half finished and cannot be completed before December 2028. TVA's annual report filed November 13, 2026 says the plant is expected to be operational by the end of 2028.\n\nhttps://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf\nhttps://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/\nhttps://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+     "refs": [
+      "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+      "https://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/",
+      "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "This is the new line for the top of Status Detail. The status itself does not change. The Sixth Circuit opinion in Appalachian Voices v. Tennessee Valley Authority, No. 26-5836, decided October 16, 2026, says on page 2 that the district court vacated TVA's decision and that the court grants TVA's motion to stay. Page 4 reads 'TVA now estimates that it cannot complete the project before December 2028. It is about half finished.' The district court order of August 31, 2026 is sealed, so it is described from the opinion and from the Center for Biological Diversity release of September 8, 2026. TVA's annual report on Form 10-K, Capacity section, reads 'TVA is constructing the Kingston Gas Plant ... expected to be operational by the end of CY 2028'.",
+     "irp": false
+    },
+    "Start year": {
+     "value": "2028",
+     "refs": [
+      "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+      "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Start year changes to 2028. TVA's annual report on Form 10-K filed November 13, 2026, in the Capacity section under natural gas units, reads 'TVA is constructing the Kingston Gas Plant (\"KIG\") which is a 1,500 MW combined cycle and aeroderivative plant that is expected to be operational by the end of CY 2028.' The Sixth Circuit opinion of October 16, 2026, page 4, says TVA cannot complete the project before December 2028. GEM shows 2027, set by Amalia Llano on November 4, 2026; the annual report is newer and disagrees. The EIA monthly generator file of October 2026 still shows December 2027 and lags TVA's report.",
+     "irp": false
+    }
+   },
+   "not_found": [
+    "Latest Activity"
+   ],
+   "notes": "Status, Backup Power and the court ruling were checked. Latest Activity is not filled because the project is moving, with construction continuing under the Sixth Circuit stay."
+  },
+  {
+   "gem_unit_id": "G100001053429",
+   "unit_name": "6",
+   "findings": {
+    "Status": {
+     "value": "construction",
+     "refs": [
+      "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status: construction is confirmed by a state agency order.\n\nWhere to find it:\n- Open the Tennessee Department of Environment and Conservation consent order of August 21, 2026 at https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf and go to section XII. It says 'TVA is currently constructing KIG pursuant to Permit Number 981915' and that construction delays will prevent completion by December 31, 2027.\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx (Planned sheet, plant 3407) still lists this generator as 'Planned for installation, but regulatory approvals not initiated', planned for December 2027. The table lags the state permit, which was issued in November 2024, so the order is the better evidence.\n\nCourt ruling:\n- A federal court in eastern Tennessee vacated TVA's environmental approval on August 31, 2026, as reported by the Southern Environmental Law Center on September 8, 2026 at https://www.selc.org/press-release/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-the-law/.\n- The Sixth Circuit Court of Appeals stayed that order on October 16, 2026, so construction continues. See the Climate Litigation Database entry at https://www.climatecasechart.com/collections/appalachian-voices-v-tennessee-valley-authority_2d92ff, entry dated 10/16/2026.",
+     "irp": false
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup Power: this unit is not a backup unit.\n\nWhere to find it:\n- Open the Tennessee Department of Environment and Conservation consent order of August 21, 2026 at https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf and go to page 4, where it quotes Condition G18 of air permit 981915.\n- The quoted text says the permit 'allows the construction of a combined cycle (CC) facility (KIG) at the Kingston Fossil Plant for peak load and intermediate/base load electric power generation' with 16 aeroderivative simple-cycle combustion turbines.\n- That describes routine grid duty, not standby duty, so Backup Power stays no.\n- The same text lists a separate black-start emergency engine and a fire pump engine. Those are not units in GEM.",
+     "irp": false
+    },
+    "Status Detail": {
+     "value": "Dec 2026: A federal court in Knoxville vacated TVA's environmental impact statement and decision for the Kingston gas plant on August 31, 2026. The Sixth Circuit stayed that order on October 16, 2026, so construction continues. Its opinion says the project is about half finished and cannot be completed before December 2028. TVA's annual report filed November 13, 2026 says the plant is expected to be operational by the end of 2028.\n\nhttps://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf\nhttps://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/\nhttps://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+     "refs": [
+      "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+      "https://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/",
+      "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "This is the new line for the top of Status Detail. The status itself does not change. The Sixth Circuit opinion in Appalachian Voices v. Tennessee Valley Authority, No. 26-5836, decided October 16, 2026, says on page 2 that the district court vacated TVA's decision and that the court grants TVA's motion to stay. Page 4 reads 'TVA now estimates that it cannot complete the project before December 2028. It is about half finished.' The district court order of August 31, 2026 is sealed, so it is described from the opinion and from the Center for Biological Diversity release of September 8, 2026. TVA's annual report on Form 10-K, Capacity section, reads 'TVA is constructing the Kingston Gas Plant ... expected to be operational by the end of CY 2028'.",
+     "irp": false
+    },
+    "Start year": {
+     "value": "2028",
+     "refs": [
+      "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+      "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Start year changes to 2028. TVA's annual report on Form 10-K filed November 13, 2026, in the Capacity section under natural gas units, reads 'TVA is constructing the Kingston Gas Plant (\"KIG\") which is a 1,500 MW combined cycle and aeroderivative plant that is expected to be operational by the end of CY 2028.' The Sixth Circuit opinion of October 16, 2026, page 4, says TVA cannot complete the project before December 2028. GEM shows 2027, set by Amalia Llano on November 4, 2026; the annual report is newer and disagrees. The EIA monthly generator file of October 2026 still shows December 2027 and lags TVA's report.",
+     "irp": false
+    }
+   },
+   "not_found": [
+    "Latest Activity"
+   ],
+   "notes": "Status, Backup Power and the court ruling were checked. Latest Activity is not filled because the project is moving, with construction continuing under the Sixth Circuit stay."
+  },
+  {
+   "gem_unit_id": "G100001053430",
+   "unit_name": "7",
+   "findings": {
+    "Status": {
+     "value": "construction",
+     "refs": [
+      "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status: construction is confirmed by a state agency order.\n\nWhere to find it:\n- Open the Tennessee Department of Environment and Conservation consent order of August 21, 2026 at https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf and go to section XII. It says 'TVA is currently constructing KIG pursuant to Permit Number 981915' and that construction delays will prevent completion by December 31, 2027.\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx (Planned sheet, plant 3407) still lists this generator as 'Planned for installation, but regulatory approvals not initiated', planned for December 2027. The table lags the state permit, which was issued in November 2024, so the order is the better evidence.\n\nCourt ruling:\n- A federal court in eastern Tennessee vacated TVA's environmental approval on August 31, 2026, as reported by the Southern Environmental Law Center on September 8, 2026 at https://www.selc.org/press-release/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-the-law/.\n- The Sixth Circuit Court of Appeals stayed that order on October 16, 2026, so construction continues. See the Climate Litigation Database entry at https://www.climatecasechart.com/collections/appalachian-voices-v-tennessee-valley-authority_2d92ff, entry dated 10/16/2026.",
+     "irp": false
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup Power: this unit is not a backup unit.\n\nWhere to find it:\n- Open the Tennessee Department of Environment and Conservation consent order of August 21, 2026 at https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf and go to page 4, where it quotes Condition G18 of air permit 981915.\n- The quoted text says the permit 'allows the construction of a combined cycle (CC) facility (KIG) at the Kingston Fossil Plant for peak load and intermediate/base load electric power generation' with 16 aeroderivative simple-cycle combustion turbines.\n- That describes routine grid duty, not standby duty, so Backup Power stays no.\n- The same text lists a separate black-start emergency engine and a fire pump engine. Those are not units in GEM.",
+     "irp": false
+    },
+    "Status Detail": {
+     "value": "Dec 2026: A federal court in Knoxville vacated TVA's environmental impact statement and decision for the Kingston gas plant on August 31, 2026. The Sixth Circuit stayed that order on October 16, 2026, so construction continues. Its opinion says the project is about half finished and cannot be completed before December 2028. TVA's annual report filed November 13, 2026 says the plant is expected to be operational by the end of 2028.\n\nhttps://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf\nhttps://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/\nhttps://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+     "refs": [
+      "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+      "https://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/",
+      "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "This is the new line for the top of Status Detail. The status itself does not change. The Sixth Circuit opinion in Appalachian Voices v. Tennessee Valley Authority, No. 26-5836, decided October 16, 2026, says on page 2 that the district court vacated TVA's decision and that the court grants TVA's motion to stay. Page 4 reads 'TVA now estimates that it cannot complete the project before December 2028. It is about half finished.' The district court order of August 31, 2026 is sealed, so it is described from the opinion and from the Center for Biological Diversity release of September 8, 2026. TVA's annual report on Form 10-K, Capacity section, reads 'TVA is constructing the Kingston Gas Plant ... expected to be operational by the end of CY 2028'.",
+     "irp": false
+    },
+    "Start year": {
+     "value": "2028",
+     "refs": [
+      "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+      "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Start year changes to 2028. TVA's annual report on Form 10-K filed November 13, 2026, in the Capacity section under natural gas units, reads 'TVA is constructing the Kingston Gas Plant (\"KIG\") which is a 1,500 MW combined cycle and aeroderivative plant that is expected to be operational by the end of CY 2028.' The Sixth Circuit opinion of October 16, 2026, page 4, says TVA cannot complete the project before December 2028. GEM shows 2027, set by Amalia Llano on November 4, 2026; the annual report is newer and disagrees. The EIA monthly generator file of October 2026 still shows December 2027 and lags TVA's report.",
+     "irp": false
+    }
+   },
+   "not_found": [
+    "Latest Activity"
+   ],
+   "notes": "Status, Backup Power and the court ruling were checked. Latest Activity is not filled because the project is moving, with construction continuing under the Sixth Circuit stay."
+  },
+  {
+   "gem_unit_id": "G100001053431",
+   "unit_name": "8",
+   "findings": {
+    "Status": {
+     "value": "construction",
+     "refs": [
+      "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status: construction is confirmed by a state agency order.\n\nWhere to find it:\n- Open the Tennessee Department of Environment and Conservation consent order of August 21, 2026 at https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf and go to section XII. It says 'TVA is currently constructing KIG pursuant to Permit Number 981915' and that construction delays will prevent completion by December 31, 2027.\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx (Planned sheet, plant 3407) still lists this generator as 'Planned for installation, but regulatory approvals not initiated', planned for December 2027. The table lags the state permit, which was issued in November 2024, so the order is the better evidence.\n\nCourt ruling:\n- A federal court in eastern Tennessee vacated TVA's environmental approval on August 31, 2026, as reported by the Southern Environmental Law Center on September 8, 2026 at https://www.selc.org/press-release/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-the-law/.\n- The Sixth Circuit Court of Appeals stayed that order on October 16, 2026, so construction continues. See the Climate Litigation Database entry at https://www.climatecasechart.com/collections/appalachian-voices-v-tennessee-valley-authority_2d92ff, entry dated 10/16/2026.",
+     "irp": false
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup Power: this unit is not a backup unit.\n\nWhere to find it:\n- Open the Tennessee Department of Environment and Conservation consent order of August 21, 2026 at https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf and go to page 4, where it quotes Condition G18 of air permit 981915.\n- The quoted text says the permit 'allows the construction of a combined cycle (CC) facility (KIG) at the Kingston Fossil Plant for peak load and intermediate/base load electric power generation' with 16 aeroderivative simple-cycle combustion turbines.\n- That describes routine grid duty, not standby duty, so Backup Power stays no.\n- The same text lists a separate black-start emergency engine and a fire pump engine. Those are not units in GEM.",
+     "irp": false
+    },
+    "Status Detail": {
+     "value": "Dec 2026: A federal court in Knoxville vacated TVA's environmental impact statement and decision for the Kingston gas plant on August 31, 2026. The Sixth Circuit stayed that order on October 16, 2026, so construction continues. Its opinion says the project is about half finished and cannot be completed before December 2028. TVA's annual report filed November 13, 2026 says the plant is expected to be operational by the end of 2028.\n\nhttps://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf\nhttps://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/\nhttps://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+     "refs": [
+      "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+      "https://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/",
+      "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "This is the new line for the top of Status Detail. The status itself does not change. The Sixth Circuit opinion in Appalachian Voices v. Tennessee Valley Authority, No. 26-5836, decided October 16, 2026, says on page 2 that the district court vacated TVA's decision and that the court grants TVA's motion to stay. Page 4 reads 'TVA now estimates that it cannot complete the project before December 2028. It is about half finished.' The district court order of August 31, 2026 is sealed, so it is described from the opinion and from the Center for Biological Diversity release of September 8, 2026. TVA's annual report on Form 10-K, Capacity section, reads 'TVA is constructing the Kingston Gas Plant ... expected to be operational by the end of CY 2028'.",
+     "irp": false
+    },
+    "Start year": {
+     "value": "2028",
+     "refs": [
+      "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+      "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Start year changes to 2028. TVA's annual report on Form 10-K filed November 13, 2026, in the Capacity section under natural gas units, reads 'TVA is constructing the Kingston Gas Plant (\"KIG\") which is a 1,500 MW combined cycle and aeroderivative plant that is expected to be operational by the end of CY 2028.' The Sixth Circuit opinion of October 16, 2026, page 4, says TVA cannot complete the project before December 2028. GEM shows 2027, set by Amalia Llano on November 4, 2026; the annual report is newer and disagrees. The EIA monthly generator file of October 2026 still shows December 2027 and lags TVA's report.",
+     "irp": false
+    }
+   },
+   "not_found": [
+    "Latest Activity"
+   ],
+   "notes": "Status, Backup Power and the court ruling were checked. Latest Activity is not filled because the project is moving, with construction continuing under the Sixth Circuit stay."
+  },
+  {
+   "gem_unit_id": "G100001053432",
+   "unit_name": "9",
+   "findings": {
+    "Status": {
+     "value": "construction",
+     "refs": [
+      "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status: construction is confirmed by a state agency order.\n\nWhere to find it:\n- Open the Tennessee Department of Environment and Conservation consent order of August 21, 2026 at https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf and go to section XII. It says 'TVA is currently constructing KIG pursuant to Permit Number 981915' and that construction delays will prevent completion by December 31, 2027.\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx (Planned sheet, plant 3407) still lists this generator as 'Planned for installation, but regulatory approvals not initiated', planned for December 2027. The table lags the state permit, which was issued in November 2024, so the order is the better evidence.\n\nCourt ruling:\n- A federal court in eastern Tennessee vacated TVA's environmental approval on August 31, 2026, as reported by the Southern Environmental Law Center on September 8, 2026 at https://www.selc.org/press-release/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-the-law/.\n- The Sixth Circuit Court of Appeals stayed that order on October 16, 2026, so construction continues. See the Climate Litigation Database entry at https://www.climatecasechart.com/collections/appalachian-voices-v-tennessee-valley-authority_2d92ff, entry dated 10/16/2026.",
+     "irp": false
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup Power: this unit is not a backup unit.\n\nWhere to find it:\n- Open the Tennessee Department of Environment and Conservation consent order of August 21, 2026 at https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf and go to page 4, where it quotes Condition G18 of air permit 981915.\n- The quoted text says the permit 'allows the construction of a combined cycle (CC) facility (KIG) at the Kingston Fossil Plant for peak load and intermediate/base load electric power generation' with 16 aeroderivative simple-cycle combustion turbines.\n- That describes routine grid duty, not standby duty, so Backup Power stays no.\n- The same text lists a separate black-start emergency engine and a fire pump engine. Those are not units in GEM.",
+     "irp": false
+    },
+    "Status Detail": {
+     "value": "Dec 2026: A federal court in Knoxville vacated TVA's environmental impact statement and decision for the Kingston gas plant on August 31, 2026. The Sixth Circuit stayed that order on October 16, 2026, so construction continues. Its opinion says the project is about half finished and cannot be completed before December 2028. TVA's annual report filed November 13, 2026 says the plant is expected to be operational by the end of 2028.\n\nhttps://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf\nhttps://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/\nhttps://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+     "refs": [
+      "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+      "https://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/",
+      "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "This is the new line for the top of Status Detail. The status itself does not change. The Sixth Circuit opinion in Appalachian Voices v. Tennessee Valley Authority, No. 26-5836, decided October 16, 2026, says on page 2 that the district court vacated TVA's decision and that the court grants TVA's motion to stay. Page 4 reads 'TVA now estimates that it cannot complete the project before December 2028. It is about half finished.' The district court order of August 31, 2026 is sealed, so it is described from the opinion and from the Center for Biological Diversity release of September 8, 2026. TVA's annual report on Form 10-K, Capacity section, reads 'TVA is constructing the Kingston Gas Plant ... expected to be operational by the end of CY 2028'.",
+     "irp": false
+    },
+    "Start year": {
+     "value": "2028",
+     "refs": [
+      "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+      "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Start year changes to 2028. TVA's annual report on Form 10-K filed November 13, 2026, in the Capacity section under natural gas units, reads 'TVA is constructing the Kingston Gas Plant (\"KIG\") which is a 1,500 MW combined cycle and aeroderivative plant that is expected to be operational by the end of CY 2028.' The Sixth Circuit opinion of October 16, 2026, page 4, says TVA cannot complete the project before December 2028. GEM shows 2027, set by Amalia Llano on November 4, 2026; the annual report is newer and disagrees. The EIA monthly generator file of October 2026 still shows December 2027 and lags TVA's report.",
+     "irp": false
+    }
+   },
+   "not_found": [
+    "Latest Activity"
+   ],
+   "notes": "Status, Backup Power and the court ruling were checked. Latest Activity is not filled because the project is moving, with construction continuing under the Sixth Circuit stay."
+  },
+  {
+   "gem_unit_id": "G100001053423",
+   "unit_name": "CC",
+   "findings": {
+    "Status": {
+     "value": "construction",
+     "refs": [
+      "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status: construction is confirmed by a state agency order.\n\nWhere to find it:\n- Open the Tennessee Department of Environment and Conservation consent order of August 21, 2026 at https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf and go to section XII. It says 'TVA is currently constructing KIG pursuant to Permit Number 981915' and that construction delays will prevent completion by December 31, 2027.\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx (Planned sheet, plant 3407) still lists this generator as 'Planned for installation, but regulatory approvals not initiated', planned for December 2027. The table lags the state permit, which was issued in November 2024, so the order is the better evidence.\n\nCourt ruling:\n- A federal court in eastern Tennessee vacated TVA's environmental approval on August 31, 2026, as reported by the Southern Environmental Law Center on September 8, 2026 at https://www.selc.org/press-release/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-the-law/.\n- The Sixth Circuit Court of Appeals stayed that order on October 16, 2026, so construction continues. See the Climate Litigation Database entry at https://www.climatecasechart.com/collections/appalachian-voices-v-tennessee-valley-authority_2d92ff, entry dated 10/16/2026.",
+     "irp": false
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup Power: this unit is not a backup unit.\n\nWhere to find it:\n- Open the Tennessee Department of Environment and Conservation consent order of August 21, 2026 at https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf and go to page 4, where it quotes Condition G18 of air permit 981915.\n- The quoted text says the permit 'allows the construction of a combined cycle (CC) facility (KIG) at the Kingston Fossil Plant for peak load and intermediate/base load electric power generation' with 16 aeroderivative simple-cycle combustion turbines.\n- That describes routine grid duty, not standby duty, so Backup Power stays no.\n- The same text lists a separate black-start emergency engine and a fire pump engine. Those are not units in GEM.",
+     "irp": false
+    },
+    "Status Detail": {
+     "value": "Dec 2026: A federal court in Knoxville vacated TVA's environmental impact statement and decision for the Kingston gas plant on August 31, 2026. The Sixth Circuit stayed that order on October 16, 2026, so construction continues. Its opinion says the project is about half finished and cannot be completed before December 2028. TVA's annual report filed November 13, 2026 says the plant is expected to be operational by the end of 2028.\n\nhttps://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf\nhttps://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/\nhttps://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+     "refs": [
+      "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+      "https://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/",
+      "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "This is the new line for the top of Status Detail. The status itself does not change. The Sixth Circuit opinion in Appalachian Voices v. Tennessee Valley Authority, No. 26-5836, decided October 16, 2026, says on page 2 that the district court vacated TVA's decision and that the court grants TVA's motion to stay. Page 4 reads 'TVA now estimates that it cannot complete the project before December 2028. It is about half finished.' The district court order of August 31, 2026 is sealed, so it is described from the opinion and from the Center for Biological Diversity release of September 8, 2026. TVA's annual report on Form 10-K, Capacity section, reads 'TVA is constructing the Kingston Gas Plant ... expected to be operational by the end of CY 2028'.",
+     "irp": false
+    },
+    "Start year": {
+     "value": "2028",
+     "refs": [
+      "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+      "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Start year changes to 2028. TVA's annual report on Form 10-K filed November 13, 2026, in the Capacity section under natural gas units, reads 'TVA is constructing the Kingston Gas Plant (\"KIG\") which is a 1,500 MW combined cycle and aeroderivative plant that is expected to be operational by the end of CY 2028.' The Sixth Circuit opinion of October 16, 2026, page 4, says TVA cannot complete the project before December 2028. GEM shows 2027, set by Amalia Llano on November 4, 2026; the annual report is newer and disagrees. The EIA monthly generator file of October 2026 still shows December 2027 and lags TVA's report.",
+     "irp": false
+    }
+   },
+   "not_found": [
+    "Latest Activity",
+    "Equipment Manufacturer/Model"
+   ],
+   "notes": "Status, Backup Power and the court ruling were checked. Latest Activity is not filled because the project is moving, with construction continuing under the Sixth Circuit stay. No turbine maker for the combined cycle block was found in TVA releases, the permit order or trade press searched."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.selc.org/wp-content/uploads/2026/09/2026.08.21-EXE-TVA-Kingston-Consent-Order-APC26-0158.pdf",
+   "used_for": [
+    "Status",
+    "Backup Power",
+    "Status Detail",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "State consent order, read in full by fetch.py. The permit viewer is behind a firewall, so this order is how the permit text was read."
+  },
+  {
+   "url": "https://www.selc.org/press-release/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-the-law/",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Court ruling press release."
+  },
+  {
+   "url": "https://www.climatecasechart.com/collections/appalachian-voices-v-tennessee-valley-authority_2d92ff",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Case entries for the district ruling, TVA's stay request and the Sixth Circuit stay of October 16, 2026. The court order text itself was sealed or not found online."
+  },
+  {
+   "url": "https://www.timesfreepress.com/news/2026/jul/28/tva-must-order-gas-turbines-seven-years-ahead-as/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Photo caption on installing first of 16 turbines."
+  },
+  {
+   "url": "https://www.yahoo.com/news/tva-planning-future-kingston-gas-205949220.html",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Construction underway May 2025."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Read with python, Planned sheet plant 3407."
+  },
+  {
+   "url": "https://sg.finance.yahoo.com/news/tva-secures-16-ge-vernova-125130953.html",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "GE Vernova order, 2028 operation."
+  },
+  {
+   "url": "https://oilandgaswatch.org/facility/055380bc-2b3a-4337-bada-d678de44294f",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "failed",
+   "note": "Page did not show the plant name to the verifier. Not cited."
+  },
+  {
+   "url": "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0285p-06.pdf",
+   "used_for": [
+    "Status Detail",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Sixth Circuit opinion of October 16, 2026. Page 4: cannot complete before December 2028, about half finished."
+  },
+  {
+   "url": "https://biologicaldiversity.org/w/news/press-releases/court-rules-tvas-decision-to-build-kingston-gas-plant-broke-law-2026-09-08/",
+   "used_for": [
+    "Status Detail",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Center for Biological Diversity release of September 8, 2026 on the August 31 ruling."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+   "used_for": [
+    "Status Detail",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "TVA annual report on Form 10-K filed November 13, 2026, read through the SEC route. Kingston expected operational by end of 2028."
+  }
+ ]
+}

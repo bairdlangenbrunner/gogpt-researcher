@@ -1,0 +1,396 @@
+# Oregon local records, 2026-12-10
+
+Records filed since 2024-01-01. Every file address below is citable as it stands. A record is a lead: open it and cite it there.
+
+## Bodies read
+
+- Crook County commissioners and planning (Prineville data centers): 250 meetings listed since the start date, 147 files read
+- City of Prineville council and planning (Meta and Apple campuses, Prineville Data Center): 78 meetings listed since the start date, 146 files read
+- Klamath County commissioners and planning (Klamath cogeneration plant, Klamath Falls Energy Center): 320 meetings listed since the start date, 203 files read
+- City of Hillsboro Planning and Zoning Hearings Board (data center campus land use): 16 meetings listed since the start date, 32 files read
+- Morrow County planning commission: 2 meetings listed since the start date, 1 files read
+- City of Boardman agendas and minutes (Carty, Coyote Springs, data centers): 1 meetings listed since the start date, 1 files read
+- City of Hermiston meeting agendas and minutes (Hermiston plants, data centers): 125 meetings listed since the start date, 40 files read
+- City of The Dalles agendas and minutes (Google campus): 41 meetings listed since the start date, 31 files read
+- Wasco County commissioner agendas, board packets and minutes: 107 meetings listed since the start date, 39 files read
+- Gilliam County Court agendas and minutes (Arlington, Condon): 1042 meetings listed since the start date, 38 files read
+
+## Records that name a GEM plant
+
+## Records that name a lead
+
+- Crook County commissioners and planning (Prineville data centers), 2026-03-18, agenda: Board of Commissioners Meeting Agenda, https://www.co.crook.or.us/AgendaCenter/ViewFile/Agenda/_03182026-270
+  - Leads named: Facebook
+  - "Fairgrounds Grant Awards Acceptance Consideration — Facebook, and Crooked River Roundup Foundation Requester:"
+- Crook County commissioners and planning (Prineville data centers), 2026-03-18, minutes: Board of Commissioners Meeting Agenda, https://www.co.crook.or.us/AgendaCenter/ViewFile/Minutes/_03182026-270
+  - Leads named: Facebook
+  - "Fairgrounds Grant Awards Acceptance Consideration — Facebook, and Crooked River Roundup Foundation Requester:"
+  - "Susan Hermreck moved to accept the Fairgrounds grant awards from Facebook and Crooked River Roundup Foundation.."
+- Crook County commissioners and planning (Prineville data centers), 2026-03-16, agenda: Fair Board Regular Meeting Agenda, https://www.co.crook.or.us/AgendaCenter/ViewFile/Agenda/_03162026-267
+  - Leads named: Facebook
+  - "Linda Cross, Linda Smith, Mike Kasberger, Larry Blanton, Casey Kaiser, Gail Merritt, Jennifer Cummins Regular Meeting Agenda 1) Call to Order and Consent Items a) Roll Call (Quorum) Approve Minutes 2) Business Items a) Public Comment b) Legislative Update c) Facebook and Crooked River Roundup Founda"
+- Crook County commissioners and planning (Prineville data centers), 2026-02-13, minutes: PDF, https://www.co.crook.or.us/AgendaCenter/ViewFile/Minutes/_02132026-198
+  - Leads named: aligned
+  - "An overview of the purpose of defining core services was provided, emphasizing that core services are fundamental and essential government functions aligned with each department’s mission, statutory requirements, and community needs."
+- Crook County commissioners and planning (Prineville data centers), 2026-01-28, minutes: PDF, https://www.co.crook.or.us/AgendaCenter/ViewFile/Minutes/_01282026-194
+  - Leads named: Facebook
+  - "Interest in data centers, battery storage, and housing developments is rising."
+  - "Susan promoted this on Facebook, noting significant engagement."
+  - "Senator Nash proposed a 1.25% transient tax increase to fund wolf deprivation and related wildlife programs, potentially generating $3.4 million, though it falls short of the $4.5 million needed."
+- Crook County commissioners and planning (Prineville data centers), 2026-01-21, minutes: PDF, https://www.co.crook.or.us/AgendaCenter/ViewFile/Minutes/_01212026-195
+  - Leads named: Facebook
+  - "Commissioner Hermreck mentioned that the administration team is going to start posting these items on Facebook."
+- Crook County commissioners and planning (Prineville data centers), 2026-01-07, minutes: PDF, https://www.co.crook.or.us/AgendaCenter/ViewFile/Minutes/_01072026-193
+  - Leads named: aligned
+  - "He encouraged public input and confirmed the Community Development Department's commitment to finding practical housing solutions aligned with state laws and community safety."
+- Crook County commissioners and planning (Prineville data centers), 2025-11-14, minutes: PDF, https://www.co.crook.or.us/AgendaCenter/ViewFile/Minutes/_11142025-183
+  - Leads named: aligned
+  - "These evaluations ensure that county service delivery remains aligned with community needs and strategic priorities."
+- City of Prineville council and planning (Meta and Apple campuses, Prineville Data Center), 2026-12-08, packet: Council Meeting Packet 12-08-2026, https://www.cityofprineville.com/AgendaCenter/ViewFile/Agenda/_12082026-84
+  - Leads named: aligned
+  - "Mayor Uffelman said that Casey Kaiser, Assistant City Manager / Public Works Director, sat on the data center session panel."
+  - "It was a good opportunity to network and talk or answer questions regarding data centers."
+  - "Final turning paths, grades, drainage, landscaping and accessibility may change the count. 11 Overlay aligned to the common roundabout and source scales; not survey registered."
+- City of Prineville council and planning (Meta and Apple campuses, Prineville Data Center), 2026-10-27, agenda: Council Agenda 10-27-2026, https://www.cityofprineville.com/AgendaCenter/ViewFile/Agenda/_10272026-81
+  - Leads named: Facebook, aligned
+  - "If it was aligned through the neighborhood, how would you be able to keep it slow and there would be more intersections."
+  - "City Recorder/Risk Management – No Update City Legal – No Update EDCO – No Update Public Relations ShanRae has already starting working on November content for the Facebook page, which will have a lot of upcoming holiday posts."
+- City of Prineville council and planning (Meta and Apple campuses, Prineville Data Center), 2026-10-13, agenda: Council Agenda 10-13-2026, https://www.cityofprineville.com/AgendaCenter/ViewFile/Agenda/_10132026-79
+  - Leads named: Facebook
+  - "City Recorder/Risk Management – No Update City Legal – No Update EDCO – No Update Public Relations ShanRae has rolled out October content for the Facebook page."
+  - "(“Apple”) owns and operates a data center within Prineville city limits that requires offsite utility infrastructure. ."
+  - "Whereas, User owns and operates a data center campus on real property located within City, as described in Exhibit A."
+- City of Prineville council and planning (Meta and Apple campuses, Prineville Data Center), 2026-10-13, minutes: Council Agenda 10-13-2026, https://www.cityofprineville.com/AgendaCenter/ViewFile/Minutes/_10132026-79
+  - Leads named: aligned
+  - "If it was aligned through the neighborhood, how would you be able to keep it slow and there would be more intersections."
+- City of Prineville council and planning (Meta and Apple campuses, Prineville Data Center), 2026-07-28, agenda: City Council Meeting 7-28-2026, https://www.cityofprineville.com/AgendaCenter/ViewFile/Agenda/_07282026-71
+  - Leads named: Facebook
+  - "City Recorder/Risk Management – No Update City Manager’s Update – July 14th, 2026 Page | 1 9 City Legal – No Update EDCO – No Update Public Relations ShanRae is reporting that views are up 88% and engagement is up 139.3% over the last 60 days on our Facebook page."
+  - "We have started to cover/share fire updates on our Facebook page as well regarding wildfires in the area."
+- City of Prineville council and planning (Meta and Apple campuses, Prineville Data Center), 2026-06-23, agenda: Council Meeting 6-23-2026, https://www.cityofprineville.com/AgendaCenter/ViewFile/Agenda/_06232026-65
+  - Leads named: aligned
+  - "They are embracing the new data centers being built there."
+  - "He added that there is a lot of misinformation out there about how much water the data centers use, as compared to what they actually use."
+  - "There were discussions regarding natural gas and the natural gas turbine generators."
+  - "The EOA describes the target industries for these sites, which includes a wide range of manufacturing facilities, data centers, and a biomass facility."
+  - "Heartland Forward cited Prineville’s diversification of its economy in the past decade, largely due to the construction of its new data centers."
+- City of Prineville council and planning (Meta and Apple campuses, Prineville Data Center), 2026-06-09, agenda: Regular City Council Meeting 6/9/2026, https://www.cityofprineville.com/AgendaCenter/ViewFile/Agenda/_06092026-57
+  - Leads named: Facebook
+  - "We received our Facebook page analytics for May 2026."
+  - "I believe this sets an all-time record since we established our Facebook page."
+  - "The EOA describes the target industries for these sites, which includes a wide range of manufacturing facilities, data centers, and a biomass facility."
+  - "Heartland Forward cited Prineville’s diversification of its economy in the past decade, largely due to the construction of its new data centers."
+  - "The City has growth potential in several industries, including manufacturing, data centers, biomass energy production, and services for visitors and residents. 5 City of Prineville Comprehensive Plan Replaced June 2026, Ordinance - 1308 24 Economy What are Prineville’s Target Industry Priorities?"
+- City of Prineville council and planning (Meta and Apple campuses, Prineville Data Center), 2026-05-12, agenda: City Council Meeting, https://www.cityofprineville.com/AgendaCenter/ViewFile/Agenda/_05122026-60
+  - Leads named: Facebook, aligned
+  - "A recent PD Facebook post has gone viral with over 3 million views regarding a huge 8-legged trespasser in the police department."
+  - "Franchise fee growth is primarily attributable to increased electrical consumption associated with fully populated data centers and systemwide rate adjustments."
+  - "Expenditures in these funds remain aligned with eligible capital projects, and fund balances increased across all SDC funds."
+  - "This increase is largely attributable to higher electrical franchise fees resulting from the full population of data center facilities and electrical rate increases."
+- City of Prineville council and planning (Meta and Apple campuses, Prineville Data Center), 2025-05-13, minutes: PDF, https://www.cityofprineville.com/AgendaCenter/ViewFile/Minutes/_05132025-11
+  - Leads named: Facebook
+  - "Whether building our railway to facilitate a thriving timber industry or Meadow Lakes to provide more capacity for our wastewater treatment, to the welcome of Facebook."
+  - "We had it in the newspapers, staff has done presentations to civic groups, it’s been on our Facebook page, and on our website."
+  - "We need to find a means of generating power in Central Oregon for ourselves."
+  - "When Facebook opened their facility in Sweden they were not going to have enough energy so the put in a biomass facility."
+  - "He just wanted to see what emissions were from a 40 megawatt biomass plant compared to emissions from forest fires smoke."
+- Klamath County commissioners and planning (Klamath cogeneration plant, Klamath Falls Energy Center), 2026-07-07, minutes: PDF, https://www.klamathcounty.org/AgendaCenter/ViewFile/Minutes/_07072026-2231
+  - Leads named: aligned
+  - "They confirmed ongoing communication with County legal counsel and the State, as recommended, to ensure all stakeholders are aligned and the ordinance update process is transparent and compliant."
+- City of Hillsboro Planning and Zoning Hearings Board (data center campus land use), 2026-04-01, record: Planning and Zoning Hearings Board - 01 Apr 2026, https://hillsboro-oregon.civicweb.net/document/257834
+  - Leads named: aligned
+  - "Against this backdrop, the SCBP zone’s business park form of larger footprints, consolidated parking and service/loading functions, and peak daytime employment traffic would be misaligned with the neighborhood- focused, pedestrian‑oriented fabric now surrounding the site."
+- City of Hillsboro Planning and Zoning Hearings Board (data center campus land use), 2025-06-18, record: Planning and Zoning Hearings Board - 18 Jun 2025, https://hillsboro-oregon.civicweb.net/document/249534
+  - Leads named: Facebook
+  - "The project was also posted on our Facebook Page (12) Facebook, and the Hillsboro Parks and Recreation Website Lighted Futsal Courts Proposed for Dairy Creek Park | News & Announcements | City of Hillsboro, OR."
+- City of Hillsboro Planning and Zoning Hearings Board (data center campus land use), 2025-05-07, record: Planning and Zoning Hearings Board - 07 May 2025, https://hillsboro-oregon.civicweb.net/document/247659
+  - Leads named: aligned
+  - "Data Centers receive a five-year property tax waiver."
+  - "Data Centers, once built, do not bring hundreds of employees into the City of Hillsboro as the Center needs few employees to operate them."
+  - "I urge the Planning Commission to delay approval of this zone change until the public notification issue is addressed and a more balanced approach to development—aligned with the Comprehensive Plan—is seriously considered."
+- City of Hillsboro Planning and Zoning Hearings Board (data center campus land use), 2024-10-16, record: Planning and Zoning Hearings Board - 16 Oct 2024, https://hillsboro-oregon.civicweb.net/document/241273
+  - Leads named: aligned
+  - "Prior to issuance of the Private Utility Permit, construction plans shall show a site access that is aligned to be directly across from the existing shared driveway to the Lowes store and the Washington County Animal Shelter."
+  - "The access drive is also aligned across from a large hardware supply facility."
+  - "The driveway access is to be aligned with the Lowe’s driveway access on the western side of SE 24th Avenue."
+- City of Hermiston meeting agendas and minutes (Hermiston plants, data centers), date not shown, minutes: City of Hermiston meeting agendas and minutes (Hermiston plants, data centers), https://mccmeetings.blob.core.usgovcloudapi.net/hrmstnor-pubu/MEET-Packet-dbf10db4bdb24e3295c2fb2c9c1d0cec.pdf
+  - Leads named: Umatilla Electric
+  - "The northern boundary of the development is adjacent to an existing Umatilla Electric Cooperative electrical substation."
+- City of Hermiston meeting agendas and minutes (Hermiston plants, data centers), date not shown, minutes: City of Hermiston meeting agendas and minutes (Hermiston plants, data centers), https://mccmeetings.blob.core.usgovcloudapi.net/hrmstnor-pubu/MEET-Packet-dbdc092616ff43308b6b12553b850944.pdf
+  - Leads named: Umatilla Electric, aligned
+  - "Umatilla Electric Cooperative Presentation City Manager Smith introduced Weston Putman, Manager of Public Relations at Umatilla Electric Cooperative (UEC)."
+  - "Putman presented information regarding data centers and their impact on electricity rates, supply, and infrastructure costs."
+  - "The first data center came into UEC’s territory in 2012."
+  - "The local member-owned cooperative governance model insulates members from the financial impacts of serving data centers."
+  - "Data centers are charged a delivery charge for the purpose of future maintenance of the infrastructure."
+- City of Hermiston meeting agendas and minutes (Hermiston plants, data centers), date not shown, minutes: City of Hermiston meeting agendas and minutes (Hermiston plants, data centers), https://mccmeetings.blob.core.usgovcloudapi.net/hrmstnor-pubu/MEET-Packet-45c04b63badf4ee5a192cba917dc7841.pdf
+  - Leads named: Umatilla Electric
+  - "City of Hermiston Check Register - Payment >$50,000 Check Issue Dates: 8/1/2026 - 10/31/2026 Check Date Check Number Vendor Number Payee Despcription Amount 08/06/2026 185002 32377 BIG D'S EXCAVATION, LLC RV Park Project $ 914,141.00 08/11/2026 185062 27284 GORDON'S ELECTRIC/HEATING INC RWS Electric"
+  - "Harper Realignment Project 223,975.65 08/21/2026 185158 32257 BOLEN CONSTRUCTION LLC RV Park Project 56,621.77 08/27/2026 185188 22060 UMATILLA ELECTRIC COOPERATIVE Utlity Services 78,359.90 09/02/2026 185225 31658 SILVER CREEK CONTRACTING LLC Geer & W."
+  - "Harper Realignment Project 440,904.52 10/19/2026 185508 22060 UMATILLA ELECTRIC COOPERATIVE Line Extension Project 146,635.42 08/04/2026 1002383 20020 WASTE CONNECTIONS OF OREGON, INC Monthly SD Turnovers 404,494.12 08/06/2026 1002385 27371 ANDERSON PERRY & ASSOC."
+  - "RWS Backup Generator Project 114,286.88 08/11/2026 1002397 28626 BONNEVILLE POWER ADMINIST."
+  - "RWS Backup Generator Project 170,712.26 09/30/2026 1002619 32257 BOLEN CONSTRUCTION LLC NW 2nd Street Project 143,154.16 10/05/2026 1002641 20020 WASTE CONNECTIONS OF OREGON, INC Monthly SD Turnovers 448,060.61 10/08/2026 1002642 27371 ANDERSON PERRY & ASSOC."
+- City of Hermiston meeting agendas and minutes (Hermiston plants, data centers), date not shown, minutes: City of Hermiston meeting agendas and minutes (Hermiston plants, data centers), https://mccmeetings.blob.core.usgovcloudapi.net/hrmstnor-pubu/MEET-Packet-6e9f0221674e44e1885d8a6ed1e16e8a.pdf
+  - Leads named: Umatilla Electric, aligned
+  - "The northern boundary of the development is adjacent to an existing Umatilla Electric Cooperative electrical substation."
+  - "(A) The function, location, width, and grade of streets shall be considered in relation to aligned with existing and planned streets, to and topographical conditionsgrades, to public convenience and safety, and to the proposed use of land to be served by the streets.."
+  - "(Ord. 2185, passed 3-26-12) 157.058 HYPERSCALE DATA CENTER (HDC) OVERLAY."
+  - "The hyperscale data center (HDC) overlay zone is intended to provide suitable sites for such data centers, as identified in the Hermiston Economic Opportunities Analysis (2024)."
+  - "This overlay zone applies to land added to the Hermiston urban growth boundary to meet hyperscale data center site requirements."
+- City of Hermiston meeting agendas and minutes (Hermiston plants, data centers), date not shown, minutes: City of Hermiston meeting agendas and minutes (Hermiston plants, data centers), https://mccmeetings.blob.core.usgovcloudapi.net/hrmstnor-pubu/MEET-Minutes-6e9f0221674e44e1885d8a6ed1e16e8a.pdf
+  - Leads named: Umatilla Electric
+  - "The northern boundary of the development is adjacent to an existing Umatilla Electric Cooperative electrical substation."
+- City of Hermiston meeting agendas and minutes (Hermiston plants, data centers), date not shown, minutes: City of Hermiston meeting agendas and minutes (Hermiston plants, data centers), https://mccmeetings.blob.core.usgovcloudapi.net/hrmstnor-pubu/MEET-Agenda-a67bda4407fd473997b1c858568f1071.pdf
+  - Leads named: Umatilla Electric
+  - "Umatilla Electric Cooperative Presentation 2."
+- City of Hermiston meeting agendas and minutes (Hermiston plants, data centers), date not shown, minutes: City of Hermiston meeting agendas and minutes (Hermiston plants, data centers), https://mccmeetings.blob.core.usgovcloudapi.net/hrmstnor-pubu/MEET-Packet-a67bda4407fd473997b1c858568f1071.pdf
+  - Leads named: Umatilla Electric
+  - "Umatilla Electric Cooperative Presentation 2."
+  - "The study will examine whether rates appropriately reflect the cost of service for different customer classes and whether one class is subsidizing another, including the costs associated with data center water use and wastewater discharge."
+  - "Approximately 800 acres south of Feedville Road were recently annexed with a hyperscale data center overlay, and additional development is anticipated."
+  - "This phase is entering design and is estimated to cost $10 million to $15 million, funded by the data center developers requesting improvements."
+  - "RWS Backup Generators ($5,000,000) To provide backup power supply to the regional water system."
+- City of Hermiston meeting agendas and minutes (Hermiston plants, data centers), date not shown, minutes: City of Hermiston meeting agendas and minutes (Hermiston plants, data centers), https://mccmeetings.blob.core.usgovcloudapi.net/hrmstnor-pubu/MEET-Minutes-a67bda4407fd473997b1c858568f1071.pdf
+  - Leads named: Umatilla Electric
+  - "Umatilla Electric Cooperative Presentation City Manager Smith introduced Weston Putman, Manager of Public Relations at Umatilla Electric Cooperative (UEC)."
+  - "Putman presented information regarding data centers and their impact on electricity rates, supply, and infrastructure costs."
+  - "The first data center came into UEC’s territory in 2012."
+  - "The local member-owned cooperative governance model insulates members from the financial impacts of serving data centers."
+  - "Data centers are charged a delivery charge for the purpose of future maintenance of the infrastructure."
+- City of The Dalles agendas and minutes (Google campus), date not shown, agenda: Stay Connected, https://www.thedalles.gov/department/city_clerk/sign_up_for_email_press_release_agendas_newsletter.php
+  - Leads named: Facebook
+  - "Current Newsletter Boletín actual Archived Newsletters Archivo de boletínes Press Releases Press releases and public notices are emailed to the media and interested parties as well as posted on the City Hall Facebook page."
+  - "Current & Recent Agendas Share this page Share this page × Copy and paste this code into your website. <a href="http://www.thedalles.gov/department/city_clerk/sign_up_for_email_press_release_agendas_newsletter.php">Your Link Name</a> Share this page on your favorite Social network Facebook X Corp Re"
+- City of The Dalles agendas and minutes (Google campus), date not shown, agenda: To Sign Up for Press Release Emails, https://www.thedalles.org/department/city_clerk/sign_up_for_email_press_release_agendas_newsletter.php
+  - Leads named: Facebook
+  - "Current Newsletter Boletín actual Archived Newsletters Archivo de boletínes Press Releases Press releases and public notices are emailed to the media and interested parties as well as posted on the City Hall Facebook page."
+  - "Current & Recent Agendas Share this page Share this page × Copy and paste this code into your website. <a href="http://www.thedalles.gov/department/city_clerk/sign_up_for_email_press_release_agendas_newsletter.php">Your Link Name</a> Share this page on your favorite Social network Facebook X Corp Re"
+- Wasco County commissioner agendas, board packets and minutes, date not shown, packet: Packet, https://www.wascocountyor.gov/BOCC Archives/2026/11.04.2026 Board Packet.pdf?t=202610281908460
+  - Leads named: qts
+  - "Special circumstances as to particular award conditions" (ojp.gov/funding/Explore/LegalNotices-AwardReqts.htm), and incorporated by reference into the award."
+  - "Subrecipient (and any subrecipient at any tier) must seek approval from DOJ CVSSD prior to generating any program income."
+- Wasco County commissioner agendas, board packets and minutes, date not shown, minutes: Minutes, https://www.wascocountyor.gov/11.04.2026 BOCC Minutes.pdf?t=202612031114120
+  - Leads named: qts
+  - "Special circumstances as to particular award conditions" (ojp.gov/funding/Explore/LegalNotices-AwardReqts.htm), and incorporated by reference into the award."
+  - "Subrecipient (and any subrecipient at any tier) must seek approval from DOJ CVSSD prior to generating any program income."
+- Wasco County commissioner agendas, board packets and minutes, date not shown, packet: Packet, https://www.wascocountyor.gov/BOCC Archives/2026/08.05.2026 Board Packet..pdf?t=202607311307330
+  - Leads named: aligned
+  - "Vendor to ensure all door hardware is fully operational and properly aligned upon completion of installation."
+  - "On the operational side, staff clarified that developing the site will eliminate the current General Fund maintenance subsidy for Area 159, generating approximately $714,000 in cumulative savings through FY31 (starting at $165,000 annually) that can be reallocated to other county needs."
+  - "Middleton explained that the financial models were expanding the operational season from six to eight months (adding March and October), with each added month generating approximately $31,000 in revenue."
+- Wasco County commissioner agendas, board packets and minutes, date not shown, minutes: Minutes, https://www.wascocountyor.gov/BOCC Archives/2026/08.05.2026 BOCC Minutes.pdf?t=202608311646240
+  - Leads named: aligned
+  - "Vendor to ensure all door hardware is fully operational and properly aligned upon completion of installation."
+  - "On the operational side, staff clarified that developing the site will eliminate the current General Fund maintenance subsidy for Area 159, generating approximately $714,000 in cumulative savings through FY31 (starting at $165,000 annually) that can be reallocated to other county needs."
+  - "Middleton explained that the financial models were expanding the operational season from six to eight months (adding March and October), with each added month generating approximately $31,000 in revenue."
+- Wasco County commissioner agendas, board packets and minutes, date not shown, packet: Packet, https://www.wascocountyor.gov/BOCC Archives/2026/07.15.2026 Board Packet..pdf?t=202607141438130
+  - Leads named: aligned
+  - "Under this task, the mapping between these common codes will be documented so that WASCO COUNTY Event Type Codes can be aligned with the codes used by PDCC member agencies in CAD-to-CAD."
+  - "Energy demand in the region is forecast to increase over the coming decades due to growth in technology-related loads, primarily data centers, and electrification of end uses."
+  - "The DC lines can carry up to 3,100 megawatts of electricity between the Celilo Converter Station, near The Dalles, OR, to Sylmar converter station near Los Angeles, CA. 10 The AC line runs from the John Day Dam to Lugo, CA, also near Los Angeles. 11 Electricity tends to flow from north to south alon"
+  - "Project Location Battery Generation Status Developer name capacity Bakeoven Solar Outside of 100 MW 60 MW of solar PV Under Avangrid Project Maupin, Wasco BESS construction."
+  - "Electric New proposal includes up to 385 MW of solar PV Table 2:"
+- Wasco County commissioner agendas, board packets and minutes, date not shown, minutes: Minutes, https://www.wascocountyor.gov/BOCC Archives/2026/07.15.2026 BOCC Minutes.pdf?t=202608051548510
+  - Leads named: aligned
+  - "On the operational side, staff clarified that developing the site will eliminate the current General Fund maintenance subsidy for Area 159, generating approximately $714,000 in cumulative savings through FY31 (starting at $165,000 annually) that can be reallocated to other county needs."
+  - "Middleton explained that the financial models were expanding the operational season from six to eight months (adding March and October), with each added month generating approximately $31,000 in revenue."
+  - "Under this task, the mapping between these common codes will be documented so that WASCO COUNTY Event Type Codes can be aligned with the codes used by PDCC member agencies in CAD-to-CAD."
+  - "Energy demand in the region is forecast to increase over the coming decades due to growth in technology-related loads, primarily data centers, and electrification of end uses."
+  - "The DC lines can carry up to 3,100 megawatts of electricity between the Celilo Converter Station, near The Dalles, OR, to Sylmar converter station near Los Angeles, CA. 10 The AC line runs from the John Day Dam to Lugo, CA, also near Los Angeles. 11 Electricity tends to flow from north to south alon"
+- Gilliam County Court agendas and minutes (Arlington, Condon), date not shown, minutes: Agendas & Minutes, https://www.gilliamcountyor.gov/services/cultural_trust_coalition/agendas___minutes/index.php
+  - Leads named: Facebook
+  - "Oregon Street Condon, Oregon 97823 Facebook Youtube Powered by revize., government website experts Login Disclaimer of Privacy Policy Share this page --> Close Please ensure Javascript is enabled for purposes of website accessibility"
+- Gilliam County Court agendas and minutes (Arlington, Condon), date not shown, minutes: County Court Meeting Packets and Minutes, https://www.gilliamcountyor.gov/government/offices/county_court/agendas_and_minutes.php
+  - Leads named: Facebook
+  - "Oregon Street Condon, Oregon 97823 Facebook Youtube Powered by revize., government website experts Login Disclaimer of Privacy Policy Share this page --> Close Please ensure Javascript is enabled for purposes of website accessibility"
+- Gilliam County Court agendas and minutes (Arlington, Condon), date not shown, record: Town Hall Results, https://www.gilliamcountyor.gov/Combined Arlington and Condon Notes Like ideas combined.pdf
+  - Leads named: Facebook
+  - "Endowment fund: 38 votes Arlington has a need for older kids (support 0-18): 12 votes Needs new building in Arlington with a playground: 8 votes Need for qualiﬁed staff/full staff: 9 votes Funding Stability: adequate: 7 votes Buy rest of the block: 6 votes Affordability: 6 votes After School Care: b"
+  - "Lack of volunteers will need full time staff: 14 votes Settle misinformation, community meetings, work toward “We are all Gilliam County” look for commonalities: 12 votes Continue to work on housing, hiring professionals and arts: 9 votes Oregon Frontier Chamber of Commerce grant process needs to be"
+- Gilliam County Court agendas and minutes (Arlington, Condon), date not shown, record: 3.4 FY26 Special Project Grant Final Report - Arlington School District, https://www.gilliamcountyor.gov/_3.4 - FY26 Final Report - Weight Room.pdf?t=202612091901220
+  - Leads named: aligned
+  - "All expenditures Gilliam County Special Projects Final Report Narrative - Arlington Weight Room Improvements 2026 aligned with the original project goals of increasing accessibility, improving safety, and providing a higher-quality fitness resource for students, staff, and community members."
+- Gilliam County Court agendas and minutes (Arlington, Condon), date not shown, record: 6.1 Consider Approval of Agreement 185810-11 with Oregon Health Authority for Financing of Public Health Services, https://www.gilliamcountyor.gov/_6.1 185810-11 OHA agreement.pdf?t=202611251104100
+  - Leads named: aligned
+  - "Title V MCH Block Grant Services include strategies and activities aligned with:"
+  - "(1) For all individuals who receive FCH PHN Home Visiting Services, LPHA must ensure that Supervisors and Home Visitors collect required data on client visits and enter it into the state- designated data system in a timely manner that is aligned with expectations defined by each program and within n"
+- Gilliam County Court agendas and minutes (Arlington, Condon), date not shown, minutes: 6.3 Consider Approval of Regular Meeting Minutes for October 21, 2026, https://www.gilliamcountyor.gov/_6.3 2026.10.21-GCC Regular Meeting Minutes.pdf?t=202611251621240
+  - Leads named: Big River Energy
+  - "The contract is in an amount not to exceed $25,000.” Judge Patnode – Yes Commissioner Watkins – Yes Commissioner Wilkins - Yes Motion carried 3-0 7.2 Discuss Special Advisory Group Comments on the Notice of Intent to Apply for a Site Certiﬁcate for Big River Energy Facility."
+  - "Judge Patnode stated that this is a response to the notice of intent to apply for the Big River Energy Facility."
+  - "The Big River Energy Facility will include wind, solar, and battery storage."
+  - "He attended a CREA meeting on October 16, 2026 where the big topic was the data centers."
+
+## Other power or data center mentions
+
+- Crook County commissioners and planning (Prineville data centers), 2026-01-12, minutes: PDF, https://www.co.crook.or.us/AgendaCenter/ViewFile/Minutes/_01122026-278
+  - "Challenges include managing growing service desk needs and balancing AI and hardware requirements, with potential contract support needed for data center relocation."
+- Crook County commissioners and planning (Prineville data centers), 2025-12-31, minutes: PDF, https://www.co.crook.or.us/AgendaCenter/ViewFile/Minutes/_12312025-189
+  - "Data Center Project Application Requester:"
+  - "Commissioner Barney and Community Development Director John Eisler attended the Work Sesison to provide an update on the data center project application concerning property owned by the Department of State Lands (DSL) adjacent to the airport."
+  - "However, a separate application (APP0065856) was submitted by Primville Airport Land LLC, a Delawarebased company, proposing a data center project."
+  - "The Board agreed that a letter of opposition should be sent immediately, reinforcing support for the city’s purchase of the property and expressing concerns about the proposed data center project."
+- Crook County commissioners and planning (Prineville data centers), 2025-12-17, minutes: PDF, https://www.co.crook.or.us/AgendaCenter/ViewFile/Minutes/_12172025-191
+  - "She delivered presentations on solar, wind, and data centers across Wasco, Gilliam, and Sherman counties and found the experience highly informative."
+  - "Hermreck noted insights into energy transmission, wastewater management, and data center operations, as well as perspectives from other states and tribal representatives."
+- Crook County commissioners and planning (Prineville data centers), 2025-12-10, minutes: PDF, https://www.co.crook.or.us/AgendaCenter/ViewFile/Minutes/_12102025-185
+  - "Eisler also updated on the Empire Solar project, explaining issues with phased submittals for a 103-megawatt project and the need for complete design sets for permitting."
+- Crook County commissioners and planning (Prineville data centers), 2025-12-09, minutes: PDF, https://www.co.crook.or.us/AgendaCenter/ViewFile/Minutes/_12092025-186
+  - "Budget considerations include staffing, hardware, software licensing, cloud services, cybersecurity tools, telecommunications, maintenance contracts, and capital projects such as the Justice Center data center migration."
+- City of Prineville council and planning (Meta and Apple campuses, Prineville Data Center), 2026-11-17, minutes: Planning Commission 11/17/2026, https://www.cityofprineville.com/AgendaCenter/ViewFile/Minutes/_11172026-83
+  - "Priscilla Smith asked whether the Director anticipated pushback of the latest submittal for two new data center buildings in the city."
+  - "The Planning Director provided an update on several items including, • A submittal was received by the Planning Department for two new data center buildings in the city."
+  - "Power will be initially provided by CEC. • The City’s new ASR well near the airport paid for by the data centers to provide redundant injection and recovery of municipal water; this injection cycle will help determine if injection levels are at capacity. • Two subdivision projects have been approved"
+- City of Prineville council and planning (Meta and Apple campuses, Prineville Data Center), 2026-11-10, agenda: Council Agenda 11-10-2026, https://www.cityofprineville.com/AgendaCenter/ViewFile/Agenda/_11102026-82
+  - "Franchise fee collections increased significantly compared to the prior year, largely due to increased electrical usage associated with fully operational data center facilities and utility rate adjustments."
+  - "This increase is largely attributable to higher electrical franchise fees resulting from the full population of data center facilities and electrical rate increases."
+- City of Prineville council and planning (Meta and Apple campuses, Prineville Data Center), 2026-11-10, minutes: Council Agenda 11-10-2026, https://www.cityofprineville.com/AgendaCenter/ViewFile/Minutes/_11102026-82
+  - "Mayor Uffelman said that Casey Kaiser, Assistant City Manager / Public Works Director, sat on the data center session panel."
+  - "It was a good opportunity to network and talk or answer questions regarding data centers."
+- City of Prineville council and planning (Meta and Apple campuses, Prineville Data Center), 2026-10-20, minutes: Planning Commission 10/20/2026, https://www.cityofprineville.com/AgendaCenter/ViewFile/Minutes/_10202026-80
+  - "First is the extension of water and wastewater lines paid for by the data centers to serve them and other industrial uses."
+  - "Second is the City’s new ASR well near the airport also paid for by the data centers to provide redundant injection and recovery of municipal water. 4."
+  - "Commission had a brief discussion about data centers and the heightened level of interest around the nation."
+- City of Prineville council and planning (Meta and Apple campuses, Prineville Data Center), 2026-09-22, packet: Council Agenda Packet 9-22-2026, https://www.cityofprineville.com/AgendaCenter/ViewFile/Agenda/_09222026-78
+  - "It does not apply to data centers, and went through the industries and criteria that could qualify."
+  - "Staff met with Senator Broadman recently and were able to have some good discussions with him regarding economic development and data centers."
+- City of Prineville council and planning (Meta and Apple campuses, Prineville Data Center), 2026-09-08, agenda: Council Agenda 9-8-2026, https://www.cityofprineville.com/AgendaCenter/ViewFile/Agenda/_09082026-76
+  - "It also includes virtual power plants, microgrids, energy storage, and other solutions that help cities and their communities increase energy resilience."
+  - "Lastly the upgraded backup generator would provide the City with the opportunity to participate in load shedding programs reducing gird load demands. vi."
+- City of Prineville council and planning (Meta and Apple campuses, Prineville Data Center), 2026-09-08, minutes: Council Agenda 9-8-2026, https://www.cityofprineville.com/AgendaCenter/ViewFile/Minutes/_09082026-76
+  - "It does not apply to data centers, and went through the industries and criteria that could qualify."
+- City of Prineville council and planning (Meta and Apple campuses, Prineville Data Center), 2026-08-25, packet: Council Agenda Packet 8-25-2026, https://www.cityofprineville.com/AgendaCenter/ViewFile/Agenda/_08252026-74
+  - "The General Fund remains financially strong, generating approximately $16.9 million in revenue, or 121 percent of budget, driven primarily by higher-than-anticipated franchise fee revenues, property taxes, and interest earnings."
+  - "Franchise fee revenues continued to outperform expectations, largely due to the full population of regional data center facilities and electrical rate increases, resulting in significant year-over-year growth."
+  - "This increase is largely attributable to higher electrical franchise fees resulting from the full population of data center facilities and electrical rate increases."
+- City of Prineville council and planning (Meta and Apple campuses, Prineville Data Center), 2026-06-09, minutes: Regular City Council Meeting 6/9/2026, https://www.cityofprineville.com/AgendaCenter/ViewFile/Minutes/_06092026-57
+  - "They are embracing the new data centers being built there."
+  - "He added that there is a lot of misinformation out there about how much water the data centers use, as compared to what they actually use."
+  - "There were discussions regarding natural gas and the natural gas turbine generators."
+- City of Prineville council and planning (Meta and Apple campuses, Prineville Data Center), 2026-05-26, agenda: City Council Meeting 5-26-2026, https://www.cityofprineville.com/AgendaCenter/ViewFile/Agenda/_05262026-70
+  - "(Proposed EOA, p. iv.) The EOA explains that “very large industrial sites” include manufacturing and data center employment, average approximately 251.7 acres, and serve industries that may require sites approaching or exceeding 200 acres with high-capacity power and fiber."
+  - "(Proposed EOA, p. iv.) Those large-site users, including data centers and large-footprint manufacturers, have been and are expected to remain critical drivers of Prineville’s economy and employment."
+  - "These businesses were in the following industries: data centers, distribution, semiconductor fabrication, metals fabrication, wood products manufacturing, food manufacturing, pharmaceutical and medical devise [sic] manufacturing, and other types of manufacturing.” COLW does not dispute that “a few” "
+  - "(Proposed EOA, p. 32.) That demand is consistent with the substantial changes in Prineville’s economy since the prior EOA, including the growth of data centers, the increase in average wages associated with that growth,3 3 The proposed EOA and proposed Chapter 5 identify substantial changes in Prine"
+  - "The proposed EOA states that data center growth has been a driving factor in increasing average wages in Crook County from nearly $34,700 in 2008 to more than $70,200 in 2022."
+- City of Prineville council and planning (Meta and Apple campuses, Prineville Data Center), 2026-04-28, agenda: City Council Meeting, https://www.cityofprineville.com/AgendaCenter/ViewFile/Agenda/_04282026-59
+  - "The EOA describes the target industries for these sites, which includes a wide range of manufacturing facilities, data centers, and a biomass facility."
+  - "Heartland Forward cited Prineville’s diversification of its economy in the past decade, largely due to the construction of its new data centers."
+  - "The City has growth potential in several industries, including manufacturing, data centers, biomass energy production, and services for visitors and residents. 5 City of Prineville Comprehensive Plan Replaced April 2026, Ordinance - 30 Economy What are Prineville’s Target Industry Priorities?"
+  - "Since 2008, Prineville added 946 jobs, many of which are related to growth of data centers, which currently employ approximately 700 employees."
+  - "The growth in data centers is a driving factor in increasing average wages in Crook County from nearly $34,700 in 2008 to more than $70,200 in 2022."
+- City of Prineville council and planning (Meta and Apple campuses, Prineville Data Center), 2026-03-10, minutes: PDF, https://www.cityofprineville.com/AgendaCenter/ViewFile/Minutes/_03102026-5
+  - "Forrester provided an update on attending the Governor’s Data Center Committee meeting."
+  - "They had some really good questions and genuinely do not know anything about the data centers and what they do."
+  - "Seahale Property Acquisition Discussion – Josh Smith Josh Smith, Planning Director, announced that he received a call to invite Prineville back to the Governor’s Data Center Committee meeting to discuss water."
+- City of Prineville council and planning (Meta and Apple campuses, Prineville Data Center), 2026-02-24, minutes: PDF, https://www.cityofprineville.com/AgendaCenter/ViewFile/Minutes/_02242026-6
+  - "Mayor Beebe announced that he was invited to present to the Governor’s Data Center Committee, and they requested Mr."
+- City of Prineville council and planning (Meta and Apple campuses, Prineville Data Center), 2026-02-10, minutes: PDF, https://www.cityofprineville.com/AgendaCenter/ViewFile/Minutes/_02102026-17
+  - "Council Reports Mayor Beebe announced that he was approached to do a presentation to the Governor’s Data Center Committee, and he is unable to serve on the committee because members were purposely selected who didn’t have any positions on data centers."
+  - "The committee wants to decide where the future is for data centers in Oregon."
+- City of Prineville council and planning (Meta and Apple campuses, Prineville Data Center), 2026-01-27, minutes: PDF, https://www.cityofprineville.com/AgendaCenter/ViewFile/Minutes/_01272026-19
+  - "Councilor Smith commented that he read about an article in the Central Oregonian regarding the formation of a Governor’s Data Center Committee, and that he is disappointed that someone from Prineville was not appointed to be on it."
+- City of Prineville council and planning (Meta and Apple campuses, Prineville Data Center), 2025-02-25, minutes: PDF, https://www.cityofprineville.com/AgendaCenter/ViewFile/Minutes/_02252025-14
+  - "There were discussions regarding Trump’s pledge for data centers, Apple making more big investments into existing foot prints across the United States."
+- Klamath County commissioners and planning (Klamath cogeneration plant, Klamath Falls Energy Center), 2026-10-06, minutes: PDF, https://www.klamathcounty.org/AgendaCenter/ViewFile/Minutes/_10062026-2267
+  - "Locally, we’re seeing proposals for new transmission lines, solar development, geothermal discussions, and conversations about data centers and energy consumption."
+  - "We spent a great deal of time discussing data centers their ideal and poor locations, their benefits, their potential harms, and how communities can navigate all of that."
+  - "A major part of the discussion focused on the federal government’s desire to place data centers on federal land and how local communities can interact with federal agencies in that process."
+- Klamath County commissioners and planning (Klamath cogeneration plant, Klamath Falls Energy Center), 2026-09-08, minutes: PDF, https://www.klamathcounty.org/AgendaCenter/ViewFile/Minutes/_09082026-2250
+  - "They highlighted the economic impact of Spence Mountain, attracting 9,200 recreation visits annually and generating nearly $900,000 in visitor spending, with future plans for a recreation guidance document to explore camping, group areas, and wildlife viewing."
+- Klamath County commissioners and planning (Klamath cogeneration plant, Klamath Falls Energy Center), 2026-07-28, minutes: PDF, https://www.klamathcounty.org/AgendaCenter/ViewFile/Minutes/_07282026-2239
+  - "The second major focus of the conference, discussed widely across all sessions, was the role of data centers and how counties should approach siting them."
+  - "We explored questions around where data centers are appropriate, how they affect local power grids, water systems, and other infrastructure demands, and what responsibilities counties have in this rapidly growing sector."
+  - "I believe Klamath County is well-positioned to potentially host data centers, which could bring a significant boost to our tax base. 10."
+- Klamath County commissioners and planning (Klamath cogeneration plant, Klamath Falls Energy Center), 2026-04-27, minutes: PDF, https://www.klamathcounty.org/AgendaCenter/ViewFile/Minutes/_04272026-2200
+  - "Weed Control - Operating/Equipment Reserve Jeremy Morris explains the noxious weed department operates on contracts with the Forest Service, BLM, and utilities, generating several hundred thousand dollars annually."
+  - "Cell phone counts showed 10,000 visitors in 2023, half from Klamath County and half from outside, generating approximately $1 million in local revenue from tourism."
+  - "Several participants discussed the possibility of generating revenue through methods such as red-light cameras and radar machines, referencing other counties' successes and the potential for technology to supplement income without increasing personnel costs."
+  - "KCR brings in signiﬁcant revenue by contracting with Oregon Youth Authority beds, historically generating more than $1 million per year."
+- Klamath County commissioners and planning (Klamath cogeneration plant, Klamath Falls Energy Center), 2026-03-10, minutes: PDF, https://www.klamathcounty.org/AgendaCenter/ViewFile/Minutes/_03102026-2178
+  - "Jeremy reported Spence Mountain receives approximately 10,000 visitors annually, with half from outside the area, generating over $900,000 in economic impact from tourism-related spending. 6."
+- Klamath County commissioners and planning (Klamath cogeneration plant, Klamath Falls Energy Center), 2026-03-03, minutes: PDF, https://www.klamathcounty.org/AgendaCenter/ViewFile/Minutes/_03032026-2180
+  - "The department highlighted growing revenue from rodeo events, reduced investment in loss- generating concerts, and modest facility cleanup and partnership projects planned for the coming year."
+- City of Hillsboro Planning and Zoning Hearings Board (data center campus land use), 2025-12-03, record: Planning and Zoning Hearings Board - 03 Dec 2025, https://hillsboro-oregon.civicweb.net/document/254398
+  - "Pm mz?mw<m mm 53 0:545 >m<zijw :31 >55 >522? 1 SEzoonmomm 92 a $5,528 02%:"
+  - "N— $309,? a zmtb 3.2m £3: j<mw>o Fumtlum< mm<uw?zj mat 29.835sz «“5“ 293m :5» «St 960mm w 439 men: nzzomc u jl;"
+  - "E m E E §§2§§EE§§E§ : 25;)” 2 <mw E==§§§<E §§ FREE E aaatéazsgg ”$532. z 0 —m _H Szixxzzg 59 23.3%. x m .2 =§i§m§zm§azi§m= mn— / «$33 ”—NNZOFH. _ 122%; _ 5 E EEEE ”3 5:23 5 / J_H_ 25% 5:5 DEE wan."
+  - "Ems?mw E 3ng 10;, m m9.wé SE E E 22,8 5mm.” z <mw w5:: m E2; xm 3%, 97:. m0”. mm.._.02>m_v_ SEER :. 39m a wzzm, Elf—0mm Egg; m2: a xm 228% god 833 Om k tEEE s :0 332$ / §z< 5,1505 :8mo £531: 23.. >95 / / E .28 02:9 map; 3; 5253 2:3 E :m MESA? mz. wan. m< $5023 .mzmzzSA m2, ztx?in Ek?mxm , mbkisSE. z"
+  - "E n2 ommiomm 42th— |® 3 0553mm v2.3.3 2. 02 2” ‘I 2 IOJM 2—2 s Emp?? zerzm?n25% zw? my m amzm>ouzz so mw>0m< 3%. 12$. 2 mm; 565 \® 552.59 .nwzom 3 mum < xom .592 m. xw m/w st~ stN x51 a-csp a5 8N h<.256 WAK .6va .13 jim mum :z: ‘® (3 UwZZOQ 1::2:22.."
+- City of Hillsboro Planning and Zoning Hearings Board (data center campus land use), 2024-03-20, record: Planning and Zoning Hearings Board - 20 Mar 2024, https://hillsboro-oregon.civicweb.net/document/234391
+  - "An existing utility shed adjacent to the utility pole will be replaced and contain the new equipment cabinets and backup generator."
+  - "This proposal includes the replacement of an existing 70-ft utility light pole with a new 80-ft. utility pole with up to 6 antennas mounted at an antenna tip-height of 80’ and associated RRU’s, radio equipment cabinets, backup generator, chain link fence and H-frame."
+  - "CONTRACTOR ELECTRONICALLY APPROVED INSIDE WINDCHILL B SCALE 0.025 N/A WT-KG SEE ABOVESHEET 1 of 1 B SHALL PROVIDE MANUFACTURERS EXTERNAL EMERGENCY GENERATOR 4 3 2 1 STOP BUTTON ON GENERATOR."
+- City of Hermiston meeting agendas and minutes (Hermiston plants, data centers), date not shown, minutes: City of Hermiston meeting agendas and minutes (Hermiston plants, data centers), https://mccmeetings.blob.core.usgovcloudapi.net/hrmstnor-pubu/MEET-Packet-96bc212634bf4c4080cf5d945ef2a2fa.pdf
+  - "Since the adoption of the 1997 TSP, Hermiston has seen steady population growth, new residential and commercial development, and continues to see the adjacent areas grow as major data centers and other development enter the region."
+  - "Since the adoption of the 1997 TSP, Hermiston has seen steady population growth, new residential and commercial development (in the form of infill development on undeveloped parcels), and continues to see the adjacent areas grow as major data centers and other development enter the region."
+  - "The two significant areas of industrial development are located around the OR 207/US 395 intersection and the area south of the Feed Canal, which includes distribution centers, data centers, and various manufacturing and railroad uses."
+  - "Only 3-4% of this land is considered constrained, and the timeline for development is immediate to near-term, depending on infrastructure.  A significant share of job growth is projected in the data center industry (40%), with accompanying growth in construction and supportive information-sector jo"
+  - "Forecasts show 55% of new employment in industrial categories (including data centers) and 45% in commercial categories.  The inventory of remaining buildable lands points to a lack of larger industrial sites."
+- City of Hermiston meeting agendas and minutes (Hermiston plants, data centers), date not shown, minutes: City of Hermiston meeting agendas and minutes (Hermiston plants, data centers), https://mccmeetings.blob.core.usgovcloudapi.net/hrmstnor-pubu/MEET-Minutes-96bc212634bf4c4080cf5d945ef2a2fa.pdf
+  - "LOC Conference where City Manager Byron Smith was a panelist speaking about Data Centers and represented the City well; and her appointment to the LOC Board of Directors."
+- City of The Dalles agendas and minutes (Google campus), date not shown, record: Contract Review Board Rules, https://www.thedalles.gov/departments/city clerk/Local Contract Review Board Rules - City of The Dalles.pdf
+  - "Revenue-generating agreement."
+  - "Revenue-generating agreements, as defined in Subsection II.A, and excluding any agreement that constitutes an acquisition or disposal of an interest in real property (including leases, easements, franchises, or right-of-way occupancy agreements). 16."
+- Wasco County commissioner agendas, board packets and minutes, date not shown, packet: Packet, https://www.wascocountyor.gov/12.02.2026 Board Packet.pdf?t=202612031210390
+  - "WRHD has requested the release of the County's reversionary interest to allow for the sale of this surplus land, generating proceeds to pay down debt on its 2021 building and ensure the long-term financial stability of local healthcare services."
+- Wasco County commissioner agendas, board packets and minutes, date not shown, packet: Packet, https://www.wascocountyor.gov/BOCC Archives/2026/10.07.2026 Board Packet.pdf?t=202610021149450
+  - "Stakeholders are now advocating for streamlined federal regulatory processes and expanded public-private partnerships, emphasizing that many commercial thinning projects are cost-effective or even revenue-generating solutions to reducing wildfire risk."
+  - "However, he noted growing community skepticism and concerns surrounding data center operations, specifically regarding local water availability during municipal moratoriums and rising electricity rates."
+  - "He emphasized that adopting a dual-fund approach would strengthen public trust, address community concerns, and ensure that current taxpayers see the positive impacts of data center growth in the near term."
+  - "As local taxpayers themselves, county commissioners and department heads are focused on long-term financial stability while noting that residents are already benefiting from existing data center revenues."
+- Wasco County commissioner agendas, board packets and minutes, date not shown, minutes: Minutes, https://www.wascocountyor.gov/BOCC Archives/2026/10.07.2026 BOCC Minutes.pdf?t=202610211635520
+  - "Stakeholders are now advocating for streamlined federal regulatory processes and expanded public-private partnerships, emphasizing that many commercial thinning projects are cost-effective or even revenue-generating solutions to reducing wildfire risk."
+  - "However, he noted growing community skepticism and concerns surrounding data center operations, specifically regarding local water availability during municipal moratoriums and rising electricity rates."
+  - "He emphasized that adopting a dual-fund approach would strengthen public trust, address community concerns, and ensure that current taxpayers see the positive impacts of data center growth in the near term."
+  - "As local taxpayers themselves, county commissioners and department heads are focused on long-term financial stability while noting that residents are already benefiting from existing data center revenues."
+- Wasco County commissioner agendas, board packets and minutes, date not shown, packet: Packet, https://www.wascocountyor.gov/BOCC Archives/2026/09.23.2026 Board Packet..pdf?t=202609211345550
+  - "She emphasized that SIP values fluctuate annually based on January 1 assessments and evolving data center technology."
+  - "Chair Hege asked when the second data center is expected."
+  - "Amery explained that Google’s public announcement regarding a planned 77,000square-foot data center was constructed without requesting a tax abatement."
+  - "She explained the financial impact of the newly announced unabated data center compared to abated projects."
+  - "She emphasized that while county staff and the Oregon Department of Revenue continuously work to forecast long-term revenues, rapid shifts in data center technology and facility rebuilds require ongoing monitoring to maintain accurate assessment models."
+- Wasco County commissioner agendas, board packets and minutes, date not shown, minutes: Minutes, https://www.wascocountyor.gov/BOCC Archives/2026/09.23.2026 BOCC Minutes.pdf?t=202610071756090
+  - "Stakeholders are now advocating for streamlined federal regulatory processes and expanded public-private partnerships, emphasizing that many commercial thinning projects are cost-effective or even revenue-generating solutions to reducing wildfire risk."
+  - "However, he noted growing community skepticism and concerns surrounding data center operations, specifically regarding local water availability during municipal moratoriums and rising electricity rates."
+  - "He emphasized that adopting a dual-fund approach would strengthen public trust, address community concerns, and ensure that current taxpayers see the positive impacts of data center growth in the near term."
+  - "As local taxpayers themselves, county commissioners and department heads are focused on long-term financial stability while noting that residents are already benefiting from existing data center revenues."
+  - "She emphasized that SIP values fluctuate annually based on January 1 assessments and evolving data center technology."
+- Wasco County commissioner agendas, board packets and minutes, date not shown, packet: Packet, https://www.wascocountyor.gov/BOCC Archives/2026/09.02.2026 Board Packet...pdf?t=202609021758210
+  - "General Fund investment earnings reached 9.4% of budget, generating $206,000 across all funds, with monthly fluctuations expected due to laddered semi-annual investment maturities."
+  - "Amery explained that Wasco County was the first jurisdiction in the state to execute a Long-Term Rural Enterprise Zone agreement for a data center and the first to transition such a facility off tax exemption and onto the local tax roll (effective for the 2022–2023 tax year)."
+  - "Amery outlined the timelines and financial structures for Google’s active agreements, noting that Long-Term Rural Enterprise Zone Agreements #2 and #3 will become fully taxable in FY 2031–32 and FY 2034–35, respectively, while generating negotiated fee revenue in the interim."
+  - "Additionally, the SIP required a $3 million one-time initial payment per data center, which represents the core funding source under consideration for the county's proposed endowment."
+  - "Chair Hege asked what specific milestone or operational trigger brings the second data center into active SIP payment status."
+- Wasco County commissioner agendas, board packets and minutes, date not shown, minutes: Minutes, https://www.wascocountyor.gov/BOCC Archives/2026/09.02.2026 BOCC Minutes.pdf?t=202609231602210
+  - "She emphasized that SIP values fluctuate annually based on January 1 assessments and evolving data center technology."
+  - "Chair Hege asked when the second data center is expected."
+  - "Amery explained that Google’s public announcement regarding a planned 77,000square-foot data center was constructed without requesting a tax abatement."
+  - "She explained the financial impact of the newly announced unabated data center compared to abated projects."
+  - "She emphasized that while county staff and the Oregon Department of Revenue continuously work to forecast long-term revenues, rapid shifts in data center technology and facility rebuilds require ongoing monitoring to maintain accurate assessment models."
+- Wasco County commissioner agendas, board packets and minutes, date not shown, packet: Packet, https://www.wascocountyor.gov/BOCC Archives/2026/08.19.2026 Board Packet....pdf?t=202608191753200
+  - "Acceptable signatures are either ink signature scanned and sent electronically or a digital signature which is an electronic signature based upon cryptographic methods of originator authentication, computed by using a set of rules and a set of parameters such that the identity of the signer and the "
+  - "The Data Center Waiting Period While massive data center investments from Apple and Meta are present, their full property tax contributions are not expected to hit the ledger until 2028."
+  - "This was the first large-scale data center in Oregon to utilize the 15- year Long-Term Rural Enterprise Zone Program."
+  - "While the facility remains exempt, Google pays an annual fee of $1,814,266 split equally: o City of The Dalles: $907,133 o Wasco County: $907,133 Strategic Investment Program (SIP) The newest data center projects operate under a Strategic Investment Program (SIP) tax abatement."
+  - "This is a negotiated component that bridges the gap to ensure the community receives an agreed-upon 50% of full tax equivalent for the first data center, and 60% for the second data center. 2025-26 Tax Year Billing Summary The billing breakdown under the SIP structure for the 2025-26 tax year detail"
+- Wasco County commissioner agendas, board packets and minutes, date not shown, packet: Packet, https://www.wascocountyor.gov/BOCC Archives/2026/6.17.2026_BOCC_Regular_Session_Book (3).pdf?t=202606171610460
+  - "To ensure continuity of service and network resilience, an alternative backup site is being established within the second-floor data center of the 401 E. 3rd street building."
+  - "Burke replied that under the Intergovernmental Agreement (IGA), QLife will utilize the data center's infrastructure—including power, environmental cooling, and fire suppression."
+  - "Burke replied that rather than treating each building as an isolated site, data centers are strategically positioned throughout the network topology to ensure continuous uptime."
+- Gilliam County Court agendas and minutes (Arlington, Condon), date not shown, record: 8.2 Consider Approval of FY27 Round 1 Capital Investment Grant Applications, https://www.gilliamcountyor.gov/_8.2 FY27 Capital Investment Grant Applications.pdf?t=202611251609570
+  - "Lonerock Community Center Emergency Upgrades The City of Lonerock requests a Gilliam County Capital Investment Grant to install a heating and airconditioning system and a backup generator at the Lonerock Community Center."
+  - "Use of Grant Funds Grant funds will support the purchase and installation of the heating and air-conditioning system, backup generator, and associated electrical connections and wiring."
+  - "Project Implementation The City of Lonerock proposes to complete this project as a single phase, installing the heating and airconditioning system, backup generator, and associated electrical improvements together."
+  - "Long-Term Operation and Maintenance The City of Lonerock will be responsible for operating and maintaining the heating and cooling system and backup generator as part of its ongoing stewardship of the Community Center."
+- Gilliam County Court agendas and minutes (Arlington, Condon), date not shown, record: 8.4 Consider Amending the Deputy Assessor Position Description, https://www.gilliamcountyor.gov/_8.4 Deputy Assessor PD combined.pdf?t=202611251614440
+  - "Assists Assessor and other office staff members with general office administrative tasks including maintaining office supplies; reviewing records and documents; maintaining databases; preparing grant applications; implementing and maintaining computer applications; providing information for budget p"
+
+## Not read by a script
+
+- Umatilla County commissioner agendas and minutes (Hermiston plants, Umatilla and Hermiston data centers): index page https://www.umatillacounty.gov/departments/board-of-commissioners/agendas-minutes-videos not read (status 502)
+- Washington County board of commissioners and the city of Hillsboro council (Hillsboro data center campuses): Washington County's agendas are in Legistar (washingtoncountyor.legistar.com) and Granicus; the Legistar web API answers Akamai 'Access Denied' to curl, the browser fingerprint and Chrome on 2026-12-10, and the Calendar page is a script shell. Hillsboro's council packets sit in a CivicWeb portal whose council folders are not in the public folder tree (only the Planning and Zoning Hearings Board is, and it is read)
+- Morrow County commissioners meeting calendar (Carty, Coyote Springs, Port of Morrow, Boardman data centers): co.morrow.or.us/meetings is a calendar page with no file links in its HTML on 2026-12-10; only the planning commission page (morrow-planning) lists files
+- Columbia County commissioners (Port Westward and Beaver plants at Clatskanie): columbiacountyor.gov posts agendas on a page the AgendaCenter path does not serve (404); the sweep searches the county's board page by hand for the PGE plants
+- Deschutes County and the city of Bend, Redmond and Madras (central Oregon data centers): deschutes.org answered a Cloudflare 522 timeout to curl and the fetch ladder on 2026-12-10
+- Port of Morrow and Port of Umatilla commissions (Boardman and Umatilla data center and power sites): portofmorrow.com posts no agenda archive a script found (the commission page answers 404)

@@ -1,0 +1,103 @@
+{
+ "meta": {
+  "plant_id": "L100000401582",
+  "plant_name": "NAEA Lakewood power station",
+  "state": "New Jersey",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T15:55:03-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401760",
+   "unit_name": "LCLP",
+   "findings": {
+    "Capacity (MW)": {
+     "value": "288.2",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Plant 54640 GEN1+GEN2+GEN3 nameplate 101.3+101.3+85.6"
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Capacity from the EIA-860M table for October 2026.\n\nWhere to find it:\n- Open the file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating.\n- Plant 54640, NAEA Lakewood LLC, generators GEN1 101.3 MW, GEN2 101.3 MW and GEN3 85.6 MW, all with unit code LCLP. They sum to 288.2 MW nameplate.\n- GEM shows 237 MW. 237 MW is a lower figure than the nameplate sum, so I recommend 288.2 MW."
+    },
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 lists all three generators of this unit as operating, while GEM says mothballed.\n\nWhere to find it:\n- https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 54640, generators GEN1, GEN2 and GEN3, status OP, operating April 1994.\n- A GridInfo plant page at https://www.gridinfo.com/plant/naea-lakewood-llc/54640 reports 16.3 GWh of generation from September to December 2025. GridInfo is a lead site, so it is not counted as a second source.\n\nI found no second publisher that says the unit returned to service, so this is a single-source status change. A person should confirm it.\n\nSearched for a second publisher: PJM's list of mothballed generators, https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-mothballed-units.xlsx, row 2 reads 'No Generators currently mothballed', and PJM's deactivation data file, https://www.pjm.com/pjmfiles/media/planning/gen-deactivation-data/GenDeactivationUnits.xml, has no row for Lakewood or NAEA. Both fit a running plant but neither names it, so they do not count as a second source. EPA's Clean Air Markets data for facility 54640 would show recent operating hours but needs a free key. With one publisher this status change stays at medium."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Status Detail",
+    "Equipment Manufacturer/Model",
+    "Operator(s)"
+   ],
+   "notes": "EIA now shows the unit operating at 288.2 MW. The date the unit was mothballed was not found in any document. Backup Power: I could not find a document that states whether this unit is a backup or routine power unit. The EIA table lists no such field. The value stays no and nothing is reported."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401760",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a document that dates when Lakewood was mothballed?",
+   "finding": "I searched the EIA-860M table for October 2026, a general web search and the GridInfo plant page. None gives a mothballing date. EIA now lists all three generators as operating.",
+   "recommendation": "Leave the mothballed step undated, since the unit is proposed back to operating. Ask Essential Power for the date only if the status stays mothballed.",
+   "note": "Searched: EIA-860M October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), a web search for Lakewood mothballed, GridInfo (https://www.gridinfo.com/plant/naea-lakewood-llc/54640). The New Jersey air permit registry has no match for this plant name.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.gridinfo.com/plant/naea-lakewood-llc/54640"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Excel file read directly."
+  },
+  {
+   "url": "https://www.gridinfo.com/plant/naea-lakewood-llc/54640",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Lead site, generation figure only."
+  }
+ ]
+}

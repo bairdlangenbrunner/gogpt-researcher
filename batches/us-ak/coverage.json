@@ -1,0 +1,406 @@
+{
+ "sources": {
+  "dec-permits": {
+   "status": "searched",
+   "how": "Read the state air permit list of 633 permits in nine types through the Chrome cleared route, searched it by owner and source name for every GEM plant and every power, engine, turbine, data center, crypto and LNG name, and downloaded the Title V permit of every owner that could run a large plant. Read the equipment table of each.",
+   "found": "International Station holds the Southcentral Power Project units. Added Lemon Creek, Prudhoe Bay Central Power Station, Willow Central Facility, Alaska LNG Gas Treatment Plant and Liquefaction Plant, Donlin Gold. Every other source is below 50 MW at its site or has no electric generator. No permit exists for STAK or Bailey as a data center.",
+   "read": [
+    "batches/us-ak/harvest/facilities.json",
+    "scopes/us-ak/work/permits/_unmatched.md",
+    "batches/us-ak/work_scope/ak-all/dec/permit_rows.json",
+    "https://dec.alaska.gov/Applications/Air/airtoolsweb/AirPermitsApprovalsAndPublicNotices"
+   ],
+   "date": "2026-12-09"
+  },
+  "dec-documents": {
+   "status": "searched",
+   "how": "Downloaded and read the permit and statement of basis for the sources listed in the finding and the new permit documents for the leads.",
+   "found": "About 170 permit PDFs read. Equipment tables of Lemon Creek, International Station, Zehnder, Delta, Auke Bay, Industrial, Bailey, Barrow, Alpine, Kuparuk, Point Thomson, TNSG North, Badami, Willow, Nanushuk, Harvest LNG, Liquefaction, Donlin and the Prudhoe Bay Central Power Station give the sums used.",
+   "read": [
+    "batches/us-ak/work_scope/ak-all/dec/"
+   ],
+   "date": "2026-12-09"
+  },
+  "dec-notices": {
+   "status": "searched",
+   "how": "Read the open public notices list in _notices.md of the harvest.",
+   "found": "Four notices are open: a ConocoPhillips Bear Tooth 3 drill site and three state rule notices. None is a power plant.",
+   "read": [
+    "scopes/us-ak/work/permits/_notices.md"
+   ],
+   "date": "2026-12-09"
+  },
+  "dec-applications": {
+   "status": "searched",
+   "how": "Read all 111 applications in progress in _applications.md and compared each owner and source with the power list.",
+   "found": "Power related applications are renewals for existing plants, the 8 Star Alaska Gas Treatment Plant AQ1524CPT02A that is added, Willow Operations Center, Kenai LNG, Harvest Alaska LNG and Fort Raymond Diesel Plant at Seward. No application names STAK, a data center, Zehnder or Homer Electric turbine replacement.",
+   "read": [
+    "scopes/us-ak/work/permits/_applications.md"
+   ],
+   "date": "2026-12-09"
+  },
+  "aea": {
+   "status": "searched",
+   "how": "Opened the Alaska Energy Authority energy planning page and searched its Railbelt pages.",
+   "found": "The page loads and lists planning programs. It names no gas or oil plant addition.",
+   "read": [
+    "https://www.akenergyauthority.org/What-We-Do/Energy-Planning"
+   ],
+   "date": "2026-12-09"
+  },
+  "epa-echo": {
+   "status": "searched",
+   "how": "Compared the 15 federal enforcement and compliance rows in the harvest with the state list.",
+   "found": "Every row is a plant that is already in the state list or on a military base or coal plant. None adds a plant.",
+   "read": [
+    "scopes/us-ak/work/permits/_unmatched.md"
+   ],
+   "date": "2026-12-09"
+  },
+  "eia-860m": {
+   "status": "searched",
+   "how": "Read the Operating, Planned, Retired and Canceled sheets of the October 2026 federal generator file for Alaska and summed capacity by plant.",
+   "found": "Operating: Lemon Creek is the only plant GEM lacks at 50 MW or more. The Planned sheet has only hydropower. Retired since 2020: International units 1 and 2, 30 MW. Canceled sheet: Soldotna unit 2, 50 MW, asked in a question. Soldotna unit 2 was already on the Canceled or Postponed sheet in the December 2016 table, https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2016.xlsx, so it was cancelled before 2020 and GEM does not track it.",
+   "read": [
+    "work/eia/october_generator2026.xlsx",
+    "https://www.eia.gov/electricity/data/eia860m/",
+    "https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2016.xlsx"
+   ],
+   "date": "2026-12-09"
+  },
+  "dnr-land-leases": {
+   "status": "searched",
+   "how": "Opened the Division of Mining, Land and Water home page and the state online public notice attachments for the STAK Energy Campus lease.",
+   "found": "The lease notice gives about 1 GW of gas generation and late 2028 operations. No other generation lease turned up.",
+   "read": [
+    "https://aws.state.ak.us/OnlinePublicNotices/Notices/Attachment.aspx?id=162595",
+    "https://aws.state.ak.us/OnlinePublicNotices/Notices/Attachment.aspx?id=161961",
+    "https://dnr.alaska.gov/mlw/"
+   ],
+   "date": "2026-12-09"
+  },
+  "data-centers": {
+   "status": "searched",
+   "how": "Read the state lease notices, the Air Force solicitation story and a news search for Alaska gas fired data centers.",
+   "found": "Only the STAK Energy Campus is a gas data center plant. Base solicitations name no generator fleet. No DEC application names a data center.",
+   "read": [
+    "https://alaskapublic.org/news/economy/energy/2026-11-11/alaska-approves-50-year-land-lease-for-large-natural-gas-powered-data-center-in-the-arctic",
+    "https://aws.state.ak.us/OnlinePublicNotices/Notices/Attachment.aspx?id=162595",
+    "https://aws.state.ak.us/OnlinePublicNotices/Notices/Attachment.aspx?id=161961"
+   ],
+   "date": "2026-12-09"
+  },
+  "state-news": {
+   "status": "searched",
+   "how": "Searched for 2025 and 2026 reports on Alaska gas, oil and data center power projects, Willow, Pikka, Donlin and the Alaska LNG plants.",
+   "found": "Chased each story to the permit or filing. Results are the adds, the STAK and Pikka questions and the Donlin record. The merge step also read the Anchorage Daily News story of December 4, 2026, which calls the Southcentral Power Project owned by Chugach Electric, and staged the owner change.",
+   "read": [
+    "https://www.ogj.com/exploration-development/news/55378414/santos-produces-first-oil-at-pikka-on-alaskas-north-slope",
+    "https://www.adn.com/business-economy/energy/2026/12/03/chugach-electric-inks-deal-with-hilcorp-to-extend-gas-supply-providing-temporary-relief-to-regions-crisis/",
+    "https://www.akbizmag.com/industry/energy/chugach-electric-completes-acquisition-of-mlp/",
+    "https://www.peninsulaclarion.com/2016/10/30/hea-subsidiary-to-also-have-deregulation-election/"
+   ],
+   "date": "2026-12-09"
+  },
+  "queues-none": {
+   "status": "searched",
+   "how": "Read the council and utility pages for an interconnection queue.",
+   "found": "Alaska has no organized market and no public interconnection request list. A person must ask each utility.",
+   "read": [
+    "https://www.akrrc.org/irp"
+   ],
+   "date": "2026-12-09"
+  },
+  "irp-plans": {
+   "status": "searched",
+   "how": "Read the Railbelt Reliability Council page and the legislative decks of each utility.",
+   "found": "See the per plan answers.",
+   "read": [
+    "batches/us-ak/harvest/plan_reads/"
+   ],
+   "date": "2026-12-09"
+  },
+  "rrc": {
+   "status": "searched",
+   "how": "Read the council's IRP page, preferred portfolio page, December 2025 release and January 2025 deck.",
+   "found": "The plan is not published yet. The Laserfiche library was not opened (curl, fetch.py and the matter pages all failed).",
+   "read": [
+    "https://www.akrrc.org/irp"
+   ],
+   "date": "2026-12-09"
+  },
+  "rca-dockets": {
+   "status": "searched",
+   "how": "Opened all eight unmatched dockets and the two seed dockets (U-26-030, U-26-031) through the Chrome-cleared route in scopes/us-ak/harvest_psc.py, read each Documents tab live on 2026-12-09, and read the saved filing texts for generation, plant, retirement, Beluga unit, turbine, large load and data center words. Docket pages were also run through the verifier and all eight passed.",
+   "found": "No docket proposes a new gas or oil plant, a retirement or a generating certificate. U-26-030 and U-26-031 (Chugach) are about imported liquefied gas costs and the sale of Chugach's Beluga River Unit gas interest to Hilcorp with supply to June 30, 2031. A rating agency report filed as an exhibit to the Highers testimony in U-26-031 says Chugach owns 923.1 MW across six plants, 764.5 MW net of mothballed units, with Beluga Units 6 and 7 in preservation status, and that data centers are likely awaiting better long-term gas supply; this is raised as a question on Beluga. U-26-003, U-25-007 and U-24-044 are gas storage (Enstar and Hilcorp). P-25-007 is a Hilcorp natural gas liquids pipeline connection to the oil pipeline. U-24-038 (Matanuska Electric) and U-24-021 (Golden Valley) are service area certificate changes; the Matanuska Electric filing calls Eklutna a 171 MW gas station, which matches GEM. U-24-032 is a Chugach accounting petition for gas in storage.",
+   "read": [
+    "https://rca.alaska.gov/RCAWeb/Dockets/DocketDetails.aspx?id=482ffdac-49e7-4ca3-ada8-70d5a1a65867",
+    "https://rca.alaska.gov/RCAWeb/Dockets/DocketDetails.aspx?id=a9b48a39-c0b7-402b-b52d-a11054e1762f",
+    "https://rca.alaska.gov/RCAWeb/Dockets/DocketDetails.aspx?id=23b9d57e-1696-426f-bdd9-87cacb97df28",
+    "https://rca.alaska.gov/RCAWeb/Dockets/DocketDetails.aspx?id=0e586b2f-a373-486e-ae1f-d13995b990df",
+    "https://rca.alaska.gov/RCAWeb/Dockets/DocketDetails.aspx?id=b38c790a-36eb-4e41-862e-1ab957ea77d7",
+    "https://rca.alaska.gov/RCAWeb/Dockets/DocketDetails.aspx?id=eb3f91d0-c886-4d29-bc79-1f81dc89c295",
+    "https://rca.alaska.gov/RCAWeb/Dockets/DocketDetails.aspx?id=b1522929-60f2-466f-bba5-9e9bc76d9a6e",
+    "https://rca.alaska.gov/RCAWeb/Dockets/DocketDetails.aspx?id=a5a4e761-1a95-446a-86b7-7324d3d2a70a",
+    "https://rca.alaska.gov/RCAWeb/Dockets/DocketDetails.aspx?id=0513520b-d643-46aa-b1db-608f5d19c1fe",
+    "batches/us-ak/harvest/psc_dockets.json"
+   ],
+   "date": "2026-12-09"
+  },
+  "rca-documents": {
+   "status": "searched",
+   "how": "Read the filings the harvest saved for each docket (6 for U-26-030, 6 for U-26-031) and downloaded and read the filings the harvest had not: Miller, Rudeck and Fang testimony and the 2026-12-09 public notice in U-26-031, and the Hilcorp, Glenfarne, Golden Valley, Homer Electric and Matanuska Electric comments in U-26-003. The ViewFile addresses return a bot-check shell to url_verifier.py and fetch.py, so no filing address is cited; the docket page addresses are cited instead.",
+   "found": "Nothing in any filing names a new gas or oil generating unit. The only generating-fleet facts are the rating agency sentence on Beluga units 6 and 7 (Highers testimony exhibit, tracking TR2604961) and the Matanuska Electric 171 MW Eklutna line.",
+   "read": [
+    "scopes/us-ak/work/psc/U-26-031/*.txt",
+    "scopes/us-ak/work/psc/U-26-030/*.txt",
+    "batches/us-ak/work_scope/ak-all/psc/*/*.txt"
+   ],
+   "date": "2026-12-09"
+  },
+  "rca-daily-filings": {
+   "status": "searched",
+   "how": "Opened the Daily Filings and Issuances page with the Chrome-cleared route; the page holds only a date picker and no listing without a date post. Used the live Documents tab of every docket instead, which shows filings through 2026-12-09.",
+   "found": "The newest filing on the two Chugach dockets is the joint public notice of 2026-12-09 (tracking TR2605007), a notice of the Beluga River Unit sale petition; no docket opened after the harvest turned up about generation.",
+   "read": [
+    "https://rca.alaska.gov/RCAWeb/WhatsNew/DailyFilingIssuances.aspx"
+   ],
+   "date": "2026-12-09"
+  },
+  "local-records": {
+   "status": "searched",
+   "how": "Read the 89 harvested records and the saved texts in scopes/us-ak/work/local/ (Anchorage Agenda Online, Kenai Peninsula Borough and Matanuska-Susitna Borough Legistar). Opened by hand the bodies the harvest could not: the Fairbanks North Star Borough through its CivicClerk API (456 agendas, packets and minutes for 2025 and 2026), the City of Fairbanks meeting page (10 documents), the City of North Pole (52 agendas, packets and minutes), the City of Kenai (71 agendas and packets), the City of Homer through its CivicClerk API (365 files), the City of Seward (6 council documents), the Denali Borough (12 assembly minutes for 2026), the City of Valdez through its Legistar API (1,085 matters since 2025), the North Slope Borough document index (245 files for 2026) and the City of Soldotna portal meeting list.",
+   "found": "No local record names a gas or oil generating plant or a backup engine fleet. Data center policy only: Anchorage ordinance AO 2026-27 on data centers of 20 MW or more, a Matanuska-Susitna resolution for a statewide moratorium on data centers over 20 MW and a failed marketing resolution with Terra Energy Center Corporation (the scope note calls its plant a coal plant, so it is not a gas or oil project), Fairbanks North Star Borough ordinance 2026-42 for a moratorium on large data centers through 2027 (5 MW test), a Denali Borough plan to require a conditional use permit for data centers. Military data center leases at Eielson, Elmendorf-Richardson and Clear Space Force Station appear in Denali and Fairbanks records and are raised as a watch item. The Kenai records list a DeepGreen Cook Inlet subsea computing project of 100 MW of tidal turbines, which is not gas or oil.",
+   "read": [
+    "batches/us-ak/harvest/local_records.json",
+    "batches/us-ak/work_scope/ak-all/local/fnsb/",
+    "batches/us-ak/work_scope/ak-all/local/northpole/",
+    "batches/us-ak/work_scope/ak-all/local/kenai/",
+    "batches/us-ak/work_scope/ak-all/local/homer/",
+    "batches/us-ak/work_scope/ak-all/local/denali/",
+    "batches/us-ak/work_scope/ak-all/local/fairbanks_city/",
+    "batches/us-ak/work_scope/ak-all/local/seward/",
+    "batches/us-ak/work_scope/ak-all/local/nsb/index.json"
+   ],
+   "date": "2026-12-09"
+  },
+  "ak-public-notices": {
+   "status": "searched",
+   "how": "Posted keyword searches (power plant, turbine, generating, data center, natural gas, air quality, combustion, electric generation, diesel generator, LNG) to the Search page of Alaska Online Public Notices with curl_cffi and read the result lists; opened the STAK land lease notice and its signed decision.",
+   "found": "The Department of Natural Resources final finding and decision for ADL 422741 (STAK Energy Corporation, 50-year lease, 715.4 acres about 26 miles south of Deadhorse) was posted 2026-11-10: the lease authorizes electric generation facilities of up to three gigawatts, the plan says 1 to 3 GW of natural gas power, fuel use of 350 to 500 million cubic feet a day, a build-out of about six years, and no connection to the Railbelt. It matches GEM plant STAK Energy Campus (3,000 MW). Other hits: the Beluga River Unit sale notice, the Cook Inlet Power Link cable request for information (transmission), a hydroelectric lease application by Fishhook Renewable Energy (hydro), and a Bear Tooth 3 air permit notice (drill site).",
+   "read": [
+    "https://aws.state.ak.us/OnlinePublicNotices/Notices/View.aspx?id=225835",
+    "https://aws.state.ak.us/OnlinePublicNotices/Notices/Attachment.aspx?id=165095",
+    "https://aws.state.ak.us/OnlinePublicNotices/Notices/Search.aspx"
+   ],
+   "date": "2026-12-09"
+  }
+ },
+ "queues": {
+  "Alaska no organized market": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "Alaska has no regional transmission organization, no organized market and no public interconnection queue file. The Railbelt Reliability Council and each utility handle requests privately, so there is nothing to read. A person must ask the utilities."
+  }
+ },
+ "ids_followup": {
+  "64": {
+   "decision": "add",
+   "evidence": "Lemon Creek, Juneau, Alaska Electric Light and Power, plant 64, 11 standby units that add up to 61.7 MW in the October 2026 federal generator list, Operating sheet. The state permit AQ0209TVP06 lists 59.2 MW. Added as Lemon Creek power station.",
+   "gem_plant_id": "",
+   "record_id": "us-ak:new:lemon-creek-power-station"
+  }
+ },
+ "data_centers": {
+  "bailey-powerhouse-bailey-powerhouse": {
+   "decision": "not_data_center",
+   "record_id": "",
+   "plant_id": "",
+   "note": "Bailey Powerhouse is the Ketchikan Public Utilities S W Bailey diesel plant, not a data center. Permit AQ0108TVP06 lists four diesel engines of 4.5, 4.5, 6.45 and 10.5 MW nameplate that run at lower limits, and the federal list gives 25.9 MW. That is below the threshold. Searched the state permit system and the utility for a data center and found none. Local records opened: the Ketchikan Gateway Borough agenda center, searched for 'data center' and for 'Bailey' across all boards from January 2024 to December 9, 2026 at https://www.kgbak.us/AgendaCenter/Search/?term=data%20center&CIDs=all&startDate=01/01/2024&endDate=12/09/2026. Both searches return no agenda or minutes.",
+   "checked": "2026-12-09"
+  },
+  "stak-energy-corporation-deadhorse": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100001084867",
+   "note": "No state air permit or application exists for STAK as of December 9, 2026. The state lease notice says about 1 GW and the impact analysis says 1 to 3 GW, with backup diesel generators of unstated size. Asked as a question. Backup Power is no because the gas turbines are the primary power.",
+   "checked": "2026-12-09"
+  }
+ },
+ "irp_plans": {
+  "plan Alaska Railbelt Reliability Council": {
+   "status": "read",
+   "evidence": "The council has not produced its plan yet. Its IRP page says the preferred portfolio is in progress, with the board vote in the first quarter of 2027 and the final plan to the Regulatory Commission of Alaska in the second quarter of 2027. The merge step opened the council's document library, which earlier routes could not read, through the portal's own JSON services, and read the 2026 IRP folder: the definitions and objectives, and the preferred portfolio working group materials from May 12 to December 8, 2026. The only gas resources in them are generic candidates that the consultant Black and Veatch built because no developer offered a thermal project: one LM6000PF+ combustion turbine of 55.6 MW winter rating, Wartsila 18V50SG and 20V34SG engines of 18.6 and 9.27 MW, and a 7FA.05 turbine of 236.3 MW, in the preliminary conventional cost table of July 10, 2026, document 22013. The developer request for information table of November 13, 2026, document 28084, lists only hydro, wind, solar and other non-fossil offers. The sensitivity list of November 17, 2026, document 29272, and the December 8, 2026 agenda, document 29206, show model runs under review and no selected portfolio. No named gas or oil project, site or year is selected, so nothing is added or watched. Recorded as read from the best documents available; the plan itself should be read when it is filed in 2027. The council's January 30, 2025 House Energy Committee presentation was also read (page 4 lists past utility gas builds).",
+   "pages": {
+    "IRP page": "whole page (one page, status table and milestones)",
+    "Preferred Portfolio matter page": "whole page",
+    "House Energy presentation Jan 30 2025": "1 to 12 (4 and 10 matter)",
+    "News release Dec 2 2025": "1 to 2",
+    "Preliminary conventional cost table, July 10, 2026 (document 22013)": "1 to 2",
+    "Cost and performance estimates for request for information projects, November 13, 2026 (document 28084)": "1 to 4",
+    "Capacity expansion sensitivity scoping, November 17, 2026 (document 29272)": "1 to 6",
+    "Conditional sensitivities (document 29276)": "1",
+    "Working group agendas and minutes, May to December 2026": "all",
+    "Generation and transmission project inclusion process (document 26668)": "1 to 2"
+   },
+   "additions": [],
+   "newer_checked": "The council's IRP page of 2026-12-09 is the newest. It says the preferred portfolio is in progress. Search for a draft, a portfolio report or a webinar deck found none beyond the January 8, 2026 webinar listing. Laserfiche portal (portal.laserfiche.com, where the council keeps the board-approved IRP Objectives and Definitions files): curl returned a Cloudflare 'Just a moment' page (403), fetch.py ran its whole ladder including real Chrome and the bot check did not clear, and the DocView address returns only a script shell with no text. Third route, the council's own matter pages (2026-irp-objectives, 2026-irp-definitions), list the documents by title but carry no file text. On December 9, 2026 the merge step listed every folder in the council's 2026 IRP library through its JSON listing service; the newest item is the December 8, 2026 working group agenda, which reviews model output and posts no portfolio.",
+   "names_checked": [
+    "No GEM plant is named in any council document read",
+    "Existing Railbelt gas plants named only as past utility builds on presentation page 4"
+   ],
+   "options": [
+    {
+     "what": "Generic candidate gas units in the consultant's cost table (LM6000PF+ 55.6 MW, Wartsila 18V50SG 18.6 MW, 20V34SG 9.27 MW, 7FA.05 236.3 MW), no site or developer",
+     "why_not": "These are model inputs with no project, site or owner, and no portfolio has selected any of them yet, so there is nothing to add or watch."
+    }
+   ],
+   "read_by_hand": "The plan is not written yet. The council's document library was read by hand through its JSON services: every 2026 IRP folder was listed and the preferred portfolio working group materials were read page by page.",
+   "plan_read_file": "batches/us-ak/harvest/plan_reads/rrc.json",
+   "read": [
+    "https://portal.laserfiche.com/Portal/DocView.aspx?repo=r-1dfd15b0&id=22013",
+    "https://portal.laserfiche.com/Portal/DocView.aspx?repo=r-1dfd15b0&id=28084",
+    "https://portal.laserfiche.com/Portal/DocView.aspx?repo=r-1dfd15b0&id=29272",
+    "https://portal.laserfiche.com/Portal/DocView.aspx?repo=r-1dfd15b0&id=29276",
+    "https://portal.laserfiche.com/Portal/DocView.aspx?repo=r-1dfd15b0&id=29206",
+    "https://portal.laserfiche.com/Portal/DocView.aspx?repo=r-1dfd15b0&id=26668",
+    "https://portal.laserfiche.com/Portal/DocView.aspx?id=9373&repo=r-1dfd15b0",
+    "https://www.akrrc.org/irp"
+   ]
+  },
+  "plan Chugach Electric Association": {
+   "status": "read",
+   "evidence": "Chugach has no resource plan posted. Read the utility's February 4, 2025 briefing to the House Energy Committee (15 pages: generation mix 78 percent gas, 19.7 hydro, 2.3 wind on page 4, gas contract ends March 31, 2028; imported liquefied gas bridge on pages 5 to 7; transmission pages 8 to 10; renewables pages 11 to 14), and the Anchorage Daily News story of December 4, 2026 on the Hilcorp gas deal (Chugach hands its two-thirds Beluga River Unit gas interest to Hilcorp for gas supply through June 2031, regulatory approval pending). Neither names a new or retiring gas unit. No plan for the Beluga mothballed units or International Station is stated.",
+   "pages": {
+    "House Energy briefing Feb 4 2025": "1 to 15",
+    "ADN December 4 2026 story": "whole article"
+   },
+   "additions": [],
+   "newer_checked": "The December 2026 gas package is newer than the briefing and is read. Search found no separate Chugach integrated resource plan filing; the Regulatory Commission docket harvest holds U-26-030 and U-26-031 only.",
+   "names_checked": [
+    "Beluga power station (L100000401777): not mentioned as a unit plan; solar at the Beluga plant is a renewable project",
+    "Southcentral Power Project and George M Sullivan Plant 2: named only as users of the gas",
+    "No new gas or oil unit named"
+   ],
+   "options": [],
+   "read_by_hand": "No filed resource plan exists for this planner, so the best documents available were read in full by hand: House Energy briefing Feb 4 2025 (1 to 15), ADN December 4 2026 story (whole article).",
+   "plan_read_file": "batches/us-ak/harvest/plan_reads/chugach.json"
+  },
+  "plan Matanuska Electric Association": {
+   "status": "read",
+   "evidence": "Matanuska Electric has no resource plan posted. Read its Chief Strategy Officer's House Energy Committee presentation (15 pages, 'Powering Progress'): page 4 lists the gas supplier shortage by April 2028 as the first priority, page 9 timeline says that from 2029 the cooperative has no firm gas under contract and is 'investigating potential diesel operations at EGS' (the Eklutna Generation Station), pages 10 and 15 list generation options and goals with no new plant named. The Eklutna Generation Station (GEM L100000409211, 171 MW dual fuel) is already a dual fuel plant in GEM.",
+   "pages": {
+    "MEA House Energy presentation": "1 to 15 (4, 9, 10, 15 matter)"
+   },
+   "additions": [],
+   "newer_checked": "The utility's own website holds no plan. The Alaska Public Media story of July 2026 about the 29.4 percent power cost rise and the December 2026 gas stories carry no generation additions.",
+   "names_checked": [
+    "Eklutna Generation Station: fuel risk after 2028, already dual fuel in GEM",
+    "No new MEA gas or oil unit named"
+   ],
+   "options": [
+    {
+     "what": "Diesel operation at the Eklutna Generation Station after the gas contract ends in 2029",
+     "plant_id": "L100000409211",
+     "why_not": "Eklutna is already dual fuel with fuel oil in GEM, so no change is needed."
+    }
+   ],
+   "read_by_hand": "No filed resource plan exists for this planner, so the best documents available were read in full by hand: MEA House Energy presentation (1 to 15 (4, 9, 10, 15 matter)). The cooperative's home page, the plan address in the list, did not load for the harvester; the presentation was read instead and the site holds no plan.",
+   "plan_read_file": "batches/us-ak/harvest/plan_reads/mea.json"
+  },
+  "plan Golden Valley Electric Association": {
+   "status": "read",
+   "evidence": "Golden Valley has no resource plan posted. Read its February 4, 2025 Energy Outlook to the House Energy Committee (8 pages; page 3 lists four oil fired plants of 243 MW: Zehnder, Delta, North Pole and North Pole Expansion, and two coal plants of 88 MW), the KTUU story of April 6, 2026 (a new Interior gas turbine quoted at $100 million with a four to five year wait; a $20 million overhaul of a North Pole unit), the KUAC story of August 27, 2026 (the board voted 4 to 3 to move ahead on a possible purchase of a used 60 MW LM6000 for about $80 million, to sit next to the older LM6000 at the North Pole Expansion plant, burning naphtha; not a purchase approval) and Dermot Cole's September 8, 2026 column (the board motion allows up to $80 million for additional baseload generation within five years, no purchase commitment, critics say the full cost is $150 million to $300 million). The new LM6000 is a plan option, not a commitment, so it is a watch item.",
+   "pages": {
+    "Energy Outlook Feb 4 2025": "1 to 8 (3 matters)",
+    "KTUU Apr 6 2026": "whole article",
+    "KUAC Aug 27 2026": "whole article",
+    "Cole Sep 8 2026": "whole column"
+   },
+   "additions": [],
+   "newer_checked": "Newest item is the September 8, 2026 column. Search found no later purchase contract or air permit application for a second LM6000.",
+   "names_checked": [
+    "North Pole power station (L100000409243): the proposed LM6000 would sit at the North Pole Expansion plant",
+    "Zehnder and Delta: existing oil plants, no change named",
+    "Healy: GVEA lists Healy 1 and 2 as coal"
+   ],
+   "options": [
+    {
+     "what": "Possible second LM6000 (60 MW, naphtha) at North Pole Expansion plant; watch item, board has not approved a purchase",
+     "plant_id": "L100000409243",
+     "why_not": "The board voted to study a purchase, not to buy, so it is a watch item on North Pole, not an add."
+    }
+   ],
+   "read_by_hand": "No filed resource plan exists for this planner, so the best documents available were read in full by hand: Energy Outlook Feb 4 2025 (1 to 8 (3 matters)), KTUU Apr 6 2026 (whole article), KUAC Aug 27 2026 (whole article), Cole Sep 8 2026 (whole column).",
+   "plan_read_file": "batches/us-ak/harvest/plan_reads/gvea.json"
+  },
+  "plan Homer Electric Association": {
+   "status": "read",
+   "evidence": "Homer Electric has no resource plan posted. Read its Chief Strategy Officer's House Energy Committee presentation (14 pages, page 13 on the gas supply contract and diversification), the Anchorage Daily News story of August 18, 2024 (a more efficient turbine replaces a gas generation unit, running as early as late 2027) and the Homer News story of October 30, 2025 (the board approved the Nikiski Repower Project in February 2025 to replace an existing large frame combustion turbine with one that uses 19 to 20 percent less fuel, planned for summer 2028). The plant is Nikiski, not Bernice Lake. No MW figure for the new turbine is given.",
+   "pages": {
+    "HEA House Energy presentation": "1 to 14",
+    "ADN Aug 18 2024": "whole article",
+    "Homer News Oct 30 2025": "whole article"
+   },
+   "additions": [
+    {
+     "what": "Nikiski Repower Project replaces the large frame turbine in summer 2028; a question card on the Nikiski plant, with no capacity named yet",
+     "plant_id": "L100000402528"
+    }
+   ],
+   "newer_checked": "Homer News of October 30, 2025 is the newest. The utility's own site lists the strategic plan 2024 to 2026 but no resource plan PDF.",
+   "names_checked": [
+    "Nikiski cogeneration power station (L100000402528): the repower replaces its large frame turbine",
+    "Bernice Lake: no replacement named in any document read",
+    "Soldotna: not named"
+   ],
+   "options": [],
+   "read_by_hand": "No filed resource plan exists for this planner, so the best documents available were read in full by hand: HEA House Energy presentation (1 to 14), ADN Aug 18 2024 (whole article), Homer News Oct 30 2025 (whole article).",
+   "plan_read_file": "batches/us-ak/harvest/plan_reads/hea.json"
+  },
+  "plan City of Seward Electric System": {
+   "status": "read",
+   "evidence": "Seward has no resource plan. Read the two governance documents on its Seward's Energy Future page: the Governance Options slide deck (20 pages) and the white paper (27 pages). They are about who should own and run the utility and about local hydro (Mount Marathon, Godwin or Fourth of July Creek). Both warn that Cook Inlet gas will be replaced by imported liquefied gas by about 2035 and name no gas or oil plant. The city's diesel plant (Fort Raymond, 15.6 MW per the federal generator file) is not discussed.",
+   "pages": {
+    "Governance Options slides": "1 to 20",
+    "Governance Options white paper": "1 to 27"
+   },
+   "additions": [],
+   "newer_checked": "The June 2026 white paper and the May 28, 2026 town hall deck are the newest on the page.",
+   "names_checked": [
+    "No Seward gas or oil addition or option named",
+    "Fort Raymond diesel plant is a separate item (DEC application AQ0206MSS01A, 15.6 MW, below threshold)"
+   ],
+   "options": [],
+   "read_by_hand": "No filed resource plan exists for this planner, so the best documents available were read in full by hand: Governance Options slides (1 to 20), Governance Options white paper (1 to 27).",
+   "plan_read_file": "batches/us-ak/harvest/plan_reads/seward.json"
+  }
+ },
+ "dedup": {
+  "us-ak:new:lemon-creek-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "No GEM plant exists in Juneau. The nearest GEM Alaska plants are on the Railbelt and the Kenai Peninsula, hundreds of miles away. Auke Bay and Industrial are other Juneau plants of the same utility at 36.2 MW and 41.7 MW and are below the threshold. No other add in this batch is in Juneau."
+  },
+  "us-ak:new:prudhoe-bay-central-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "GEM's only North Slope plant is the STAK Energy Campus, a proposed data center power plant about 26 road miles south of Deadhorse, which is a different project. No other add in this batch is at Prudhoe Bay except the Alaska LNG Gas Treatment Plant, which is a proposed plant about 8.5 miles north-northwest of Deadhorse. Willow Central Facility, the other North Slope add, is more than 100 miles west at the Willow field."
+  },
+  "us-ak:new:willow-central-facility-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "No GEM plant exists at Willow or in the Colville River delta. The Prudhoe Bay Central Power Station and the Alaska LNG Gas Treatment Plant are more than 100 miles east. The Willow Operations Center is a separate permitted source of about 34 MW at most at the same project and is below the threshold."
+  },
+  "us-ak:new:alaska-lng-gas-treatment-plant-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "STAK Energy Campus, GEM plant L100001084867, is a separate data center project about 26 road miles south of Deadhorse. No GEM plant exists at Prudhoe Bay. The Prudhoe Bay Central Power Station add is an existing field plant about 8 miles away. The Alaska LNG liquefaction plant add is at Nikiski."
+  },
+  "us-ak:new:alaska-lng-liquefaction-plant-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "GEM's Nikiski cogeneration plant, L100000402528, is the Alaska Electric and Energy Cooperative combined cycle plant on the Nikiski power site, a different operator and a different state permit AQ1190. No other GEM plant is at the Nikiski liquefaction site. The Alaska LNG Gas Treatment Plant add is at Prudhoe Bay. Bernice Lake power station, L100001090364, 3.5 km away, is Homer Electric's three-turbine utility plant under its own permit AQ0215, a different site and owner. The Alaska LNG plant is a proposed liquefaction site that has not been built."
+  },
+  "us-ak:new:donlin-gold-power-plant": {
+   "decision": "not_a_duplicate",
+   "evidence": "No GEM plant exists in the Kuskokwim region. The nearest GEM Alaska plants are on the Railbelt. No other add in this batch is near Crooked Creek."
+  }
+ }
+}

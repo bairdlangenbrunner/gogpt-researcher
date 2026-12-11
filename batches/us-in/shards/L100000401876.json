@@ -1,0 +1,134 @@
+{
+ "meta": {
+  "plant_id": "L100000401876",
+  "plant_name": "Henry County power station",
+  "state": "Indiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T22:51:40-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402753",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [],
+     "note": "The EIA-860M table for October 2026 (released November 24, 2026), sheet Operating, lists Plant 7763, generator 1, status OP Operating, nameplate 60.5 MW, operating year 2001, and no planned retirement year. So the unit is still operating with no retirement, mothballing or planned retirement shown."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "I found no retirement or mothballing notice. I did not find any document that states a Backup Power value for this unit, so Backup Power is left as it is."
+  },
+  {
+   "gem_unit_id": "G100000402754",
+   "unit_name": "2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [],
+     "note": "The EIA-860M table for October 2026 (released November 24, 2026), sheet Operating, lists Plant 7763, generator 2, status OP Operating, nameplate 60.5 MW, operating year 2001, and no planned retirement year. So the unit is still operating with no retirement, mothballing or planned retirement shown."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "I found no retirement or mothballing notice. I did not find any document that states a Backup Power value for this unit, so Backup Power is left as it is."
+  },
+  {
+   "gem_unit_id": "G100000402755",
+   "unit_name": "3",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [],
+     "note": "The EIA-860M table for October 2026 (released November 24, 2026), sheet Operating, lists Plant 7763, generator 3, status OP Operating, nameplate 60.5 MW, operating year 2001, and no planned retirement year. So the unit is still operating with no retirement, mothballing or planned retirement shown."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "I found no retirement or mothballing notice. I did not find any document that states a Backup Power value for this unit, so Backup Power is left as it is."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402753",
+   "concern_type": "Capacity (MW)",
+   "question": "Should unit capacity at Henry County be 60.5 MW instead of 61.0 MW?",
+   "finding": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx (sheet Operating, plant 7763, generators 1, 2 and 3) lists 60.5 MW nameplate for each unit. GEM shows 61.0 MW.",
+   "recommendation": "Leave as is unless the team wants to match EIA exactly; the 0.5 MW difference is within rounding.",
+   "note": "The EIA table was read for this plant and the two figures were compared; the difference is about half a megawatt.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read the plant 7763 rows."
+  },
+  {
+   "url": "https://www.industrialinfo.com/news/article/cinergy-and-duke-affiliates-henry-county-generating-station-starts-commercial-operations--1322",
+   "used_for": [
+    "context"
+   ],
+   "outcome": "verified",
+   "note": "Page states commercial operation July 2001 with three GE LM6000 sets. Not used for a finding."
+  }
+ ]
+}

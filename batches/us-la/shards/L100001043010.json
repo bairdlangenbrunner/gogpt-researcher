@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "plant_id": "L100001043010",
+  "plant_name": "ExxonMobil-NextEra power station",
+  "state": "Louisiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T13:00:00-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001048481",
+   "unit_name": "1",
+   "findings": {},
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Backup Power",
+    "Start year",
+    "City",
+    "Latitude",
+    "Longitude"
+   ],
+   "notes": "No turbine maker or model, no backup power statement, no city and no site were found. The partners have said only that the plant will be in the Southeast near an ExxonMobil carbon dioxide pipeline. I searched news, the NextEra investor presentation and the Louisiana Department of Environmental Quality permit search, which has no record under either company name for this project."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001048481",
+   "concern_type": "location",
+   "question": "Is there any source that puts this plant in Louisiana?",
+   "finding": "News stories say only that the plant will be in the Southeast, near an ExxonMobil carbon dioxide pipeline, on about 2,500 acres. None names Louisiana or a parish. The Louisiana air permit search shows no record for it.",
+   "recommendation": "Keep the plant as pre-construction and leave the point alone for now. Ask the project manager whether the state should be changed or left as a placeholder until the partners name a site.",
+   "note": "Location and status:\n- A trade news story at https://www.datacenterdynamics.com/en/news/nextera-teams-up-with-exxonmobil-to-develop-12gw-natural-gas-plant-to-power-us-data-center-sector/ says the plant would be in the Southeast near the company's carbon dioxide pipeline and that the partners planned to market the site to data center developers. I could not find a newer report of a site, a tenant, a permit or a start of work, so the status stays pre-construction.\n- The newest report I found is from December 2025 to March 2026, which is under a year old, so Latest Activity is left blank.\n- Louisiana Department of Environmental Quality records, the permit notices and the quarterly permit lists have nothing under ExxonMobil or NextEra for this project.\n- Equipment: I found no turbine maker or model in any news story or in the NextEra investor presentation.",
+   "refs": [
+    "https://www.datacenterdynamics.com/en/news/nextera-teams-up-with-exxonmobil-to-develop-12gw-natural-gas-plant-to-power-us-data-center-sector/"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/nextera-teams-up-with-exxonmobil-to-develop-12gw-natural-gas-plant-to-power-us-data-center-sector/",
+   "used_for": [
+    "Status",
+    "Location"
+   ],
+   "outcome": "verified",
+   "note": "Says Southeast, about 1.2 gigawatts, with carbon capture. No state, turbine or tenant."
+  },
+  {
+   "url": "https://www.powermag.com/exxonmobil-planning-large-gas-fired-plant-to-serve-data-centers/",
+   "used_for": [
+    "Location"
+   ],
+   "outcome": "failed",
+   "note": "The page checker found no match for Southeast or 2,500. Existing source, kept."
+  },
+  {
+   "url": "https://www.power-eng.com/gas/exxonmobil-plans-large-gas-plant-with-ccs-for-data-center-power/",
+   "used_for": [
+    "Location"
+   ],
+   "outcome": "failed",
+   "note": "The page checker found no match for Southeast. Existing source, kept."
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "meta": {
+  "plant_id": "L100000401814",
+  "plant_name": "Howard Down power station",
+  "state": "New Jersey",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T15:55:07-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402612",
+   "unit_name": "11",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [],
+     "note": "This unit is still listed as operating and no retirement is planned.\n\nStatus:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 2434, generator 11, status Operating, nameplate 68.2 MW, combustion turbine, operating year 2012, no planned retirement year.\n- The file has no planned retirement or mothballing entry for this unit. I found no news of a retirement or sale since the last update."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The database shows Backup Power as no and has no source for it.\n\nBackup Power:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. The plant's sector is listed as an independent power producer or electric utility selling to the grid, not an emergency or backup unit.\n- No document says the word backup. The table only implies that the unit supplies the grid, so the value no is supported by implication only."
+    }
+   },
+   "not_found": [],
+   "notes": "Operating status re-checked against the October 2026 EIA-860M table. Nothing else was researched, as the brief asks."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Newest monthly EIA table on disk, read with python. Rows quoted in the findings."
+  }
+ ]
+}

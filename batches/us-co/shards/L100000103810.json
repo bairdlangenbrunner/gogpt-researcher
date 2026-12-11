@@ -1,0 +1,169 @@
+{
+ "meta": {
+  "plant_id": "L100000103810",
+  "plant_name": "Martin Drake Power Plant",
+  "state": "Colorado",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:53:35-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000409447",
+   "unit_name": "7",
+   "findings": {
+    "Status": {
+     "value": "retired",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026, Retired sheet, lists plant 492, generator 7, Natural Gas Steam Turbine, 132.3 MW, retired August 2022. This matches the current status."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://gazette.com/news/martin-drake-power-plant-burns-coal-for-the-last-time/article_b1fe303c-0748-11ec-80a8-3740cc987d46.html"
+     ],
+     "verifications": [
+      {
+       "url": "https://gazette.com/news/martin-drake-power-plant-burns-coal-for-the-last-time/article_b1fe303c-0748-11ec-80a8-3740cc987d46.html",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "A Colorado Springs Gazette article from August 2021, at https://gazette.com/news/martin-drake-power-plant-burns-coal-for-the-last-time/article_b1fe303c-0748-11ec-80a8-3740cc987d46.html, covers the Drake plant burning coal for the last time and says economics accelerated its closure. It describes a plant that supplied the city's grid as a main source, not an emergency backup. The article does not use the words backup power, so this value is implied. The unit is retired, so there is no change."
+    }
+   },
+   "not_found": [],
+   "notes": "Unit 7 is retired, as GEM shows. No other field was asked for."
+  },
+  {
+   "gem_unit_id": "G100001091025",
+   "unit_name": "8",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026, Operating sheet, lists plant 492, generators A1 to A6, Natural Gas Fired Combustion Turbine, status Operating, operating since June 2023. I found no retirement, mothballing, planned retirement date or owner change. The Colorado air permit 21EP0117, issued August 2025, still lists the six turbines (LM2500 Xpress units A1 to A6)."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.same.org/wp-content/uploads/2023/07/same-tngg-and-decom-2022-0111.pdf",
+      "https://www.csu.org/blog/natural-gas-generators"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.same.org/wp-content/uploads/2023/07/same-tngg-and-decom-2022-0111.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.csu.org/blog/natural-gas-generators",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "A Colorado Springs Utilities presentation, at https://www.same.org/wp-content/uploads/2023/07/same-tngg-and-decom-2022-0111.pdf, lists the new Drake gas units with the line 'Fast start, peaking'. A utility blog at https://www.csu.org/blog/natural-gas-generators describes the units as gas generators that bridge the gap to renewable energy for the city's grid. They serve the grid as peaking units, not as backup power for a single site."
+    }
+   },
+   "not_found": [],
+   "notes": "Unit 8 is still operating. The EIA table lists six turbines at 40.9, 40.9, 40.9, 40.9, 40.9 and 40.6 MW, a total of 245.3 MW, while GEM shows 204 MW. A question about this is raised."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001091025",
+   "concern_type": "Capacity (MW)",
+   "question": "Should Martin Drake unit 8 be 245.3 MW, the EIA nameplate of its six aeroderivative turbines, instead of 204 MW?",
+   "finding": "The EIA October 2026 file lists plant 492 generators A1 to A6 at 40.9 MW each, A6 at 40.6 MW, 245.3 MW in all. GEM has 204 MW, six turbines of 34 MW from a GE case study. The utility's 2026 plan calls the same six units the South Plant aeroderivative generators at 150 MW, and its blog says 167 MW.",
+   "recommendation": "Change unit 8 to 245.3 MW with the EIA file as Capacity Data Source, since the tracker records nameplate. Name the 150 MW and 167 MW figures in Notes as the utility's site ratings.",
+   "note": "Where to find it: the EIA file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 492, named South Plant (CO), rows A1 to A6. The Colorado Springs Utilities 2026 Electric Integrated Resource Plan at https://www.csu.org/hubfs/Document-Library/EIRP.pdf, page 29, Table 4-1, lists SPAGs, combustion turbine, 150 MW, retiring 2052, and page 60, Appendix A.3, says the six fast-ramping aeroderivative turbines in downtown Colorado Springs combine for 150 MW of nameplate. The utility blog at https://www.csu.org/blog/natural-gas-generators gives 167 MW. No document gives a per-turbine generator nameplate other than EIA. The 204 MW in GEM was set by a researcher recently, so this is a question, not an edit.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.csu.org/blog/natural-gas-generators",
+    "https://www.csu.org/hubfs/Document-Library/EIRP.pdf"
+   ],
+   "proposed_value": {
+    "Capacity (MW)": "245.3"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Operating and Retired sheets read for plant 492."
+  },
+  {
+   "url": "https://www.same.org/wp-content/uploads/2023/07/same-tngg-and-decom-2022-0111.pdf",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.csu.org/blog/natural-gas-generators",
+   "used_for": [
+    "Backup Power",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://gazette.com/news/martin-drake-power-plant-burns-coal-for-the-last-time/article_b1fe303c-0748-11ec-80a8-3740cc987d46.html",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Page loads and names the plant."
+  },
+  {
+   "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/",
+   "used_for": "Status",
+   "outcome": "verified",
+   "note": "Read the harvested permit index for 21EP0117 and Title V 95OPEP107."
+  }
+ ]
+}

@@ -1,0 +1,309 @@
+[
+ {
+  "id": "dwee-onbase-air",
+  "role": "permit_record",
+  "name": "Nebraska DWEE air permit record system (OnBase Public Access, query 340 DEQ IIS Facility Program Viewing)",
+  "url": "https://ecmp.nebraska.gov/PublicAccess/api/CustomQuery/KeywordSearch",
+  "what": "The complete record of Nebraska air permits: every application, draft permit, issued permit, fact sheet and letter, searched by date and program AIR, with a facility number (county code and five digits) per row. Read by scopes/us-ne/harvest_permits.py, which sweeps month by month since the start date, names facilities from EPA ECHO and from the first page of a document, reads the permit for every GEM plant and every power or data center facility, and writes scopes/us-ne/work/permits/*.md and batches/us-ne/harvest/facilities.json. Searched by name for every GEM plant and every lead. The old DEQ IIS address deq-iis.ne.gov no longer answers.",
+  "proof": {
+   "kind": "json",
+   "method": "POST",
+   "json": {
+    "QueryID": 340,
+    "Keywords": [
+     {
+      "ID": "115",
+      "Value": "AIR"
+     }
+    ],
+    "FromDate": "2026-11-01",
+    "ToDate": "2026-11-07",
+    "QueryLimit": 0
+   },
+   "expect": "DEQ"
+  }
+ },
+ {
+  "id": "dwee-onbase-document",
+  "role": "permit_record",
+  "name": "Nebraska DWEE OnBase permit document download",
+  "url": "https://ecmp.nebraska.gov/PublicAccess/api/Document/",
+  "what": "One permit PDF by its token, read through GET /api/Document/<quoted ID>/?ViewerMode=PDF. Tokens come from the search above. Searched by name for every GEM plant and every lead.",
+  "proof": {
+   "kind": "json",
+   "method": "GET",
+   "sample": "https://ecmp.nebraska.gov/PublicAccess/api/CustomQuery"
+  }
+ },
+ {
+  "id": "dwee-air-notices",
+  "role": "permit_notices",
+  "name": "Nebraska DWEE public notices (air quality section)",
+  "url": "https://dwee.nebraska.gov/news-events/public-notices",
+  "what": "The notice feed: air permits that went to public comment, with applicant, city and the end of the comment period. It lists only permits that went to notice, so it is read next to the complete record above, never instead of it.",
+  "proof": {
+   "kind": "html",
+   "expect": "Air Quality"
+  }
+ },
+ {
+  "id": "epa-echo-air",
+  "name": "EPA ECHO air facility list for Nebraska",
+  "url": "https://echodata.epa.gov/echo/air_rest_services.get_facilities?output=JSON&p_st=NE&p_act=Y",
+  "what": "Names, addresses, county, NAICS and coordinates for 4,609 active Nebraska air facilities. The state air ID ends in the facility number (NE00000031 plus the county code and five digits). New projects are not always listed, so the harvester also names a facility from the first page of its document.",
+  "proof": {
+   "kind": "json",
+   "expect": "Results"
+  }
+ },
+ {
+  "id": "dwee-local-air",
+  "role": "permit_record",
+  "name": "Lincoln-Lancaster County and Omaha (Douglas County) local air programs",
+  "url": "https://dwee.nebraska.gov/air",
+  "what": "Lincoln-Lancaster County Health Department and the Douglas County Health Department run their own air permit programs for those counties. State permit records for Lancaster and Douglas facilities (county codes 109 and 055) may be incomplete. Searched by name for every GEM plant and every lead.",
+  "proof": {
+   "kind": "html"
+  },
+  "human_wall": "The state air page opens, but the Lincoln-Lancaster County Health Department and Douglas County Health Department publish no permit list a script could find (2026-12-10). A person asks both programs for any construction permit or application at the Princeton Road, Terry Bundy, Rokeby, North Omaha and Jones Street sites and any data center in the two counties."
+ },
+ {
+  "id": "dwee-data-center-hub",
+  "name": "Nebraska DWEE data center resources hub and task force",
+  "url": "https://dwee.nebraska.gov/data-center-resources-hub",
+  "what": "State pages on data center siting and the task force; names projects and the state's view of on-site generation. A lead list.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "nprb-agenda",
+  "name": "Nebraska Power Review Board agenda and application list",
+  "url": "https://powerreview.nebraska.gov/agenda",
+  "what": "Generation, transmission and storage applications (PRB-####-G) on the Board's agenda, with the application PDF. Every generation application, pending or decided, is read by scopes/us-ne/harvest_psc.py (the page, the document folder in Wayback, and a hand-checked list). Nebraska has no public service commission for electric plans.",
+  "proof": {
+   "kind": "html",
+   "expect": "PRB"
+  }
+ },
+ {
+  "id": "nprb-minutes",
+  "name": "Nebraska Power Review Board minutes archive",
+  "url": "https://powerreview.nebraska.gov/minutes-archive",
+  "what": "Minutes of every meeting, naming each application, the hearing and the order.",
+  "proof": {
+   "kind": "html",
+   "expect": "Minutes"
+  }
+ },
+ {
+  "id": "nprb-orders",
+  "name": "Nebraska Power Review Board orders issued",
+  "url": "https://powerreview.nebraska.gov/orders-issued-board",
+  "what": "Orders on applications, including the consolidated OPPD Cass County and Turtle Creek order (PRB-4021 and PRB-4022).",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "nprb-application-sample",
+  "name": "Nebraska Power Review Board application PDF (PRB-4061-G, NPPD Princeton Road, 694 MW)",
+  "url": "https://powerreview.nebraska.gov/sites/default/files/doc/PRB-4061-G%20--%20NPPD%20%281%29%20%28694%20MW%20Nat%20Gas%20%26%20Fuel%20Oil%20in%20Lancaster%20Co%29%20Application.pdf",
+  "what": "A sample application: the Board posts the full text with turbines, MW and fuel.",
+  "proof": {
+   "kind": "pdf",
+   "expect": "Princeton"
+  }
+ },
+ {
+  "id": "nprb-load-capability",
+  "name": "Nebraska Power Review Board Load and Capability Reports (2022 to 2026)",
+  "url": "https://powerreview.nebraska.gov/sites/default/files/doc/2026%20Load%20%26%20Capability%20Report%20%28FINAL%29.pdf",
+  "what": "The yearly list of every Nebraska system's generating units, planned additions and retirements. The best statewide resource plan source for the small municipal systems.",
+  "proof": {
+   "kind": "pdf",
+   "expect": "Capability"
+  }
+ },
+ {
+  "id": "spp-queue",
+  "name": "Southwest Power Pool generation interconnection queue",
+  "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+  "what": "The active queue as a CSV (116 Nebraska rows on 2026-12-09). Read by scripts/pull_queues.py with scopes/us-ne/queues.json. Nebraska's public power systems all sit in SPP.",
+  "proof": {
+   "kind": "csv",
+   "expect": "Nebraska",
+   "min_rows": 500
+  }
+ },
+ {
+  "id": "wapa-interconnection",
+  "name": "Western Area Power Administration interconnection page",
+  "url": "https://www.wapa.gov/transmission/interconnection/",
+  "what": "WAPA has no public Nebraska queue of its own; this page links the Upper Great Plains and Rocky Mountain region requests and any studies. Read by hand for Nebraska projects.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "irp-plans",
+  "name": "Nebraska resource plans (scopes/us-ne/irp_plans.json)",
+  "url": "https://powerreview.nebraska.gov/sites/default/files/doc/2026%20Load%20%26%20Capability%20Report%20%28FINAL%29.pdf",
+  "what": "The list of every public power system's newest plan; irp_plans.py downloads them, the agent reads each in full.",
+  "proof": {
+   "kind": "pdf",
+   "expect": "Capability"
+  }
+ },
+ {
+  "id": "oppd-board",
+  "role": "local_records",
+  "name": "OPPD board meeting agendas and materials",
+  "url": "https://www.oppd.com/about/leadership/board-meeting-agenda-material/",
+  "what": "Board packets with resolutions on Standing Bear Lake, Turtle Creek, Cass County, North Omaha, the Integrated System Plan and large-load customers. Read by scopes/us-ne/harvest_local.py. Opened for every lead and every in-development plant in the scope.",
+  "proof": {
+   "kind": "html",
+   "expect": "Board"
+  }
+ },
+ {
+  "id": "oppd-committee",
+  "name": "OPPD committee meeting packages",
+  "url": "https://www.oppd.com/about/leadership/committee-meeting-agendas/",
+  "what": "Committee packets, including the New Generation and Transmission Update. Opened for every lead and every in-development plant in the scope.",
+  "proof": {
+   "kind": "html",
+   "expect": "Committee"
+  },
+  "role": "local_records"
+ },
+ {
+  "id": "nppd-board",
+  "name": "NPPD monthly board presentations",
+  "url": "https://www.nppd.com/monthly-board-presentations",
+  "what": "One page per month with the board items as PDF files on docs.nppd.com. Opened for every lead and every in-development plant in the scope.",
+  "proof": {
+   "kind": "html",
+   "expect": "Board"
+  },
+  "role": "local_records"
+ },
+ {
+  "id": "nppd-board-sample",
+  "name": "NPPD board item PDF (September 2026 New Generation and Transmission Construction Update)",
+  "url": "https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/September5.pdf",
+  "what": "A sample board file.",
+  "proof": {
+   "kind": "pdf"
+  }
+ },
+ {
+  "id": "les-board",
+  "name": "LES Administrative Board minutes and board items",
+  "url": "https://www.les.com/company/board",
+  "what": "Minutes and monthly board items for Terry Bundy, Rokeby and resource planning. The site needs the browser-fingerprint step of the fetch ladder. Opened for every lead and every in-development plant in the scope.",
+  "proof": {
+   "kind": "html",
+   "expect": "Board"
+  },
+  "role": "local_records"
+ },
+ {
+  "id": "nmpp-board",
+  "name": "NMPP Energy and MEAN board and committee meetings",
+  "url": "https://www.nmppenergy.org/about/board-meetings",
+  "what": "Meeting notices, agendas and packets for the municipal energy agency (2027 integrated resource plan, member resources). Opened for every lead and every in-development plant in the scope.",
+  "proof": {
+   "kind": "html",
+   "expect": "Meeting"
+  },
+  "role": "local_records"
+ },
+ {
+  "id": "grand-island-council",
+  "name": "City of Grand Island council agenda packets",
+  "url": "https://grand-island.granicus.com/ViewPublisher.php?view_id=6",
+  "what": "Council meeting packets and minutes (Platte Generating Station, Burdick, utilities) on the city's Granicus archive, each a PDF on cloudfront. The city site grand-island.com answers a client challenge to a plain request and opens only in the real-Chrome step. Opened for every lead and every in-development plant in the scope.",
+  "proof": {
+   "kind": "html",
+   "expect": "Packet"
+  },
+  "role": "local_records"
+ },
+ {
+  "id": "sarpy-agenda",
+  "name": "Sarpy County Agenda Center",
+  "url": "https://www.sarpy.gov/AgendaCenter",
+  "what": "Sarpy County board and committees. Read by harvest_local.py through the Agenda Center category lists. Opened for every lead and every in-development plant in the scope.",
+  "proof": {
+   "kind": "html",
+   "expect": "Agenda"
+  },
+  "role": "local_records"
+ },
+ {
+  "id": "papillion-agenda",
+  "name": "City of Papillion Agenda Center (council, planning commission)",
+  "url": "https://www.papillion.org/AgendaCenter",
+  "what": "Meta and Google data center campuses. Read by harvest_local.py through the Agenda Center category lists. Opened for every lead and every in-development plant in the scope.",
+  "proof": {
+   "kind": "html",
+   "expect": "Agenda"
+  },
+  "role": "local_records"
+ },
+ {
+  "id": "fremont-agenda",
+  "name": "City of Fremont Agenda Center",
+  "url": "https://www.fremontne.gov/AgendaCenter",
+  "what": "Lon Wright Power Plant. Read by harvest_local.py through the Agenda Center category lists. Opened for every lead and every in-development plant in the scope.",
+  "proof": {
+   "kind": "html",
+   "expect": "Agenda"
+  },
+  "role": "local_records"
+ },
+ {
+  "id": "hastings-agenda",
+  "name": "City of Hastings Agenda Center",
+  "url": "https://www.cityofhastings.org/AgendaCenter",
+  "what": "Whelan Energy Center. Read by harvest_local.py through the Agenda Center category lists. Opened for every lead and every in-development plant in the scope.",
+  "proof": {
+   "kind": "html",
+   "expect": "Agenda"
+  },
+  "role": "local_records"
+ },
+ {
+  "id": "omaha-lincoln-legistar",
+  "name": "Omaha and Lincoln city council and planning agendas (Legistar)",
+  "url": "https://omaha.legistar.com/Calendar.aspx",
+  "what": "Council, planning board and zoning agendas for Douglas and Lancaster County projects. Opened for every lead and every in-development plant in the scope.",
+  "proof": {
+   "kind": "html",
+   "expect": "Calendar"
+  },
+  "human_wall": "The Legistar web API answers Access Denied to curl and to the real-Chrome step, and the calendar page returns a stub, on 2026-12-10. A person opens omaha.legistar.com and lincoln.legistar.com in a browser and searches Princeton Road, Terry Bundy, Standing Bear, North Omaha, data center, generator and turbine, then saves the item addresses.",
+  "role": "local_records"
+ },
+ {
+  "id": "lancaster-county-board",
+  "name": "Lancaster County board and Gage, Cass and Douglas county boards",
+  "url": "https://www.lancaster.ne.gov/",
+  "what": "County boards and planning commissions hold the land use records for Princeton Road, Tenaska and Google projects in Gage and Cass counties. Opened for every lead and every in-development plant in the scope.",
+  "proof": {
+   "kind": "html"
+  },
+  "human_wall": "Douglas County answered a 2.7 KB stub, and Cass County and Nebraska City did not connect, on 2026-12-10. A person opens the county board and planning commission agenda pages for Gage, Cass, Douglas and Lancaster counties and searches data center, Tenaska, Google and generator.",
+  "role": "local_records"
+ },
+ {
+  "id": "news-leads",
+  "name": "Lead sites: Cleanview, interconnection.fyi, DCD and local news on Nebraska data centers",
+  "url": "https://www.datacenterdynamics.com/en/news/",
+  "what": "Lead sites start a search and may be cited. A value resting only on one stays yellow.",
+  "proof": {
+   "kind": "html"
+  }
+ }
+]

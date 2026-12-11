@@ -1,0 +1,105 @@
+{
+ "meta": {
+  "plant_id": "L100000402192",
+  "plant_name": "Panda Patriot Generation Plant",
+  "state": "Pennsylvania",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T11:04:53-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403363",
+   "unit_name": "GEN1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 58426 (EIA calls it Hamilton Patriot Generation Plant), generator GEN1, status Operating, nameplate 435.0 MW, operating July 2016, no planned retirement. So the unit is still operating and no retirement, mothballing or planned retirement is listed."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Owner(s) source"
+   ],
+   "notes": "I found no document that states a Backup Power value for this unit. The EIA table has no field for it. Operating status was re-checked in the October 2026 EIA table."
+  },
+  {
+   "gem_unit_id": "G100000403364",
+   "unit_name": "GEN2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 58426 (EIA calls it Hamilton Patriot Generation Plant), generator GEN2, status Operating, nameplate 435.0 MW, operating July 2016, no planned retirement. So the unit is still operating and no retirement, mothballing or planned retirement is listed."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Owner(s) source"
+   ],
+   "notes": "I found no document that states a Backup Power value for this unit. The EIA table has no field for it. Operating status was re-checked in the October 2026 EIA table."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000403363",
+   "concern_type": "Owner(s)",
+   "question": "Is Hamilton Patriot LLC still the right owner of Panda Patriot?",
+   "finding": "A DEP permit list from EPA names Hamilton Patriot LLC as holder of permit 41-00084C for the Hamilton Patriot Generation Plant. I could not open the permit itself.",
+   "recommendation": "Leave the owner as Hamilton Patriot LLC. Add the permit as the owner source once someone can open it in the DEP eFACTS system.",
+   "note": "I searched the DEP permit folder and the web for permit 41-00084 and did not find the document. No owner change was found.",
+   "refs": [],
+   "proposed_value": {
+    "Owner(s)": "Hamilton Patriot LLC [100%]"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "Hamilton Patriot LLC",
+   "role": "owner",
+   "lookup_result": "entity_lookup.py found no match for 'Hamilton Patriot'. GEM already shows this owner."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Loaded; rows for the plant read from the downloaded file."
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "meta": {
+  "plant_id": "L100000409257",
+  "plant_name": "Sky Global Power One power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T11:10:00-05:00",
+  "done": true,
+  "urls_attempted": 6,
+  "urls_verified": 5
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000414191",
+   "unit_name": "UNIT1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Still operating. Open the EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. The rows for generators UNIT1 to UNIT6 each read: plant 59938, status OP, nameplate 8.5 MW, operating May 2016, internal combustion engine, natural gas (6 x 8.5 MW = 51.0 MW). No planned retirement month or year is filled in. I found no retirement, mothballing or sale announced since the last update."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup power. Open the EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. The rows for UNIT1 to UNIT6 of plant 59938 read operating, sector IPP Non-CHP, owner Sky Global Power One Pledgor, LLC. The sector is listed as IPP Non-CHP and the balancing authority is ERCOT, so the unit sells power to the grid and is not a backup unit. The workbook has no column that says backup power in words, so this supports the value only by what the sector says."
+    }
+   },
+   "not_found": [
+    "Major area (prefecture, district)"
+   ],
+   "notes": "Operating check done. Major area is blank for every Texas plant in the export and no source gives one, so I left it blank."
+  }
+ ],
+ "plant_findings": {
+  "Notes": {
+   "value": "RN107585721",
+   "refs": [
+    "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN107585721"
+   ],
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN107585721",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "This adds the Texas regulated entity number.\n\nTCEQ number:\n- Open https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN107585721. The row reads reg_ent_name 'SKY GLOBAL POWER ONE', ref_num_txt RN107585721, county COLORADO, principal SKY GLOBAL POWER ONE, LLC, industry 221112 Fossil Fuel Electric Power Generation, active air permit 122107. The TCEQ site itself was down on December 10, 2026, so this is the state open data copy of the Central Registry.\n- Notes was blank, so nothing is displaced."
+  },
+  "City": {
+   "value": "Altair",
+   "refs": [
+    "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN107585721"
+   ],
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN107585721",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "City from the same registry row. Its location description reads 'ON US HWY 90 ALT 4.5 MI WEST OF THE INTERSECTION OF TX HWY 71 AND US HWY 90 ALT IN ALTAIR', and the permit address is 3217 US HWY 90A. Altair is the nearest named community in Colorado County. The point is exact, so coordinates are unchanged."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100000414191",
+   "concern_type": "existence",
+   "question": "Is the Rock Island Generation Project in the tracker as its own plant?",
+   "finding": "ERCOT request 27INR0321, Rock Island Generating, is a 121.8 MW gas engine plant of the Kerrville Public Utility Board in Colorado County. The Texas governor's news release at https://gov.texas.gov/news/post/governor-abbott-announces-first-texas-energy-fund-loan-to-122-mw-natural-gas-facility says it is a 122 MW plant about 10 miles south of Columbus. A news report places the site on Highway 90A near Altair, the same road as this plant.",
+   "recommendation": "Do not merge it with Sky Global Power One, because the owner is different. Check that GEM has a separate Rock Island plant and add it if missing.",
+   "note": "The queue number 27INR0321 was not added to this plant's Notes for that reason. I did not open a TCEQ permit for it because the TCEQ site was down.",
+   "refs": [
+    "https://gov.texas.gov/news/post/governor-abbott-announces-first-texas-energy-fund-loan-to-122-mw-natural-gas-facility"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN107585721",
+   "used_for": [
+    "Notes",
+    "City"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN107585721",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "blocked",
+   "note": "TCEQ cyber incident; no Wayback copy."
+  },
+  {
+   "url": "https://gov.texas.gov/news/post/governor-abbott-announces-first-texas-energy-fund-loan-to-122-mw-natural-gas-facility",
+   "used_for": [
+    "qa"
+   ],
+   "outcome": "verified",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "meta": {
+  "plant_id": "L100000407444",
+  "plant_name": "North Lake Energy power station",
+  "state": "Indiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T22:53:17-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000409554",
+   "unit_name": "17TG",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), sheet Operating, lists this unit as operating. Plant 54995, generator 17TG, status OP, nameplate 90.0 MW, operating year 1996, fuel source BFG (blast furnace gas). The file shows no planned retirement year. I found no retirement, mothballing or ownership change in the sources I read, so the status stays operating."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "I looked for a document that states Backup Power for this unit. The EIA-860M table for October 2026 and the plant's other pages say nothing about backup power, so the value no has no document that states it. I did not find one. Settling the Known leads list for the whole state (Rockport, the utility resource plans and the data center sites) concerns other plants. None of those leads names this plant, so nothing from them applies here."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read plant 54995 in the Operating sheet."
+  },
+  {
+   "url": "https://www.primaryenergy.com/project-dashboard/project-dashboard-north-lake/",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Existing source, page loads and names North Lake; not re-read for capacity."
+  }
+ ]
+}

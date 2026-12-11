@@ -1,0 +1,149 @@
+{
+ "meta": {
+  "plant_id": "L100001047825",
+  "plant_name": "Wolf Hollow III power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T15:29:21-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001054565",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "pre-construction",
+     "refs": [
+      "https://web.archive.org/web/20261129180205/https://www.tceq.texas.gov/downloads/agency/decisions/hearings/notices/2024/2024-09-09-wolf-hollow-ii-power-llc-175173-psdtx1636-ghgpsdtx238-napd-pm.pdf/",
+      "https://interchange.puc.texas.gov/Documents/56896_70_1484412.PDF"
+     ],
+     "verifications": [
+      {
+       "url": "https://web.archive.org/web/20261129180205/https://www.tceq.texas.gov/downloads/agency/decisions/hearings/notices/2024/2024-09-09-wolf-hollow-ii-power-llc-175173-psdtx1636-ghgpsdtx238-napd-pm.pdf/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://interchange.puc.texas.gov/Documents/56896_70_1484412.PDF",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "This is a re-check of the current status.\n\nStatus and date:\n- Open the saved copy of the Texas Commission on Environmental Quality notice at https://web.archive.org/web/20261129180205/https://www.tceq.texas.gov/downloads/agency/decisions/hearings/notices/2024/2024-09-09-wolf-hollow-ii-power-llc-175173-psdtx1636-ghgpsdtx238-napd-pm.pdf/ and read page 1. It says 'This application was submitted to the TCEQ on January 25, 2024' for permits 175173, PSDTX1636 and GHGPSDTX238 at 8787 Wolf Hollow Court, Granbury. A search summary ties this application to eight new peaking turbines; the notice itself was only read in part.\n- Open https://interchange.puc.texas.gov/Documents/56896_70_1484412.PDF page 1. Constellation's March 28, 2025 letter says 'we own and are in possession of long-lead time equipment ... including the turbines' and that withdrawing 'does not impact the viability of the Wolf Hollow III project'.",
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2024,
+       "period": "January",
+       "sources": [
+        "https://web.archive.org/web/20261129180205/https://www.tceq.texas.gov/downloads/agency/decisions/hearings/notices/2024/2024-09-09-wolf-hollow-ii-power-llc-175173-psdtx1636-ghgpsdtx238-napd-pm.pdf/"
+       ],
+       "note": "The air permit application was submitted to the state on January 25, 2024. This is a saved copy of the notice."
+      }
+     ]
+    },
+    "Status Detail": {
+     "value": "March 2025: Constellation withdrew the Wolf Hollow III project from the Texas Energy Fund loan program but said the project is still viable and it owns the turbines. Source: https://interchange.puc.texas.gov/Documents/56896_70_1484412.PDF\n\nWithdrew from TEF",
+     "refs": [
+      "https://interchange.puc.texas.gov/Documents/56896_70_1484412.PDF"
+     ],
+     "verifications": [
+      {
+       "url": "https://interchange.puc.texas.gov/Documents/56896_70_1484412.PDF",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status Detail.\n\n- Open https://interchange.puc.texas.gov/Documents/56896_70_1484412.PDF page 1. The letter filed March 28, 2025 says 'Constellation officially withdraws the Wolf Hollow III project (APP-00000143) from program consideration. Our withdrawal from the loan program does not impact the viability of the Wolf Hollow III project'.\n- The existing text 'Withdrew from TEF' stays below the new line."
+    },
+    "Capacity (MW)": {
+     "value": "352.0",
+     "refs": [
+      "https://interchange.puc.texas.gov/Documents/56896_70_1484412.PDF"
+     ],
+     "verifications": [
+      {
+       "url": "https://interchange.puc.texas.gov/Documents/56896_70_1484412.PDF",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The PUC letter at https://interchange.puc.texas.gov/Documents/56896_70_1484412.PDF page 1 says the loan application was for 'to finance 300 MWs'. That is a financing figure, not nameplate. The GEM value of 352.0 MW (8 engines of 44 MW) is kept. The queue entry 24INR0567 shows 306.32 MW, which is the export limit."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Start year",
+    "Latest Activity",
+    "Operator(s)",
+    "CHP"
+   ],
+   "notes": "No document found states Backup Power. The Texas Tribune article already cited for captive use was not rechecked. The ERCOT queue entry 24INR0567 shows 306.32 MW and an in-service date of May 31, 2027, which supports the 2027 start year already in GEM. The newest report found is the March 2025 letter, more than a year old, but the TCEQ pages were down, so Latest Activity was not filled."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001054565",
+   "concern_type": "Capacity (MW)",
+   "question": "Should capacity stay at 352 MW when the queue shows 306.32 MW?",
+   "finding": "The ERCOT queue entry 24INR0567 lists 306.32 MW, in service May 31, 2027. The PUC letter at https://interchange.puc.texas.gov/Documents/56896_70_1484412.PDF speaks of 300 MWs. GEM has eight engines of 44 MW.",
+   "recommendation": "Keep 352 MW as the equipment size unless the permit shows a different engine rating.",
+   "note": "The permit application at https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/369521-tc.pdf could be read only as an archived 100 MB file, which was too large to search in this run.",
+   "refs": [
+    "https://interchange.puc.texas.gov/Documents/56896_70_1484412.PDF"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/56896_70_1484412.PDF",
+   "used_for": [
+    "Status Detail",
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Constellation letter to the PUC, March 28, 2025."
+  },
+  {
+   "url": "https://web.archive.org/web/20261129180205/https://www.tceq.texas.gov/downloads/agency/decisions/hearings/notices/2024/2024-09-09-wolf-hollow-ii-power-llc-175173-psdtx1636-ghgpsdtx238-napd-pm.pdf/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy of the TCEQ notice. The live page returns 404."
+  },
+  {
+   "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/369521-tc.pdf",
+   "used_for": [
+    "Fuel",
+    "Capacity (MW)",
+    "Status",
+    "Turbine/Engine Technology",
+    "Equipment Manufacturer/Model",
+    "Owner(s)",
+    "Location accuracy"
+   ],
+   "outcome": "dead",
+   "note": "Live address returns 404 and TCEQ sites were down. A saved copy exists on the Wayback Machine at web.archive.org/web/20250805184957/ but is about 100 MB and was not searched. A replacement source for these values was not found."
+  }
+ ]
+}

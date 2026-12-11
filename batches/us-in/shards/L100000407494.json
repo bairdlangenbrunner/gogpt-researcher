@@ -1,0 +1,79 @@
+{
+ "meta": {
+  "plant_id": "L100000407494",
+  "plant_name": "Ironside Energy CHP power station",
+  "state": "Indiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T22:51:40-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000409609",
+   "unit_name": "GEN9",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [],
+     "note": "The EIA-860M table for October 2026 (released November 24, 2026), sheet Operating, lists plant 10397, generator GEN9, status OP Operating, nameplate 55.0 MW, operating year 2002, no planned retirement. So the unit is still operating."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "I found no retirement, mothballing or planned retirement. A GridInfo page for the plant shows generation in late 2024. I found no document that states Backup Power, so it is left as it is."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000409609",
+   "concern_type": "Owner(s)",
+   "question": "Is Ironside Energy LLC still the right owner of GEN9 at Indiana Harbor West?",
+   "finding": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx (sheet Operating, plant 10397, generator GEN9) names the entity as Cleveland Cliffs. GEM shows Ironside Energy LLC at 100%. A GridInfo page at https://www.gridinfo.com/plant/indiana-harbor-west/10397 lists Ironside Energy as owner of GEN9.",
+   "recommendation": "Leave the owner as is. The EIA entity name is the site's reporting entity, not necessarily the owner.",
+   "note": "I did not find a closed transaction that would change the owner.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.gridinfo.com/plant/indiana-harbor-west/10397"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read the plant 10397 rows."
+  },
+  {
+   "url": "https://www.gridinfo.com/plant/indiana-harbor-west/10397",
+   "used_for": [
+    "context"
+   ],
+   "outcome": "verified",
+   "note": "Lead site, not cited as a finding."
+  }
+ ]
+}

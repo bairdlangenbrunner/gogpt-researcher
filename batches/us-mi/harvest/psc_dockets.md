@@ -1,16 +1,12 @@
-# Michigan Public Service Commission cases on generation, resource plans and retirements (2026-10-23)
+# Michigan Public Service Commission cases on generation, resource plans and retirements (2026-12-10)
 
-Cases opened 2022 or later, plus the named resource-plan and special contract cases. Each filing has a stable download link and each case a stable case page, so both can be cited. Copies of the documents read are in work/psc_mi/ and are not committed. Page numbers count PDF pages from the first page of the filing.
+Cases opened 2022 or later, plus the named resource-plan and special contract cases. Each filing has a stable download link and each case a stable case page, so both can be cited. Copies of the documents read are in scopes/us-mi/work/psc/ and are not committed. Page numbers count PDF pages from the first page of the filing.
 
 ## Sources
 
-- Michigan PSC E-Dockets (guest Aura calls): plain curl replays the site's own list, search, case and filings calls, no sign-in; 2004 cases opened 2019 or later listed, 109 generation related, 40 read, 432 filings read; the filing search for 39 words found filings in 36 cases; 214 calls (https://mi-psc.my.site.com/s/)
+- Michigan PSC E-Dockets (guest Aura calls): plain curl replays the site's own list, search, case and filings calls, no sign-in; 2004 cases opened 2019 or later listed, 110 generation related, 41 read, 439 filings read; the filing search for 39 words found filings in 36 cases; 216 calls (https://mi-psc.my.site.com/s/)
 
 ## Matched to GEM plants
-
-### 48th Street power station (L100000401789), Holland, Allegan County
-
-No case matched.
 
 ### 491 E 48th Street power station (L100000409227), Holland, Allegan County
 
@@ -18,6 +14,13 @@ No case matched.
 
 ### A.J. Mihm Generating Station (L100000409204), Pelkie, Baraga County
 
+- **U-22175**, Upper Michigan Energy Resources Corporation, opened 2026-09-15 (Open): In the matter of the application of UPPER MICHIGAN ENERGY RESOURCES CORPORATION for approval of an Integrated Resources Plan under MCL 460.6t and for other relief.
+  - Match: named 208 times in the documents read; first named in U-22175-0010 page 18
+  - U-22175-0010: pages 18, 72 (Exhibit A-1 (RFS-1)), 73 (Exhibit A-1 (RFS-1)), 122, 124, 169
+  - Says: The RICE facilities include the 7-unit Kuester and 3-unit Mihm generation facilities, where each unit has an installed capacity of 18.8 MW and a full-load heat rate of approximately 8,140 btu/kWh.
+  - Says: Each facility’s total capacity is provided below: • Kuester RICE facility: 131.6 MW • Mihm RICE facility: 56.4 MW • Renegade solar facility: 100 MW • Total Existing Nameplate Capacity: 288 MW Q.
+  - Says: Kuester and Mihm Existing Operating Parameters (2029 Dollars) Capacity Heat Fixed Variable Capacity Factor Rate O&M O&M MW % Btu/kWh $/kW-yr $/MWh Kuester & Mihm 188.8 varies 8,144 10.3 0.81 21 20 1 Q.
+  - Says: Both the Mihm and Kuester RICE units came online March 31, 2019, and Renegade solar just came online in 2026.
 - **U-21542**, Upper Michigan Energy Resources Corporation, opened 2024-02-21 (Closed): In the matter of the application of Upper Michigan Energy Resources Corporation for approval of a depreciation rate for the Mihm and Kuester RICE Units.
   - Match: name in the case title; first named in U-21542-0001 page 2; U-21542-0009 page 2; U-21542-0016 page 1
   - U-21542-0001: pages 2, 3, 4, 5, 7, 10 (Exhibit A-1)
@@ -55,7 +58,7 @@ No case matched.
 ### Belle River Power Plant (L100000103973), China, St Clair County
 
 - **U-22168**, DTE Electric Company, opened 2026-08-25 (Open): In the matter of the Application of DTE ELECTRIC COMPANY for approval of its Integrated Resource Plan pursuant to MCL 460.6t, Clean Energy Plan pursuant to MCL 460.1051, Certificates of Necessity purs
-  - Match: named 94 times in the documents read; first named in U-22168-0007 page 3; U-22168-0008 page 20; U-22168-0009 page 114 (Exhibit A-1.6)
+  - Match: named 254 times in the documents read; first named in U-22168-0007 page 3; U-22168-0008 page 20; U-22168-0009 page 114 (Exhibit A-1.6)
   - U-22168-0007: pages 3, 13
   - U-22168-0008: pages 20, 26, 49, 50, 53, 180
   - U-22168-0009: pages 114 (Exhibit A-1.6), 116 (Exhibit A-1.6), 127 (Exhibit A-1.6), 129 (Exhibit A-1.6), 139 (Exhibit A-1.6), 141 (Exhibit A-1.6)
@@ -94,12 +97,13 @@ No case matched.
 ### Blue Water energy center (L100000402393), East China, St Clair County
 
 - **U-22168**, DTE Electric Company, opened 2026-08-25 (Open): In the matter of the Application of DTE ELECTRIC COMPANY for approval of its Integrated Resource Plan pursuant to MCL 460.6t, Clean Energy Plan pursuant to MCL 460.1051, Certificates of Necessity purs
-  - Match: named 30 times in the documents read; first named in U-22168-0008 page 183; U-22168-0009 page 114 (Exhibit A-1.6); U-22168-0010 page 56 (Exhibit A-1.6)
+  - Match: named 33 times in the documents read; first named in U-22168-0008 page 183; U-22168-0009 page 114 (Exhibit A-1.6); U-22168-0010 page 56 (Exhibit A-1.6)
   - U-22168-0008: pages 183, 304, 329, 613, 616, 630
   - U-22168-0009: pages 114 (Exhibit A-1.6), 127 (Exhibit A-1.6), 139 (Exhibit A-1.6)
   - U-22168-0010: pages 56 (Exhibit A-1.6), 66 (Exhibit A-1.6)
   - U-22168-0014: pages 86 (Exhibit A-4.1)
   - U-22168-0015: pages 356 (Exhibit A-14.1)
+  - U-22168-0096: pages 53
   - Says: Much of my time in Fuel Supply was focused on natural gas procurement, including developing the fuel supply strategy for the Blue Water Energy Center (BWEC), the Company’s combined-cycle gas turbine (CCGT) plant that was put in service in 2022. 12 In 2024, I transferred to the Strategy & Corporate D
   - Says: In April 2022, I was appointed Plant Manager, Blue Water Energy Center (BWEC), where I was responsible for transitioning the newly constructed facility through final commissioning activities to commercial operation.
   - Says: I was the lead engineering manager for the Blue Water Energy Center which is the 1,146 MW combined cycle gas turbine (CCGT) power plant that was approved by the Commission in the Company’s Certificate of Necessity (CON) Case No.
@@ -124,7 +128,7 @@ No case matched.
 ### Dan E Karn power station (L100000401829), Essexville, Bay County
 
 - **U-22127**, Consumers Energy Company, opened 2026-08-04 (Open): In the matter of the application of Consumers Energy Company for Approval of an Integrated Resource Plan and Certificates of Necessity under MCL 460.6s and 460.6t, certain accounting approvals, and fo
-  - Match: named 624 times in the documents read; first named in U-22127-0001 page 2; U-22127-0008 page 2; U-22127-0009 page 3
+  - Match: named 675 times in the documents read; first named in U-22127-0001 page 2; U-22127-0008 page 2; U-22127-0009 page 3
   - U-22127-0001: pages 2
   - U-22127-0008: pages 2
   - U-22127-0009: pages 3, 4, 8, 9, 10, 14
@@ -233,7 +237,7 @@ No case matched.
 ### Delray power station (L100000401856), Detroit, Wayne County
 
 - **U-22168**, DTE Electric Company, opened 2026-08-25 (Open): In the matter of the Application of DTE ELECTRIC COMPANY for approval of its Integrated Resource Plan pursuant to MCL 460.6t, Clean Energy Plan pursuant to MCL 460.1051, Certificates of Necessity purs
-  - Match: named 26 times in the documents read; first named in U-22168-0008 page 293; U-22168-0009 page 33 (Exhibit A-1.3); U-22168-0012 page 11 (Exhibit A-1.6)
+  - Match: named 93 times in the documents read; first named in U-22168-0008 page 293; U-22168-0009 page 33 (Exhibit A-1.3); U-22168-0012 page 11 (Exhibit A-1.6)
   - U-22168-0008: pages 293, 313, 314, 315, 316, 320 (Exhibit A-3.1)
   - U-22168-0009: pages 33 (Exhibit A-1.3)
   - U-22168-0012: pages 11 (Exhibit A-1.6)
@@ -258,6 +262,13 @@ No case matched.
 
 ### F.D. Kuester Generating Station (L100000409210), Negaunee, Marquette County
 
+- **U-22175**, Upper Michigan Energy Resources Corporation, opened 2026-09-15 (Open): In the matter of the application of UPPER MICHIGAN ENERGY RESOURCES CORPORATION for approval of an Integrated Resources Plan under MCL 460.6t and for other relief.
+  - Match: named 375 times in the documents read; first named in U-22175-0010 page 18
+  - U-22175-0010: pages 18, 72 (Exhibit A-1 (RFS-1)), 73 (Exhibit A-1 (RFS-1)), 122, 124, 169
+  - Says: The RICE facilities include the 7-unit Kuester and 3-unit Mihm generation facilities, where each unit has an installed capacity of 18.8 MW and a full-load heat rate of approximately 8,140 btu/kWh.
+  - Says: Each facility’s total capacity is provided below: • Kuester RICE facility: 131.6 MW • Mihm RICE facility: 56.4 MW • Renegade solar facility: 100 MW • Total Existing Nameplate Capacity: 288 MW Q.
+  - Says: Kuester and Mihm Existing Operating Parameters (2029 Dollars) Capacity Heat Fixed Variable Capacity Factor Rate O&M O&M MW % Btu/kWh $/kW-yr $/MWh Kuester & Mihm 188.8 varies 8,144 10.3 0.81 21 20 1 Q.
+  - Says: Both the Mihm and Kuester RICE units came online March 31, 2019, and Renegade solar just came online in 2026.
 - **U-21542**, Upper Michigan Energy Resources Corporation, opened 2024-02-21 (Closed): In the matter of the application of Upper Michigan Energy Resources Corporation for approval of a depreciation rate for the Mihm and Kuester RICE Units.
   - Match: name in the case title; first named in U-21542-0001 page 2; U-21542-0009 page 2; U-21542-0016 page 1
   - U-21542-0001: pages 2, 3, 4, 5, 7, 10 (Exhibit A-1)
@@ -293,7 +304,7 @@ No case matched.
   - U-21956-0004: pages 295 (Exhibit A-4.4), 402 (Exhibit A-4.4)
   - U-21956-0007: pages 143 (Exhibit A-6.2), 144 (Exhibit A-6.2), 155 (Exhibit A-6.2), 156 (Exhibit A-6.2), 157 (Exhibit A-6.2), 419 (Exhibit A-12)
   - U-21956-0035: pages 297 (Exhibit A-4.4), 427 (Exhibit A-4.4)
-  - Says: Ngene, Jasmine "JNgene@Itctransco.com" 8/23/2024 9:39 AM Thetford Station plan view Email Anton Ptak "Anton.Ptak@edf-re.com" Ask list of questions and information regarding wire and cable function and technical design.
+  - Says: Ngene, Jasmine "[email removed]" 8/23/2024 9:39 AM Thetford Station plan view Email Anton Ptak "[email removed]" Ask list of questions and information regarding wire and cable function and technical design.
   - Says: Thetford Generating Station Facility Details (As of Jan 2024) EPA ID:
 - **U-21090**, Consumers Energy Company, opened 2021-05-28 (Open): In the matter of the application of Consumers Energy Company for Approval of an integrated resource plan under MCL 460.6t, certain accounting approvals, and for other relief.
   - Match: named 5 times in the documents read; first named in U-21090-0003 page 43
@@ -306,10 +317,11 @@ No case matched.
 ### Greenwood (MI) power station (L100000401857), Avoca, St Clair County
 
 - **U-22168**, DTE Electric Company, opened 2026-08-25 (Open): In the matter of the Application of DTE ELECTRIC COMPANY for approval of its Integrated Resource Plan pursuant to MCL 460.6t, Clean Energy Plan pursuant to MCL 460.1051, Certificates of Necessity purs
-  - Match: named 26 times in the documents read; first named in U-22168-0008 page 126; U-22168-0013 page 47 (Exhibit A-1.6); U-22168-0015 page 245 (Exhibit A-11)
+  - Match: named 156 times in the documents read; first named in U-22168-0008 page 126; U-22168-0013 page 47 (Exhibit A-1.6); U-22168-0015 page 245 (Exhibit A-11)
   - U-22168-0008: pages 126, 215, 219, 222, 230, 232
   - U-22168-0013: pages 47 (Exhibit A-1.6)
   - U-22168-0015: pages 245 (Exhibit A-11), 256 (Exhibit A-14), 257 (Exhibit A-14), 258 (Exhibit A-14)
+  - U-22168-0096: pages 53, 54, 80, 81, 82, 83
   - Says: Early retirement of Greenwood resulted in higher portfolio costs in comparison to REF26_GRNW_45 maintaining it through the study period due to the addition of H2 CTs. 7 The results of retiring Monroe Units 1 and 2 in 2030 indicate that accelerating the retirement was not an economic option.
   - Says: As a result, the portfolio experienced unserved energy and capacity in 2031 prior to the CCGTs coming online. 16 Advancing the Greenwood retirement to 2045 resulted in approximately 700 MW of hydrogen fueled CT capacity in 2045, which increased the overall portfolio costs in comparison to maintainin
   - Says: Retirement of Greenwood resulted in the MIRPP1_GRNW_45 addition of approximately 700 MW of H2 CTs, increasing the portfolio costs.
@@ -407,7 +419,7 @@ No case matched.
 ### Michigan power station (L100000401674), Ludington, Mason County
 
 - **U-22168**, DTE Electric Company, opened 2026-08-25 (Open): In the matter of the Application of DTE ELECTRIC COMPANY for approval of its Integrated Resource Plan pursuant to MCL 460.6t, Clean Energy Plan pursuant to MCL 460.1051, Certificates of Necessity purs
-  - Match: named 100 times in the documents read; first named in U-22168-0007 page 11; U-22168-0008 page 28; U-22168-0009 page 1
+  - Match: named 101 times in the documents read; first named in U-22168-0007 page 11; U-22168-0008 page 28; U-22168-0009 page 1
   - U-22168-0007: pages 11, 19, 26
   - U-22168-0008: pages 28, 143, 148, 152, 155, 157
   - U-22168-0009: pages 1
@@ -428,7 +440,7 @@ No case matched.
 ### Midland cogeneration Venture (L100000402478), Midland, Midland County
 
 - **U-22127**, Consumers Energy Company, opened 2026-08-04 (Open): In the matter of the application of Consumers Energy Company for Approval of an Integrated Resource Plan and Certificates of Necessity under MCL 460.6s and 460.6t, certain accounting approvals, and fo
-  - Match: named 757 times in the documents read; first named in U-22127-0009 page 2; U-22127-0010 page 7 (Exhibit A-15 (AJM-1)); U-22127-0011 page 104 (Exhibit A-28 (AJM-14))
+  - Match: named 763 times in the documents read; first named in U-22127-0009 page 2; U-22127-0010 page 7 (Exhibit A-15 (AJM-1)); U-22127-0011 page 104 (Exhibit A-28 (AJM-14))
   - U-22127-0009: pages 2, 8, 10, 11, 12, 14
   - U-22127-0010: pages 7 (Exhibit A-15 (AJM-1)), 29 (Exhibit A-22 (AJM-8)), 30 (Exhibit A-22 (AJM-8)), 31 (Exhibit A-22 (AJM-8)), 32 (Exhibit A-22 (AJM-8)), 33 (Exhibit A-23 (AJM-9))
   - U-22127-0011: pages 104 (Exhibit A-28 (AJM-14)), 105, 127 (Exhibit A-33 (AJM-19)), 128 (Exhibit A-33 (AJM-19)), 134, 147
@@ -493,7 +505,7 @@ No case matched.
 ### Milan Township power station (L100001088928), Milan, Monroe County
 
 - **U-22168**, DTE Electric Company, opened 2026-08-25 (Open): In the matter of the Application of DTE ELECTRIC COMPANY for approval of its Integrated Resource Plan pursuant to MCL 460.6t, Clean Energy Plan pursuant to MCL 460.1051, Certificates of Necessity purs
-  - Match: named 218 times in the documents read; first named in U-22168-0006 page 9; U-22168-0007 page 12; U-22168-0008 page 6
+  - Match: named 220 times in the documents read; first named in U-22168-0006 page 9; U-22168-0007 page 12; U-22168-0008 page 6
   - U-22168-0006: pages 9, 10
   - U-22168-0007: pages 12, 15 (Exhibit A-2.5), 16, 17 (Exhibit A-1.2), 18, 25
   - U-22168-0008: pages 6, 28, 43, 44, 140, 145
@@ -508,12 +520,13 @@ No case matched.
 ### New Covert generating facility (L100000402123), Covert, Van Buren County
 
 - **U-22127**, Consumers Energy Company, opened 2026-08-04 (Open): In the matter of the application of Consumers Energy Company for Approval of an Integrated Resource Plan and Certificates of Necessity under MCL 460.6s and 460.6t, certain accounting approvals, and fo
-  - Match: named 252 times in the documents read; first named in U-22127-0009 page 4; U-22127-0010 page 5 (Exhibit A-15 (AJM-1)); U-22127-0011 page 112 (Exhibit A-30 (AJM-16))
+  - Match: named 348 times in the documents read; first named in U-22127-0009 page 4; U-22127-0010 page 5 (Exhibit A-15 (AJM-1)); U-22127-0011 page 112 (Exhibit A-30 (AJM-16))
   - U-22127-0009: pages 4, 9, 47, 71, 72, 110
   - U-22127-0010: pages 5 (Exhibit A-15 (AJM-1)), 29 (Exhibit A-22 (AJM-8)), 30 (Exhibit A-22 (AJM-8)), 31 (Exhibit A-22 (AJM-8)), 33 (Exhibit A-23 (AJM-9)), 34 (Exhibit A-23 (AJM-9))
   - U-22127-0011: pages 112 (Exhibit A-30 (AJM-16)), 113 (Exhibit A-30 (AJM-16)), 114 (Exhibit A-30 (AJM-16)), 115 (Exhibit A-30 (AJM-16)), 116 (Exhibit A-30 (AJM-16)), 117 (Exhibit A-30 (AJM-16))
   - U-22127-0013: pages 65 (Exhibit A-49 (HAB-1)), 66 (Exhibit A-49 (HAB-1)), 67 (Exhibit A-49 (HAB-1)), 68 (Exhibit A-49 (HAB-1)), 69 (Exhibit A-49 (HAB-1)), 70 (Exhibit A-49 (HAB-1))
   - U-22127-0025: pages 138 (Exhibit A-78 (AKR-1)), 141, 145 (Exhibit A-82 (AKR-5)), 152 (Exhibit A-78 (AKR-1)), 155 (Exhibit A-81 (AKR-4)), 167
+  - U-22127-0144: pages 2 (Exhibit A-49 (HAB-1)), 3 (Exhibit A-49 (HAB-1)), 4 (Exhibit A-49 (HAB-1)), 6 (Exhibit A-49 (HAB-1)), 7 (Exhibit A-49 (HAB-1)), 8 (Exhibit A-49 (HAB-1))
   - Says: Campbell generating units by May 31, 2025, the acquisition of the New Covert Generating Facility, continued operation of Karn Units 3 and 4 3 through May 2031, additional energy storage, continued demand-side resources, and continued competitive procurement. 5.
   - Says: The PCA reflects continued compliance with the Company’s approved 2021 IRP, including the completed acquisition of the New Covert Generating Facility; continued operation of Karn Units 3 and 4 through the approved retirement date; the ongoing effort to retire the J.H.
   - Says: The Company evaluated sensitivities examining the end of operations of the Zeeland generating units and the Covert generating units beginning in 2040 to understand the impact of accelerated retirement decisions on portfolio costs and resource requirements.
@@ -554,6 +567,11 @@ No case matched.
 
 ### Renaissance power plant (L100000401858), Carson City, Montcalm County
 
+- **U-22168**, DTE Electric Company, opened 2026-08-25 (Open): In the matter of the Application of DTE ELECTRIC COMPANY for approval of its Integrated Resource Plan pursuant to MCL 460.6t, Clean Energy Plan pursuant to MCL 460.1051, Certificates of Necessity purs
+  - Match: named 130 times in the documents read; first named in U-22168-0015 page 258 (Exhibit A-14); U-22168-0096 page 80
+  - U-22168-0015: pages 258 (Exhibit A-14)
+  - U-22168-0096: pages 80, 81, 82, 83, 84, 85
+  - Says: The violations were primarily driven by the retirement of Monroe Units 1–4, along with the Renaissance Units 1–4, Belle River Units 1 and 2, and the Greenwood generating station being taken offline, and continued growth in large data center loads and the addition of approximately 23,520 MW of new co
 - **U-12486**, Michigan Public Service Commission, opened 2000-06-19 (Closed): In the matter on the Commission's own motion to enforce the provisions of 2000 PA 141 with respect to mercury emissions. [CONVERTED TO PAPERLESS E-FILING AS OF JANUARY 31, 2007.
   - Match: named 3 times in the documents read; first named in U-12486-0009 page 1
   - U-12486-0009: pages 1
@@ -742,7 +760,7 @@ No case matched.
   - Read U-21371-0001, Application - Ex Parte (8 pages, filed 2023-02-02): Ex Parte Application. Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/0688y000006cj5FAAQ
   - Read U-21371-0002, Order (8 pages, filed 2023-05-18): Approves the application. Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/0688y000007qyfLAAQ
 - **U-21377**, Indiana Michigan Power Company: In the matter of the application of INDIANA MICHIGAN POWER COMPANY for a certificate of necessity pursuant to MCL 460.6s and related accounting authorizations
-  - Opened 2023-02-23; status Closed; type Pipelines; filings on file: 103; case page: https://mi-psc.my.site.com/s/case/5008y000007AESXAA4
+  - Opened 2023-02-23; status Open; type Pipelines; filings on file: 107; case page: https://mi-psc.my.site.com/s/case/5008y000007AESXAA4
   - Technology: ccgt | combined cycle | combustion turbine | combustion turbines
   - Megawatts: Beginning in 2024, I&M’s projected capacity shortfall is in excess of 300 MW as a result of Rockport Unit 2 no longer being an available capacity resource. | By 2028, the capacity shortfall increases to Becker-4 approximately 1,500 MW due to the retirement of Rockport Unit 1. | In 2028, 750 MW of simple-cycle combustion turbine capacity is added along with 255 MW of battery storage. | The parties agree that the Company’s IRP, including its Preferred Portfolio, is the most reasonable and prudent means to meet its needs for energy and capacity, with the modifications that (i) carbon-free capacity from solar and wind shall be considered to be interchangeable; and (ii) I&M will repla
   - Equipment: Siemens PTI developed this process internally and it includes average and peak load growth and shape, natural gas prices, coal prices, carbon prices and technology capital costs. | These models are discussed below. 5.4.6.1 Consumed Natural Gas Pricing Model The forecast price of natural gas used in the Company's energy models comes from a model of natural gas prices for three primary consuming sectors: residential, commercial, and industrial. | For more than ten years, major CT manufacturers refined the combustion characteristics of their respective offerings to effectively combust a wide array of industrial gas and synthetic fuels – including hydrogen. | Depending upon the exact CT model, CTs are currently capable of reliably firing hydrogen/natural gas fuels blends ranging from 30% hydrogen, potentially increasing to 100% hydrogen, and several projects are underway across the U.S. which will soon use hydrogen fuel. 7.6.2.2 Small Modular Reactor (SM
@@ -757,6 +775,7 @@ No case matched.
   - Read U-21377-0101, Order (23 pages, filed 2023-12-21): Approves the application, grants the certificates of necessity, and grants the related accounting relief as described in the order. Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/0688y00000BD26WAAT
   - Read U-21377-0103, Report (5 pages, filed 2024-12-20): Indiana Michigan Power Company’s Lake Trout Solar Generation Facility Annual Progress Report PUBLIC. Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/068cs00000S8Y9OAAV
   - Read U-21377-0105, Report (5 pages, filed 2025-12-22): Indiana Michigan Power Company’s Lake Trout Solar Generation Facility 2025 Annual Progress Report PUBLIC. Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/068cs00001YInRLAA1
+  - Read U-21377-0107, Application - Ex Parte (354 pages, filed 2026-11-04): ExParté Application, PUBLIC Testimony and Exhibits. Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/068cs00002hMGnWAAW
 - **U-21407**, Consumers Energy Company: In the matter of the application of Consumers Energy Company for Approval of Amendment 3 of the Power Purchase Agreement with T.E.S. Filer City Station Limited Partnership
   - Opened 2023-04-13; status Closed; type Purchase Power Agreements (PPA’s); filings on file: 4; case page: https://mi-psc.my.site.com/s/case/5008y000007Zh3JAAS
   - Technology: combustion turbine | converted to use natural gas
@@ -787,7 +806,7 @@ No case matched.
   - Equipment: Importantly, in programming their model, the CEOs assumed the addition of natural gas units comparable to what is selected by the Settlement Agreement. | The initial capacity expansion model determined that the best way to serve the demands of our customers would be to add firm dispatchable resources represented by four generic combustion turbines between 2027 and 2029.61 To evaluate the bids, we created a firm dispatchable “hole” between 2027 and 20 | This methodology allows the model to test which bids can meet the identified need for firm dispatchable resources. 60 2019 IRP Order at Order Point 3. 61 The generic combustion turbines modeled in our 2024 IRP have a size of 374 MW. | The model also selects two combustion turbines in 2030. 36 PUBLIC DOCUMENT—NOT-PUBLIC DATA HAS BEEN EXCISED From this point, we ran three different scenarios through the model.
   - In service: For example, the Lyon County Generating Station project was originally intended to be in-service in 2027 but unavoidable delays in securing delivery of combustion turbines have pushed back the in-service date. | We have worked with our suppliers to find the earliest possible date to receive delivery of the combustion turbines, and based on that delivery timeline the updated in-service date is December 2028. | Lyon County CT Project Overview The proposed Lyon County Station would consist of two natural gas-fired CT units, totaling approximately 420 MW, that are expected be in-service in December 2027.
   - Retirements: Cumulative Capacity Expansion Plan in the LDES Only Study (MW) Resource Type 2027-2035 2036-2040 2041-2045 2046-2050 2051-2055 Standalone 1,680 - (840) 840 - Storage LDES - 3,000 1,700 7,600 5,500 Wind 6,000 2,400 8,600 - 3,000 Solar 1,800 - - 3,700 2,100 Firm Peaking 2,244 - - (2,244) - 13 All firm | Existing and Near-Term Solar Resources Name of Typ Owned or Contracted Capacity Retirement/Contra Contract or Unit e (PPA) (MW) ct Expiration Slayton PV PPA 2 2033 St. | Projected Plant Retirements* Year Unit/Site Size Fuel Type (MW)*** 2022 Sherco Unit 2** 765 Coal 2023 Blue Lake Units 1 thru 4 160 Oil 2025 Sherco Unit 1 765 Coal 2026 Inver Hills 281 Natural Gas 2027 Red Wing 23 Refused Derived Fuel (RDF) 2027 Wilmarth 25 Refused Derived Fuel (RDF) 2027 St.
-  - Location: Cannon Falls is a set of two gas-fired combustion turbines, totaling 357 MW in size, located in Cannon Falls, Minnesota. | The Lyon County project consists two combustion turbine (CT) totaling 420 MW in capacity and associated facilities, to be located at a greenfield generating station in Lyon County, Minnesota near the terminus of the Minnesota Energy Connection transmission line. | The Settlement Agreement does not select Xcel Energy’s Bison Generating Station natural gas CT that was proposed to be located in Cass County, North Dakota. | We have peaking-type resources located at seven sites, providing nearly another 2,000 MWs of capacity.
+  - Location: Paul, MN 55155 Brian Kolbinger [email removed] Becker Township Board PO Box 248 Electronic Service No OFF_SL_23-212_Official 12165 Hancock St CC Service List Becker, MN 55308 Chad Konickson [email removed] U.S.Army Corps of 180 5th St # 700 Electronic Service No OFF_SL_23-212_Official my.mil Enginee | Cannon Falls is a set of two gas-fired combustion turbines, totaling 357 MW in size, located in Cannon Falls, Minnesota. | The Lyon County project consists two combustion turbine (CT) totaling 420 MW in capacity and associated facilities, to be located at a greenfield generating station in Lyon County, Minnesota near the terminus of the Minnesota Energy Connection transmission line. | The Settlement Agreement does not select Xcel Energy’s Bison Generating Station natural gas CT that was proposed to be located in Cass County, North Dakota.
   - Plan table lines: Dated: November 24, 2025 By: Campbell Clark Hill PLC
   - Read U-21814-0002, Order (6 pages, filed 2024-11-21): Grants the motion. Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/068cs00000NocpgAAB
   - Read U-21814-0003, Report (4 pages, filed 2024-12-27): NSPW's Energy Storage System Report. Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/068cs00000SsZVSAA3
@@ -805,23 +824,23 @@ No case matched.
   - Read U-21859-0225, Answer (10 pages, filed 2025-12-29): Data Center Coalition's Answer to Attorney General's Petition for Rehearing. Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/068cs00001ZFZC6AAP
   - Read U-21859-0227, Order (24 pages, filed 2026-02-19): Denies the petition for rehearing filed by the Michigan Department of Attorney General. Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/068cs00001kHuCVAA0
 - **U-21990**, DTE Electric Company: In the Matter of the Application of DTE Electric Company for Approval of Special Contracts
-  - Opened 2025-10-31; status Closed; type Contract/Agreement; filings on file: 46; case page: https://mi-psc.my.site.com/s/case/500cs000019nj4mAAA
+  - Opened 2025-10-31; status Closed; type Contract/Agreement; filings on file: 48; case page: https://mi-psc.my.site.com/s/case/500cs000019nj4mAAA
   - Technology: ctg
   - Read U-21990-0002, Application - Ex Parte (142 pages, filed 2025-11-03): DTE Electric’s Application for ex parte Approval of special contracts for electric service, Direct Testimony and Exhibits of Witnesses, Kevi. Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/068cs00001MH71XAAT
   - Read U-21990-0029, Order (48 pages, filed 2025-12-18): Conditionally approves the special contracts and provides additional guidance for future cases. Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/068cs00001XbIDsAAN
   - Read U-21990-0035, Application - Ex Parte (346 pages, filed 2026-01-16): DTE Electric’s Application for ex parte Approval of special contracts for electric service with supporting Affidavit of Luisa M. Dunlap. Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/068cs00001d8wHjAAI
   - Read U-21990-0043, Order (8 pages, filed 2026-03-27): Approves the January 16, 2026 application filed by DTE Electric Company seeking ex parte approval of the Cold Creek Energy Center, Fish Cree. Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/068cs00001rc9HpAAI
   - Read U-21990-0044, Order (34 pages, filed 2026-03-27): Denies the petitions for rehearing, the motion to reopen, and the request for a contested case regarding the approval of special contracts c. Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/068cs00001rbvBcAAI
-- **U-22057**, DTE Electric Company: In the matter of DTE ELECTRIC COMPANY’S application for the regulatory reviews, revisions, determinations, and/or approvals necessary for to fully comply with Public Act 295 of 2008
-  - Opened 2026-09-24; status Open; type Renewable Energy; filings on file: 10; case page: https://mi-psc.my.site.com/s/case/500cs00001ZuUegAAF
+- **U-22057**, DTE Electric Company: In the matter of DTE ELECTRIC COMPANY’S application for the regulatory reviews, revisions, determinations, and/or approvals necessary for to fully comply with Public Act 295 of 2008 [THIS CASE HAS BEEN CONSOLIDATED INTO CASE No. U-22168 ALL FUTURE FILIN
+  - Opened 2026-09-24; status Closed; type Renewable Energy; filings on file: 19; case page: https://mi-psc.my.site.com/s/case/500cs00001ZuUegAAF
   - Technology: ccgt | combined cycle | natural gas | ngcc
   - Megawatts: The MPSC Staff developed a projection of the total cost of a 400 MW natural gas combined cycle gas turbine (CCGT) unit. | Levelized Cost Calculation 2 NGCC notes Capacity MW 400 MW 71.00% Loading Factor The % of time the unit would be dispatched if available 87.00% The % of time the unit would be available for dispatch. | DTE Electric contends that it reasonably used a proxy 727 MW CCGT with CCS “to represent the incremental capacity addition in the Customer Datacenter Case [the scenario with Google’s load], with capital and fixed-cost inputs drawn from Wood Mackenzie. | Thus, the company identified a need for 677 MW of perfect capacity and modeled the 727 MW proxy CCGT with CCS. 3 Tr 440, 375.
-  - Location: Coyer sean@tropospherelegal.com University Office Place 333 Albert Avenue, Suite 425 Natasha Fowles, Legal Assistant East Lansing, MI 48823 Sue Fruchey, Legal Assistant donkeskey@publiclawresourcecenter.com natasha@tropospherelegal.com bwcoyer@publiclawresourcecenter.com sue@tropospherelegal.com GOO
+  - Location: Coyer [email removed] University Office Place 333 Albert Avenue, Suite 425 Natasha Fowles, Legal Assistant East Lansing, MI 48823 Sue Fruchey, Legal Assistant [email removed] [email removed] [email removed] [email removed] GOOGLE LLC CITY OF ANN ARBOR Leslie Morant Valerie Jackson Morant Law PLLC As
   - Read U-22057-0001, Application (213 pages, filed 2026-09-24): DTE Electric Company’s Application, Protective Order, Direct Testimony and Exhibits of Witnesses, Kevin L. Bilyeu, Patrick D. Kauffman, Sher. Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/068cs00002WQOJQAA5
   - Read U-22057-0003, Order (147 pages, filed 2026-10-01): Conditionally approves the special contracts, provides additional guidance for future cases, and consolidates Case Nos. U-22168 and U-22057. Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/068cs00002YBceuAAD
   - Read U-22057-0010, Testimony and Exhibits (13 pages, filed 2026-10-22): DTE Electric Company’s supplemental testimony of Kevin L. Bilyeu and Exhibit REP A-27 (S) concerning the Company’s Amended Renewable Energy . Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/068cs00002dpkHbAAI
 - **U-22058**, DTE Electric Company: In the matter of the application of DTE ELECTRIC COMPANY for approval of special contracts and for other relief.
-  - Opened 2026-03-17; status Closed; type Contract/Agreement; filings on file: 182; case page: https://mi-psc.my.site.com/s/case/500cs00001amKTrAAM
+  - Opened 2026-03-17; status Open; type Contract/Agreement; filings on file: 189; case page: https://mi-psc.my.site.com/s/case/500cs00001amKTrAAM
   - Technology: ccgt | combined cycle | natural gas | combined-cycle
   - Megawatts: The Company utilized a third-party forecast, Wood Mackenzie, for plant capital cost, CCS capital cost, and non-fuel operating and maintenance (O&M) assumptions for a new 727 MW CCGT with CCS. | A 4-hour lithium-ion storage resource of approximately 576 MW nameplate capacity would receive similar projected MISO capacity accreditation as a proxy CCGT with CCS with a nameplate capacity of 646 MW in the Summer Season. | Thus, to replace other potentially retiring DTE Electric resources, the proxy CCGT with CCS (Exhibit A-15, line 24, column (b)) avoids the $212 million net revenue requirement of a 576 MW storage resource. 15 Q26. | DTE Electric contends that it reasonably used a proxy 727 MW CCGT with CCS “to represent the incremental capacity addition in the Customer Datacenter Case [the scenario with Google’s load], with capital and fixed-cost inputs drawn from Wood Mackenzie.
   - Equipment: These projected cost inputs from Wood Mackenzie were applied directly into the model and the model calculated the annual revenue requirement for the proxy CCGT with CCS. | The annual revenue requirement for the proxy CCGT with CCS was an output of the model which incorporated various components such as depreciation expense, non-fuel O&M, property tax, allowed return, and federal production tax credits associated with the CCS system. | These projected cost inputs were applied directly into the model similar to the proxy CCGT with CCS mentioned above. | The natural gas price assumptions utilized the third-party Siemens projections that were used in the PSCR Plan. 16 Q32.
@@ -844,10 +863,9 @@ No case matched.
   - Plan table lines: 3. On June 1, 2026, the Company and Zeeland Farm Services Inc. executed a PPA | for the 0.8 MW output of the Zeeland Co-Generation Station for a term which starts on May 1, | Inc., effective May 1, 2026 for the output of the Zeeland Co-Generation Station. | Farm Services for the 0.8 megawatt (MW) output of the Zeeland Co-Generation Station. Per the
   - Read U-22144-0001, Application - Ex Parte (62 pages, filed 2026-06-30): Consumers Energy Company’s Application with supporting Testimony, Affidavit, and Exhibits of Company witness Nicholas B. Tenney regarding Co. Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/068cs00002BckYnAAJ
   - Read U-22144-0002, Order (5 pages, filed 2026-10-15): Approves the application. Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/068cs00002bpZQSAA2
-- **U-22175**, Upper Michigan Energy Resources Corporation: In the matter of the application of UPPER MICHIGAN ENERGY RESOURCES CORPORATION for approval of an Integrated Resources Plan under MCL 460.6t and for other relief.
-  - Opened 2026-09-15; status Open; type Integrated Resource Plan; filings on file: 3; case page: https://mi-psc.my.site.com/s/case/500cs000028yZEzAAM
-  - Technology: natural gas
-  - Read U-22175-0002, Order (21 pages, filed 2026-10-01): Grants the parties' joint motion to amend the filing dates for the company's upcoming renewable energy plan and voluntary green pricing prog. Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/068cs00002Y91y1AAB
+- **U-22282**, Upper Michigan Energy Resources Corporation: In the matter of the application of UPPER MICHIGAN ENERGY RESOURCES CORPORATION for ex parte approval of an amendment to a special contract in connection with the rendering of electric service.
+  - Opened 2026-12-04; status Open; type Contract/Agreement; filings on file: 1; case page: https://mi-psc.my.site.com/s/case/500cs00002bLDIVAA4
+  - Read U-22282-0001, Application - Ex Parte (7 pages, filed 2026-12-04): Ex Parte Application. Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/068cs00002orgg5AAA
 
 ## Cases read in full
 
@@ -870,7 +888,7 @@ No case matched.
   - Read U-12486-0231, Report (1 pages, filed 2023-01-13): Dearborn Industrial Generation, Annual Hg Report. Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/0688y000006EQCAAA4
   - Read U-12486-0244, Report (1 pages, filed 2024-01-09): Annual Mercury Report for Dearborn Industrial Generation. Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/0688y00000BS8dWAAT
 - **U-18252**, Consumers Energy Company: In the matter of the application of Consumers Energy Company for approval pursuant to MCL 460.6q of the divestment of its B.C. Cobb and J.R. Whiting electric generating plants.
-  - Opened 2017-04-25; status Closed; type Acquisitions, Mergers, Plant Sales, Transfer of Assets/Ownership; filings on file: 83; case page: https://mi-psc.my.site.com/s/case/500t0000008eg0tAAA
+  - Opened 2017-04-25; status Closed; type Acquisitions, Mergers, Plant Sales, Transfer of Assets/Ownership; filings on file: 84; case page: https://mi-psc.my.site.com/s/case/500t0000008eg0tAAA
   - Technology: diesel | gas-fired | natural gas | peaker
   - Equipment: Peaker Fuel Oil AST Oct 2020 6B: | Peaker Fuel Oil AST $ 20,000 $ 20,000 Oct 2020 6B:
   - Location: A copy of Consumers Energy’s request may be reviewed on the Commission’s website at michigan.gov/mpscedockets, and at the office of Consumers Energy Company, One Energy Plaza, Jackson, MI. | The Weadock site is not included in this divestment filing. | The Weadock site is not a good candidate for divestment at this time. | The larger and newer operating Karn units are located in close proximity to the Weadock site and the implications of that proximity raise concerns that obtaining the highest value for the Weadock site will not occur until the combined Karn and Weadock sites are repurposed together in the future.
@@ -1003,7 +1021,7 @@ No case matched.
   - Read U-21081-0076, Exhibits (5 pages, filed 2024-02-26): Attachment 5 to Application. Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/0688y00000CB9vsAAD
   - Read U-21081-0079, Order (7 pages, filed 2024-04-11): Approves the application. Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/0688y00000Cxuc5AAB
 - **U-21090**, Consumers Energy Company: In the matter of the application of Consumers Energy Company for Approval of an integrated resource plan under MCL 460.6t, certain accounting approvals, and for other relief.
-  - Opened 2021-05-28; status Open; type Integrated Resource Plan; filings on file: 942; case page: https://mi-psc.my.site.com/s/case/500t000000md6sCAAQ
+  - Opened 2021-05-28; status Open; type Integrated Resource Plan; filings on file: 943; case page: https://mi-psc.my.site.com/s/case/500t000000md6sCAAQ
   - Technology: combined cycle | combined-cycle | combustion turbine | combustion turbines
   - Megawatts: Additionally, as discussed by Company witness Battaglia, the development of an additional 5,500 MW of solar by the year 2025 to fulfill the replacement of capacity of Campbell Units 1, 2, and 3 and Karn Units 3 and 4 poses significant execution risks to safely interconnect, construct, and commence o | BLUMENSTOCK DIRECT TESTIMONY • Operation of Campbell Unit 3 through its design life (December 31, 2039); • Zeeland and Jackson plants extend their design lives beyond 2040; • 856 MW (139 ZRCs) of wind generation made operational as of 2021 as part of the Company’s REP (Case No. | The MCV PPA for 1,240 MW (1,214 ZRCs) is set to expire on May 31, 2030. | Karn Units 3 and 4 are 1,120 MW (769 ZRCs) in size and are expected to retire in 2031, based on the design lives of those units.
   - Equipment: For example, to develop one portfolio design that considers the addition of new peaking capacity only, constraints were entered into the Aurora model to prevent the optimization logic from adding any new resource options other than new gas- fueled simple cycle CTs. | For example, under a certain set of resource assumptions the Aurora model may select a combustion turbine as the most economic resource selection. | Natural gas prices, carbon prices, and DR availability were all evaluated in the risk analysis utilizing the Aurora model to perform a range of sensitivity analyses using an identified series of fluctuations from base forecasts. 22 ANNA K. | Unlike a traditional combined cycle plant with two large frame combustion turbines and one steam turbine, the Covert Plant has three mostly independent, combined cycle units composed of a Mitsubishi M501G1 gas turbine and single steam turbine.
@@ -1179,7 +1197,7 @@ No case matched.
   - Read U-21542-0014, Letter (1 pages, filed 2024-07-01): Attorney General's Statement of Non-Objection (re: Settlement). Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/0688y00000EO2AtAAL
   - Read U-21542-0016, Order (13 pages, filed 2024-07-23): Approves a settlement agreement resolving all issues in the case. Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/0688y00000EhogSAAR
 - **U-21956**, Otisville PV I, LLC: In the matter of the application of OTISVILLE PV I, LLC for Renewable Energy or Storage Siting Certificate to construct a solar energy facility
-  - Opened 2025-09-08; status Open; type Renewable Energy; filings on file: 128; case page: https://mi-psc.my.site.com/s/case/500cs00000shfqRAAQ
+  - Opened 2025-09-08; status Open; type Renewable Energy; filings on file: 176; case page: https://mi-psc.my.site.com/s/case/500cs00000shfqRAAQ
   - Technology: ct | natural gas | peaking | diesel
   - Megawatts: Thetford & Forest Twp., Genessee County, MI Revision: 1 OTISVILLE SOLAR DECOMMISSIONING PLAN AND ESTIMATE The Otisville Solar Project, proposed by Otisville PV I, LLC (Otisville Solar), is a proposed 125 megawatt (MW) solar electric generating facility using ground mounted photovoltaic panels and pr | The Project is a proposed up to 125MWac solar energy project located in Thetford and Forest Townships in Genesee County, Michigan. | Otisville Solar is proposing a 125 MW solar energy generation facility in Genesee County, Michigan, and has a fenced-in area of approximately 838 acres of agricultural land.
   - In service: AMPolakowski Date: 12/4/2025 State Hwy 57 Vassar Rd E Wilson Rd N Vassar Rd Thetford Township Forest Township Collection Line Gen Tie Line Fence Access Road (Minor) -- Substation O&M Building Preliminary Laydown Yard Inverter CJ MDARD PA 116 Enrolled Land* Cl Project Boundary (~2,021 acres) Cl 1000f
@@ -1215,7 +1233,7 @@ No case matched.
   - Read U-22047-0001, Order (13 pages, filed 2026-04-30): Grants the license, and requires MCV Retail Company LLC to file a renewable energy plan in Case No. U-22047 within 90 days from the date of . Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/068cs00001ySnqjAAC
   - Read U-22047-0002, Compliance (4 pages, filed 2026-07-29): MCV Retail Company LLC’s initial Renewable Energy Plan. Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/068cs00002IJYgvAAH
 - **U-22071**, Silver Maple PV, LLC: In the matter of the application of SILVER MAPLE PV, LLC for a Renewable Energy or Storage Siting Certificate to construct a solar energy facility.
-  - Opened 2026-04-03; status Open; type Renewable Energy; filings on file: 183; case page: https://mi-psc.my.site.com/s/case/500cs00001eFDOqAAO
+  - Opened 2026-04-03; status Open; type Renewable Energy; filings on file: 233; case page: https://mi-psc.my.site.com/s/case/500cs00001eFDOqAAO
   - Technology: ct | natural gas | peaking | cts
   - Megawatts: APS G G G RWE CLEAN ENERGY, LLC (RWE), INTENDS TO DEVELOP SILVER MAPLE SOLAR PROJECT (PROJECT), A FILE #: 98456-000-CHI UTILITY-SCALE (>50 MW) SOLAR PROJECT IN ZEELAND AND JAMESTOWN TOWNSHIPS, OTTAWA COUNTY, MICHIGAN. | RWE Clean Energy, LLC is planning to develop and construct an approximately 200 MW Solar Energy Facility in Jamestown and Zeeland Townships, Ottawa County. | RWE Clean Energy, LLC is planning to develop and construct an approximately 200 MW Solar Energy Facility in Zeeland and Jamestown Townships, Ottawa County. | For example, AOPA has pro- The following are examples of traditional power plants, both vided comments on the potential impacts of thermal plumes baseload and peakers, identified as having a potential impact from the proposed 200 MW Mariposa Natural Gas-Fired on aviation.
   - Retirements: Discussion topics included anticipated project tax revenue, potential agrivoltaic applications, and options for panel recycling after decommissioning. 7/24/2025 12:00- Virtual (Teams) Lori Castello 3 Applicant met with Zeeland Township's 12:30PM (Zeeland Twp Planner to discuss Zeeland's zoning Plann
@@ -1230,12 +1248,12 @@ No case matched.
   - Read U-22071-0006, Exhibits (1216 pages, filed 2026-04-03): Appendix I Part 5 (Exhibit A-4.4 Part 1). Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/068cs00001szxA3AAI
   - Read U-22071-0007, Exhibits (330 pages, filed 2026-04-03): Appendix I Part 6 (Exhibit A-4.4 Part 2). Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/068cs00001szfrTAAQ
   - Read U-22071-0008, Exhibits (299 pages, filed 2026-04-03): Appendix I Part 7 (Exhibit A-4.4 Part 3). Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/068cs00001t04Q1AAI
-  - Read U-22071-0009, Exhibits (532 pages, filed 2026-04-03): Appendix I Part 8 (Exhibits A-4.5 through A-6.1). Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/068cs00001szPZpAAM
   - Read U-22071-0039, Petition (8 pages, filed 2026-04-17): Letter to Executive Secretary with Zeeland Charter Townships Petition to Intervene and Proof of Service. Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/068cs00001vqsixAAA
   - Read U-22071-0169, Application Withdrawal (1 pages, filed 2026-09-18): Silver Maple PV, LLC's Notice of Withdrawal of Original Application. Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/068cs00002UqQx2AAF
   - Read U-22071-0171, Application (7 pages, filed 2026-09-18): Silver Maple PV, LLC's Re-Filed Application, Verification, and Index of Appendices. Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/068cs00002UwYv5AAF
+  - Read U-22071-0192, Petition (9 pages, filed 2026-11-05): Zeeland Charter Township's Petition to Intervene, Cover Letter, and Proof of Service. Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/068cs00002hjG0RAAU
 - **U-22127**, Consumers Energy Company: In the matter of the application of Consumers Energy Company for Approval of an Integrated Resource Plan and Certificates of Necessity under MCL 460.6s and 460.6t, certain accounting approvals, and for other relief.
-  - Opened 2026-08-04; status Open; type Integrated Resource Plan; filings on file: 113; case page: https://mi-psc.my.site.com/s/case/500cs00001p2cuaAAA
+  - Opened 2026-08-04; status Open; type Integrated Resource Plan; filings on file: 280; case page: https://mi-psc.my.site.com/s/case/500cs00001p2cuaAAA
   - Technology: natural gas | peaking | ccgt | combined cycle
   - Megawatts: It also includes a new PPA with Midland Cogeneration Venture Limited Partnership (“MCV”) for 1,240 MW of dispatchable capacity; a new clean PPA with [CONFIDENTIAL] 1 [END CONFIDENTIAL]; a new 919 MW simple-cycle facility at the Company’s existing Thetford site; and a new 456 MW simple-cycle facility | It allows the Company to add large amounts of clean energy without sacrificing reliability, replace approximately 1,120 MW of capacity from retiring Karn Units 3 and 4, manage tightening MISO capacity conditions, and meet growing customer demand—including approximately 1.9 GW of large load growth al | The Karn Project is a proposed 456 MW natural gas simple cycle generating facility at the Company’s existing Karn site. | The Thetford Project is a proposed 919 MW natural gas simple cycle generating facility at the Company’s existing Thetford site.
   - Equipment: Using the Michigan Integrated Resource Planning Parameters (MIRPP) along with CE scenarios and sensitivities, and aligning with the IRP’s principles and objectives, the model produces a long-term resource plan that performs robustly across a range of conditions, such as varying natural gas prices an | Development timelines for natural gas generation have increased in recent years due to growing demand for gas-fired generation resources and corresponding constraints on equipment manufacturing, engineering, and construction capacity. | Combustion turbines and certain high-voltage electrical equipment can have extended manufacturing 55 THOMAS P. | New resources offered for model selection include natural gas CC, natural gas CC with carbon capture and sequestration (“CCS”), natural gas combustion turbine (“CT”), new-build nuclear, wind, solar, and battery storage.
@@ -1252,8 +1270,11 @@ No case matched.
   - Read U-22127-0013, Testimony and Exhibits (438 pages, filed 2026-09-03): Consumers Energy Company's Supporting Public Testimony and Exhibits from HEATHER A. BREINING, KENNETH D. JOHNSTON , MARC R. BLECKMAN, ERIN B. Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/068cs00002RKnoxAAD
   - Read U-22127-0016, Other (31 pages, filed 2026-09-03): Consumers Energy Company's Pre-Application Consultation Material. Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/068cs00002ROXtaAAH
   - Read U-22127-0025, Testimony and Exhibits (854 pages, filed 2026-09-16): Consumers Energy Company's Redacted Supporting Testimony and Exhibits from ANGELA K. RISSMAN , JAMES R. MCCORMICK, JASON R. COKER, BETH A. S. Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/068cs00002UHXTZAA5
+  - Read U-22127-0144, Exhibits (13 pages, filed 2026-11-03): Consumers Energy’s Revised Exhibit A-49 (HAB-1) of Company Witness Heather A. Breining. Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/068cs00002gtouJAAQ
+  - Read U-22127-0156, Exhibits (12 pages, filed 2026-11-06): Consumers Energy’s Supplemental Revised Exhibit A-49 (HAB-1) of Company Witness Heather A. Breining. Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/068cs00002hv3PBAAY
+  - Read U-22127-0175, Exhibits (5 pages, filed 2026-11-12): Consumers Energy Company's Revised Exhibit A-53 (HAB-5). Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/068cs00002jQIsnAAG
 - **U-22168**, DTE Electric Company: In the matter of the Application of DTE ELECTRIC COMPANY for approval of its Integrated Resource Plan pursuant to MCL 460.6t, Clean Energy Plan pursuant to MCL 460.1051, Certificates of Necessity pursuant to MCL 460.6s, related accounting authorizations,
-  - Opened 2026-08-25; status Open; type Integrated Resource Plan; filings on file: 70; case page: https://mi-psc.my.site.com/s/case/500cs000027cncBAAQ
+  - Opened 2026-08-25; status Open; type Integrated Resource Plan; filings on file: 156; case page: https://mi-psc.my.site.com/s/case/500cs000027cncBAAQ
   - Technology: combined cycle | natural gas | ccgt | combustion turbines
   - Megawatts: Resource selection • ~1,400 MW CCS-ready CCGT • ~700 MW CCS-ready CCGT • Competitive procurement through the 2025 All- • Competitive procurement through the 2025 All- Source RFP and IRP modeling demonstrates most Source RFP and IRP modeling demonstrates most reasonable and prudent selection reasonab | The PCA approved through the 2022 IRP Settlement Agreement included 15,400 MW of renewable resources and 1,830 MW of battery energy storage; conversion of the Belle River Power Plant from coal-fired baseload generation to a natural gas peaking resource; retirement of Monroe Power Plant Units 3 and 4 | This period of the PCA also includes development of the proposed approximately 1,400 MW Carbon Capture and Storage (“CCS”)-ready Livingston County Combined Cycle Gas Turbine (“CCGT”) generation facility (“Livingston County project”), with planned commercial operation in 2031, representing the first  | The PCA retires Monroe Power Plant Units 1 and 2 in 2032, removing the final approximately 1.5 GW of coal-fired generation from the Company’s portfolio and completing the Company’s exit from coal, and retires the 76 MW Superior Peaking Station in 2032.
   - Equipment: U-18461; • The Company committing to evaluating alternative retirement dates of 2030 and 2032 for the Monroe Power Plant; and • DTE Electric committing to model various sensitivities for the replacement of Monroe Power Plant Units 1 and 2, updating the peaker analysis, and incorporating other key mo | Conducting a natural gas conversion study of the Monroe Power Plant as discussed by Witness Pratt; 9. | Providing an updated peaker analysis that includes a study of the potential retirement dates, replacement cost of capacity and other peaker functionality, non-wire alternatives, and the impacts of peakers located near EJ communities as discussed by Witnesses Pratt and Singh; | U-21193; • Retiring the Superior Peaker Station, as described by Witness Pratt; and • Achieving the planned COD for the Monroe County project, as described by Witnesses Pratt, Stansell, and Banks. 11 Overall, the Company is effectively positioned to implement the investments and milestones identifie
@@ -1276,6 +1297,17 @@ No case matched.
   - Read U-22168-0065, Testimony and Exhibits (13 pages, filed 2026-10-22): DTE Electric Company’s supplemental testimony of Kevin L. Bilyeu and Exhibit REP A-27 (S) concerning the Company’s Amended Renewable Energy . Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/068cs00002dpk9TAAQ
   - Read U-22168-0066, Testimony and Exhibits (22 pages, filed 2026-10-22): DTE Electric Company’s supplemental testimony of Christina J. Hajj and Shayla D. Manning and Exhibit IRP A-1.9 (S) concerning the Company’s . Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/068cs00002dqlHtAAI
   - Read U-22168-0067, Exhibits (7 pages, filed 2026-10-22): DTE Electric Company’s “Direct and Supplemental Testimony Exhibit List (10/22/26),” which reflects updated exhibit designations following th. Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/068cs00002dqPvkAAE
+  - Read U-22168-0096, Testimony and Exhibits (113 pages, filed 2026-11-06): DTE Electric Company’s Revised Direct Testimony of Jason T. Busse and Barry J. Marietta Jr., together with Revised Exhibit A-3 and Revised E. Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/068cs00002i3UteAAE
+- **U-22175**, Upper Michigan Energy Resources Corporation: In the matter of the application of UPPER MICHIGAN ENERGY RESOURCES CORPORATION for approval of an Integrated Resources Plan under MCL 460.6t and for other relief.
+  - Opened 2026-09-15; status Open; type Integrated Resource Plan; filings on file: 10; case page: https://mi-psc.my.site.com/s/case/500cs000028yZEzAAM
+  - Technology: natural gas | combined cycle | combined-cycle | combustion turbine
+  - Megawatts: U-18224 and the subsequent build and operation of UMERC’s generation fleet of 10 RICE units with total capacity of 183 MW. | These RICE units sufficiently cover the needs of its customers, including Tilden, and a firm load obligation of approximately 81.1 MW. | Technology Capacity In-Service Date Solar 325 MW 2030 BESS 30 MW 2030 16 Wind 225 MW 2035 Wind 125 MW 2040 Wind 25 MW 2041 1 2 3 The PCA also includes maintaining UMERC’s existing natural gas-fueled reciprocating 4 internal combustion engine (or “RICE”) units and Renegade Solar to maintain reliabili | The solar facility is the newly constructed 100 MW 9 1 Renegade solar generating facility with an expected capacity factor of approximately 23%. 2 Each facility’s total capacity is provided below: 3 • Kuester RICE facility: 131.6 MW 4 • Mihm RICE facility: 56.4 MW 5 • Renegade solar facility: 100 MW
+  - Equipment: To allow for evaluation over the same time horizons, the portion of the previously approved IRP that does not have resources, should include any new (additional) generic resources as selected by model optimization. e) If the utility is proposing the retirement of a baseload or intermediate coal or n | The model had the ability to choose other clean energy sources such as natural gas- 2 fueled combined cycle generation resources with carbon capture and sequestration and 3 zero-emission advanced SMR but those were not optimally selected. 4 Q. | PLEXOS 14 satisfies these requirements through existing clean resources (Renegade), alongside new solar, 15 wind, nuclear, and natural gas combined cycle (“CC”) with carbon capture and storage (“CCS”) 16 selected by the model. 17 18 Q. 19 20 Please describe the Act 235 compliance levels regarding mi
+  - In service: Technology Capacity In-Service Date Solar 325 MW 2030 BESS 30 MW 2030 16 Wind 225 MW 2035 Wind 125 MW 2040 Wind 25 MW 2041 1 2 3 The PCA also includes maintaining UMERC’s existing natural gas-fueled reciprocating 4 internal combustion engine (or “RICE”) units and Renegade Solar to maintain reliabili | Both the Mihm and Kuester RICE 4 units came online March 31, 2019, and Renegade solar just came online in 2026. | UMERC’s existing generation fleet consists of two reciprocating internal combustion 19 engine (“RICE”) natural gas fired generating facilities, which entered service in May of 20 2019, and a solar facility constructed and placed in-service in March of 2026.
+  - Location: UMERC provides retail electric service in cities, villages and townships in the counties of Alger, Baraga, Delta, Dickinson, Gogebic, Houghton, Iron, Marquette, Menominee, and Ontonagon. 3. | U-18224 and the subsequent build and operation of UMERC’s generation fleet of 10 RICE units with total capacity of 183 MW. | UMERC 3 1 also provides retail electric and natural gas service to Michigan customers formerly served 2 by WPS in Menominee County, Michigan. 3 UMERC’s electric customer class composition, based on customer counts, is made up of 4 approximately 89.2% residential, 10.6% commercial and 0.2% industrial | Technology Capacity In-Service Date Solar 325 MW 2030 BESS 30 MW 2030 16 Wind 225 MW 2035 Wind 125 MW 2040 Wind 25 MW 2041 1 2 3 The PCA also includes maintaining UMERC’s existing natural gas-fueled reciprocating 4 internal combustion engine (or “RICE”) units and Renegade Solar to maintain reliabili
+  - Plan table lines: • Marquette Mining Journal 5/13/2026 | • Kuester RICE facility: 131.6 MW | • Mihm RICE facility: 56.4 MW | Table 6: Kuester and Mihm Existing Operating Parameters (2029 Dollars) | PCA Kuester 6 1824 1031 678 531 277 418 745 1661 1577 1636 2255 1988 2608 920 1511 1398 2042 2118 1551 2173 | PCA Kuester 7 1824 1031 715 531 277 420 752 1653 1434 1851 2337 2185 2414 1660 1123 2026 2376 2053 2579 3359 | Kuester 5 1382 921 959 0 0 0 0 12 239 1495 3073 2433 2765 2034 1329 2054 2768 3637 3348 5282 | Kuester 6 1824 1031 678 531 277 418 745 1661 1577 1636 2255 1988 2608 920 1511 1398 2042 2118 1551 2173 | Kuester 7 1824 1031 715 531 277 420 752 1653 1434 1851 2337 2185 2414 1660 1123 2026 2376 2053 2579 3359 | Kuester 3 1824 1031 715 531 277 417 751 1652 1550 1453 1832 1886 2021 1301 1455 1290 1819 2443 2239 1914
+  - Read U-22175-0002, Order (21 pages, filed 2026-10-01): Grants the parties' joint motion to amend the filing dates for the company's upcoming renewable energy plan and voluntary green pricing prog. Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/068cs00002Y91y1AAB
+  - Read U-22175-0010, Application (528 pages, filed 2026-12-02): UMERC Application & Direct Case [redacted]. Link: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/068cs00002oKiLeAAK
 
 ## Other generation-related cases (not read in full)
 

@@ -1,0 +1,190 @@
+[
+ {
+  "id": "dec-permits",
+  "role": "permit_record",
+  "name": "DEC Division of Air Quality air permit search (active Title V, construction, minor source-specific, general diesel generator, pre-approved limit and owner requested limit permits for every owner in Alaska)",
+  "url": "https://dec.alaska.gov/Applications/Air/airtoolsweb/AirPermitsApprovalsAndPublicNotices",
+  "what": "Use scopes/us-ak/work/permits/<plant_id>.md and _unmatched.md from scopes/us-ak/harvest_permits.py. It runs the search for every permit type with all owners (about 630 permits on 2026-12-09), matches each GEM plant by owner and stationary source name, lists every power-like or data center source that matches no plant, and downloads the newest permit and statement of basis of each matched source. The pages sit behind a DataDome check that a real Chrome clears and curl_cffi then reuses; no login.",
+  "proof": {
+   "kind": "html",
+   "expect": "Permits"
+  }
+ },
+ {
+  "id": "dec-documents",
+  "role": "permit_record",
+  "name": "DEC permit attachments (/Home/ViewAttachment links: permits, statements of basis, public applications, responses to comments)",
+  "url": "https://dec.alaska.gov/Applications/Air/airtoolsweb/AirPermitsApprovalsAndPublicNotices",
+  "what": "The PDFs behind each permit row. harvest_permits.py downloads up to three per matched source (two for the first twelve unmatched power-like sources) and keeps size, engine, turbine and fuel lines. Older permits may predate the application's records and have no link; those rows show a blank address.",
+  "proof": {
+   "kind": "html",
+   "expect": "Permits"
+  },
+  "human_wall": "If a permit row has no attachment link (older construction permits such as AQ0209CPT01P), a person emails the DEC Air Permits program (staff list at https://dec.alaska.gov/air/air-permit/contacts/) for the PDF. No script signs in with anyone's account."
+ },
+ {
+  "id": "dec-notices",
+  "role": "permit_notices",
+  "name": "DEC air permit public notices (draft permits out for public notice, with the application and the draft attached)",
+  "url": "https://dec.alaska.gov/Applications/Air/airtoolsweb/AirPermitsApprovalsAndPublicNotices",
+  "what": "harvest_permits.py reads the Public Notices tab (GET PermitAndApprovalsTab2) and writes _notices.md and the notices list in facilities.json. Only drafts that go to public notice appear, so the permit search above covers the rest.",
+  "proof": {
+   "kind": "html",
+   "expect": "public notice"
+  }
+ },
+ {
+  "id": "dec-applications",
+  "role": "permit_record",
+  "name": "DEC air permit applications in progress (received date, permit writer, status line, project) including projects not permitted yet",
+  "url": "https://dec.alaska.gov/Applications/Air/airtoolsweb/AirPermitsApprovalsAndPublicNotices",
+  "what": "harvest_permits.py reads the Permit Applications tab (GET PermitAndApprovalsTab3, about 110 applications on 2026-12-09) and writes _applications.md. A plant or campus not built yet shows here first (for example the 8 Star Alaska LNG gas treatment plant application AQ1524CPT02A). The STAK Energy Campus had no DEC application on 2026-12-09.",
+  "proof": {
+   "kind": "html",
+   "expect": "Permit"
+  }
+ },
+ {
+  "id": "rca-dockets",
+  "name": "Regulatory Commission of Alaska dockets (certificates of public convenience and necessity, gas supply and sale agreements, power purchase agreements, integrated resource plans, retirements, large loads)",
+  "url": "https://rca.alaska.gov/RCAWeb/RCALibrary/AdvancedSearch.aspx",
+  "what": "Use batches/us-ak/harvest/psc_dockets.json and .md from scopes/us-ak/harvest_psc.py. It runs the Advanced Search as a plain GET address (entity searches for the Railbelt utilities, the Alaska Energy Authority, the Railbelt Reliability Council, Enstar, Hilcorp and others, and keyword searches for generation, turbine, resource plan, large load and data center), keeps dockets opened since 2024-01-01 whose description is about generation, plans, gas supply, large loads or retirements, reads each docket page and its Documents tab and downloads the first filings. Seeds: U-26-031 (Beluga River Unit sale) and U-26-030 (LNG import costs). DataDome check cleared by Chrome once, no login.",
+  "proof": {
+   "kind": "html",
+   "expect": "Regulatory Commission of Alaska"
+  }
+ },
+ {
+  "id": "rca-documents",
+  "name": "RCA filed documents (ViewFile.aspx PDFs of petitions, applications, orders and testimony)",
+  "url": "https://rca.alaska.gov/RCAWeb/Home.aspx",
+  "what": "Each filing on a docket's Documents tab has a View File(s) link that serves the PDF directly. harvest_psc.py downloads up to six per kept docket, newest dockets first, at most 60 dockets per run.",
+  "proof": {
+   "kind": "html",
+   "expect": "Regulatory Commission of Alaska"
+  }
+ },
+ {
+  "id": "rca-daily-filings",
+  "name": "RCA daily filings (mailsheets) and public notices",
+  "url": "https://rca.alaska.gov/RCAWeb/WhatsNew/DailyFilingIssuances.aspx",
+  "what": "New filings by day. Read at the end of the sweep for dockets opened after the harvest.",
+  "proof": {
+   "kind": "html",
+   "expect": "Filings"
+  }
+ },
+ {
+  "id": "aea",
+  "name": "Alaska Energy Authority (Railbelt energy planning, power project fund, Cook Inlet gas and generation projects)",
+  "url": "https://www.akenergyauthority.org/What-We-Do/Energy-Planning",
+  "what": "Search the planning pages and publications for new generation, power purchase and Railbelt projects. Opened by hand in the sweep.",
+  "proof": {
+   "kind": "html",
+   "expect": "Alaska Energy Authority"
+  }
+ },
+ {
+  "id": "rrc",
+  "name": "Alaska Railbelt Reliability Council (first Railbelt integrated resource plan by Black & Veatch, working groups, resource adequacy, interconnection and generation filings)",
+  "url": "https://www.akrrc.org/irp",
+  "what": "The IRP page and the council's public document library (Laserfiche portal https://portal.laserfiche.com/Portal/Browse.aspx?id=157&repo=r-1dfd15b0). The first plan is due to the Regulatory Commission of Alaska in early 2027; read every draft and appendix posted for resource options, gas units and retirement assumptions.",
+  "proof": {
+   "kind": "html",
+   "expect": "IRP"
+  }
+ },
+ {
+  "id": "epa-echo",
+  "name": "EPA ECHO air facility cross-check (state AK, SIC 4911)",
+  "url": "https://echodata.epa.gov/echo/air_rest_services.get_facilities?output=JSON&p_st=AK&p_sic=4911&p_act=Y",
+  "what": "harvest_permits.py reads get_facilities and get_qid (15 rows on 2026-12-09) and lists the ones the DEC rows did not cover. Cross-check only; never cited.",
+  "proof": {
+   "kind": "json",
+   "expect": "Results"
+  }
+ },
+ {
+  "id": "local-records",
+  "role": "local_records",
+  "name": "Borough and municipal planning records (Municipality of Anchorage Agenda Online, Kenai Peninsula Borough and Matanuska-Susitna Borough Legistar, Fairbanks North Star Borough)",
+  "url": "https://meetings.muni.org/AgendaOnline/Meetings",
+  "what": "Use batches/us-ak/harvest/local_records.json and .md from scopes/us-ak/harvest_local.py. It searches Anchorage Agenda Online by text, reads the Kenai Peninsula Borough and Matanuska-Susitna Borough agendas and minutes through the Legistar API, and lists every body it could not read. Anchorage agenda packets (170 MB each) are listed, not downloaded.",
+  "proof": {
+   "kind": "html",
+   "expect": "Meeting"
+  },
+  "human_wall": "Fairbanks North Star Borough (assembly, planning commission, the North Pole and Zehnder sites): www.fnsb.gov does not answer from this network on three tries and through the fetch ladder, so a person opens fnsb.gov agendas from a browser, searches them for data center, generator, Zehnder, North Pole and Chena, and saves what turns up. The City of Fairbanks, North Pole, Kenai, Soldotna, Homer, Seward, Valdez and North Slope Borough bodies are name-searched by hand for the leads in their area."
+ },
+ {
+  "id": "ak-public-notices",
+  "name": "Alaska Online Public Notices (state and borough notices, land lease and permit notices)",
+  "url": "https://aws.state.ak.us/OnlinePublicNotices/Notices/Search.aspx",
+  "what": "Search for generation, power plant, data center, air quality and land sale notices since 2024-01-01. DEC air permit notices and Department of Natural Resources land lease notices (the STAK campus lease) appear here.",
+  "proof": {
+   "kind": "html",
+   "expect": "Notices"
+  }
+ },
+ {
+  "id": "dnr-land-leases",
+  "name": "Alaska Department of Natural Resources Division of Mining, Land and Water (land lease and sale decisions for generation and data center sites)",
+  "url": "https://dnr.alaska.gov/mlw/",
+  "what": "The 50-year STAK Energy Campus lease was approved in November 2026; search the public notice and decision pages for the lease file and any generation sites.",
+  "proof": {
+   "kind": "html",
+   "expect": "Mining, Land"
+  }
+ },
+ {
+  "id": "irp-plans",
+  "name": "Railbelt utility resource plans and the Railbelt Reliability Council plan",
+  "url": "https://www.akrrc.org/irp",
+  "what": "See scopes/us-ak/irp_plans.json. Each of Chugach, Matanuska Electric, Golden Valley, Homer Electric and Seward is listed with where its plan or planning document is read, and the council's first plan is listed for a draft read.",
+  "proof": {
+   "kind": "html",
+   "expect": "IRP"
+  }
+ },
+ {
+  "id": "eia-860m",
+  "name": "EIA-860M monthly generator inventory (Alaska planned, retiring and new units)",
+  "url": "https://www.eia.gov/electricity/data/eia860m/",
+  "what": "match_ids.py / eia860m.py keep the newest file; read every Alaska row for planned or retiring gas, oil and dual fuel units.",
+  "proof": {
+   "kind": "html",
+   "expect": "860"
+  }
+ },
+ {
+  "id": "data-centers",
+  "name": "Alaska data center and on-site generation announcements (STAK, Arctic Bitcoin, Air Force base solicitations, Fairbanks and Anchorage proposals)",
+  "url": "https://www.cleanview.co/power-projects/planned/natural-gas-power-plants/alaska",
+  "what": "Lead site only (a value resting only on it stays yellow). Chase each project to the DEC application, the RCA docket, the borough record or the company release.",
+  "proof": {
+   "kind": "html",
+   "expect": "Alaska"
+  }
+ },
+ {
+  "id": "state-news",
+  "name": "Alaska news for power plant, gas supply and data center announcements (Alaska Public Media, Anchorage Daily News, Alaska Beacon, Petroleum News, Alaska's News Source, Fairbanks Daily News-Miner)",
+  "url": "https://alaskapublic.org/news/economy/energy",
+  "what": "Search each for gas plant, turbine, retirement, data center and generator since 2024-01-01 and chase every story to the primary document.",
+  "proof": {
+   "kind": "html",
+   "expect": "Alaska"
+  }
+ },
+ {
+  "id": "queues-none",
+  "name": "Interconnection queues: none (Alaska has no organized electricity market)",
+  "url": "https://www.akrrc.org/irp",
+  "what": "The Railbelt has no regional transmission organization and no public queue file. Each utility studies interconnection requests itself, and the Railbelt Reliability Council is building a common process. Read the council's interconnection pages and each utility's large generator interconnection page by hand for generation requests.",
+  "proof": {
+   "kind": "html",
+   "expect": "IRP"
+  },
+  "human_wall": "No public queue file exists. A person asks Chugach Electric, Matanuska Electric, Golden Valley, Homer Electric and the Railbelt Reliability Council whether any gas or oil generator interconnection request is pending."
+ }
+]

@@ -117,7 +117,8 @@ import requests
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
 import fetch  # noqa: E402
 from fetch import CHROME_UA, fetch_page  # noqa: E402
-from harvest_lib import CDX, CSV, REPO, SIZE, clean, get, harvest_out, lines_of, pick, wayback_url  # noqa: E402
+from harvest_lib import CDX, CSV, REPO, SIZE, clean, get, harvest_out, lines_of, log_download, pick, wayback_url  # noqa: E402
+from paths import scope_work  # noqa: E402
 
 MIE = "https://mienviro.michigan.gov"
 NSITE = f"{MIE}/nsite"
@@ -250,6 +251,22 @@ SKIP_DOC = re.compile(r"\.(msg|xlsx?|csv|zip|jpe?g|png|gif|tiff?)$|spanish|arabi
 
 EMAIL = re.compile(r"[\w.+-]+@[\w-]+(\.[\w-]+)+")
 PHONE = re.compile(r"\(?\b\d{3}\)?[-. ]\d{3}[-. ]\d{4}\b")
+
+
+SCOPE_TAG = "us-mi"
+
+
+def save_text(url, text, route):
+    """Keep the text of a document read through the fetch ladder under scopes/us-mi/work/permits/docs/ and record it in
+    scopes/us-mi/downloads.jsonl (harvest_lib.log_download), so scripts/clean_work.py knows the address of every cached file."""
+    import hashlib
+    d = scope_work(SCOPE_TAG) / "permits" / "docs"
+    d.mkdir(parents=True, exist_ok=True)
+    name = re.sub(r"[^A-Za-z0-9._-]+", "_", url.split("://", 1)[-1])[-90:] + "_" + hashlib.sha1(url.encode()).hexdigest()[:8] + ".txt"
+    path = d / name
+    path.write_text(text, encoding="utf-8")
+    log_download(path, url, route)
+    return path
 
 
 def scrub(s):
@@ -707,6 +724,7 @@ def read_notice_lists(wayback=True, limit=0):
                 if m:
                     label = iso(m.group(1)).replace("-", "")
             n += 1
+            save_text(url, page.text, f"harvest_permits: AQD notice list '{kind}' copy {label}")
             for e in parse_notice_list(page.text, kind, label, pdf_links(url)):
                 e["list_url"] = url
                 recs.append(e)
@@ -875,6 +893,8 @@ def read_docs(docs):
                 if page.status == "200" and page.text.strip():
                     ok, via = True, f" (from the Wayback copy {snap})"
                     d["archive"] = snap
+        if ok:
+            save_text(d.get("archive") or d["url"], page.text, "harvest_permits: permit document read through the fetch ladder" + via)
         d["state"] = f"saved{via}" if ok else f"not saved, HTTP {page.status}"
         d["facts"] = doc_facts(page.text) if ok else {}
 
@@ -1056,6 +1076,8 @@ def main():
 
     # the older file server lists and the notices
     page = get(f"{APS}/permits/finpticon/Active%20PTIs%20by%20SRN.pdf", timeout=300)
+    if page.status == "200":
+        save_text(f"{APS}/permits/finpticon/Active%20PTIs%20by%20SRN.pdf", page.text, "harvest_permits: active PTI list")
     active_ptis = parse_active_ptis(page.text) if page.status == "200" else []
     page = get(f"{APS}/permits/finpticon/Pending%20PTI%20Applications.pdf", timeout=300)
     pending = parse_pending_apps(page.text) if page.status == "200" else []

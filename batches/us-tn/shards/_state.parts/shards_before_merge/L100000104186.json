@@ -1,0 +1,455 @@
+{
+ "meta": {
+  "plant_id": "L100000104186",
+  "plant_name": "Cumberland Steam Plant",
+  "state": "Tennessee",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T09:36:10-05:00",
+  "done": true,
+  "urls_attempted": 13,
+  "urls_verified": 9
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000410562",
+   "unit_name": "CC1",
+   "findings": {
+    "Capacity (MW)": {
+     "value": "777.8",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This confirms the capacity already in the database and replaces the dead Tennessee Valley Authority news link.\n\nCapacity:\n- Open the October 2026 Energy Information Administration monthly generator table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Planned sheet, plant ID 3399.\n- Generators CTG1 (454.8 MW) and STG1 (323.0 MW) are listed as 'Under construction, less than or equal to 50 percent complete', planned for December 2034.\n- The two together are 454.8 MW plus 323.0 MW, which is 777.8 MW.\n- A construction agreement filed with the Securities and Exchange Commission gives a nominal 725 MW for each train. That is raised as a question."
+    },
+    "Fuel": {
+     "value": "fossil gas: natural gas",
+     "refs": [
+      "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000036/a108-cumberlandxconstructi.htm"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000036/a108-cumberlandxconstructi.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This replaces the dead Tennessee Valley Authority news link for fuel.\n\nFuel:\n- Open the construction management agreement dated May 26, 2026 at https://www.sec.gov/Archives/edgar/data/1376986/000137698626000036/a108-cumberlandxconstructi.htm. In the facility description, the paragraph that starts 'The Facility will have two (2) 1-on-1 multi-shaft combined cycle' ends with 'Natural gas will be the only fuel.'"
+    },
+    "Turbine/Engine Technology": {
+     "value": "combined cycle",
+     "refs": [
+      "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000036/a108-cumberlandxconstructi.htm"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000036/a108-cumberlandxconstructi.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This replaces the dead Tennessee Valley Authority news link for technology.\n\nTechnology:\n- Open https://www.sec.gov/Archives/edgar/data/1376986/000137698626000036/a108-cumberlandxconstructi.htm. The facility description says 'two (2) 1-on-1 multi-shaft combined cycle Power Island Equipment (PIE) trains', each with a gas turbine, a heat recovery steam generator and a steam turbine."
+    },
+    "Equipment Manufacturer/Model": {
+     "value": "GE Vernova: 7HA.03",
+     "refs": [
+      "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000036/a108-cumberlandxconstructi.htm"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000036/a108-cumberlandxconstructi.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The existing value is confirmed.\n\nEquipment:\n- Open https://www.sec.gov/Archives/edgar/data/1376986/000137698626000036/a108-cumberlandxconstructi.htm. The facility description says each unit consists of 'a General Electric ('GE') 7HA.03 combustion turbine' with a GE D600 steam turbine. The document uses the older company name GE, so the database keeps the current name GE Vernova."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://tva-azr-eastus-cdn-ep-tvawcm-prd.azureedge.net/cdn-tvawcma/docs/default-source/environment/cumberland-fossil-plant-retirement-final-eis4eeac6f0-b6bf-4843-9881-75d19ccf8ede.pdf?sfvrsn=d61f6b6f_9",
+      "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000036/a108-cumberlandxconstructi.htm"
+     ],
+     "verifications": [
+      {
+       "url": "https://tva-azr-eastus-cdn-ep-tvawcm-prd.azureedge.net/cdn-tvawcma/docs/default-source/environment/cumberland-fossil-plant-retirement-final-eis4eeac6f0-b6bf-4843-9881-75d19ccf8ede.pdf?sfvrsn=d61f6b6f_9",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000036/a108-cumberlandxconstructi.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The units are described as grid power with year-round duty, not backup power.\n\nBackup power:\n- Open the final environmental impact statement of December 2022 at https://tva-azr-eastus-cdn-ep-tvawcm-prd.azureedge.net/cdn-tvawcma/docs/default-source/environment/cumberland-fossil-plant-retirement-final-eis4eeac6f0-b6bf-4843-9881-75d19ccf8ede.pdf?sfvrsn=d61f6b6f_9. In the purpose and need section, the text says the replacement plant must be 'firm, dispatchable power' so that TVA 'can call on the generating capacity year-round, particularly during peak load events'.\n- The construction agreement at https://www.sec.gov/Archives/edgar/data/1376986/000137698626000036/a108-cumberlandxconstructi.htm describes a 725 MW class combined cycle plant that runs on natural gas only.\n- Neither document describes the units as standby or backup. So the value no is kept."
+    },
+    "Status Detail": {
+     "value": "June 2026: TVA reported that Combustion Turbine 1 was synchronized to the grid and that Unit 2 reached first fire, with commercial operation expected later in 2026.\n\nhttps://www.publicpower.org/periodical/article/tva-details-recent-milestones-cumberland-combined-cycle-project",
+     "refs": [
+      "https://www.publicpower.org/periodical/article/tva-details-recent-milestones-cumberland-combined-cycle-project"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.publicpower.org/periodical/article/tva-details-recent-milestones-cumberland-combined-cycle-project",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This adds a new line on top of the existing Status Detail.\n\nStatus:\n- Open the American Public Power Association article at https://www.publicpower.org/periodical/article/tva-details-recent-milestones-cumberland-combined-cycle-project. It says the Cumberland Combined Cycle Project synchronized Combustion Turbine 1 to the grid and reached first fire on Unit 2, which put the site 'on track for commercial operation later this year', as TVA reported on June 4, 2026.\n- The Tennessee Valley Authority supplemental environmental impact statement of February 2026 at https://tva-azr-eastus-cdn-ep-tvawcm-prd.azureedge.net/cdn-tvawcma/docs/default-source/environment/environmental-stewardship/nepa-environmental-reviews/supplemental-environmental-impact-statement-(february-2026)-signed.pdf?sfvrsn=fcf1cbbb_3 says 'Construction at the CUG is ongoing'.\n- No document found says commercial operation has started, so the status stays construction."
+    }
+   },
+   "not_found": [
+    "Latest Activity (left alone, the project is moving)",
+    "Retired year",
+    "Planned retire",
+    "Cancellation year",
+    "Number Of Engines",
+    "Capacity Per Engine"
+   ],
+   "notes": "Status stays construction. Capacity, fuel, technology, turbine model and Backup Power are confirmed with new sources. The newest report is from June 2026, so Latest Activity is left alone. The question about the start year, capacity and EIA identifiers is in the plant list of questions."
+  },
+  {
+   "gem_unit_id": "G100001053372",
+   "unit_name": "CC2",
+   "findings": {
+    "Capacity (MW)": {
+     "value": "777.8",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This confirms the capacity already in the database and replaces the dead Tennessee Valley Authority news link.\n\nCapacity:\n- Open the October 2026 Energy Information Administration monthly generator table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Planned sheet, plant ID 3399.\n- Generators CTG2 (454.8 MW) and STG2 (323.0 MW) are listed as 'Planned for installation, but regulatory approvals not initiated', planned for January 2029.\n- The two together are 454.8 MW plus 323.0 MW, which is 777.8 MW.\n- A construction agreement filed with the Securities and Exchange Commission gives a nominal 725 MW for each train. That is raised as a question."
+    },
+    "Fuel": {
+     "value": "fossil gas: natural gas",
+     "refs": [
+      "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000036/a108-cumberlandxconstructi.htm"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000036/a108-cumberlandxconstructi.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This replaces the dead Tennessee Valley Authority news link for fuel.\n\nFuel:\n- Open the construction management agreement dated May 26, 2026 at https://www.sec.gov/Archives/edgar/data/1376986/000137698626000036/a108-cumberlandxconstructi.htm. In the facility description, the paragraph that starts 'The Facility will have two (2) 1-on-1 multi-shaft combined cycle' ends with 'Natural gas will be the only fuel.'"
+    },
+    "Turbine/Engine Technology": {
+     "value": "combined cycle",
+     "refs": [
+      "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000036/a108-cumberlandxconstructi.htm"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000036/a108-cumberlandxconstructi.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This replaces the dead Tennessee Valley Authority news link for technology.\n\nTechnology:\n- Open https://www.sec.gov/Archives/edgar/data/1376986/000137698626000036/a108-cumberlandxconstructi.htm. The facility description says 'two (2) 1-on-1 multi-shaft combined cycle Power Island Equipment (PIE) trains', each with a gas turbine, a heat recovery steam generator and a steam turbine."
+    },
+    "Equipment Manufacturer/Model": {
+     "value": "GE Vernova: 7HA.03",
+     "refs": [
+      "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000036/a108-cumberlandxconstructi.htm"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000036/a108-cumberlandxconstructi.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The existing value is confirmed.\n\nEquipment:\n- Open https://www.sec.gov/Archives/edgar/data/1376986/000137698626000036/a108-cumberlandxconstructi.htm. The facility description says each unit consists of 'a General Electric ('GE') 7HA.03 combustion turbine' with a GE D600 steam turbine. The document uses the older company name GE, so the database keeps the current name GE Vernova."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://tva-azr-eastus-cdn-ep-tvawcm-prd.azureedge.net/cdn-tvawcma/docs/default-source/environment/cumberland-fossil-plant-retirement-final-eis4eeac6f0-b6bf-4843-9881-75d19ccf8ede.pdf?sfvrsn=d61f6b6f_9",
+      "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000036/a108-cumberlandxconstructi.htm"
+     ],
+     "verifications": [
+      {
+       "url": "https://tva-azr-eastus-cdn-ep-tvawcm-prd.azureedge.net/cdn-tvawcma/docs/default-source/environment/cumberland-fossil-plant-retirement-final-eis4eeac6f0-b6bf-4843-9881-75d19ccf8ede.pdf?sfvrsn=d61f6b6f_9",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000036/a108-cumberlandxconstructi.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The units are described as grid power with year-round duty, not backup power.\n\nBackup power:\n- Open the final environmental impact statement of December 2022 at https://tva-azr-eastus-cdn-ep-tvawcm-prd.azureedge.net/cdn-tvawcma/docs/default-source/environment/cumberland-fossil-plant-retirement-final-eis4eeac6f0-b6bf-4843-9881-75d19ccf8ede.pdf?sfvrsn=d61f6b6f_9. In the purpose and need section, the text says the replacement plant must be 'firm, dispatchable power' so that TVA 'can call on the generating capacity year-round, particularly during peak load events'.\n- The construction agreement at https://www.sec.gov/Archives/edgar/data/1376986/000137698626000036/a108-cumberlandxconstructi.htm describes a 725 MW class combined cycle plant that runs on natural gas only.\n- Neither document describes the units as standby or backup. So the value no is kept."
+    },
+    "Status Detail": {
+     "value": "June 2026: TVA reported that Combustion Turbine 1 was synchronized to the grid and that Unit 2 reached first fire, with commercial operation expected later in 2026.\n\nhttps://www.publicpower.org/periodical/article/tva-details-recent-milestones-cumberland-combined-cycle-project",
+     "refs": [
+      "https://www.publicpower.org/periodical/article/tva-details-recent-milestones-cumberland-combined-cycle-project"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.publicpower.org/periodical/article/tva-details-recent-milestones-cumberland-combined-cycle-project",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This adds a new line on top of the existing Status Detail.\n\nStatus:\n- Open the American Public Power Association article at https://www.publicpower.org/periodical/article/tva-details-recent-milestones-cumberland-combined-cycle-project. It says the Cumberland Combined Cycle Project synchronized Combustion Turbine 1 to the grid and reached first fire on Unit 2, which put the site 'on track for commercial operation later this year', as TVA reported on June 4, 2026.\n- The Tennessee Valley Authority supplemental environmental impact statement of February 2026 at https://tva-azr-eastus-cdn-ep-tvawcm-prd.azureedge.net/cdn-tvawcma/docs/default-source/environment/environmental-stewardship/nepa-environmental-reviews/supplemental-environmental-impact-statement-(february-2026)-signed.pdf?sfvrsn=fcf1cbbb_3 says 'Construction at the CUG is ongoing'.\n- No document found says commercial operation has started, so the status stays construction."
+    }
+   },
+   "not_found": [
+    "Latest Activity (left alone, the project is moving)",
+    "Retired year",
+    "Planned retire",
+    "Cancellation year",
+    "Number Of Engines",
+    "Capacity Per Engine"
+   ],
+   "notes": "Status stays construction. Capacity, fuel, technology, turbine model and Backup Power are confirmed with new sources. The newest report is from June 2026, so Latest Activity is left alone. The question about the start year, capacity and EIA identifiers is in the plant list of questions."
+  }
+ ],
+ "plant_findings": {
+  "Operator(s)": {
+   "value": "Tennessee Valley Authority [100%]",
+   "refs": [
+    "https://www.selc.org/wp-content/uploads/2026/09/001-Complaint-1.pdf"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.selc.org/wp-content/uploads/2026/09/001-Complaint-1.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "Operator was blank. The federal complaint of September 2026 at https://www.selc.org/wp-content/uploads/2026/09/001-Complaint-1.pdf, paragraphs 149 and 150 on page 27, says TVA owns and operates the gas plant. The complaint also says the plant is subject to a lease with Cumberland Combined Cycle Generation, LLC."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100001053372",
+   "concern_type": "Start year",
+   "question": "Is CC2 really a 2029 start when TVA says both units start in 2026?",
+   "finding": "The October 2026 Energy Information Administration table lists CTG2 and STG2 as planned for January 2029 with approvals not started. A TVA report of June 4, 2026 says Unit 2 reached first fire and the plant is on track for commercial operation later this year.",
+   "recommendation": "Change CC2 start year to 2026 and keep status construction, unless the project manager knows of a separate second phase. Ask the project manager to confirm.",
+   "note": "Open https://www.publicpower.org/periodical/article/tva-details-recent-milestones-cumberland-combined-cycle-project. The first paragraph says Unit 2 'achieved first fire'. Amalia Llano set 2029 on 2026-11-04, so I left it. The construction agreement at https://www.sec.gov/Archives/edgar/data/1376986/000137698626000036/a108-cumberlandxconstructi.htm describes two trains in one facility, with no later phase. The EIA rows are at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Planned sheet, plant 3399. The status stays construction in both sources, since the EIA status reads as announced only because its entry is out of date.",
+   "refs": [
+    "https://www.publicpower.org/periodical/article/tva-details-recent-milestones-cumberland-combined-cycle-project",
+    "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000036/a108-cumberlandxconstructi.htm",
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {
+    "Start year": "2026"
+   }
+  },
+  {
+   "gem_unit_id": "G100000410562",
+   "concern_type": "Capacity (MW)",
+   "question": "Should each Cumberland unit be 725 MW rather than 777.8 MW?",
+   "finding": "The construction agreement says two trains with a nominal 725 MW each, and TVA says 1,450 MW total. The Energy Information Administration lists 454.8 MW plus 323.0 MW, or 777.8 MW, per train.",
+   "recommendation": "Keep 777.8 MW, which is the generator nameplate. Ask the project manager whether the nominal 725 MW is the better figure.",
+   "note": "Agreement at https://www.sec.gov/Archives/edgar/data/1376986/000137698626000036/a108-cumberlandxconstructi.htm, facility description. EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Planned sheet, plant 3399. TVA's 1,450 MW figure is in the final environmental impact statement at https://tva-azr-eastus-cdn-ep-tvawcm-prd.azureedge.net/cdn-tvawcma/docs/default-source/environment/cumberland-fossil-plant-retirement-final-eis4eeac6f0-b6bf-4843-9881-75d19ccf8ede.pdf?sfvrsn=d61f6b6f_9.",
+   "refs": [
+    "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000036/a108-cumberlandxconstructi.htm",
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://tva-azr-eastus-cdn-ep-tvawcm-prd.azureedge.net/cdn-tvawcma/docs/default-source/environment/cumberland-fossil-plant-retirement-final-eis4eeac6f0-b6bf-4843-9881-75d19ccf8ede.pdf?sfvrsn=d61f6b6f_9"
+   ],
+   "proposed_value": {
+    "Capacity (MW)": "725"
+   }
+  },
+  {
+   "gem_unit_id": "G100000410562",
+   "concern_type": "identity",
+   "question": "Which EIA generator IDs belong to CC1 and CC2 at Cumberland?",
+   "finding": "The EIA table lists CTG1 and STG1 as under construction for December 2034 and CTG2 and STG2 as planned for January 2029. The database already has CTG 1 and STG 1 on CC1 and CTG2 and STG2 on CC2.",
+   "recommendation": "Keep the IDs as they are. The EIA dates look out of date against TVA's 2026 reports.",
+   "note": "EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Planned sheet, plant 3399.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000410562",
+   "concern_type": "Status",
+   "question": "Is the EIP listing of Cumberland as operating right?",
+   "finding": "I could not read the EIP page, because it is built by scripts and loaded only an empty shell. No document found says commercial operation has started. TVA says it is on track for commercial operation later in 2026. A federal complaint says the new turbines were running in tests.",
+   "recommendation": "Keep construction. Check again after TVA announces commercial operation.",
+   "note": "EIP page https://oilandgaswatch.org/facility/rec_d4f1u5gq7easr8ra1eqg loaded without data through the repo fetcher. Complaint at https://www.selc.org/wp-content/uploads/2026/09/001-Complaint-1.pdf, page 3, paragraph 13 and paragraph 189 on the first page of the later section. Report at https://www.publicpower.org/periodical/article/tva-details-recent-milestones-cumberland-combined-cycle-project.",
+   "refs": [
+    "https://www.publicpower.org/periodical/article/tva-details-recent-milestones-cumberland-combined-cycle-project",
+    "https://www.selc.org/wp-content/uploads/2026/09/001-Complaint-1.pdf"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000410562",
+   "concern_type": "attribution",
+   "question": "Should the lessor Cumberland Combined Cycle Generation LLC be listed as owner?",
+   "finding": "A May 2026 construction agreement names Cumberland Combined Cycle Generation LLC as owner lessor and TVA as contractor. The complaint says TVA owns and operates the plant under a lease.",
+   "recommendation": "Leave the owner as Tennessee Valley Authority at 100 percent. Ask the project manager whether the sale and leaseback changes the owner.",
+   "note": "Agreement at https://www.sec.gov/Archives/edgar/data/1376986/000137698626000036/a108-cumberlandxconstructi.htm, first page. Complaint at https://www.selc.org/wp-content/uploads/2026/09/001-Complaint-1.pdf, paragraphs 149 and 150, page 27. A sale or leaseback is not shown as a closed ownership change in any other source I found.",
+   "refs": [
+    "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000036/a108-cumberlandxconstructi.htm",
+    "https://www.selc.org/wp-content/uploads/2026/09/001-Complaint-1.pdf"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000410562",
+   "concern_type": "source",
+   "question": "What replaces the dead TVA news link for CC1 and CC2 status and start year?",
+   "finding": "The old TVA news link now returns a 404 and the saved copy does not show capacity. Other sources already in the database cover status and start year.",
+   "recommendation": "Keep the old link in the data source boxes and use the new sources in the findings for capacity, fuel and technology.",
+   "note": "The link is https://www.tva.com/newsroom/articles/tva-approves-retirement-of-cumberland-replacement-of-one-unit-with-natural-gas. I ran the verifier, which tried the live page and a Wayback copy from April 2025.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000036/a108-cumberlandxconstructi.htm"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000410562",
+   "concern_type": "other",
+   "question": "Does the 2026 TVA integrated resource plan change Cumberland gas units?",
+   "finding": "The plan's final text I read says TVA will continue operating the Cumberland and Kingston coal plants and lists the gas projects at Cumberland as ongoing. It gives no different capacity, year or fuel for the plant. The plan page itself did not load a copy that names the plant.",
+   "recommendation": "No change. The IRP box stays as it is.",
+   "note": "Saved copy of the final plan text is in the repo harvest under scopes/us-tn/work/irp/tva. The statement 'TVA also has other ongoing projects at its Cumberland and Kingston sites' appears in the existing generation chapter. The plan page https://www.tva.com/environment/2026-integrated-resource-plan did not return a page naming Cumberland through the verifier.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "Cumberland Combined Cycle Generation LLC",
+   "role": "lessor",
+   "lookup_result": "Not looked up. Not proposed as owner."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Read the Planned sheet for plant 3399."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000036/a108-cumberlandxconstructi.htm",
+   "used_for": [
+    "Fuel",
+    "Turbine/Engine Technology",
+    "Equipment Manufacturer/Model"
+   ],
+   "outcome": "verified",
+   "note": "Passed with 7HA.03 and 725 MW."
+  },
+  {
+   "url": "https://www.publicpower.org/periodical/article/tva-details-recent-milestones-cumberland-combined-cycle-project",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Passed with first fire and commercial operation."
+  },
+  {
+   "url": "https://tva-azr-eastus-cdn-ep-tvawcm-prd.azureedge.net/cdn-tvawcma/docs/default-source/environment/cumberland-fossil-plant-retirement-final-eis4eeac6f0-b6bf-4843-9881-75d19ccf8ede.pdf?sfvrsn=d61f6b6f_9",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Large PDF, passed."
+  },
+  {
+   "url": "https://www.selc.org/wp-content/uploads/2026/09/001-Complaint-1.pdf",
+   "used_for": [
+    "Operator(s)"
+   ],
+   "outcome": "verified",
+   "note": "Passed."
+  },
+  {
+   "url": "https://tva.com/environment/environmental-stewardship/environmental-reviews/nepa-detail/cumberland-fossil-plant-retirement",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Says construction at the gas plant is ongoing."
+  },
+  {
+   "url": "https://www.tva.com/newsroom/articles/tva-approves-retirement-of-cumberland-replacement-of-one-unit-with-natural-gas",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "dead",
+   "note": "HTTP 404 live; Wayback snapshot from April 2025 does not show 777."
+  },
+  {
+   "url": "https://www.tva.com/environment/2026-integrated-resource-plan",
+   "used_for": [],
+   "outcome": "failed",
+   "note": "Loaded but did not name Cumberland; local saved copies of the plan were read instead."
+  },
+  {
+   "url": "https://oilandgaswatch.org/facility/rec_d4f1u5gq7easr8ra1eqg",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "failed",
+   "note": "Page is a script shell; fetch.py returned no data. The site's data calls were not traced."
+  }
+ ]
+}

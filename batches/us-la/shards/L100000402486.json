@@ -1,0 +1,57 @@
+{
+ "meta": {
+  "plant_id": "L100000402486",
+  "plant_name": "Dow St Charles Operations power station",
+  "state": "Louisiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:23:13-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401704",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (released November 24, 2026) at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists this unit as operating. Plant 50152, generators CGN1 125.8 MW, CGN2 125.8 MW, CSTG 50.0 MW and STG 22.0 MW, all status OP, sector Industrial CHP. No retirement, mothballing or planned retirement date is shown in the Operating sheet."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "I could not find a document that states Backup Power for this unit that the repo's checker could read. The state air permit viewer pages at https://edms.deq.louisiana.gov are drawn by scripts and the checker could not match text on them, and the EIA monthly table has no backup power column. The current value of no is left as it is. The unit is still listed as operating, with no planned retirement."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read from the saved file with python. The total is 323.6 MW, which matches GEM's 324."
+  }
+ ]
+}

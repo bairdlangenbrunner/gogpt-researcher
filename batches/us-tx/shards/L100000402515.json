@@ -1,0 +1,242 @@
+{
+ "meta": {
+  "plant_id": "L100000402515",
+  "plant_name": "Gregory power facility",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:30:00-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401794",
+   "unit_name": "CC1",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026, plant 55086, generators GT1A, GT1B and STG, lists sector 'IPP Non-CHP' and status operating. A plant that sells to the grid is not a backup power plant. The table does not use the words backup power, so this is an inference."
+    },
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026, plant 55086, lists generators GT1A, GT1B and STG as '(OP) Operating', operating year 2000, with no planned retirement year. No retirement, mothballing or owner change was found."
+    }
+   },
+   "not_found": [],
+   "notes": "The EIA-860M table for October 2026 still lists the three generators as operating with no planned retirement. The three nameplate ratings add up to 369.8 MW, not the 432.0 MW GEM shows. See the question on capacity."
+  },
+  {
+   "gem_unit_id": "G100001054812",
+   "unit_name": "Expansion",
+   "findings": {
+    "Status": {
+     "value": "pre-construction",
+     "refs": [
+      "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2025_12_15_Gregory_Power_Facility_87153__PSDTX877M_b054898e.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2025_12_15_Gregory_Power_Facility_87153__PSDTX877M_b054898e.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This is a Texas Commission on Environmental Quality permit review for Gregory Power Partners LLC, open at https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2025_12_15_Gregory_Power_Facility_87153__PSDTX877M_b054898e.pdf. Page 1 shows 'Received Date May 28, 2025' and page 4 says the company 'proposes to install one new GE 7F.04 combustion turbine generator'. An issued or pending permit only allows construction, so the unit stays pre-construction. I found no report that work has started.",
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2025,
+       "period": "May",
+       "sources": [
+        "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2025_12_15_Gregory_Power_Facility_87153__PSDTX877M_b054898e.pdf"
+       ],
+       "note": "the air permit amendment application was received May 28, 2025"
+      }
+     ]
+    },
+    "Capacity (MW)": {
+     "value": "207.0",
+     "refs": [
+      "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2025_12_15_Gregory_Power_Facility_87153__PSDTX877M_b054898e.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2025_12_15_Gregory_Power_Facility_87153__PSDTX877M_b054898e.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2025_12_15_Gregory_Power_Facility_87153__PSDTX877M_b054898e.pdf and go to page 4, under Project Scope. The sentence 'The CTG will have a rated output of 207 MW (CTG only)' gives the figure."
+    },
+    "Turbine/Engine Technology": {
+     "value": "combined cycle",
+     "refs": [
+      "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2025_12_15_Gregory_Power_Facility_87153__PSDTX877M_b054898e.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2025_12_15_Gregory_Power_Facility_87153__PSDTX877M_b054898e.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2025_12_15_Gregory_Power_Facility_87153__PSDTX877M_b054898e.pdf page 4, under Project Scope. It says the turbine will 'operate in combined cycle mode, including associated heat recovery steam generator (HRSG) and duct burner'."
+    },
+    "Equipment Manufacturer/Model": {
+     "value": "GE Vernova: 7F.04",
+     "refs": [
+      "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2025_12_15_Gregory_Power_Facility_87153__PSDTX877M_b054898e.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2025_12_15_Gregory_Power_Facility_87153__PSDTX877M_b054898e.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2025_12_15_Gregory_Power_Facility_87153__PSDTX877M_b054898e.pdf page 1, Project Overview. It says 'one new GE 7F.04 combustion turbine'. The permit uses the old GE name, and the current maker name is GE Vernova."
+    },
+    "Status Detail": {
+     "value": "May 2025: Gregory Power Partners LLC applied to the Texas Commission on Environmental Quality to amend air permit 87153 to add one GE 7F.04 combustion turbine in combined cycle mode. The permit review is posted at https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2025_12_15_Gregory_Power_Facility_87153__PSDTX877M_b054898e.pdf",
+     "refs": [
+      "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2025_12_15_Gregory_Power_Facility_87153__PSDTX877M_b054898e.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2025_12_15_Gregory_Power_Facility_87153__PSDTX877M_b054898e.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The application received date is on page 1 of the permit review at https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2025_12_15_Gregory_Power_Facility_87153__PSDTX877M_b054898e.pdf. This fills the undated pre-construction step."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2025_12_15_Gregory_Power_Facility_87153__PSDTX877M_b054898e.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2025_12_15_Gregory_Power_Facility_87153__PSDTX877M_b054898e.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Open https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2025_12_15_Gregory_Power_Facility_87153__PSDTX877M_b054898e.pdf page 3, Process Description. The new unit 'will operate in a similar manner to the existing units', which sell power through the grid operator. The document does not use the words backup power, so this is an inference, and the diesel generator and fire pump listed there are plant auxiliaries."
+    }
+   },
+   "not_found": [
+    "Start year",
+    "Latest Activity"
+   ],
+   "notes": "The permit review does not give a start year. The grid operator queue list shows entry 29INR0068 with an in-service date of December 2028, but that list did not pass the check, so it is not cited. The project is moving, so Latest Activity is left alone. The Texas commission environmental agency site was down, so the permit was read from the public copy already cited by GEM."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401794",
+   "concern_type": "Capacity (MW)",
+   "question": "Is 432 MW the right capacity for the existing Gregory combined cycle unit?",
+   "finding": "The EIA-860M table for October 2026 lists plant 55086 generators GT1A at 184.9 MW, GT1B at 184.9 MW and STG at 100.0 MW, which add to 369.8 MW. GEM shows 432.0 MW. The air permit review describes two turbines of about 168 MW each plus a steam turbine of up to 100 MW.",
+   "recommendation": "Check where 432 MW came from. If no source supports it, change it to 369.8 MW using the EIA-860M table for October 2026.",
+   "note": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant ID 55086, column Nameplate Capacity (MW).",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {
+    "Capacity (MW)": "369.8"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2025_12_15_Gregory_Power_Facility_87153__PSDTX877M_b054898e.pdf",
+   "used_for": [
+    "Status",
+    "Capacity (MW)",
+    "Turbine/Engine Technology",
+    "Equipment Manufacturer/Model",
+    "Status Detail",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "public copy of the Texas Commission on Environmental Quality permit review; the agency's own copy (393704-ac.pdf) was not tried because the agency was down"
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026, plant 55086, loads"
+  },
+  {
+   "url": "https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "failed",
+   "note": "page loads but 29INR0068 not found as text"
+  },
+  {
+   "url": "https://www.ercotqueue.com/project/29INR0068",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "not relevant",
+   "note": "third-party lead site, not cited"
+  }
+ ]
+}

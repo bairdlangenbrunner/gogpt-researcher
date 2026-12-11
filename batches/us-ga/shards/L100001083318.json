@@ -1,0 +1,129 @@
+{
+ "meta": {
+  "plant_id": "L100001083318",
+  "plant_name": "Georgia Power IRP CT power station 5",
+  "state": "Georgia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T23:41:03-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001094097",
+   "unit_name": "1 IRP",
+   "findings": {
+    "Status Detail": {
+     "value": "January 2025: Georgia Power filed its 2025 integrated resource plan with the Georgia Public Service Commission. The plan's capacity expansion table adds 210 MW of dual-fuel combustion turbine capacity in 2038. The plan names no site.",
+     "refs": [
+      "https://psc.ga.gov/search/facts-document/?documentId=221233"
+     ],
+     "verifications": [
+      {
+       "url": "https://psc.ga.gov/search/facts-document/?documentId=221233",
+       "ok": true,
+       "contains_value": true,
+       "name_found": false
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Open the Georgia Power 2025 integrated resource plan filing at https://psc.ga.gov/search/facts-document/?documentId=221233. It is the commission's record of the plan filed on January 31, 2025 in docket 56002. The plan is a zip file. Inside it, open Technical Appendix Volume 2, then the Resource Mix Study folder, then the workbook Capacity Expansion Plans - 2025 IRP.xlsx, and the tab 111-MG0 GPC.\n\nStatus and date:\n- In that tab, the column CT w/ SCR in the incremental block, row 2038, shows 210 MW. GEM holds this as the unit. It is a generic resource in the plan, not a named site.\n- The filing date of January 31, 2025 is the first dated step for this announced unit. The Georgia Power second errata letter in the same docket says: 'On January 31, 2025, Georgia Power Company filed its 2025 Integrated Resource Plan'.",
+     "milestones": [
+      {
+       "status": "announced",
+       "year": 2025,
+       "period": "January",
+       "sources": [
+        "https://psc.ga.gov/search/facts-document/?documentId=221233"
+       ],
+       "note": "Georgia Power filed the 2025 integrated resource plan on January 31, 2025 and the plan lists this combustion turbine resource."
+      }
+     ]
+    },
+    "Equipment Manufacturer/Model": {
+     "value": "not found",
+     "refs": [
+      "https://psc.ga.gov/search/facts-document/?documentId=221233"
+     ],
+     "verifications": [
+      {
+       "url": "https://psc.ga.gov/search/facts-document/?documentId=221233",
+       "ok": true,
+       "contains_value": true,
+       "name_found": false
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Open the Georgia Power 2025 integrated resource plan filing at https://psc.ga.gov/search/facts-document/?documentId=221233. It is the commission's record of the plan filed on January 31, 2025 in docket 56002. The plan is a zip file. Inside it, open Technical Appendix Volume 2, then the Resource Mix Study folder, then the workbook Capacity Expansion Plans - 2025 IRP.xlsx, and the tab 111-MG0 GPC.\n\nTurbine make and model:\n- I read the Technology Screening document in Technical Appendix Volume 2 and the plan's Main Document. The entry for a combustion turbine with selective catalytic reduction describes a generic simple cycle two unit block, burning oil in winter. Its output and heat rate cells read REDACTED.\n- No manufacturer or model is named anywhere, so the value stays not found. This finding records the plan as the place searched."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://psc.ga.gov/search/facts-document/?documentId=221233"
+     ],
+     "verifications": [
+      {
+       "url": "https://psc.ga.gov/search/facts-document/?documentId=221233",
+       "ok": true,
+       "contains_value": true,
+       "name_found": false
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Open the Georgia Power 2025 integrated resource plan filing at https://psc.ga.gov/search/facts-document/?documentId=221233. It is the commission's record of the plan filed on January 31, 2025 in docket 56002. The plan is a zip file. Inside it, open Technical Appendix Volume 2, then the Resource Mix Study folder, then the workbook Capacity Expansion Plans - 2025 IRP.xlsx, and the tab 111-MG0 GPC.\n\nBackup power:\n- The Technology Screening document in Volume 2 says combustion turbines can be applied as peaking capacity. This unit is a grid resource in the utility's capacity expansion plan, not a backup unit at a customer site.\n- So the value no is supported."
+    }
+   },
+   "not_found": [
+    "City",
+    "Operator(s)",
+    "Latitude",
+    "Longitude"
+   ],
+   "notes": "This is a generic placeholder resource from Georgia Power's 2025 plan. The plan table confirms 210 MW in 2038, as GEM shows, so capacity and start year are unchanged. No site, turbine maker, city or operator is named in the plan. The certification filing in docket 56003 covers capacity needs for 2029 to 2031 and does not name this later resource. Latest Activity is left alone because the plan was filed in January 2025, less than two years ago."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001094097",
+   "concern_type": "location",
+   "question": "Should the point for IRP CT power station 5 stay approximate?",
+   "finding": "The 2025 plan lists this combustion turbine only as a generic resource in the workbook at https://psc.ga.gov/search/facts-document/?documentId=221233. No address, county or site is given, so the point at 33.93532,-84.53951 could not be checked.",
+   "recommendation": "Leave the coordinates as they are and keep the location approximate until a certification or air permit filing names a site.",
+   "note": "I searched the plan's Main Document, the Resource Mix Study workbook, the Technology Screening document and the certification filings. None names a site for this resource. No satellite look was done because there is no stated parcel to look at.",
+   "refs": [
+    "https://psc.ga.gov/search/facts-document/?documentId=221233"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://psc.ga.gov/search/facts-document/?documentId=221233",
+   "used_for": [
+    "Status Detail",
+    "Equipment Manufacturer/Model",
+    "Backup Power",
+    "Capacity (MW)",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "The page loads. The zip behind it was downloaded with curl and the workbook tab 111-MG0 GPC read by hand."
+  },
+  {
+   "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221233/102406",
+   "used_for": [
+    "download"
+   ],
+   "outcome": "not relevant",
+   "note": "The verifier cannot read the zip, so this address is not cited. The same file was downloaded with curl and read by hand."
+  }
+ ]
+}

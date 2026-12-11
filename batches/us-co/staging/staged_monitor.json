@@ -1,0 +1,362 @@
+{
+  "meta": {
+    "lane": "monitor",
+    "scope": {
+      "country": "United States",
+      "state": "Colorado",
+      "postal": "co",
+      "kind": "state",
+      "slug": "colorado",
+      "quarter": "q4-2026",
+      "csv": "scripts/gem_export_gogpt_scoped.csv"
+    },
+    "generated": "2026-12-10T13:58:58-05:00",
+    "mode": "update",
+    "counts": {
+      "records": 9
+    }
+  },
+  "records": [
+    {
+      "plant_name": "Ray Nixon Power Plant gas turbines GT1 and GT2",
+      "gem_plant_id": "L100000103814",
+      "watch_case": "under_threshold",
+      "recheck_by": "2027-12",
+      "monitor_kind": "new_to_tracker",
+      "irp": true,
+      "owner": "City of Colorado Springs (Colorado) [100%]",
+      "capacity_mw": "75.6",
+      "refs": {
+        "links": [
+          "https://www.csu.org/hubfs/Document-Library/EIRP.pdf",
+          "https://www.power-eng.com/gas/turbines/cogeneration-distributed-generation-and-peak-shaving-drive-the-market-for-small-gas-turbines/",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.csu.org/hubfs/Document-Library/EIRP.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Colorado Springs Utilities 2026 Electric Integrated Resource Plan, page 29, Table 4-1: Nixon Unit 2 and Nixon Unit 3, Combustion Turbine, 33 MW each, retiring 2054. Page 59 says two gas turbines were added at the Ray Nixon plant in 1999, 66 MW in all."
+        },
+        {
+          "url": "https://www.power-eng.com/gas/turbines/cogeneration-distributed-generation-and-peak-shaving-drive-the-market-for-small-gas-turbines/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Power Engineering article on small gas turbines. It says Colorado Springs Utilities bought two used General Electric Frame 6B turbines in December 1998 and installed them at its Nixon plant near Fountain, in commercial operation July 6, 1999."
+        },
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "EIA monthly generator file for October 2026, sheet Operating, plant 8219 Ray D Nixon, generators GT1 and GT2: 37.8 MW each, Natural Gas Fired Combustion Turbine, operating July 1999."
+        }
+      ],
+      "researcher_notes": "The Ray Nixon plant has two gas turbines from 1999 that GEM does not list: GT1 and GT2 in the EIA file at 37.8 MW each, Units 2 and 3 at 33 MW each in the utility's 2026 plan. A Power Engineering article says they are General Electric Frame 6B machines, which are heavy frame turbines, not aeroderivative units or engines. Each is under 50 MW, and frame turbines are not summed into a set, so they stay off the tracker. The plan keeps them until 2054. Recheck if either is uprated or a new turbine is added at Nixon. Local records: the City of Colorado Springs council and planning commission agendas from November and December 2026 (seven files) do not name the Nixon turbines, and El Paso County's commission records answer Access Denied. The turbines have run since 1999, so no new local approval is expected.",
+      "record_id": "us-co:plant:monitor-1",
+      "country": "United States",
+      "fields": {},
+      "monitor_reason": "The Ray Nixon plant has two gas turbines from 1999 that GEM does not list: GT1 and GT2 in the EIA file at 37.8 MW each, Units 2 and 3 at 33 MW each in the utility's 2026 plan."
+    },
+    {
+      "plant_name": "CoreSite DE3 Denver Data Center power station",
+      "gem_plant_id": "",
+      "watch_case": "under_threshold",
+      "recheck_by": "2027-06",
+      "monitor_kind": "new_to_tracker",
+      "irp": false,
+      "owner": "CoreSite Real Estate DE3, LLC",
+      "capacity_mw": "49.0",
+      "refs": {
+        "links": [
+          "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AWjz9w5jnav9GH3q5HxKmIpjwvLVnrflS%C3%89x%C3%89fiOfGm6bPfnenQzgcu1DKsCWN0FyWR36GpN4XCdtGdQB6ev8jgs%3D/",
+          "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/Ae2Tt9KpZLbz6iomWjdUFjfaXxWty%C3%89qQd1aaUAH2994QAuBffBkKVOm%C3%81JhM%C3%89oqLjrTJBAWHp70Jtsc0QUnQUH4M%3D/",
+          "https://www.powersystems.rehlko.com/sea/wp-content/uploads/kd3500.pdf",
+          "https://coloradosun.com/2026/06/18/colorado-data-center-update-pollution-protests-moratoriums/"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AWjz9w5jnav9GH3q5HxKmIpjwvLVnrflS%C3%89x%C3%89fiOfGm6bPfnenQzgcu1DKsCWN0FyWR36GpN4XCdtGdQB6ev8jgs%3D/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "A Colorado construction permit, number 24DE0836, issuance 1 of July 17, 2025, on page 1: fourteen diesel fueled Kohler KD3500 engines, 5,040 horsepower each, at 4900 North Race Street, Denver, issued to CoreSite Real Estate DE3, LLC."
+        },
+        {
+          "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/Ae2Tt9KpZLbz6iomWjdUFjfaXxWty%C3%89qQd1aaUAH2994QAuBffBkKVOm%C3%81JhM%C3%89oqLjrTJBAWHp70Jtsc0QUnQUH4M%3D/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "A notice of startup received September 4, 2026 for permit 24DE0836 listing six Kohler KD3500 engines with start up on August 21, 2026."
+        },
+        {
+          "url": "https://www.powersystems.rehlko.com/sea/wp-content/uploads/kd3500.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "A manufacturer specification sheet for the Kohler KD3500 generator set. It gives a 60 hertz standby rating of 3500 kilowatts."
+        },
+        {
+          "url": "https://coloradosun.com/2026/06/18/colorado-data-center-update-pollution-protests-moratoriums/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "A Colorado Sun article of June 18, 2026. It says the three phase CoreSite campus would draw 65 to 75 megawatts when fully built and would draw from the Xcel grid."
+        }
+      ],
+      "researcher_notes": "CoreSite is building a data center at 4900 North Race Street in Denver. The Colorado construction permit 24DE0836 allows fourteen Kohler KD3500 diesel engines. The permit gives horsepower only. The Kohler specification sheet gives 3,500 kilowatts standby for the KD3500, so fourteen engines add up to 49.0 megawatts, just under the 50 megawatt line. A notice of startup shows six of the fourteen engines began operating on August 21, 2026. The Colorado Sun says the full campus is three phases and would draw 65 to 75 megawatts from the Xcel grid. A later permit for more engines would put the site over the line, so the watch date is June 2027. Searched the state air permit records for every CoreSite filing in 2026, 2025 and 2024 and the City and County of Denver council and committee agendas in Legistar from June to December 2026 (twelve files); no second permit was found.",
+      "record_id": "us-co:plant:monitor-2",
+      "country": "United States",
+      "fields": {},
+      "monitor_reason": "CoreSite is building a data center at 4900 North Race Street in Denver."
+    },
+    {
+      "plant_name": "GlobalAI Windsor data center",
+      "gem_plant_id": "",
+      "watch_case": "no_generation",
+      "recheck_by": "2027-03",
+      "monitor_kind": "new_to_tracker",
+      "irp": false,
+      "owner": "Global AI",
+      "capacity_mw": "",
+      "refs": {
+        "links": [
+          "https://www.kunc.org/news/2026-09-12/weld-county-commissioners-approve-permit-for-global-ai-data-center"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.kunc.org/news/2026-09-12/weld-county-commissioners-approve-permit-for-global-ai-data-center",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "A KUNC report of September 12, 2026 says Weld County commissioners approved the Global AI data center permit, that Poudre Valley Rural Electric Association is prepared to deliver 35 megawatts, that the data center is expected to start at 27.5 megawatts in its first phase and that generators would be used only in emergencies."
+        }
+      ],
+      "researcher_notes": "Weld County commissioners approved a permit for a 41 acre data center on the former Carestream site near Windsor. The KUNC report says the power comes from Poudre Valley Rural Electric Association, 35 megawatts offered and 27.5 megawatts in the first phase, and that the owner's lawyer said generators would be used only in emergencies. No on site gas or diesel fleet is named, so no generation is listed. The Weld County air permit portal and the county notices were searched for a generator permit for this site and none was found. Recheck the county and state records in March 2027 in case a generator permit is filed.",
+      "record_id": "us-co:plant:monitor-3",
+      "country": "United States",
+      "fields": {},
+      "monitor_reason": "Weld County commissioners approved a permit for a 41 acre data center on the former Carestream site near Windsor."
+    },
+    {
+      "plant_name": "Westbridge Fontus data centre",
+      "gem_plant_id": "",
+      "watch_case": "no_generation",
+      "recheck_by": "2027-06",
+      "monitor_kind": "new_to_tracker",
+      "irp": false,
+      "owner": "Westbridge Renewable Energy",
+      "capacity_mw": "",
+      "refs": {
+        "links": [
+          "https://www.prnewswire.com/news-releases/westbridge-renewable-energy-announces-launch-of-first-data-centre-project-fontus-a-380-mw-strategic-hub-in-colorado-302500043.html"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.prnewswire.com/news-releases/westbridge-renewable-energy-announces-launch-of-first-data-centre-project-fontus-a-380-mw-strategic-hub-in-colorado-302500043.html",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Westbridge Renewable Energy news release of July 2025: Fontus Data Centre Project, Colorado, 380+ MW, land secured, grid and natural gas interconnection process underway."
+        }
+      ],
+      "researcher_notes": "Westbridge Renewable Energy announced Fontus, a data center of 380 MW or more somewhere in Colorado, in a July 2025 news release. The release says a grid and a natural gas connection are being sought, but it names no generating plant, no county and no generator count. The 380 MW is the data center's load, not a power plant. The state air permit records listed through December 10, 2026 hold no Westbridge or Fontus filing, and the county records read name no Fontus site. The energynews.pro copy of the story is behind a bot check and the Cleanview page lacks the size, so the release itself is cited. Recheck for an air permit or a county application.",
+      "record_id": "us-co:plant:monitor-4",
+      "country": "United States",
+      "fields": {},
+      "monitor_reason": "Westbridge Renewable Energy announced Fontus, a data center of 380 MW or more somewhere in Colorado, in a July 2025 news release."
+    },
+    {
+      "plant_name": "Xcel Bid 134 Weld County gas project",
+      "gem_plant_id": "",
+      "watch_case": "not_committed",
+      "recheck_by": "2027-03",
+      "monitor_kind": "new_to_tracker",
+      "irp": false,
+      "owner": "",
+      "capacity_mw": "190",
+      "refs": {
+        "links": [
+          "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1056909&p_session_id=",
+          "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1057951&p_session_id="
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1056909&p_session_id=",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Colorado commission decision C26-0081 of February 5, 2026 on the near-term procurement. Paragraphs 63 to 64 and 80 approve Bid 099, a 200 MW company-owned gas project in Weld County. Paragraphs 81 and 82 order option payments on Bid 134, a 190 MW purchase agreement gas project."
+        },
+        {
+          "url": "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1057951&p_session_id=",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Appendix A, revision 3 of the near-term procurement bid list. It lists the gas bids by number, size, county and in-service date: 134 at 190 MW in Weld County, 137 and 138 at 200 MW in La Plata County, 058 at 188 MW in Pueblo County, and 145 and 147 at 50.3 MW in Morgan County. Bidder names are redacted."
+        }
+      ],
+      "researcher_notes": "Bid 134 is a 190 MW gas project in Weld County offered to Xcel as a purchase agreement. Appendix A of the near-term procurement lists it with Weld County as the place and 190 MW as the size. In commission decision C26-0081 of February 5, 2026, paragraphs 81 and 82, the commission ordered option payments of 3 million dollars a year so the developer stays exclusive to Xcel, but it did not approve the project. The bidder name is redacted in every public document I read, so there is no owner and no site. Recheck after the Phase 2 results of the Just Transition Solicitation reach the commission in early 2027.",
+      "record_id": "us-co:plant:monitor-5",
+      "country": "United States",
+      "fields": {},
+      "monitor_reason": "Bid 134 is a 190 MW gas project in Weld County offered to Xcel as a purchase agreement."
+    },
+    {
+      "plant_name": "Xcel Bids 137 and 138 La Plata County gas projects",
+      "gem_plant_id": "",
+      "watch_case": "not_committed",
+      "recheck_by": "2027-03",
+      "monitor_kind": "new_to_tracker",
+      "irp": false,
+      "owner": "",
+      "capacity_mw": "200",
+      "refs": {
+        "links": [
+          "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1057951&p_session_id=",
+          "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1056909&p_session_id="
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1057951&p_session_id=",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Appendix A, revision 3 of the near-term procurement bid list. It lists the gas bids by number, size, county and in-service date: 134 at 190 MW in Weld County, 137 and 138 at 200 MW in La Plata County, 058 at 188 MW in Pueblo County, and 145 and 147 at 50.3 MW in Morgan County. Bidder names are redacted."
+        },
+        {
+          "url": "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1056909&p_session_id=",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Colorado commission decision C26-0081 of February 5, 2026 on the near-term procurement. Paragraphs 63 to 64 and 80 approve Bid 099, a 200 MW company-owned gas project in Weld County. Paragraphs 81 and 82 order option payments on Bid 134, a 190 MW purchase agreement gas project."
+        }
+      ],
+      "researcher_notes": "Appendix A of the near-term procurement lists Bids 137 and 138 as two 200 MW gas purchase agreement bids in La Plata County with an in-service date of December 31, 2028. Decision C26-0081 of February 5, 2026 did not select either bid. Bidder names are redacted, so no owner or site is public. Recheck after the early 2027 Phase 2 results.",
+      "record_id": "us-co:plant:monitor-6",
+      "country": "United States",
+      "fields": {},
+      "monitor_reason": "Appendix A of the near-term procurement lists Bids 137 and 138 as two 200 MW gas purchase agreement bids in La Plata County with an in-service date of December 31, 2028."
+    },
+    {
+      "plant_name": "Xcel Bid 058 Pueblo County gas project",
+      "gem_plant_id": "",
+      "watch_case": "not_committed",
+      "recheck_by": "2027-03",
+      "monitor_kind": "new_to_tracker",
+      "irp": false,
+      "owner": "",
+      "capacity_mw": "188",
+      "refs": {
+        "links": [
+          "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1057951&p_session_id=",
+          "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1054340&p_session_id="
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1057951&p_session_id=",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Appendix A, revision 3 of the near-term procurement bid list. It lists the gas bids by number, size, county and in-service date: 134 at 190 MW in Weld County, 137 and 138 at 200 MW in La Plata County, 058 at 188 MW in Pueblo County, and 145 and 147 at 50.3 MW in Morgan County. Bidder names are redacted."
+        },
+        {
+          "url": "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1054340&p_session_id=",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Xcel's near-term procurement report, revision 1. Page 22 says at 200 MW nameplate Bid 099 is the only thermal project in the portfolio. The footnote on page 16 says the Just Transition base plan low-load case adds 1,400 MW of gas combustion turbines."
+        }
+      ],
+      "researcher_notes": "Appendix A of the near-term procurement lists Bid 058 as a 188 MW gas bid in Pueblo County with an in-service date of December 1, 2029. Page 55 of Xcel's near-term procurement report says the Pueblo thermal bids carry gas supply risk. The commission did not select it in decision C26-0081. The bidder is redacted. Recheck after the early 2027 Phase 2 results.",
+      "record_id": "us-co:plant:monitor-7",
+      "country": "United States",
+      "fields": {},
+      "monitor_reason": "Appendix A of the near-term procurement lists Bid 058 as a 188 MW gas bid in Pueblo County with an in-service date of December 1, 2029."
+    },
+    {
+      "plant_name": "Black Hills Colorado Electric 2026 plan gas resource",
+      "gem_plant_id": "",
+      "watch_case": "not_committed",
+      "recheck_by": "2027-06",
+      "monitor_kind": "new_to_tracker",
+      "irp": true,
+      "owner": "Black Hills Colorado Electric [100%]",
+      "capacity_mw": "126",
+      "refs": {
+        "links": [
+          "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1074581&p_session_id=",
+          "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1074561&p_session_id="
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1074581&p_session_id=",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Black Hills Colorado Electric Ready to Serve Plan, the 2026 Electric Resource Plan in docket 26A-0333E. Page 17 says about 125 MW of firm dispatchable natural gas is needed. Page 130 says the preferred portfolio builds 126 MW of natural gas. Pages 64 to 65 describe the Pueblo Airport turbines."
+        },
+        {
+          "url": "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1074561&p_session_id=",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Black Hills application for the 2026 Electric Resource Plan and Clean Energy Plan, docket 26A-0333E. It says the plan adds about 424 megawatts of new resources."
+        }
+      ],
+      "researcher_notes": "The Black Hills Ready to Serve Plan, filed September 11, 2026 in docket 26A-0333E, says on page 17 that the utility needs about 125 MW of firm dispatchable natural gas. Page 130 says the preferred Clean Energy Plan portfolio builds 126 MW of natural gas, 200 MW of storage and 98 MW of wind, and that every scenario that allows gas selects up to 200 MW. No site is named. The gas will be bid in a later all-source request for proposals. Table 5-5 on pages 73 and 74 lists the technology options: a 163 MW two-by-one LM6000 plant, an 81 MW one-by-one plant, a 45 MW single turbine, an 18 MW engine plant and a 100 MW brownfield combined cycle. Recheck when the commission acts on the plan and the request for proposals names bids.",
+      "record_id": "us-co:plant:monitor-8",
+      "country": "United States",
+      "fields": {},
+      "monitor_reason": "The Black Hills Ready to Serve Plan, filed September 11, 2026 in docket 26A-0333E, says on page 17 that the utility needs about 125 MW of firm dispatchable natural gas."
+    },
+    {
+      "plant_name": "Tri-State West Colorado gas back-up bid GG-0005-1-wco",
+      "gem_plant_id": "",
+      "watch_case": "not_committed",
+      "recheck_by": "2027-06",
+      "monitor_kind": "new_to_tracker",
+      "irp": true,
+      "owner": "Tri-State Generation and Transmission Association [100%]",
+      "capacity_mw": "181.3",
+      "refs": {
+        "links": [
+          "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1038782&p_session_id=",
+          "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1068999&p_session_id="
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1038782&p_session_id=",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Tri-State 2023 Electric Resource Plan Phase II report. Table 69 on page 53 gives the preferred portfolio 4 (FLEXSR) with 307 MW of gas. Table 134 on page 87 lists the only gas back-up bid, GG-0005-1-wco, four 45.325 MW combustion turbines, 181.3 MW, West Colorado, 2030."
+        },
+        {
+          "url": "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1068999&p_session_id=",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Tri-State status update filed June 30, 2026 in docket 23A-0585E. It reports no further contracts and refers to the 2027 Electric Resource Plan."
+        }
+      ],
+      "researcher_notes": "Table 134 on page 87 of Tri-State's 2023 Electric Resource Plan Phase II report lists the only gas back-up bid, GG-0005-1-wco, as four 45.325 MW combustion turbines, 181.3 MW in all, in the West Colorado region for 2030. Tri-State did not model a larger pool because only one back-up bid was available. The status updates of June 30 and October 30, 2026 say no further contracts were signed and back-up bids are delayed. No site or owner is named. Recheck when Tri-State files its 2027 plan, due by December 1, 2027 under decision C26-0785.",
+      "record_id": "us-co:plant:monitor-9",
+      "country": "United States",
+      "fields": {},
+      "monitor_reason": "Table 134 on page 87 of Tri-State's 2023 Electric Resource Plan Phase II report lists the only gas back-up bid, GG-0005-1-wco, as four 45.325 MW combustion turbines, 181.3 MW in all, in the West Colorado region for 2030."
+    }
+  ]
+}

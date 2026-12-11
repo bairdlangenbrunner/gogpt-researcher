@@ -1,0 +1,919 @@
+{
+ "meta": {
+  "task": "in-queues-miso",
+  "model": "claude-sonnet-5-5",
+  "generated": "2026-12-10T22:53:48",
+  "done": true,
+  "urls_attempted": 12,
+  "urls_verified": 11,
+  "searched": [
+   "Downloaded the MISO queue JSON (https://www.misoenergy.org/api/giqueue/getprojects, 4,124 rows) and read the row of each of the 75 requests; the fuel and facility type fields are blank for 329 of 415 requests in the DPP-2026 cycle.",
+   "Read the interconnection.fyi MISO cluster pages for DPP-2026 (central, south, west, east ATC) and DPP-2025 (central, south); they show no generation type for the hidden-fuel requests.",
+   "Searched the commission filings already downloaded for the 75 queue numbers and found J3084, J3604, R1011, R1021, R1022, R1024 and S1026 named in cause 45840, 46344, 45604 and 46394 and in AES Indiana's 2025 resource plan.",
+   "Read Duke Energy Indiana's Exhibit 25 in cause 46193 on how the Cayuga combined cycle project uses the replacement generator process and a 500 MW request in the 2023 queue cycle.",
+   "Searched the web for new gas projects of Duke Energy Indiana, NIPSCO, Hoosier Energy, CenterPoint Energy Indiana South and AES Indiana that match the sizes and dates of the hidden-fuel requests; none named a queue number.",
+   "Read Hoosier Energy's 2026 resource plan reliability report for the Heartland Industrial Park data center and the new gas in its portfolios.",
+   "Checked every GEM Indiana plant for a MISO queue number in its notes; only Anderson and Merom Unit 3 cite the MISO fast track list."
+  ]
+ },
+ "newplants": [
+  {
+   "plant_name": "Sullivan Petersburg-Sullivan 345 kV gas turbine power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Indiana",
+    "Local area (taluk, county)": "Sullivan",
+    "Other Name(s)": "MISO J3331; MISO J4021",
+    "Latitude": "39.0970",
+    "Longitude": "-87.4056",
+    "Location accuracy": "approximate"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.misoenergy.org/api/giqueue/getprojects"
+    ],
+    "links": [
+     "https://www.misoenergy.org/api/giqueue/getprojects"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.misoenergy.org/api/giqueue/getprojects",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "MISO queue file, the open JSON the queue page calls. The rows named in the notes give the county and the point of interconnection line that place the plant."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2024",
+     "period": "April",
+     "sources": [
+      "https://www.misoenergy.org/api/giqueue/getprojects"
+     ]
+    }
+   ],
+   "not_found": {
+    "City": "The queue rows give a county and a line, not a town.",
+    "Start year": "Searched the queue rows, the commission's case list, the resource plans on file and news; the queue gives a requested in-service date that is a study date, not a plan, so no start year is entered.",
+    "Owner(s)": "Searched the MISO queue rows, the commission's case list and filings, the resource plans on file and news. MISO names only the transmission owner of the line, not the company that asked for the connection, so the owner is left blank."
+   },
+   "researcher_notes": "Two requests in the MISO queue file ask to connect a 470 MW gas simple cycle combustion turbine each in Sullivan County at the Petersburg to Sullivan 345 kV line, J3331 (queued April 17, 2024) and J4021 (queued May 27, 2025). AES Indiana is shown as the transmission owner, not the developer, so the owner is blank. The point is the Sullivan town center, which is only a guess within the county, so the accuracy is approximate. Unit J3331 is the first request and unit J4021 the second. They may be one project entered twice. Not the Maple Creek plant, whose requests are J3084 and J3604.",
+   "action": "Create the plant Sullivan Petersburg-Sullivan 345 kV gas turbine power station in Sullivan County with two gas turbine units of 470 MW each, status announced, owner blank.",
+   "units": [
+    {
+     "unit_name": "J3331",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "470.0"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.misoenergy.org/api/giqueue/getprojects"
+      ],
+      "Status Data Source": [
+       "https://www.misoenergy.org/api/giqueue/getprojects"
+      ],
+      "Capacity Data Source": [
+       "https://www.misoenergy.org/api/giqueue/getprojects"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.misoenergy.org/api/giqueue/getprojects"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.misoenergy.org/api/giqueue/getprojects",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "MISO queue file, the open JSON the queue page calls. Row for project J3331: transmission owner INDIANAPOLIS POWER & LIGHT COMPANY, county Sullivan, fuel Gas, Combustion Turbine (Simple Cycle), 470.0 MW, point of interconnection Petersburg - Sullivan (AEP/PJM) 345.0kV, queued 2024-04-17, in service date 2028-05-01, stage DPP-2023 / Phase 2, status Active."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2024",
+       "period": "April",
+       "sources": [
+        "https://www.misoenergy.org/api/giqueue/getprojects"
+       ]
+      }
+     ],
+     "researcher_notes": "In the MISO queue file the row for J3331 gives summer net MW 470, fuel Gas, facility type Combustion Turbine (Simple Cycle), queue date 2024-04-17. The row is the only source. The queue date is used as the announcement date."
+    },
+    {
+     "unit_name": "J4021",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "470.0"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.misoenergy.org/api/giqueue/getprojects"
+      ],
+      "Status Data Source": [
+       "https://www.misoenergy.org/api/giqueue/getprojects"
+      ],
+      "Capacity Data Source": [
+       "https://www.misoenergy.org/api/giqueue/getprojects"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.misoenergy.org/api/giqueue/getprojects"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.misoenergy.org/api/giqueue/getprojects",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "MISO queue file, the open JSON the queue page calls. Row for project J4021: transmission owner INDIANAPOLIS POWER & LIGHT COMPANY, county Sullivan, fuel Gas, Combustion Turbine (Simple Cycle), 470.0 MW, point of interconnection Petersburg - Sullivan (AEP/PJM) 345.0kV, queued 2025-05-27, in service date 2028-12-31, stage DPP-2026, status Active."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2025",
+       "period": "May",
+       "sources": [
+        "https://www.misoenergy.org/api/giqueue/getprojects"
+       ]
+      }
+     ],
+     "researcher_notes": "In the MISO queue file the row for J4021 gives summer net MW 470, fuel Gas, facility type Combustion Turbine (Simple Cycle), queue date 2025-05-27. The row is the only source. The queue date is used as the announcement date."
+    }
+   ],
+   "record_id": "us-in:new:sullivan-petersburg-sullivan-345-kv-gas-turbine-power-station"
+  },
+  {
+   "plant_name": "Sullivan Petersburg-Sullivan 345 kV combined cycle power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Indiana",
+    "Local area (taluk, county)": "Sullivan",
+    "Other Name(s)": "MISO J4005",
+    "Latitude": "39.0970",
+    "Longitude": "-87.4056",
+    "Location accuracy": "approximate"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.misoenergy.org/api/giqueue/getprojects"
+    ],
+    "links": [
+     "https://www.misoenergy.org/api/giqueue/getprojects"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.misoenergy.org/api/giqueue/getprojects",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "MISO queue file, the open JSON the queue page calls. The rows named in the notes give the county and the point of interconnection line that place the plant."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2025",
+     "period": "May",
+     "sources": [
+      "https://www.misoenergy.org/api/giqueue/getprojects"
+     ]
+    }
+   ],
+   "not_found": {
+    "City": "The queue rows give a county and a line, not a town.",
+    "Start year": "Searched the queue rows, the commission's case list, the resource plans on file and news; the queue gives a requested in-service date that is a study date, not a plan, so no start year is entered.",
+    "Owner(s)": "Searched the MISO queue rows, the commission's case list and filings, the resource plans on file and news. MISO names only the transmission owner of the line, not the company that asked for the connection, so the owner is left blank."
+   },
+   "researcher_notes": "One request in the MISO queue file, J4005 (queued May 1, 2025), asks to connect a 500 MW gas combined cycle in Sullivan County at the Petersburg to Sullivan 345 kV line, requested in service February 29, 2028. Hoosier Energy is shown as the transmission owner, not the developer, so the owner is blank. The point is the Sullivan town center, only a guess within the county.",
+   "action": "Create the plant Sullivan Petersburg-Sullivan 345 kV combined cycle power station in Sullivan County with one combined cycle unit of 500 MW, status announced, owner blank.",
+   "units": [
+    {
+     "unit_name": "J4005",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "combined cycle",
+      "Capacity (MW)": "500.0"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.misoenergy.org/api/giqueue/getprojects"
+      ],
+      "Status Data Source": [
+       "https://www.misoenergy.org/api/giqueue/getprojects"
+      ],
+      "Capacity Data Source": [
+       "https://www.misoenergy.org/api/giqueue/getprojects"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.misoenergy.org/api/giqueue/getprojects"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.misoenergy.org/api/giqueue/getprojects",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "MISO queue file, the open JSON the queue page calls. Row for project J4005: transmission owner HOOSIER ENERGY, county Sullivan, fuel Gas, Combined Cycle, 500.0 MW, point of interconnection Petersburg - Sullivan (AEP/PJM) 345.0kV, queued 2025-05-01, in service date 2028-02-29, stage DPP-2025 / Phase 1, status Active."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2025",
+       "period": "May",
+       "sources": [
+        "https://www.misoenergy.org/api/giqueue/getprojects"
+       ]
+      }
+     ],
+     "researcher_notes": "In the MISO queue file the row for J4005 gives summer net MW 500, fuel Gas, facility type Combined Cycle, queue date 2025-05-01. The row is the only source. The queue date is used as the announcement date."
+    }
+   ],
+   "record_id": "us-in:new:sullivan-petersburg-sullivan-345-kv-combined-cycle-power-station"
+  },
+  {
+   "plant_name": "Morgan Petersburg-Thompson 345 kV power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Indiana",
+    "Local area (taluk, county)": "Morgan",
+    "Other Name(s)": "MISO J3666",
+    "Latitude": "39.4279",
+    "Longitude": "-86.4284",
+    "Location accuracy": "approximate"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.misoenergy.org/api/giqueue/getprojects"
+    ],
+    "links": [
+     "https://www.misoenergy.org/api/giqueue/getprojects"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.misoenergy.org/api/giqueue/getprojects",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "MISO queue file, the open JSON the queue page calls. The rows named in the notes give the county and the point of interconnection line that place the plant."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2024",
+     "period": "April",
+     "sources": [
+      "https://www.misoenergy.org/api/giqueue/getprojects"
+     ]
+    }
+   ],
+   "not_found": {
+    "City": "The queue rows give a county and a line, not a town.",
+    "Start year": "Searched the queue rows, the commission's case list, the resource plans on file and news; the queue gives a requested in-service date that is a study date, not a plan, so no start year is entered.",
+    "Owner(s)": "Searched the MISO queue rows, the commission's case list and filings, the resource plans on file and news. MISO names only the transmission owner of the line, not the company that asked for the connection, so the owner is left blank."
+   },
+   "researcher_notes": "One request in the MISO queue file, J3666 (queued April 17, 2024), asks to connect a 263.7 MW gas simple cycle combustion turbine in Morgan County at the Petersburg to Thompson 345 kV line, requested in service September 30, 2028. AES Indiana is shown as the transmission owner, not the developer, so the owner is blank. The point is the Martinsville town center, only a guess within the county.",
+   "action": "Create the plant Morgan Petersburg-Thompson 345 kV power station in Morgan County with one gas turbine unit of 263.7 MW, status announced, owner blank.",
+   "units": [
+    {
+     "unit_name": "J3666",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "263.7"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.misoenergy.org/api/giqueue/getprojects"
+      ],
+      "Status Data Source": [
+       "https://www.misoenergy.org/api/giqueue/getprojects"
+      ],
+      "Capacity Data Source": [
+       "https://www.misoenergy.org/api/giqueue/getprojects"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.misoenergy.org/api/giqueue/getprojects"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.misoenergy.org/api/giqueue/getprojects",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "MISO queue file, the open JSON the queue page calls. Row for project J3666: transmission owner INDIANAPOLIS POWER & LIGHT COMPANY, county Morgan, fuel Gas, Combustion Turbine (Simple Cycle), 263.7 MW, point of interconnection Petersburg - Thompson 345.0kV, queued 2024-04-17, in service date 2028-09-30, stage DPP-2023 / Phase 2, status Active."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2024",
+       "period": "April",
+       "sources": [
+        "https://www.misoenergy.org/api/giqueue/getprojects"
+       ]
+      }
+     ],
+     "researcher_notes": "In the MISO queue file the row for J3666 gives summer net MW 263.7, fuel Gas, facility type Combustion Turbine (Simple Cycle), queue date 2024-04-17. The row is the only source. The queue date is used as the announcement date."
+    }
+   ],
+   "record_id": "us-in:new:morgan-petersburg-thompson-345-kv-power-station"
+  }
+ ],
+ "newunits": [],
+ "monitor": [],
+ "qa": [],
+ "coverage": {
+  "sources": {
+   "miso-queue": {
+    "status": "searched",
+    "how": "Downloaded the open JSON the MISO queue page calls (api/giqueue/getprojects) and read the row of each of the 75 MISO requests the queue harvest listed; matched rows to commission filings by queue number.",
+    "found": "{'already_in_gem': 7, 'not_gas_or_oil': 4, 'add': 4, 'fuel_not_published': 60}. Three new plants hold four adds; seven requests tie to Maple Creek, Cayuga and Brown plants GEM already lists; four are solar or battery projects; the other requests have no fuel shown by MISO.",
+    "read": [
+     "https://www.misoenergy.org/api/giqueue/getprojects",
+     "https://www.interconnection.fyi/clusters/miso/dpp-2026%20central",
+     "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/363cb382-2129-f111-8342-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=46344%20Petitioners%20Exhibit%20No.%201.pdf",
+     "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/ac9606fb-ffe4-ed11-a7c6-001dd8070a7e/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=45840%20Petitioner%20Exhibit%20No.%201.pdf",
+     "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/a85e9e06-2193-f011-b4cc-001dd80846ac/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=46193%20Petitioner%20Exhibit%20No.%2025.pdf",
+     "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/06e9e534-bc94-f111-ab0f-001dd80a623a/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=46394,%20Petitioners%20Exhibit%20No.%204.pdf",
+     "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/b240d46b-bc94-f111-ab0f-001dd80a623a/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=46394,%20Petitioners%20Exhibit%20No.%208.pdf",
+     "https://www.in.gov/dA/49575773ca/IPL-2025-IRP-Vol-I.pdf?language_id=1",
+     "https://www.in.gov/iurc/files/ord_46193_102925.pdf"
+    ],
+    "date": "2026-12-10"
+   }
+  },
+  "queues": {
+   "MISO J3084": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001025708",
+    "evidence": "Row J3084 in the MISO queue file: Gas, Combined Cycle, 641.8 MW, transmission owner Duke Energy Indiana, Sullivan County, point of interconnection Merom (HED) - Dresser 345.0kV, queued 2025-08-12, requested in service 2026-01-01, cycle or stage DPP-2022 / Phase 3, status Pending Revision Approval. Maple Creek Energy LLC's 2023 filing to the Indiana Utility Regulatory Commission (cause 45840, Petitioner Exhibit 1) says 'Maple Creek has been assigned queue position number J3084 in the DPP-2022 Cycle of the MISO Interconnection Queue.' GEM already lists this as the Maple Creek Energy Project, Phase 1 (640 MW, pre-construction). Nothing to add."
+   },
+   "MISO J3604": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001025708",
+    "evidence": "Row J3604 in the MISO queue file: Gas, Combined Cycle, 650 MW, transmission owner Duke Energy Indiana, Sullivan County, point of interconnection Merom (HED) - Dresser 345.0kV, queued 2024-04-18, requested in service 2027-09-01, cycle or stage DPP-2023 / Phase 2, status Active. Maple Creek Energy II LLC's 2026 filing (cause 46344, Petitioners Exhibit 1, Table 1, GAO 2025-02 information) says 'The Maple Creek II Project has been assigned queue position number J3604 in the DPP-2023-Cycle of the MISO Interconnection Queue.' GEM already lists it as Maple Creek Energy Project, Phase 2 (660 MW, pre-construction, cause 46344 in the status note). Not the Merom plant that the harvest matched by point of interconnection."
+   },
+   "MISO J3232": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000103880",
+    "evidence": "Row J3232 in the MISO queue file: Gas, Combined Cycle, 500 MW, transmission owner Duke Energy Indiana, Vermillion County, point of interconnection CAYUGA STATION, queued 2024-04-11, requested in service 2028-08-31, cycle or stage DPP-2023 / Phase 2, status Active. Duke Energy Indiana's Exhibit 25 in cause 46193 says the Cayuga combined cycle project 'submitted a new queue request in MISO's 2023 DPP queue cycle for up to 500 MW of incremental network interconnection capability' on April 18, 2024, for the second combined cycle only. This row (500 MW combined cycle, queued April 11, 2024, point of interconnection Cayuga Station, Duke as owner) fits it. GEM already lists Cayuga Units 1R and 2R (738 MW each, construction)."
+   },
+   "MISO J3999": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000103880",
+    "evidence": "Row J3999 in the MISO queue file: Gas, Combined Cycle, 1540 MW, transmission owner Duke Energy Indiana, Vermillion County, point of interconnection Sugar Creek - Cayuga CT 345.0kV, queued 2025-04-14, requested in service 2030-01-02, cycle or stage DPP-2025 / Phase 1, status Active. Same point of interconnection area as the Cayuga combined cycle project that the commission approved on October 29, 2025 (cause 46193; 1,476 MW in two blocks, which GEM carries as Cayuga Units 1R and 2R). Duke's Exhibit 25 says the project uses 'both the Replacement Generator Process and MISO's DPP queue process'. The replacement request R1044 (1,040 MW) plus the 500 MW request J3232 equals 1,540 MW, the size of this row, so it is most likely the same project restated. No document names J3999 outright, so this is a match on size, owner and place, not a quoted link. No new plant."
+   },
+   "MISO R1044": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000103880",
+    "evidence": "Row R1044 in the MISO queue file: fuel not shown, 1040 MW, transmission owner Duke Energy Indiana, Vermillion County, point of interconnection Cayuga Steam Station Switchyards 230kV and 345kV, queued 2024-02-06, requested in service 2028-03-31, cycle or stage none shown, status Done. This is a generator replacement request on the Cayuga switchyards with Duke as owner and a 1,040 MW size. Duke's Exhibit 25 in cause 46193 says the Cayuga combined cycle project uses 'the Replacement Generator Process'. GEM already lists Cayuga Units 1R and 2R. The match is on place, owner and process; no document quotes R1044."
+   },
+   "MISO J3870": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000402134",
+    "evidence": "Row J3870 in the MISO queue file: Gas, Combined Cycle, 87 MW, transmission owner Duke Energy Indiana, Vigo County, point of interconnection SUGAR CREEK, queued 2024-12-23, requested in service 2024-01-26, cycle or stage DPP-2025 / Phase 1, status Active. The point of interconnection is Sugar Creek, which is the existing NIPSCO Sugar Creek combined cycle plant in Vigo County (GEM L100000402134, 619 MW operating). A small 87 MW combined cycle request at an operating combined cycle plant is an add-on or uprate request, not a new plant. The in-service date of 2024-01-26 is before the queue date, so the row has a date error. No document read describes it, so nothing in GEM changes. Recheck if NIPSCO or Duke files a case naming an 87 MW addition at Sugar Creek."
+   },
+   "MISO R1024": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000103878",
+    "evidence": "Row R1024 in the MISO queue file: fuel not shown, no size shown, transmission owner CenterPoint Energy Indiana South, Posey County, point of interconnection A.B. Brown 138kV Substation, queued 2022-10-12, requested in service 2024-09-15, cycle or stage none shown, status Done. Petitioner Exhibit 8 in AES Indiana's cause 46394 lists 'SIGE-MTEP24-AB Brown Generator Replacement R1024' (SIGE is the CenterPoint Energy Indiana South balancing area). It is the replacement request for the A. B. Brown plant, which GEM already lists (L100000103878, Units 5 and 6 and the announced 5R and 6R). No new plant."
+   },
+   "MISO R1011": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row R1011 in the MISO queue file: fuel not shown, 250 MW, transmission owner AES Indiana, Pike County, point of interconnection Petersburg 345kV Substation, queued 2021-10-04, requested in service 2024-01-15, cycle or stage none shown, status Done. AES Indiana's 2025 resource plan, Volume I, lists 'R1011 / Petersburg Energy Center - Petersburg Energy Center is a 279.45 MVA solar facility', and Petersburg Energy Center, LLC's quarterly report of July 30, 2025 (cause 45604) lists R1011 beside its solar module count. A solar plant, not gas or oil."
+   },
+   "MISO R1021": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row R1021 in the MISO queue file: fuel not shown, no size shown, transmission owner AES Indiana, Pike County, point of interconnection Petersburg 345kV Substation, queued 2022-05-31, cycle or stage none shown, status Done. AES Indiana's Exhibit 4 in cause 46394 says 'MISO Generator Project R1021 and R1022. Perform transmission work to accommodate the Pike County Energy Storage project.' It is a battery project at the Petersburg 345 kV substation, so it is not a gas or oil plant and the Petersburg Generating Station gas conversion is not involved."
+   },
+   "MISO R1022": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row R1022 in the MISO queue file: fuel not shown, no size shown, transmission owner AES Indiana, Pike County, point of interconnection Petersburg 345kV Substation, queued 2022-05-31, requested in service 2025-01-15, cycle or stage none shown, status Done. AES Indiana's Exhibit 4 in cause 46394 says 'MISO Generator Project R1021 and R1022. Perform transmission work to accommodate the Pike County Energy Storage project.' It is a battery project at the Petersburg 345 kV substation, so it is not a gas or oil plant and the Petersburg Generating Station gas conversion is not involved."
+   },
+   "MISO S1026": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row S1026 in the MISO queue file: fuel not shown, 50 MW, transmission owner CenterPoint Energy Indiana South, Dubois County, point of interconnection Dubois - Culley 138kV line, queued 2022-05-26, requested in service 2022-07-01, cycle or stage none shown, status Active. AES Indiana's Exhibit 8 in cause 46394 lists the study 'SIGE-J 1369-S1026-Dubois_Solar_&_ESS', so S1026 is a surplus interconnection request for a solar and battery project at Dubois, not a gas or oil plant. The harvest matched it to the Culley plant only because of the Dubois to Culley line."
+   },
+   "MISO J3331": {
+    "decision": "add",
+    "record_id": "us-in:new:sullivan-petersburg-sullivan-345-kv-gas-turbine-power-station",
+    "plant_id": "",
+    "evidence": "Row J3331 in the MISO queue file: Gas, Combustion Turbine (Simple Cycle), 470 MW, transmission owner AES Indiana, Sullivan County, point of interconnection Petersburg - Sullivan (AEP/PJM) 345.0kV, queued 2024-04-17, requested in service 2028-05-01, cycle or stage DPP-2023 / Phase 2, status Active. The file shows a gas simple cycle combustion turbine of 470 MW, with AES Indiana as the transmission owner, not the developer. No document read names the developer, so the plant is named for its place and the owner is left blank. GEM has no Sullivan County plant at this size: the Maple Creek requests are J3084 and J3604 and are different rows. Staged as unit J3331 of a new announced plant that also holds J4021."
+   },
+   "MISO J4021": {
+    "decision": "add",
+    "record_id": "us-in:new:sullivan-petersburg-sullivan-345-kv-gas-turbine-power-station",
+    "plant_id": "",
+    "evidence": "Row J4021 in the MISO queue file: Gas, Combustion Turbine (Simple Cycle), 470 MW, transmission owner AES Indiana, Sullivan County, point of interconnection Petersburg - Sullivan (AEP/PJM) 345.0kV, queued 2025-05-27, requested in service 2028-12-31, cycle or stage DPP-2026, status Active. Same point of interconnection, size, technology and transmission owner as J3331, queued thirteen months later. It is staged as a second unit of the same new plant. It may be the same project entered twice, which a reviewer can fold into one unit."
+   },
+   "MISO J4005": {
+    "decision": "add",
+    "record_id": "us-in:new:sullivan-petersburg-sullivan-345-kv-combined-cycle-power-station",
+    "plant_id": "",
+    "evidence": "Row J4005 in the MISO queue file: Gas, Combined Cycle, 500 MW, transmission owner Hoosier Energy, Sullivan County, point of interconnection Petersburg - Sullivan (AEP/PJM) 345.0kV, queued 2025-05-01, requested in service 2028-02-29, cycle or stage DPP-2025 / Phase 1, status Active. The file shows a gas combined cycle of 500 MW at the same Petersburg to Sullivan line, with Hoosier Energy as the transmission owner, not the developer. The harvest matched it to the Petersburg plant by line name only; the project is in Sullivan County, not Pike County. Hoosier Energy's 2026 resource plan reliability report (Technical Appendices Volume 2, section 2.6, Table 9) describes a Heartland Industrial Park data center in Sullivan County of up to 2.1 GW with generation at Merom, but names no queue number, so no owner is claimed. Staged as a new announced plant with the owner blank."
+   },
+   "MISO J3666": {
+    "decision": "add",
+    "record_id": "us-in:new:morgan-petersburg-thompson-345-kv-power-station",
+    "plant_id": "",
+    "evidence": "Row J3666 in the MISO queue file: Gas, Combustion Turbine (Simple Cycle), 263.7 MW, transmission owner AES Indiana, Morgan County, point of interconnection Petersburg - Thompson 345.0kV, queued 2024-04-17, requested in service 2028-09-30, cycle or stage DPP-2023 / Phase 2, status Active. The file shows a gas simple cycle combustion turbine of 263.7 MW in Morgan County, with AES Indiana as the transmission owner, not the developer. The harvest matched it to Petersburg by line name only. AES Indiana's own plan options are 240 MW and 700 MW blocks (GEM placeholders), which do not match 263.7 MW. No document read names the developer, so the plant is named for its place and the owner is left blank."
+   },
+   "MISO J4434": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4434 in the MISO queue file: fuel not shown, 135 MW, transmission owner Duke Energy Indiana, no county or point of interconnection shown, queued 2026-10-09, requested in service 2031-10-01, cycle or stage DPP-2026, status Active. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4340": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4340 in the MISO queue file: fuel not shown, 415 MW, transmission owner CenterPoint Energy Indiana South, no county or point of interconnection shown, queued 2026-09-09, requested in service 2030-01-15, cycle or stage DPP-2026, status Active. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4296": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4296 in the MISO queue file: fuel not shown, 1440 MW, transmission owner Duke Energy Indiana, Vermillion County, queued 2026-08-29, requested in service 2031-10-01, cycle or stage DPP-2026, status Active. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4409": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4409 in the MISO queue file: fuel not shown, 1440 MW, transmission owner Duke Energy Indiana, no county or point of interconnection shown, queued 2026-09-04, requested in service 2031-10-01, cycle or stage DPP-2026, status Active. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4475": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4475 in the MISO queue file: fuel not shown, 1440 MW, transmission owner Duke Energy Indiana, no county or point of interconnection shown, queued 2026-09-04, requested in service 2031-10-01, cycle or stage DPP-2026, status Active. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4316": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4316 in the MISO queue file: fuel not shown, 300 MW, transmission owner Duke Energy Indiana, no county or point of interconnection shown, queued 2026-08-28, requested in service 2031-10-31, cycle or stage DPP-2026, status Active. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4315": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4315 in the MISO queue file: fuel not shown, 200 MW, transmission owner Duke Energy Indiana, no county or point of interconnection shown, queued 2026-08-28, requested in service 2031-10-31, cycle or stage DPP-2026, status Active. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4478": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4478 in the MISO queue file: fuel not shown, 300 MW, transmission owner AES Indiana, no county or point of interconnection shown, queued 2026-09-08, requested in service 2030-06-01, cycle or stage DPP-2026, status Active. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4314": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4314 in the MISO queue file: fuel not shown, 150 MW, transmission owner Duke Energy Indiana, no county or point of interconnection shown, queued 2026-08-28, requested in service 2031-10-31, cycle or stage DPP-2026, status Active. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4327": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4327 in the MISO queue file: fuel not shown, 200 MW, transmission owner Duke Energy Indiana, no county or point of interconnection shown, queued 2026-08-28, requested in service 2031-10-31, cycle or stage DPP-2026, status Active. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4418": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4418 in the MISO queue file: fuel not shown, 120 MW, transmission owner Duke Energy Indiana, no county or point of interconnection shown, queued 2026-09-12, requested in service 2031-06-30, cycle or stage DPP-2026, status Active. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4393": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4393 in the MISO queue file: fuel not shown, 150 MW, transmission owner NIPSCO, no county or point of interconnection shown, queued 2026-09-10, requested in service 2030-06-30, cycle or stage DPP-2026, status Active. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4371": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4371 in the MISO queue file: fuel not shown, 100 MW, transmission owner Hoosier Energy, no county or point of interconnection shown, queued 2026-09-09, requested in service 2031-10-15, cycle or stage DPP-2026, status Active. Hoosier Energy's 2026 resource plan (cause 46489, reliability report, installed capacity tables for 2035 and 2045) adds new combined cycle of 150 to 700 MW and gas turbines of up to 150 MW in its Area 207 across its four portfolios, but it names no queue number, so no link to this request is shown. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4472": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4472 in the MISO queue file: fuel not shown, 300 MW, transmission owner Duke Energy Indiana, no county or point of interconnection shown, queued 2026-08-28, requested in service 2031-10-31, cycle or stage DPP-2026, status Active. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4455": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4455 in the MISO queue file: fuel not shown, 150 MW, transmission owner Duke Energy Indiana, no county or point of interconnection shown, queued 2026-09-18, requested in service 2031-05-12, cycle or stage DPP-2026, status Active. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4463": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4463 in the MISO queue file: fuel not shown, 300 MW, transmission owner NIPSCO, no county or point of interconnection shown, queued 2026-09-10, requested in service 2030-05-31, cycle or stage DPP-2026, status Active. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4404": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4404 in the MISO queue file: fuel not shown, 490 MW, transmission owner NIPSCO, no county or point of interconnection shown, queued 2026-09-10, requested in service 2031-11-30, cycle or stage DPP-2026, status Active. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4433": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4433 in the MISO queue file: fuel not shown, 150 MW, transmission owner Duke Energy Indiana, no county or point of interconnection shown, queued 2026-09-17, requested in service 2031-05-12, cycle or stage DPP-2026, status Active. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4298": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4298 in the MISO queue file: fuel not shown, 976.1 MW, transmission owner Duke Energy Indiana, no county or point of interconnection shown, queued 2026-09-08, requested in service 2031-05-02, cycle or stage DPP-2026, status Active. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4339": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4339 in the MISO queue file: fuel not shown, 770 MW, transmission owner Duke Energy Indiana, no county or point of interconnection shown, queued 2026-09-08, requested in service 2031-05-02, cycle or stage DPP-2026, status Active. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4495": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4495 in the MISO queue file: fuel not shown, 800 MW, transmission owner Duke Energy Indiana, Vermillion County, point of interconnection Sugar Creek - Cayuga CT 345.0kV, queued 2026-09-03, requested in service 2031-01-02, cycle or stage DPP-2026, status Active. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4456": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4456 in the MISO queue file: fuel not shown, 150 MW, transmission owner Duke Energy Indiana, no county or point of interconnection shown, queued 2026-09-18, requested in service 2031-05-12, cycle or stage DPP-2026, status Active. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4459": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4459 in the MISO queue file: fuel not shown, 150 MW, transmission owner Duke Energy Indiana, no county or point of interconnection shown, queued 2026-09-17, requested in service 2031-05-12, cycle or stage DPP-2026, status Active. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4468": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4468 in the MISO queue file: fuel not shown, 200 MW, transmission owner Hoosier Energy, no county or point of interconnection shown, queued 2026-09-10, requested in service 2030-05-31, cycle or stage DPP-2026, status Active. Hoosier Energy's 2026 resource plan (cause 46489, reliability report, installed capacity tables for 2035 and 2045) adds new combined cycle of 150 to 700 MW and gas turbines of up to 150 MW in its Area 207 across its four portfolios, but it names no queue number, so no link to this request is shown. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4461": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4461 in the MISO queue file: fuel not shown, 300 MW, transmission owner Duke Energy Indiana, no county or point of interconnection shown, queued 2026-09-11, requested in service 2031-06-30, cycle or stage DPP-2026, status Active. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4462": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4462 in the MISO queue file: fuel not shown, 500 MW, transmission owner Duke Energy Indiana, no county or point of interconnection shown, queued 2026-09-10, requested in service 2030-05-31, cycle or stage DPP-2026, status Active. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4324": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4324 in the MISO queue file: fuel not shown, 976.1 MW, transmission owner NIPSCO, Starke County, queued 2026-09-09, requested in service 2031-05-02, cycle or stage DPP-2026, status Active. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4379": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4379 in the MISO queue file: fuel not shown, 180 MW, transmission owner CenterPoint Energy Indiana South, no county or point of interconnection shown, queued 2026-09-11, requested in service 2031-06-30, cycle or stage DPP-2026, status Active. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4380": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4380 in the MISO queue file: fuel not shown, 300 MW, transmission owner Duke Energy Indiana, no county or point of interconnection shown, queued 2026-09-10, requested in service 2030-05-31, cycle or stage DPP-2026, status Active. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4342": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4342 in the MISO queue file: fuel not shown, 976.1 MW, transmission owner NIPSCO, no county or point of interconnection shown, queued 2026-09-09, requested in service 2031-05-02, cycle or stage DPP-2026, status Active. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4406": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4406 in the MISO queue file: fuel not shown, 523.96 MW, transmission owner Hoosier Energy, no county or point of interconnection shown, queued 2026-09-09, requested in service 2030-09-01, cycle or stage DPP-2026, status Active. Hoosier Energy's 2026 resource plan (cause 46489, reliability report, installed capacity tables for 2035 and 2045) adds new combined cycle of 150 to 700 MW and gas turbines of up to 150 MW in its Area 207 across its four portfolios, but it names no queue number, so no link to this request is shown. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4496": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4496 in the MISO queue file: fuel not shown, 185 MW, transmission owner Duke Energy Indiana, point of interconnection Avon Industrial 138kV, queued 2026-10-20, requested in service 2030-11-01, cycle or stage DPP-2026, status Active. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4421": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4421 in the MISO queue file: fuel not shown, 70 MW, transmission owner AES Indiana, no county or point of interconnection shown, queued 2026-09-18, requested in service 2029-02-01, cycle or stage DPP-2026, status Active. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4398": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4398 in the MISO queue file: fuel not shown, 150 MW, transmission owner NIPSCO, no county or point of interconnection shown, queued 2026-09-09, requested in service 2031-01-14, cycle or stage DPP-2026, status Active. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4467": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4467 in the MISO queue file: fuel not shown, 300 MW, transmission owner NIPSCO, no county or point of interconnection shown, queued 2026-09-10, requested in service 2030-05-31, cycle or stage DPP-2026, status Active. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4490": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4490 in the MISO queue file: fuel not shown, 150 MW, transmission owner NIPSCO, no county or point of interconnection shown, queued 2026-09-09, requested in service 2031-01-14, cycle or stage DPP-2026, status Active. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO S1195": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row S1195 in the MISO queue file: fuel not shown, no size shown, transmission owner NIPSCO, no county or point of interconnection shown, queued 2026-09-29, requested in service 2028-06-07, cycle or stage NO_CYCLE, status Active. S numbers appear in AES Indiana's cause 46394 exhibits as surplus interconnection requests (S1026), which use an existing connection. The file's fuel and facility type fields are blank for this request. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4359": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4359 in the MISO queue file: fuel not shown, 150 MW, transmission owner Duke Energy Indiana, no county or point of interconnection shown, queued 2026-09-03, requested in service 2031-05-07, cycle or stage DPP-2026, status Active. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO S1192": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row S1192 in the MISO queue file: fuel not shown, no size shown, transmission owner Duke Energy Indiana, no county or point of interconnection shown, queued 2026-05-18, requested in service 2028-02-28, cycle or stage NO_CYCLE, status Active. S numbers appear in AES Indiana's cause 46394 exhibits as surplus interconnection requests (S1026), which use an existing connection. The file's fuel and facility type fields are blank for this request. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO S1177": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row S1177 in the MISO queue file: fuel not shown, no size shown, transmission owner Duke Energy Indiana, no county or point of interconnection shown, queued 2026-05-22, requested in service 2028-01-10, cycle or stage NO_CYCLE, status Active. S numbers appear in AES Indiana's cause 46394 exhibits as surplus interconnection requests (S1026), which use an existing connection. The file's fuel and facility type fields are blank for this request. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4276": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4276 in the MISO queue file: fuel not shown, 150 MW, transmission owner Duke Energy Indiana, no county or point of interconnection shown, queued 2026-08-28, requested in service 2031-10-31, cycle or stage DPP-2026, status Active. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO S1027": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row S1027 in the MISO queue file: fuel not shown, 50 MW, transmission owner NIPSCO, Lake County, queued 2022-05-26, cycle or stage none shown, status Done. This request is marked Done in the file and sits at an existing plant's connection point. S numbers appear in AES Indiana's cause 46394 exhibits as surplus interconnection requests (S1026), which use an existing connection. The file's fuel and facility type fields are blank for this request. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO S1028": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row S1028 in the MISO queue file: fuel not shown, 60 MW, transmission owner NIPSCO, White County, point of interconnection Reynolds - Burr Oak 345kV Line, queued 2022-05-31, cycle or stage none shown, status Done. This request is marked Done in the file and sits at an existing plant's connection point. S numbers appear in AES Indiana's cause 46394 exhibits as surplus interconnection requests (S1026), which use an existing connection. The file's fuel and facility type fields are blank for this request. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO S1044": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row S1044 in the MISO queue file: fuel not shown, 50 MW, transmission owner NIPSCO, Lake County, point of interconnection Green Acres 138 kV Substation (43684), queued 2023-04-17, requested in service 2024-04-07, cycle or stage none shown, status Active. S numbers appear in AES Indiana's cause 46394 exhibits as surplus interconnection requests (S1026), which use an existing connection. The file's fuel and facility type fields are blank for this request. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO S1043": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row S1043 in the MISO queue file: fuel not shown, 50 MW, transmission owner CenterPoint Energy Indiana South, Dubois County, point of interconnection Culley to Dubois 138kV tap, queued 2023-04-17, requested in service 2024-04-07, cycle or stage none shown, status Done. The line named, Culley to Dubois, is the same one as S1026, which AES Indiana's cause 46394 exhibit lists as a Dubois solar and battery study, so S1043 is probably also not gas, but no document says so. The file's fuel and facility type fields are blank for this request. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO R5074": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row R5074 in the MISO queue file: fuel not shown, no size shown, transmission owner NIPSCO, no county or point of interconnection shown, queued 2025-12-18, requested in service 2025-08-01, cycle or stage none shown, status Active. The R number is a generator replacement request like R1044. GEM's Schahfer plant is matched to R5062 by the harvest, so R5074 may be a NIPSCO Schahfer replacement request, but no document read names it. The file's fuel and facility type fields are blank for this request. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4222": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4222 in the MISO queue file: fuel not shown, 300 MW, transmission owner Duke Energy Indiana, no county or point of interconnection shown, queued 2026-03-11, requested in service 2029-04-03, cycle or stage DPP-2026, status Active. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4231": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4231 in the MISO queue file: fuel not shown, 400 MW, transmission owner AES Indiana, Pike County, queued 2026-03-20, requested in service 2031-06-30, cycle or stage DPP-2026, status Active. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4278": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4278 in the MISO queue file: fuel not shown, 200 MW, transmission owner Duke Energy Indiana, no county or point of interconnection shown, queued 2026-08-28, requested in service 2031-05-12, cycle or stage DPP-2026, status Active. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4270": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4270 in the MISO queue file: fuel not shown, 200 MW, transmission owner Duke Energy Indiana, no county or point of interconnection shown, queued 2026-08-14, requested in service 2031-05-01, cycle or stage DPP-2026, status Active. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4255": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4255 in the MISO queue file: fuel not shown, 300 MW, transmission owner Duke Energy Indiana, no county or point of interconnection shown, queued 2026-07-24, requested in service 2031-01-14, cycle or stage DPP-2026, status Active. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4272": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4272 in the MISO queue file: fuel not shown, 300 MW, transmission owner NIPSCO, no county or point of interconnection shown, queued 2026-08-24, requested in service 2029-12-31, cycle or stage DPP-2026, status Active. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4413": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4413 in the MISO queue file: fuel not shown, 100 MW, transmission owner Duke Energy Indiana, no county or point of interconnection shown, queued 2026-09-11, requested in service 2030-04-30, cycle or stage DPP-2026, status Active. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4313": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4313 in the MISO queue file: fuel not shown, 300 MW, transmission owner NIPSCO, no county or point of interconnection shown, queued 2026-08-14, requested in service 2031-05-01, cycle or stage DPP-2026, status Active. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4266": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4266 in the MISO queue file: fuel not shown, 150 MW, transmission owner NIPSCO, no county or point of interconnection shown, queued 2026-08-14, requested in service 2031-05-01, cycle or stage DPP-2026, status Active. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4447": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4447 in the MISO queue file: fuel not shown, 200 MW, transmission owner Duke Energy Indiana, no county or point of interconnection shown, queued 2026-09-08, requested in service 2031-05-12, cycle or stage DPP-2026, status Active. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4310": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4310 in the MISO queue file: fuel not shown, 300 MW, transmission owner Hoosier Energy, no county or point of interconnection shown, queued 2026-09-22, requested in service 2029-09-15, cycle or stage DPP-2026, status Active. Hoosier Energy's 2026 resource plan (cause 46489, reliability report, installed capacity tables for 2035 and 2045) adds new combined cycle of 150 to 700 MW and gas turbines of up to 150 MW in its Area 207 across its four portfolios, but it names no queue number, so no link to this request is shown. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4291": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4291 in the MISO queue file: fuel not shown, 250 MW, transmission owner CenterPoint Energy Indiana South, no county or point of interconnection shown, queued 2026-08-24, requested in service 2026-11-30, cycle or stage DPP-2026, status Active. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO J4513": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J4513 in the MISO queue file: fuel not shown, no size shown, transmission owner AES Indiana, no county or point of interconnection shown, queued 2026-10-13, requested in service 2029-12-30, cycle or stage DPP-2026, status Active. The file's fuel and facility type fields are blank for this request, as they are for 329 of the 415 requests in the DPP-2026 cycle, and the interconnection.fyi cluster page for the cycle shows no generation type for it either. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   },
+   "MISO S1075": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row S1075 in the MISO queue file: fuel not shown, 100 MW, transmission owner NIPSCO, Jasper and Starke, point of interconnection Hinshaw 345 kV, queued 2024-12-20, requested in service 2027-12-27, cycle or stage none shown, status Active. S numbers appear in AES Indiana's cause 46394 exhibits as surplus interconnection requests (S1026), which use an existing connection. The file's fuel and facility type fields are blank for this request. Searches of the commission's case list and filings read for the plants and plans, the resource plans on file and news found no document that names this request number or a project of this size at this owner. Nothing shows it is gas or oil, so no plant is staged. Recheck when MISO fills in the fuel field."
+   }
+  },
+  "dedup": {
+   "us-in:new:sullivan-petersburg-sullivan-345-kv-gas-turbine-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Nearby GEM plants are Merom Generating Station (L100000103891) and the Maple Creek Energy Project (L100001025708) in Sullivan County. Maple Creek's own queue numbers are J3084 and J3604, 641.8 and 650 MW combined cycles, and Merom Unit 3 is a 515 MW ERAS request, so neither matches two 470 MW simple cycle requests. No other batch record sits in Sullivan County."
+   },
+   "us-in:new:sullivan-petersburg-sullivan-345-kv-combined-cycle-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Nearby GEM plants are Merom Generating Station Unit 3 (515 MW, Hallador, MISO fast track request) and the Maple Creek Energy Project in Sullivan County. J4005 is a 500 MW combined cycle with Hoosier Energy as transmission owner and a different request path from either, so it is not matched to them. The batch's other Sullivan record is the gas turbine plant of J3331 and J4021, which has different units."
+   },
+   "us-in:new:morgan-petersburg-thompson-345-kv-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "GEM plants in Morgan County were checked by county and name: Eagle Valley Station (644 MW operating) is the only one, and it has no new unit. AES Indiana's plan placeholders in GEM are 54, 240 and 700 MW options with no site or queue number. No other batch record sits in Morgan County."
+   }
+  },
+  "ids_followup": {},
+  "data_centers": {},
+  "irp_plans": {}
+ },
+ "source_log": [
+  {
+   "url": "https://www.misoenergy.org/api/giqueue/getprojects",
+   "used_for": [
+    "every MISO row"
+   ],
+   "outcome": "verified",
+   "note": "Open JSON read by plain GET."
+  },
+  {
+   "url": "https://www.interconnection.fyi/clusters/miso/dpp-2026%20central",
+   "used_for": [
+    "generation type check"
+   ],
+   "outcome": "verified",
+   "note": "Lead site. Generation type is empty for the hidden-fuel requests."
+  },
+  {
+   "url": "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/363cb382-2129-f111-8342-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=46344%20Petitioners%20Exhibit%20No.%201.pdf",
+   "used_for": [
+    "queue number match"
+   ],
+   "outcome": "verified",
+   "note": "Maple Creek II is J3604"
+  },
+  {
+   "url": "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/ac9606fb-ffe4-ed11-a7c6-001dd8070a7e/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=45840%20Petitioner%20Exhibit%20No.%201.pdf",
+   "used_for": [
+    "queue number match"
+   ],
+   "outcome": "verified",
+   "note": "Maple Creek is J3084"
+  },
+  {
+   "url": "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/a85e9e06-2193-f011-b4cc-001dd80846ac/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=46193%20Petitioner%20Exhibit%20No.%2025.pdf",
+   "used_for": [
+    "queue number match"
+   ],
+   "outcome": "verified",
+   "note": "Cayuga CC uses replacement process and 500 MW request"
+  },
+  {
+   "url": "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/06e9e534-bc94-f111-ab0f-001dd80a623a/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=46394,%20Petitioners%20Exhibit%20No.%204.pdf",
+   "used_for": [
+    "queue number match"
+   ],
+   "outcome": "verified",
+   "note": "R1021 and R1022 are the Pike County Energy Storage project"
+  },
+  {
+   "url": "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/b240d46b-bc94-f111-ab0f-001dd80a623a/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=46394,%20Petitioners%20Exhibit%20No.%208.pdf",
+   "used_for": [
+    "queue number match"
+   ],
+   "outcome": "verified",
+   "note": "R1024 Brown replacement and S1026 Dubois solar and storage"
+  },
+  {
+   "url": "https://www.in.gov/dA/49575773ca/IPL-2025-IRP-Vol-I.pdf?language_id=1",
+   "used_for": [
+    "queue number match"
+   ],
+   "outcome": "verified",
+   "note": "R1011 Petersburg Energy Center solar"
+  },
+  {
+   "url": "https://www.in.gov/iurc/files/ord_46193_102925.pdf",
+   "used_for": [
+    "queue number match"
+   ],
+   "outcome": "verified",
+   "note": "Cayuga combined cycle approval order"
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "meta": {
+  "plant_id": "L100000402039",
+  "plant_name": "Kleen Energy Systems Project",
+  "state": "Connecticut",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T15:54:21-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402030",
+   "unit_name": "CC01",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Last check that the unit still operates.\n\nStatus:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 56798 generators ST, U1 and U2 all read (OP) Operating, operating year 2011, no planned retirement year.\n- The Connecticut air agency issued Title V permit 104-0150-TV in June 2026 at https://portal.ct.gov/-/media/deep/air/permits/titlev/kleen_energy/p-1040150tv.pdf?rev=9a597579ce85404c887a9947b63122eb&hash=916FB05E6146AC32B04E8ACB5027DB10 for an operating combined cycle plant. I found no retirement, mothball or owner change."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://portal.ct.gov/-/media/deep/air/permits/titlev/kleen_energy/p-1040150tv.pdf?rev=9a597579ce85404c887a9947b63122eb&hash=916FB05E6146AC32B04E8ACB5027DB10"
+     ],
+     "verifications": [
+      {
+       "url": "https://portal.ct.gov/-/media/deep/air/permits/titlev/kleen_energy/p-1040150tv.pdf?rev=9a597579ce85404c887a9947b63122eb&hash=916FB05E6146AC32B04E8ACB5027DB10",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power is currently no and has no source.\n\nBackup Power:\n- Open the Title V air permit at https://portal.ct.gov/-/media/deep/air/permits/titlev/kleen_energy/p-1040150tv.pdf?rev=9a597579ce85404c887a9947b63122eb&hash=916FB05E6146AC32B04E8ACB5027DB10. It describes Kleen Energy Systems as a combined cycle combustion turbine plant with four emergency engines of its own.\n- The permit does not say the plant is a backup plant, so this implies the value no. The EIA table lists the sector as IPP Non-CHP, a grid seller."
+    }
+   },
+   "not_found": [],
+   "notes": "Operating. Owner Alpha Generation matches a Power Engineering article on the ArcLight purchase, so no owner change was found. Queue: the 22.48 MW request at the Kleen substation is answered on one question card for this plant, written from the statewide reading of the queue file."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Plant 56798 operating."
+  },
+  {
+   "url": "https://portal.ct.gov/-/media/deep/air/permits/titlev/kleen_energy/p-1040150tv.pdf?rev=9a597579ce85404c887a9947b63122eb&hash=916FB05E6146AC32B04E8ACB5027DB10",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Title V permit names the combined cycle plant."
+  },
+  {
+   "url": "https://www.iso-ne.com/static-assets/documents/100042/interconnection-cluster-public-queue.xlsx",
+   "used_for": [
+    "queue"
+   ],
+   "outcome": "verified",
+   "note": "Row C2026-L-065."
+  },
+  {
+   "url": "https://www.power-eng.com/business/arclight-acquires-ownership-stake-in-kleen-energy-systems/",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "ArcLight purchase, background only."
+  }
+ ]
+}

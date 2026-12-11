@@ -1,0 +1,149 @@
+{
+ "meta": {
+  "plant_id": "L100000401758",
+  "plant_name": "Jack Fusco energy center",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T10:59:01-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401893",
+   "unit_name": "STG1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating. Plant 55357, generators CTG1, CTG2 and STG1 are each listed as (OP) Operating, operating year 2003, month 5. The unit is listed as operating, with no planned retirement date. This is the same status GEM already shows, so it is a re-check and not a change. I searched the web for a retirement or mothballing notice and found none.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2003,
+       "period": "May",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "The EIA table lists operating month 5 and year 2003 for all three generators."
+      }
+     ]
+    },
+    "Capacity (MW)": {
+     "value": "676.0",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating. Plant 55357 lists CTG1 at 200.0 MW, CTG2 at 200.0 MW and STG1 at 275.6 MW. Together they are 675.6 MW, which is the 676.0 MW GEM shows for this combined cycle block. This matches the value GEM already shows after rounding."
+    },
+    "Notes": {
+     "value": "RN100216092\nPending sale: on August 6, 2026 LS Power agreed to buy this plant from Constellation. Closing was expected in the fourth quarter of 2026.",
+     "refs": [
+      "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100216092&$limit=1",
+      "https://www.powermag.com/ls-power-acquiring-606-mw-texas-gas-fired-plant-from-constellation/"
+     ],
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100216092&$limit=1",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.powermag.com/ls-power-acquiring-606-mw-texas-gas-fired-plant-from-constellation/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Texas registry:\n- Open https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100216092&$limit=1. The row reads reg_ent_name BRAZOS VALLEY ENERGY CENTER, ref_num_txt RN100216092, county FORT BEND, city RICHMOND, address 3440 LOCKWOOD RD.\n\nPending sale:\n- Open https://www.powermag.com/ls-power-acquiring-606-mw-texas-gas-fired-plant-from-constellation/. The first paragraph says LS Power entered a definitive agreement with Constellation to acquire the Brazos Valley Energy Center, formerly known as the Jack Fusco Energy Center, and expects to close in the fourth quarter. It calls the plant 606 MW. GEM records 676 MW of nameplate, so the capacity stays as it is.\n- This is a pending sale, so the owner is not changed."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Operator(s)",
+    "Equipment Manufacturer/Model"
+   ],
+   "notes": "Still operating in the EIA-860M table for October 2026. I looked for a document that states the Backup Power value. The EIA-860M table and the Texas registry list the unit as grid power generation and do not have a backup power field, so no document states the value. GEM's current value of no stays as it is."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401893",
+   "concern_type": "Owner(s)",
+   "question": "Should the owner change when LS Power's purchase of this plant closes?",
+   "finding": "Constellation agreed on August 6, 2026 to sell the plant, which it calls the Brazos Valley Energy Center and formerly the Jack Fusco Energy Center, to LS Power. A PowerMag article at https://www.powermag.com/ls-power-acquiring-606-mw-texas-gas-fired-plant-from-constellation/ says closing was expected in the fourth quarter of 2026. I did not find a closing notice.",
+   "recommendation": "Leave the owner as Brazos Valley Energy LP for now. Recheck in January 2027 and change it only when two sources report the closed sale.",
+   "note": "The Notes line staged for this plant records the pending sale. The EIA table for October 2026 still lists the entity Brazos Valley Energy. The EIA table also lists generators CTG3 and CTG4 on the Canceled or Postponed sheet, which GEM may want to match.",
+   "refs": [
+    "https://www.powermag.com/ls-power-acquiring-606-mw-texas-gas-fired-plant-from-constellation/"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Read in python, plant 55357."
+  },
+  {
+   "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100216092&$limit=1",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "verified",
+   "note": "RN confirmed by name and county."
+  },
+  {
+   "url": "https://www.powermag.com/ls-power-acquiring-606-mw-texas-gas-fired-plant-from-constellation/",
+   "used_for": [
+    "Notes",
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Pending sale."
+  },
+  {
+   "url": "https://echo.epa.gov/detailed-facility-report?fid=110000459012",
+   "used_for": [
+    "none"
+   ],
+   "outcome": "not relevant",
+   "note": "That ECHO page belongs to the Johnson County plant, not this one."
+  }
+ ]
+}

@@ -1,0 +1,308 @@
+{
+  "meta": {
+    "lane": "qa",
+    "scope": {
+      "country": "United States",
+      "state": "Alaska",
+      "postal": "ak",
+      "kind": "state",
+      "slug": "alaska",
+      "quarter": "q4-2026",
+      "csv": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/scripts/gem_export_gogpt_scoped.csv"
+    },
+    "generated": "2026-12-09T18:07:41-05:00",
+    "mode": "update",
+    "counts": {
+      "records": 10
+    }
+  },
+  "records": [
+    {
+      "gem_unit_id": "G100000402555",
+      "concern_type": "Status",
+      "question": "Are Beluga units 3 and 5 still mothballed, when Chugach's December 2026 filing names only units 6 and 7 as preserved?",
+      "finding": "The air permit statement of basis says units 6 and 7 are mothballed, and a rating agency report filed by Chugach on December 3, 2026 names only Beluga units 6 and 7 as in preservation status. It gives 923.1 MW owned and 764.5 MW net of mothballed plant, about 158.6 MW mothballed, while GEM marks four units mothballed for 281 MW. The federal October 2026 table lists units 3, 5 and 7 as standby and unit 6 as out of service.",
+      "recommendation": "Keep Warda Ajaz's mothballed status on all four units for now. Change units 3 and 5 to operating only if a Chugach unit list or the next Beluga permit shows them in regular service.",
+      "refs": {
+        "links": [
+          "https://dec.alaska.gov/Applications/Air/airtoolsweb/Home/ViewAttachment/17241512/CL7ZK298De4Q1rJGeE3Sug2",
+          "https://rca.alaska.gov/RCAWeb/Dockets/DocketDetails.aspx?id=482ffdac-49e7-4ca3-ada8-70d5a1a65867",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000401777",
+      "plant_name": "Beluga power station",
+      "country": "United States",
+      "unit_name": "3",
+      "fields": {},
+      "researcher_notes": "The permit statement of basis is at https://dec.alaska.gov/Applications/Air/airtoolsweb/Home/ViewAttachment/17241512/CL7ZK298De4Q1rJGeE3Sug2, in the section on potential to emit, the paragraph that starts 'For the diesel-fired engines': 'EU IDs 6 and 7 have been mothballed and there are no plans to restart either unit in the short term'. The rating agency report is an exhibit to the Highers testimony in commission docket U-26-031, filed December 3, 2026, on the page headed Operating Cost Flexibility. The docket page is https://rca.alaska.gov/RCAWeb/Dockets/DocketDetails.aspx?id=482ffdac-49e7-4ca3-ada8-70d5a1a65867. The filing itself sits behind a bot check, so only the docket page is linked; I read the copy the commission served. The federal October 2026 table is at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 96. Warda Ajaz set all four units to mothballed on December 7, 2026. No document read disagrees for units 6 and 7. The rating agency sentence is a summary, not a unit table, so it is a question and not a change.",
+      "record_id": "L100000401777:G100000402555:qa-status-1"
+    },
+    {
+      "gem_unit_id": "G100001103185",
+      "concern_type": "Owner(s)",
+      "question": "Should Bernice Lake name Alaska Electric and Energy Cooperative, which holds Homer Electric's generating plants?",
+      "finding": "The air permit statement of basis says the plant is owned and operated by Alaska Electric and Energy Cooperative, and the federal table names Homer Electric. A 2016 Peninsula Clarion story says the cooperative legally owns Homer Electric's generation and has Homer Electric as its sole member, so Homer Electric still owns the plant through it.",
+      "recommendation": "Leave the owner as Homer Electric Association Inc at 100 percent, as Warda Ajaz has it. Ask the entity team to add Alaska Electric and Energy Cooperative as a Homer Electric subsidiary if GEM wants the direct owner named.",
+      "refs": {
+        "links": [
+          "https://dec.alaska.gov/Applications/Air/airtoolsweb/Home/ViewAttachment/17224675/WNTYgNFRh4QJhXtzd_4ZmA2",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.peninsulaclarion.com/2016/10/30/hea-subsidiary-to-also-have-deregulation-election/"
+        ]
+      },
+      "gem_plant_id": "L100001090364",
+      "plant_name": "Bernice Lake power station",
+      "country": "United States",
+      "unit_name": "2",
+      "fields": {},
+      "researcher_notes": "Open the statement of basis at https://dec.alaska.gov/Applications/Air/airtoolsweb/Home/ViewAttachment/17224675/WNTYgNFRh4QJhXtzd_4ZmA2, page 1, the paragraph that starts 'The stationary source, Bernice Lake Combustion Turbine (BCT) Plant, is owned and operated by'. The permit history on page 4 says an administrative amendment on January 25, 2012 changed the permittee 'from Chugach Electric Association to Alaska Electric & Energy Cooperative'. The EIA table is at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx. I could not find a document that says how the cooperative relates to Homer Electric. The entity lookup found no local match for the cooperative name. The Peninsula Clarion story of October 30, 2016 is at https://www.peninsulaclarion.com/2016/10/30/hea-subsidiary-to-also-have-deregulation-election/. It says 'The subsidiary legally owns HEA's generation and transmission infrastructure and operates as a separate cooperative with HEA as its sole member.' HEA is Homer Electric Association. No document says Homer Electric gave up the plant, so no owner change is proposed. The Nikiski plant has the same question.",
+      "record_id": "L100001090364:G100001103185:qa-owner-s-1",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100001103185",
+      "concern_type": "scope",
+      "question": "Should the Kenai LNG sheet's Frame 5 turbines be linked to the Bernice Lake units?",
+      "finding": "The captive LNG sheet says historic Frame 5 turbines at Kenai LNG are mechanical drive and mothballed, and the plant is excluded. The Bernice Lake units are GE Frame 5 generators on the grid, 1.6 km away.",
+      "recommendation": "Leave the captive fields blank. The sheet cites only GEM pages, so no usable source ties Bernice Lake to the LNG terminal.",
+      "refs": {
+        "links": [
+          "https://dec.alaska.gov/Applications/Air/airtoolsweb/Home/ViewAttachment/17224678/bYUI-z0GdEqlqHzABP3euw2",
+          "https://dec.alaska.gov/Applications/Air/airtoolsweb/Home/ViewAttachment/17224675/WNTYgNFRh4QJhXtzd_4ZmA2"
+        ]
+      },
+      "gem_plant_id": "L100001090364",
+      "plant_name": "Bernice Lake power station",
+      "country": "United States",
+      "unit_name": "2",
+      "fields": {},
+      "researcher_notes": "The Bernice Lake permit at https://dec.alaska.gov/Applications/Air/airtoolsweb/Home/ViewAttachment/17224678/bYUI-z0GdEqlqHzABP3euw2, page 2, Table 1, lists the three turbines as 'Generating Unit No. 2', 'No. 3' and 'No. 4', and the statement of basis calls the site a power generation plant with Electric Services classification 4911. Nothing there mentions LNG.",
+      "record_id": "L100001090364:G100001103185:qa-scope-2"
+    },
+    {
+      "gem_unit_id": "G100000414275",
+      "concern_type": "Status",
+      "question": "Does the Eklutna plant have a changed unit count in the pending air permit?",
+      "finding": "Three air permit applications are in progress at the Alaska environmental agency, filed in July and August 2026. The harvested index does not say they add engines.",
+      "recommendation": "Leave the unit as is and recheck the final permit when it issues.",
+      "refs": {},
+      "gem_plant_id": "L100000409211",
+      "plant_name": "Eklutna Generation Station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The index of permits harvested for this plant lists the applications for a Title V renewal (received July 30, 2026), a minor permit and a modification. The drafting status is dated November 18, 2026. No document I opened states a new unit.",
+      "record_id": "L100000409211:G100000414275:qa-status-1",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100001054301",
+      "concern_type": "Capacity (MW)",
+      "question": "Should unit 3R stay at 48.9 MW when the air permit says 30 MW?",
+      "finding": "The EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx gives 48.9 MW nameplate for plant 75 generator 3R. The DEC Title V permit at https://dec.alaska.gov/Applications/Air/airtoolsweb/Home/ViewAttachment/17171205/Fi5ck4fkwkPhcsIxLrYmcQ2 lists emission unit 3A, a GE LM2500+, at 30 MW.",
+      "recommendation": "Leave 48.9 MW as is, since GEM records the EIA nameplate. If the unit is wanted under 50 MW anyway, no change is needed.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://dec.alaska.gov/Applications/Air/airtoolsweb/Home/ViewAttachment/17171205/Fi5ck4fkwkPhcsIxLrYmcQ2"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100001047663",
+      "plant_name": "Hank Nikkels  power plant 1",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The permit figure is a rating in the permit table. EIA gives the generator nameplate.",
+      "record_id": "L100001047663:G100001054301:qa-capacity-mw-1"
+    },
+    {
+      "gem_unit_id": "G100000401988",
+      "concern_type": "Owner(s)",
+      "question": "Should the Nikiski plant name Alaska Electric and Energy Cooperative, which holds Homer Electric's generating plants?",
+      "finding": "The air permit names Alaska Electric and Energy Cooperative as permit holder, and the federal table names Homer Electric. A 2016 Peninsula Clarion story says the cooperative legally owns Homer Electric's generation and transmission and has Homer Electric as its sole member.",
+      "recommendation": "Leave the owner as Homer Electric Association Inc at 100 percent. Ask the entity team to add Alaska Electric and Energy Cooperative as a Homer Electric subsidiary if GEM wants the direct owner named.",
+      "refs": {
+        "links": [
+          "https://dec.alaska.gov/Applications/Air/airtoolsweb/Home/ViewAttachment/17026532/snn8XcMcLFzSDRUGXzHPng2",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.peninsulaclarion.com/2016/10/30/hea-subsidiary-to-also-have-deregulation-election/"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100000402528",
+      "plant_name": "Nikiski cogenerationeration power station",
+      "country": "United States",
+      "unit_name": "CC1",
+      "fields": {},
+      "researcher_notes": "The Title V permit AQ1190TVP03P is at https://dec.alaska.gov/Applications/Air/airtoolsweb/Home/ViewAttachment/17026532/snn8XcMcLFzSDRUGXzHPng2, cover page. The federal table is at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, plant 55966. The Peninsula Clarion story of October 30, 2016 is at https://www.peninsulaclarion.com/2016/10/30/hea-subsidiary-to-also-have-deregulation-election/. It says 'The subsidiary legally owns HEA's generation and transmission infrastructure and operates as a separate cooperative with HEA as its sole member.' HEA is Homer Electric Association. The entity system has no entry for Alaska Electric and Energy Cooperative. Bernice Lake has the same question.",
+      "record_id": "L100000402528:G100000401988:qa-owner-s-1",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000402040",
+      "concern_type": "Owner(s)",
+      "question": "Is Chugach now the sole owner of the Southcentral Power Project?",
+      "finding": "A December 2026 Anchorage Daily News story calls the plant owned by Chugach Electric, and Chugach bought Anchorage Municipal Light and Power in October 2020. The federal 2024 owner schedule still lists Municipal Light and Power at 30 percent.",
+      "recommendation": "Accept the change to Chugach Electric Association Inc at 100 percent. Reject it only if a Chugach financial report shows the 30 percent share went elsewhere.",
+      "refs": {
+        "links": [
+          "https://www.adn.com/business-economy/energy/2026/12/03/chugach-electric-inks-deal-with-hilcorp-to-extend-gas-supply-providing-temporary-relief-to-regions-crisis/",
+          "https://www.akbizmag.com/industry/energy/chugach-electric-completes-acquisition-of-mlp/",
+          "https://adn.com/alaska-news/article/southcentral-power-project-under-utility-control/2013/02/08"
+        ]
+      },
+      "proposed_value": {
+        "Owner(s)": "Chugach Electric Association Inc [100%]"
+      },
+      "gem_plant_id": "L100000401538",
+      "plant_name": "Southcentral power project",
+      "country": "United States",
+      "unit_name": "CC10",
+      "fields": {},
+      "researcher_notes": "The Anchorage Daily News story is at https://www.adn.com/business-economy/energy/2026/12/03/chugach-electric-inks-deal-with-hilcorp-to-extend-gas-supply-providing-temporary-relief-to-regions-crisis/, photo caption. The Alaska Business story on the closing is at https://www.akbizmag.com/industry/energy/chugach-electric-completes-acquisition-of-mlp/. The federal owner schedule is in the 2024 annual survey at https://www.eia.gov/electricity/data/eia860/, sheet Ownership, plant 57036, generators 1 to 4, which list Chugach at 70 percent and Municipal Light and Power at 30 percent. Chugach stopped filing annual reports with the Securities and Exchange Commission in February 2021, so its last report there, for the third quarter of 2020, still describes the shared plant. A 2013 Anchorage Daily News story gives the original 70 and 30 percent split: https://adn.com/alaska-news/article/southcentral-power-project-under-utility-control/2013/02/08.",
+      "record_id": "L100000401538:G100000402040:qa-owner-s-1",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_plant_id": "L100000401538",
+      "plant_name": "Southcentral power project",
+      "concern_type": "other",
+      "question": "Should the Southcentral Power Project record cite the International Station state air operating permit AQ0164TVP04 as its permit?",
+      "finding": "The state's permit list has no source named Southcentral Power Project. The statement of basis for the International Station Power Plant permit AQ0164TVP04, issued January 27, 2022 to Chugach Electric, says the station includes the Southcentral Power Project. Table A lists three GE LM6000PF-25 turbines installed in 2013 with duct burners.",
+      "recommendation": "Add the International Station permit and its statement of basis to the Southcentral Power Project data sources and note that the plant's permit is filed under International Station. A renewal application AQ0164TVP05A, received July 27, 2026, is being drafted.",
+      "researcher_notes": "The statement of basis opens its description of the source with the sentence that the International Station Power Plant includes the Southcentral Power Project. The permit sits at 5601 Electron Drive. The older International Station units 1 to 3, GE Frame 5 turbines and a Westinghouse turbine started 1965 to 1969, are shown retired in the federal generator list of October 2026 in 2015, 2020 and 2023 at 16.3, 15 and 15 MW. Together they are 46.3 MW, which is below the threshold, so no separate International Station plant is added. The plant file's own search of the permit list by name found nothing, which this answers: the plant's units are filed under International Station.",
+      "refs": {
+        "links": [
+          "https://dec.alaska.gov/Applications/Air/airtoolsweb/Home/ViewAttachment/17031464/AyLDEq0WuugJG6KFTAMGeg2",
+          "https://dec.alaska.gov/Applications/Air/airtoolsweb/Home/ViewAttachment/17031463/0SRj0yUO-dfm3jhWdjbTNg2"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://dec.alaska.gov/Applications/Air/airtoolsweb/Home/ViewAttachment/17031464/AyLDEq0WuugJG6KFTAMGeg2",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Statement of basis for permit AQ0164TVP04, source description: the International Station Power Plant includes the Southcentral Power Project."
+        },
+        {
+          "url": "https://dec.alaska.gov/Applications/Air/airtoolsweb/Home/ViewAttachment/17031463/0SRj0yUO-dfm3jhWdjbTNg2",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Permit AQ0164TVP04, Table A, emission units 5 to 8, the GE LM6000PF-25 turbines, with unit 8 marked Not Installed."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-ak:plant:qa-data-source-1",
+      "concern_type_raw": "data_source"
+    },
+    {
+      "gem_plant_id": "L100001084867",
+      "plant_name": "STAK Energy Campus",
+      "concern_type": "Capacity (MW)",
+      "question": "Should STAK Energy Campus keep 3,000 MW and a 2030 start when a state notice says about 1 GW by late 2028?",
+      "finding": "The developer's state land notice says the gas plant will provide approximately 1 GW and begin operating by late 2028. The developer's impact analysis and the state's lease decision of November 10, 2026 say 1 to 3 GW, and STAK's press release of November 5, 2026 targets first power in 2030.",
+      "recommendation": "Keep Warda Ajaz's 3,000 MW, the top of the stated range, and her 2030 start year, which is the developer's newest date. Add the lease decision as a capacity source.",
+      "researcher_notes": "Warda Ajaz set 3,000 MW and a 2030 start year on December 7, 2026. These are the documents that bear on them.\n\nCapacity:\n- The land notice, attachment 162595 at https://aws.state.ak.us/OnlinePublicNotices/Notices/Attachment.aspx?id=162595, section 3 project description, says an on-site natural gas generation system 'will provide approximately 1 GW of power'.\n- The cumulative impact analysis of April 2026 at https://aws.state.ak.us/OnlinePublicNotices/Notices/Attachment.aspx?id=161961, executive summary and section 3, says approximately 1 to 3 GW, with frame turbines of 250 to 600 MW or aeroderivative turbines of 50 to 150 MW still under study.\n- The Department of Natural Resources final finding and decision for lease ADL 422741, signed November 10, 2026, attachment 1 at https://aws.state.ak.us/OnlinePublicNotices/Notices/Attachment.aspx?id=165095, page 20, says the pad will host a gas power system 'designed to produce 1-3 gigawatts', and the lease allows up to three gigawatts. The notice of the decision is at https://aws.state.ak.us/OnlinePublicNotices/Notices/View.aspx?id=225835.\n- GEM records the high end of a range, so 3,000 MW stands.\n\nStart year:\n- The land notice says initial operations by late 2028.\n- The lease decision gives a build-out of about six years after permits and no start year.\n- The STAK press release of November 5, 2026 at https://www.prnewswire.com/news-releases/stak-energy-signs-long-term-agreement-to-bring-north-slope-natural-gas-to-market-302930119.html says 'The campus is targeting first power in 2030'. It is the newest company statement, so 2030 stands.\n\nBackup engines:\n- The impact analysis, paragraph that starts 'Standby Generation', says standby diesel generators will provide emergency and transitional power. No document gives their number or size.\n- As of December 9, 2026 the state air permit list holds no application for STAK. When one is filed, count the standby engines and add them if the fleet reaches 50 MW.",
+      "refs": {
+        "links": [
+          "https://aws.state.ak.us/OnlinePublicNotices/Notices/Attachment.aspx?id=162595",
+          "https://aws.state.ak.us/OnlinePublicNotices/Notices/Attachment.aspx?id=161961",
+          "https://aws.state.ak.us/OnlinePublicNotices/Notices/Attachment.aspx?id=165095",
+          "https://www.prnewswire.com/news-releases/stak-energy-signs-long-term-agreement-to-bring-north-slope-natural-gas-to-market-302930119.html"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://aws.state.ak.us/OnlinePublicNotices/Notices/View.aspx?id=225835",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Alaska Online Public Notices page, Public Notice of Final Finding and Decision ADL 422741, STAK Energy Corporation, 50-Year Land Lease, published 2026-11-10: a 715.4 acre parcel about 26 miles south of Deadhorse for a commercial natural gas-powered data center facility with on-site natural gas power generation infrastructure."
+        },
+        {
+          "url": "https://aws.state.ak.us/OnlinePublicNotices/Notices/Attachment.aspx?id=165095",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Signed Final Finding and Decision of the Department of Natural Resources dated 2026-11-10 (PDF). It says the power generation system is designed to produce 1-3 gigawatts and the lease purpose is generation facilities of up to three gigawatts."
+        },
+        {
+          "url": "https://aws.state.ak.us/OnlinePublicNotices/Notices/View.aspx?id=225835",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Alaska Online Public Notices page, Public Notice of Final Finding and Decision ADL 422741, STAK Energy Corporation, 50-Year Land Lease, published 2026-11-10: a 715.4 acre parcel about 26 miles south of Deadhorse for a commercial natural gas-powered data center facility with on-site natural gas power generation infrastructure."
+        },
+        {
+          "url": "https://aws.state.ak.us/OnlinePublicNotices/Notices/Attachment.aspx?id=165095",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Signed Final Finding and Decision of the Department of Natural Resources dated 2026-11-10 (PDF). It says the power generation system is designed to produce 1-3 gigawatts and the lease purpose is generation facilities of up to three gigawatts."
+        }
+      ],
+      "merged_from": [
+        "the land notice question",
+        "the lease decision question",
+        "the standby diesel question in the plant file"
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-ak:plant:qa-capacity-2",
+      "concern_type_raw": "capacity"
+    },
+    {
+      "gem_plant_id": "L100000402528",
+      "plant_name": "Nikiski cogeneration power station",
+      "concern_type": "other",
+      "question": "Does the Homer Electric Nikiski Repower Project change the Nikiski plant's turbine unit in the database?",
+      "finding": "Homer News reported on October 30, 2025 that Homer Electric's board approved the Nikiski Repower Project to replace a large frame combustion turbine with a more efficient unit in summer 2028. The federal October 2026 table gives a planned repower of unit GT1 in August 2028. No megawatt figure for the new turbine was found.",
+      "recommendation": "Leave unit CC1 unchanged for now and add a note to the plant's Notes box about the planned 2028 replacement. Recheck when a Department of Environmental Conservation construction application or a Regulatory Commission filing gives the new turbine's size.",
+      "researcher_notes": "The Anchorage Daily News story of August 18, 2024 says the same project could run as early as late 2027 and says only that a gas generation unit would be replaced, without naming the plant. The Homer News story names the Nikiski Repower Project. The plan brief mentions a Bernice Lake replacement turbine, and no document read ties the replacement to Bernice Lake. Warda Ajaz did not edit Nikiski in December 2026, so no baseline value is in conflict. The federal table is at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 55966, generator GT1, columns Planned Repower Month 8 and Year 2028. The Bernice Lake plant file asked whether the replacement turbine belongs there. Homer News ties it to Nikiski, so that question is closed.",
+      "refs": {
+        "links": [
+          "https://www.homernews.com/2025/10/30/homer-electric-association-talks-strategy-energy-diversification/",
+          "https://adn.com/business-economy/energy/2024/08/18/homer-electric-deal-sets-stage-for-a-dramatic-jump-in-solar-power-production-in-alaska",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.homernews.com/2025/10/30/homer-electric-association-talks-strategy-energy-diversification/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Homer News of October 30, 2025. Quote: 'the Nikiski Repower Project, which is intended to replace an existing combustion turbine generator with one that uses 20% less fuel', and 'replace our existing large-frame unit ... in the summer of 2028'."
+        },
+        {
+          "url": "https://adn.com/business-economy/energy/2024/08/18/homer-electric-deal-sets-stage-for-a-dramatic-jump-in-solar-power-production-in-alaska",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Anchorage Daily News of August 18, 2024. Quote: 'replace a gas-generation unit with a more efficient turbine' and 'could also be up and running as early as late 2027'."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-ak:plant:qa-plan-option-3",
+      "concern_type_raw": "plan_option"
+    }
+  ]
+}

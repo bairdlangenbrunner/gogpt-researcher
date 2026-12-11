@@ -1,0 +1,112 @@
+{
+ "meta": {
+  "plant_id": "L100000401848",
+  "plant_name": "Columbia energy center (SC)",
+  "state": "South Carolina",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T14:05:00-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401909",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx , sheet 'Operating'. Plant ID 55386, generators CT1 and CT2 (197.0 MW each) and ST1 (274.5 MW), unit code CC1, all operating since 2004. The status is '(OP) Operating', so the unit is still operating.\n- The 2026 plan table also still lists it as an existing resource."
+    },
+    "Planned retire": {
+     "value": 2044,
+     "refs": [
+      "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb"
+     ],
+     "verifications": [
+      {
+       "url": "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Planned retirement:\n- The same Table 7 gives a probable retirement date of 2044 for the CEC Combined Cycle at Columbia, SC. That matches GEM's 2044.\n- It is a planning date, not an announced retirement. I found no 2026 report of a retirement, mothballing or owner change."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb"
+     ],
+     "verifications": [
+      {
+       "url": "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup Power:\n- The 2026 Dominion Energy South Carolina integrated resource plan at https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb , PDF page 32, Table 7 'DESC's Existing Supply-Side Resources', lists the CEC Combined Cycle at Columbia, SC as part of the utility's own system fleet, in service 2004, with a probable retirement date of 2044.\n- It is a system resource that serves customers, so Backup Power stays no. Footnote 4 on PDF page 33 says all simple cycle and combined cycle turbines can run on gas or ultra low sulfur fuel oil."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Operator(s)",
+    "Latest Activity"
+   ],
+   "notes": "The unit is still operating. GEM's 669 MW matches the EIA total of 668.5 MW within rounding. The 2044 planned retirement matches the 2026 plan."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401909",
+   "concern_type": "existence",
+   "question": "Do two small gas queue entries at Columbia Energy Center add units?",
+   "finding": "The Berkeley Lab queue file at https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx lists Dominion entries 20211104002 (23 MW) and 20211117001 (50 MW), both gas, active, with a 2022 in-service date and the Columbia Energy Center substation as the connection point. I could not tie them to a named new unit.",
+   "recommendation": "Do not add anything yet. Ask the project manager whether these are upgrades to the existing combined cycle.",
+   "note": "The dates are past and the 2026 plan table lists no new unit at Columbia. I did not open the queue file in the verifier, so it is a lead only.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Excel file loads. Plant ID 55386, generators CT1 and CT2 (197.0 MW each) and ST1 (274.5 MW), unit code CC1, all operating since 2004"
+  },
+  {
+   "url": "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb",
+   "used_for": [
+    "Planned retire",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "2026 Dominion plan Table 7, PDF page 32"
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "meta": {
+  "plant_id": "L100001047876",
+  "plant_name": "West Alton Energy Center",
+  "state": "Missouri",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:30:00-05:00",
+  "done": true,
+  "urls_attempted": 8,
+  "urls_verified": 6
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001054678",
+   "unit_name": "1",
+   "findings": {
+    "Equipment Manufacturer/Model": {
+     "value": "Mitsubishi Power: 501JAC",
+     "refs": [
+      "https://efis.psc.mo.gov/Document/Display/884089",
+      "https://efis.psc.mo.gov/Document/Display/884080"
+     ],
+     "verifications": [
+      {
+       "url": "https://efis.psc.mo.gov/Document/Display/884089",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://efis.psc.mo.gov/Document/Display/884080",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The equipment maker is Mitsubishi Power America and the turbine is the 501JAC.\n\nWhere to find it:\n- Open the direct testimony of Christopher A. Stumpf in Missouri Public Service Commission case EA-2026-0226 at https://efis.psc.mo.gov/Document/Display/884089. On PDF page 15, in the answer that begins 'The MPWA Supply Contract includes three sets of the following major equipment', the first item is '501JAC Gas Turbines'. Page 16 calls the 501JAC an advanced class turbine.\n- The application at https://efis.psc.mo.gov/Document/Display/884080 says on PDF page 4 that the plant 'will consist of three, advanced-class Mitsubishi natural gas-fired combined cycle units'.\n- The Ameren March 2025 request for proposals went to Siemens Energy, GE Vernova and Mitsubishi Power America. Mitsubishi won."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://efis.psc.mo.gov/Document/Display/884089"
+     ],
+     "verifications": [
+      {
+       "url": "https://efis.psc.mo.gov/Document/Display/884089",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup Power stays no. The direct testimony at https://efis.psc.mo.gov/Document/Display/884089 says on PDF page 5 that the units 'will be intended for higher efficiency baseload operations to ensure they are available to operate at a capacity factor of 85% or more'. That is routine grid supply."
+    }
+   },
+   "not_found": [
+    "Number Of Engines",
+    "Capacity Per Engine"
+   ],
+   "notes": "Status, capacity and start year are unchanged. The commission order of October 7, 2026 in case EA-2026-0226 sets local public hearings, so the project is moving and Latest Activity is left alone. Ameren's 2026 resource plan was read in full for this batch. Chapter 6, page 18, at https://www.ameren.com/-/media/files/our-company/irp/2026/ch6.ashx describes West Alton as a 3-unit, 2,100 MW combined cycle in St. Charles County next to the Sioux plant. Chapter 10, page 9, at https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx says the three units go into service during 2031, and page 23 says the application for the certificate was filed in July 2026."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001054678",
+   "concern_type": "scope",
+   "question": "Should West Alton be three 700 MW combined cycle units instead of one 2,100 MW unit?",
+   "finding": "The application describes three combined cycle units, each about 700 MW with a single advanced-class turbine. GEM has one unit of 2,100 MW.",
+   "recommendation": "Ask the project manager whether to split it into three units of about 700 MW each, using the application at https://efis.psc.mo.gov/Document/Display/884080 on PDF page 4.",
+   "note": "GEM treats each combined cycle block as one unit, and here each of the three blocks is its own turbine, generator and steam turbine. The direct testimony at https://efis.psc.mo.gov/Document/Display/884089 on PDF page 5 gives the same layout.\n- Ameren's 2026 plan, chapter 6 page 18 at https://www.ameren.com/-/media/files/our-company/irp/2026/ch6.ashx, also calls it a 3-unit, 2,100 MW combined cycle.",
+   "refs": [
+    "https://efis.psc.mo.gov/Document/Display/884080",
+    "https://efis.psc.mo.gov/Document/Display/884089",
+    "https://www.ameren.com/-/media/files/our-company/irp/2026/ch6.ashx"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001054678",
+   "concern_type": "CCS attachment?",
+   "question": "Should West Alton keep carbon capture yes and hydrogen as a fuel, when the application describes a plain gas plant?",
+   "finding": "The July 2026 application and the testimony describe a natural gas combined cycle and never mention carbon capture or hydrogen. Ameren's 2026 plan, chapter 9 page 14, only assumes that every combined cycle cuts 95 percent of its carbon from 2045 through some mix of hydrogen, renewable gas, carbon capture, offsets or less running.",
+   "recommendation": "Leave carbon capture and hydrogen as they are for now, and add the chapter 9 page 14 sentence to the Notes box; recheck when Ameren files a design for the 2045 change.",
+   "note": "Where to find it:\n- Open chapter 9 of the 2026 plan at https://www.ameren.com/-/media/files/our-company/irp/2026/ch9.ashx and go to page 14. It says 'All CCs are assumed to have 95% of their CO2 emissions eliminated beginning in 2045. This may be achieved through some combination of alternative fuels (e.g., hydrogen, renewable natural gas), carbon capture and sequestration, purchased offsets, or reduced operation.'\n- The application at https://efis.psc.mo.gov/Document/Display/884080 and the testimony at https://efis.psc.mo.gov/Document/Display/884089 were searched for hydrogen, carbon capture and fuel oil. Neither names them.\n\nSo the plan keeps both as options for 2045 and the building application does not include them.",
+   "refs": [
+    "https://www.ameren.com/-/media/files/our-company/irp/2026/ch9.ashx",
+    "https://efis.psc.mo.gov/Document/Display/884080",
+    "https://efis.psc.mo.gov/Document/Display/884089"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://efis.psc.mo.gov/Document/Display/884089",
+   "used_for": [
+    "Equipment Manufacturer/Model",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Direct testimony, PDF read."
+  },
+  {
+   "url": "https://efis.psc.mo.gov/Document/Display/884080",
+   "used_for": [
+    "Equipment Manufacturer/Model"
+   ],
+   "outcome": "verified",
+   "note": "Application, PDF read."
+  },
+  {
+   "url": "https://psc.mo.gov/Electric/PSC_Sets_Intervention_Deadline_in_Ameren_Missouri_CCN_Request_-_pr-27-09",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Commission press release says three combined cycle units."
+  },
+  {
+   "url": "https://www.ameren.com/westalton",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "failed",
+   "note": "Verifier run timed out; not cited."
+  },
+  {
+   "url": "https://www.ameren.com/-/media/corporate-site/files/environment/irp/ch-1.ashx",
+   "used_for": [
+    "IRP"
+   ],
+   "outcome": "failed",
+   "note": "This older address returns a web page, not the plan. The 2026 plan chapters at https://www.ameren.com/-/media/files/our-company/irp/2026/ were read instead."
+  }
+ ]
+}

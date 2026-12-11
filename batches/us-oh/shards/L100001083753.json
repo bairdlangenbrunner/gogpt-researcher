@@ -1,0 +1,206 @@
+{
+ "meta": {
+  "plant_id": "L100001083753",
+  "plant_name": "Neo Power Generation Facility",
+  "state": "Ohio",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T14:12:44-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001094923",
+   "unit_name": "1",
+   "findings": {
+    "Equipment Manufacturer/Model": {
+     "value": "Solar Turbines: Titan 130, Siemens Energy: SGT-800, Siemens Energy: SGT-700",
+     "refs": [
+      "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4341788"
+     ],
+     "verifications": [
+      {
+       "url": "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4341788",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Open the Ohio EPA draft permit at https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4341788 and go to the emissions table in the Permit Strategy Write-Up. It lists twenty Solar Titan 130 turbines (P005 to P024), four Siemens SGT-800 turbines (two at 62 MW and two at 57 MW, P025 to P028) and three Siemens SGT-700 turbines (P029 to P031).\n\nWhat this means:\n- The unit is a mixed fleet, so the field holds all three models.\n- The permit also lists four 2,500 kW natural gas engines and four emergency engines. They are not in the model field."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4341788"
+     ],
+     "verifications": [
+      {
+       "url": "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4341788",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The draft permit at https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4341788 says in its Source Description that the turbines and engines will \"provide electric power exclusively and directly to an adjacent customer\". That is routine supply, not backup. The four emergency engines (P032 to P035) are separate small units."
+    },
+    "Status Detail": {
+     "value": "November 12, 2026: Ohio EPA issued a draft air permit to install (P0140740) for the Neo site. A public hearing is set for December 17, 2026.",
+     "refs": [
+      "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4341788"
+     ],
+     "verifications": [
+      {
+       "url": "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4341788",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The draft permit cover letter at https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4341788 is dated 11/12/2026. The public notice page says the hearing is \"Thursday December 17, 2026, at 6:00 p.m.\" in Pataskala and comments are open until December 20, 2026.\n\nStatus:\n- The status stays pre-construction. A draft permit only allows comment. Work has not started.",
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2026,
+       "period": "May",
+       "sources": [
+        "https://www.williams.com/wp-content/uploads/sites/14/2026/06/Neo-Pre-application-Letter.pdf"
+       ],
+       "note": "The developer filed its pre-application letter with the Ohio Power Siting Board on May 20, 2026, case 26-0627-EL-BGN"
+      }
+     ]
+    }
+   },
+   "not_found": [
+    "Number Of Engines and Capacity Per Engine: mixed fleet of frame and aeroderivative turbines, not a single engine count",
+    "Start year: the OPSB letter says commercial operation in the second quarter of 2028, which matches GEM 2028; no new source needed"
+   ],
+   "notes": "The permit lists 20 Titan 130 turbines at 17 MW, 4 SGT-800 turbines at 62 and 57 MW and 3 SGT-700 turbines at 35 MW. Those add to 683 MW, which matches the 682 MW in GEM. Latest Activity left alone because the project moved in November 2026."
+  }
+ ],
+ "plant_findings": {
+  "Latitude": {
+   "value": "40.09793",
+   "refs": [
+    "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4341788"
+   ],
+   "verifications": [
+    {
+     "url": "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4341788",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "Open the draft permit at https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4341788. Its Source Description says \"The site will be located at 11351 Jug St Rd NW, Licking County, Ohio\". The public notice gives the same address with Johnstown, Ohio 43031. I geocoded that address with the Census geocoder, which returned 40.09793, -82.70326 as an interpolated street address. Pin: https://www.google.com/maps/search/?api=1&query=40.09793,-82.70326. The satellite picture shows a road lined with homes and farm fields, no plant yet, so the exact parcel is not shown. Imagery date is unknown. The point is 5.1 km from GEM's old point, which only named Jersey."
+  },
+  "Longitude": {
+   "value": "-82.70326",
+   "refs": [
+    "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4341788"
+   ],
+   "verifications": [
+    {
+     "url": "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4341788",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "Open the draft permit at https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4341788. Its Source Description says \"The site will be located at 11351 Jug St Rd NW, Licking County, Ohio\". The public notice gives the same address with Johnstown, Ohio 43031. I geocoded that address with the Census geocoder, which returned 40.09793, -82.70326 as an interpolated street address. Pin: https://www.google.com/maps/search/?api=1&query=40.09793,-82.70326. The satellite picture shows a road lined with homes and farm fields, no plant yet, so the exact parcel is not shown. Imagery date is unknown. The point is 5.1 km from GEM's old point, which only named Jersey."
+  },
+  "Location accuracy": {
+   "value": "approximate",
+   "refs": [
+    "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4341788"
+   ],
+   "verifications": [
+    {
+     "url": "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4341788",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "The address is a street number on a road, matched by interpolation, and the satellite view shows no site footprint. So the point stays approximate."
+  }
+ },
+ "location": {
+  "method": "address",
+  "location_route": "The Ohio EPA draft permit gives the site address 11351 Jug St Rd NW, Johnstown, which the Census geocoder placed.",
+  "moved_m": 5100,
+  "control_points": [],
+  "fit_m": null,
+  "image": "work/sweep_OH/maps/L100001083753_1.png",
+  "needs_review": true,
+  "review_note": "The move is over 2 km and the picture shows houses along the road, so the Census street interpolation may be off. A location review should check the parcel against the Power Siting Board application maps."
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100001094923",
+   "concern_type": "Capacity (MW)",
+   "question": "Does the 500 MW in the Neo siting letter conflict with 682 MW in GEM?",
+   "finding": "The developer's pre-application letter to the Ohio Power Siting Board (case 26-0627-EL-BGN, https://www.williams.com/wp-content/uploads/sites/14/2026/06/Neo-Pre-application-Letter.pdf) describes a 500 MW simple-cycle gas facility. The Ohio EPA draft permit at https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4341788 lists turbines that add to 683 MW. The Williams earnings recap gives 682 MW.",
+   "recommendation": "Leave 682 MW as is, because it matches the permit equipment list. Recheck when the full siting application is posted, since it may restate the size.",
+   "note": "Permit math: 20 turbines at 17 MW is 340 MW, two at 62 MW is 124 MW, two at 57 MW is 114 MW, three at 35 MW is 105 MW. Total 683 MW. The four 2.5 MW engines add 10 MW and are not counted in GEM.",
+   "refs": [
+    "https://www.williams.com/wp-content/uploads/sites/14/2026/06/Neo-Pre-application-Letter.pdf",
+    "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4341788"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4341788",
+   "used_for": [
+    "Equipment Manufacturer/Model",
+    "Backup Power",
+    "Status Detail",
+    "Latitude",
+    "Longitude",
+    "Location accuracy"
+   ],
+   "outcome": "verified",
+   "note": "Draft permit P0140740, 86 pages, read in full text."
+  },
+  {
+   "url": "https://www.williams.com/wp-content/uploads/sites/14/2026/06/Neo-Pre-application-Letter.pdf",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Pre-application letter dated May 20, 2026."
+  },
+  {
+   "url": "https://www.williams.com/2026/05/05/q1-earnings-recap-data-centers-accelerate-new-growth-paths-for-williams/",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Existing source, loads and names Neo."
+  },
+  {
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "Queue page draws by script. Entry C01-1308 428.6 MW at Ridgely 138 kV is a lead only and does not match the 682 MW fleet."
+  }
+ ]
+}

@@ -1,0 +1,176 @@
+{
+ "meta": {
+  "plant_id": "L100000402023",
+  "plant_name": "Lackawanna energy center",
+  "state": "Pennsylvania",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T11:01:28-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001070804",
+   "unit_name": "4",
+   "findings": {},
+   "not_found": [
+    "Turbine/Engine Technology",
+    "Equipment Manufacturer/Model",
+    "Backup Power",
+    "Latest Activity",
+    "Status Detail date for shelved step"
+   ],
+   "notes": "I could not find a document about this 78.6 MW unit beyond the grid operator queue entry AH1-697 listed in the brief. The EIA-860M table for October 2026 has no planned or canceled row for plant 60357. A web search found nothing on an expansion at the plant. A Data Center Dynamics article from August 2025 only mentions a separate data center campus next to the plant. So the technology, equipment, backup power and the date of the shelved step were not found. The PJM queue web pages are drawn by script and the XML file I downloaded held no AH1-697 record."
+  },
+  {
+   "gem_unit_id": "G100000403023",
+   "unit_name": "GEN1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [],
+     "note": "The EIA-860M table for October 2026, sheet Operating, lists plant 60357 Lackawanna Energy Center, generator GEN1, status operating, natural gas combined cycle, nameplate 499.5 MW, operating March 2018. No planned retirement date is shown. The unit does not appear in the Retired sheet."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The unit is still operating. I found no retirement, mothballing or owner change. I found no document that states whether the unit is used for backup power, so the Backup Power source stays open."
+  },
+  {
+   "gem_unit_id": "G100000403024",
+   "unit_name": "GEN2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [],
+     "note": "The EIA-860M table for October 2026, sheet Operating, lists plant 60357 Lackawanna Energy Center, generator GEN2, status operating, natural gas combined cycle, nameplate 499.5 MW, operating October 2018. No planned retirement date is shown. The unit does not appear in the Retired sheet."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The unit is still operating. I found no retirement, mothballing or owner change. I found no document that states whether the unit is used for backup power, so the Backup Power source stays open."
+  },
+  {
+   "gem_unit_id": "G100000403025",
+   "unit_name": "GEN3",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [],
+     "note": "The EIA-860M table for October 2026, sheet Operating, lists plant 60357 Lackawanna Energy Center, generator GEN3, status operating, natural gas combined cycle, nameplate 499.5 MW, operating December 2018. No planned retirement date is shown. The unit does not appear in the Retired sheet."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The unit is still operating. I found no retirement, mothballing or owner change. I found no document that states whether the unit is used for backup power, so the Backup Power source stays open."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001070804",
+   "concern_type": "Status",
+   "question": "Should unit 4 at Lackawanna stay shelved, or be treated as cancelled?",
+   "finding": "The only record of unit 4 is PJM queue entry AH1-697 for 78.6 MW at the Lackawanna 230 kV point, developer Lackawanna Energy Center LLC, planned in service May 19, 2028, withdrawn on July 3, 2025. The existing Status Detail also says it was withdrawn in July 2025. I found no other document about it.",
+   "recommendation": "Keep it shelved for now. A withdrawn queue entry with no other activity is the only evidence, so change it to cancelled if no new report appears by the next check.",
+   "note": "Searched: the EIA-860M table for October 2026 (no planned or canceled row for plant 60357), a web search for an Invenergy expansion at Jessup (nothing found), and the PJM queue data read for this batch (batches/us-pa/harvest/queues.json, entries AH1-697 and AH1-697 moved to TC2). The PJM queue web page at https://www.pjm.com/planning/m/cycle-service-request-status is drawn by script, so I could not verify the row on the page itself.",
+   "refs": [],
+   "proposed_value": {}
+  },
+  {
+   "gem_unit_id": "G100001070804",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a verifiable document that dates when unit 4 at Lackawanna was shelved?",
+   "finding": "I searched the EIA-860M table for October 2026, the Invenergy and Data Center Dynamics pages, a web search for an Invenergy expansion at Jessup, and the PJM queue data read for this batch. Only the PJM queue data gives a date. It shows entry AH1-697 withdrawn on July 3, 2025, which matches the July 2025 withdrawal already written in Status Detail.",
+   "recommendation": "Add a dated Status Detail line saying the PJM queue entry AH1-697 was withdrawn on July 3, 2025, and enter July 2025 as the shelved step in the milestone timeline. I could not verify the PJM page itself, so the source is the batch's PJM queue file.",
+   "note": "The PJM queue page at https://www.pjm.com/planning/m/cycle-service-request-status is drawn by script and its text holds no request numbers, so url_verifier could not confirm the row. The date comes from PJM's own queue data downloaded for this batch (queues.json, entry AH1-697, withdrawn 2025-07-03). No news article or filing about the withdrawal was found.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M file read directly; plant 60357 GEN1 to GEN3 operating."
+  },
+  {
+   "url": "https://invenergy.com/news/state-of-the-art-lackawanna-energy-center-goes-online-outside-of-the-electric-city",
+   "used_for": [],
+   "outcome": "dead",
+   "note": "Live page returns 404. A saved copy is cited in the next entry."
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/junkyard-in-pennsylvania-acquired-developer-files-to-develop-data-center-campus/",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "Mentions the plant and a nearby data center plan only."
+  },
+  {
+   "url": "https://www.power-technology.com/projects/lackawanna-energy-center-jessup-pennsylvania",
+   "used_for": [],
+   "outcome": "verified",
+   "note": "Page loads and names 7HA.02 turbines; background only."
+  },
+  {
+   "url": "https://web.archive.org/web/20250430045323/https://invenergy.com/news/state-of-the-art-lackawanna-energy-center-goes-online-outside-of-the-electric-city",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy; the live page returns 404. The Invenergy release of January 15, 2019 announces commercial operation of Lackawanna Energy Center just outside Scranton."
+  }
+ ]
+}

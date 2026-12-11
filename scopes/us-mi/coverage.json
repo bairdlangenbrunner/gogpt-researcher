@@ -1,16 +1,286 @@
 [
-  {"id": "egle-pti-notices", "name": "EGLE Air Quality Division permit to install public notices and applications of interest", "url": "https://www.michigan.gov/egle/about/organization/air-quality/air-permits", "what": "Read the current and past public comment notices for permits to install (Wayback copies for past years back to 2020) and the applications of interest pages, and list every gas or oil fired generator, turbine or engine permit of 50 MW or more, including data centers, campus and industrial plants.", "role": "permit_notices"},
-  {"id": "egle-mienviro", "name": "EGLE MiEnviro Portal permits and documents", "url": "https://mienviro.michigan.gov/", "what": "Use the harvested permit index in scopes/us-mi/work/permits/ from scopes/us-mi/harvest_permits.py. Read each plant's permits to install and Renewable Operating Permit for unit lists, megawatts, turbine make and model, and any new, replaced or removed units.", "role": "permit_record"},
-  {"id": "egle-harvest-unmatched", "name": "EGLE air sources that match no GEM plant", "url": "https://mienviro.michigan.gov/", "what": "Answer every power or data center facility in scopes/us-mi/work/permits/_unmatched.md. For each, say whether it is a gas or oil generating plant of 50 MW or more that GEM lacks, a plant GEM has under another name, below the threshold, a data center for the watch list, or not a generating plant, with the permit as evidence."},
-  {"id": "mpsc-dockets", "name": "Michigan Public Service Commission electronic dockets", "url": "https://mi-psc.my.site.com/s/", "what": "Use batches/us-mi/harvest/psc_dockets.md from scopes/us-mi/harvest_psc.py, then search the docket site for anything it missed: the Consumers Energy plan (Case U-21090 and the plan filed in 2026), the DTE Electric plan (Case U-21193 and any newer filing), certificates of necessity, the Belle River conversion, the Monroe replacement, plant purchases, and data center contracts that name gas generation."},
-  {"id": "miso-gi-queue", "name": "MISO generator interconnection queue", "url": "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/", "what": "Use batches/us-mi/harvest/queues.md from pull_queues.py and list every gas or oil entry in Michigan, including entries whose state MISO has blanked but whose transmission owner is Michigan only, then chase each one to a primary document."},
-  {"id": "miso-eras", "name": "MISO Expedited Resource Addition Study (ERAS) entries", "url": "https://www.misoenergy.org/planning/resource-utilization/generator-interconnection/", "what": "List every ERAS gas project in Michigan from the same queue data, with its owner and in-service date."},
-  {"id": "pjm-queue", "name": "PJM interconnection queue, southwest Michigan", "url": "https://www.pjm.com/planning/service-requests/services-request-status", "what": "Use the PJM part of batches/us-mi/harvest/queues.md and list every gas or oil entry in Michigan, mainly in the Indiana Michigan Power area, then chase each one to a primary document."},
-  {"id": "eia-860m", "name": "EIA-860M newest monthly generator file", "url": "https://www.eia.gov/electricity/data/eia860m/", "what": "Read the Operating, Planned and Canceled or Postponed sheets for Michigan in the newest file, and account for every gas or oil plant of 50 MW or more that GEM does not list."},
-  {"id": "eia-860", "name": "EIA-860 annual survey, ownership and plant tables", "url": "https://www.eia.gov/electricity/data/eia860/", "what": "Read the newest annual Ownership and Plant tables for Michigan to confirm owners, shares and street addresses of gas and oil plants, especially New Covert, Dearborn Industrial Generation and Midland Cogeneration Venture."},
-  {"id": "consumers-energy", "name": "Consumers Energy news and plan pages", "url": "https://www.consumersenergy.com/news-releases", "what": "Read the news releases and the clean energy plan pages for gas plants that are announced, filed for approval, bought, expanded or being retired, including the two new gas plants in the 2026 plan and Karn units 3 and 4."},
-  {"id": "dte-electric", "name": "DTE Energy news and plan pages", "url": "https://newsroom.dteenergy.com/", "what": "Read the newsroom and the integrated resource plan pages for gas plants that are announced, under construction, converting or being retired, including Belle River, Monroe's replacement and plants tied to data center customers."},
-  {"id": "wolverine-mppa-up", "name": "Wolverine Power Cooperative, Michigan Public Power Agency and Upper Peninsula utilities", "url": "https://www.wolverinepowercooperative.com/", "what": "Read the news pages of Wolverine Power Cooperative, the Michigan Public Power Agency, Lansing Board of Water and Light, Upper Michigan Energy Resources and UPPCO for new, converted or retired gas or oil generation, including engine plants."},
-  {"id": "possible-updates-sheet", "name": "Possible updates sheet, Michigan rows", "url": "https://docs.google.com/spreadsheets/d/1GAXwGdI0UFeW9mFSxJhhR6MRBW7VDtlWBqsooVZyUzs", "what": "Read the gas and oil plants tab through the work profile for every Michigan row and answer each one in a record or a coverage note."},
-  {"id": "data-centers", "name": "Data center campuses with on-site or dedicated gas generation", "url": "https://www.michigan.gov/mpsc", "what": "Find every Michigan data center campus announced since 2024, starting with the Saline Township campus served by DTE, and check each for on-site gas turbines, gas or diesel engine fleets (backup fleets included) or a utility gas plant built for it. A fleet whose summed electrical nameplate reaches 50 MW, or one with generators and no usable rating, is a new plant (briefs/_data_centers.md)."}
+ {
+  "id": "egle-mienviro",
+  "role": "permit_record",
+  "name": "EGLE MiEnviro Portal, Map Explorer (the Air Quality Division site, permit and document record)",
+  "url": "https://mienviro.michigan.gov/nsite/ss/explorersites",
+  "what": "The complete record of Michigan air permits: every air site with its permits (permit to install, Renewable Operating Permit), applications, notices and documents. Use scopes/us-mi/work/permits/<GEM id>.md and batches/us-mi/harvest/facilities.json from scopes/us-mi/harvest_permits.py, which searches the Map Explorer by NAICS and SIC code, by permit category and by name for every GEM plant and every power or data center site, and reads each site's profile and documents (a plain GET of /ncore/downloadpdf/<id>). Searched by name for every plant and lead.",
+  "proof": {
+   "method": "POST",
+   "headers": {
+    "Referer": "https://mienviro.michigan.gov/nsite/default/map/results",
+    "Content-Type": "application/json"
+   },
+   "kind": "json",
+   "json": {
+    "insertUpdateList": [
+     {
+      "displayHeight": 900,
+      "displayWidth": 1400,
+      "filterValuesJson": null,
+      "isIncludeUnmappable": true,
+      "latitudeMin": "41.0",
+      "latitudeMax": "48.9",
+      "longitudeMin": "-92.5",
+      "longitudeMax": "-80.3",
+      "modeId": "default",
+      "searchTerm": "Midland Cogeneration",
+      "responseContentType": "application/json",
+      "filterString": ""
+     }
+    ]
+   },
+   "expect": "Midland Cogeneration"
+  },
+  "gap": "The portal side (mienviro.michigan.gov/ncore/) answers 401 'IAM session is invalid' for the site search, the permit list and the document list without a login, so the Map Explorer side (which works with a Referer header) is the route. A permit document that exists only behind a MiEnviro sign-in is requested from the EGLE Air Quality Division by email or a Freedom of Information Act request; no script signs in."
+ },
+ {
+  "id": "egle-mienviro-notices",
+  "role": "permit_notices",
+  "name": "EGLE MiEnviro public notices (air notices out for comment now, with their documents)",
+  "url": "https://mienviro.michigan.gov/ncore/ss/publicnoticeslist?queryParams=%7B%22filter%22%3A%5B%7B%22programAreaId%22%3A%22AQD_AIR%22%7D%5D%7D",
+  "what": "Air notices out for comment now: site, SRN, permit number, notice type, dates, latitude and longitude, and each notice's documents (publicnoticedocuments?PublicNoticeId=<id>). Read by harvest_permits.py into batches/us-mi/harvest/notices.json. It names permits that went to public comment, so the permit record entries stay the complete record.",
+  "proof": {
+   "kind": "json",
+   "headers": {
+    "Referer": "https://mienviro.michigan.gov/nsite/default/map/results"
+   }
+  }
+ },
+ {
+  "id": "egle-aqd-fileserver",
+  "role": "permit_record",
+  "name": "EGLE Air Quality Division file server: every final permit to install since 1967, the Active PTI and Pending PTI lists, Renewable Operating Permits and inspection reports",
+  "url": "https://www.egle.state.mi.us/aps/downloads/permits/finpticon/Active%20PTIs%20by%20SRN.pdf",
+  "what": "Plain directory listings and PDFs, no login: permits/finpticon/<year>/<number>.pdf (final PTIs 1967 to 2024), 'Active PTIs by SRN.pdf' (every active PTI since 1997 by SRN), 'Pending PTI Applications.pdf' (one-line reasons), rop/Pub_ntce/<SRN>/ (final ROP, staff report, renewal application) and SRN/<SRN>/ (inspection and test reports). harvest_permits.py reads them for every plant and lead.",
+  "proof": {
+   "kind": "pdf",
+   "expect": "Active PTIs"
+  }
+ },
+ {
+  "id": "egle-pti-notices",
+  "role": "permit_notices",
+  "name": "EGLE Air Quality Division public notice lists (open for comment, pending decision, final decisions) live and in every Wayback copy",
+  "url": "https://www.egle.state.mi.us/aps/downloads/permits/PubNotice/NSR_PTIs_Open_for_Comment.pdf",
+  "what": "The three NSR PTI lists rebuilt each week, read live and in every distinct Wayback copy from 2022 on, with the document links of each notice (project summary, technical fact sheet, proposed permit). Use batches/us-mi/harvest/notices.json and scopes/us-mi/work/permits/_notices.md. List every gas or oil fired generator, turbine or engine permit of 50 MW or more, including data centers, campus and industrial plants. The notice page https://www.michigan.gov/egle/about/organization/air-quality/public-notice only links these lists.",
+  "proof": {
+   "kind": "pdf"
+  }
+ },
+ {
+  "id": "egle-harvest-unmatched",
+  "name": "EGLE air sources that match no GEM plant",
+  "url": "https://mienviro.michigan.gov/nsite/default/map/results",
+  "what": "Answer every power or data center facility in scopes/us-mi/work/permits/_unmatched.md. For each, say whether it is a gas or oil generating plant of 50 MW or more that GEM lacks, a plant GEM has under another name, below the threshold, a data center (an add when its generator fleet reaches the summed nameplate threshold), or not a generating plant, with the permit as evidence.",
+  "proof": {
+   "kind": "html"
+  },
+  "human_wall": "Same wall as the MiEnviro entry above: the list comes from the harvester, and a permit behind the portal's sign-in is requested from EGLE."
+ },
+ {
+  "id": "mpsc-dockets",
+  "role": "commission",
+  "name": "Michigan Public Service Commission E-Dockets (the Salesforce Experience site, read through its own Aura calls)",
+  "url": "https://mi-psc.my.site.com/s/",
+  "what": "Use batches/us-mi/harvest/psc_dockets.md from scopes/us-mi/harvest_psc.py (every case opened 2019 or later, 109 generation related read in October), then search the docket site for anything it missed: Consumers Energy plan and certificates U-22127, DTE Electric plan U-22168, the data center special contracts U-21990 and U-22058, the Belle River conversion, Monroe's replacement, plant purchases, UMERC U-22175, Indiana Michigan Power U-22069 and the municipal power agency filings. The filing download links are stable and citable.",
+  "proof": {
+   "sample": "https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/068cs00002Jes7dAAB",
+   "kind": "pdf"
+  }
+ },
+ {
+  "id": "miso-gi-queue",
+  "role": "queue",
+  "name": "MISO generator interconnection queue (includes ERAS rows)",
+  "url": "https://www.misoenergy.org/api/giqueue/getprojects",
+  "what": "Use batches/us-mi/harvest/queues.md from scripts/pull_queues.py --state MI and answer every entry it lists under needs_answer, including entries whose state MISO has blanked but whose transmission owner is Michigan only. Live now: J3922, 1,445 MW gas, Branch County, point of interconnection HIPLE, METC, in service 2030. The citation is https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/.",
+  "proof": {
+   "kind": "json"
+  }
+ },
+ {
+  "id": "pjm-queue",
+  "role": "queue",
+  "name": "PJM interconnection queue, southwest Michigan (serial XML and cycle XML)",
+  "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+  "what": "Use the PJM part of batches/us-mi/harvest/queues.md and list every gas or oil entry in Michigan, mainly in the Indiana Michigan Power area (Berrien, Cass, Van Buren and St. Joseph counties), then chase each one to a primary document. The files are https://www.pjm.com/pjmfiles/media/planning/queues-data/PlanningQueues.xml and a form post to https://www.pjm.com/m/ProjectTransition/GenerateXMLTransitionProjectsAll.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "eia-860m",
+  "name": "EIA-860M newest monthly generator file",
+  "url": "https://www.eia.gov/electricity/data/eia860m/",
+  "what": "Read the Operating, Planned and Canceled or Postponed sheets for Michigan in the newest file, and account for every gas or oil plant of 50 MW or more that GEM does not list (T B Simon, Fermi peakers, Hancock, Northeast, Superior, George Johnson, Gaylord, University of Michigan, Livingston), and every planned or canceled unit at a plant it does.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "eia-860",
+  "name": "EIA-860 annual survey, ownership and plant tables",
+  "url": "https://www.eia.gov/electricity/data/eia860/",
+  "what": "Read the newest annual Ownership and Plant tables for Michigan to confirm owners, shares and street addresses of gas and oil plants, especially New Covert, Dearborn Industrial Generation and Midland Cogeneration Venture.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "epa-echo-air",
+  "name": "EPA ECHO air facility list for Michigan (second list of power and data center permit holders)",
+  "url": "https://echodata.epa.gov/echo/air_rest_services.get_facilities?output=JSON&p_st=MI&p_sic=4911",
+  "what": "A second list of Michigan electric power facilities (SIC 4911) and, with p_sic=7374, data centers, by name, address and Title V status, to cross-check the MiEnviro list. A site on this list and not in MiEnviro is answered in a record or a note.",
+  "proof": {
+   "kind": "json"
+  }
+ },
+ {
+  "id": "irp-plans",
+  "role": "plans",
+  "name": "Every Michigan resource plan (scopes/us-mi/irp_plans.json)",
+  "url": "https://www.michigan.gov/mpsc/regulatory/electricity/resource-planning",
+  "what": "Read each plan in scopes/us-mi/irp_plans.json in full from scripts/irp_plans.py: Consumers Energy 2026 (U-22127), DTE Electric 2026 (U-22168), UMERC, UPPCO, NSP-Wisconsin, Indiana Michigan Power, Alpena Power, Lansing Board of Water and Light 2026, Holland BPW, Zeeland BPW, and the pages for Marquette BLP, MPPA and Wolverine, with every alternative portfolio. Answer each in coverage.json under irp_plans.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "consumers-energy",
+  "role": "plans",
+  "name": "Consumers Energy news and plan pages",
+  "url": "https://www.cmsenergy.com/investor-relations/news-releases/default.aspx",
+  "what": "Read the news releases and the 2026 plan pages for gas plants that are announced, filed for approval, bought, expanded or being retired, including the Bay County (Karn site, about 456 MW) and Genesee County (Thetford, about 919 MW) plants and Karn units 3 and 4.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "dte-electric",
+  "role": "plans",
+  "name": "DTE Energy newsroom and plan pages",
+  "url": "http://newsroom.dteenergy.com/",
+  "what": "Read the newsroom and the integrated resource plan pages for gas plants that are announced, under construction, converting or being retired, including the Livingston County Project (1,400 MW, Handy Township), the Monroe County Project (700 MW, Milan Township), Belle River, Monroe's replacement and plants tied to data center customers (Saline Township, Van Buren Township). The https address of the newsroom fails to connect from this machine; the http address answers (host variant, 2026-12-10).",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "lbwl",
+  "role": "plans",
+  "name": "Lansing Board of Water and Light 2026 integrated resource plan and news",
+  "url": "https://www.lbwl.com/sites/default/files/documents/2026%20IRP%20Report.pdf",
+  "what": "Read the 2026 plan and news for the 110 MW gas engine unit planned at Delta Energy Park and any other new or retired gas generation.",
+  "proof": {
+   "kind": "pdf"
+  }
+ },
+ {
+  "id": "wolverine-mppa-up",
+  "role": "plans",
+  "name": "Wolverine Power Cooperative, Michigan Public Power Agency (mpower.org) and Upper Peninsula utilities",
+  "url": "https://www.wolverinepowercooperative.com/news-room/",
+  "what": "Read the news pages of Wolverine Power Cooperative, the Michigan Public Power Agency (https://www.mpower.org/), Marquette Board of Light and Power (https://mblp.org/), Upper Michigan Energy Resources and UPPCO for new, converted or retired gas or oil generation, including engine plants.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "local-civicclerk",
+  "role": "local_records",
+  "name": "County and city agendas, packets and minutes on CivicClerk (Washtenaw, St. Clair, Monroe, Calhoun, Eaton, Van Buren, Cass, Kalamazoo, Oakland, Macomb and Lenawee counties; Marquette, Jackson, Lansing, Marshall, Midland and Bay City)",
+  "url": "https://stclaircomi.api.civicclerk.com/v1/Events?$top=3&$orderby=startDateTime%20desc",
+  "what": "Use batches/us-mi/harvest/local_records.md from scopes/us-mi/harvest_local.py, which reads each tenant's open JSON Events call and every agenda, packet and minutes file since 2024, and searches them for every GEM plant, data center lead and power term: city and county agendas, staff reports, rezonings, special land use permits, development agreements and tax abatements. Open each hit and cite the file address.",
+  "proof": {
+   "kind": "json",
+   "expect": "publishedFiles"
+  }
+ },
+ {
+  "id": "local-escribe",
+  "role": "local_records",
+  "name": "Livingston County agendas and minutes on eScribe (county board that holds Handy Township, Howell and Fowlerville)",
+  "url": "https://pub-livingston.escribemeetings.com/MeetingsCalendarView.aspx/GetCalendarMeetings",
+  "what": "harvest_local.py posts a date window to the calendar call and reads every agenda, packet and minutes file. Handy Township's own board is read from its website (local-townships).",
+  "proof": {
+   "method": "POST",
+   "kind": "json",
+   "headers": {
+    "Content-Type": "application/json; charset=utf-8"
+   },
+   "json": {
+    "calendarStartDate": "2026-11-01T00:00:00-05:00",
+    "calendarEndDate": "2026-12-10T23:59:59-05:00"
+   },
+   "expect": "MeetingDocumentLink"
+  }
+ },
+ {
+  "id": "local-legistar",
+  "role": "local_records",
+  "name": "Genesee County Board of Commissioners and Detroit City Council on Legistar",
+  "url": "https://webapi.legistar.com/v1/geneseecountymi/events?$top=3&$orderby=EventDate%20desc",
+  "what": "harvest_local.py reads the Legistar Web API (a browser User-Agent is required) for every agenda and minutes file since 2024: Thetford Township's Consumers plant sits in Genesee County. The calendar page https://geneseecountymi.legistar.com/Calendar.aspx is the second route.",
+  "proof": {
+   "kind": "json",
+   "expect": "EventAgendaFile",
+   "headers": {
+    "Accept": "application/json"
+   }
+  }
+ },
+ {
+  "id": "local-townships",
+  "role": "local_records",
+  "name": "Township boards and planning commissions on their own sites: Hampton (Bay County), Thetford (Genesee), Handy (Livingston), Milan (Monroe) and Saline (Washtenaw, the Oracle data center page), and the Bay County board",
+  "url": "https://milantownship.org/agenda-and-minutes/",
+  "what": "harvest_local.py crawls each township's and Bay County's agenda, packet and minutes pages and the data center update page, and reads every file since 2024. These are the first records to name a DTE or Consumers plant or a data center, before any air permit. Open each hit and cite the file address.",
+  "proof": {
+   "kind": "html",
+   "expect": "Agenda"
+  }
+ },
+ {
+  "id": "local-unscripted",
+  "role": "local_records",
+  "name": "Bodies no script reads (China, Howell, Fowlerville, Van Buren, Lyon and Lima townships, Holland BPW, Lansing BWL board, Wayne and Allegan counties, MEDC)",
+  "url": "https://www.hamptontownshipmi.gov/",
+  "what": "The harvest's 'Not read by a script' list names each body and what a person asks for. The sweep name-searches each for the plants and leads in its county, and a body with nothing posted is a records request.",
+  "proof": {
+   "kind": "html"
+  },
+  "human_wall": "China Township's minutes sit in a Documents-On-Demand tree (chinatwpmi.documents-on-demand.com) that loads as a script shell with a Cloudflare Turnstile check, and no township site was found for Howell Township or Fowlerville; Holland BPW packets sit in a CivicWeb file tree; Wayne County times out and Allegan County answers 403. A person emails the township or county clerk for agendas, minutes and board packets from 2025 and 2026 that name Consumers Energy, DTE, a generator, a turbine or a data center, and saves the files into scopes/us-mi/work/local/."
+ },
+ {
+  "id": "news-michigan",
+  "name": "Michigan press: Bridge Michigan, Planet Detroit, MLive, Detroit Free Press, Crain's Detroit, Utility Dive",
+  "url": "https://planetdetroit.org/",
+  "what": "Search each for gas plants, engine fleets and data center campuses with on-site generation (Saline Township, Van Buren Township, Lyon, Howell, Frenchtown, Lowell, Gaines). A news story starts a search and may be cited, but a value resting only on one stays yellow.",
+  "proof": {
+   "kind": "html"
+  },
+  "human_wall": "mlive.com answers 403 and freep.com 402 to scripts through the plain ladder; the sweep reads them through fetch.py's full ladder and the Wayback Machine, and a person opens any story still blocked."
+ },
+ {
+  "id": "possible-updates-sheet",
+  "name": "Possible updates sheet, Michigan rows",
+  "url": "https://docs.google.com/spreadsheets/d/1GAXwGdI0UFeW9mFSxJhhR6MRBW7VDtlWBqsooVZyUzs",
+  "what": "Read the gas and oil plants tab through the work profile for every Michigan row and answer each one in a record or a coverage note."
+ },
+ {
+  "id": "captive-lng-sheet",
+  "name": "Captive LNG sheet, Michigan rows",
+  "url": "https://docs.google.com/spreadsheets/d/19YvVT918PYHq_DkdvKWtoXYJ2Xl7l7R3",
+  "what": "Use work/captive_us-michigan.json from captive_lng.py. Record whether any Michigan row exists (none on 2026-10-23)."
+ },
+ {
+  "id": "data-centers",
+  "name": "Data center campuses with on-site or dedicated gas generation (scripts/data_center_fleets.py)",
+  "url": "https://www.michigan.gov/mpsc",
+  "what": "Run scripts/data_center_fleets.py --state Michigan after the permit harvest, then find every Michigan data center campus announced since 2024 (Saline Township for Oracle and Related Digital, Van Buren Township for Google, Lyon, Howell, Frenchtown, Lowell and others) and check each for on-site gas turbines, gas or diesel engine fleets (backup fleets included) or a utility gas plant built for it. A fleet whose summed electrical nameplate reaches 50 MW, or one with generators and no usable rating, is a new plant (briefs/_data_centers.md); backup power yes. Answer every site in coverage.json under data_centers.",
+  "proof": {
+   "kind": "html"
+  }
+ }
 ]

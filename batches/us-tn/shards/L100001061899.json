@@ -1,0 +1,52 @@
+{
+ "meta": {
+  "plant_id": "L100001061899",
+  "plant_name": "TVA 2026 IRP power station 3",
+  "state": "Tennessee",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T09:27:38-05:00",
+  "done": true,
+  "urls_attempted": 0,
+  "urls_verified": 0
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001070997",
+   "unit_name": "1 IRP",
+   "findings": {},
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Backup Power",
+    "City",
+    "Start year",
+    "Latitude",
+    "Longitude"
+   ],
+   "notes": "This row stands for gas capacity in TVA's resource plan. The Final 2026 plan says it names no site (volume 1, page 5), so city, point, equipment and backup power have no source. The question on this plant comes from the reading of the whole plan and TVA's board papers."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.tva.com/environment/2026-integrated-resource-plan",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Page loads. It names no site for this row."
+  },
+  {
+   "url": "https://oilandgaswatch.org/facility/3ab0c15b-2de2-4236-ae33-0db23b6d3bdd",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "failed",
+   "note": "The page shows no text to the fetch tools. The same record was read from the Environmental Integrity Project data sheet of July 28, 2026, which expects operation in 2029. TVA's board approved its 2032 gas facility in August 2026 and the Final 2026 plan makes new gas available from 2032, so GEM's 2032 stands."
+  }
+ ]
+}

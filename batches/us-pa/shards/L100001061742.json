@@ -1,0 +1,93 @@
+{
+ "meta": {
+  "plant_id": "L100001061742",
+  "plant_name": "York II Energy Center",
+  "state": "Pennsylvania",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T11:09:04-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001070799",
+   "unit_name": "CCB2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 lists plant 55524, York Energy Center. Generators CTG5 and CTG6 at 234.9 MW each and STG2 at 419.6 MW are on the Operating sheet with operating year 2019. The three together are 889.4 MW, which matches the 889 MW in the database. No retirement, mothballing or planned retirement year is shown. The October 2026 file is at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup power:\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists plant 55524 on the Operating sheet with sector IPP Non-CHP, which is a grid-selling power producer. It does not say backup power in words.\n- No document was found that calls this unit backup power, so the value stays no. The source only supports that this is a grid plant."
+    }
+   },
+   "not_found": [
+    "Latest Activity (not needed for an operating unit)"
+   ],
+   "notes": "The unit is still operating in the October 2026 EIA table. I found no retirement or ownership change announcement. A $5 billion data center plan by Energy Capital Partners is already in the Status Detail text."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001070799",
+   "concern_type": "Owner(s)",
+   "question": "Is Calpine Mid Merit LLC the right owner of Block 2 at York II?",
+   "finding": "A Department of Energy notice in the Federal Register of January 27, 2015 at https://www.govinfo.gov/content/pkg/FR-2015-01-27/html/2015-01413.htm says Calpine Mid Merit II, LLC, York Energy Center, Block 2, is the owner and operator of the additional base load powerplant. The database shows Calpine Mid Merit LLC at 100 percent for this unit.",
+   "recommendation": "Change the owner of this unit to Calpine Mid Merit II LLC [100%] after checking that the company is in the entity list. Then see the York I question, because Constellation reported on November 25, 2026 that it sold both York units to LS Power.",
+   "note": "Owner:\n- Open the Federal Register notice at https://www.govinfo.gov/content/pkg/FR-2015-01-27/html/2015-01413.htm and find the paragraph that starts 'On December 18, 2014, Calpine Mid Merit II, LLC, York Energy Center--Block 2'. It describes a coal capability self-certification for the new plant.\n- A Pennsylvania DEP Title V air permit for the site, number 67-05147, is also titled 'Calpine Mid Merit II LLC/York Energy Center Block 2' in a search result, but I did not open that file for this note.\n- The EIA-860M file for October 2026 lists one owner name for the whole plant code, so it does not separate Block 2.\n- The Constellation sale to LS Power in November 2026 may have changed the owner again.",
+   "refs": [
+    "https://www.govinfo.gov/content/pkg/FR-2015-01-27/html/2015-01413.htm"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Read plant 55524 rows on the Operating sheet."
+  },
+  {
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "The harvested queue entries are older requests near Peach Bottom and Graceton. None identifies a new unit at York II, so I did not use them."
+  }
+ ]
+}

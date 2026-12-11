@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "plant_id": "L100000402404",
+  "plant_name": "FGE Texas I power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T12:00:00-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402069",
+   "unit_name": "CC_set",
+   "findings": {},
+   "not_found": [
+    "Cancellation year",
+    "Backup Power"
+   ],
+   "notes": "No ERCOT request for FGE Texas I (16INR0010) appears in any monthly ERCOT report from May 2024 to November 2026, so no dated cancellation was found."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402069",
+   "concern_type": "Cancellation year",
+   "question": "Which year should be recorded for the cancellation of FGE Texas I?",
+   "finding": "The October 2026 EIA-860M file lists FGE Texas I plant 58931 only on its Canceled or Postponed tab. I found no dated cancellation notice.",
+   "recommendation": "Keep cancelled and leave the year blank until a dated source is found.",
+   "note": "EIA file: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, tab Canceled or Postponed, plant 58931, generators CA1, GT1 and GT2. The ERCOT queue lists only FGE Texas II (request 17INR0010), cancelled 2025-05-13.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000402069",
+   "concern_type": "Status",
+   "question": "Is FGE Texas I cancelled or on hold?",
+   "finding": "The Environmental Integrity Project says on hold. EIA says canceled or postponed, which does not tell the two apart. The EIP page could not be read.",
+   "recommendation": "Leave the status as cancelled until the owner confirms otherwise.",
+   "note": "I did not find the owner's current page. The futuregrid.io page returned an error.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026"
+  },
+  {
+   "url": "https://futuregrid.io/genprojects/fge-texas-i/",
+   "used_for": [],
+   "outcome": "failed",
+   "note": "502 error; Wayback copy not found"
+  }
+ ]
+}

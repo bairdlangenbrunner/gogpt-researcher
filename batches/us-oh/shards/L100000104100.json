@@ -1,0 +1,101 @@
+{
+ "meta": {
+  "plant_id": "L100000104100",
+  "plant_name": "Bay Shore Plant",
+  "state": "Ohio",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T13:00:00-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001055749",
+   "unit_name": "Unit, timepoint 2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026, released November 24, 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), sheet Operating, lists this plant as operating. Plant 2878 (FirstEnergy Bay Shore), generator 1, status operating, petroleum coke, nameplate 171.0 MW, operating month 8 and year 1955, no planned retirement. Generator CT is a 16.0 MW diesel-fired combustion turbine, operating 1967. The file is a spreadsheet, so I read the rows by hand. This confirms the unit is still operating. No retirement, planned retirement or mothballing is shown."
+    },
+    "Start year": {
+     "value": "2000",
+     "refs": [
+      "https://www.powermag.com/firstenergy-moves-to-deactivate-two-embattled-ohio-coal-plants/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.powermag.com/firstenergy-moves-to-deactivate-two-embattled-ohio-coal-plants/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Start year:\n- A POWER magazine article at https://www.powermag.com/firstenergy-moves-to-deactivate-two-embattled-ohio-coal-plants/ says in the paragraph about Bay Shore: 'Bay Shore Unit 1 made history when it came online in 2000 as the world's biggest fluidized-bed combustion boiler. The boiler is fueled by petroleum coke'.\n- GEM's start year of 2000 is the year the unit began burning petroleum coke, which is the rule for a converted unit. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx gives 1955 for generator 1, which is the year the original boiler was built. So the value stays 2000.\n- One other source, a page from the owner Olympus Power at https://www.olympuspower.com/node/25, gives a commercial operation date of 2002. I use the 2000 date because two independent accounts say the boiler came online then."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Conversion/replacement?",
+    "Fuel"
+   ],
+   "notes": "Still operating per EIA-860M October 2026. The brief asked which fuel the converted unit burns. EIA lists generator 1 as petroleum coke and a separate 16.0 MW diesel combustion turbine, so GEM's two fuels match EIA. I did not find a source that says the boiler burns anything beyond petroleum coke. Backup Power is currently no and its data source is empty. The EIA-860M table does not have a backup power column, and I found no document that states whether the unit is backup power. I did not search beyond the EIA files because the brief limits this check to confirming operation. I also found no document for the Conversion/replacement value."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001055749",
+   "concern_type": "Start year",
+   "question": "Should Bay Shore unit 1 keep start year 2000 or take EIA's 1955?",
+   "finding": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists generator 1 at plant 2878 with operating year 1955. GEM shows 2000, the year the unit began burning petroleum coke. A POWER magazine article says Unit 1 came online in 2000 as a fluidized-bed boiler that burns petroleum coke.",
+   "recommendation": "Leave 2000 as the conversion start year, because the manual uses the year the converted unit began on the new fuel. Add a note that the boiler was first built in 1955.",
+   "note": "Where to check:\n- POWER magazine at https://www.powermag.com/firstenergy-moves-to-deactivate-two-embattled-ohio-coal-plants/, the paragraph that starts 'Bay Shore Unit 1 made history when it came online in 2000'.\n- The Ohio EPA water permit fact sheet from 2017 at https://dam.assets.ohio.gov/image/upload/epa.ohio.gov/Portals/35/permits/doc/2IB00000.fs.pdf says 'The Unit 1 boiler was replaced with a circulating fluidized bed (CFB) that generates electricity using petroleum coke instead of coal'. It gives no year.\n- The Olympus Power page at https://www.olympuspower.com/node/25 says commercial operation 2002, which is the one source that disagrees.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.powermag.com/firstenergy-moves-to-deactivate-two-embattled-ohio-coal-plants/"
+   ],
+   "proposed_value": {
+    "Start year": "2000"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Spreadsheet read by hand."
+  },
+  {
+   "url": "https://www.powermag.com/firstenergy-moves-to-deactivate-two-embattled-ohio-coal-plants/",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "POWER magazine says Bay Shore Unit 1 came online in 2000 as a petroleum coke fluidized-bed boiler."
+  }
+ ]
+}

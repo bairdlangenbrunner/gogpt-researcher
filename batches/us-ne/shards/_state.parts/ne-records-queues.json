@@ -1,0 +1,688 @@
+{
+ "meta": {
+  "task": "ne-records-queues",
+  "model": "claude-sonnet-5-5",
+  "generated": "2026-12-10T12:54:02",
+  "done": true,
+  "urls_attempted": 19,
+  "urls_verified": 16,
+  "searched": [
+   "Read every Nebraska row of the Southwest Power Pool queue of December 9, 2026 and matched each to GEM plants and to NPPD, OPPD and LES documents.",
+   "Read the NPPD August and September 2026 board items and the Power Review Board minutes of September 18, 2026 for Princeton Road and Beatrice.",
+   "Read the Power Review Board applications and orders for Cass County, Turtle Creek, Terry Bundy and Princeton Road.",
+   "Read the 2026 Load and Capability Report appendix of existing resources to size every unmatched municipal and utility plant.",
+   "Settled the six unmatched Power Review Board dockets.",
+   "Tried the Legistar, county air program, Sarpy and Hastings routes and recorded them in the access ledger."
+  ]
+ },
+ "newplants": [],
+ "newunits": [],
+ "monitor": [],
+ "qa": [
+  {
+   "gem_plant_id": "L100000402172",
+   "plant_name": "Cass County power station",
+   "concern_type": "queue_request",
+   "question": "Are the four extra Southwest Power Pool gas requests at the Cass County substation real OPPD projects that GEM should add?",
+   "finding": "The queue lists GEN-2023-079 (272.7 MW, 2032) and GEN-2024-211, 212 and 213 (303, 303 and 360 MW, 2035) at the same 345 kV substation as the three turbines GEM already holds. The Power Review Board order approved only three turbines at Cass County.",
+   "recommendation": "Do not add units yet. Check OPPD's 2026 Integrated System Plan, due at the end of 2026, and any new Power Review Board application from OPPD, and add Cass County units at announced status once one names them.",
+   "researcher_notes": "The queue file is the Southwest Power Pool active list of December 9, 2026. In it GEN-2023-079 reads: Cass, Gas Turbine, 272.7 MW nameplate, IA fully executed, operation date 2032-02-01, OPPD at point of interconnection Substation 3740 345 kV. The three 2035 rows read: Cass, Gas, 303, 303 and 360 MW, DISIS-2024-001, operation date 2035-02-01. The Power Review Board order (PRB-4021-G, paragraph ordering approval) allows three turbines, 675 MW. The table in OPPD's November 17, 2026 update shows only Cass County Station and Turtle Creek Station under construction. The owner shown in the queue is the transmission owner, OPPD, not a named project owner, so the owner is unconfirmed.",
+   "refs": [
+    "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+    "https://powerreview.nebraska.gov/sites/default/files/doc/PRB-4021-4022-G%20%28consolidated%29%20--In%20re%20OPPD%20to%20Construct%20675%20MW%20in%20Cass%20-%20225%20MW%20in%20Sarpy.pdf",
+    "https://www.oppd.com/media/321799/2026-11-nov-new-generation-and-transmission-update.pdf"
+   ],
+   "verifications": [
+    {
+     "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The Southwest Power Pool active queue download, last updated 12/9/2026. Each Nebraska request is one row; the row is quoted in the queue answers."
+    },
+    {
+     "url": "https://powerreview.nebraska.gov/sites/default/files/doc/PRB-4021-4022-G%20%28consolidated%29%20--In%20re%20OPPD%20to%20Construct%20675%20MW%20in%20Cass%20-%20225%20MW%20in%20Sarpy.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Power Review Board order on PRB-4021-G and PRB-4022-G: OPPD may build three simple cycle turbines totaling 675 MW in Cass County and one 225 MW turbine in Sarpy County."
+    },
+    {
+     "url": "https://www.oppd.com/media/321799/2026-11-nov-new-generation-and-transmission-update.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "OPPD New Generation and Transmission Update of November 17, 2026. It reports Cass County Station 43 percent complete and Turtle Creek Station 58 percent complete."
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "L100001048166",
+   "plant_name": "Princeton Road Station",
+   "concern_type": "queue_request",
+   "question": "Are the seven NPPD gas requests of the October 2024 Southwest Power Pool study round (Olive Creek and New Beatrice substations) real projects that GEM should add?",
+   "finding": "The queue holds GEN-2024-017, 020 and 021 (62, 392 and 542 MW) at Olive Creek and GEN-2024-018, 019, 022 and 023 (31, 62, 392 and 271 MW) at New Beatrice, all with a December 2030 operation date. NPPD's board items for 2026 describe only Princeton Road Phase 1 (694 MW) and Phase 2 (717 MW, 2032 and 2033), and Phase 2 was moved from Beatrice to Princeton Road in August 2026.",
+   "recommendation": "Do not add units yet. Ask NPPD or watch the Southwest Power Pool study results due early 2027, and add the units at announced status if an NPPD document or a Power Review Board application names them.",
+   "researcher_notes": "In the queue file of December 9, 2026 each row reads Gas, DISIS-2024-001 study stage, operation date 2030-12-31, with NPPD at the point of interconnection. The NPPD September 2026 operations item, page 6, says the Phase 2 budget includes transmission upgrades that will be known when the Southwest Power Pool completes its study in early 2027. These rows may be the study placeholders for Phase 2 or a later expansion. The older queue pair GEN-2023-222 and 223 (717 MW at New Beatrice) already matches Phase 2. A Sierra Club list names NPPD planned units of 132, 414 and 1,000 MW with no GEM match; that list is reference only and is not cited.",
+   "refs": [
+    "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+    "https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/September5.pdf",
+    "https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/August4.pdf",
+    "https://powerreview.nebraska.gov/minutes-september-18-2026-meeting"
+   ],
+   "verifications": [
+    {
+     "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The Southwest Power Pool active queue download, last updated 12/9/2026. Each Nebraska request is one row; the row is quoted in the queue answers."
+    },
+    {
+     "url": "https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/September5.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "NPPD operations committee item of September 2026. Page 2 says Princeton Road Phase 1 is twelve engines (216 MW) and two combustion turbines (478 MW), 694 MW. Page 6 says Phase 2 is three combustion turbines, 717 MW, one in service by June 1, 2032 and two by June 1, 2033."
+    },
+    {
+     "url": "https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/August4.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "NPPD customer committee item of August 2026. Page 1 says three Siemens SGT6-5000F turbines planned for Beatrice Power Station could be relocated to Princeton Road Station."
+    },
+    {
+     "url": "https://powerreview.nebraska.gov/minutes-september-18-2026-meeting",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Power Review Board minutes of September 18, 2026. The item on PRB-4082-G says NPPD asked to build 717 MW as three 239 MW simple cycle turbines near Hallam, and the board approved it 5 to 0."
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "L100000104041",
+   "plant_name": "North Omaha Station",
+   "concern_type": "ids",
+   "question": "Should the EIA plant code 2244 be added to North Omaha Station?",
+   "finding": "No. The ID match tool proposed adding EIA plant 2244, but the 2026 Load and Capability Report lists Hastings units NDS#4 (15.5 MW) and NDS#5 (23.6 MW), which are the North Denver plant in Adams County, 220 km from Omaha.",
+   "recommendation": "Do not type EIA 2244 into Other IDs for North Omaha Station. Leave the existing EIA 2291 as it is.",
+   "researcher_notes": "In the report's Hastings table (Appendix 5) the rows Hastings-NDS#4, natural gas or oil steam, 1957, 15.5 MW and Hastings-NDS#5, 1967, 23.6 MW belong to Hastings Utilities. The EIA file describes plant 2244 as North Denver with generators 4 and 5 at 17 and 22 MW, which matches those Hastings units and not OPPD's North Omaha units 4 and 5 (136 and 217.6 MW).",
+   "refs": [
+    "https://powerreview.nebraska.gov/sites/default/files/doc/2026%20Load%20%26%20Capability%20Report%20%28FINAL%29.pdf"
+   ],
+   "verifications": [
+    {
+     "url": "https://powerreview.nebraska.gov/sites/default/files/doc/2026%20Load%20%26%20Capability%20Report%20%28FINAL%29.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "2026 Load and Capability Report, appendix of all existing resources: Burdick GT1 18.0 MW, Hastings DHPC-#1 18.0 MW, Hastings-NDS#4 15.5 MW and NDS#5 23.6 MW, Falls City total 41.6 MW, Nebraska City total 44.7 MW, Fremont CT 37.6 MW, South Sioux City total 24.4 MW, Wayne total 20.4 MW."
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "L100001048166",
+   "plant_name": "Princeton Road Station",
+   "concern_type": "capacity",
+   "question": "Should the capacity of Princeton Road CT1 and CT2 be 239 MW each instead of 265.4 MW?",
+   "finding": "The Power Review Board application PRB-4061-G says two 239 MW simple cycle turbines, and NPPD's September 2026 operations item gives 478 MW for the two. GEM lists 265.4 MW each.",
+   "recommendation": "Check CT1 and CT2 against the application and the board item, and change the capacity to 239 MW each if the plant card shows no newer rating.",
+   "researcher_notes": "The application text reads twelve 18 MW engines and two 239 MW simple cycle turbines totaling 694 MW. Page 2 of the September 2026 item reads 216 MW (RICE) and 478 MW (CT) for 694 MW of summer capacity. A 265.4 MW figure matches the federal EIA file, which may use a winter or site rating. The Phase 2 turbines are also 239 MW each.",
+   "refs": [
+    "https://powerreview.nebraska.gov/sites/default/files/doc/PRB-4061-G%20--%20NPPD%20%281%29%20%28694%20MW%20Nat%20Gas%20%26%20Fuel%20Oil%20in%20Lancaster%20Co%29%20Application.pdf",
+    "https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/September5.pdf"
+   ],
+   "verifications": [
+    {
+     "url": "https://powerreview.nebraska.gov/sites/default/files/doc/PRB-4061-G%20--%20NPPD%20%281%29%20%28694%20MW%20Nat%20Gas%20%26%20Fuel%20Oil%20in%20Lancaster%20Co%29%20Application.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "NPPD application PRB-4061-G for Princeton Road Station: twelve 18 MW engines and two 239 MW simple cycle turbines, 694 MW."
+    },
+    {
+     "url": "https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/September5.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "NPPD operations committee item of September 2026. Page 2 says Princeton Road Phase 1 is twelve engines (216 MW) and two combustion turbines (478 MW), 694 MW. Page 6 says Phase 2 is three combustion turbines, 717 MW, one in service by June 1, 2032 and two by June 1, 2033."
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "sources": {
+   "dwee-onbase-air": {
+    "status": "searched",
+    "how": "Read the harvest output from scopes/us-ne/harvest_permits.py and the unmatched facility list; used the 2026 Load and Capability Report appendix of existing resources to size each unmatched power facility.",
+    "found": "The harvest listed 104 unmatched facilities, about 80 power-like. None reaches the 50 MW threshold: every municipal plant is a set of small engines (Falls City 41.6 MW, Nebraska City 44.7 MW, Fremont gas turbine 37.6 MW, South Sioux City 24.4 MW, Wayne 20.4 MW, Hastings Don Henry gas turbine 18 MW with the North Denver units 15.5 and 23.6 MW at another site, the MEAN member towns all under 7 MW each). Burdick GT1 (18 MW) is under threshold. Sidney Power Plant (permit 123412, issued 2026-01-13) replaces old emergency engines. The only data center facility with generators is Compute North NE05 in Kearney (6 MW), which the data center task covers.",
+    "read": [
+     "batches/us-ne/harvest/facilities.json",
+     "scopes/us-ne/work/permits/_unmatched.md",
+     "https://powerreview.nebraska.gov/sites/default/files/doc/2026%20Load%20%26%20Capability%20Report%20%28FINAL%29.pdf"
+    ],
+    "date": "2026-12-10"
+   },
+   "dwee-onbase-document": {
+    "status": "searched",
+    "how": "Opened the permit PDFs through the document address that the harvest recorded for each facility.",
+    "found": "Permit documents for the matched plants and the unmatched power facilities opened and were read by the harvester; the Don Henry permit gives the turbine as 24.5 MW (32,830 hp) with one 525 hp black start engine.",
+    "read": [
+     "scopes/us-ne/work/permits/_unmatched.md"
+    ],
+    "date": "2026-12-10"
+   },
+   "dwee-air-notices": {
+    "status": "searched",
+    "how": "Read the notice list through the harvest.",
+    "found": "The harvest found 4 air notices; none names a new gas or oil plant of 50 MW or more.",
+    "read": [
+     "batches/us-ne/harvest/air_permits.md"
+    ],
+    "date": "2026-12-10"
+   },
+   "epa-echo-air": {
+    "status": "searched",
+    "how": "Used the ECHO list of 4,609 active Nebraska air facilities that the harvester joined to permit facility numbers.",
+    "found": "The list supplied names and addresses for the unmatched facilities; no new 50 MW plant appeared.",
+    "read": [
+     "batches/us-ne/harvest/air_permits.md"
+    ],
+    "date": "2026-12-10"
+   },
+   "dwee-local-air": {
+    "status": "blocked",
+    "how": "Tried the Lincoln-Lancaster and Douglas County health department air pages and the state air page.",
+    "found": "The state page opens. Both county health department air pages answered 404 and no permit list was found (routes recorded in the access ledger).",
+    "read": [
+     "https://dwee.nebraska.gov/air"
+    ],
+    "date": "2026-12-10",
+    "access": "Both county air pages answered 404 on 2026-12-10 and Wayback holds no list. A person must ask both health departments for any construction permit or application at Princeton Road, Terry Bundy, Rokeby, North Omaha, Jones Street and any data center in Lancaster or Douglas County."
+   },
+   "dwee-data-center-hub": {
+    "status": "searched",
+    "how": "Opened the state data center resources hub page.",
+    "found": "The page opens (234 KB). It is a lead list of siting resources; it names no gas or oil generator.",
+    "read": [
+     "https://dwee.nebraska.gov/data-center-resources-hub"
+    ],
+    "date": "2026-12-10"
+   },
+   "nprb-agenda": {
+    "status": "searched",
+    "how": "Read the harvest of every generation application (PRB-####-G) and the board's agenda pages.",
+    "found": "Settled the six unmatched dockets: PRB-3355 (600 MW coal, OPPD, old), PRB-3572 (MEAN share of WyGen I, Wyoming), PRB-3661-G (MEAN 2 MW of Walter Scott 4, Iowa coal), PRB-3798-G (Prairie Breeze III wind), PRB-3807-G (Falls City 9.3 MW dual fuel, under threshold, in service 2018) and PRB-3961-G (Northeast Public Power 1.6 MW diesel, under threshold). Matched applications: PRB-4021-G and 4022-G (OPPD Cass County 675 MW and Turtle Creek 225 MW), PRB-4057-G (LES 104 MW), PRB-4061-G (NPPD 694 MW) and PRB-4082-G (NPPD 717 MW, approved September 18, 2026).",
+    "read": [
+     "batches/us-ne/harvest/psc_dockets.json",
+     "https://powerreview.nebraska.gov/sites/default/files/doc/PRB-4061-G%20--%20NPPD%20%281%29%20%28694%20MW%20Nat%20Gas%20%26%20Fuel%20Oil%20in%20Lancaster%20Co%29%20Application.pdf",
+     "https://powerreview.nebraska.gov/sites/default/files/doc/PRB-4057-G%20--%20LES%20%281%29%20%28104%20MW%20Nat%20Gas%20%26%20Fuel%20Oil%20in%20Lancaster%20Co%29%20Application.pdf",
+     "https://powerreview.nebraska.gov/sites/default/files/doc/PRB-4021-4022-G%20%28consolidated%29%20--In%20re%20OPPD%20to%20Construct%20675%20MW%20in%20Cass%20-%20225%20MW%20in%20Sarpy.pdf"
+    ],
+    "date": "2026-12-10"
+   },
+   "nprb-minutes": {
+    "status": "searched",
+    "how": "Read the minutes from February to November 2026 saved by the harvest.",
+    "found": "The September 18, 2026 minutes show PRB-4082-G approved 5 to 0 for three 239 MW turbines near Hallam. No other 2026 minutes name a new gas or oil application.",
+    "read": [
+     "https://powerreview.nebraska.gov/minutes-september-18-2026-meeting"
+    ],
+    "date": "2026-12-10"
+   },
+   "nprb-orders": {
+    "status": "searched",
+    "how": "Read the orders harvested for generation applications.",
+    "found": "The consolidated order on PRB-4021-G and 4022-G is the Cass County and Turtle Creek approval. No order for a new plant lacks a GEM match.",
+    "read": [
+     "https://powerreview.nebraska.gov/sites/default/files/doc/PRB-4021-4022-G%20%28consolidated%29%20--In%20re%20OPPD%20to%20Construct%20675%20MW%20in%20Cass%20-%20225%20MW%20in%20Sarpy.pdf"
+    ],
+    "date": "2026-12-10"
+   },
+   "nprb-application-sample": {
+    "status": "searched",
+    "how": "Read PRB-4061-G.",
+    "found": "Twelve 18 MW engines and two 239 MW turbines, 694 MW, Princeton Road Station at West Princeton Road and SW 42nd Street.",
+    "read": [
+     "https://powerreview.nebraska.gov/sites/default/files/doc/PRB-4061-G%20--%20NPPD%20%281%29%20%28694%20MW%20Nat%20Gas%20%26%20Fuel%20Oil%20in%20Lancaster%20Co%29%20Application.pdf"
+    ],
+    "date": "2026-12-10"
+   },
+   "nprb-load-capability": {
+    "status": "searched",
+    "how": "Read the 2026 report's appendix of all existing resources for every utility and the 2023 to 2025 reports through the harvest.",
+    "found": "Every Nebraska gas and oil unit in the report was compared with GEM. Units GEM lacks are all under 50 MW: Burdick GT1 18 MW, the Fremont gas turbine 37.6 MW, Hastings units, LES J Street 30.1 MW and the small municipal engines. Standing Bear Lake is nine 18.1 MW turbines, which GEM holds as one 162.9 MW unit.",
+    "read": [
+     "https://powerreview.nebraska.gov/sites/default/files/doc/2026%20Load%20%26%20Capability%20Report%20%28FINAL%29.pdf"
+    ],
+    "date": "2026-12-10"
+   },
+   "spp-queue": {
+    "status": "searched",
+    "how": "Downloaded the active queue CSV (1,018 rows, 116 in Nebraska) and answered every needs_answer row.",
+    "found": "23 rows needed an answer. 9 match GEM plants (Cass County, Princeton Road, Terry Bundy, Turtle Creek, Burdick, Beatrice), 3 are surplus requests with no fuel shown, and 11 are later requests with no project document (4 Cass County, 7 NPPD) that are raised as questions.",
+    "read": [
+     "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+    ],
+    "date": "2026-12-10"
+   },
+   "wapa-interconnection": {
+    "status": "searched",
+    "how": "Opened the page and looked for a Nebraska queue.",
+    "found": "The page opens (123 KB) and links WAPA's own queue pages. The Southwest Power Pool list already holds WAPA's Nebraska rows. WAPA's OASIS site did not connect (status 000).",
+    "read": [
+     "https://www.wapa.gov/transmission/interconnection/"
+    ],
+    "date": "2026-12-10"
+   },
+   "nppd-board-sample": {
+    "status": "searched",
+    "how": "Read the September 2026 operations committee item.",
+    "found": "Princeton Road Phase 1 is 694 MW (216 MW engines, 478 MW turbines, in service June 1, 2029 at risk). Phase 2 is 717 MW of three turbines, 2032 and 2033.",
+    "read": [
+     "https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/September5.pdf"
+    ],
+    "date": "2026-12-10"
+   },
+   "nppd-board": {
+    "status": "searched",
+    "how": "Read the NPPD board files saved by the local records harvest (159 of 201 read).",
+    "found": "The August 2026 items say the three Siemens turbines planned for Beatrice move to Princeton Road. No NPPD item names another new gas project.",
+    "read": [
+     "https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/August4.pdf",
+     "https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/August2026Transcript.pdf",
+     "https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/September5.pdf"
+    ],
+    "date": "2026-12-10"
+   },
+   "oppd-board": {
+    "status": "searched",
+    "how": "Read the OPPD board files saved by the local records harvest.",
+    "found": "No board item names a gas project beyond Cass County, Turtle Creek, Standing Bear Lake and the North Omaha refuel study.",
+    "read": [
+     "batches/us-ne/harvest/local_records.md"
+    ],
+    "date": "2026-12-10"
+   },
+   "oppd-committee": {
+    "status": "searched",
+    "how": "Read the November 17, 2026 New Generation and Transmission Update.",
+    "found": "Cass County Station 43 percent complete and Turtle Creek Station 58 percent complete; North Omaha units 1 to 3 retire and units 4 and 5 are studied for refuel to natural gas, with a board decision around spring 2027.",
+    "read": [
+     "https://www.oppd.com/media/321799/2026-11-nov-new-generation-and-transmission-update.pdf"
+    ],
+    "date": "2026-12-10"
+   },
+   "les-board": {
+    "status": "searched",
+    "how": "Read the 27 LES board files saved by the harvest.",
+    "found": "Terry Bundy GT1 and GT2 are the only new gas units, matching PRB-4057-G and ERAS-2025-001.",
+    "read": [
+     "batches/us-ne/harvest/local_records.md",
+     "https://powerreview.nebraska.gov/sites/default/files/doc/PRB-4057-G%20--%20LES%20%281%29%20%28104%20MW%20Nat%20Gas%20%26%20Fuel%20Oil%20in%20Lancaster%20Co%29%20Application.pdf"
+    ],
+    "date": "2026-12-10"
+   },
+   "nmpp-board": {
+    "status": "searched",
+    "how": "Read 8 NMPP Energy and MEAN files saved by the harvest.",
+    "found": "MEAN owns only small engines and shares in out of state plants; no new Nebraska gas plant is named.",
+    "read": [
+     "batches/us-ne/harvest/local_records.md"
+    ],
+    "date": "2026-12-10"
+   },
+   "grand-island-council": {
+    "status": "searched",
+    "how": "Read 21 council packets saved by the harvest.",
+    "found": "Names Platte, Burdick and a Tallgrass or Facebook data center lead; no gas generator project is named. The data center task covers those leads.",
+    "read": [
+     "batches/us-ne/harvest/local_records.md"
+    ],
+    "date": "2026-12-10"
+   },
+   "sarpy-agenda": {
+    "status": "blocked",
+    "how": "Opened the Agenda Center page.",
+    "found": "It lists only two agendas (January 8 and February 19, 2026) and no county board category.",
+    "read": [
+     "https://www.sarpy.gov/AgendaCenter"
+    ],
+    "date": "2026-12-10",
+    "access": "The Agenda Center lists no county board or planning category. A person must ask the Sarpy County clerk for county board and planning commission agendas about Turtle Creek, Sarpy County power station and the Meta and Google campuses."
+   },
+   "papillion-agenda": {
+    "status": "searched",
+    "how": "Read 103 of 106 files saved by the harvest.",
+    "found": "No gas generator project is named; Meta and Google campus items are covered by the data center task.",
+    "read": [
+     "batches/us-ne/harvest/local_records.md"
+    ],
+    "date": "2026-12-10"
+   },
+   "fremont-agenda": {
+    "status": "searched",
+    "how": "Read 185 of 200 files saved by the harvest.",
+    "found": "Names Switch, Aligned and Facebook data center leads and Lon Wright; no gas generator project with a capacity is named. The data center task covers those leads.",
+    "read": [
+     "batches/us-ne/harvest/local_records.md"
+    ],
+    "date": "2026-12-10"
+   },
+   "hastings-agenda": {
+    "status": "blocked",
+    "how": "Opened the Agenda Center page.",
+    "found": "It shows a Council Meetings label and no agenda links a script can list.",
+    "read": [
+     "https://www.cityofhastings.org/AgendaCenter"
+    ],
+    "date": "2026-12-10",
+    "access": "No agenda list could be read. A person must ask the Hastings city clerk for council and utility board agendas about Whelan, the Don Henry Power Center and the North Denver units."
+   },
+   "omaha-lincoln-legistar": {
+    "status": "blocked",
+    "how": "Tried the web service, the calendar feed and the legislation page; routes are in the access ledger.",
+    "found": "The web service answered 403, the feed was an empty channel and the legislation page answered Invalid parameters.",
+    "read": [
+     "https://omaha.legistar.com/Calendar.aspx"
+    ],
+    "date": "2026-12-10",
+    "access": "Plain requests and the browser step both failed on 2026-12-10, and Wayback holds no agenda list. A person must open the Omaha and Lincoln Legistar calendars in a browser and search Douglas and Lancaster County projects, or ask both clerks."
+   },
+   "lancaster-county-board": {
+    "status": "blocked",
+    "how": "Read the records the harvest could reach for Lancaster, Gage, Cass and Douglas counties.",
+    "found": "Lancaster and Gage open but list no agenda archive a script could walk; Douglas answered a stub and Cass and Nebraska City did not connect.",
+    "read": [
+     "batches/us-ne/harvest/local_records.md"
+    ],
+    "date": "2026-12-10",
+    "access": "Douglas County site gave a 2.7 KB stub, cassne.gov and cityofnebraskacity.com did not connect. A person must ask the Cass, Douglas, Lancaster and Gage county clerks for board and planning agendas about the Cass County Station, Princeton Road, Tenaska and Google projects."
+   },
+   "news-leads": {
+    "status": "searched",
+    "how": "Read the news pages saved by the harvest and the data center task's leads.",
+    "found": "No news lead names a Nebraska gas plant that a document source does not already cover; the Google Gage County and Tenaska leads belong to the data center task.",
+    "read": [
+     "https://www.datacenterdynamics.com/en/news/"
+    ],
+    "date": "2026-12-10"
+   }
+  },
+  "queues": {
+   "SPP GEN-2025-SR26": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Southwest Power Pool queue download of 12/9/2026 lists this as a surplus interconnection request with the fuel column blank, facility type Thermal, 'IA PENDING'. Surplus requests ask to use spare grid capacity at an existing connection, so they do not name a new plant, and no OPPD board packet or Power Review Board filing names a generator for it. Row: Plattsmouth, 200 MW, Cass County 345kV Substation, operation date 2029-11-30, OPPD. The point of interconnection is the new Cass County Station substation, so it most likely serves the Cass County turbines GEM already holds."
+   },
+   "SPP GEN-2025-SR24": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Southwest Power Pool queue download of 12/9/2026 lists this as a surplus interconnection request with the fuel column blank, facility type Thermal, 'IA PENDING'. Surplus requests ask to use spare grid capacity at an existing connection, so they do not name a new plant, and no OPPD board packet or Power Review Board filing names a generator for it. Row: Blair, 200 MW, Fort Calhoun 345kV Substation, operation date 2028-11-30, OPPD. The Fort Calhoun site has no gas or oil generator in the 2026 Load and Capability Report, so the fuel stays unknown."
+   },
+   "SPP GEN-2025-SR20": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Southwest Power Pool queue download of 12/9/2026 lists this as a surplus interconnection request with the fuel column blank, facility type Thermal, 'IA PENDING'. Surplus requests ask to use spare grid capacity at an existing connection, so they do not name a new plant, and no OPPD board packet or Power Review Board filing names a generator for it. Row: Omaha, 100 MW, substation loop in OPPD lines S1211 to S1220 and S1211 to S1299, operation date 2030-05-31, OPPD. No OPPD packet names a generator there."
+   },
+   "SPP GEN-2024-213": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100000402172",
+    "evidence": "SPP row: Cass, Gas, 360 MW, DISIS-2024-001 study stage, Substation 3740 345 kV (the Cass County Station substation), operation date 2035-02-01, OPPD. The Power Review Board order on PRB-4021-G approved only three turbines (675 MW) at Cass County, which are GEM's CT-3 to CT-5, so this is a later request with no filing or board packet behind it. A question is staged on the Cass County plant (concern queue_request); no new unit was added because no document says OPPD will build it."
+   },
+   "SPP GEN-2024-212": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100000402172",
+    "evidence": "SPP row: Cass, Gas, 303 MW, DISIS-2024-001 study stage, Substation 3740 345 kV (the Cass County Station substation), operation date 2035-02-01, OPPD. The Power Review Board order on PRB-4021-G approved only three turbines (675 MW) at Cass County, which are GEM's CT-3 to CT-5, so this is a later request with no filing or board packet behind it. A question is staged on the Cass County plant (concern queue_request); no new unit was added because no document says OPPD will build it."
+   },
+   "SPP GEN-2024-211": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100000402172",
+    "evidence": "SPP row: Cass, Gas, 303 MW, DISIS-2024-001 study stage, Substation 3740 345 kV (the Cass County Station substation), operation date 2035-02-01, OPPD. The Power Review Board order on PRB-4021-G approved only three turbines (675 MW) at Cass County, which are GEM's CT-3 to CT-5, so this is a later request with no filing or board packet behind it. A question is staged on the Cass County plant (concern queue_request); no new unit was added because no document says OPPD will build it."
+   },
+   "SPP GEN-2023-077": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000402172",
+    "evidence": "SPP row: Cass, Gas Turbine, 255 MW, IA fully executed, Substation 3740 345 kV, operation date 2028-09-22, OPPD. The Power Review Board order approved three simple cycle turbines at Cass County, which are GEM's CT-3, CT-4 and CT-5. Three of the four requests at this substation (GEN-2020-038, GEN-2023-077 and GEN-2023-078) match those three turbines; the board order does not say which request belongs to which unit."
+   },
+   "SPP GEN-2023-078": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000402172",
+    "evidence": "SPP row: Cass, Gas Turbine, 255 MW, IA fully executed, Substation 3740 345 kV, operation date 2028-09-22, OPPD. Same group of three requests as GEN-2023-077; they match GEM's CT-3 to CT-5 under the Power Review Board order for 675 MW at Cass County."
+   },
+   "SPP GEN-2020-038": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000402172",
+    "evidence": "SPP row: Plattsmouth, CT, 272.7 MW (303 winter), IA fully executed, Substation 3740 345kV, operation date 2028-06-05, OPPD. One of the three requests that match GEM's CT-3 to CT-5."
+   },
+   "SPP GEN-2023-079": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100000402172",
+    "evidence": "SPP row: Cass, Gas Turbine, 272.7 MW (303 winter), IA fully executed, Substation 3740 345 kV, operation date 2032-02-01, OPPD. This is a fourth request at the Cass County substation, but the Power Review Board approved only three turbines there. A question is staged on the Cass County plant asking whether it is a fourth unit. No document names it, so no unit was added."
+   },
+   "SPP GEN-2023-224": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001048166",
+    "evidence": "SPP row: Lancaster, CTG, 478 MW, IA fully executed, Olive Creek 345 kV Substation, operation date 2029-06-01, NPPD. The NPPD September 2026 operations item gives Princeton Road Phase 1 as two combustion turbines at 478 MW, and application PRB-4061-G gives two 239 MW turbines. These are GEM's CT1 and CT2. GEM lists them at 265.4 MW each, which is a capacity question staged on the plant."
+   },
+   "SPP GEN-2023-222": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001048166",
+    "evidence": "SPP row: Gage, CTG, 478 MW, IA fully executed, New Beatrice Power Station 345 kV, operation date 2033-06-01, NPPD. Together with its pair this is 717 MW, the three Siemens turbines NPPD first planned for Beatrice and in August 2026 moved to Princeton Road as Phase 2 (PRB-4082-G approved September 18, 2026, 717 MW as three 239 MW turbines, one in service by June 2032 and two by June 2033). GEM holds them as Princeton Road CT4 to CT6 and as the cancelled Beatrice unit 2. The queue still shows the Beatrice connection point."
+   },
+   "SPP GEN-2023-223": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001048166",
+    "evidence": "SPP row: Gage, CTG, 239 MW, IA fully executed, New Beatrice Power Station 345 kV, operation date 2033-06-01, NPPD. Together with its pair this is 717 MW, the three Siemens turbines NPPD first planned for Beatrice and in August 2026 moved to Princeton Road as Phase 2 (PRB-4082-G approved September 18, 2026, 717 MW as three 239 MW turbines, one in service by June 2032 and two by June 2033). GEM holds them as Princeton Road CT4 to CT6 and as the cancelled Beatrice unit 2. The queue still shows the Beatrice connection point."
+   },
+   "SPP GEN-2024-023": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100000402113",
+    "evidence": "SPP row: Gage, Gas, 270.9 MW, DISIS-2024-001 study stage, New Beatrice Power Station 345 kV, operation date 2030-12-31, NPPD. No NPPD board item, Power Review Board filing or resource plan names a project for it. A question is staged on Princeton Road (concern queue_request) listing all seven NPPD requests of the October 2024 study round; no unit was added."
+   },
+   "SPP GEN-2024-022": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100000402113",
+    "evidence": "SPP row: Gage, Gas, 392.14 MW, DISIS-2024-001 study stage, New Beatrice Power Station 345 kV, operation date 2030-12-31, NPPD. No NPPD board item, Power Review Board filing or resource plan names a project for it. A question is staged on Princeton Road (concern queue_request) listing all seven NPPD requests of the October 2024 study round; no unit was added."
+   },
+   "SPP GEN-2024-019": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100000402113",
+    "evidence": "SPP row: Gage, Gas, 62 MW, DISIS-2024-001 study stage, New Beatrice Power Station 345 kV Substation, operation date 2030-12-31, NPPD. No NPPD board item, Power Review Board filing or resource plan names a project for it. A question is staged on Princeton Road (concern queue_request) listing all seven NPPD requests of the October 2024 study round; no unit was added."
+   },
+   "SPP GEN-2024-021": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100001048166",
+    "evidence": "SPP row: Lancaster, Gas, 541.8 MW, DISIS-2024-001 study stage, Olive Creek 345 kV Substation, operation date 2030-12-31, NPPD. No NPPD board item, Power Review Board filing or resource plan names a project for it. A question is staged on Princeton Road (concern queue_request) listing all seven NPPD requests of the October 2024 study round; no unit was added."
+   },
+   "SPP GEN-2024-020": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100001048166",
+    "evidence": "SPP row: Lancaster, Gas, 392.14 MW, DISIS-2024-001 study stage, Olive Creek 345 kV Substation, operation date 2030-12-31, NPPD. No NPPD board item, Power Review Board filing or resource plan names a project for it. A question is staged on Princeton Road (concern queue_request) listing all seven NPPD requests of the October 2024 study round; no unit was added."
+   },
+   "SPP GEN-2024-017": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100001048166",
+    "evidence": "SPP row: Lancaster, Gas, 62 MW, DISIS-2024-001 study stage, Olive Creek 345 kV Substation, operation date 2030-12-31, NPPD. No NPPD board item, Power Review Board filing or resource plan names a project for it. A question is staged on Princeton Road (concern queue_request) listing all seven NPPD requests of the October 2024 study round; no unit was added."
+   },
+   "SPP GEN-2020-031": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000407374",
+    "evidence": "SPP row: Sarpy County, CT, 272.7 MW, IA fully executed, Substation 1363 161kV, operation date 2028-02-01, OPPD. Order PRB-4022-G approved one 225 MW simple cycle turbine next to Turtle Creek Station; this is GEM's Turtle Creek unit 3, listed as under construction for 2028. The OPPD November 17, 2026 update shows Turtle Creek Station 58 percent complete."
+   },
+   "SPP GEN-2002-004N": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000401787",
+    "evidence": "SPP row: Grand Island, Gas, 80 MW, in commercial operation, in service 2003-12-01, NPPD. Matches the 2003 Burdick gas turbines GT2 and GT3 that GEM holds (the 2026 Load and Capability Report lists Burdick GT1 at 18 MW and GT2 and GT3 at 74.6 MW each)."
+   },
+   "SPP GEN-2001-029N": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000402113",
+    "evidence": "SPP row: Beatrice, Gas, 250 MW, in commercial operation, in service 2005-01-01, NPPD. This is Beatrice power station unit 1, 247 MW, operating since 2005 in GEM."
+   },
+   "SPP ERAS-2025-001": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000402048",
+    "evidence": "SPP row: Lancaster, Combustion Turbine, nameplate 130.8 MW, injection capability 104 MW, IA fully executed, 84th & Bluff 115kV Substation, operation date 2029-06-01, LES. Power Review Board application PRB-4057-G asks for two 52 MW aeroderivative turbines at Terry Bundy, 104 MW combined, in service June 1, 2029. These are GEM's GT1 and GT2."
+   }
+  },
+  "ids_followup": {},
+  "data_centers": {},
+  "irp_plans": {}
+ },
+ "source_log": [
+  {
+   "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+   "used_for": [
+    "queue and plant evidence"
+   ],
+   "outcome": "verified",
+   "note": "The Southwest Power Pool active queue download, last updated 12/9/2026. Each Nebraska request is one row; the row is quoted in the queue answers."
+  },
+  {
+   "url": "https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/September5.pdf",
+   "used_for": [
+    "queue and plant evidence"
+   ],
+   "outcome": "verified",
+   "note": "NPPD operations committee item of September 2026. Page 2 says Princeton Road Phase 1 is twelve engines (216 MW) and two combustion turbines (478 MW), 694 MW. Page 6 says Phase 2 is three combustion turbines, 717 MW, one in service by June 1, 2032 and two by June 1, 2033."
+  },
+  {
+   "url": "https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/August4.pdf",
+   "used_for": [
+    "queue and plant evidence"
+   ],
+   "outcome": "verified",
+   "note": "NPPD customer committee item of August 2026. Page 1 says three Siemens SGT6-5000F turbines planned for Beatrice Power Station could be relocated to Princeton Road Station."
+  },
+  {
+   "url": "https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/August2026Transcript.pdf",
+   "used_for": [
+    "queue and plant evidence"
+   ],
+   "outcome": "verified",
+   "note": "NPPD August 2026 video transcript. It says the three Siemens turbines initially planned for Beatrice Power Station can now be placed at Princeton Road Station."
+  },
+  {
+   "url": "https://powerreview.nebraska.gov/minutes-september-18-2026-meeting",
+   "used_for": [
+    "queue and plant evidence"
+   ],
+   "outcome": "verified",
+   "note": "Power Review Board minutes of September 18, 2026. The item on PRB-4082-G says NPPD asked to build 717 MW as three 239 MW simple cycle turbines near Hallam, and the board approved it 5 to 0."
+  },
+  {
+   "url": "https://powerreview.nebraska.gov/sites/default/files/doc/PRB-4061-G%20--%20NPPD%20%281%29%20%28694%20MW%20Nat%20Gas%20%26%20Fuel%20Oil%20in%20Lancaster%20Co%29%20Application.pdf",
+   "used_for": [
+    "queue and plant evidence"
+   ],
+   "outcome": "verified",
+   "note": "NPPD application PRB-4061-G for Princeton Road Station: twelve 18 MW engines and two 239 MW simple cycle turbines, 694 MW."
+  },
+  {
+   "url": "https://powerreview.nebraska.gov/sites/default/files/doc/PRB-4057-G%20--%20LES%20%281%29%20%28104%20MW%20Nat%20Gas%20%26%20Fuel%20Oil%20in%20Lancaster%20Co%29%20Application.pdf",
+   "used_for": [
+    "queue and plant evidence"
+   ],
+   "outcome": "verified",
+   "note": "Lincoln Electric System application PRB-4057-G: two aeroderivative turbines at Terry Bundy, 52 MW each, 104 MW combined, commercial operation planned June 1, 2029."
+  },
+  {
+   "url": "https://powerreview.nebraska.gov/sites/default/files/doc/PRB-4021-4022-G%20%28consolidated%29%20--In%20re%20OPPD%20to%20Construct%20675%20MW%20in%20Cass%20-%20225%20MW%20in%20Sarpy.pdf",
+   "used_for": [
+    "queue and plant evidence"
+   ],
+   "outcome": "verified",
+   "note": "Power Review Board order on PRB-4021-G and PRB-4022-G: OPPD may build three simple cycle turbines totaling 675 MW in Cass County and one 225 MW turbine in Sarpy County."
+  },
+  {
+   "url": "https://powerreview.nebraska.gov/sites/default/files/doc/2026%20Load%20%26%20Capability%20Report%20%28FINAL%29.pdf",
+   "used_for": [
+    "queue and plant evidence"
+   ],
+   "outcome": "verified",
+   "note": "2026 Load and Capability Report, appendix of all existing resources: Burdick GT1 18.0 MW, Hastings DHPC-#1 18.0 MW, Hastings-NDS#4 15.5 MW and NDS#5 23.6 MW, Falls City total 41.6 MW, Nebraska City total 44.7 MW, Fremont CT 37.6 MW, South Sioux City total 24.4 MW, Wayne total 20.4 MW."
+  },
+  {
+   "url": "https://www.oppd.com/media/321799/2026-11-nov-new-generation-and-transmission-update.pdf",
+   "used_for": [
+    "queue and plant evidence"
+   ],
+   "outcome": "verified",
+   "note": "OPPD New Generation and Transmission Update of November 17, 2026. It reports Cass County Station 43 percent complete and Turtle Creek Station 58 percent complete."
+  },
+  {
+   "url": "https://powerreview.nebraska.gov/sites/default/files/doc/PRB-3355%20--%20In%20re%20OPPD%20to%20Construct%20600%20MW%20Coal%20Generation%20Facility%20%28Order%20on%20Merits%29_0.pdf",
+   "used_for": [
+    "queue and plant evidence"
+   ],
+   "outcome": "verified",
+   "note": "Power Review Board order on a 600 MW coal plant for OPPD; a scanned document read by optical character recognition. Coal, not gas or oil."
+  },
+  {
+   "url": "https://powerreview.nebraska.gov/sites/default/files/doc/PRB-3572%20--%20In%20re%20MEAN%20acquiring%2023.5%25%20of%2085%20MW%20in%20WyGen%20I%20Order.pdf",
+   "used_for": [
+    "queue and plant evidence"
+   ],
+   "outcome": "verified",
+   "note": "Order allowing MEAN to buy 23.5 percent of the 85 MW WyGen I plant in Wyoming. Another state."
+  },
+  {
+   "url": "https://powerreview.nebraska.gov/sites/default/files/doc/PRB-3661-G%20--%20In%20re%20MEAN%20-%202%20MW%20ownership%20Walter%20Scott%20%234%20ORDER.pdf",
+   "used_for": [
+    "queue and plant evidence"
+   ],
+   "outcome": "verified",
+   "note": "Order allowing MEAN to own 2 MW of Walter Scott unit 4, a coal plant in Iowa. Another state and coal."
+  },
+  {
+   "url": "https://powerreview.nebraska.gov/sites/default/files/doc/PRB-3798-G%20--%20In%20re%20Prairie%20Breeze%20III%20Order%20on%20OPPD%27s%20Petition%20for%20Intervention.pdf",
+   "used_for": [
+    "queue and plant evidence"
+   ],
+   "outcome": "verified",
+   "note": "Order on OPPD's petition to intervene in the Prairie Breeze III wind application. Wind, not gas or oil."
+  },
+  {
+   "url": "https://powerreview.nebraska.gov/sites/default/files/doc/PRB-3807-G%20--%20In%20re%20Falls%20City%20to%20Install%209.3%20MW%20Dual%20Fuel%20Unit.pdf",
+   "used_for": [
+    "queue and plant evidence"
+   ],
+   "outcome": "verified",
+   "note": "Order on Falls City's application for a 9.3 MW dual fuel unit. Under the 50 MW threshold."
+  },
+  {
+   "url": "https://powerreview.nebraska.gov/sites/default/files/doc/PRB-3961-G%20--%20In%20re%20Northeast%20PPD%20to%20Install%201%2C600%20KW%20Diesel%20Unit%20in%20Pierce%20County_0.pdf",
+   "used_for": [
+    "queue and plant evidence"
+   ],
+   "outcome": "verified",
+   "note": "Order on Northeast Public Power District's 1,600 kilowatt diesel unit in Pierce County. Under the 50 MW threshold."
+  }
+ ]
+}

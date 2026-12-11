@@ -1,0 +1,213 @@
+{
+ "meta": {
+  "plant_id": "L100000401742",
+  "plant_name": "Bastrop energy center",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T15:06:49-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401821",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the sheet Operating. Plant ID 55168, Bastrop Energy Center, has three rows. Generator 0001 and 0002 show 188.2 MW each and generator 0003 shows 242.3 MW. All three show Status in the Operating sheet and an operating year of 2002 and month of May. So the unit is still operating. No retirement, mothballing or planned retirement appears in the Retired or Planned sheets for this plant."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Planned retire"
+   ],
+   "notes": "The unit is still operating. The EIA table lists the owner as Bastrop Energy Partners, LP, which differs from GEM. See the question on the owner."
+  },
+  {
+   "gem_unit_id": "G100001048475",
+   "unit_name": "Peaker",
+   "findings": {
+    "Capacity (MW)": {
+     "value": "1170.0",
+     "refs": [
+      "https://assets.comptroller.texas.gov/open-data/jeti/J0033/J0033-mphbastrop-bastropisd-appsupp1.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://assets.comptroller.texas.gov/open-data/jeti/J0033/J0033-mphbastrop-bastropisd-appsupp1.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the tax application at https://assets.comptroller.texas.gov/open-data/jeti/J0033/J0033-mphbastrop-bastropisd-appsupp1.pdf and read page 1, Section 1. The sentence that starts MPH Bastrop Peakers, LLC is proposing says a natural gas fired electrical peaker power generation facility capable of producing 1,170 MW. The ERCOT queue row reads 1104 MW because the queue figure is the amount sent to the grid. The generator rating of 195,300 kVA is on the Eligible Property list in Tab 5. The 1,170 MW matches six units of 195 MW."
+    },
+    "Start year": {
+     "value": "2027",
+     "refs": [
+      "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1245185620"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1245185620",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the ERCOT Generation Interconnection Status report at https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1245185620 and go to the sheet Project Details - Large Gen. Find the row for project 26INR0261, named Bastrop Peaking Generators, from MPH Bastrop Peakers, LLC. The projected commercial operation date is 2027-12-07 and the project has an interconnection agreement. So the start year 2027 stands. The Environmental Integrity Project page that expects 2026 is out of date next to the ERCOT report. A projected year is a scheduled event, so the human adds a new scheduled event with Event Year 2027 and does not change an existing one."
+    },
+    "Status Detail": {
+     "value": "December 13, 2024: MPH Bastrop Peakers, LLC applied to the Texas Commission on Environmental Quality for the air permits that would allow construction of the peaker plant at 125 Old Bastrop Road.\nhttps://web.archive.org/web/20261130070025/https://www.tceq.texas.gov/downloads/agency/decisions/hearings/notices/2025/2025-11-10-mph-bastrop-peakers-178585-etc-pm.pdf",
+     "refs": [
+      "https://web.archive.org/web/20261130070025/https://www.tceq.texas.gov/downloads/agency/decisions/hearings/notices/2025/2025-11-10-mph-bastrop-peakers-178585-etc-pm.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://web.archive.org/web/20261130070025/https://www.tceq.texas.gov/downloads/agency/decisions/hearings/notices/2025/2025-11-10-mph-bastrop-peakers-178585-etc-pm.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the saved copy of the agency notice at https://web.archive.org/web/20261130070025/https://www.tceq.texas.gov/downloads/agency/decisions/hearings/notices/2025/2025-11-10-mph-bastrop-peakers-178585-etc-pm.pdf and read page 1. The paragraph that starts APPLICATION AND PRELIMINARY DECISION says This application was submitted to the TCEQ on December 13, 2024, for permits 178585, PSDTX1658 and GHGPSDTX247. The live address now returns not found, so this is a saved copy. The permit application date is the date that marks pre-construction.",
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2024,
+       "period": "December",
+       "sources": [
+        "https://web.archive.org/web/20261130070025/https://www.tceq.texas.gov/downloads/agency/decisions/hearings/notices/2025/2025-11-10-mph-bastrop-peakers-178585-etc-pm.pdf"
+       ],
+       "note": "The air permit application was submitted on December 13, 2024."
+      }
+     ]
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Backup Power"
+   ],
+   "notes": "The permit notice says six natural gas combustion turbines. The tax application lists a 195,300 kVA hydrogen cooled generator and GE Mark VIe controls, but no document I could open gives the turbine model PG7241 FA. The project is moving, with a permit public meeting on November 10, 2025, so Latest Activity is left alone."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401821",
+   "concern_type": "attribution",
+   "question": "Is the owner of the operating units MPH Bastrop Peakers LLC or Bastrop Energy Partners LP?",
+   "finding": "The EIA-860M table for October 2026 lists Bastrop Energy Partners, LP as the owner of plant 55168. GEM shows MPH Bastrop Peakers LLC at 100 percent.",
+   "recommendation": "Ask the project manager whether the plant was sold to MPH. If no sale document exists, keep the owner as it is and add a note.",
+   "note": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the sheet Operating, rows for Plant ID 55168, column Entity Name. It reads Bastrop Energy Partners, LP. No closed sale was found in the sources I could open, so I did not change the owner.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000401821",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a document that states Backup Power for the operating combined cycle unit?",
+   "finding": "I searched the EIA table and the air permit notice for a statement about backup power and found none.",
+   "recommendation": "Leave Backup Power as no. No document names this unit as a backup plant.",
+   "note": "I read the EIA-860M sheet Operating at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and the agency notice saved at https://web.archive.org/web/20261130070025/https://www.tceq.texas.gov/downloads/agency/decisions/hearings/notices/2025/2025-11-10-mph-bastrop-peakers-178585-etc-pm.pdf. Neither mentions backup power for the 2002 units.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://web.archive.org/web/20261130070025/https://www.tceq.texas.gov/downloads/agency/decisions/hearings/notices/2025/2025-11-10-mph-bastrop-peakers-178585-etc-pm.pdf"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001048475",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a document that states Backup Power and the turbine model for the peaker?",
+   "finding": "The tax application and the permit notice describe a grid peaker plant and do not mention backup power or the model PG7241 FA.",
+   "recommendation": "Leave Backup Power as no and keep the model as it is. The air permit application itself, which the agency sites could not serve on 2026-12-10, would name the turbines.",
+   "note": "The tax application at https://assets.comptroller.texas.gov/open-data/jeti/J0033/J0033-mphbastrop-bastropisd-appsupp1.pdf says in Section 1 that the power enters the grid when demand outpaces supply, and lists GE Mark VIe controls in Tab 5. The permit notice at https://web.archive.org/web/20261130070025/https://www.tceq.texas.gov/downloads/agency/decisions/hearings/notices/2025/2025-11-10-mph-bastrop-peakers-178585-etc-pm.pdf says nothing about the turbine make. The Supabase copy of the permit application listed in GEM returned not found.",
+   "refs": [
+    "https://assets.comptroller.texas.gov/open-data/jeti/J0033/J0033-mphbastrop-bastropisd-appsupp1.pdf",
+    "https://web.archive.org/web/20261130070025/https://www.tceq.texas.gov/downloads/agency/decisions/hearings/notices/2025/2025-11-10-mph-bastrop-peakers-178585-etc-pm.pdf"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026, sheet Operating, plant 55168."
+  },
+  {
+   "url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1245185620",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "ERCOT Generation Interconnection Status report, row 26INR0261."
+  },
+  {
+   "url": "https://assets.comptroller.texas.gov/open-data/jeti/J0033/J0033-mphbastrop-bastropisd-appsupp1.pdf",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Bastrop school district tax application J0033."
+  },
+  {
+   "url": "https://www.tceq.texas.gov/downloads/agency/decisions/hearings/notices/2025/2025-11-10-mph-bastrop-peakers-178585-etc-pm.pdf",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "dead",
+   "note": "Live address returns 404. The Wayback snapshot of 2026-11-30 loads and is cited."
+  },
+  {
+   "url": "https://web.archive.org/web/20261130070025/https://www.tceq.texas.gov/downloads/agency/decisions/hearings/notices/2025/2025-11-10-mph-bastrop-peakers-178585-etc-pm.pdf",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy of the agency public meeting notice."
+  },
+  {
+   "url": "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-08-other-permits/2026.05.14_MPH_Bastrop_Peaker_Plant_J0033_Application_08017a0e",
+   "used_for": [
+    "Equipment"
+   ],
+   "outcome": "dead",
+   "note": "Returned not found on fetch.py. The same tax application is cited at the comptroller address."
+  }
+ ]
+}

@@ -1,0 +1,462 @@
+{
+  "meta": {
+    "lane": "qa",
+    "scope": {
+      "country": "United States",
+      "state": "Nebraska",
+      "postal": "ne",
+      "kind": "state",
+      "slug": "nebraska",
+      "quarter": "q4-2026",
+      "csv": "scripts/gem_export_gogpt_scoped.csv"
+    },
+    "generated": "2026-12-10T14:10:01-05:00",
+    "mode": "update",
+    "counts": {
+      "records": 17
+    }
+  },
+  "records": [
+    {
+      "gem_unit_id": "G100001028274",
+      "concern_type": "Capacity (MW)",
+      "question": "Is Cass County CT-3, 4 and 5 rated 264 MW or 225 MW each?",
+      "finding": "The EIA-860M table for October 2026 gives 264.0 MW nameplate each. OPPD and Kiewit press material says about 900 MW for four turbines, which is about 225 MW each.",
+      "recommendation": "Leave 264 MW as is. Ask the project manager to check only if an owner document gives a unit rating.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://oppd.com/news-resources/news-releases/2026/august/oppd-shares-progress-on-generation-transmission-buildouts-to-meet-growing-energy-demand/"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "225"
+      },
+      "gem_plant_id": "L100000402172",
+      "plant_name": "Cass County power station",
+      "country": "United States",
+      "unit_name": "CT-3",
+      "fields": {},
+      "researcher_notes": "EIA file: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx Planned sheet, plant 55972. Kiewit release: https://newsroom.kiewit.com/?p=10528. OPPD release: https://oppd.com/news-resources/news-releases/2026/august/oppd-shares-progress-on-generation-transmission-buildouts-to-meet-growing-energy-demand/. The 900 MW total may be a rounded summer figure. Four more OPPD gas requests at the Cass County substation, GEN-2023-079 for 2032 and GEN-2024-211, 212 and 213 for 2035, are staged as new announced units CT-6 to CT-9 from the queue alone.",
+      "record_id": "L100000402172:G100001028274:qa-capacity-mw-1",
+      "checks": [
+        10,
+        38,
+        49
+      ]
+    },
+    {
+      "gem_unit_id": "G100001055218",
+      "concern_type": "Capacity (MW)",
+      "question": "Should the capacity of Princeton Road CT1 and CT2 be 239 MW each instead of 265.4 MW?",
+      "finding": "No. The EIA-860M table for October 2026, sheet Planned, plant 69808, lists CT1 and CT2 at 265.4 MW nameplate, 239.6 MW net summer and 252.9 MW net winter. The 239 MW in the Power Review Board application and the 478 MW for two in NPPD's September 2026 update are the summer figures.",
+      "recommendation": "Keep 265.4 MW for CT1 and CT2, because GEM records nameplate capacity and never the lower operating figure. Raise CT4 to CT6 to the same nameplate only when EIA or NPPD publishes one for them.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://powerreview.nebraska.gov/sites/default/files/doc/PRB-4061-G%20--%20NPPD%20%281%29%20%28694%20MW%20Nat%20Gas%20%26%20Fuel%20Oil%20in%20Lancaster%20Co%29%20Application.pdf",
+          "https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/September5.pdf"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100001048166",
+      "plant_name": "Princeton Road Station",
+      "country": "United States",
+      "unit_name": "CT1",
+      "fields": {},
+      "researcher_notes": "EIA file: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx , sheet Planned, plant 69808, generators CT1 and CT2: Nameplate Capacity 265.4, Net Summer Capacity 239.6, Net Winter Capacity 252.9. Application PRB-4061-G at https://powerreview.nebraska.gov/sites/default/files/doc/PRB-4061-G%20--%20NPPD%20%281%29%20%28694%20MW%20Nat%20Gas%20%26%20Fuel%20Oil%20in%20Lancaster%20Co%29%20Application.pdf , page 1 item 1A, reads 'two 239 MW Simple Cycle Combustion Turbine'. NPPD's September 2026 update at https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/September5.pdf , slide 2, gives 478 MW for the two turbines as summer capacity. The Phase 2 turbines CT4 to CT6 are the same Siemens SGT6-5000F model and are listed at 239 MW in the Power Review Board minutes of September 18, 2026; that is most likely the same summer figure, but no nameplate has been published for them yet.",
+      "record_id": "L100001048166:G100001055218:qa-capacity-mw-1",
+      "checks": [
+        10,
+        49
+      ]
+    },
+    {
+      "gem_unit_id": "G100001055218",
+      "concern_type": "identity",
+      "question": "Should EIA plant 69808 generator IDs be typed into Other IDs for Princeton Road CT1, CT2 and R01-12?",
+      "finding": "The EIA-860M table for October 2026, sheet Planned, plant 69808, lists CT1 and CT2 at 265.4 MW each and engines R01 to R12 at 18.1 MW each, all planned for 2029. These match GEM's CT1, CT2 and R01-12. EIA has no rows yet for the Phase 2 turbines CT4 to CT6.",
+      "recommendation": "Type EIA: CT1 and EIA: CT2 into Other IDs (unit) of CT1 and CT2, and EIA: R01 to R12 into R01-12, with EIA: 69808 at plant level.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100001048166",
+      "plant_name": "Princeton Road Station",
+      "country": "United States",
+      "unit_name": "CT1",
+      "fields": {},
+      "researcher_notes": "EIA file: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx , sheet Planned, rows for plant 69808 'Princeton Road Station'. The ID matching step also lists EIA 69808 for this plant. The Phase 2 turbines get EIA IDs once EIA adds them.",
+      "record_id": "L100001048166:G100001055218:qa-identity-2"
+    },
+    {
+      "gem_unit_id": "G100001055219",
+      "concern_type": "Capacity (MW)",
+      "question": "Should engine unit R01-12 be 216 MW instead of 217.2 MW?",
+      "finding": "No. The EIA-860M table for October 2026, sheet Planned, plant 69808, lists twelve engines R01 to R12 at 18.1 MW nameplate each, 217.2 MW in all, which is GEM's figure. The application's twelve 18 MW engines and NPPD's 216 MW are rounded figures.",
+      "recommendation": "Keep 217.2 MW and 18.1 MW per engine for unit R01-12.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://powerreview.nebraska.gov/sites/default/files/doc/PRB-4061-G%20--%20NPPD%20%281%29%20%28694%20MW%20Nat%20Gas%20%26%20Fuel%20Oil%20in%20Lancaster%20Co%29%20Application.pdf",
+          "https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/September5.pdf"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100001048166",
+      "plant_name": "Princeton Road Station",
+      "country": "United States",
+      "unit_name": "R01-12",
+      "fields": {},
+      "researcher_notes": "EIA file: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx , sheet Planned, plant 69808, generators R01 to R12, Nameplate Capacity 18.1 each. Application PRB-4061-G, page 1 item 1A, reads 'Twelve 18 MW Reciprocating Internal Combustion Engines'. NPPD's September 2026 update, slide 2, reads 'Capacity: 216 MW (RICE)'.",
+      "record_id": "L100001048166:G100001055219:qa-capacity-mw-3",
+      "checks": [
+        10,
+        49
+      ]
+    },
+    {
+      "gem_unit_id": "G100001055218",
+      "concern_type": "Fuel",
+      "question": "Should Princeton Road CT4, CT5 and CT6 list fuel oil as well as natural gas?",
+      "finding": "NPPD's fact sheet of October 22, 2026 says 'The majority of these generation resources have dual fuel capability' without naming which units. The Phase 2 application PRB-4082-G is not posted, and the Power Review Board minutes of September 18, 2026 name only three 239 MW simple cycle combustion turbines.",
+      "recommendation": "Keep natural gas only for CT4 to CT6 until the PRB-4082-G application or the Board's written order names fuel oil.",
+      "refs": {
+        "links": [
+          "https://docs.nppd.com/PrincetonRoadStation.pdf",
+          "https://powerreview.nebraska.gov/minutes-september-18-2026-meeting",
+          "https://powerreview.nebraska.gov/sites/default/files/doc/PRB-4061-G%20--%20NPPD%20%281%29%20%28694%20MW%20Nat%20Gas%20%26%20Fuel%20Oil%20in%20Lancaster%20Co%29%20Application.pdf"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100001048166",
+      "plant_name": "Princeton Road Station",
+      "country": "United States",
+      "unit_name": "CT1",
+      "fields": {},
+      "researcher_notes": "Searched for PRB-4082-G on December 10, 2026: the Board's agenda page and orders page list no PRB-4082-G file, the application address built on the PRB-4061-G pattern answers 404, and the Wayback Machine holds no PRB-408x file. The minutes at https://powerreview.nebraska.gov/minutes-september-18-2026-meeting say the written order will be issued about two months after September 18, 2026; it was not posted by December 10, 2026. Phase 1 application PRB-4061-G, page 1 item 1C, says its units are 'dual-fuel capable (fuel oil and natural gas)'. Fact sheet: https://docs.nppd.com/PrincetonRoadStation.pdf , page 1.",
+      "record_id": "L100001048166:G100001055218:qa-fuel-4",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001101292",
+      "concern_type": "Start year",
+      "question": "Should Princeton Road CT5 and CT6 move to 2033 as NPPD's September 2026 board update says?",
+      "finding": "NPPD's September 2026 board update, slide 6, says one Phase 2 turbine is in service by June 1, 2032 and the other two by June 1, 2033. NPPD's newer fact sheet, revised October 22, 2026, targets June 2032 for one and December 2032 for two, and the 2026 Load and Capability Report also puts all three in 2032.",
+      "recommendation": "Keep 2032 for CT4, CT5 and CT6, from the October 22, 2026 fact sheet. Move CT5 and CT6 to 2033 only if a later NPPD document returns to the 2033 date.",
+      "refs": {
+        "links": [
+          "https://docs.nppd.com/PrincetonRoadStation.pdf",
+          "https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/September5.pdf"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100001048166",
+      "plant_name": "Princeton Road Station",
+      "country": "United States",
+      "unit_name": "CT5",
+      "fields": {},
+      "researcher_notes": "Fact sheet: https://docs.nppd.com/PrincetonRoadStation.pdf , page 1, table row PHASE 2, 'June 2032 (1) & December 2032 (2)', footer 'Rev. 10/22/26'. Board update: https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/September5.pdf , slide 6, 'with 1 CT in service by June 1, 2032, and the other 2 CTs in service by June 1, 2033'. The Power Review Board approved the three turbines on September 18, 2026 under PRB-4082-G.",
+      "record_id": "L100001048166:G100001101292:qa-start-year-5",
+      "checks": [
+        10
+      ],
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001055623",
+      "concern_type": "identity",
+      "question": "Do EIA generators 5 and 6 at plant 7887 match GT1 and GT2?",
+      "finding": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists generators 5 and 6 on the Planned sheet, each 52 MW, natural gas combustion turbine, planned June 2029. This matches the two 52 MW turbines in application PRB-4057-G at https://powerreview.nebraska.gov/sites/default/files/doc/PRB-4057-G%20--%20LES%20%281%29%20%28104%20MW%20Nat%20Gas%20%26%20Fuel%20Oil%20in%20Lancaster%20Co%29%20Application.pdf.",
+      "recommendation": "Add EIA: 5 as the unit ID for GT1 and EIA: 6 for GT2 in Other IDs (unit).",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://powerreview.nebraska.gov/sites/default/files/doc/PRB-4057-G%20--%20LES%20%281%29%20%28104%20MW%20Nat%20Gas%20%26%20Fuel%20Oil%20in%20Lancaster%20Co%29%20Application.pdf"
+        ]
+      },
+      "proposed_value": {
+        "Other IDs (unit)": "EIA: 5 (GT1), EIA: 6 (GT2)"
+      },
+      "gem_plant_id": "L100000402048",
+      "plant_name": "Terry Bundy generating station",
+      "country": "United States",
+      "unit_name": "GT1",
+      "fields": {},
+      "researcher_notes": "Generator 5 and 6 are identical, so which belongs to which unit is arbitrary.",
+      "record_id": "L100000402048:G100001055623:qa-identity-1",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100000403074",
+      "concern_type": "Status",
+      "question": "Is the Environmental Integrity Project listing of the plant as proposed a mistake?",
+      "finding": "The EIP Oil and Gas Watch data of July 28, 2026 lists the plant as proposed. The EIA-860M table for October 2026 shows units 1 to 4 operating and only generators 5 and 6 as planned.",
+      "recommendation": "Leave unit 4 and CC1 as operating. The proposed label most likely refers to the two new turbines.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000402048",
+      "plant_name": "Terry Bundy generating station",
+      "country": "United States",
+      "unit_name": "4",
+      "fields": {},
+      "researcher_notes": "The EIP facility page answers 404 in a real-Chrome load on December 10, 2026 and has no Wayback copy, so the EIP status comes from its July 2026 data file. The proposed label most likely belongs to the two new turbines, GT1 and GT2.",
+      "record_id": "L100000402048:G100000403074:qa-status-2",
+      "checks": [
+        38,
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100001017878",
+      "concern_type": "Status",
+      "question": "Is the EIP listing of North Omaha Station as under construction right?",
+      "finding": "The EIP Oil and Gas Watch data of July 28, 2026 lists North Omaha Station as under construction. The EIA-860M table for October 2026, sheet Operating, plant 2291, shows units 4 and 5 still burning coal, and OPPD Resolution 6744 of December 2025 defers the gas conversion until the 2026 Integrated System Plan is approved.",
+      "recommendation": "Leave units 4 and 5 shelved. The conversion has not started.",
+      "refs": {
+        "links": [
+          "https://www.oppd.com/media/321255/2025-12-dec-resolution-6744-modification-of-resolution-no-6518-regarding-north-omaha-station-operations.pdf",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100000104041",
+      "plant_name": "North Omaha Station",
+      "country": "United States",
+      "unit_name": "Unit 4, timepoint 2",
+      "fields": {},
+      "researcher_notes": "The EIP facility page answers 404 in a real-Chrome load and has no Wayback copy, so the EIP status comes from its July 2026 data file. The ID matching step first put EIA plant 2244 lines on units 4 and 5. Plant 2244 is Hastings Utilities' North Denver plant in Adams County, with generators 4 and 5 of 17 and 22 MW. North Omaha is EIA plant 2291, where units 4 and 5 are 136.0 and 217.6 MW coal steam units. The suggestion to add EIA 2244 to this plant was dropped.",
+      "record_id": "L100000104041:G100001017878:qa-status-1",
+      "checks": [
+        24,
+        38
+      ]
+    },
+    {
+      "gem_unit_id": "G100001017877",
+      "concern_type": "Start year",
+      "question": "Should the start year stay at 2016 when EIA shows 1954 to 1959?",
+      "finding": "EIA gives the original coal start years of 1954, 1957 and 1959. OPPD says the units were taken off coal in 2016 and run on gas.",
+      "recommendation": "Leave the start year as 2016, the gas conversion year.",
+      "refs": {
+        "links": [
+          "https://www.power-eng.com/coal/plant-decommissioning/facing-multiple-hurdles-oppd-delays-power-plant-retirement-and-fuel-switch-plans/"
+        ]
+      },
+      "gem_plant_id": "L100000104041",
+      "plant_name": "North Omaha Station",
+      "country": "United States",
+      "unit_name": "Unit 1, timepoint 2",
+      "fields": {},
+      "researcher_notes": "Source: https://www.power-eng.com/coal/plant-decommissioning/facing-multiple-hurdles-oppd-delays-power-plant-retirement-and-fuel-switch-plans/",
+      "record_id": "L100000104041:G100001017877:qa-start-year-2",
+      "checks": [
+        38
+      ]
+    },
+    {
+      "gem_unit_id": "G100001055226",
+      "concern_type": "Status",
+      "question": "Should Beatrice power station unit 2 stay cancelled now that NPPD has moved its three planned turbines to Princeton Road Station?",
+      "finding": "NPPD's August 2026 board item moved the three Siemens turbines planned for Beatrice to Princeton Road Station, and the Power Review Board approved them there on September 18, 2026. The Southwest Power Pool queue still lists GEN-2023-222 and GEN-2023-223, 717 MW in all, at the New Beatrice Power Station 345 kV substation.",
+      "recommendation": "Keep unit 2 cancelled and add a Notes line above the existing text saying the three turbines moved to Princeton Road Station in August 2026, citing the August 2026 NPPD board item.",
+      "refs": {
+        "links": [
+          "https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/August4.pdf",
+          "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100000402113",
+      "plant_name": "Beatrice power station",
+      "country": "United States",
+      "unit_name": "2",
+      "fields": {},
+      "researcher_notes": "The August 2026 item, page 1, says the move keeps the Beatrice site for future advanced technologies. The queue file is https://opsportal.spp.org/Studies/GenerateActiveCSV, rows GEN-2023-222 and GEN-2023-223. Three newer NPPD gas requests at the same substation, GEN-2024-019, GEN-2024-022 and GEN-2024-023, are staged as new announced units of this plant from the queue alone, with one question on the group. The City of Beatrice gas plant northwest of town is a separate project of a different owner and is staged as its own new plant.",
+      "record_id": "L100000402113:G100001055226:qa-status-1",
+      "checks": [
+        38
+      ]
+    },
+    {
+      "gem_unit_id": "G100000402574",
+      "concern_type": "Capacity (MW)",
+      "question": "Should the capacity of Burdick GT2 and GT3 change from 63 MW to the 74.6 MW in the 2026 Load and Capability Report?",
+      "finding": "The 2026 Load and Capability Report, Appendix 4 Grand Island, page 97, lists Burdick GT2 and GT3 at 74.6 MW each in its nameplate column. The EIA-860M table for October 2026 gives 63.4 MW nameplate, 34 MW summer and 45 MW winter for each, and the city's page says the three turbines give up to 81 MW together.",
+      "recommendation": "Keep 63.0 MW for GT2 and GT3, the generator nameplate on the federal EIA form. Change it only if a Grand Island Utilities document gives 74.6 MW as the generator nameplate.",
+      "refs": {
+        "links": [
+          "https://powerreview.nebraska.gov/sites/default/files/doc/2026%20Load%20%26%20Capability%20Report%20%28FINAL%29.pdf",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.giud.com/page/gas-combustion-turbines"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100000401787",
+      "plant_name": "C W Burdick power station",
+      "country": "United States",
+      "unit_name": "GT2",
+      "fields": {},
+      "researcher_notes": "Report: https://powerreview.nebraska.gov/sites/default/files/doc/2026%20Load%20%26%20Capability%20Report%20%28FINAL%29.pdf , Appendix 4 Grand Island, rows 'Burdick GT2 E P GT NG/DFO 2003 ... 74.6' and the same for GT3. EIA file: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx , sheet Operating, plant 2241, generators GT2 and GT3, nameplate 63.4 MW. City page: https://www.giud.com/page/gas-combustion-turbines, which says the three turbines 'can provide up to 81 MW of combined power'. GEM's 63 MW comes from the EIA file and matches it within rounding. The 74.6 MW is higher than any EIA rating for these turbines, so it may be an apparent power rating or a rating with inlet cooling; the report does not say.",
+      "record_id": "L100000401787:G100000402574:qa-capacity-mw-1",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100000414083",
+      "concern_type": "scope",
+      "question": "Should Hebron be two units because the air permit lists turbines 1A and 1B?",
+      "finding": "The air permit issued May 27, 2026 at https://ecmp.nebraska.gov/PublicAccess/api/Document/AbemFKjfJFeUfZUt1vvhfNc0AklGRb0bx7rrJfMBAYdtYAS4ornw2rQIel1t571nQTYwv%C3%81HCywffEljjZBa00ZE%3D/?ViewerMode=PDF lists two simple-cycle turbines, emission units 1A and 1B, both built in 1973. GEM and the EIA table list one generator of 56.7 MW.",
+      "recommendation": "Keep one 56.7 MW unit, as the EIA table and the Load and Capability Report both list one generator.",
+      "refs": {
+        "links": [
+          "https://ecmp.nebraska.gov/PublicAccess/api/Document/AbemFKjfJFeUfZUt1vvhfNc0AklGRb0bx7rrJfMBAYdtYAS4ornw2rQIel1t571nQTYwv%C3%81HCywffEljjZBa00ZE%3D/?ViewerMode=PDF"
+        ]
+      },
+      "gem_plant_id": "L100000409239",
+      "plant_name": "Hebron power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Open the permit PDF at the link in the finding. The table of contents lists Internal Combustion Turbines EP-1A and EP-1B, and the permit basis table says units 1A and 1B were both built in 1973. The permit gives no megawatt rating for either. Two gas turbines driving one generator, a twin-pack set, would explain one 56.7 MW generator with two permitted turbines. The EIA-860M table for October 2026, sheet Operating, plant 2266, lists one generator, ID 1, 56.7 MW, and the Load and Capability Report lists one Hebron row. Ask for a split only if a document shows two generators.",
+      "record_id": "L100000409239:G100000414083:qa-scope-1"
+    },
+    {
+      "gem_unit_id": "G100000413024",
+      "concern_type": "Status",
+      "question": "Should the Environmental Integrity Project be told its Standing Bear Lake listing is out of date?",
+      "finding": "The EIP Oil and Gas Watch data of July 28, 2026 shows Standing Bear Lake Station as under construction. The EIA-860M table for October 2026 and OPPD's November 2025 statements show commercial operation in November 2025.",
+      "recommendation": "Leave GEM as operating. Pass the correction to the Environmental Integrity Project only if the team wants to.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://oppdthewire.com/oppds-standing-bear-lake-station-begins-commercial-operation/"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100000408880",
+      "plant_name": "Standing Bear Lake Station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The EIP facility page answers 404 in a real-Chrome load on December 10, 2026 and has no Wayback copy, so the EIP status comes from its July 2026 data file.",
+      "record_id": "L100000408880:G100000413024:qa-status-1",
+      "checks": [
+        38,
+        43,
+        50
+      ]
+    },
+    {
+      "gem_plant_id": "L100000104041",
+      "plant_name": "North Omaha Station",
+      "concern_type": "Status",
+      "question": "Should North Omaha Station units 4 and 5 stay shelved now that OPPD's board plan assumes they convert from coal to natural gas?",
+      "finding": "OPPD Resolution 6744 of December 2025 tells the 2026 Integrated System Plan to assume units 4 and 5 convert to gas and units 1 to 3 retire, with modeling that starts the change in winter 2028-29. The November 17, 2026 committee package says the board decision on the transition is due about spring 2027, within 120 days of the plan.",
+      "recommendation": "Leave units 4 and 5 shelved and add a Notes line above the existing text citing Resolution 6744, the draft plan page 101 and the November 17, 2026 package. Change the status only after the OPPD board approves the conversion.",
+      "researcher_notes": "Amalia Llano's edit of October 2026 stands. The draft plan, pages 100 and 101 of the report, says the station can run on gas only in summer after the change because winter gas supply to the site is limited. The November 2026 package, page 10, reads Units 1-3 Retire, Units 4-5 Refuel to Natural Gas, no longer available during winter months, with the board decision about spring 2027.",
+      "refs": {
+        "links": [
+          "https://www.oppdcommunityconnect.com/30696/widgets/124445/documents/88220/download",
+          "https://www.oppd.com/media/321799/2026-11-nov-new-generation-and-transmission-update.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.oppdcommunityconnect.com/30696/widgets/124445/documents/88220/download",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "OPPD 2026 Integrated System Plan draft report, pages 100 to 101, North Omaha Station Background: Resolution No. 6744 directs that the 2026 ISP continue to assume the conversion of Units 4 and 5 from coal to natural gas and the retirement of Units 1, 2 and 3 as a base assumption."
+        },
+        {
+          "url": "https://www.oppd.com/media/321799/2026-11-nov-new-generation-and-transmission-update.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "OPPD November 17, 2026 New Generation and Transmission Update, page 10: Units 1-3 Retire, Units 4-5 Refuel to Natural Gas; time-sensitive board decision about spring 2027."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-ne:plant:qa-status-1",
+      "concern_type_raw": "status",
+      "irp": true
+    },
+    {
+      "gem_plant_id": "L100000402113",
+      "plant_name": "Beatrice power station",
+      "concern_type": "Status",
+      "question": "Should Beatrice power station unit 2 stay cancelled now that NPPD has moved its three planned turbines to Princeton Road Station?",
+      "finding": "NPPD's December 2025 and June 2026 board items carried a 717 MW expansion of three combustion turbines at the Beatrice Power Station with a 2031 date. In August 2026 the board moved those turbines to Princeton Road Station, and the Power Review Board approved them there on September 18, 2026. The queue rows at New Beatrice Power Station are holdovers.",
+      "recommendation": "Keep unit 2 cancelled and add a Notes line above the existing text saying the three turbines moved to Princeton Road Station in August 2026, citing the August 2026 NPPD board item.",
+      "researcher_notes": "The August 2026 item says the move preserves the Beatrice site for future advanced technologies, so NPPD may return later with a new plan. No document names a new Beatrice project from NPPD. The separate City of Beatrice plant is staged as its own add.",
+      "refs": {
+        "links": [
+          "https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/August4.pdf",
+          "https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/September5.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/August4.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "NPPD August 2026 board item: relocate the three Siemens combustion turbines from Beatrice Power Station to Princeton Road Station; benefits include preserving BPS land for future advanced technologies."
+        },
+        {
+          "url": "https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/September5.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "NPPD September 2026 update lists Phase 2 at Princeton Road Station with three turbines and 717 MW."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-ne:plant:qa-status-2",
+      "concern_type_raw": "status"
+    },
+    {
+      "gem_plant_id": "L100001048166",
+      "plant_name": "Princeton Road Station",
+      "concern_type": "other",
+      "question": "Are the six NPPD gas requests of the October 2024 queue round at Olive Creek and New Beatrice real projects or study placeholders?",
+      "finding": "Six requests of 50 MW or more, GEN-2024-017, 020 and 021 at Olive Creek and GEN-2024-019, 022 and 023 at New Beatrice, are staged as announced units from the queue alone. No NPPD board item, Power Review Board filing or resource plan names a project for any of them, and NPPD's September 2026 update says the Phase 2 transmission upgrades will be known when the Southwest Power Pool study ends in early 2027.",
+      "recommendation": "Keep the six new units at announced, and remove any that NPPD withdraws or that the early 2027 study results show to be the Princeton Road Phase 2 turbines under a new number.",
+      "researcher_notes": "Queue file https://opsportal.spp.org/Studies/GenerateActiveCSV , rows GEN-2024-017 (62 MW), 020 (392.14 MW) and 021 (541.8 MW) at Olive Creek 345 kV Substation, and GEN-2024-019 (62 MW), 022 (392.14 MW) and 023 (270.9 MW) at New Beatrice Power Station 345 kV, each Thermal and Gas, request received 10/30/2024, commercial operation date 12/31/2030, status DISIS STAGE. GEN-2024-018 at 31 MW is under the threshold. The NPPD September 2026 update, page 6, says the Phase 2 budget includes transmission upgrades that will be known when the Southwest Power Pool completes its study in early 2027. The New Beatrice units are on Beatrice power station and the Olive Creek units on Princeton Road Station.",
+      "refs": {
+        "links": [
+          "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+          "https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/September5.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Southwest Power Pool active queue download, last updated 12/9/2026. Each request is one row; the rows are quoted in the notes."
+        },
+        {
+          "url": "https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/September5.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "NPPD operations committee item of September 2026, page 6: the Phase 2 budget includes transmission upgrades known when the Southwest Power Pool completes its study in early 2027."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-ne:plant:qa-queue-request-3",
+      "concern_type_raw": "queue_request"
+    }
+  ]
+}

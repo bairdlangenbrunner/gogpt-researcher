@@ -1,0 +1,214 @@
+{
+ "meta": {
+  "plant_id": "L100000104171",
+  "plant_name": "Cope Station",
+  "state": "South Carolina",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T14:05:00-05:00",
+  "done": true,
+  "urls_attempted": 6,
+  "urls_verified": 5
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001017856",
+   "unit_name": "Unit 1, timepoint 2",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb"
+     ],
+     "verifications": [
+      {
+       "url": "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup Power:\n- The 2026 Dominion Energy South Carolina integrated resource plan at https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb lists Cope on PDF page 32, in Table 7 'DESC's Existing Supply-Side Resources', in the 'Coal-Fired Steam' group as 'Cope - Cope, SC', in service 1996, summer capacity 415 MW. Footnote 4 on PDF page 33 says 'Cope Station operates with coal as its primary fuel source but is also capable of operation on natural gas.'\n- The plant is a system resource that serves utility customers, not an emergency backup unit. So Backup Power stays no."
+    },
+    "Conversion/replacement?": {
+     "value": "conversion",
+     "refs": [
+      "http://web.archive.org/web/20230925025553/https://www.dominionenergy.com/-/media/pdfs/global/company/desc-2023-integrated-resource-plan.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "http://web.archive.org/web/20230925025553/https://www.dominionenergy.com/-/media/pdfs/global/company/desc-2023-integrated-resource-plan.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Conversion:\n- The 2023 integrated resource plan, saved copy at http://web.archive.org/web/20230925025553/https://www.dominionenergy.com/-/media/pdfs/global/company/desc-2023-integrated-resource-plan.pdf , PDF page 56, says 'DESC informed the PLEXOS model to convert Cope Station (\"Cope\") to use only gas as a fuel in 2031' and that 'Cope remains dual-fuel capable until 2031'. This is the planned coal to gas conversion, so the value conversion stays.\n- The live copy of this plan is gone, so this is a saved copy from the Internet Archive."
+    },
+    "Latest Activity": {
+     "value": "Year: 2023, Month: 8, Day: 4",
+     "refs": [
+      "http://web.archive.org/web/20230925025553/https://www.dominionenergy.com/-/media/pdfs/global/company/desc-2023-integrated-resource-plan.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "http://web.archive.org/web/20230925025553/https://www.dominionenergy.com/-/media/pdfs/global/company/desc-2023-integrated-resource-plan.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Latest Activity:\n- The saved copy of the 2023 plan at http://web.archive.org/web/20230925025553/https://www.dominionenergy.com/-/media/pdfs/global/company/desc-2023-integrated-resource-plan.pdf says on its cover page 'Revision 1 filed August 4, 2023'. That is the date GEM already holds, so the value is unchanged and this adds a working link for the dead one.\n- The newest report I found is the 2026 plan filed March 31, 2026, at https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb , PDF page 32 and 33. It still lists Cope as coal-fired with gas capability and gives no conversion date. That is under a year old, so it goes in this note only and Latest Activity is not moved."
+    }
+   },
+   "not_found": [
+    "Start year",
+    "Planned retire",
+    "Retired year",
+    "Cancellation year",
+    "Equipment Manufacturer/Model",
+    "Operator(s)",
+    "Captive industry use"
+   ],
+   "notes": "This is the planned gas-only version of Cope. The plant has not been converted to gas-only. The 2026 plan still describes Cope as coal primary with gas capability. I found no 2026 document that sets a gas-only date, so Start year stays blank and the status stays shelved."
+  },
+  {
+   "gem_unit_id": "G100000101702",
+   "unit_name": "Unit 1, timepoint 1",
+   "findings": {
+    "Capacity (MW)": {
+     "value": "417.3",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Capacity:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx , sheet 'Operating'. Plant ID 7210 'Cope', generator ST1, Nameplate Capacity 417.3 MW, Technology 'Natural Gas Steam Turbine', status '(OP) Operating', operating year 1996. This matches the value GEM holds."
+    },
+    "Turbine/Engine Technology": {
+     "value": "steam turbine",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Technology:\n- The same EIA-860M row, plant 7210 generator ST1, gives Technology 'Natural Gas Steam Turbine' and prime mover ST. GEM holds 'subcritical', which is not one of the web form's dropdown values. The dropdown value for this unit is steam turbine."
+    }
+   },
+   "not_found": [
+    "CCS attachment? source"
+   ],
+   "notes": "This is the existing coal unit that the shelved gas-only unit would replace. It was asked about only for the database validation report."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000101702",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there any document that states Cope Unit 1 has no carbon capture?",
+   "finding": "I searched the 2026 Dominion Energy South Carolina integrated resource plan at https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb and the 2023 plan copy at http://web.archive.org/web/20230925025553/https://www.dominionenergy.com/-/media/pdfs/global/company/desc-2023-integrated-resource-plan.pdf for Cope. Neither says anything about carbon capture at Cope. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx has no carbon capture field.",
+   "recommendation": "Keep CCS attachment as no. No document states it either way, so leave the Data Source box empty or cite the 2026 plan table that lists Cope as a plain coal steam plant.",
+   "note": "Searched the two plans listed above and the EIA monthly table. The plans mention carbon capture only as a possible federal rule standard, not at any named plant.",
+   "refs": [
+    "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001017856",
+   "concern_type": "Status",
+   "question": "Should Cope stay shelved when EIA lists plant 7210 as operating?",
+   "finding": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists Cope generator ST1, 417.3 MW, as operating since 1996. That row describes the existing coal and gas steam unit, which GEM tracks as Unit 1, timepoint 1. The gas-only unit, Unit 1 timepoint 2, has not been built. The 2026 plan at https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb (PDF page 32 and 33) still shows Cope as coal primary with no gas-only date.",
+   "recommendation": "Leave the status as shelved for timepoint 2. Timepoint 1 stays operating. No second publisher was needed because the status does not change.",
+   "note": "The Environmental Integrity Project page for Cope, https://oilandgaswatch.org/facility/rec_d4f1u5gq7easr8ra1eog , now returns the site's own 404 Not Found page through the fetch ladder on December 10, 2026, and the Wayback Machine has no saved copy of that address. Its proposed label could not be read, so it is not used.",
+   "refs": [
+    "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001017856",
+   "concern_type": "Planned retire",
+   "question": "Does Cope need a planned retirement year from the 2026 plan?",
+   "finding": "Table 7 of the 2026 plan at https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb , PDF page 32, shows Cope with a probable retirement date of 2071. Amalia Llano's note cites a 2031 retirement from the 2023 plan, which the 2023 plan ties only to the planning assumption of dual-fuel until 2031.",
+   "recommendation": "Leave Planned retire blank for the gas-only unit. Ask the project manager whether 2071 belongs on the coal unit, timepoint 1, which now shows 2031.",
+   "note": "The 2071 figure is a 75-year planning life, not an announced retirement.",
+   "refs": [
+    "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Capacity (MW)",
+    "Turbine/Engine Technology",
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Excel file loads. Plant 7210 ST1 row read."
+  },
+  {
+   "url": "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb",
+   "used_for": [
+    "Backup Power",
+    "Planned retire"
+   ],
+   "outcome": "verified",
+   "note": "2026 Dominion plan, Table 7 on PDF page 32."
+  },
+  {
+   "url": "http://web.archive.org/web/20230925025553/https://www.dominionenergy.com/-/media/pdfs/global/company/desc-2023-integrated-resource-plan.pdf",
+   "used_for": [
+    "Latest Activity",
+    "Conversion/replacement?"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy of the 2023 plan. The live address is gone. The Wayback snapshot of 25 September 2023 shows the filing date and the Cope conversion text."
+  },
+  {
+   "url": "https://www.dominionenergy.com/-/media/pdfs/global/company/desc-2023-integrated-resource-plan.pdf",
+   "used_for": [
+    "Latest Activity"
+   ],
+   "outcome": "dead",
+   "note": "Live address no longer opens. Never dropped. Wayback copy cited instead."
+  },
+  {
+   "url": "https://oilandgaswatch.org/facility/rec_d4f1u5gq7easr8ra1eog",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "blocked",
+   "note": "Plain fetch returns an empty script page and the Chrome render says Page not found."
+  }
+ ]
+}

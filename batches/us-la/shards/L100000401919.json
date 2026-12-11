@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "plant_id": "L100000401919",
+  "plant_name": "Sterlington power station",
+  "state": "Louisiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:24:59-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401624",
+   "unit_name": "PB01-7A",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026, sheet Operating, lists Plant 1404, generator 7A, status OP, nameplate 59.3 MW, operating year 1973. No planned retirement is listed.. Sterlington Generating Plant renewed its Title V air permit in August 2024, so it is still permitted to run."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Still operating with no retirement, mothballing or planned retirement found. Backup Power could not be sourced. The EIA table and permit index do not state it. Capacity in the table differs from the database only by rounding."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401624",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a document that states Backup Power for Sterlington power station unit PB01-7A?",
+   "finding": "The EIA-860M table for October 2026 lists PB01-7A as operating but has no backup power field. No other document I opened states the value.",
+   "recommendation": "Leave Backup Power as no. A researcher can add a source if the owner's air permit calls the unit emergency or backup power.",
+   "note": "I searched the EIA-860M table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, which has no backup power column, and the harvested Louisiana air permit index for this plant. Neither says the unit is a backup unit. The unit is listed as an electric utility or industrial generator in routine service.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {
+    "Backup Power": "no"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read the Operating and Retired sheets for the plant code."
+  }
+ ]
+}

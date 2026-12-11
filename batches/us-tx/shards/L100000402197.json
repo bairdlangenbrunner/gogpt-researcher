@@ -1,0 +1,167 @@
+{
+ "meta": {
+  "plant_id": "L100000402197",
+  "plant_name": "Port Comfort power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T11:01:44-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403371",
+   "unit_name": "PC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Last check on an operating unit.\n\nStatus:\n- Open the EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 60459.\n- Generator PC1 shows '(OP) Operating', 60.5 MW, operating since July 2017, with no planned retirement.\n- No retirement or mothballing was found."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://rocklandcapital.com/?p=40"
+     ],
+     "verifications": [
+      {
+       "url": "https://rocklandcapital.com/?p=40",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power:\n- Document: https://rocklandcapital.com/?p=40\n- The Rockland Capital portfolio entry for Port Comfort Power in Point Comfort, TX reads '100 MW simple cycle natural gas-fired facility'. That is a grid peaking plant, not an emergency backup unit.\n- No document says the unit is an emergency backup unit, so the value stays no."
+    }
+   },
+   "not_found": [],
+   "notes": "EIA lists 60.5 MW and GEM shows 61.0 MW. The difference is rounding, so no change is proposed."
+  },
+  {
+   "gem_unit_id": "G100000403372",
+   "unit_name": "PC2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Last check on an operating unit.\n\nStatus:\n- Open the EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 60459.\n- Generator PC2 shows '(OP) Operating', 60.5 MW, operating since July 2017, with no planned retirement.\n- No retirement or mothballing was found."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://rocklandcapital.com/?p=40"
+     ],
+     "verifications": [
+      {
+       "url": "https://rocklandcapital.com/?p=40",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power:\n- Document: https://rocklandcapital.com/?p=40\n- The Rockland Capital portfolio entry for Port Comfort Power in Point Comfort, TX reads '100 MW simple cycle natural gas-fired facility'. That is a grid peaking plant, not an emergency backup unit.\n- No document says the unit is an emergency backup unit, so the value stays no."
+    }
+   },
+   "not_found": [],
+   "notes": "EIA lists 60.5 MW and GEM shows 61.0 MW. The difference is rounding, so no change is proposed."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000403371",
+   "concern_type": "Owner(s)",
+   "question": "Is NRG Energy now the owner of Port Comfort, not Peaker Power LLC?",
+   "finding": "The EIA-860M workbook for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 60459) names the entity Peaker Power, LLC. GEM shows NRG Energy Inc at 100 percent, citing an NRG release of March 2025 about buying six Rockland Capital plants. Rockland's page lists Port Comfort Power as exited in April 2025.",
+   "recommendation": "Leave the owner as NRG Energy Inc. The Rockland exit date fits the sale, and EIA entity names often lag.",
+   "note": "The NRG release at https://www.nrg.com/about/newsroom/2025/44236.html does not name Port Comfort in its text, so it supports the purchase only in general. I did not look for a closing announcement.",
+   "refs": [
+    "https://rocklandcapital.com/?p=40"
+   ],
+   "proposed_value": {}
+  },
+  {
+   "gem_unit_id": "G100000403371",
+   "concern_type": "identity",
+   "question": "Does RN108462102 belong in Notes for Port Comfort?",
+   "finding": "The Texas Central Registry open data lists RN108462102 as 'POINT COMFORT PEAKING FACILITY', 135 Diebel Lane, Point Comfort, Calhoun County, company PORT COMFORT POWER LLC, with air permits 133367 and 4805700038. That matches this plant.",
+   "recommendation": "Add 'RN108462102' on a new line at the top of Notes once the agency's registry page can be opened and cited.",
+   "note": "The agency's pages were down on 2026-12-10 and the registry page has no saved copy, so the link could not be checked. The number comes from the harvest file scopes/us-tx/work/permits/L100000402197.md.",
+   "refs": [],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "The EIA-860M file for October 2026 loads and was read directly."
+  },
+  {
+   "url": "https://rocklandcapital.com/?p=40",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Passes for Port Comfort."
+  },
+  {
+   "url": "https://www.nrg.com/about/newsroom/2025/44236.html",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "failed",
+   "note": "Loads but does not contain the name Port Comfort."
+  },
+  {
+   "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN108462102",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "blocked",
+   "note": "TCEQ was down on 2026-12-10 and no Wayback copy exists. Not marked dead."
+  },
+  {
+   "url": "https://interchange.puc.texas.gov/",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "The PUC dockets 53156, 53897 and 58087 in the brief were not opened for this operating check."
+  }
+ ]
+}

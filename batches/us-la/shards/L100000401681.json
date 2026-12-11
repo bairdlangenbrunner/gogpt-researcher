@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "plant_id": "L100000401681",
+  "plant_name": "RS cogeneration power station",
+  "state": "Louisiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:25:00-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401804",
+   "unit_name": "CC1",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 55117, generators RS-4, RS-5 and RS-6, all status OP, 103.0 plus 195.0 plus 195.0 equals 493.0 MW, operating December 2002, sector Industrial CHP. The row lists the unit as '(OP) Operating' in the sector given there, so it is a regular generating unit and not a standby set. The table has no backup power column, so this only implies the value no. I found no document that says it in words."
+    }
+   },
+   "not_found": [],
+   "notes": "The same EIA-860M row confirms the unit is still operating with no planned retirement date listed. No retirement, mothballing or owner change was found in that table."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401804",
+   "concern_type": "Owner(s)",
+   "question": "Should the owner list name Westlake 2 US LLC instead of Westlake US 2 LLC?",
+   "finding": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, rows for plant 55117 generators RS-4, RS-5 and RS-6, names Westlake 2 US LLC as the entity. GEM shows Westlake US 2 LLC at 50 percent and Entergy Corp at 50 percent. The table gives no ownership shares.",
+   "recommendation": "Check the spelling of the entity name against the entity list and ask the project manager whether the 50 percent Entergy share is still current. Leave the owner as is until a dated source is found.",
+   "note": "I did not search for a sale or ownership document in this pass.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Read the Operating sheet for the plant code."
+  }
+ ]
+}

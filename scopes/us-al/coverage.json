@@ -1,0 +1,334 @@
+[
+ {
+  "id": "adem-efile",
+  "role": "permit_record",
+  "name": "ADEM eFile (every air permit, application, notice and inspection document by facility)",
+  "url": "https://app.adem.alabama.gov/eFile/",
+  "what": "The complete record of Alabama air permits, kept by the Alabama Department of Environmental Management. An ASP.NET form: post the hidden fields with the Air library, a facility name, a permit number (its first three digits are the county code, 001 to 133), a county, or a File Name fragment (the document type is in the file name, so PSDP, PSDA, T5PERM, SMOP, ENGA sweep the whole state). Results are 25 rows a page, newest first, paged by a postback; the PDF is https://lf.adem.alabama.gov/WebLink/ElectronicFile.aspx?docid=<id>&dbid=0. The server answers 503 for minutes after a burst, so pause and retry. scopes/us-al/harvest_permits.py reads it and writes scopes/us-al/work/permits/*.md and batches/us-al/harvest/facilities.json. The Master ID search times out; use name, county and File Name.",
+  "proof": {
+   "kind": "html",
+   "expect": "eFile"
+  }
+ },
+ {
+  "id": "adem-efile-pdf",
+  "role": "permit_record",
+  "name": "ADEM permit PDF sample (draft Barry unit 5 steam permit)",
+  "url": "https://adem.alabama.gov/sites/default/files/2026-05/06-26barrysteam-pd.pdf",
+  "what": "The draft air permit for the Barry unit 5 gas conversion, posted with its public notice. It lists the unit, fuel and limits.",
+  "proof": {
+   "kind": "pdf",
+   "expect": "Barry"
+  }
+ },
+ {
+  "id": "adem-public-notices",
+  "role": "permit_notices",
+  "name": "ADEM air public notices (permits and applications on public notice)",
+  "url": "https://adem.alabama.gov/public-notices",
+  "what": "The notice feed: each notice page lists the facility, county, permit number and what is proposed, with a link to the draft permit. A notice feed lists only permits that went to public notice, so the eFile search is the record. harvest_permits.py walks the notice links.",
+  "proof": {
+   "kind": "html",
+   "expect": "Public Notice"
+  }
+ },
+ {
+  "id": "adem-permit-applications",
+  "role": "permit_notices",
+  "name": "ADEM permit applications received in the last 30 days (98 rows)",
+  "url": "https://adem.alabama.gov/permit-applications",
+  "what": "A table of the applications ADEM received, each facility linked to its eFile master record. It is the only early look at an application for a new plant or a data center engine fleet before any notice.",
+  "proof": {
+   "kind": "table",
+   "expect": "Permit",
+   "min_rows": 20
+  }
+ },
+ {
+  "id": "jcdh-air",
+  "role": "permit_record",
+  "name": "Jefferson County Department of Health air pollution control (own permits for Jefferson County, 209 regulated facilities)",
+  "url": "https://www.jcdh.org/SitePages/Programs-Services/EnvironmentalHealth/AirPollutionControl.aspx",
+  "what": "Jefferson County issues its own air permits (Miller Steam Plant, Birmingham area). The facility grid lists 209 facilities, each with AirFacilityEmissions.aspx?FacNbr=, the notices grid links AirDocumentation.aspx?NoticeId= PDFs, and the A to Z public records are postbacks. harvest_permits.py reads the facility and notice grids. Plain curl may be refused; the fetch ladder reads it.",
+  "proof": {
+   "kind": "html",
+   "expect": "Air"
+  }
+ },
+ {
+  "id": "huntsville-air-permits",
+  "role": "permit_record",
+  "name": "City of Huntsville air permit layer (82 permits with attachments, an open ArcGIS service)",
+  "url": "https://maps.huntsvilleal.gov/server/rest/services/NaturalResources/AirPermits/MapServer/0/query?where=1%3D1&outFields=*&f=json&resultRecordCount=5",
+  "what": "The City of Huntsville Natural Resources air program issues its own permits for sources in the city (Huntsville Utilities P395, DC Blox P441, many data and industrial sites). The layer is open JSON; attachments are at /<OBJECTID>/attachments?f=json. harvest_permits.py reads it.",
+  "proof": {
+   "kind": "json",
+   "json": {
+    "path": "features",
+    "min": 1
+   }
+  }
+ },
+ {
+  "id": "psc-public-access",
+  "role": "commission_docket",
+  "name": "Alabama PSC Public Access (every docket and filing: search form, RSS and document pages)",
+  "url": "https://www.pscpublicaccess.alabama.gov/pscpublicaccess/page/psc-searches/portal.aspx",
+  "what": "The commission's docket system. The search form takes a docket number, a filing tracking number (a TR number gives its docket), a company and a date; results are 10 a page. The RSS feed (/RSS/PSC/DocumentSearchRssfeed.aspx with arg3 docket and arg4 company%) returns every match in one request, newest first (Alabama Power since 2024-01-01 is 341 items). A filing page lists its files at /ViewFile.aspx?Id=<guid>, which plain GET serves as a PDF. Use the https://www.pscpublicaccess.alabama.gov/pscpublicaccess/ address; the bare host shows an IIS start page. scopes/us-al/harvest_psc.py reads it.",
+  "proof": {
+   "kind": "html",
+   "expect": "Docket"
+  }
+ },
+ {
+  "id": "psc-docket-page",
+  "role": "commission_docket",
+  "name": "Alabama PSC docket page (docket 32953, the 2019 Barry unit 8, Central Alabama and Hog Bayou certificate)",
+  "url": "https://www.pscpublicaccess.alabama.gov/pscpublicaccess/PSC/DocketDetailsPage.aspx?DocketId=dbf70c38-8945-4edf-ad99-c6820bd4c559",
+  "what": "Docket title, opened date, status and the companies. Seeds in harvest_psc.py: 32953 (2019 certificate), 33513 (Alabama Power's 2025 certificate petitions) and 33709 (the 2025 proceeding on contracts with data center customers of 150 MW or more, Act 610).",
+  "proof": {
+   "kind": "html",
+   "expect": "Docket"
+  }
+ },
+ {
+  "id": "psc-minutes",
+  "role": "commission_docket",
+  "name": "Alabama PSC commission meeting minutes (November 3, 2026 sample)",
+  "url": "https://psc.alabama.gov/wp-content/uploads/2026/12/NOVEMBER-3-2026-COMMISSION-MEETING-MINUTES.pdf",
+  "what": "Monthly commission minutes list the certificates, rate orders and the data center proceeding. The files sit under psc.alabama.gov/wp-content/uploads/YYYY/MM/ and the home page links the newest.",
+  "proof": {
+   "kind": "pdf",
+   "expect": "Commission"
+  }
+ },
+ {
+  "id": "alabama-power-irp",
+  "role": "resource_plan",
+  "name": "Alabama Power 2025 integrated resource plan (PDF)",
+  "url": "https://www.alabamapower.com/content/dam/alabama-power/pdfs-docs/company/compliance---regulation/2025-irp.pdf",
+  "what": "The 2025 plan, 3.7 MB. The 2022 plan is .../IRP.pdf. Read every table of units and every alternative portfolio.",
+  "proof": {
+   "kind": "pdf",
+   "expect": "Integrated Resource Plan"
+  }
+ },
+ {
+  "id": "alabama-power-rfp",
+  "role": "resource_plan",
+  "name": "Alabama Power 2025 capacity request for proposals (PDF)",
+  "url": "https://www.alabamapower.com/content/dam/alabama-power/pdfs-docs/company/rfp/apc-2025-capacity-rfp.pdf",
+  "what": "The request for proposals issued 2025-11-14 for new capacity, the lead for the company-owned and purchased gas selections Southern describes.",
+  "proof": {
+   "kind": "pdf",
+   "expect": "Request for Proposals"
+  }
+ },
+ {
+  "id": "alabama-power-generating-plants",
+  "role": "other",
+  "name": "Alabama Power generating plants page and environmental permits page",
+  "url": "https://www.alabamapower.com/company/about-us/generating-plants.html",
+  "what": "The company's own list of plants with units and capacity; the environmental permits page links the permits it posts.",
+  "proof": {
+   "kind": "html",
+   "expect": "Barry"
+  }
+ },
+ {
+  "id": "tva-irp",
+  "role": "resource_plan",
+  "name": "TVA final 2026 integrated resource plan page (shared with Tennessee, read again for Alabama)",
+  "url": "https://www.tva.com/environment/final-2026-integrated-resource-plan",
+  "what": "The plan page with the volumes and capacity tables. Loaded through the fetch ladder with TLS impersonation. scopes/us-tn/tva_lib.py (imported) reads the plan page, the environmental reviews and the board pages.",
+  "proof": {
+   "kind": "html",
+   "expect": "Integrated Resource Plan"
+  }
+ },
+ {
+  "id": "tva-reviews",
+  "role": "other",
+  "name": "TVA environmental reviews (NEPA) list, filtered to Alabama by harvest_psc.py",
+  "url": "https://www.tva.com/environment/environmental-stewardship/environmental-reviews",
+  "what": "The list of environmental assessments and impact statements: new combustion turbines at Colbert and any Alabama site appear here before construction.",
+  "proof": {
+   "kind": "html",
+   "expect": "Environmental"
+  }
+ },
+ {
+  "id": "powersouth",
+  "role": "resource_plan",
+  "name": "PowerSouth Energy Cooperative (Lowman, McIntosh and McWilliams)",
+  "url": "https://www.powersouth.com/",
+  "what": "The cooperative's news, economic development and what-we-do pages. The site answered a Cloudflare 526 invalid origin certificate error on every host variant and a Chrome render on 2026-12-10; the Wayback copy of 2026-10-20 loads (https://web.archive.org/web/20261020235643id_/https://www.powersouth.com/). The June 2026 Lowman unit 3 announcement and the USDA Rural Development environmental assessment (dated 2026-01-31) are read from other copies.",
+  "proof": {
+   "kind": "html",
+   "expect": "PowerSouth",
+   "sample": "https://web.archive.org/web/20261020235643id_/https://www.powersouth.com/"
+  },
+  "human_wall": "The site answers Cloudflare error 526 (invalid origin certificate) on every route, so it cannot be read live. The Wayback copy of 2026-10-20 is the read; a person asks PowerSouth communications for its current plan, board materials and news if the site stays down."
+ },
+ {
+  "id": "powersouth-lowman-ea",
+  "role": "resource_plan",
+  "name": "USDA Rural Development environmental assessment for the Lowman expansion (PowerSouth)",
+  "url": "https://www.rd.usda.gov/media/file/download/usda-rd-ea-powersouth-lowman-01312026.pdf",
+  "what": "The federal environmental assessment of the Lowman Energy Center expansion, 2.7 MB. Plain curl gets 403; the fetch ladder gets the PDF.",
+  "proof": {
+   "kind": "pdf",
+   "expect": "Lowman"
+  }
+ },
+ {
+  "id": "energy-southeast",
+  "role": "resource_plan",
+  "name": "Energy Southeast (formerly the Alabama Municipal Electric Authority)",
+  "url": "https://www.energysoutheast.com/",
+  "what": "The joint action agency for 11 Alabama public power systems; amea.com redirects here. It publishes no resource plan; read its news for a generation purchase.",
+  "proof": {
+   "kind": "html",
+   "expect": "Energy Southeast"
+  }
+ },
+ {
+  "id": "southern-queue",
+  "role": "queue",
+  "name": "Southern Company generator interconnection queue (Alabama Power, Georgia Power, Mississippi Power; Power BI report)",
+  "url": "https://app.powerbi.com/view?r=eyJrIjoiN2U3YjcxMDAtZTgzMy00N2RjLWFlZDctYmM0YzY2NGNmZTMzIiwidCI6ImMwYTAyZTJkLTExODYtNDEwYS04ODk1LTBhNGEyNTJlYmYxNyIsImMiOjN9",
+  "what": "The report of active, inactive, in-service and surplus requests. scopes/us-al/pull_queues_alabama.py reads its public Power BI query by reusing the Mississippi reader and keeps the rows located in Alabama (438 entries, 70 gas or oil on 2026-12-10).",
+  "proof": {
+   "kind": "html",
+   "expect": "Power BI"
+  }
+ },
+ {
+  "id": "tva-queue",
+  "role": "queue",
+  "name": "TVA generator interconnection queue (north Alabama)",
+  "url": "https://www.oasis.oati.com/tva/",
+  "what": "TVA's queue is inside the OATI OASIS application. The Berkeley Lab Queued Up file (read by pull_queues.py through queues.json lbnl_entities) covers requests to 2025.",
+  "proof": {
+   "kind": "html",
+   "expect": "OASIS",
+   "insecure": true
+  },
+  "human_wall": "The OASIS page is a framed OATI application with the queue behind a script session. A person opens the TVA queue in a browser and saves the list, or asks TVA transmission planning for the current list. Requests filed after the Berkeley Lab file's cutoff are answered by hand under queues, key market TVA."
+ },
+ {
+  "id": "powersouth-queue",
+  "role": "queue",
+  "name": "PowerSouth Energy Cooperative generation interconnection queue",
+  "url": "https://www.powersouth.com/",
+  "what": "PowerSouth posts its requests on its own OASIS page; no public file was found and the PowerSouth site was down on 2026-12-10.",
+  "human_wall": "PowerSouth's site answered Cloudflare error 526 on every route on 2026-12-10, and its queue is in an OATI OASIS application. A person opens the queue in a browser and saves it (pull_queues_alabama.py --powersouth-file reads a CSV), or asks PowerSouth transmission for the current list. Answer it under queues, key market PowerSouth."
+ },
+ {
+  "id": "eia-860m",
+  "role": "other",
+  "name": "EIA monthly generator inventory (EIA-860M)",
+  "url": "https://www.eia.gov/electricity/data/eia860m/",
+  "what": "Planned, under construction and retiring units by plant, read by scripts/eia860m.py and match_ids.py.",
+  "proof": {
+   "kind": "html",
+   "expect": "860M"
+  }
+ },
+ {
+  "id": "epa-echo-al",
+  "role": "other",
+  "name": "EPA ECHO air facilities in Alabama (power plants, SIC 4911)",
+  "url": "https://echodata.epa.gov/echo/air_rest_services.get_facilities?output=JSON&p_st=AL&p_sic=4911",
+  "what": "The federal air facility list with permit status and emissions, a cross-check that finds sources missing from ADEM's list. Returns a query id then a paged table.",
+  "proof": {
+   "kind": "json",
+   "json": {
+    "path": "Results",
+    "min": 1
+   }
+  }
+ },
+ {
+  "id": "rblc",
+  "role": "other",
+  "name": "EPA RACT/BACT/LAER Clearinghouse (RBLC)",
+  "url": "https://cfpub.epa.gov/rblc/",
+  "what": "Control technology determinations by state, which name every large turbine and engine project with its size.",
+  "proof": {
+   "kind": "html",
+   "expect": "RBLC"
+  },
+  "human_wall": "The old address cfpub.epa.gov/rblc returns 404 and the new dashboard is a script application with no data address found. A person filters the dashboard to Alabama (turbines and engines) and exports the table to scopes/us-al/work/."
+ },
+ {
+  "id": "sec-edgar-alabama-power",
+  "role": "other",
+  "name": "SEC EDGAR submissions for Alabama Power (declared identity)",
+  "url": "https://data.sec.gov/submissions/CIK0000003153.json",
+  "what": "Alabama Power filings (10-K and 8-K name certified plants and construction), the same route reads Southern Company (CIK 92122) and Southern Power.",
+  "proof": {
+   "kind": "json",
+   "json": {
+    "path": "filings",
+    "min": 1
+   }
+  }
+ },
+ {
+  "id": "al-sos-business-search",
+  "role": "other",
+  "name": "Alabama Secretary of State business entity search (LLCs behind a lead)",
+  "url": "https://arc-sos.state.al.us/CGI/CORPNAME.MBR/INPUT",
+  "what": "Names the registered agent and principal office of the LLC an air permit, queue entry or incentive names.",
+  "proof": {
+   "kind": "html",
+   "expect": "Name"
+  }
+ },
+ {
+  "id": "local-records",
+  "role": "local_records",
+  "name": "Alabama county, city and industrial development board meeting records (scopes/us-al/harvest_local.py)",
+  "url": "https://mobileal.portal.civicclerk.com/",
+  "what": "Alabama has no siting board and most counties have no zoning, so a plant or a data center campus first appears on a city council, planning commission, county commission or industrial development board agenda, an annexation, an abatement or an incentive agreement. harvest_local.py reads six CivicClerk tenants through their open JSON call (mobileal, decatural, tuscaloosaal, opelikaal, vestaviahillsal, madisonal) and the agenda lists of Shelby, Calhoun, Autauga, Mobile and Colbert counties, Florence and Huntsville, writing batches/us-al/harvest/local_records.md. Open every body that sits in a county with a GEM plant, an in-development plant or a data center lead.",
+  "proof": {
+   "kind": "html",
+   "expect": "CivicClerk"
+  },
+  "human_wall": "Bodies no script reads are listed in the harvest's not-scripted section: Madison County, Jefferson County and Bessemer, Montgomery, the Washington, Covington, Lee, Tallapoosa, Greene and Limestone county commissions, Jackson County with Bridgeport and Stevenson (no working address found), the Huntsville Planning Commission, and county industrial development boards. For each, a person asks the clerk for agendas, minutes and packets since 2024 that name a plant, generator or data center, and saves them to scopes/us-al/work/local/."
+ },
+ {
+  "id": "al-reflector",
+  "role": "other",
+  "name": "Alabama Reflector (state news)",
+  "url": "https://alabamareflector.com/",
+  "what": "Reporting on Alabama Power, the commission, data centers and gas plants.",
+  "proof": {
+   "kind": "html",
+   "expect": "Alabama Reflector"
+  }
+ },
+ {
+  "id": "utility-dive-al",
+  "role": "other",
+  "name": "Utility Dive Southern Company and Alabama Power coverage",
+  "url": "https://www.utilitydive.com/",
+  "what": "Trade press on Southern buildout, certificates and data center contracts.",
+  "proof": {
+   "kind": "html",
+   "expect": "Utility Dive"
+  }
+ },
+ {
+  "id": "al-com",
+  "role": "other",
+  "name": "AL.com (state news; plain curl is blocked, the fetch ladder reads it)",
+  "url": "https://www.al.com/",
+  "what": "Reporting on Barry, Gaston, Lindsay Hill, Huntsville and Bessemer data centers, and county votes.",
+  "proof": {
+   "kind": "html",
+   "expect": "AL.com"
+  }
+ }
+]

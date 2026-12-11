@@ -1,0 +1,501 @@
+{
+ "meta": {
+  "task": "mn-datacenters-permits",
+  "model": "claude-sonnet-5-5",
+  "generated": "2026-12-09T23:30:00",
+  "done": true,
+  "urls_attempted": 23,
+  "urls_verified": 17,
+  "searched": [
+   "Read the Amazon Becker commission docket files: the petition of December 27, 2024, the notices of January 2025, the staff briefing papers of February 28, 2025 and the order of April 1, 2025.",
+   "Read 217 pages of the Jimnist (Meta Rosemount) permit application by character recognition, first 40 pages, and the generator table on page 29.",
+   "Read the Eagan 5 MW, Optum Chaska, HealthPartners, Iron Gate Eagan, Fairview, United Health Group Elk River and Optum Plymouth permit scans by character recognition (first 10 to 50 pages each).",
+   "Read the MSP 4 and MSP 5 permit applications in full text and counted the 11 generators on the equipment tables.",
+   "Read the Hermantown August 2026 planning presentation, draft areawide review Appendix J and the October 2026 council packet for the generator count.",
+   "Read the Monticello planning packets of October to November 2026 for the backup generator limit.",
+   "Searched the news for Microsoft Becker, Tract Farmington and Cannon Falls, Google Pine Island, Oppidan Hampton and North Mankato, CloudHQ Elk River, Archer Faribault and the Nobles County project.",
+   "Compared the October 2026 EIA-860M Minnesota gas and oil plants with the GEM export and the 60 unmatched Pollution Control Agency sites."
+  ]
+ },
+ "newplants": [],
+ "newunits": [],
+ "monitor": [
+  {
+   "plant_name": "Tract Farmington Technology Park Data Center power station",
+   "gem_plant_id": "",
+   "watch_case": "unverified",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Tract",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://web.archive.org/web/20250801085156/https://www.womenspress.com/explainer-what-minnesotans-should-know-about-data-centers/",
+     "https://www.cbsnews.com/minnesota/news/farmington-hyperscale-data-center-pushback/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://web.archive.org/web/20250801085156/https://www.womenspress.com/explainer-what-minnesotans-should-know-about-data-centers/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "An archived copy of a Minnesota Women's Press explainer. Under the Farmington section it says the campus 'would include 12 buildings and span 2.5 million square feet, requiring 708 megawatts of energy and 236 backup generators'. It names no fuel and no generator size, and the person it quotes is a resident in the Coalition for Responsible Data Center Development."
+    },
+    {
+     "url": "https://www.cbsnews.com/minnesota/news/farmington-hyperscale-data-center-pushback/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A CBS Minnesota report on Farmington residents. A resident says 'This is 708 megawatts', which is the campus electric demand. The page does not mention generators."
+    }
+   ],
+   "researcher_notes": "One secondary source says the 12 building campus in Farmington, Dakota County, would need 236 backup generators. It names no fuel, no generator size and no total generator capacity, and 708 MW is the campus demand. The city's final environmental review (the Farmington Technology Park areawide review, adopted in October 2024, resolution 2024-71) is the primary document and every route I tried failed: the city's document center addresses returned no answer through the fetch ladder, a direct download and the Wayback lookup. Tract's operator is not named; the data center end user is not named. A merge call could make this an add with Number Of Engines 236, capacity blank and Backup Power yes, but fuel and technology have no source. Dividing 708 by 236 gives 3.0 MW, which is only arithmetic."
+  },
+  {
+   "plant_name": "Archer Faribault Data Center power station",
+   "gem_plant_id": "",
+   "watch_case": "not_committed",
+   "recheck_by": "2027-04",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Archer Datacenters",
+   "capacity_mw": "200",
+   "refs": {
+    "links": [
+     "https://images.loopnet.ca/d2/4Ca4DO8F0H0SOserBMnB6-eeYHQu9WlzsD4bbTE-6ic/JLL%20Offering%20Memorandum.pdf",
+     "https://blandinonbroadband.org/2026/07/19/faribault-city-still-has-questions-about-environmental-impact-of-proposed-and-delayed-data-center-rice-county/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://images.loopnet.ca/d2/4Ca4DO8F0H0SOserBMnB6-eeYHQu9WlzsD4bbTE-6ic/JLL%20Offering%20Memorandum.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A broker offering memorandum from Archer Datacenters for 15339 Acorn Trail, Faribault. Under the natural gas heading it says 'Onsite Generation Optional' and 'Evaluated solutions include up to 200MW via Enchanted Rock generators and/or simple cycle turbines'."
+    },
+    {
+     "url": "https://datacenterdynamics.com/en/news/archer-acquires-land-in-faribault-minnesota-for-120mw-data-center-campus",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A Data Center Dynamics report on the 2024 land purchase. It says the 87.6 acre site has up to 120MW available through an on-site substation and 'natural gas availability for a potential microgrid'."
+    },
+    {
+     "url": "https://blandinonbroadband.org/2026/07/19/faribault-city-still-has-questions-about-environmental-impact-of-proposed-and-delayed-data-center-rice-county/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A Blandin on Broadband report of July 19, 2026. It says the Faribault City Council voted to let Archer submit a revised environmental assessment worksheet by March 2027 and that Archer failed to give detail on generator usage."
+    }
+   ],
+   "researcher_notes": "Archer's own sales memorandum for 15339 Acorn Trail in Faribault says on-site natural gas generation is optional and that evaluated solutions are up to 200 MW from Enchanted Rock generators or simple cycle turbines. The site has up to 120 MW of grid power through an on-site substation. No permit, council record or environmental worksheet commits to building any generator. The city council on about July 2026 gave Archer until March 2027 to submit a revised environmental assessment worksheet. The Minnesota Pollution Control Agency's permit record has no site for Archer in Faribault."
+  }
+ ],
+ "qa": [
+  {
+   "gem_plant_id": "L100001047926",
+   "plant_name": "Amazon Data Center power station",
+   "concern_type": "status",
+   "question": "Should the Amazon Data Center power station at Becker be changed from shelved to cancelled, and should its 650 MW be changed to the 600 MW the filings state?",
+   "finding": "Amazon's December 2024 petition to the Minnesota Public Utilities Commission (docket PT7151/CN-24-435) asks about 250 diesel generators from 250 kilowatts to 2.75 MW, totaling up to 600 MW at one site. The commission ordered a certificate of need on April 1, 2025, and the docket has no filing after July 16, 2025. A Star Tribune article of November 2025 says Amazon abandoned its plans for the Becker data center.",
+   "recommendation": "Treat the Star Tribune report as one source and look for a second independent publisher before changing status to cancelled. Change Capacity (MW) from 650.0 to 600.0 only after the unit's current note and source are checked against the petition, and keep the petition as the capacity source.",
+   "researcher_notes": "Read from the saved docket files. The petition of December 27, 2024 (a letter and brief by the law firm Fredrikson and Byron) says on page 2 and again under the heading on nominal generating capability: approximately 250 Tier 4 diesel generators ranging from 250 kW to 2.75 MW, totaling up to 600 MW at a single site. The notice of comment period of January 3, 2025 repeats the 250 generators and up to 600 MW. The order of April 1, 2025 summarizes the petition as 600 MW of emergency backup diesel generators and requires a certificate of need. The docket's last filing is a notice dated July 16, 2025 about staff moving to the commission. The docket pages need a browser that passes the site's bot check, so they are not cited as links. The Star Tribune article of November 2025 is cited. The Minnesota Pollution Control Agency's permit record has no air permit for Amazon in Becker. This row may be touched by the per-plant agent for Amazon, so this question should be merged with theirs.",
+   "refs": [
+    "https://www.startribune.com/developer-halts-two-minnesota-data-centers-over-permits-for-backup-generators/601507579",
+    "https://www.startribune.com/amazon-must-prove-it-needs-250-diesel-generators-at-becker-data-center-minnesota-utility-regulators-say/601229504"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.startribune.com/developer-halts-two-minnesota-data-centers-over-permits-for-backup-generators/601507579",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A Star Tribune article of November 2025 on Oppidan. It says 'Amazon abandoned its plans for a Becker data center' and that Amazon 'must get a major state permit for power infrastructure to install 250 diesel generators'."
+    },
+    {
+     "url": "https://www.startribune.com/amazon-must-prove-it-needs-250-diesel-generators-at-becker-data-center-minnesota-utility-regulators-say/601229504",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A Star Tribune article of February 2025. Title and text say Amazon must prove it needs 250 diesel generators at the Becker data center, and that regulators say a certificate of need is required."
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "",
+   "plant_name": "New Ulm Public Utilities power plant",
+   "concern_type": "other",
+   "question": "Is the New Ulm Public Utilities power plant in the GEM database, and if not, should it be added at about 72.5 MW of operating gas and oil units?",
+   "finding": "The newest federal EIA-860M file (October 2026) lists plant 2001, New Ulm, in Brown County with units 4 (15 MW, gas steam), 6 (6 MW, gas steam), 5 (24 MW, petroleum liquids) and 7 (27.5 MW, petroleum liquids) operating, and unit 3 (6 MW) out of service. No Minnesota row in the GEM export matches it. The city's Electric page names a 6 MW and a 15 MW generator and says the plant now runs only on natural gas.",
+   "recommendation": "Search the database for a New Ulm plant under any tracker and state. If none is found, add New Ulm Public Utilities power plant with the unit rows from the EIA file and use a New Ulm Public Utilities Commission document for the fuel and status, since the city page lists only two units.",
+   "researcher_notes": "The Minnesota Pollution Control Agency's What's in My Neighborhood record has no site named New Ulm. The agency's federal cross-check list holds the facility as 'NEW ULM PUBLIC UTILITIES - MUNICIPAL POWER' at 310 1st St N with no permit document. In the EIA-860M October 2026 file the Operating sheet has rows for plant 2001, generator IDs 3 to 7. The Python read of the file is the source for the unit sizes. The city page was opened and does show natural gas as the current fuel. I did not find a plant document that settles unit 5 and 7 fuel and technology. The missing-plant list for the batch also names EIA plant 2001, so the ids_followup answer should match this question.",
+   "refs": [
+    "https://www.newulmmn.gov/325/Electric"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.newulmmn.gov/325/Electric",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The city of New Ulm Electric page. It describes the municipal electric generators and says the plant is currently using only natural gas. It lists two generators of 6 MW and 15 MW and does not list the 24 MW and 27.5 MW units that the EIA file shows."
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "",
+   "plant_name": "Franklin Heating Station",
+   "concern_type": "other",
+   "question": "Should Franklin Heating Station in Rochester, the Mayo Clinic power plant, be added as a new plant with its operating units and the planned combined cycle and engine units?",
+   "finding": "The EIA-860M file of October 2026 lists plant 54224 with about 27.5 MW operating (gas steam turbines, a 6.5 MW other unit and diesel engine sets) and 27.6 MW planned (a 7.5 MW combined cycle turbine and six diesel engine sets), 55.1 MW in all. The Minnesota Pollution Control Agency lists the site (site 1829, air permit 10900019) but the harvest saved no permit document for it.",
+   "recommendation": "Add Franklin Heating Station as a new plant if a Mayo or city document gives the planned units, using the EIA rows for unit sizes. If no such document is found, record it as under 50 MW operating and keep the planned units as a watch item.",
+   "researcher_notes": "EIA-860M October 2026, Operating sheet, plant 54224 rows DG4, DG5, DG8, DG10, EG1 to EG3, GEN1 to GEN3 and GEN6, and the Planned sheet rows CTG1, EG11 to EG15 and DG9. The air permit record page is https://webapp.pca.state.mn.us/wimn/site/1829 and sits behind the agency's bot check. I did not open a Mayo Clinic or city of Rochester project document. This is one of the missing-plant answers the batch needs.",
+   "refs": [],
+   "verifications": []
+  }
+ ],
+ "coverage": {
+  "sources": {
+   "mpca-wimn": {
+    "status": "searched",
+    "how": "Read the harvest's permit files and re-read the application scans by character recognition: Jimnist (Meta Rosemount), Eagan 5 MW, Optum Chaska, Fairview, HealthPartners, Iron Gate Eagan, United Health Group Elk River, Optum Plymouth, and the full text of MSP 4 and MSP 5. Searched the data center, Meta, Tract, Amazon, Microsoft, Google, Scannell, Oppidan, CloudHQ and Archer names in the saved site list.",
+    "found": "Nine data center sites with air permits, none at 50 MW. MSP 4 and MSP 5 are 11 generators of 2,250 kW each. No site for Amazon, Microsoft, Tract, Google, Scannell, Oppidan or Archer.",
+    "read": [
+     "scopes/us-mn/work/permits/docs/258472/4198907.pdf",
+     "scopes/us-mn/work/permits/docs/261675/4461139.pdf",
+     "scopes/us-mn/work/permits/docs/132882/4363239.pdf",
+     "scopes/us-mn/work/permits/docs/129342/4363236.pdf",
+     "scopes/us-mn/work/permits/docs/99948/4281935.pdf",
+     "scopes/us-mn/work/permits/docs/1399/4331180.pdf",
+     "scopes/us-mn/work/permits/docs/269813/4943627.pdf",
+     "scopes/us-mn/work/permits/docs/271480/4967381.pdf",
+     "scopes/us-mn/work/permits/docs/125698/4359699.pdf",
+     "scopes/us-mn/work/permits/docs/2075/4359664.pdf",
+     "batches/us-mn/harvest/facilities.json (matched and unmatched)"
+    ],
+    "date": "2026-12-09"
+   },
+   "mpca-wimn-service": {
+    "status": "searched",
+    "how": "Used the harvest's cached service answers (sites, activities, documents) for every data center site and the 60 unmatched power-like sites.",
+    "found": "No air permit for Amazon, Microsoft, Tract, Google, Scannell, Oppidan, CloudHQ or Archer. Permit actions for Jimnist: one, May 2, 2024.",
+    "read": [
+     "scopes/us-mn/work/permits/api/ (sites_activities and sites_documents files)",
+     "batches/us-mn/harvest/facilities.json"
+    ],
+    "date": "2026-12-09"
+   },
+   "mpca-eqb": {
+    "status": "searched",
+    "how": "Read all 58 Environmental Quality Board projects in the harvest and the summaries of the data center projects (Nobles County, Archer Faribault, Farmington, Hermantown, Cannon Falls, Hampton, North Mankato, Rosemount).",
+    "found": "No project record states generator counts in its summary. The Hermantown and Farmington documents themselves were read or tried (see data_centers).",
+    "read": [
+     "batches/us-mn/harvest/facilities.json eqb_projects",
+     "https://hermantownmn.com/wp-content/uploads/2026/08/Appendix-J.-Draft-AUAR-Comment-Responses-1.pdf"
+    ],
+    "date": "2026-12-09"
+   },
+   "data-centers": {
+    "status": "searched",
+    "how": "Read the commission docket PT7151/CN-24-435 from the saved files, searched the harvest of 348 commission dockets for data center and backup generator words, read city packets for Hermantown and Monticello, and searched the news for every lead.",
+    "found": "Amazon Becker is the only data center backup fleet with a commission docket. Largest fleets found in documents: Hermantown up to 16 generators of 2.75 MW (44 MW), Monticello under 25 MW. Tract Farmington claims 236 generators in one secondary source.",
+    "read": [
+     "scopes/us-mn/work/psc/PT7151_CN-24-435/",
+     "batches/us-mn/harvest/psc_dockets.json",
+     "scopes/us-mn/work/local/hermantown/",
+     "scopes/us-mn/work/local/monticello/",
+     "https://www.startribune.com/developer-halts-two-minnesota-data-centers-over-permits-for-backup-generators/601507579",
+     "https://hermantownmn.com/wp-content/uploads/2026/08/Presentation-PZ-8-18.pdf"
+    ],
+    "date": "2026-12-09"
+   },
+   "industrial-cogeneration": {
+    "status": "searched",
+    "how": "Read the Operating, Planned and Retired sheets of the EIA-860M October 2026 file for Minnesota gas and oil plants, and the unmatched site list for industrial sites.",
+    "found": "No Rapids Energy Center, Mesabi Nugget or taconite plant with gas or oil generation at 50 MW. Rapids Energy Center is 26.5 MW of gas steam units. Hibbing is 35.9 MW. SMMPA Fairmont is 39.0 MW. Mesabi Nugget and the taconite plants have no rows in the EIA file. Taconite Harbor is retired coal.",
+    "read": [
+     "work/eia/october_generator2026.xlsx"
+    ],
+    "date": "2026-12-09"
+   }
+  },
+  "queues": {},
+  "ids_followup": {},
+  "data_centers": {
+   "amazon-amazon-data-center-power-station": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001047926",
+    "note": "GEM has the shelved diesel row at 650 MW. The commission's docket PT7151/CN-24-435 says about 250 diesel generators, 250 kW to 2.75 MW each, up to 600 MW. See the question on this plant for status and capacity. No air permit for Amazon in Becker is in the Pollution Control Agency's record.",
+    "checked": "2026-12-09"
+   },
+   "optum-c-o-united-health-chaska": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The July 2010 permit application in the permit file (document 4363239, 93 pages of scan, read by character recognition) says on page 6 the site at 1707 West Creek Lane has ten 2,725 kW prime backup diesel generators and two 5.5 million Btu fuel oil boilers. Ten times 2.725 is 27.25 MW. The permit is an Option D registration permit.",
+    "checked": "2026-12-09"
+   },
+   "eagan-5-mw-data-center-eagan": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The permit application in document 4461139 (102 pages of scan, read by character recognition) says seven emergency diesel generators will be installed beginning April 2025: six 1,750 kWe Kohler sets and one 500 kWe house set. Six times 1.75 plus 0.5 is 11.0 MW.",
+    "checked": "2026-12-09"
+   },
+   "iron-gate-data-centers-e-eagan": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The 2007 permit application in document 4331180 (106 pages of scan, first 45 read by character recognition) lists standby generators 1 to 10 at the Unisys Eagan site, each with a rated mechanical output of 1,112 hp. That is about 0.8 MW each and about 8 MW for ten engines. The April 2026 change permit (document 4758756, one page) adds no equipment.",
+    "checked": "2026-12-09"
+   },
+   "united-health-group-next-elk-river": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Documents 4359699 and 4359701 are two to six page letters from 2008 issuing an Option D registration permit and an address change at 14100 Business Center Drive. Read by character recognition, they name no generator. The permit application is not in the public record I could open. An Option D registration permit is limited to emissions below half the major source thresholds. This is also the site the CloudHQ lead may refer to in Elk River, which I could not tie to any larger fleet.",
+    "checked": "2026-12-09"
+   },
+   "healthpartners-data-cent-mendota-heights": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The 2009 permit file (document 4281935, 52 pages of scan) holds a letter for two new emergency generators, each rated 1,500 kW, so 3.0 MW total.",
+    "checked": "2026-12-09"
+   },
+   "fairview-data-center-minneapolis": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The 2010 permit in document 4363236 (122 pages of scan, first 50 read by character recognition) is an Option D registration permit for 323 Stinson Blvd. The pages I read include a generator data sheet for 1600 to 2000 kW sets and heater and generator emission tables but no count of generators. An Option D permit holds emissions under half the major source thresholds.",
+    "checked": "2026-12-09"
+   },
+   "optum-technology-plymouth": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Documents 4359663 and 4359664 are five page letters of 2008 issuing an Option D registration permit for 6150 Trenton Lane North. Read by character recognition, they name no generator or fuel.",
+    "checked": "2026-12-09"
+   },
+   "jimnist-llc-rosemount": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "note": "This is the Meta Rosemount data center campus (the 2024 city abatement went to Jimnist). The permit application of February 2024 in document 4198907 (217 pages, read by character recognition) lists three diesel emergency generators and one diesel fire pump: Cummins engines of 4,286 bhp, 2,922 bhp and 732 bhp and a 121 bhp Clarke pump engine on the application form (page 29 of the PDF). That is roughly 3 MW, 2 MW and 0.5 MW. The permit is an Option D registration permit of May 2, 2024. A Star Tribune article of 2024 quotes a Meta spokeswoman saying the generators would be an order of magnitude below the commission's threshold. The July 2026 report in the lead list about a Meta minor source permit and the Sierra Club is about Meta's Richland Parish, Louisiana site and not Rosemount. The agency record shows no later permit for Rosemount.",
+    "checked": "2026-12-09"
+   },
+   "msp-4-shakopee": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The permit with application (document 4943627, 433 pages, permit issued November 2, 2026) says on page 4 that the site at 5201 Dean Lakes Boulevard, Shakopee will have 11 emergency generators each rated 2,250 kW. The emission table on page 419 says 11 generators expected at 2250 ekW. That is 24.75 MW.",
+    "checked": "2026-12-09"
+   },
+   "msp-5-shakopee": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The permit with application (document 4967381, 437 pages) says on page 4 that the site at 300 Emery Way, Shakopee will have 11 emergency generators each rated 2,250 kW. The emission table on page 422 says 11 generators expected at 2250 ekW. That is 24.75 MW. MSP 4 and MSP 5 are separate sites 1.5 miles apart and together are 49.5 MW, still below 50 MW.",
+    "checked": "2026-12-09"
+   },
+   "tract-farmington-technology-park": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "One secondary source says 236 backup generators and 708 MW of demand. No fuel or generator size is stated and the city's environmental review document could not be opened on three routes. It is a watch item with case unverified. No air permit for Tract in Farmington is in the Pollution Control Agency record and the commission has no docket for it.",
+    "checked": "2026-12-09"
+   },
+   "microsoft-becker": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Microsoft bought about 295 acres in Becker from an Xcel affiliate in February 2024. No source gives a generator count or size. The Becker city agendas through December 2026 name Microsoft only in passing, the commission has no docket, and the Pollution Control Agency record has no site for it. A Star Tribune article of November 2025 says no data center company had yet applied to the commission for a backup generator permit.",
+    "checked": "2026-12-09"
+   },
+   "meta-rosemount": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "note": "See Jimnist LLC (site 258472): three diesel generators and a fire pump in the 2024 registration permit.",
+    "checked": "2026-12-09"
+   },
+   "google-hermantown": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The city's August 18, 2026 planning presentation (slide titled Maximum Scenario Backup Generators and Fuel Storage) says the review studied up to 16 backup generators under an Option D permit, with 80,000 gallons of fuel. Appendix J of the draft areawide review comment responses says the analysis assumes 16 diesel generators of 2.75 MW, a total of 44 MW. The October 26, 2026 city council packet says at most 16 generators. A second scenario slide says up to 20 generators and 99,800 gallons. Twenty generators of 2.75 MW would be 55 MW, so the final count matters. The packet of October 5, 2026 says that more than 50 MW of backup capacity would need the commission's permit. Google told the radio station KAXE that backup generators would not run the center.",
+    "checked": "2026-12-09"
+   },
+   "google-pine-island": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The city adopted the areawide review on September 16, 2025. A lawsuit by the Minnesota Center for Environmental Advocacy and a September 2026 report say the project is on hold and state permits are pending. I found no generator count in any document I could open. The city's planned unit development narrative lists no generators. The commission has no docket and the Pollution Control Agency has no air site for the project.",
+    "checked": "2026-12-09"
+   },
+   "scannell-monticello": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The Monticello planning packets of October 6, November 9 and November 30, 2026 for the Edmonson Business Center data center planned unit development (applicant Monticello Tech LLC) say the project proposes a diesel backup generator system totaling less than 25 MW. The city ordinance bars backup generation of 25 MW or more. The packets were read through the fetch ladder on December 9, 2026, but the city's server now answers errors, so they are not cited as links.",
+    "checked": "2026-12-09"
+   },
+   "tract-cannon-falls": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The Cannon Falls Industrial areawide review (251 acres, scenario of 1,750,000 square feet of technology park) states no generator count in the summaries I could read. An opposing comment says the count is not disclosed. The commission has no docket and the Pollution Control Agency has no air site.",
+    "checked": "2026-12-09"
+   },
+   "oppidan-hampton-north-mankato": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Oppidan paused both projects in November 2025 because of the state backup generator permit timeline (Star Tribune). No generator count is in any document I could open. The city record sites for Hampton and North Mankato do not connect.",
+    "checked": "2026-12-09"
+   },
+   "cloudhq-elk-river": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The only Elk River data center in the Pollution Control Agency record is the United Health Group Next Technology Center. A Star Tribune article of 2025 says CloudHQ told the city of Chaska it cannot proceed without a tenant. No generator count was found.",
+    "checked": "2026-12-09"
+   },
+   "archer-faribault": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Archer's sales memorandum says on-site gas generation up to 200 MW is only an evaluated option. It is a watch item with case not_committed. The Environmental Quality Board shows an environmental assessment worksheet for 84.3 acres and 500,000 square feet.",
+    "checked": "2026-12-09"
+   },
+   "geronimo-nobles-county": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The Nobles County data center areawide review (959 acres, Summit Lake and Elk townships, comment period to April 16, 2026) was followed by a county board vote on April 21, 2026 against the zoning change that would allow the project. A fact sheet says diesel backup generators, with no count. No generator count was found.",
+    "checked": "2026-12-09"
+   }
+  },
+  "irp_plans": {}
+ },
+ "source_log": [
+  {
+   "url": "https://www.startribune.com/developer-halts-two-minnesota-data-centers-over-permits-for-backup-generators/601507579",
+   "used_for": [
+    "Amazon abandoned Becker",
+    "no data center company has applied for the backup generator permit",
+    "Oppidan pause"
+   ],
+   "outcome": "verified",
+   "note": "through cf_impersonate"
+  },
+  {
+   "url": "https://hermantownmn.com/wp-content/uploads/2026/08/Presentation-PZ-8-18.pdf",
+   "used_for": [
+    "Hermantown generators"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://hermantownmn.com/wp-content/uploads/2026/08/Appendix-J.-Draft-AUAR-Comment-Responses-1.pdf",
+   "used_for": [
+    "Hermantown 16 x 2.75 MW"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6385,plainText=false)",
+   "used_for": [
+    "Hermantown at most 16 generators"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_10062026-1373?packet=true",
+   "used_for": [
+    "Monticello under 25 MW"
+   ],
+   "outcome": "failed",
+   "note": "Read through fetch.py (HTTP 200) earlier on December 9, 2026; the verifier later got HTTP 500 and the Wayback lookup had no copy. Not cited as a link."
+  },
+  {
+   "url": "https://web.archive.org/web/20250801085156/https://www.womenspress.com/explainer-what-minnesotans-should-know-about-data-centers/",
+   "used_for": [
+    "Tract Farmington 236 generators"
+   ],
+   "outcome": "verified",
+   "note": "archived copy; the live page returns 502"
+  },
+  {
+   "url": "https://www.cbsnews.com/minnesota/news/farmington-hyperscale-data-center-pushback/",
+   "used_for": [
+    "Farmington 708 MW demand"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.farmingtonmn.gov/DocumentCenter/View/1234",
+   "used_for": [
+    "Farmington Technology Park areawide review"
+   ],
+   "outcome": "blocked",
+   "note": "fetch.py status 000; curl with a browser agent status 000; Wayback availability lookup returned no snapshot."
+  },
+  {
+   "url": "https://images.loopnet.ca/d2/4Ca4DO8F0H0SOserBMnB6-eeYHQu9WlzsD4bbTE-6ic/JLL%20Offering%20Memorandum.pdf",
+   "used_for": [
+    "Archer 200 MW option"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://blandinonbroadband.org/2026/07/19/faribault-city-still-has-questions-about-environmental-impact-of-proposed-and-delayed-data-center-rice-county/",
+   "used_for": [
+    "Archer revised worksheet March 2027"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://datacenterdynamics.com/en/news/archer-acquires-land-in-faribault-minnesota-for-120mw-data-center-campus",
+   "used_for": [
+    "Archer site power"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.mprnews.org/story/2026/04/21/nobles-county-board-to-vote-on-whether-to-allow-massive-data-centers-on-farm-land",
+   "used_for": [
+    "Nobles County zoning vote"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.newulmmn.gov/325/Electric",
+   "used_for": [
+    "New Ulm units"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.sierraclub.org/press-releases/2026/07/sierra-club-urges-rejection-meta-s-attempt-use-minor-source-loophole",
+   "used_for": [
+    "Meta minor source lead"
+   ],
+   "outcome": "blocked",
+   "note": "fetch.py returned HTTP 302 with no body twice; search summaries and the Louisiana regulator coverage indicate it concerns Richland Parish, Louisiana."
+  }
+ ]
+}

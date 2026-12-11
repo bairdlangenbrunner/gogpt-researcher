@@ -1,0 +1,115 @@
+{
+ "meta": {
+  "plant_id": "L100000402418",
+  "plant_name": "Middlesex energy center",
+  "state": "New Jersey",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T15:57:46-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403825",
+   "unit_name": "CT001",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup power for this unit:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Canceled or Postponed sheet. The row reads: plant 59909, generator CT001, Middlesex Energy Center LLC, sector IPP Non-CHP, balancing authority PJM, 570 MW.\n- The table has no column that says whether a unit is standby power. The row shows a grid-connected independent power producer unit in the PJM balancing authority, not a data center or a site standby engine.\n- So the value stays no. This is an inference, not a stated fact, and no document found says it in words."
+    },
+    "Cancellation year": {
+     "value": "2020",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/archive/xls/january_generator2020.xlsx",
+      "https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2019.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/january_generator2020.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2019.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Cancellation year:\n- The cancellation year is 2020.\n- Open the EIA-860M table for December 2019 at https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2019.xlsx and go to the Planned sheet. Plant 59909, generator CT001, Middlesex Energy Center LLC, 570 MW, is listed as planned.\n- Then open the table for January 2020 at https://www.eia.gov/electricity/data/eia860m/archive/xls/january_generator2020.xlsx and go to the Canceled or Postponed sheet. The same plant and generator CT001 now appear there. The February 2020 table, the May 2020 table and every later table keep it there.\n- So EIA moved the project to cancelled in the table that carries January 2020 data. EIA gives no reason and no exact date, so the month is not known.\n- I found no news story or filing that gives a date. A web search found only a GlobalData page that still showed the project as being permitted, which is out of date.\n\nContext: FERC's order of February 7, 2020 in docket ER20-543-000, https://ferc.gov/sites/default/files/2020-06/20200207164747-ER20-543-000.pdf, sections I and II, accepts the cancellation of the Gateway interconnection agreement effective February 10, 2020, and records Stonegate's statement that it was developing a 560 MW gas project, the Middlesex Project, and wanted to move those rights to it. The order does not say the Middlesex Project was cancelled, so it is context, not a second source for the year.",
+     "milestones": [
+      {
+       "status": "cancelled",
+       "year": 2020,
+       "period": "",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/archive/xls/january_generator2020.xlsx"
+       ],
+       "period_note": "EIA's monthly tables show the unit planned in December 2019 and cancelled in January 2020. No document gives a month.",
+       "note": "The unit moved from the Planned sheet to the Canceled or Postponed sheet between the December 2019 and January 2020 tables."
+      }
+     ]
+    }
+   },
+   "not_found": [],
+   "notes": "The unit is still cancelled. No PJM request in the 31 entries in the brief revives it. All are withdrawn or in service, and none names this project. The two Sayreville council records in the brief are about pump station bonds and repairs and do not mention this project."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Excel file loaded; row read from the downloaded copy. Canceled or Postponed sheet, plant 59909, generator CT001, Middlesex Energy Center LLC, sector IPP Non-CHP, balancing authority PJM, 570 MW"
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/january_generator2020.xlsx",
+   "used_for": [
+    "Cancellation year"
+   ],
+   "outcome": "verified",
+   "note": "Canceled or Postponed sheet lists plant 59909, CT001."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2019.xlsx",
+   "used_for": [
+    "Cancellation year"
+   ],
+   "outcome": "verified",
+   "note": "Planned sheet lists plant 59909, CT001, planned operation May 2021."
+  },
+  {
+   "url": "https://ferc.gov/sites/default/files/2020-06/20200207164747-ER20-543-000.pdf",
+   "used_for": [
+    "Cancellation year"
+   ],
+   "outcome": "verified",
+   "note": "FERC order ER20-543-000, February 7, 2020; context only, does not state the cancellation."
+  }
+ ]
+}

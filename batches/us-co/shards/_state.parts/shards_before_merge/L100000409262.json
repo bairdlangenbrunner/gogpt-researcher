@@ -1,0 +1,88 @@
+{
+ "meta": {
+  "plant_id": "L100000409262",
+  "plant_name": "Plains End II power station",
+  "state": "Colorado",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:53:35-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000414208",
+   "unit_name": "IC",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026, Operating sheet, lists plant 56516, generators 2G01 to 2G14, Natural Gas Internal Combustion Engine, 8.4 MW each, status Operating, operating since May 2008, owner Plains End Operating Services LLC. I found no retirement, mothballing or owner change."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.industrialinfo.com/news/article/cogentrix-completes-construction-of-50-million-expansion-project-at-plains-end-power-station--134643"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.industrialinfo.com/news/article/cogentrix-completes-construction-of-50-million-expansion-project-at-plains-end-power-station--134643",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "An Industrial Info article about the Cogentrix expansion, at https://www.industrialinfo.com/news/article/cogentrix-completes-construction-of-50-million-expansion-project-at-plains-end-power-station--134643, describes the 14 added engines as peaking capacity at Plains End. They serve the grid. The article does not describe a single-site backup role."
+    }
+   },
+   "not_found": [],
+   "notes": "No Colorado air permit record matched this plant by name, so the permit was not read."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.industrialinfo.com/news/article/cogentrix-completes-construction-of-50-million-expansion-project-at-plains-end-power-station--134643",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://wartsila.com/fwd/references/plains-end",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Loads and names the plant."
+  }
+ ]
+}

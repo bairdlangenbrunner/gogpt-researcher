@@ -1,10 +1,10 @@
 # California: what only a person can do
 
-Batch of 2026-12-08, run unattended for Warda Ajaz. Packet `gogpt_batch_20261208_2209_ET_us-ca_update`. Review page: Warda's page (https://claude.ai/artifact/B9g8VUdugkTsH36djPwqzU), California section.
+Batch of 2026-12-08, run unattended for Warda Ajaz. Packet `gogpt_batch_20261209_1021_ET_us-ca_update`. Review page: Warda's page (https://claude.ai/artifact/B9g8VUdugkTsH36djPwqzU), California section.
 
 No California row in the December 8 export was last updated by Warda, so nothing here overrides her work.
 
-This is the largest batch of the run: 448 edits, 31 new plants, 8 new units, 115 questions and 11 watch items. Most new plants are data center backup generator fleets from California Energy Commission small power plant exemption cases.
+This is the largest batch of the run: 448 edits, 31 new plants, 8 new units, 113 questions and 11 watch items. Most new plants are data center backup generator fleets from California Energy Commission small power plant exemption cases.
 
 ## Most important
 

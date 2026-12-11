@@ -1,0 +1,112 @@
+{
+ "meta": {
+  "plant_id": "L100000402303",
+  "plant_name": "St Joseph energy center",
+  "state": "Indiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T22:53:17-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402049",
+   "unit_name": "CC01",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), sheet Operating, lists this unit as operating. Plant 57794, generators CT1, CT2 and ST1 (unit code CC01), status OP, 260.0 MW each, operating April 2018. The file shows no planned retirement year. I found no retirement, mothballing or ownership change in the sources I read, so the status stays operating."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "I looked for a document that states Backup Power for this unit. The EIA-860M table for October 2026 and the plant's other pages say nothing about backup power, so the value no has no document that states it. I did not find one. Settling the Known leads list for the whole state (Rockport, the utility resource plans and the data center sites) concerns other plants. None of those leads names this plant, so nothing from them applies here. The owner question is raised separately."
+  },
+  {
+   "gem_unit_id": "G100000402050",
+   "unit_name": "CC02",
+   "findings": {},
+   "not_found": [
+    "Cancellation year",
+    "Backup Power"
+   ],
+   "notes": "I found no source that gives a cancellation year. Where I looked is in the question about this unit. I looked for a document that states Backup Power for this unit. The EIA-860M table for October 2026 and the plant's other pages say nothing about backup power, so the value no has no document that states it. I did not find one."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402049",
+   "concern_type": "Owner(s)",
+   "question": "Should the St Joseph energy center owner change to Wabash Valley and Hoosier Energy?",
+   "finding": "A Wabash Valley Power Alliance news item, published March 2025, says Wabash Valley and Hoosier Energy jointly purchased the 720-megawatt combined cycle plant in New Carlisle. GEM and the EIA table still show St. Joseph Energy Center LLC at 100%.",
+   "recommendation": "Ask the project manager for a second independent report and the share split, then change the owner to the two buyers. Leave the owner as it is until then.",
+   "note": "Open the item at https://www.wvpa.com/wabash-valley-power-alliance-hoosier-energy-finalize-purchase-of-st-joseph-energy-center/ . The opening summary says the two utilities jointly purchased the plant. It gives no share split in the text I read. The Notes box already says 'NF 11/12/25: Change of ownership.' An owner change needs two independent publishers, and I found only one.",
+   "refs": [
+    "https://www.wvpa.com/?p=7655"
+   ],
+   "proposed_value": {}
+  },
+  {
+   "gem_unit_id": "G100000402050",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a document that gives the year unit CC02 was cancelled?",
+   "finding": "I found no document that gives a cancellation year for the second phase. A Power Technology plant profile calls the 710 MW second phase deferred and on hold. EIA lists the generators under Canceled or Postponed.",
+   "recommendation": "Leave the cancellation year blank for now, and ask the project manager whether to keep cancelled or move the unit to shelved. No source I found supports a specific year.",
+   "note": "I looked at the EIA-860M table for October 2026, sheet Canceled or Postponed, plant 57794, generators 1, CT3, CT4 and ST2 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx). The sheet has no year column for the cancellation. I read the Power Technology profile at https://www.power-technology.com/marketdata/power-plant-profile-st-joseph-energy-center-us/ , which says the second phase has been deferred. I read the air permit files for the plant. Final permits 48879 and 48883 from April and May 2025 still list CTG02A and CTG02B, and say St. Joseph Phase II, LLC is the responsible entity for them (https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83797183&dDocName=83801226&Rendition=web&allowInterrupt=1&noSaveAs=1). So the second phase still held a live state permit in 2025, which argues against a cancellation before then. I did not find an Indiana Utility Regulatory Commission or owner statement.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.power-technology.com/marketdata/power-plant-profile-st-joseph-energy-center-us/"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Operating and Canceled or Postponed sheets read."
+  },
+  {
+   "url": "https://www.power-technology.com/marketdata/power-plant-profile-st-joseph-energy-center-us/",
+   "used_for": [
+    "Cancellation year"
+   ],
+   "outcome": "verified",
+   "note": "Says phase two deferred."
+  },
+  {
+   "url": "https://www.wvpa.com/?p=7655",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Purchase news item."
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "meta": {
+  "plant_id": "L100000402212",
+  "plant_name": "Bergen generating station",
+  "state": "New Jersey",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T15:56:15-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401644",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Row for plant 2398: generators 1101 to 2301, all status OP; nameplate 112.5, 112.5, 112.5, 112.5, 325.2, 183.6, 183.6 and 258.4 MW, which add to 1,400.8 MW. The status column reads (OP) Operating. This is the same status GEM shows, so there is no change."
+    },
+    "Capacity (MW)": {
+     "value": "1401.0",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "In the October 2026 EIA-860M table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 2398, the eight generators add to 1,400.8 MW nameplate. GEM shows 1401.0 MW, which matches within rounding."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists this unit on the Operating sheet as a grid generator with no backup or emergency designation. No document states Backup Power directly, so this only implies the value no. I found no owner page or permit that says the unit is a backup unit."
+    }
+   },
+   "not_found": [
+    "Retired year",
+    "Planned retire",
+    "Latest Activity",
+    "Equipment Manufacturer/Model"
+   ],
+   "notes": "The plant is running and the newest EIA table lists no retirement. A 53 MW efficiency upgrade could finish as soon as 2027, and the existing Status Detail already records it with its press release. The live PJM requests at Bergen are AB2-092, 51.1 MW, partly in service, and AH1-703, 51.3 MW, picked in PJM's Reliability Resource Initiative list of May 6, 2025. Both are uprates of the existing units, the same 53 MW upgrade already in Status Detail, so they add no new unit. GEM's capacity changes when the work is done."
+  }
+ ],
+ "plant_findings": {
+  "Owner(s)": {
+   "value": "Parkway Generation Operating LLC [100%]",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860/xls/eia8602025.zip",
+    "https://public-inspection.federalregister.gov/2025-11443.pdf"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860/xls/eia8602025.zip",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://public-inspection.federalregister.gov/2025-11443.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "The plant company is Parkway Generation Operating, part of the Alpha Generation group.\n\nSources:\n- EIA-860 annual file for 2025, https://www.eia.gov/electricity/data/eia860/xls/eia8602025.zip, the plant workbook in the zip, row for plant code 2398, Bergen Generating Station: Utility ID 67826, Utility Name 'Parkway Generation Operating, LLC'. The plant has no row in the owner workbook in the zip, which EIA fills only when another company owns a share, so the reporting company holds all of it.\n- A Federal Register notice of a FERC section 203 application of June 16, 2025, https://public-inspection.federalregister.gov/2025-11443.pdf, lists Alpha Generation, LLC and Parkway Generation Operating LLC as joint applicants in one group. A FERC order of November 19, 2026, https://www.ferc.gov/sites/default/files/2026-11/EC26-115-000.pdf, footnote 3, lists them together as ArcLight companies.\nGEM shows Alpha Generation LLC, the group's name. GEM's Hudson coal plant already uses Parkway Generation Operating LLC, entity 100000003752, for the same company."
+  }
+ },
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Newest EIA-860M monthly file, read with python."
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/alphagen-projects-selected-by-pjm-for-expedited-interconnection-302449180.html",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Existing source, loads and names Alpha Generation."
+  },
+  {
+   "url": "https://www.alphagen.com/",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Existing owner source loads."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860/xls/eia8602025.zip",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860 2025 plant file, plant 2398, utility Parkway Generation Operating, LLC."
+  },
+  {
+   "url": "https://public-inspection.federalregister.gov/2025-11443.pdf",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Federal Register notice listing Alpha Generation and the Parkway companies as joint applicants."
+  }
+ ]
+}

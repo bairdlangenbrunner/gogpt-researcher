@@ -1,0 +1,405 @@
+{
+ "meta": {
+  "plant_id": "L100000104029",
+  "plant_name": "John Twitty Energy Center",
+  "state": "Missouri",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T09:41:57-05:00",
+  "done": true,
+  "urls_attempted": 9,
+  "urls_verified": 9
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402617",
+   "unit_name": "GT1",
+   "findings": {
+    "Planned retire": {
+     "value": "2032",
+     "refs": [
+      "https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId="
+     ],
+     "verifications": [
+      {
+       "url": "https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId=",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This is a City Utilities of Springfield resource plan overview, 2025 edition.\n\nPlanned retirement:\n- Open https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId= and go to page 16 of the file, Table 2, titled City Utilities Capacity Resources.\n- The rows for JTEC CT 1 and JTEC CT 2, natural gas combustion turbines online in 1983, both show 2032 in the Potential Retirement Date column.\n- So the 2032 plan still holds as a potential date.\n- The Base Case on page 23 of the file lists 'JTEC natural gas CTs in 2033' as a retirement, so the plan is not firm and a question is raised."
+    },
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026, sheet Operating, plant 6195, generator GT1 reads: status OP Operating, nameplate 57.0 MW, operating year 1983, no planned retirement year filled in. So the unit is still operating and no mothballing, sale or retirement notice is shown. The same table lists the owner as City Utilities of Springfield - (MO)."
+    },
+    "Equipment Manufacturer/Model": {
+     "value": "Pratt & Whitney FT4C Twin Pac",
+     "refs": [
+      "https://dnr.mo.gov/sites/dnr/files/vfc/2025/05/main/springfield-city-utilities-john-twitty-energy-center-op2022-004a.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2025/05/main/springfield-city-utilities-john-twitty-energy-center-op2022-004a.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Missouri Department of Natural Resources Part 70 operating permit OP2022-004A, issued May 2025, lists the equipment.\n\nEquipment:\n- Open https://dnr.mo.gov/sites/dnr/files/vfc/2025/05/main/springfield-city-utilities-john-twitty-energy-center-op2022-004a.pdf and find the equipment list entries E41/E42 and E43/E44.\n- E41/E42 reads 'Combustion Turbines 1A and 1B - Pratt & Whitney FT4C Twin Pac, nameplate 51.57 MW (combined, nominal)... installed 1983... combusts natural gas and fuel oil'. E43/E44 reads the same for Combustion Turbines 2A and 2B.\n- The permit lists each unit as two twin-pac halves. EIA lists one generator per unit, GT1 and GT2."
+    },
+    "Owner(s)": {
+     "value": "City Utilities of Springfield - (MO) [100%]",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId="
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId=",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026, sheet Operating, plant 6195, shows Entity Name 'City Utilities of Springfield - (MO)' for generator GT1. The resource plan overview at https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId= says on page 16 of the file 'CU owns three generating stations', including the John Twitty Energy Center."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId="
+     ],
+     "verifications": [
+      {
+       "url": "https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId=",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The City Utilities resource plan overview at https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId= lists the John Twitty combustion turbines on page 16 of the file, in Table 2, as dispatchable gas resources with accredited capacity of 48 MW and 52 MW in summer 2026. The plan counts them as part of the system's capacity for the Southwest Power Pool market. That is routine grid duty, not data center backup. So Backup Power is no."
+    }
+   },
+   "not_found": [
+    "Operator(s): no document names an operator separate from the owner"
+   ],
+   "notes": "Unit is operating and the City Utilities plan still shows a 2032 potential retirement. The Base Case in the same plan shows 2033, so a question is raised at plant level. No capacity, fuel or other change was found."
+  },
+  {
+   "gem_unit_id": "G100000402618",
+   "unit_name": "GT2",
+   "findings": {
+    "Planned retire": {
+     "value": "2032",
+     "refs": [
+      "https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId="
+     ],
+     "verifications": [
+      {
+       "url": "https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId=",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This is a City Utilities of Springfield resource plan overview, 2025 edition.\n\nPlanned retirement:\n- Open https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId= and go to page 16 of the file, Table 2, titled City Utilities Capacity Resources.\n- The rows for JTEC CT 1 and JTEC CT 2, natural gas combustion turbines online in 1983, both show 2032 in the Potential Retirement Date column.\n- So the 2032 plan still holds as a potential date.\n- The Base Case on page 23 of the file lists 'JTEC natural gas CTs in 2033' as a retirement, so the plan is not firm and a question is raised."
+    },
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026, sheet Operating, plant 6195, generator GT2 reads: status OP Operating, nameplate 52.0 MW, operating year 1983, no planned retirement year filled in. So the unit is still operating and no mothballing, sale or retirement notice is shown. The same table lists the owner as City Utilities of Springfield - (MO)."
+    },
+    "Equipment Manufacturer/Model": {
+     "value": "Pratt & Whitney FT4C Twin Pac",
+     "refs": [
+      "https://dnr.mo.gov/sites/dnr/files/vfc/2025/05/main/springfield-city-utilities-john-twitty-energy-center-op2022-004a.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2025/05/main/springfield-city-utilities-john-twitty-energy-center-op2022-004a.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Missouri Department of Natural Resources Part 70 operating permit OP2022-004A, issued May 2025, lists the equipment.\n\nEquipment:\n- Open https://dnr.mo.gov/sites/dnr/files/vfc/2025/05/main/springfield-city-utilities-john-twitty-energy-center-op2022-004a.pdf and find the equipment list entries E41/E42 and E43/E44.\n- E41/E42 reads 'Combustion Turbines 1A and 1B - Pratt & Whitney FT4C Twin Pac, nameplate 51.57 MW (combined, nominal)... installed 1983... combusts natural gas and fuel oil'. E43/E44 reads the same for Combustion Turbines 2A and 2B.\n- The permit lists each unit as two twin-pac halves. EIA lists one generator per unit, GT1 and GT2."
+    },
+    "Owner(s)": {
+     "value": "City Utilities of Springfield - (MO) [100%]",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId="
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId=",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026, sheet Operating, plant 6195, shows Entity Name 'City Utilities of Springfield - (MO)' for generator GT2. The resource plan overview at https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId= says on page 16 of the file 'CU owns three generating stations', including the John Twitty Energy Center."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId="
+     ],
+     "verifications": [
+      {
+       "url": "https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId=",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The City Utilities resource plan overview at https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId= lists the John Twitty combustion turbines on page 16 of the file, in Table 2, as dispatchable gas resources with accredited capacity of 48 MW and 52 MW in summer 2026. The plan counts them as part of the system's capacity for the Southwest Power Pool market. That is routine grid duty, not data center backup. So Backup Power is no."
+    }
+   },
+   "not_found": [
+    "Operator(s): no document names an operator separate from the owner"
+   ],
+   "notes": "Unit is operating and the City Utilities plan still shows a 2032 potential retirement. The Base Case in the same plan shows 2033, so a question is raised at plant level. No capacity, fuel or other change was found."
+  }
+ ],
+ "plant_findings": {
+  "Owner(s)": {
+   "value": "City Utilities of Springfield - (MO) [100%]",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId="
+   ],
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId=",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "The EIA-860M table for October 2026, sheet Operating, plant 6195, shows Entity Name 'City Utilities of Springfield - (MO)' for generator GT1. The resource plan overview at https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId= says on page 16 of the file 'CU owns three generating stations', including the John Twitty Energy Center."
+  },
+  "Latitude": {
+   "value": "37.1508820",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.google.com/maps/search/?api=1&query=37.15088,-93.38974"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=37.15088,-93.38974",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "The EIA-860M table for October 2026, sheet Operating, plant 6195, gives latitude 37.151706 and longitude -93.38804 for the plant. That is about 175 meters from GEM's point 37.15088, -93.38974, which is not enough to move it. A satellite picture of GEM's point (imagery date unknown) shows it on the plant site beside the coal pile and boiler building, with the switchyard and stacks to the east. The accuracy stays exact on the route of coordinates published by a government agency, with a map pin that names the plant."
+  },
+  "Longitude": {
+   "value": "-93.3897410",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.google.com/maps/search/?api=1&query=37.15088,-93.38974"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=37.15088,-93.38974",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "Same as latitude: the EIA-860M table for October 2026 gives -93.38804 for plant 6195, about 175 meters from GEM's point. GEM's point is kept."
+  },
+  "Location accuracy": {
+   "value": "exact",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.google.com/maps/search/?api=1&query=37.15088,-93.38974"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=37.15088,-93.38974",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "Coordinates are published by the Energy Information Administration in the EIA-860M table for October 2026, plant 6195, and fall within the plant site. The accuracy stays exact."
+  }
+ },
+ "location": {
+  "method": "published",
+  "location_route": "The Energy Information Administration plant table publishes coordinates for the plant that fall on the plant site.",
+  "moved_m": null,
+  "control_points": [],
+  "fit_m": null,
+  "image": "work/sweep_MO/maps/L100000104029_1.png",
+  "needs_review": false,
+  "review_note": ""
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100000402617",
+   "concern_type": "Capacity (MW)",
+   "question": "Is 57 and 52 MW right for GT1 and GT2 when the permit says 51.57 MW each?",
+   "finding": "EIA lists nameplate of 57.0 MW and 52.0 MW. The air permit lists each unit as two Pratt & Whitney FT4C twin pac halves with 51.57 MW nameplate combined and 56 MW peak.",
+   "recommendation": "Leave as is, because the EIA nameplate is the figure GEM uses and the permit is a nominal figure.",
+   "note": "Permit at https://dnr.mo.gov/sites/dnr/files/vfc/2025/05/main/springfield-city-utilities-john-twitty-energy-center-op2022-004a.pdf entries E41/E42 and E43/E44. EIA-860M October 2026 plant 6195 generators GT1 and GT2.",
+   "refs": [
+    "https://dnr.mo.gov/sites/dnr/files/vfc/2025/05/main/springfield-city-utilities-john-twitty-energy-center-op2022-004a.pdf",
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000402617",
+   "concern_type": "Planned retire",
+   "question": "Should the John Twitty gas turbines' planned retirement move from 2032 to 2033?",
+   "finding": "City Utilities' 2025 resource plan overview says the John Twitty gas turbines retire in 2033; figure 22 on page 22 shows 106 MW leaving in 2033. GEM shows a planned retirement of 2032 for GT1 and GT2.",
+   "recommendation": "Change Planned retire for GT1 and GT2 from 2032 to 2033 as a new scheduled event, citing page 22 of the 2025 plan overview.",
+   "note": "Open the 2025 plan overview at https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId=.\n\nWhere to find it:\n- Page 22 lists the expected retirements. Figure 22 on that page, a picture, was rendered and read. It shows 106 MW of John Twitty turbines leaving in 2033.\n- GEM's 2032 is the last full year of service if the turbines retire early in 2033. The plan gives the year only, so 2033 is the retirement year as written.\n\nThe plan is a utility plan, so the year is a scheduled event, Event Year 2033, Source Year 2025.",
+   "refs": [
+    "https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId="
+   ],
+   "proposed_value": {
+    "Planned retire": "2033"
+   },
+   "irp": true
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId=",
+   "used_for": [
+    "Planned retire",
+    "Owner(s)",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Read Table 2 on file page 16 and Base Case on page 23."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Owner(s)",
+    "Latitude",
+    "Longitude",
+    "Location accuracy"
+   ],
+   "outcome": "verified",
+   "note": "Plant 6195 rows read in python."
+  },
+  {
+   "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2025/05/main/springfield-city-utilities-john-twitty-energy-center-op2022-004a.pdf",
+   "used_for": [
+    "Equipment Manufacturer/Model"
+   ],
+   "outcome": "verified",
+   "note": "Equipment list read."
+  },
+  {
+   "url": "https://www.google.com/maps/search/?api=1&query=37.15088,-93.38974",
+   "used_for": [
+    "Location accuracy"
+   ],
+   "outcome": "verified",
+   "note": "Map pin."
+  },
+  {
+   "url": "https://www.cityutilities.net/2021/09/16/202109-jrps-letter/",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "Search lead about another station; not opened."
+  }
+ ]
+}

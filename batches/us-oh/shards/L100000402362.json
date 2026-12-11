@@ -1,0 +1,65 @@
+{
+ "meta": {
+  "plant_id": "L100000402362",
+  "plant_name": "Dicks Creek power station",
+  "state": "Ohio",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T14:13:54-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403732",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx) lists this plant as operating. Plant 2831, generator 1, status OP, nameplate 100.0 MW, natural gas combustion turbine, operating year 1965, planned retirement blank. The brief's lead entries from the PJM queue are a withdrawn 2010 request and a 24 MW active request, neither of which changes this unit."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "I found no retirement, mothballing or planned retirement for this unit. I could not find a document that states Backup Power for this unit. The EIA table lists the sector as IPP Non-CHP, which does not address backup use. An Ohio EPA air permit issued November 2024 (https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=3292347) lists a 100 MW simple open cycle turbine system as unit B001 but does not call it backup power."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Plant 2831, generator 1, status OP, nameplate 100.0 MW, natural gas combustion turbine, operating year 1965, planned retirement blank."
+  },
+  {
+   "url": "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=3292347",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Issued air permit P0136122 lists B001, a 100 MW simple open cycle turbine system. It says nothing on backup power."
+  }
+ ]
+}

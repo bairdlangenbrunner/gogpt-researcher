@@ -1,0 +1,36 @@
+### us-az 08:41:44
+fix: 37  person: 0  exception (ignored, coal-only): 24
+wrote work/validation_us-arizona.json
+wrote work/validation_us-arizona.md
+[queues]   Vermaland La Osa power station: 21
+[queues]   West Phoenix power station: 13
+[queues]   Yucca power station: 8
+[queues]   Yuma cogeneration Associates power station: 5
+Tri-State Generation and Transmission Association: 0 of 0 documents read, 0 gas lines, 0 named sites not in GEM
+City of Mesa: 0 of 1 documents read, 0 gas lines, 0 named sites not in GEM
+City of Safford: 0 of 0 documents read, 0 gas lines, 0 named sites not in GEM
+Wrote batches/us-az/harvest/irp_plans.json and .md
+| pinal-air | yes | cf_impersonate | 200 | html | 97163 |  |
+| queues-lbnl | yes | cf_impersonate | 200 | html | 50765 |  |
+| queues-oati | NO | curl | 000 | html | 0 | PERSON: The OATI OASIS pages need a browser session. A person opens each utility's generator interconnection queue page and compares it with the LBNL list. |
+
+Samples are under the scope's work folder (`access/`), never committed. A NO with no PERSON line blocks the batch: fix the route (fetch.py --render, a harvester, the real document's address) and run the check again.
+
+### us-ky 08:42:42
+fix: 5  person: 0  exception (ignored, coal-only): 105
+wrote work/validation_us-kentucky.json
+wrote work/validation_us-kentucky.md
+[queues]   Spurlock power station: 2
+[queues]   TenKey Franklin Data Center power station: 0
+[queues]   Todd County TVA queue 628 power station: 2
+[queues]   Trimble County power station: 9
+Kentucky Municipal Energy Agency: 1 of 1 documents read, 204 gas lines, 1 named sites not in GEM
+Tennessee Valley Authority: 1 of 1 documents read, 86 gas lines, 0 named sites not in GEM
+Henderson Municipal Power & Light: 1 of 1 documents read, 48 gas lines, 0 named sites not in GEM
+Wrote batches/us-ky/harvest/irp_plans.json and .md
+| tva-nepa | yes | cf_impersonate | 200 | html | 266283 |  |
+| tva-newsroom | yes | cf_impersonate | 200 | html | 198809 |  |
+| tva-oasis | NO | insecure_tls | 200 | html | 443 | PERSON: The OASIS queue pages need an OATI account; Baird reads the TVA generator interconnection queue by hand if a request number matters and saves the page under scopes/us-ky/work/queues/. No script signs in. |
+
+Samples are under the scope's work folder (`access/`), never committed. A NO with no PERSON line blocks the batch: fix the route (fetch.py --render, a harvester, the real document's address) and run the check again.
+

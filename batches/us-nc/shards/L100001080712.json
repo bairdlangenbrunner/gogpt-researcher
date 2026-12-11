@@ -1,0 +1,90 @@
+{
+ "meta": {
+  "plant_id": "L100001080712",
+  "plant_name": "Gastonia Energy Center",
+  "state": "North Carolina",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T09:52:17-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001090637",
+   "unit_name": "1",
+   "findings": {},
+   "not_found": [
+    "Status",
+    "Equipment Manufacturer/Model",
+    "Backup Power",
+    "Start year",
+    "Latest Activity",
+    "Latitude",
+    "Longitude",
+    "Location accuracy",
+    "City"
+   ],
+   "notes": "I could not find any public document for this unit, so nothing was changed. See the two questions.\n\nLocation:\n- No address or site sentence was found, so the point at 35.26208, -81.22709 stays approximate.\n\nStart year:\n- The database shows 2026, which is this year. No source confirms the project, so no new scheduled event was added."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001090637",
+   "concern_type": "Status",
+   "question": "Is the Gastonia Energy Center project still alive?",
+   "finding": "I found no public document, news story or filing for this project. The Vitis Energy home page, last changed December 8, 2026, lists only battery, solar and a general thermal line, and does not name Gastonia.",
+   "recommendation": "Ask the project manager to treat this as a candidate for shelved or cancelled. If no source turns up, set the status to shelved with the inferred rule once two years pass from a dated report, and leave the entry in place until then.",
+   "note": "What I opened: the Vitis page at https://vitisenergy.com/ shows no Gastonia project. Saved copies of the same page from August 2024 and December 2025 at https://web.archive.org/web/20251205110305/https://vitisenergy.com/ also show no mention of Gastonia. The existing source at https://futuregrid.io/genprojects/gastonia-energy-center/ returned an error on every route and has no saved copy. No Gaston County queue entry matched. The Duke interconnection harvest and the North Carolina air permit harvest found no match. The Sierra Club list that says terminated was not used as a source. I found no date for when the project was announced, so the undated announced step could not be dated.",
+   "refs": [
+    "https://vitisenergy.com/"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001090637",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Can the undated announced step for Gastonia Energy Center be dated?",
+   "finding": "I searched and found no dated document that names the project.",
+   "recommendation": "Leave the step undated. Date it if a source is found, such as a Gaston County planning record or a Vitis release.",
+   "note": "I searched the web for Gastonia Energy Center with Vitis Energy and NTE Energy, opened the Vitis home page at https://vitisenergy.com/ and its saved copies from 2024 and 2025, tried the futuregrid.io page that carries the project, and read the harvested Gaston County and Gastonia local records. None gave a date.",
+   "refs": [
+    "https://vitisenergy.com/"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://vitisenergy.com/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Loads; does not mention Gastonia."
+  },
+  {
+   "url": "https://futuregrid.io/genprojects/gastonia-energy-center/",
+   "used_for": [
+    "Status",
+    "Capacity (MW)"
+   ],
+   "outcome": "blocked",
+   "note": "502 Bad Gateway on plain and render routes; no Wayback copy. Logged in the access ledger."
+  },
+  {
+   "url": "https://web.archive.org/web/20251205110305/https://vitisenergy.com/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "not relevant",
+   "note": "Saved copy of the Vitis home page; no Gastonia text."
+  }
+ ]
+}

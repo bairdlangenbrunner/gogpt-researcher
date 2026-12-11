@@ -1,0 +1,110 @@
+{
+ "meta": {
+  "plant_id": "L100000402220",
+  "plant_name": "New Haven Harbor power station",
+  "state": "Connecticut",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T15:53:47-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403412",
+   "unit_name": "1",
+   "findings": {},
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The EIA-860M table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx) lists plant 6156, generator 1, status Operating, nameplate and start as in the tracker (460.0 MW, steam, 1975), with no planned retirement date. I found no retirement, mothballing or planned retirement. Backup Power was looked for in the federal list and the 2026 Generation Bridge report, which lists the units as resources that sell power; neither calls them backup units, so the value stays as it is."
+  },
+  {
+   "gem_unit_id": "G100000409493",
+   "unit_name": "2",
+   "findings": {},
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The EIA-860M table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx) lists plant 6156, generator 2, status Operating, nameplate and start as in the tracker (60.5 MW, 2012), with no planned retirement date. I found no retirement, mothballing or planned retirement. Backup Power was looked for in the federal list and the 2026 Generation Bridge report, which lists the units as resources that sell power; neither calls them backup units, so the value stays as it is."
+  },
+  {
+   "gem_unit_id": "G100000409492",
+   "unit_name": "3",
+   "findings": {},
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The EIA-860M table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx) lists plant 6156, generator 3, status Operating, nameplate and start as in the tracker (60.5 MW, 2012), with no planned retirement date. I found no retirement, mothballing or planned retirement. Backup Power was looked for in the federal list and the 2026 Generation Bridge report, which lists the units as resources that sell power; neither calls them backup units, so the value stays as it is."
+  },
+  {
+   "gem_unit_id": "G100000409491",
+   "unit_name": "4",
+   "findings": {},
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The EIA-860M table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx) lists plant 6156, generator 4, status Operating, nameplate and start as in the tracker (60.5 MW, 2012), with no planned retirement date. I found no retirement, mothballing or planned retirement. Backup Power was looked for in the federal list and the 2026 Generation Bridge report, which lists the units as resources that sell power; neither calls them backup units, so the value stays as it is."
+  }
+ ],
+ "plant_findings": {
+  "Owner(s)": {
+   "value": "Generation Bridge II Connecticut LLC [100%]",
+   "refs": [
+    "https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF",
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "verifications": [
+    {
+     "url": "https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Generation Bridge annual report of February 20, 2026, item 2 on page 2: Generation Bridge II LLC owns 'the New Haven Harbor Station, including Units 2, 3 and 4'."
+    },
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Federal monthly generator list for October 2026, Operating sheet, plant 6156 New Haven Steam, generators 1 to 4: Entity Name 'Generation Bridge II Connecticut, LLC'."
+    }
+   ],
+   "tier": "high",
+   "independent": true,
+   "note": "Owner, all four units.\n\n- The Generation Bridge annual report to the Connecticut Siting Council of February 20, 2026, at https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF, item 2 on page 2, says Generation Bridge II LLC owns 'the New Haven Harbor Station, including Units 2, 3 and 4'. Its footnote 1 says Alpha Generation is a partnership owned by an ArcLight affiliate that manages the plants, and that its formation 'did not impact the asset ownership structure'. So Alpha Generation is the manager, not the owner.\n- The federal monthly generator list for October 2026, Operating sheet, plant 6156, generators 1 to 4, gives the company as Generation Bridge II Connecticut, LLC.\n- GEM already holds Generation Bridge II Connecticut as an entity, so that name is used. GEM's current value is Alpha Generation LLC.\n- A 2024 Siting Council report by Alpha Generation now returns a not found page at its address. Its saved copy of May 20, 2025 in the Wayback Machine, https://web.archive.org/web/20250520142351/https://portal.ct.gov/-/media/csc/1_dockets-medialibrary/forecast2024/annualreports/20240220-alphageneration_a.pdf, says the same thing: Generation Bridge II LLC owns New Haven Harbor Station."
+  }
+ },
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026, plant 6156 rows read, all four units Operating."
+  },
+  {
+   "url": "https://portal.ct.gov/-/media/csc/1_dockets-medialibrary/forecast2024/annualreports/20240220-alphageneration_a.pdf",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "dead",
+   "note": "fetch.py on December 9, 2026 lands on the portal's 404 page. The Wayback lookup for the exact address found a saved copy of May 20, 2025, which was read and verified; see the next entry."
+  },
+  {
+   "url": "https://web.archive.org/web/20250520142351/https://portal.ct.gov/-/media/csc/1_dockets-medialibrary/forecast2024/annualreports/20240220-alphageneration_a.pdf",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy of the Alpha Generation report to the Siting Council of February 20, 2024. Item 2 says 'Generation Bridge II LLC owns Bridgeport Harbor Station Unit 5 as well as the New Haven Harbor Station'. It agrees with the 2026 report, which is the one cited on the owner edit."
+  }
+ ]
+}

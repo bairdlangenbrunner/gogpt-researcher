@@ -1,0 +1,84 @@
+{
+ "meta": {
+  "plant_id": "L100001083561",
+  "plant_name": "Cleco Power 2025 IRP power station 4",
+  "state": "Louisiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:30:00-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 5
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001094560",
+   "unit_name": "1 IRP",
+   "findings": {},
+   "not_found": [
+    "Status",
+    "Start year",
+    "Equipment Manufacturer/Model",
+    "Backup Power",
+    "City"
+   ],
+   "notes": "The 2025 interim plan has a 230 MW combustion turbine size in Table 7.1 on PDF page 52, but I could not find a combustion turbine in 2038 in any portfolio. The Status Detail text points at page 59, where Table 8.5 lists only one combustion turbine, in 2046, which is already power station 3. See the question for the reviewer. No findings are reported for this unit."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001094560",
+   "concern_type": "duplicate",
+   "question": "Is power station 4 a duplicate of power station 3?",
+   "finding": "Both are 230 MW combustion turbines. Table 8.5 on PDF page 62 of Cleco's interim plan lists only one combustion turbine in the preferred portfolio, in 2046. I found no combustion turbine in 2038 in any of the four portfolios.",
+   "recommendation": "Ask the project manager whether the unit came from another document. If not, merge it into power station 3 or cancel it.",
+   "note": "Open the plan at https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d. Tables 8.4, 8.5, 8.7 and 8.8 on PDF pages 61, 62, 66 and 67 list the portfolios. The Status Detail text points at page 59, which is the table for the preferred portfolio. The page reads CT 2046 only.",
+   "refs": [
+    "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d"
+   ],
+   "proposed_value": {
+    "Start year": "2046"
+   }
+  },
+  {
+   "gem_unit_id": "G100001094560",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Which document dates the announced step of Cleco Power 2025 IRP power station 4?",
+   "finding": "I searched the four portfolio tables of Cleco's interim plan (Tables 8.4, 8.5, 8.7 and 8.8 on PDF pages 61, 62, 66 and 67) and found no combustion turbine in 2038. Nothing I found gives a date for this unit's announced step.",
+   "recommendation": "Leave the announced step undated until the duplicate question is settled. If the unit is merged into power station 3, use that plant's September 2025 plan entry for the date.",
+   "note": "Where I looked: the plan at https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d, Table 7.1 on PDF page 52 (a 230 MW combustion turbine size) and the four portfolio tables. The only combustion turbine in a portfolio is in 2046, which is power station 3.",
+   "refs": [
+    "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d",
+   "used_for": [
+    "Status",
+    "Capacity (MW)",
+    "Turbine/Engine Technology",
+    "Start year",
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Cleco Power 2025 interim integrated resource plan, read on PDF pages 52 and 59 to 72."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001089819/000108981926000004/cnl-20260424.htm",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Cleco 8-K, April 2026, on the pending sale."
+  }
+ ]
+}

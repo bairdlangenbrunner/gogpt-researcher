@@ -49,7 +49,8 @@ rules an agent needs at batch time, and the live doc always wins on conflict.
 | **GOGPT United States Data/Research Guide** — EIA-860/860M field mapping, Sierra Club matching, RTO primer, Texas TCEQ pointer | Doc | https://docs.google.com/document/d/1MINDE8Y3rC2q4YCSQHYv2Tvv_M-icVPmOQ0n81sXsN0 |
 | United States research tab / US IRPs tab | Sheet tabs | see Current cycle above |
 | EIA-860 annual + EIA-860M monthly files | Drive folders | linked from the US Guide (folder links live there); the repo keeps the newest 860M file itself in `work/eia/` via `scripts/eia860m.py` from https://www.eia.gov/electricity/data/eia860m/ |
-| **EIP_GEM IDs matched** — EIP (Oil and Gas Watch) gas plant projects with GEM location and unit ids; newest "EIP <date> data filtered" tab is the one to use | Sheet | https://docs.google.com/spreadsheets/d/14L3HqKEiP3GhHaWaotuf_pQiXvUT_xQtusokohch4Gg (`gid=72386477`) |
+| **EIP IDs - Dec 2026** — newest EIP (Oil and Gas Watch) file: `OGW_ALLPowerPlants` (full list, column names on row 2), `NewforGEM_Plants`, `NewforGEM_Units`, `NewforEIP`. The ID GEM records is `facility__id` | Sheet | https://docs.google.com/spreadsheets/d/1ao4bNCR29svmxxGQvyuMFCNPEpwHJ1SQIGRM-CGNhD8 |
+| **EIP_GEM IDs matched** — EIP (Oil and Gas Watch) gas plant projects with GEM location and unit ids; older working copy; superseded by EIP IDs - Dec 2026 | Sheet | https://docs.google.com/spreadsheets/d/14L3HqKEiP3GhHaWaotuf_pQiXvUT_xQtusokohch4Gg (`gid=72386477`) |
 | **Sierra Club GEM-IDs-matched sheet** — "MATCHED IDs" tab | Sheet | https://docs.google.com/spreadsheets/d/11K84v5CPX38qb80ri8EFvPl2k2t7TR2MtWlZFXChAfc — **reference only, never cite or share outside GEM** |
 
 ## Source-finding and backlogs

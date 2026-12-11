@@ -1,0 +1,3337 @@
+{
+ "meta": {
+  "task": "nc-datacenters-permits",
+  "model": "claude-sonnet-5-5",
+  "generated": "2026-12-10T13:07:25",
+  "done": true,
+  "urls_attempted": 32,
+  "urls_verified": 32,
+  "searched": [
+   "Read the Amazon Hamlet permit review, application and permit and counted 588 plus 4 generators myself: 1,618.65 MW.",
+   "Read the Apple Maiden permit table G1 to G75: 223.5 MW. The harvester had found no generators.",
+   "Read the Microsoft Conover, Maiden and Newton permits: 136.0, 60.5 and 60.5 MW.",
+   "Read the Compass Statesville application tables: 210 generators, 406.5 MW.",
+   "Read CyrusOne's determination and letters for Durham: 71.25 MW; and Enovum's letter: 72.0 MW; and T5's annual letters: ten generators, no rating.",
+   "Read the Google Lenoir (Tapaha Dynamics) renewal application and the Davie County combined cycle application.",
+   "Triaged the 75 unmatched facilities: read Novo Nordisk (51.325 MW), Blewett (72.0 MW), the two NCMPA1 sites, Duke University (about 27 MW from a script count of horsepower), Fidelity (13.6 MW), Amazon and Microsoft delivery and Hickory sites, and set the landfill gas, biogas, hospital, mill and small diesel sites aside as below 50 MW or not oil and gas.",
+   "Read local government records in Wake, Gaston, Davie, Cumberland, Lenoir, Caldwell, Goldsboro, Halifax and Wayne; tried and recorded every route for Catawba, Cleveland, Gastonia, Hamlet, Anson, Greenville, New Hanover and Roanoke Rapids."
+  ]
+ },
+ "newplants": [
+  {
+   "plant_name": "Amazon Hamlet Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "Local area (taluk, county)": "Richmond",
+    "City": "Hamlet",
+    "Other Name(s)": "Amazon Data Services Energy Way Tech Campus",
+    "State/Province": "North Carolina",
+    "Latitude": "34.826269",
+    "Longitude": "-79.725394",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Amazon Data Services [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=34.826269,-79.725394"
+    ],
+    "links": [
+     "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656346&dbid=0&repo=AirQuality",
+     "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656329&dbid=0&repo=AirQuality",
+     "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=645210&dbid=0&repo=AirQuality"
+    ],
+    "Owners Data Source": [
+     "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656346&dbid=0&repo=AirQuality"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=34.826269,-79.725394",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Google Maps pin at 34.826269, -79.725394. Coordinates are the North Carolina Division of Air Quality active permit list row for facility 7700104 at 1761 Airport Road, Hamlet."
+    },
+    {
+     "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656329&dbid=0&repo=AirQuality",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Air quality permit review of August 28, 2026 for Amazon Data Services, Inc. Energy Way Tech Campus, Hamlet, Richmond County. Table 3.1 lists Type A 588 generators at 4,043 horsepower; the review text says 588 critical generator engines at 2,750 ekW each, plus one 750 ekW, two 250 ekW and one 400 ekW generator."
+    },
+    {
+     "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=645210&dbid=0&repo=AirQuality",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Amazon's permit application received October 31, 2025 (filed again June 15, 2026). The generator table lists Type A 2,750 kW, 588 (28 per building), Type B 750 kW 1, Type C 250 kW 2, Type D 400 kW 1, total 593 including the count line as printed."
+    },
+    {
+     "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656346&dbid=0&repo=AirQuality",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Final signed air permit 10894R00 issued August 28, 2026, Section A, Type A Engines, 588 diesel or hydrotreated vegetable oil emergency engines."
+    }
+   ],
+   "tier": "high",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "August",
+     "sources": [
+      "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656346&dbid=0&repo=AirQuality"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the final permit, the permit review and the application; none gives a start date for the generators or the buildings."
+   },
+   "researcher_notes": "The harvester summed only 5 generators and 4.4 MW. That was wrong. The permit review (page 7, Table 3.1, and the equipment text near the end) counts 588 Type A generators of 2,750 ekW each plus 4 smaller ones. Sum: 588 x 2.75 = 1,617.0 MW, plus 0.75 + 0.5 + 0.4 = 1.65 MW, total 1,618.65 MW of diesel and renewable diesel backup generation for 21 data center buildings. The permit is a Title V greenfield permit, issued August 28, 2026. No start year is given in the permit. Richmond County is debating a data center moratorium (December 7, 2026 packet), so the site could still be held up; the permit is nonetheless final.",
+   "action": "Create the plant with four unit rows (Type A to D) as listed. Unit capacities sum to 1,618.65 MW. Backup Power yes on every unit.",
+   "units": [
+    {
+     "unit_name": "TypeA",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "588",
+      "Capacity Per Engine": "2.75",
+      "Capacity (MW)": "1617.0",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656329&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=645210&dbid=0&repo=AirQuality"
+      ],
+      "Status Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656329&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=645210&dbid=0&repo=AirQuality"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656329&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=645210&dbid=0&repo=AirQuality"
+      ],
+      "Capacity Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656329&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=645210&dbid=0&repo=AirQuality"
+      ],
+      "Captive Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656329&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=645210&dbid=0&repo=AirQuality"
+      ],
+      "Backup Power Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656329&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=645210&dbid=0&repo=AirQuality"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656329&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Air quality permit review of August 28, 2026 for Amazon Data Services, Inc. Energy Way Tech Campus, Hamlet, Richmond County. Table 3.1 lists Type A 588 generators at 4,043 horsepower; the review text says 588 critical generator engines at 2,750 ekW each, plus one 750 ekW, two 250 ekW and one 400 ekW generator."
+      },
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=645210&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Amazon's permit application received October 31, 2025 (filed again June 15, 2026). The generator table lists Type A 2,750 kW, 588 (28 per building), Type B 750 kW 1, Type C 250 kW 2, Type D 400 kW 1, total 593 including the count line as printed."
+      },
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656346&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Final signed air permit 10894R00 issued August 28, 2026, Section A, Type A Engines, 588 diesel or hydrotreated vegetable oil emergency engines."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "August",
+       "sources": [
+        "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656346&dbid=0&repo=AirQuality"
+       ]
+      }
+     ],
+     "researcher_notes": "Permit review Table 3.1 and text: 588 Type A generators, 28 for each of 21 buildings, 2,750 ekW each (4,043 bhp). 588 x 2.75 MW = 1,617.0 MW."
+    },
+    {
+     "unit_name": "TypeB",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "1",
+      "Capacity Per Engine": "0.75",
+      "Capacity (MW)": "0.75",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656329&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=645210&dbid=0&repo=AirQuality"
+      ],
+      "Status Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656329&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=645210&dbid=0&repo=AirQuality"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656329&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=645210&dbid=0&repo=AirQuality"
+      ],
+      "Capacity Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656329&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=645210&dbid=0&repo=AirQuality"
+      ],
+      "Captive Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656329&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=645210&dbid=0&repo=AirQuality"
+      ],
+      "Backup Power Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656329&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=645210&dbid=0&repo=AirQuality"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656329&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Air quality permit review of August 28, 2026 for Amazon Data Services, Inc. Energy Way Tech Campus, Hamlet, Richmond County. Table 3.1 lists Type A 588 generators at 4,043 horsepower; the review text says 588 critical generator engines at 2,750 ekW each, plus one 750 ekW, two 250 ekW and one 400 ekW generator."
+      },
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=645210&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Amazon's permit application received October 31, 2025 (filed again June 15, 2026). The generator table lists Type A 2,750 kW, 588 (28 per building), Type B 750 kW 1, Type C 250 kW 2, Type D 400 kW 1, total 593 including the count line as printed."
+      },
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656346&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Final signed air permit 10894R00 issued August 28, 2026, Section A, Type A Engines, 588 diesel or hydrotreated vegetable oil emergency engines."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "August",
+       "sources": [
+        "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656346&dbid=0&repo=AirQuality"
+       ]
+      }
+     ],
+     "researcher_notes": "Permit review: one Type B generator of 750 ekW (1,112 bhp) for an ancillary building."
+    },
+    {
+     "unit_name": "TypeC",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "2",
+      "Capacity Per Engine": "0.25",
+      "Capacity (MW)": "0.5",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656329&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=645210&dbid=0&repo=AirQuality"
+      ],
+      "Status Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656329&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=645210&dbid=0&repo=AirQuality"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656329&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=645210&dbid=0&repo=AirQuality"
+      ],
+      "Capacity Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656329&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=645210&dbid=0&repo=AirQuality"
+      ],
+      "Captive Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656329&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=645210&dbid=0&repo=AirQuality"
+      ],
+      "Backup Power Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656329&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=645210&dbid=0&repo=AirQuality"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656329&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Air quality permit review of August 28, 2026 for Amazon Data Services, Inc. Energy Way Tech Campus, Hamlet, Richmond County. Table 3.1 lists Type A 588 generators at 4,043 horsepower; the review text says 588 critical generator engines at 2,750 ekW each, plus one 750 ekW, two 250 ekW and one 400 ekW generator."
+      },
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=645210&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Amazon's permit application received October 31, 2025 (filed again June 15, 2026). The generator table lists Type A 2,750 kW, 588 (28 per building), Type B 750 kW 1, Type C 250 kW 2, Type D 400 kW 1, total 593 including the count line as printed."
+      },
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656346&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Final signed air permit 10894R00 issued August 28, 2026, Section A, Type A Engines, 588 diesel or hydrotreated vegetable oil emergency engines."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "August",
+       "sources": [
+        "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656346&dbid=0&repo=AirQuality"
+       ]
+      }
+     ],
+     "researcher_notes": "Permit review: two Type C generators of 250 ekW (398 bhp) each for ancillary buildings."
+    },
+    {
+     "unit_name": "TypeD",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "1",
+      "Capacity Per Engine": "0.4",
+      "Capacity (MW)": "0.4",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656329&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=645210&dbid=0&repo=AirQuality"
+      ],
+      "Status Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656329&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=645210&dbid=0&repo=AirQuality"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656329&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=645210&dbid=0&repo=AirQuality"
+      ],
+      "Capacity Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656329&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=645210&dbid=0&repo=AirQuality"
+      ],
+      "Captive Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656329&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=645210&dbid=0&repo=AirQuality"
+      ],
+      "Backup Power Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656329&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=645210&dbid=0&repo=AirQuality"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656329&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Air quality permit review of August 28, 2026 for Amazon Data Services, Inc. Energy Way Tech Campus, Hamlet, Richmond County. Table 3.1 lists Type A 588 generators at 4,043 horsepower; the review text says 588 critical generator engines at 2,750 ekW each, plus one 750 ekW, two 250 ekW and one 400 ekW generator."
+      },
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=645210&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Amazon's permit application received October 31, 2025 (filed again June 15, 2026). The generator table lists Type A 2,750 kW, 588 (28 per building), Type B 750 kW 1, Type C 250 kW 2, Type D 400 kW 1, total 593 including the count line as printed."
+      },
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656346&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Final signed air permit 10894R00 issued August 28, 2026, Section A, Type A Engines, 588 diesel or hydrotreated vegetable oil emergency engines."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "August",
+       "sources": [
+        "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656346&dbid=0&repo=AirQuality"
+       ]
+      }
+     ],
+     "researcher_notes": "Permit review: one Type D generator of 400 ekW (609 bhp)."
+    }
+   ],
+   "record_id": "us-nc:new:amazon-hamlet-data-center-power-station"
+  },
+  {
+   "plant_name": "Apple Maiden Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "Local area (taluk, county)": "Catawba",
+    "City": "Maiden",
+    "Other Name(s)": "Apple Catawba County Data Center",
+    "State/Province": "North Carolina",
+    "Latitude": "35.58724",
+    "Longitude": "-81.26266",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Apple Inc. [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=35.58724,-81.26266"
+    ],
+    "links": [
+     "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=384781&dbid=0&repo=AirQuality"
+    ],
+    "Owners Data Source": [
+     "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=384781&dbid=0&repo=AirQuality"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=35.58724,-81.26266",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Google Maps pin at 35.58724, -81.26266. Coordinates are the Division of Air Quality active permit list row for facility 1800557 at 5977 Startown Road, Maiden."
+    },
+    {
+     "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=384781&dbid=0&repo=AirQuality",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Final signed air permit 10040R07 issued October 7, 2022 for Apple Inc., 5977 Startown Road, Maiden, Catawba County. The equipment table on pages 1 to 3 lists generators G1 through G75 in four groups."
+    }
+   ],
+   "tier": "high",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "2022",
+     "period": "October",
+     "sources": [
+      "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=384781&dbid=0&repo=AirQuality"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the 2022 permit; it gives permit dates only. The earliest permit in the records system for this facility is dated January 8, 2010, which is a permit date, not a start year."
+   },
+   "researcher_notes": "The harvester said this permit names no generators. It does: 75 diesel emergency generators, IDs G1 to G75, in four groups (24 x 2,250 kW, 4 x 2,500 kW, 19 x 2,500 kW, 28 x 4,000 kW). Sum 223.5 MW of generator nameplate. The 2022 permit R07 is the newest; later records are letters only. Entity lookup found no entity named Apple Inc or Apple; the owner is written as Apple Inc. and a reviewer should link or create the entity. No start year is given in the permit; the facility has held an air permit since January 2010.",
+   "action": "Create the plant with the four unit rows. Capacities sum to 223.5 MW.",
+   "units": [
+    {
+     "unit_name": "G1-24",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "24",
+      "Capacity Per Engine": "2.25",
+      "Capacity (MW)": "54.0",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=384781&dbid=0&repo=AirQuality"
+      ],
+      "Status Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=384781&dbid=0&repo=AirQuality"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=384781&dbid=0&repo=AirQuality"
+      ],
+      "Capacity Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=384781&dbid=0&repo=AirQuality"
+      ],
+      "Captive Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=384781&dbid=0&repo=AirQuality"
+      ],
+      "Backup Power Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=384781&dbid=0&repo=AirQuality"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=384781&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Final signed air permit 10040R07 issued October 7, 2022 for Apple Inc., 5977 Startown Road, Maiden, Catawba County. The equipment table on pages 1 to 3 lists generators G1 through G75 in four groups."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2022",
+       "period": "October",
+       "sources": [
+        "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=384781&dbid=0&repo=AirQuality"
+       ]
+      }
+     ],
+     "researcher_notes": "Permit page 1, Group 1: twenty-four diesel emergency generators, engine 2,740 kW, generator 2,250 kW each, IDs G1 to G24. 24 x 2.25 = 54.0 MW."
+    },
+    {
+     "unit_name": "G25-28",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "4",
+      "Capacity Per Engine": "2.5",
+      "Capacity (MW)": "10.0",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=384781&dbid=0&repo=AirQuality"
+      ],
+      "Status Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=384781&dbid=0&repo=AirQuality"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=384781&dbid=0&repo=AirQuality"
+      ],
+      "Capacity Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=384781&dbid=0&repo=AirQuality"
+      ],
+      "Captive Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=384781&dbid=0&repo=AirQuality"
+      ],
+      "Backup Power Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=384781&dbid=0&repo=AirQuality"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=384781&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Final signed air permit 10040R07 issued October 7, 2022 for Apple Inc., 5977 Startown Road, Maiden, Catawba County. The equipment table on pages 1 to 3 lists generators G1 through G75 in four groups."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2022",
+       "period": "October",
+       "sources": [
+        "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=384781&dbid=0&repo=AirQuality"
+       ]
+      }
+     ],
+     "researcher_notes": "Permit page 2, Group 2: four diesel emergency generators, generator 2,500 kW each, IDs G25 to G28."
+    },
+    {
+     "unit_name": "G29-47",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "19",
+      "Capacity Per Engine": "2.5",
+      "Capacity (MW)": "47.5",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=384781&dbid=0&repo=AirQuality"
+      ],
+      "Status Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=384781&dbid=0&repo=AirQuality"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=384781&dbid=0&repo=AirQuality"
+      ],
+      "Capacity Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=384781&dbid=0&repo=AirQuality"
+      ],
+      "Captive Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=384781&dbid=0&repo=AirQuality"
+      ],
+      "Backup Power Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=384781&dbid=0&repo=AirQuality"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=384781&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Final signed air permit 10040R07 issued October 7, 2022 for Apple Inc., 5977 Startown Road, Maiden, Catawba County. The equipment table on pages 1 to 3 lists generators G1 through G75 in four groups."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2022",
+       "period": "October",
+       "sources": [
+        "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=384781&dbid=0&repo=AirQuality"
+       ]
+      }
+     ],
+     "researcher_notes": "Permit page 2, Group 3: nineteen diesel emergency generators with catalytic controls, generator 2,500 kW each, IDs G29 to G47. 19 x 2.5 = 47.5 MW."
+    },
+    {
+     "unit_name": "G48-75",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "28",
+      "Capacity Per Engine": "4.0",
+      "Capacity (MW)": "112.0",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=384781&dbid=0&repo=AirQuality"
+      ],
+      "Status Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=384781&dbid=0&repo=AirQuality"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=384781&dbid=0&repo=AirQuality"
+      ],
+      "Capacity Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=384781&dbid=0&repo=AirQuality"
+      ],
+      "Captive Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=384781&dbid=0&repo=AirQuality"
+      ],
+      "Backup Power Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=384781&dbid=0&repo=AirQuality"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=384781&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Final signed air permit 10040R07 issued October 7, 2022 for Apple Inc., 5977 Startown Road, Maiden, Catawba County. The equipment table on pages 1 to 3 lists generators G1 through G75 in four groups."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2022",
+       "period": "October",
+       "sources": [
+        "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=384781&dbid=0&repo=AirQuality"
+       ]
+      }
+     ],
+     "researcher_notes": "Permit page 2 and 3, Group 4: twenty-eight diesel emergency generators, engine 4,210 kW, generator 4,000 kW each, IDs G48 to G75. 28 x 4.0 = 112.0 MW."
+    }
+   ],
+   "record_id": "us-nc:new:apple-maiden-data-center-power-station"
+  },
+  {
+   "plant_name": "Microsoft Conover Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "Local area (taluk, county)": "Catawba",
+    "City": "Conover",
+    "Other Name(s)": "Microsoft CLT04 and CLT05",
+    "State/Province": "North Carolina",
+    "Latitude": "35.734461",
+    "Longitude": "-81.19734",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Microsoft Corporation [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=35.734461,-81.19734"
+    ],
+    "links": [
+     "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=665960&dbid=0&repo=AirQuality",
+     "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=476300&dbid=0&repo=AirQuality"
+    ],
+    "Owners Data Source": [
+     "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=665960&dbid=0&repo=AirQuality"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=35.734461,-81.19734",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Google Maps pin at 35.734461, -81.19734. Coordinates are the Division of Air Quality active permit list row for facility 1800599 at 1723 N NC Highway 16, Conover."
+    },
+    {
+     "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=476300&dbid=0&repo=AirQuality",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Final signed air permit 10824R00 issued March 12, 2024 for Microsoft Corporation CLT04, 1723 N NC Highway 16, Conover. Page 1 lists twenty generators of 3,000 ekW (ES-1 to ES-20); page 2 one generator of 500 ekW (ES-21)."
+    },
+    {
+     "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=665960&dbid=0&repo=AirQuality",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Final signed air permit 10824R01 issued October 6, 2026 for Microsoft Corporation CLT04 and CLT05. Page 1 lists twenty generators of 3,000 ekW; page 2 lists ES-21 at 500 ekW, ES-23 to ES-47 as twenty-five generators of 3,000 ekW each, and ES-48 at 500 ekW. Fire pump engines of 84 ekW are not counted."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2024",
+     "period": "March",
+     "sources": [
+      "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=476300&dbid=0&repo=AirQuality"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched both permits and the permit review; none gives a start year or an in-service date."
+   },
+   "researcher_notes": "The harvester said the permit names no generators. It names 46 backup generators for two data center buildings: CLT04 has 20 at 3,000 ekW and one at 500 ekW, and CLT05 (added by permit R01 of October 6, 2026) has 25 at 3,000 ekW and one at 500 ekW. Sum 136.0 MW. Fire pump engines are left out. Inspection reports for 2025 exist for CLT04, so CLT04 may already be built; no document says so, so the status is set from the permit and a reviewer should check. Entity lookup found no entity named Microsoft Corporation or Microsoft; a reviewer should link or create it.",
+   "action": "Create the plant with four unit rows. Capacities sum to 136.0 MW. Check whether CLT04 is already operating.",
+   "units": [
+    {
+     "unit_name": "CLT04",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "20",
+      "Capacity Per Engine": "3.0",
+      "Capacity (MW)": "60.0",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=476300&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=665960&dbid=0&repo=AirQuality"
+      ],
+      "Status Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=476300&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=665960&dbid=0&repo=AirQuality"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=476300&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=665960&dbid=0&repo=AirQuality"
+      ],
+      "Capacity Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=476300&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=665960&dbid=0&repo=AirQuality"
+      ],
+      "Captive Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=476300&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=665960&dbid=0&repo=AirQuality"
+      ],
+      "Backup Power Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=476300&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=665960&dbid=0&repo=AirQuality"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=476300&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Final signed air permit 10824R00 issued March 12, 2024 for Microsoft Corporation CLT04, 1723 N NC Highway 16, Conover. Page 1 lists twenty generators of 3,000 ekW (ES-1 to ES-20); page 2 one generator of 500 ekW (ES-21)."
+      },
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=665960&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Final signed air permit 10824R01 issued October 6, 2026 for Microsoft Corporation CLT04 and CLT05. Page 1 lists twenty generators of 3,000 ekW; page 2 lists ES-21 at 500 ekW, ES-23 to ES-47 as twenty-five generators of 3,000 ekW each, and ES-48 at 500 ekW. Fire pump engines of 84 ekW are not counted."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2024",
+       "period": "March",
+       "sources": [
+        "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=476300&dbid=0&repo=AirQuality"
+       ]
+      }
+     ],
+     "researcher_notes": "Permits 10824R00 and R01, page 1: twenty generators, 3,000 ekW each, ES-1 to ES-20. 20 x 3.0 = 60.0 MW."
+    },
+    {
+     "unit_name": "CLT04H",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "1",
+      "Capacity Per Engine": "0.5",
+      "Capacity (MW)": "0.5",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=476300&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=665960&dbid=0&repo=AirQuality"
+      ],
+      "Status Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=476300&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=665960&dbid=0&repo=AirQuality"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=476300&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=665960&dbid=0&repo=AirQuality"
+      ],
+      "Capacity Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=476300&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=665960&dbid=0&repo=AirQuality"
+      ],
+      "Captive Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=476300&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=665960&dbid=0&repo=AirQuality"
+      ],
+      "Backup Power Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=476300&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=665960&dbid=0&repo=AirQuality"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=476300&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Final signed air permit 10824R00 issued March 12, 2024 for Microsoft Corporation CLT04, 1723 N NC Highway 16, Conover. Page 1 lists twenty generators of 3,000 ekW (ES-1 to ES-20); page 2 one generator of 500 ekW (ES-21)."
+      },
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=665960&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Final signed air permit 10824R01 issued October 6, 2026 for Microsoft Corporation CLT04 and CLT05. Page 1 lists twenty generators of 3,000 ekW; page 2 lists ES-21 at 500 ekW, ES-23 to ES-47 as twenty-five generators of 3,000 ekW each, and ES-48 at 500 ekW. Fire pump engines of 84 ekW are not counted."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2024",
+       "period": "March",
+       "sources": [
+        "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=476300&dbid=0&repo=AirQuality"
+       ]
+      }
+     ],
+     "researcher_notes": "Permit page 2: one 500 ekW house generator, ES-21."
+    },
+    {
+     "unit_name": "CLT05",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "25",
+      "Capacity Per Engine": "3.0",
+      "Capacity (MW)": "75.0",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=665960&dbid=0&repo=AirQuality"
+      ],
+      "Status Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=665960&dbid=0&repo=AirQuality"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=665960&dbid=0&repo=AirQuality"
+      ],
+      "Capacity Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=665960&dbid=0&repo=AirQuality"
+      ],
+      "Captive Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=665960&dbid=0&repo=AirQuality"
+      ],
+      "Backup Power Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=665960&dbid=0&repo=AirQuality"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=665960&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Final signed air permit 10824R01 issued October 6, 2026 for Microsoft Corporation CLT04 and CLT05. Page 1 lists twenty generators of 3,000 ekW; page 2 lists ES-21 at 500 ekW, ES-23 to ES-47 as twenty-five generators of 3,000 ekW each, and ES-48 at 500 ekW. Fire pump engines of 84 ekW are not counted."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "October",
+       "sources": [
+        "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=665960&dbid=0&repo=AirQuality"
+       ]
+      }
+     ],
+     "researcher_notes": "Permit 10824R01, page 2: twenty-five generators, 3,000 ekW each, ES-23 to ES-47. 25 x 3.0 = 75.0 MW."
+    },
+    {
+     "unit_name": "CLT05H",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "1",
+      "Capacity Per Engine": "0.5",
+      "Capacity (MW)": "0.5",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=665960&dbid=0&repo=AirQuality"
+      ],
+      "Status Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=665960&dbid=0&repo=AirQuality"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=665960&dbid=0&repo=AirQuality"
+      ],
+      "Capacity Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=665960&dbid=0&repo=AirQuality"
+      ],
+      "Captive Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=665960&dbid=0&repo=AirQuality"
+      ],
+      "Backup Power Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=665960&dbid=0&repo=AirQuality"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=665960&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Final signed air permit 10824R01 issued October 6, 2026 for Microsoft Corporation CLT04 and CLT05. Page 1 lists twenty generators of 3,000 ekW; page 2 lists ES-21 at 500 ekW, ES-23 to ES-47 as twenty-five generators of 3,000 ekW each, and ES-48 at 500 ekW. Fire pump engines of 84 ekW are not counted."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "October",
+       "sources": [
+        "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=665960&dbid=0&repo=AirQuality"
+       ]
+      }
+     ],
+     "researcher_notes": "Permit 10824R01, page 2: one 500 ekW house generator, ES-48."
+    }
+   ],
+   "record_id": "us-nc:new:microsoft-conover-data-center-power-station"
+  },
+  {
+   "plant_name": "Microsoft Maiden Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "Local area (taluk, county)": "Catawba",
+    "City": "Maiden",
+    "Other Name(s)": "Microsoft CLT10",
+    "State/Province": "North Carolina",
+    "Latitude": "35.58736",
+    "Longitude": "-81.23074",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Microsoft Corporation [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=35.58736,-81.23074"
+    ],
+    "links": [
+     "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498781&dbid=0&repo=AirQuality",
+     "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498761&dbid=0&repo=AirQuality"
+    ],
+    "Owners Data Source": [
+     "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498781&dbid=0&repo=AirQuality"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=35.58736,-81.23074",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Google Maps pin at 35.58736, -81.23074. Coordinates are the Division of Air Quality active permit list row for facility 1800601 at 1400 Zeb Haynes Road, Maiden."
+    },
+    {
+     "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498781&dbid=0&repo=AirQuality",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Final signed air permit 10849R00 issued July 18, 2024 for Microsoft Corporation CLT10, 1400 Zeb Haynes Road, Maiden, Catawba County. Page 1 lists twenty generators of 3,000 ekW (ES-1 to ES-20); page 2 lists one generator of 500 ekW (ES-21)."
+    },
+    {
+     "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498761&dbid=0&repo=AirQuality",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Permit review of July 18, 2024 for CLT10: twenty-one diesel or hydrotreated vegetable oil emergency generators; ES-1 to ES-20 are 3,000 ekW and ES-21 is 500 ekW."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2024",
+     "period": "July",
+     "sources": [
+      "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498781&dbid=0&repo=AirQuality"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the permit and the permit review; neither gives a start year."
+   },
+   "researcher_notes": "The harvester said the permit names no generators. It names 21: twenty of 3,000 ekW and one of 500 ekW. Sum 60.5 MW, above the 50 MW threshold. A 2026 inspection report exists for this site, so it may be built already; no document says so. Entity lookup found no entity named Microsoft Corporation; a reviewer should link or create it.",
+   "action": "Create the plant with two unit rows. Capacities sum to 60.5 MW. Check whether the site is operating.",
+   "units": [
+    {
+     "unit_name": "ES1-20",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "20",
+      "Capacity Per Engine": "3.0",
+      "Capacity (MW)": "60.0",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498781&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498761&dbid=0&repo=AirQuality"
+      ],
+      "Status Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498781&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498761&dbid=0&repo=AirQuality"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498781&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498761&dbid=0&repo=AirQuality"
+      ],
+      "Capacity Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498781&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498761&dbid=0&repo=AirQuality"
+      ],
+      "Captive Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498781&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498761&dbid=0&repo=AirQuality"
+      ],
+      "Backup Power Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498781&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498761&dbid=0&repo=AirQuality"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498781&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Final signed air permit 10849R00 issued July 18, 2024 for Microsoft Corporation CLT10, 1400 Zeb Haynes Road, Maiden, Catawba County. Page 1 lists twenty generators of 3,000 ekW (ES-1 to ES-20); page 2 lists one generator of 500 ekW (ES-21)."
+      },
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498761&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Permit review of July 18, 2024 for CLT10: twenty-one diesel or hydrotreated vegetable oil emergency generators; ES-1 to ES-20 are 3,000 ekW and ES-21 is 500 ekW."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2024",
+       "period": "July",
+       "sources": [
+        "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498781&dbid=0&repo=AirQuality"
+       ]
+      }
+     ],
+     "researcher_notes": "Permit 10849R00 page 1 and the review: twenty generators of 3,000 ekW each. 20 x 3.0 = 60.0 MW."
+    },
+    {
+     "unit_name": "ES21",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "1",
+      "Capacity Per Engine": "0.5",
+      "Capacity (MW)": "0.5",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498781&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498761&dbid=0&repo=AirQuality"
+      ],
+      "Status Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498781&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498761&dbid=0&repo=AirQuality"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498781&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498761&dbid=0&repo=AirQuality"
+      ],
+      "Capacity Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498781&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498761&dbid=0&repo=AirQuality"
+      ],
+      "Captive Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498781&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498761&dbid=0&repo=AirQuality"
+      ],
+      "Backup Power Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498781&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498761&dbid=0&repo=AirQuality"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498781&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Final signed air permit 10849R00 issued July 18, 2024 for Microsoft Corporation CLT10, 1400 Zeb Haynes Road, Maiden, Catawba County. Page 1 lists twenty generators of 3,000 ekW (ES-1 to ES-20); page 2 lists one generator of 500 ekW (ES-21)."
+      },
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498761&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Permit review of July 18, 2024 for CLT10: twenty-one diesel or hydrotreated vegetable oil emergency generators; ES-1 to ES-20 are 3,000 ekW and ES-21 is 500 ekW."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2024",
+       "period": "July",
+       "sources": [
+        "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498781&dbid=0&repo=AirQuality"
+       ]
+      }
+     ],
+     "researcher_notes": "Permit 10849R00 page 2: one 500 ekW generator, ES-21."
+    }
+   ],
+   "record_id": "us-nc:new:microsoft-maiden-data-center-power-station"
+  },
+  {
+   "plant_name": "Microsoft Newton Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "Local area (taluk, county)": "Catawba",
+    "City": "Newton",
+    "Other Name(s)": "Microsoft CLT17",
+    "State/Province": "North Carolina",
+    "Latitude": "35.734461",
+    "Longitude": "-81.197339",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Microsoft Corporation [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=35.734461,-81.197339"
+    ],
+    "links": [
+     "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498908&dbid=0&repo=AirQuality",
+     "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498905&dbid=0&repo=AirQuality"
+    ],
+    "Owners Data Source": [
+     "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498908&dbid=0&repo=AirQuality"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=35.734461,-81.197339",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Google Maps pin at 35.734461, -81.197339. Coordinates are the Division of Air Quality active permit list row for facility 1800602 at 3820 Hickory-Lincolnton Highway, Newton."
+    },
+    {
+     "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498908&dbid=0&repo=AirQuality",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Final signed air permit 10850R00 issued July 18, 2024 for Microsoft Corporation CLT17, 3820 Hickory-Lincolnton Highway, Newton, Catawba County. Page 1 lists twenty generators of 3,000 ekW (ES-1 to ES-20); page 2 lists one generator of 500 ekW (ES-21)."
+    },
+    {
+     "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498905&dbid=0&repo=AirQuality",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Permit review of July 18, 2024 for CLT17: twenty-one diesel or hydrotreated vegetable oil emergency generators; ES-1 to ES-20 are 3,000 ekW and ES-21 is 500 ekW."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2024",
+     "period": "July",
+     "sources": [
+      "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498908&dbid=0&repo=AirQuality"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the permit and the permit review; neither gives a start year."
+   },
+   "researcher_notes": "The harvester said the permit names no generators. It names 21: twenty of 3,000 ekW and one of 500 ekW. Sum 60.5 MW, above the 50 MW threshold. A 2026 inspection report exists for this site, so it may be built already; no document says so. Entity lookup found no entity named Microsoft Corporation; a reviewer should link or create it.",
+   "action": "Create the plant with two unit rows. Capacities sum to 60.5 MW. Check whether the site is operating.",
+   "units": [
+    {
+     "unit_name": "ES1-20",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "20",
+      "Capacity Per Engine": "3.0",
+      "Capacity (MW)": "60.0",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498908&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498905&dbid=0&repo=AirQuality"
+      ],
+      "Status Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498908&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498905&dbid=0&repo=AirQuality"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498908&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498905&dbid=0&repo=AirQuality"
+      ],
+      "Capacity Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498908&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498905&dbid=0&repo=AirQuality"
+      ],
+      "Captive Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498908&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498905&dbid=0&repo=AirQuality"
+      ],
+      "Backup Power Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498908&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498905&dbid=0&repo=AirQuality"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498908&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Final signed air permit 10850R00 issued July 18, 2024 for Microsoft Corporation CLT17, 3820 Hickory-Lincolnton Highway, Newton, Catawba County. Page 1 lists twenty generators of 3,000 ekW (ES-1 to ES-20); page 2 lists one generator of 500 ekW (ES-21)."
+      },
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498905&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Permit review of July 18, 2024 for CLT17: twenty-one diesel or hydrotreated vegetable oil emergency generators; ES-1 to ES-20 are 3,000 ekW and ES-21 is 500 ekW."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2024",
+       "period": "July",
+       "sources": [
+        "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498908&dbid=0&repo=AirQuality"
+       ]
+      }
+     ],
+     "researcher_notes": "Permit 10850R00 page 1 and the review: twenty generators of 3,000 ekW each. 20 x 3.0 = 60.0 MW."
+    },
+    {
+     "unit_name": "ES21",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "1",
+      "Capacity Per Engine": "0.5",
+      "Capacity (MW)": "0.5",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498908&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498905&dbid=0&repo=AirQuality"
+      ],
+      "Status Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498908&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498905&dbid=0&repo=AirQuality"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498908&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498905&dbid=0&repo=AirQuality"
+      ],
+      "Capacity Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498908&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498905&dbid=0&repo=AirQuality"
+      ],
+      "Captive Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498908&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498905&dbid=0&repo=AirQuality"
+      ],
+      "Backup Power Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498908&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498905&dbid=0&repo=AirQuality"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498908&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Final signed air permit 10850R00 issued July 18, 2024 for Microsoft Corporation CLT17, 3820 Hickory-Lincolnton Highway, Newton, Catawba County. Page 1 lists twenty generators of 3,000 ekW (ES-1 to ES-20); page 2 lists one generator of 500 ekW (ES-21)."
+      },
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498905&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Permit review of July 18, 2024 for CLT17: twenty-one diesel or hydrotreated vegetable oil emergency generators; ES-1 to ES-20 are 3,000 ekW and ES-21 is 500 ekW."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2024",
+       "period": "July",
+       "sources": [
+        "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498908&dbid=0&repo=AirQuality"
+       ]
+      }
+     ],
+     "researcher_notes": "Permit 10850R00 page 2: one 500 ekW generator, ES-21."
+    }
+   ],
+   "record_id": "us-nc:new:microsoft-newton-data-center-power-station"
+  },
+  {
+   "plant_name": "Compass Statesville Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "Local area (taluk, county)": "Iredell",
+    "City": "Statesville",
+    "Other Name(s)": "Compass Datacenters CLT I",
+    "State/Province": "North Carolina",
+    "Latitude": "35.777207",
+    "Longitude": "-80.975101",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Compass Datacenters [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=35.777207,-80.975101"
+    ],
+    "links": [
+     "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=634315&dbid=0&repo=AirQuality",
+     "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=658524&dbid=0&repo=AirQuality"
+    ],
+    "Owners Data Source": [
+     "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=634315&dbid=0&repo=AirQuality"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=35.777207,-80.975101",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Google Maps pin at 35.777207, -80.975101. Coordinates are the Division of Air Quality pending applications list row for application 4900350.26A at 255 Stamey Farm Road, Statesville."
+    },
+    {
+     "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=634315&dbid=0&repo=AirQuality",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Compass Datacenters CLT I construction permit application 4900350.26A dated April 20, 2026 (received April 2026), prepared by Trinity Consultants. Section 2 and Appendix B list 200 main generators (CAT 3516C, 2,000 kW, 40 per building), 5 support generators of 800 kW and 5 of 500 kW."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "April",
+     "sources": [
+      "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=634315&dbid=0&repo=AirQuality"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the application and the zoning form; neither gives a start year."
+   },
+   "researcher_notes": "The harvester summed only 2 generators and 4.0 MW because it read only part of the table. The application lists 210 generators for five buildings: 200 main (2,000 kW), 5 support (800 kW) and 5 support (500 kW). Sum 406.5 MW. The application is a greenfield construction permit request; no final permit has been issued. The scan quality of the main table is poor, so the 2,000 kW rating of the main engines is read from the emission factor table that names 2,000-kW 3516C engines and from the total of 200 main generators in Appendix B.",
+   "action": "Create the plant with three unit rows. Capacities sum to 406.5 MW.",
+   "units": [
+    {
+     "unit_name": "Main",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "200",
+      "Capacity Per Engine": "2.0",
+      "Capacity (MW)": "400.0",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=634315&dbid=0&repo=AirQuality"
+      ],
+      "Status Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=634315&dbid=0&repo=AirQuality"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=634315&dbid=0&repo=AirQuality"
+      ],
+      "Capacity Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=634315&dbid=0&repo=AirQuality"
+      ],
+      "Captive Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=634315&dbid=0&repo=AirQuality"
+      ],
+      "Backup Power Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=634315&dbid=0&repo=AirQuality"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=634315&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Compass Datacenters CLT I construction permit application 4900350.26A dated April 20, 2026 (received April 2026), prepared by Trinity Consultants. Section 2 and Appendix B list 200 main generators (CAT 3516C, 2,000 kW, 40 per building), 5 support generators of 800 kW and 5 of 500 kW."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "April",
+       "sources": [
+        "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=634315&dbid=0&repo=AirQuality"
+       ]
+      }
+     ],
+     "researcher_notes": "Application Appendix B, facility wide emissions summary: Total Number of Main Generators 200 generators; Section 2 table: CAT 3516C 2,000 kW, 200 (40 per building). 200 x 2.0 = 400.0 MW."
+    },
+    {
+     "unit_name": "S800",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "5",
+      "Capacity Per Engine": "0.8",
+      "Capacity (MW)": "4.0",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=634315&dbid=0&repo=AirQuality"
+      ],
+      "Status Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=634315&dbid=0&repo=AirQuality"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=634315&dbid=0&repo=AirQuality"
+      ],
+      "Capacity Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=634315&dbid=0&repo=AirQuality"
+      ],
+      "Captive Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=634315&dbid=0&repo=AirQuality"
+      ],
+      "Backup Power Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=634315&dbid=0&repo=AirQuality"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=634315&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Compass Datacenters CLT I construction permit application 4900350.26A dated April 20, 2026 (received April 2026), prepared by Trinity Consultants. Section 2 and Appendix B list 200 main generators (CAT 3516C, 2,000 kW, 40 per building), 5 support generators of 800 kW and 5 of 500 kW."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "April",
+       "sources": [
+        "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=634315&dbid=0&repo=AirQuality"
+       ]
+      }
+     ],
+     "researcher_notes": "Appendix B: Total Number of Support Generators (800-kW) 5 generators; Section 2 table: CAT C27 800 kW, 5 (1 per building)."
+    },
+    {
+     "unit_name": "S500",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "5",
+      "Capacity Per Engine": "0.5",
+      "Capacity (MW)": "2.5",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=634315&dbid=0&repo=AirQuality"
+      ],
+      "Status Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=634315&dbid=0&repo=AirQuality"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=634315&dbid=0&repo=AirQuality"
+      ],
+      "Capacity Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=634315&dbid=0&repo=AirQuality"
+      ],
+      "Captive Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=634315&dbid=0&repo=AirQuality"
+      ],
+      "Backup Power Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=634315&dbid=0&repo=AirQuality"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=634315&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Compass Datacenters CLT I construction permit application 4900350.26A dated April 20, 2026 (received April 2026), prepared by Trinity Consultants. Section 2 and Appendix B list 200 main generators (CAT 3516C, 2,000 kW, 40 per building), 5 support generators of 800 kW and 5 of 500 kW."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "April",
+       "sources": [
+        "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=634315&dbid=0&repo=AirQuality"
+       ]
+      }
+     ],
+     "researcher_notes": "Appendix B: Total Number of Support Generators (500-kW) 5 generators; Section 2 table: CAT C15 500 kW, 5 (1 per building)."
+    }
+   ],
+   "record_id": "us-nc:new:compass-statesville-data-center-power-station"
+  },
+  {
+   "plant_name": "CyrusOne Durham Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "Local area (taluk, county)": "Durham",
+    "City": "Durham",
+    "Other Name(s)": "CyrusOne RTP Data Center",
+    "State/Province": "North Carolina",
+    "Latitude": "35.92665",
+    "Longitude": "-78.8853",
+    "Location accuracy": "approximate",
+    "Owner(s)": "CyrusOne [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=35.92665,-78.8853"
+    ],
+    "links": [
+     "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=583015&dbid=0&repo=AirQuality",
+     "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577294&dbid=0&repo=AirQuality",
+     "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=448765&dbid=0&repo=AirQuality"
+    ],
+    "Owners Data Source": [
+     "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=583015&dbid=0&repo=AirQuality"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=35.92665,-78.8853",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Google Maps pin at 35.92665, -78.8853. Coordinates are the Northeast Creek Parkway street in Durham (27713) from a street search; the exact building is not placed."
+    },
+    {
+     "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=583015&dbid=0&repo=AirQuality",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Division of Air Quality permit applicability determination 4328 of November 3, 2025 for CyrusOne at 2223 North East Creek Parkway, Durham: nine units of 3,000 kW, eighteen of 2,250 kW and one of 1,500 kW exist, and one more 2,250 kW unit is to be added. The site is exempt from an air permit as an emergency generator facility."
+    },
+    {
+     "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=448765&dbid=0&repo=AirQuality",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "CyrusOne letter of September 13, 2023 adding four 2,250 kW generators to nine existing 3,000 kW engines."
+    },
+    {
+     "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577294&dbid=0&repo=AirQuality",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "CyrusOne letter of April 22, 2024 to the Division of Air Quality, adding fourteen 2,250 kW generators and one house generator to nine 3,000 kW and four 2,250 kW engines already there."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "2025",
+     "period": "November",
+     "sources": [
+      "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=583015&dbid=0&repo=AirQuality"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the determination letters and the annual report; the first generators date from before 2023 but no start year is stated."
+   },
+   "researcher_notes": "The permit records had two CyrusOne entries for Durham (facility numbers 3200000 and 3200389); both are the same site at 2223 North East Creek Parkway. DAQ exempts the site from an air permit, so there is no permit table, but three CyrusOne letters and one DAQ determination give the generator counts: 9 x 3,000 kW, 18 x 2,250 kW, 1 x 1,500 kW now, one more 2,250 kW planned. Sum 71.25 MW. The records show an annual report of February 2026 that confirms the fleet is in service; its generator table did not read cleanly, so the counts rest on the November 2025 determination. The pin is the street, not the building.",
+   "action": "Create the plant with four unit rows. Capacities sum to 71.25 MW.",
+   "units": [
+    {
+     "unit_name": "E3000",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "9",
+      "Capacity Per Engine": "3.0",
+      "Capacity (MW)": "27.0",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=583015&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=448765&dbid=0&repo=AirQuality"
+      ],
+      "Status Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=583015&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=448765&dbid=0&repo=AirQuality"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=583015&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=448765&dbid=0&repo=AirQuality"
+      ],
+      "Capacity Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=583015&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=448765&dbid=0&repo=AirQuality"
+      ],
+      "Captive Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=583015&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=448765&dbid=0&repo=AirQuality"
+      ],
+      "Backup Power Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=583015&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=448765&dbid=0&repo=AirQuality"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=583015&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Division of Air Quality permit applicability determination 4328 of November 3, 2025 for CyrusOne at 2223 North East Creek Parkway, Durham: nine units of 3,000 kW, eighteen of 2,250 kW and one of 1,500 kW exist, and one more 2,250 kW unit is to be added. The site is exempt from an air permit as an emergency generator facility."
+      },
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=448765&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "CyrusOne letter of September 13, 2023 adding four 2,250 kW generators to nine existing 3,000 kW engines."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2025",
+       "period": "November",
+       "sources": [
+        "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=583015&dbid=0&repo=AirQuality"
+       ]
+      }
+     ],
+     "researcher_notes": "2025 determination: nine units rated at 3,000 kilowatts each. 9 x 3.0 = 27.0 MW."
+    },
+    {
+     "unit_name": "E2250",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "18",
+      "Capacity Per Engine": "2.25",
+      "Capacity (MW)": "40.5",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=583015&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577294&dbid=0&repo=AirQuality"
+      ],
+      "Status Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=583015&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577294&dbid=0&repo=AirQuality"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=583015&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577294&dbid=0&repo=AirQuality"
+      ],
+      "Capacity Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=583015&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577294&dbid=0&repo=AirQuality"
+      ],
+      "Captive Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=583015&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577294&dbid=0&repo=AirQuality"
+      ],
+      "Backup Power Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=583015&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577294&dbid=0&repo=AirQuality"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=583015&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Division of Air Quality permit applicability determination 4328 of November 3, 2025 for CyrusOne at 2223 North East Creek Parkway, Durham: nine units of 3,000 kW, eighteen of 2,250 kW and one of 1,500 kW exist, and one more 2,250 kW unit is to be added. The site is exempt from an air permit as an emergency generator facility."
+      },
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577294&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "CyrusOne letter of April 22, 2024 to the Division of Air Quality, adding fourteen 2,250 kW generators and one house generator to nine 3,000 kW and four 2,250 kW engines already there."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2025",
+       "period": "November",
+       "sources": [
+        "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=583015&dbid=0&repo=AirQuality"
+       ]
+      }
+     ],
+     "researcher_notes": "2025 determination: eighteen units rated at 2,250 kilowatts. 18 x 2.25 = 40.5 MW (four added in 2023, fourteen planned in 2024)."
+    },
+    {
+     "unit_name": "E1500",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "1",
+      "Capacity Per Engine": "1.5",
+      "Capacity (MW)": "1.5",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=583015&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577294&dbid=0&repo=AirQuality"
+      ],
+      "Status Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=583015&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577294&dbid=0&repo=AirQuality"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=583015&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577294&dbid=0&repo=AirQuality"
+      ],
+      "Capacity Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=583015&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577294&dbid=0&repo=AirQuality"
+      ],
+      "Captive Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=583015&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577294&dbid=0&repo=AirQuality"
+      ],
+      "Backup Power Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=583015&dbid=0&repo=AirQuality",
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577294&dbid=0&repo=AirQuality"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=583015&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Division of Air Quality permit applicability determination 4328 of November 3, 2025 for CyrusOne at 2223 North East Creek Parkway, Durham: nine units of 3,000 kW, eighteen of 2,250 kW and one of 1,500 kW exist, and one more 2,250 kW unit is to be added. The site is exempt from an air permit as an emergency generator facility."
+      },
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577294&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "CyrusOne letter of April 22, 2024 to the Division of Air Quality, adding fourteen 2,250 kW generators and one house generator to nine 3,000 kW and four 2,250 kW engines already there."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2025",
+       "period": "November",
+       "sources": [
+        "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=583015&dbid=0&repo=AirQuality"
+       ]
+      }
+     ],
+     "researcher_notes": "2025 determination: one unit rated at 1,500 kilowatts (the house generator)."
+    },
+    {
+     "unit_name": "N2250",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "1",
+      "Capacity Per Engine": "2.25",
+      "Capacity (MW)": "2.25",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=583015&dbid=0&repo=AirQuality"
+      ],
+      "Status Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=583015&dbid=0&repo=AirQuality"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=583015&dbid=0&repo=AirQuality"
+      ],
+      "Capacity Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=583015&dbid=0&repo=AirQuality"
+      ],
+      "Captive Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=583015&dbid=0&repo=AirQuality"
+      ],
+      "Backup Power Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=583015&dbid=0&repo=AirQuality"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=583015&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Division of Air Quality permit applicability determination 4328 of November 3, 2025 for CyrusOne at 2223 North East Creek Parkway, Durham: nine units of 3,000 kW, eighteen of 2,250 kW and one of 1,500 kW exist, and one more 2,250 kW unit is to be added. The site is exempt from an air permit as an emergency generator facility."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2025",
+       "period": "November",
+       "sources": [
+        "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=583015&dbid=0&repo=AirQuality"
+       ]
+      }
+     ],
+     "researcher_notes": "2025 determination: the facility would add one more 2,250 kilowatt unit."
+    }
+   ],
+   "record_id": "us-nc:new:cyrusone-durham-data-center-power-station"
+  },
+  {
+   "plant_name": "Enovum Madison Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "Local area (taluk, county)": "Rockingham",
+    "City": "Madison",
+    "Other Name(s)": "Enovum Data Centers Madison; White Fiber Madison",
+    "State/Province": "North Carolina",
+    "Latitude": "36.40124",
+    "Longitude": "-79.98696",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Enovum Data Centers [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=36.40124,-79.98696"
+    ],
+    "links": [
+     "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656176&dbid=0&repo=AirQuality",
+     "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=648195&dbid=0&repo=AirQuality"
+    ],
+    "Owners Data Source": [
+     "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656176&dbid=0&repo=AirQuality"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=36.40124,-79.98696",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Google Maps pin at 36.40124, -79.98696. Coordinates are a street address search for 805 Island Drive, Madison (house level match)."
+    },
+    {
+     "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656176&dbid=0&repo=AirQuality",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Enovum Data Centers letter of May 18, 2026 to the Division of Air Quality (received May 28, 2026) asking for a permit applicability determination for the former Unifi plant at 805 Island Drive, Madison. It specifies 24 stand-by diesel generators of 3 MW each, Cummins C3000-D6e, 21 with a 78 liter engine and 3 with a 96 liter engine."
+    },
+    {
+     "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=648195&dbid=0&repo=AirQuality",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Division of Air Quality determination 4450 of July 9, 2026: the facility qualifies for the emergency generator permit exemption."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "July",
+     "sources": [
+      "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=648195&dbid=0&repo=AirQuality"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the request letter and the determination; neither gives an in-service date."
+   },
+   "researcher_notes": "The harvester found only letters for this site and no generator count. The request letter says 24 diesel stand-by generators of 3 MW each (72 MW) for a first phase of about 50 MW from Duke Energy. A possible second phase would repeat the design and the letter tested a further 50 MW of generation in its emissions math, but no second phase is committed, so it is not counted. The Division of Air Quality exempted the site from an air permit on July 9, 2026. Entity lookup found no entity named Enovum Data Centers; White Fiber is named in the letter as the buyer in 2025.",
+   "action": "Create the plant with one unit row of 72.0 MW.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "24",
+      "Capacity Per Engine": "3.0",
+      "Capacity (MW)": "72.0",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656176&dbid=0&repo=AirQuality"
+      ],
+      "Status Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656176&dbid=0&repo=AirQuality"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656176&dbid=0&repo=AirQuality"
+      ],
+      "Capacity Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656176&dbid=0&repo=AirQuality"
+      ],
+      "Captive Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656176&dbid=0&repo=AirQuality"
+      ],
+      "Backup Power Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656176&dbid=0&repo=AirQuality"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656176&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Enovum Data Centers letter of May 18, 2026 to the Division of Air Quality (received May 28, 2026) asking for a permit applicability determination for the former Unifi plant at 805 Island Drive, Madison. It specifies 24 stand-by diesel generators of 3 MW each, Cummins C3000-D6e, 21 with a 78 liter engine and 3 with a 96 liter engine."
+      },
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=648195&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Division of Air Quality determination 4450 of July 9, 2026: the facility qualifies for the emergency generator permit exemption."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "July",
+       "sources": [
+        "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=648195&dbid=0&repo=AirQuality"
+       ]
+      }
+     ],
+     "researcher_notes": "Letter, summary and Generator Specification sections: 24 generators of 3 MW each. 24 x 3.0 = 72.0 MW."
+    }
+   ],
+   "record_id": "us-nc:new:enovum-madison-data-center-power-station"
+  },
+  {
+   "plant_name": "T5 Kings Mountain Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "Local area (taluk, county)": "Cleveland",
+    "City": "Kings Mountain",
+    "Other Name(s)": "T5 at Charlotte II",
+    "State/Province": "North Carolina",
+    "Latitude": "35.2459",
+    "Longitude": "-81.341",
+    "Location accuracy": "approximate",
+    "Owner(s)": "T5 Data Centers [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=35.2459,-81.341"
+    ],
+    "links": [
+     "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=603874&dbid=0&repo=AirQuality"
+    ],
+    "Owners Data Source": [
+     "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=603874&dbid=0&repo=AirQuality"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=35.2459,-81.341",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Google Maps pin at 35.2459, -81.341. Coordinates are the center of Kings Mountain, North Carolina; the site is on Riverside Court and is not placed more closely."
+    },
+    {
+     "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=603874&dbid=0&repo=AirQuality",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "T5 Data Centers Kings Mountain, Charlotte II, LP, 131 Riverside Court, Kings Mountain. The January 30, 2026 letter to the Division of Air Quality says the facility has ten emergency standby generators and used 14,843 gallons of diesel in 2025, permit exempt."
+    }
+   ],
+   "tier": "low",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "2026",
+     "period": "January",
+     "sources": [
+      "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=603874&dbid=0&repo=AirQuality"
+     ]
+    }
+   ],
+   "not_found": {
+    "Capacity (MW)": "Searched the 2020 to 2026 annual generator reports, the 2019 and 2021 violation notices and the Division of Air Quality records; none gives a generator rating.",
+    "Start year": "Searched the same reports; the first report is for 2019 and gives no start year."
+   },
+   "researcher_notes": "The site is exempt from an air permit, so no document lists generator ratings. The annual reports state counts: six generators in 2023 and 2024, ten in the January 2026 letter, and a 2021 violation notice that speaks of ten generators at 121 Riverside Court and four at 131 Riverside Court. No document gives a rating, so the capacity is blank. News and data center directories name 120 to 180 MW of utility power for the campus, which suggests a fleet well above 50 MW, but those are not used as evidence. Entity lookup found no entity named T5 Data Centers.",
+   "action": "Create the plant with one unit row, capacity blank, ten engines. Check the rating with T5 or the county.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "10",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=603874&dbid=0&repo=AirQuality"
+      ],
+      "Status Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=603874&dbid=0&repo=AirQuality"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=603874&dbid=0&repo=AirQuality"
+      ],
+      "Capacity Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=603874&dbid=0&repo=AirQuality"
+      ],
+      "Captive Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=603874&dbid=0&repo=AirQuality"
+      ],
+      "Backup Power Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=603874&dbid=0&repo=AirQuality"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=603874&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "T5 Data Centers Kings Mountain, Charlotte II, LP, 131 Riverside Court, Kings Mountain. The January 30, 2026 letter to the Division of Air Quality says the facility has ten emergency standby generators and used 14,843 gallons of diesel in 2025, permit exempt."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2026",
+       "period": "January",
+       "sources": [
+        "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=603874&dbid=0&repo=AirQuality"
+       ]
+      }
+     ],
+     "researcher_notes": "Letter of January 30, 2026: the facility currently has ten (10) emergency standby generators, number 03/2300396, permit exempt. No rating is given."
+    }
+   ],
+   "record_id": "us-nc:new:t5-kings-mountain-data-center-power-station"
+  },
+  {
+   "plant_name": "Duke Energy Progress Novo Nordisk Clayton power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "Local area (taluk, county)": "Johnston",
+    "City": "Clayton",
+    "Other Name(s)": "Novo Nordisk Clayton emergency generators",
+    "State/Province": "North Carolina",
+    "Latitude": "35.61175",
+    "Longitude": "-78.40485",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Duke Energy Progress [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=35.61175,-78.40485"
+    ],
+    "links": [
+     "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality"
+    ],
+    "Owners Data Source": [
+     "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=35.61175,-78.40485",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Google Maps pin at 35.61175, -78.40485. Coordinates are the Division of Air Quality active permit list row for facility 5100226 at 638 GLP One Way, Clayton."
+    },
+    {
+     "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Division of Air Quality application review for permit 10859R00, issued September 18, 2025, Duke Energy Progress Novo Nordisk, 638 GLP One Way, Clayton. Section 5 table 5.1 lists 30 diesel emergency generators ES-1 to ES-30; 17 exist and 13 are to be installed in 2025."
+    }
+   ],
+   "tier": "medium",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "2025",
+     "period": "September",
+     "sources": [
+      "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the application review and the permit; the 17 existing generators have no stated start year."
+   },
+   "researcher_notes": "Duke Energy Progress owns and runs 30 diesel emergency generators that back up the Novo Nordisk drug factory in Clayton, under its own Title V permit 10859R00. Sum of the ratings in the permit tables: 4.375 + 2.4 + 3.0 + 3.5 + 1.75 + 1.8 + 22.5 + 12.0 = 51.325 MW, just above the 50 MW threshold. The review says 17 generators already stand and 13 more were to be installed in 2025, but it does not say which engines are which, so every row is set to operating. The total sits close to the threshold, so a reviewer should confirm that the plant is in scope as an emergency fleet for an industrial customer. Captive and backup fields are left off because the contract for this record drops them.",
+   "action": "Create the plant with eight unit rows. Capacities sum to 51.325 MW. Confirm it belongs in the tracker.",
+   "units": [
+    {
+     "unit_name": "ES1-7",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "7",
+      "Capacity Per Engine": "0.625",
+      "Capacity (MW)": "4.375"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality"
+      ],
+      "Status Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality"
+      ],
+      "Capacity Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Division of Air Quality application review for permit 10859R00, issued September 18, 2025, Duke Energy Progress Novo Nordisk, 638 GLP One Way, Clayton. Section 5 table 5.1 lists 30 diesel emergency generators ES-1 to ES-30; 17 exist and 13 are to be installed in 2025."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2025",
+       "period": "September",
+       "sources": [
+        "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality"
+       ]
+      }
+     ],
+     "researcher_notes": "Review table 5.1: ES-1 to ES-7, seven engines of 917 hp driving 625 kW generators."
+    },
+    {
+     "unit_name": "ES8-11",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "4",
+      "Capacity Per Engine": "0.6",
+      "Capacity (MW)": "2.4"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality"
+      ],
+      "Status Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality"
+      ],
+      "Capacity Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Division of Air Quality application review for permit 10859R00, issued September 18, 2025, Duke Energy Progress Novo Nordisk, 638 GLP One Way, Clayton. Section 5 table 5.1 lists 30 diesel emergency generators ES-1 to ES-30; 17 exist and 13 are to be installed in 2025."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2025",
+       "period": "September",
+       "sources": [
+        "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality"
+       ]
+      }
+     ],
+     "researcher_notes": "Review table 5.1: ES-8 to ES-11, four engines of 917 hp driving 600 kW generators."
+    },
+    {
+     "unit_name": "ES12-13",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "2",
+      "Capacity Per Engine": "1.5",
+      "Capacity (MW)": "3.0"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality"
+      ],
+      "Status Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality"
+      ],
+      "Capacity Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Division of Air Quality application review for permit 10859R00, issued September 18, 2025, Duke Energy Progress Novo Nordisk, 638 GLP One Way, Clayton. Section 5 table 5.1 lists 30 diesel emergency generators ES-1 to ES-30; 17 exist and 13 are to be installed in 2025."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2025",
+       "period": "September",
+       "sources": [
+        "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality"
+       ]
+      }
+     ],
+     "researcher_notes": "Review table 5.1: ES-12 and ES-13, 2,172 hp engines, 1,500 kW generators."
+    },
+    {
+     "unit_name": "ES14-15",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "2",
+      "Capacity Per Engine": "1.75",
+      "Capacity (MW)": "3.5"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality"
+      ],
+      "Status Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality"
+      ],
+      "Capacity Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Division of Air Quality application review for permit 10859R00, issued September 18, 2025, Duke Energy Progress Novo Nordisk, 638 GLP One Way, Clayton. Section 5 table 5.1 lists 30 diesel emergency generators ES-1 to ES-30; 17 exist and 13 are to be installed in 2025."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2025",
+       "period": "September",
+       "sources": [
+        "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality"
+       ]
+      }
+     ],
+     "researcher_notes": "Review table 5.1: ES-14 and ES-15, 2,520 hp engines, 1,750 kW generators."
+    },
+    {
+     "unit_name": "ES16",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "1",
+      "Capacity Per Engine": "1.75",
+      "Capacity (MW)": "1.75"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality"
+      ],
+      "Status Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality"
+      ],
+      "Capacity Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Division of Air Quality application review for permit 10859R00, issued September 18, 2025, Duke Energy Progress Novo Nordisk, 638 GLP One Way, Clayton. Section 5 table 5.1 lists 30 diesel emergency generators ES-1 to ES-30; 17 exist and 13 are to be installed in 2025."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2025",
+       "period": "September",
+       "sources": [
+        "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality"
+       ]
+      }
+     ],
+     "researcher_notes": "Review table 5.1: ES-16, 2,584 hp engine, 1,750 kW generator."
+    },
+    {
+     "unit_name": "ES17",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "1",
+      "Capacity Per Engine": "1.8",
+      "Capacity (MW)": "1.8"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality"
+      ],
+      "Status Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality"
+      ],
+      "Capacity Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Division of Air Quality application review for permit 10859R00, issued September 18, 2025, Duke Energy Progress Novo Nordisk, 638 GLP One Way, Clayton. Section 5 table 5.1 lists 30 diesel emergency generators ES-1 to ES-30; 17 exist and 13 are to be installed in 2025."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2025",
+       "period": "September",
+       "sources": [
+        "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality"
+       ]
+      }
+     ],
+     "researcher_notes": "Review table 5.1: ES-17, 2,520 hp engine, 1,800 kW generator."
+    },
+    {
+     "unit_name": "ES18-26",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "9",
+      "Capacity Per Engine": "2.5",
+      "Capacity (MW)": "22.5"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality"
+      ],
+      "Status Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality"
+      ],
+      "Capacity Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Division of Air Quality application review for permit 10859R00, issued September 18, 2025, Duke Energy Progress Novo Nordisk, 638 GLP One Way, Clayton. Section 5 table 5.1 lists 30 diesel emergency generators ES-1 to ES-30; 17 exist and 13 are to be installed in 2025."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2025",
+       "period": "September",
+       "sources": [
+        "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality"
+       ]
+      }
+     ],
+     "researcher_notes": "Review table 5.1: ES-18 to ES-26, nine 3,399 hp engines, 2,500 kW generators."
+    },
+    {
+     "unit_name": "ES27-30",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "4",
+      "Capacity Per Engine": "3.0",
+      "Capacity (MW)": "12.0"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality"
+      ],
+      "Status Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality"
+      ],
+      "Capacity Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Division of Air Quality application review for permit 10859R00, issued September 18, 2025, Duke Energy Progress Novo Nordisk, 638 GLP One Way, Clayton. Section 5 table 5.1 lists 30 diesel emergency generators ES-1 to ES-30; 17 exist and 13 are to be installed in 2025."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2025",
+       "period": "September",
+       "sources": [
+        "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality"
+       ]
+      }
+     ],
+     "researcher_notes": "Review table 5.1: ES-27 to ES-30, four 4,079 hp engines, 3,000 kW generators."
+    }
+   ],
+   "record_id": "us-nc:new:duke-energy-progress-novo-nordisk-clayton-power-station"
+  },
+  {
+   "plant_name": "Blewett Combustion Turbine power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "Local area (taluk, county)": "Anson",
+    "City": "Lilesville",
+    "Other Name(s)": "Blewett Falls combustion turbines",
+    "State/Province": "North Carolina",
+    "Latitude": "34.981853",
+    "Longitude": "-79.877033",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Duke Energy Progress [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=34.981853,-79.877033"
+    ],
+    "links": [
+     "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=520919&dbid=0&repo=AirQuality"
+    ],
+    "Owners Data Source": [
+     "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=520919&dbid=0&repo=AirQuality"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=34.981853,-79.877033",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Google Maps pin at 34.981853, -79.877033. Coordinates are the Division of Air Quality active permit list row for facility 0400032 at 2598 Power Plant Road, Lilesville."
+    },
+    {
+     "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=520919&dbid=0&repo=AirQuality",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Division of Air Quality permit review of November 8, 2024 for Duke Energy Progress Blewett, permit 06093R09: Blewett is an electricity generation plant which operates six 4 MW hydroelectric units and four 18 MW No. 2 fuel oil fired combustion turbines."
+    }
+   ],
+   "tier": "medium",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "2024",
+     "period": "November",
+     "sources": [
+      "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=520919&dbid=0&repo=AirQuality"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the 2024 permit and its review; the turbines are described as made after July 1, 1971 but no start year is stated."
+   },
+   "researcher_notes": "Four oil-fired combustion turbines of 18 MW each sit beside the Blewett Falls hydro plant in Anson County and are named in the November 2024 permit review as existing. They are not in GEM. They are a different site from the GEM plant Anson County generation facility (342 MW, six gas units). The permit does not give a start year; the turbines were made after July 1, 1971. Duke may retire them; no retirement date was found in the permit.",
+   "action": "Create the plant with one unit row of 72.0 MW. A start year and any retirement date still need a source.",
+   "units": [
+    {
+     "unit_name": "CT1-4",
+     "fields": {
+      "Fuel": "fossil liquids: fuel oil",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Number Of Engines": "4",
+      "Capacity Per Engine": "18.0",
+      "Capacity (MW)": "72.0"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=520919&dbid=0&repo=AirQuality"
+      ],
+      "Status Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=520919&dbid=0&repo=AirQuality"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=520919&dbid=0&repo=AirQuality"
+      ],
+      "Capacity Data Source": [
+       "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=520919&dbid=0&repo=AirQuality"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=520919&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Division of Air Quality permit review of November 8, 2024 for Duke Energy Progress Blewett, permit 06093R09: Blewett is an electricity generation plant which operates six 4 MW hydroelectric units and four 18 MW No. 2 fuel oil fired combustion turbines."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2024",
+       "period": "November",
+       "sources": [
+        "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=520919&dbid=0&repo=AirQuality"
+       ]
+      }
+     ],
+     "researcher_notes": "Review page 2 plant description and the equipment list: four 18 MW No. 2 fuel oil fired combustion turbines, ES-IC1 to ES-IC4. 4 x 18 = 72.0 MW."
+    }
+   ],
+   "record_id": "us-nc:new:blewett-combustion-turbine-power-station"
+  }
+ ],
+ "newunits": [],
+ "monitor": [
+  {
+   "plant_name": "NCMPA1 High Point Peaking Plant",
+   "gem_plant_id": "",
+   "watch_case": "not_committed",
+   "recheck_by": "2027-06",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "North Carolina Municipal Power Agency Number 1",
+   "capacity_mw": "244.0",
+   "refs": {
+    "links": [
+     "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=81886&dbid=0&repo=AirQuality"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=81886&dbid=0&repo=AirQuality",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Permit 10016R03 issued June 13, 2022 for the NC Municipal Power Agency No. 1 High Point Peaking Plant, Jamestown, Guilford County. Equipment list: ES-1 to ES-4 four simple cycle combustion turbines (55 MW), the same four at 61 MW, or ES-1 to ES-9 nine turbines of 25 MW, burning No. 2 fuel oil."
+    }
+   ],
+   "researcher_notes": "The permit allows peaking turbines in one of three layouts (4 x 55, 4 x 61 or 9 x 25 MW). The high end is 244 MW. No document found says the turbines were built or that construction is planned; the permit has been renewed since 2014. Searched the permit file, the active permit list and a web search for this plant. The plant is held until the agency's plans can be found. If the turbines exist, add them with the permit as source."
+  },
+  {
+   "plant_name": "NCMPA1 Gastonia Prime Power Park combustion turbines",
+   "gem_plant_id": "",
+   "watch_case": "not_committed",
+   "recheck_by": "2027-06",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "North Carolina Municipal Power Agency Number 1",
+   "capacity_mw": "244.0",
+   "refs": {
+    "links": [
+     "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=100668&dbid=0&repo=AirQuality"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=100668&dbid=0&repo=AirQuality",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Permit 09878T05 issued March 10, 2022 for the Gastonia Prime Power Park, Dallas, Gaston County. Equipment list includes ES-10a to ES-13a four simple cycle combustion turbines (55 MW) and the same four at 61 MW, plus nine at 25 MW in two sets, beside the six diesel generators of 2,250 kW and 1,825 kW that make up the operating 11.8 MW park."
+    }
+   ],
+   "researcher_notes": "The built park is six diesel generators (about 11.8 MW) and is below the threshold. The permit also lists combustion turbines of 55, 61 and 25 MW that no source shows as built. The high end is four 61 MW turbines. The permit renewal of 2022 kept them, so recheck once the agency's plans are known."
+  },
+  {
+   "plant_name": "Quiet Data Centers Halifax Data Center",
+   "gem_plant_id": "",
+   "watch_case": "no_generation",
+   "recheck_by": "2027-06",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Quiet Data Centers Halifax Inc.",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://halifaxconc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=234,plainText=false)"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://halifaxconc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=234,plainText=false)",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Halifax County Board of Commissioners special meeting packet of September 14, 2026: development agreement with Quiet Data Centers Halifax Inc. and Project Halifax LLC for a data center on about 251 acres off Trestle Road, Enfield Township; at least $250,000,000 of taxable investment."
+    }
+   ],
+   "researcher_notes": "The agreement sells county land for a data center and sets investment and job targets. It names no generators, turbines or power plant. The county board tied 3 to 3 on a data center moratorium on November 16, 2026 and renewed the motion on December 7, 2026. Searched the agreement text for generat, on-site, natural gas, power plant and MW; none appears. Recheck when an air permit application or a power filing names generation."
+  }
+ ],
+ "qa": [
+  {
+   "gem_plant_id": "L100001083380",
+   "plant_name": "Google Lenoir Data Center power station",
+   "concern_type": "capacity",
+   "question": "Should the Google Lenoir capacity be lowered from 377.45 MW to about 359.7 MW to match the December 2025 permit renewal application?",
+   "finding": "The Title V renewal application 1400204.25B, filed December 11, 2025 for Tapaha Dynamics, LLC at Lenoir, says the company cut Building 4A from thirty-six to thirty-four 2,750 kW generators and from seven to zero 1,750 kW generators after permit T11. Removing two 2,750 kW and seven 1,750 kW generators takes 17.75 MW off the 377.45 MW in GEM, which gives 359.7 MW. The renewal has not been issued yet.",
+   "recommendation": "Keep 377.45 MW until the renewed permit is issued, then lower the capacity to the renewed permit's generator total (about 359.7 MW) and add the renewal to the Capacity Data Source.",
+   "researcher_notes": "Tapaha Dynamics is the name the Division of Air Quality uses for the Google Lenoir site (facility 1400204, permit 09733T11). The harvester listed it as a separate 6 MW site, which was wrong. The application's narrative section lists the reduced generator counts: thirty-four 2,750 kW, zero 1,750 kW, one 560 kW fire pump. The 560 kW house generator is not counted in GEM's 377.45 MW.",
+   "refs": [
+    "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=591517&dbid=0&repo=AirQuality"
+   ],
+   "verifications": [
+    {
+     "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=591517&dbid=0&repo=AirQuality",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Title V renewal application narrative, the paragraph beginning 'Subsequent to issuance of Permit 09733T11', and the paragraph 'The reduction of two (2) 2,750 kilowatt generators, seven (7) 1,750 kilowatt generators'."
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "",
+   "plant_name": "Davie-Davidson Combined-Cycle Project",
+   "concern_type": "status",
+   "question": "Should the Davie-Davidson Combined-Cycle Project move from announced to pre-construction now that Duke has filed an air permit application?",
+   "finding": "Duke Energy Carolinas filed a greenfield PSD air permit application (3000075.26A, dated October 2026) for the Davie County Combined Cycle Power Plant: four GE 7HA.03 turbines of 450 MW each in two combined-cycle power blocks, in service June 2032 and January 2033, with an on-site LNG facility, and construction expected to start in early 2028. Davie County's November 2, 2026 packet records public comments on this plant.",
+   "recommendation": "Look up the GEM plant L-number for Davie-Davidson, change both unit statuses to pre-construction citing the application, and check each unit's capacity against the application's two power blocks (four 450 MW turbines plus steam turbines).",
+   "researcher_notes": "Source is the Duke application text, section 2.3, 'Description of Proposed Project and Emissions Controls'. The application's cover page says Davie County Combined Cycle Power Plant, and the county packet speaks of Duke Energy's proposed combined-cycle plant. No GEM id is given here because the plants agent holds the GEM plant record.",
+   "refs": [
+    "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=668420&dbid=0&repo=AirQuality",
+    "https://davieconc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4434,plainText=false)"
+   ],
+   "verifications": [
+    {
+     "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=668420&dbid=0&repo=AirQuality",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Permit application section 2.3: four advanced-class General Electric 7HA.03 combustion turbines, nominal capacity of 450 megawatts (MW) each; construction early 2028, power blocks in service June 2032 and January 2033."
+    },
+    {
+     "url": "https://davieconc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4434,plainText=false)",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Davie County Board of Commissioners packet, public comment items 2 and 3: Duke Energy's proposed combined-cycle plant allowed by right on residential-agricultural land."
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "sources": {
+   "daq-edocs": {
+    "status": "searched",
+    "how": "Scripted the Laserfiche records system with the harvester's session client (facility ID and facility name searches), listed every document for each lead, and downloaded and read the permits, reviews, applications and determination letters. Name searches covered data center, datacenter, Amazon, Apple, Microsoft, Google, Meta, Facebook, QTS, T5, Compass, CyrusOne, Natelli, NetZero, Kingsboro, Tarboro, Digital Realty, Switch and others.",
+    "found": "Five data center fleets the harvester had misread or skipped (Amazon Hamlet 1,618.65 MW, Apple Maiden 223.5 MW, Microsoft Conover 136.0 MW, Maiden and Newton 60.5 MW each, Compass Statesville 406.5 MW), three more from exemption letters (CyrusOne Durham 71.25 MW, Enovum Madison 72.0 MW, T5 Kings Mountain with no rating), a Duke emergency fleet at Novo Nordisk (51.325 MW) and Duke's Blewett oil turbines (72.0 MW). Google Lenoir appears under the name Tapaha Dynamics.",
+    "read": [
+     "https://edocs.deq.nc.gov/AirQuality/",
+     "scopes/us-nc/work/permits/_unmatched.md",
+     "batches/us-nc/harvest/facilities.json"
+    ],
+    "date": "2026-12-10"
+   },
+   "daq-aapa-active": {
+    "status": "searched",
+    "how": "Read the active permit list workbook for the coordinates, addresses and permit numbers of every lead facility.",
+    "found": "Coordinates for the Amazon, Apple, Microsoft, Blewett, Novo Nordisk and Google Lenoir facilities.",
+    "read": [
+     "https://files.nc.gov/deq/Air%20Quality/permits/aapa_reports/all_permitted.xlsx"
+    ],
+    "date": "2026-12-10"
+   },
+   "daq-aapa-pending": {
+    "status": "searched",
+    "how": "Read the applications under review workbook (364 rows) for data center, power and generator names.",
+    "found": "Compass Datacenters CLT I (4900350.26A) and Duke's Davie County combined cycle (3000075.26A, PSD greenfield) are the new gas, oil or engine projects. No NetZero, New Hill or Kingsboro application is on the list.",
+    "read": [
+     "https://files.nc.gov/deq/Air%20Quality/permits/aapa_reports/aapa.xlsx"
+    ],
+    "date": "2026-12-10"
+   },
+   "daq-notices": {
+    "status": "searched",
+    "how": "Read the harvester's notice list and checked each data center and power facility against the records system by name.",
+    "found": "The notice feed holds only permits that went to public notice. The Amazon, Compass and Davie projects reached the records system first.",
+    "read": [
+     "scopes/us-nc/work/permits/_notices.md"
+    ],
+    "date": "2026-12-10"
+   },
+   "data-centers": {
+    "status": "searched",
+    "how": "Read each site's permit or exemption letter in full, counted generators from the equipment tables myself and summed nameplate. Name searches of the records system for other operators.",
+    "found": "Nine adds from permits or letters, one watch item (Halifax, no generation named), and five GEM sites checked.",
+    "read": [
+     "batches/us-nc/briefs/_data_centers.md",
+     "scopes/us-nc/work/permits/_data_centers.json"
+    ],
+    "date": "2026-12-10"
+   },
+   "local-records": {
+    "status": "searched",
+    "how": "Read the harvest's six bodies, then repaired the Legistar reads and read by hand: Wake County and Gaston County Legistar (exact client names wake and gaston with file addresses on wake.legistar1.com and gaston.legistar1.com, 160 and 29 files since 2025), Davie and Cumberland counties, the cities of Lenoir and Goldsboro, Caldwell and Halifax counties and Wayne County (CivicClerk tenants, files since 2025 searched for data center, generator, turbine, power plant and moratorium words). Catawba, Cleveland, Gastonia, Hamlet and Anson counties and Greenville, New Hanover County and Roanoke Rapids could not be opened; every route tried is in the access ledger.",
+    "found": "Richmond County, December 7, 2026 packet: a public petition of about 2,000 names asks for a one-year data center moratorium. Davie County, November 2, 2026 packet: residents speak against Duke's combined cycle plant allowed by right, and a data center advisory committee meets. Cumberland County, October 20 and November 16, 2026: a data center zoning amendment with a separate class for on-site power generation and a moratorium extension hearing. Halifax County, September 14, 2026: development agreement with Quiet Data Centers Halifax Inc. (no generation named); moratorium motion tied 3 to 3 on November 16 and renewed December 7. Goldsboro, December 14, 2026: draft data center ordinance. Wayne and Caldwell and Lenoir: nothing on a gas, oil or data center generation project. Wake and Gaston: nothing on New Hill, Natelli, Vitis or Gastonia Energy Center in the 2025 to 2026 agendas and minutes.",
+    "read": [
+     "https://www.richmondnc.com/AgendaCenter/ViewFile/Agenda/_12072026-437",
+     "https://davieconc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4434,plainText=false)",
+     "https://cumberlandconc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=10510,plainText=false)",
+     "https://wake.legistar1.com/wake/meetings/2026/12/6260_A_Board_of_Commissioners_26-12-07_Meeting_Agenda.pdf",
+     "https://halifaxconc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=234,plainText=false)",
+     "https://goldsboronc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1184,plainText=false)",
+     "batches/us-nc/harvest/local_records.json"
+    ],
+    "date": "2026-12-10"
+   }
+  },
+  "queues": {},
+  "ids_followup": {},
+  "data_centers": {
+   "amazon-hamlet": {
+    "decision": "add",
+    "note": "Permit 10894R00 and its review (August 28, 2026) list 588 Type A generators of 2,750 ekW plus 4 smaller ones: 1,618.65 MW. The harvester's 4.4 MW was a miscount.",
+    "checked": "2026-12-10",
+    "record_id": "us-nc:new:amazon-hamlet-data-center-power-station"
+   },
+   "compass-stateville": {
+    "decision": "add",
+    "note": "Application 4900350.26A lists 200 main generators of 2,000 kW and 10 support generators: 406.5 MW. The harvester's 4.0 MW came from part of the table.",
+    "checked": "2026-12-10",
+    "record_id": "us-nc:new:compass-statesville-data-center-power-station"
+   },
+   "cyrusone-durham": {
+    "decision": "add",
+    "note": "No air permit (exempt) but a Division of Air Quality determination of November 3, 2025 and CyrusOne letters give 9 x 3,000 kW, 18 x 2,250 kW, 1 x 1,500 kW and one more 2,250 kW planned: 71.25 MW.",
+    "checked": "2026-12-10",
+    "record_id": "us-nc:new:cyrusone-durham-data-center-power-station"
+   },
+   "cyrusone-durham-2": {
+    "decision": "add",
+    "note": "Same site as cyrusone-durham: facility numbers 3200000 and 3200389 both describe 2223 North East Creek Parkway, Durham. One record covers both.",
+    "checked": "2026-12-10",
+    "record_id": "us-nc:new:cyrusone-durham-data-center-power-station"
+   },
+   "microsoft-conover": {
+    "decision": "add",
+    "note": "Permit 10824R01 (October 6, 2026) lists CLT04 and CLT05 generators: 45 x 3,000 ekW plus 2 x 500 ekW, 136.0 MW. The harvester found no generators.",
+    "checked": "2026-12-10",
+    "record_id": "us-nc:new:microsoft-conover-data-center-power-station"
+   },
+   "microsoft-maiden": {
+    "decision": "add",
+    "note": "Permit 10849R00 lists 20 x 3,000 ekW and 1 x 500 ekW: 60.5 MW.",
+    "checked": "2026-12-10",
+    "record_id": "us-nc:new:microsoft-maiden-data-center-power-station"
+   },
+   "microsoft-newton": {
+    "decision": "add",
+    "note": "Permit 10850R00 lists 20 x 3,000 ekW and 1 x 500 ekW: 60.5 MW.",
+    "checked": "2026-12-10",
+    "record_id": "us-nc:new:microsoft-newton-data-center-power-station"
+   },
+   "apple-inc-maiden": {
+    "decision": "add",
+    "note": "Permit 10040R07 lists generators G1 to G75: 24 x 2,250 kW, 4 x 2,500 kW, 19 x 2,500 kW and 28 x 4,000 kW, 223.5 MW. The harvester found no generators.",
+    "checked": "2026-12-10",
+    "record_id": "us-nc:new:apple-maiden-data-center-power-station"
+   },
+   "tapaha-dynamics-lenoir": {
+    "decision": "already_in_gem",
+    "note": "Tapaha Dynamics, LLC is the Division of Air Quality name for the Google Lenoir site (facility 1400204, permit 09733T11, 708 Lynhaven Drive). GEM holds it as L100001083380 at 377.45 MW. The newest application (1400204.25B) lowers the total to about 359.7 MW; a question is written.",
+    "checked": "2026-12-10",
+    "plant_id": "L100001083380"
+   },
+   "google-lenoir": {
+    "decision": "already_in_gem",
+    "note": "Permit 09733T11 (August 27, 2025) lists the fleet GEM sums to 377.45 MW; the renewal application of December 11, 2025 cuts it to about 359.7 MW. See the capacity question.",
+    "checked": "2026-12-10",
+    "plant_id": "L100001083380"
+   },
+   "natelli-investments-llc-new-hill": {
+    "decision": "already_in_gem",
+    "note": "No air permit, application or exemption letter exists in the Division of Air Quality records under Natelli, New Hill Digital Campus or a Wake County data center name (name searches returned nothing). Wake County Legistar agendas and minutes from 2025 to December 2026 name no New Hill project. GEM keeps the 80 engine, 240 MW entry.",
+    "checked": "2026-12-10",
+    "plant_id": "L100001083381"
+   },
+   "energy-storage-solutions-fayetteville": {
+    "decision": "already_in_gem",
+    "note": "No air permit, application or exemption letter under Energy Storage Solutions, NetZero or Fayetteville data center names in the Division of Air Quality records (name searches returned nothing). Cumberland County is writing a data center ordinance with a separate on-site generation class and a moratorium extension (October 20 and November 16, 2026). GEM keeps the entry.",
+    "checked": "2026-12-10",
+    "plant_id": "L100001080717"
+   },
+   "energy-storage-solutions-rocky-mount": {
+    "decision": "already_in_gem",
+    "note": "No air permit, application or exemption letter under Kingsboro, NetZero or Energy Storage Solutions in the Division of Air Quality records. GEM keeps the entry.",
+    "checked": "2026-12-10",
+    "plant_id": "L100001080716"
+   },
+   "energy-storage-solutions-tarboro": {
+    "decision": "already_in_gem",
+    "note": "No air permit, application or exemption letter under Tarboro, NetZero or Energy Storage Solutions in the Division of Air Quality records (190 Tarboro facility names read, none a data center). GEM keeps the entry.",
+    "checked": "2026-12-10",
+    "plant_id": "L100001080720"
+   },
+   "fidelity-real-estate-co-research-triangle-park": {
+    "decision": "below_threshold",
+    "note": "Registration of 2022 (exempt under rule 2Q .0903) lists six 2,000 kW and two 800 kW generators: 13.6 MW.",
+    "checked": "2026-12-10",
+    "summed_nameplate_mw": "13.6"
+   },
+   "t5-data-centers-kings-mountain": {
+    "decision": "add",
+    "note": "Exempt from an air permit. Annual letters give ten emergency generators in 2026 (six in 2023 and 2024) and no rating, so the capacity is blank.",
+    "checked": "2026-12-10",
+    "record_id": "us-nc:new:t5-kings-mountain-data-center-power-station"
+   }
+  },
+  "irp_plans": {}
+ },
+ "source_log": [
+  {
+   "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656329&dbid=0&repo=AirQuality",
+   "used_for": [
+    "permit or local record read"
+   ],
+   "outcome": "verified",
+   "note": "url_verifier.py passed on the expected value"
+  },
+  {
+   "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=645210&dbid=0&repo=AirQuality",
+   "used_for": [
+    "permit or local record read"
+   ],
+   "outcome": "verified",
+   "note": "url_verifier.py passed on the expected value"
+  },
+  {
+   "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656346&dbid=0&repo=AirQuality",
+   "used_for": [
+    "permit or local record read"
+   ],
+   "outcome": "verified",
+   "note": "url_verifier.py passed on the expected value"
+  },
+  {
+   "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=476300&dbid=0&repo=AirQuality",
+   "used_for": [
+    "permit or local record read"
+   ],
+   "outcome": "verified",
+   "note": "url_verifier.py passed on the expected value"
+  },
+  {
+   "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=384781&dbid=0&repo=AirQuality",
+   "used_for": [
+    "permit or local record read"
+   ],
+   "outcome": "verified",
+   "note": "url_verifier.py passed on the expected value"
+  },
+  {
+   "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=665960&dbid=0&repo=AirQuality",
+   "used_for": [
+    "permit or local record read"
+   ],
+   "outcome": "verified",
+   "note": "url_verifier.py passed on the expected value"
+  },
+  {
+   "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498905&dbid=0&repo=AirQuality",
+   "used_for": [
+    "permit or local record read"
+   ],
+   "outcome": "verified",
+   "note": "url_verifier.py passed on the expected value"
+  },
+  {
+   "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498761&dbid=0&repo=AirQuality",
+   "used_for": [
+    "permit or local record read"
+   ],
+   "outcome": "verified",
+   "note": "url_verifier.py passed on the expected value"
+  },
+  {
+   "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498908&dbid=0&repo=AirQuality",
+   "used_for": [
+    "permit or local record read"
+   ],
+   "outcome": "verified",
+   "note": "url_verifier.py passed on the expected value"
+  },
+  {
+   "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=498781&dbid=0&repo=AirQuality",
+   "used_for": [
+    "permit or local record read"
+   ],
+   "outcome": "verified",
+   "note": "url_verifier.py passed on the expected value"
+  },
+  {
+   "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=658524&dbid=0&repo=AirQuality",
+   "used_for": [
+    "permit or local record read"
+   ],
+   "outcome": "verified",
+   "note": "url_verifier.py passed on the expected value"
+  },
+  {
+   "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=634315&dbid=0&repo=AirQuality",
+   "used_for": [
+    "permit or local record read"
+   ],
+   "outcome": "verified",
+   "note": "url_verifier.py passed on the expected value"
+  },
+  {
+   "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=583015&dbid=0&repo=AirQuality",
+   "used_for": [
+    "permit or local record read"
+   ],
+   "outcome": "verified",
+   "note": "url_verifier.py passed on the expected value"
+  },
+  {
+   "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577294&dbid=0&repo=AirQuality",
+   "used_for": [
+    "permit or local record read"
+   ],
+   "outcome": "verified",
+   "note": "url_verifier.py passed on the expected value"
+  },
+  {
+   "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=603874&dbid=0&repo=AirQuality",
+   "used_for": [
+    "permit or local record read"
+   ],
+   "outcome": "verified",
+   "note": "url_verifier.py passed on the expected value"
+  },
+  {
+   "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=668420&dbid=0&repo=AirQuality",
+   "used_for": [
+    "permit or local record read"
+   ],
+   "outcome": "verified",
+   "note": "url_verifier.py passed on the expected value"
+  },
+  {
+   "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=648195&dbid=0&repo=AirQuality",
+   "used_for": [
+    "permit or local record read"
+   ],
+   "outcome": "verified",
+   "note": "url_verifier.py passed on the expected value"
+  },
+  {
+   "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=656176&dbid=0&repo=AirQuality",
+   "used_for": [
+    "permit or local record read"
+   ],
+   "outcome": "verified",
+   "note": "url_verifier.py passed on the expected value"
+  },
+  {
+   "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality",
+   "used_for": [
+    "permit or local record read"
+   ],
+   "outcome": "verified",
+   "note": "url_verifier.py passed on the expected value"
+  },
+  {
+   "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=520919&dbid=0&repo=AirQuality",
+   "used_for": [
+    "permit or local record read"
+   ],
+   "outcome": "verified",
+   "note": "url_verifier.py passed on the expected value"
+  },
+  {
+   "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=513832&dbid=0&repo=AirQuality",
+   "used_for": [
+    "permit or local record read"
+   ],
+   "outcome": "verified",
+   "note": "url_verifier.py passed on the expected value"
+  },
+  {
+   "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=81886&dbid=0&repo=AirQuality",
+   "used_for": [
+    "permit or local record read"
+   ],
+   "outcome": "verified",
+   "note": "url_verifier.py passed on the expected value"
+  },
+  {
+   "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=591517&dbid=0&repo=AirQuality",
+   "used_for": [
+    "permit or local record read"
+   ],
+   "outcome": "verified",
+   "note": "url_verifier.py passed on the expected value"
+  },
+  {
+   "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=448765&dbid=0&repo=AirQuality",
+   "used_for": [
+    "permit or local record read"
+   ],
+   "outcome": "verified",
+   "note": "url_verifier.py passed on the expected value"
+  },
+  {
+   "url": "https://cumberlandconc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=10510,plainText=false)",
+   "used_for": [
+    "permit or local record read"
+   ],
+   "outcome": "verified",
+   "note": "url_verifier.py passed on the expected value"
+  },
+  {
+   "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=637066&dbid=0&repo=AirQuality",
+   "used_for": [
+    "permit or local record read"
+   ],
+   "outcome": "verified",
+   "note": "url_verifier.py passed on the expected value"
+  },
+  {
+   "url": "https://davieconc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4434,plainText=false)",
+   "used_for": [
+    "permit or local record read"
+   ],
+   "outcome": "verified",
+   "note": "url_verifier.py passed on the expected value"
+  },
+  {
+   "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=100668&dbid=0&repo=AirQuality",
+   "used_for": [
+    "permit or local record read"
+   ],
+   "outcome": "verified",
+   "note": "url_verifier.py passed on the expected value"
+  },
+  {
+   "url": "https://wake.legistar1.com/wake/meetings/2026/12/6260_A_Board_of_Commissioners_26-12-07_Meeting_Agenda.pdf",
+   "used_for": [
+    "permit or local record read"
+   ],
+   "outcome": "verified",
+   "note": "url_verifier.py passed on the expected value"
+  },
+  {
+   "url": "https://www.richmondnc.com/AgendaCenter/ViewFile/Agenda/_12072026-437",
+   "used_for": [
+    "permit or local record read"
+   ],
+   "outcome": "verified",
+   "note": "url_verifier.py passed on the expected value"
+  },
+  {
+   "url": "https://halifaxconc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=234,plainText=false)",
+   "used_for": [
+    "permit or local record read"
+   ],
+   "outcome": "verified",
+   "note": "url_verifier.py passed on the expected value"
+  },
+  {
+   "url": "https://goldsboronc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1184,plainText=false)",
+   "used_for": [
+    "permit or local record read"
+   ],
+   "outcome": "verified",
+   "note": "url_verifier.py passed on the expected value"
+  }
+ ]
+}

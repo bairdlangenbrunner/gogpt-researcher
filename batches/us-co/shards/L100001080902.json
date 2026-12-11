@@ -1,0 +1,161 @@
+{
+ "meta": {
+  "plant_id": "L100001080902",
+  "plant_name": "Alamosa power station",
+  "state": "Colorado",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:53:42-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 5
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001090883",
+   "unit_name": "CT3",
+   "findings": {
+    "Latest Activity": {
+     "value": "Year: 2025, Month: 6, Day: 2",
+     "refs": [
+      "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": false
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Latest Activity:\n- The Berkeley Lab interconnection queue file at https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx lists Public Service Company of Colorado request 5RSC-2024-03, gas, 49.5 MW, county Alamosa, point of interconnection Alamosa 69 kV Substation, queued 2024-01-24, status withdrawn, withdrawn date 2025-06-02.\n- This is a later date than the October 11, 2024 date GEM shows, so it moves forward, not backward. It is more than a year old.\n- This Excel file cannot be text checked, so I read the row myself from the downloaded file. The row sizes match this 50 MW unit and the substation is in Alamosa, but the file does not name the plant."
+    },
+    "Status Detail": {
+     "value": "Dec 2026: The Berkeley Lab queue file shows a 49.5 MW gas interconnection request at the Alamosa 69 kV Substation, request 5RSC-2024-03, was withdrawn on June 2, 2025. No later report of the new unit was found.\n\nhttps://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+     "refs": [
+      "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": false
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "This is a new entry for the top of the box, from the withdrawn queue row described under Latest Activity."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.xcelenergy.com/staticfiles/xe-responsive/Company/Rates%20&%20Regulations/Clean%20Energy%20Plan%20Phase%20II%20Info%20Sheet%20Jan.%202024.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.xcelenergy.com/staticfiles/xe-responsive/Company/Rates%20&%20Regulations/Clean%20Energy%20Plan%20Phase%20II%20Info%20Sheet%20Jan.%202024.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power:\n- The Xcel Clean Energy Plan Phase II information sheet at https://www.xcelenergy.com/staticfiles/xe-responsive/Company/Rates%20&%20Regulations/Clean%20Energy%20Plan%20Phase%20II%20Info%20Sheet%20Jan.%202024.pdf, in the bullet that begins 'With the retirement of Xcel Energy's existing Alamosa combustion turbine in 2025', says the new 50 MW combustion turbine is to 'ensure reliable electric service in the San Luis Valley by backing up existing energy generation in the area'.\n- That is grid reliability duty for the utility, not backup power for a data center or one customer. I kept no. The word backing up is a reason to look at this value again if a person reads it differently."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Cancellation year"
+   ],
+   "notes": "I searched for the turbine make and model. The Xcel information sheet says only a 50 MW combustion turbine. The 2024 provisional study report from the Rocky Mountain study group at https://www.rmao.com/public/wtpp/Final_Studies/Provisional%20Study%20Report%20for%20PI-2024-4.pdf mentions a 28 MW dual-fuel unit, Bid 0986, but I could not find a turbine model in a document. The GE LM2500 in the earlier note is a guess and is not sourced, so the manufacturer stays 'not found'. The Colorado air permit index had no match. The federal EPA record shows only the two old units at 8073 Road 8 South, Alamosa."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001090883",
+   "concern_type": "Start year",
+   "question": "Should the 2026 start year on shelved Alamosa unit CT3 be cleared?",
+   "finding": "The unit is shelved inferred and the manual says shelved units carry no start year. A 49.5 MW gas request at the Alamosa substation was withdrawn on June 2, 2025 in the Berkeley Lab queue file at https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx. EIA still lists the two old Alamosa units as operating with retirement in December 2030.",
+   "recommendation": "Keep the status as shelved and clear the Start year. Add a note that the 2026 date came from the 2024 transmission study.",
+   "note": "The Clean Energy Plan information sheet at https://www.xcelenergy.com/staticfiles/xe-responsive/Company/Rates%20&%20Regulations/Clean%20Energy%20Plan%20Phase%20II%20Info%20Sheet%20Jan.%202024.pdf and an Alamosa Citizen story from December 2023 at https://www.alamosacitizen.com/xcel-plans-new-dual-fuel-natural-gas-plant-in-alamosa/ both describe a replacement for the old units. I found no filing, permit or news after 2024 showing work started.",
+   "refs": [
+    "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+    "https://www.xcelenergy.com/staticfiles/xe-responsive/Company/Rates%20&%20Regulations/Clean%20Energy%20Plan%20Phase%20II%20Info%20Sheet%20Jan.%202024.pdf",
+    "https://www.alamosacitizen.com/xcel-plans-new-dual-fuel-natural-gas-plant-in-alamosa/"
+   ],
+   "proposed_value": {
+    "Start year": ""
+   }
+  },
+  {
+   "gem_unit_id": "G100001090883",
+   "concern_type": "Status",
+   "question": "Is Alamosa CT3 now cancelled because its queue request was withdrawn?",
+   "finding": "The only recent hard fact is the withdrawal of request 5RSC-2024-03 on June 2, 2025 in the Berkeley Lab file at https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx. No document says the project was cancelled. The old units may be kept running as the 2024 study said.",
+   "recommendation": "Leave the status as shelved inferred. Recheck after the 2026 to 2028 Xcel resource filings, and cancel when a source says the replacement is dropped.",
+   "note": "The Sierra Club list shows planned, but that list is for reference only and I did not use it. I found no public document that shows the unit as active.",
+   "refs": [
+    "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+   "used_for": [
+    "Latest Activity",
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Loads. Row 5RSC-2024-03 read from the downloaded file."
+  },
+  {
+   "url": "https://www.xcelenergy.com/staticfiles/xe-responsive/Company/Rates%20&%20Regulations/Clean%20Energy%20Plan%20Phase%20II%20Info%20Sheet%20Jan.%202024.pdf",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Information sheet states a 50 MW combustion turbine for Alamosa."
+  },
+  {
+   "url": "https://www.alamosacitizen.com/xcel-plans-new-dual-fuel-natural-gas-plant-in-alamosa/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "December 2023 story on the planned dual-fuel plant."
+  },
+  {
+   "url": "https://www.rmao.com/public/wtpp/Final_Studies/Provisional%20Study%20Report%20for%20PI-2024-4.pdf",
+   "used_for": [
+    "Equipment Manufacturer/Model"
+   ],
+   "outcome": "not relevant",
+   "note": "Existing source. Does not give a turbine model."
+  },
+  {
+   "url": "https://alamosanews.com/article/xcel-to-replace-aging-alamosa-plant",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "dead",
+   "note": "Returned 404 through fetch.py on December 10, 2026. The Wayback Machine has a saved copy of December 20, 2023, read and listed below."
+  },
+  {
+   "url": "https://web.archive.org/web/20231220180633/https://alamosanews.com/article/xcel-to-replace-aging-alamosa-plant",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy of the Alamosa News story of December 12, 2023, 'Xcel to replace aging Alamosa plant'. Only the free first paragraph shows: Xcel will replace the two aging gas and oil turbines in Alamosa as part of its Clean Energy Plan. It adds nothing newer than the Alamosa Citizen story already read, so it is not cited."
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "meta": {
+  "plant_id": "L100000402068",
+  "plant_name": "Newgulf cogeneration power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T11:03:36-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403135",
+   "unit_name": "GEN1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant ID 50137, named 'Texas Gulf Sulphur' by EIA, Generator ID GEN1, shows Status '(OP) Operating', nameplate 101.9 MW, natural gas combustion turbine, operating April 1984, entity Wharton County Generation LLC, Wharton County, latitude 29.2639 and longitude -95.8997, the same point GEM holds. The workbook is a spreadsheet, so the page check only proves it loads. I read the row myself. I found no retirement, planned retirement or mothballing for this unit.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 1984,
+       "period": "April",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "the EIA-860M row gives operating month April 1984"
+      }
+     ]
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Backup Power: no document found that states it. EIA lists the plant under the independent power producer sector and does not carry the field."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000403135",
+   "concern_type": "Owner(s)",
+   "question": "Is NRG the holder of Wharton County Generation LLC?",
+   "finding": "The October 2026 EIA-860M row at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx names the entity Wharton County Generation LLC, not NRG. GEM lists NRG Energy Inc at 100 percent from an NRG first quarter 2025 results page.",
+   "recommendation": "Leave the owner as is unless a sale or ownership document names the holding company, then name that company.",
+   "note": "A web search for the plant found no source tying it to NRG's new TH Wharton units, which are in Harris County. The ERCOT request 24INR0605 (16.1 MW, synchronized February 2025) in the brief may be a new unit at this site, which I could not confirm.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026, plant 50137 GEN1."
+  },
+  {
+   "url": "https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933",
+   "used_for": [
+    "qa"
+   ],
+   "outcome": "blocked",
+   "note": "ERCOT report list not opened this run."
+  }
+ ]
+}

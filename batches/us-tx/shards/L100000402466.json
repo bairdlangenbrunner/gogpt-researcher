@@ -1,0 +1,128 @@
+{
+ "meta": {
+  "plant_id": "L100000402466",
+  "plant_name": "J Robert Massengale power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T10:57:29-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401677",
+   "unit_name": "MGL8",
+   "findings": {
+    "Status": {
+     "value": "retired",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://lubbocklights.com/what-happens-to-lubbocks-power-plants-we-have-answer-for-one-of-them/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://lubbocklights.com/what-happens-to-lubbocks-power-plants-we-have-answer-for-one-of-them/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "milestones": [
+      {
+       "status": "retired",
+       "year": 2023,
+       "period": "October",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "EIA-860M lists generators 6A, 7 and 8 as retired in October 2023"
+      }
+     ],
+     "note": "Status.\n\n- Open the EIA-860M file for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Retired sheet. Plant 3604, generators 6A (22 MW), 7 (22 MW) and 8 (40 MW), unit code MGL8, all show Retirement Month 10 and Retirement Year 2023. Together they are the 84 MW GEM holds for this unit.\n- A Lubbock Lights article from September 24, 2025 at https://lubbocklights.com/what-happens-to-lubbocks-power-plants-we-have-answer-for-one-of-them/ quotes a city spokesperson, Rose. The sentence reads \"Massengale is decommissioned as a power plant and is not currently in use.\"\n- Two separate publishers agree, so the status is retired."
+    },
+    "Retired year": {
+     "value": "2023",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Retired year. The Retired sheet of the October 2026 EIA-860M file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx shows Retirement Year 2023 for plant 3604 generators 6A, 7 and 8."
+    },
+    "Notes": {
+     "value": "RN100217678",
+     "refs": [
+      "https://data.texas.gov/resource/5eqq-7nad.json?ref_num_txt=RN100217678&$limit=5"
+     ],
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/5eqq-7nad.json?ref_num_txt=RN100217678&$limit=5",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the Texas Central Registry open data at https://data.texas.gov/resource/5eqq-7nad.json?ref_num_txt=RN100217678&$limit=5 and read the row. It gives regulated entity number RN100217678, named LUBBOCK POWER & LIGHT J ROBERT MASSENGALE STATION, at 402 Municipal Drive, Lubbock, Lubbock County. Add the line RN100217678 on top of Notes, which is blank today. The TCEQ site was down on December 10, 2026, so the open data was used."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Latest Activity"
+   ],
+   "notes": "All three generators of this block are retired in the EIA-860M file for October 2026, and the city confirms the plant is decommissioned. The month of October 2023 comes only from EIA. Backup Power: I looked for a document on whether the units served as backup and found nothing, and the units are retired, so the field stays blank. The Texas Central Registry open data lists entry RN100217678 (Lubbock Power and Light J Robert Massengale Station, 402 Municipal Drive, Lubbock County), which is now staged as a line for Notes."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026 loads; rows read with python."
+  },
+  {
+   "url": "https://lubbocklights.com/what-happens-to-lubbocks-power-plants-we-have-answer-for-one-of-them/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Quotes the city that Massengale is decommissioned."
+  },
+  {
+   "url": "https://www15.tceq.texas.gov/crpub/index.cfm",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "blocked",
+   "note": "TCEQ was down after its December 10, 2026 cyber incident. The page fetch gave HTTP 000 and no Wayback copy exists for the exact address. A person can file a TCEQ records request or retry when the site returns."
+  }
+ ]
+}

@@ -206,11 +206,31 @@ def url_index(tag: str) -> dict[str, tuple[str, str]]:
     return idx
 
 
+def is_pdf(p: Path) -> bool:
+    """A downloaded PDF: a .pdf file, or a file saved with no ending whose bytes start with %PDF- (South Carolina's
+    commission harvester saves filings under their bare names)."""
+    if not p.is_file():
+        return False
+    if p.suffix.lower() == ".pdf":
+        return True
+    if p.suffix:
+        return False
+    try:
+        with open(p, "rb") as f:
+            return f.read(5) == b"%PDF-"
+    except OSError:
+        return False
+
+
+def text_copy(p: Path) -> Path:
+    return p.with_suffix(".txt") if p.suffix else p.parent / (p.name + ".txt")
+
+
 def candidates(tag: str):
     for work in cache_roots(tag):
         for p in sorted(work.rglob("*")):
-            if p.is_file() and p.suffix.lower() == ".pdf":
-                txt = p.with_suffix(".txt")
+            if is_pdf(p):
+                txt = text_copy(p)
                 if txt.exists() and txt.stat().st_size > 0 and not not_text(txt):
                     yield p, txt
 
@@ -233,8 +253,8 @@ def clean(tag: str, dry: bool) -> None:
     rows, total, kept_no_text = [], 0, 0
     for work in roots:
         for p in sorted(work.rglob("*")):
-            if p.is_file() and p.suffix.lower() == ".pdf":
-                txt = p.with_suffix(".txt")
+            if is_pdf(p):
+                txt = text_copy(p)
                 if not (txt.exists() and txt.stat().st_size > 0) or not_text(txt):
                     kept_no_text += 1
     kept_old_no_url = 0

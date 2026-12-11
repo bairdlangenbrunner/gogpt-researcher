@@ -1,0 +1,147 @@
+{
+ "meta": {
+  "plant_id": "L100000401568",
+  "plant_name": "Lawrenceburg power station",
+  "state": "Indiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T22:52:33-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401946",
+   "unit_name": "CC1",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Open the EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet, plant 55502, generator 0100, 1100 and 1200. The sector reads 'IPP Non-CHP', which is an independent power producer selling to the grid, and the unit is listed as operating with no backup role. The workbook does not use the words backup power, so this only implies the value no."
+    }
+   },
+   "not_found": [
+    "Owner(s) replacement link"
+   ],
+   "notes": "The EIA-860M workbook for October 2026 lists generators 0100, 1100 and 1200 at plant 55502 as operating, with no planned retirement year. Nothing found shows a retirement or mothballing."
+  },
+  {
+   "gem_unit_id": "G100000401947",
+   "unit_name": "CC2",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Open the EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet, plant 55502, generator 0200, 2100 and 2200. The sector reads 'IPP Non-CHP', which is an independent power producer selling to the grid, and the unit is listed as operating with no backup role. The workbook does not use the words backup power, so this only implies the value no."
+    }
+   },
+   "not_found": [
+    "Owner(s) replacement link"
+   ],
+   "notes": "The EIA-860M workbook for October 2026 lists generators 0200, 2100 and 2200 at plant 55502 as operating, with no planned retirement year. Nothing found shows a retirement or mothballing."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401946",
+   "concern_type": "Owner(s)",
+   "question": "Should the owner of Lawrenceburg power station change from Lightstone Generation to Lawrenceburg Power?",
+   "finding": "The Indiana commission order of May 27, 2026 in cause 46361 says Lawrenceburg Power, LLC owns and operates the plant, and that Cornerstone Generation bought it in 2025 after the March 2025 order in cause 46133. Talen Energy reported closing the purchase of Cornerstone on June 15, 2026, so Talen Generation, LLC is now the indirect parent.",
+   "recommendation": "Change the owner on both units to Lawrenceburg Power, LLC [100%], and the operator to Lawrenceburg Power, LLC, once a second independent publisher confirms the closing. Leave the dead Kindle Energy link in place.",
+   "note": "Talen's own press release at https://finviz.com/news/361810/talen-energy-completes-acquisition-of-high-quality-western-pjm-generation-assets says it completed the Cornerstone acquisition on June 15, 2026 and names the Lawrenceburg plant. Talen's quarterly report for June 2026 at https://www.sec.gov/Archives/edgar/data/0001622536/000162253626000066/tln-20260630.htm says the same, so these two count as one source. The commission order is at https://iurc.portal.in.gov under cause 46361, document dated 2026-05-27, section 2 Background and section 4 Relief Requested. It is dated before the closing. I did not find a second independent report of the closing. The EIA-860M table lists the entity as 'Lawrenceburg Power, LLC'. The Kindle Energy page in the database no longer opens and no live page shows Lightstone Generation as current owner. The pending-sale text belongs in the possible updates sheet if not already there.",
+   "refs": [
+    "https://finviz.com/news/361810/talen-energy-completes-acquisition-of-high-quality-western-pjm-generation-assets",
+    "https://www.sec.gov/Archives/edgar/data/0001622536/000162253626000066/tln-20260630.htm"
+   ],
+   "proposed_value": {
+    "Owner(s)": "Lawrenceburg Power, LLC [100%]"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "Lawrenceburg Power, LLC",
+   "role": "owner",
+   "lookup_result": "entity_lookup.py found nothing locally; the database lookup was not run."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Plant 55502 operating, nameplate 268 and 174 MW rows."
+  },
+  {
+   "url": "https://finviz.com/news/361810/talen-energy-completes-acquisition-of-high-quality-western-pjm-generation-assets",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Talen closing of Cornerstone, June 15, 2026."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001622536/000162253626000066/tln-20260630.htm",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Talen 10-Q."
+  },
+  {
+   "url": "https://kindle-energy.com/about-us/about-kindle-energy/",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "dead",
+   "note": "Not re-fetched; brief says it no longer opens and the saved copy lacks the value."
+  },
+  {
+   "url": "https://ecm.idem.in.gov/cs/idcplg",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "not relevant",
+   "note": "Index page only; permits not read for backup language."
+  },
+  {
+   "url": "https://web.archive.org/web/20260412185752/https://www.kindle-energy.com/about-us/about-kindle-energy/",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy of the Kindle Energy about page from April 12, 2026. The live page no longer opens through fetch.py; the Wayback lookup lists snapshots from 2022 to 2026. The page names Kindle Energy but does not state the Lawrenceburg sale, so the owner value rests on the Talen quarterly report."
+  }
+ ]
+}

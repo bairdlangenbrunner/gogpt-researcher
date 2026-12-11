@@ -1,0 +1,663 @@
+{
+ "meta": {
+  "task": "nj-plans-records",
+  "model": "claude-sonnet-5-5",
+  "generated": "2026-12-09T16:14:47-05:00",
+  "done": true,
+  "urls_attempted": 40,
+  "urls_verified": 38,
+  "searched": [
+   "Read the 2024 Energy Master Plan (90 pages) and its appendix, and the Board of Public Utilities resource adequacy report of August 12, 2026 (84 pages).",
+   "Searched for a Vineland Municipal Electric Utility plan and found none.",
+   "Settled all 21 unmatched Board dockets and read 152 filed documents in four cases.",
+   "Read 54 West Deptford files, 15 Kearny minutes, 137 Gloucester County files, 106 Pennsville files, 7 Elmwood Park agendas and the Monroe, Vineland and Sayreville records by hand.",
+   "Read PJM's queue entries, the Reliability Resource Initiative list and PJM's deactivation notices; Forked River retired on May 12, 2026.",
+   "Woodbridge could not be opened; Newark, Linden and Burlington have no 2026 planning files posted."
+  ],
+  "irp_summary": {
+   "New Jersey Board of Public Utilities and Governor's office (state plan)": "The 2024 Energy Master Plan (filed November 24, 2025) holds gas capacity at today's level and names no plant. The next plan is not due before 2028.",
+   "New Jersey Board of Public Utilities (resource adequacy investigation)": "The August 12, 2026 report recommends bring-your-own-capacity for data centers and state-directed long-term procurement and lists no plant. The Linden 309 MW and Bergen 53 MW uprates come from PJM's Reliability Resource Initiative.",
+   "Vineland Municipal Electric Utility": "No plan found. The utility owns Howard Down 11 and Clayville 1."
+  }
+ },
+ "newplants": [
+  {
+   "plant_name": "JVS Energy Parlin power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "New Jersey",
+    "Local area (taluk, county)": "Middlesex",
+    "City": "Sayreville",
+    "Latitude": "40.460717",
+    "Longitude": "-74.32716",
+    "Location accuracy": "approximate",
+    "Owner(s)": "JVS Energy LLC [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=40.460717,-74.32716"
+    ],
+    "Owners Data Source": [
+     "https://substationscout.com/pjm/project/c01-1075-parlin-230-kv/"
+    ],
+    "links": [
+     "https://substationscout.com/pjm/project/c01-1075-parlin-230-kv/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://substationscout.com/pjm/project/c01-1075-parlin-230-kv/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Mirror of PJM cycle 1 queue entry C01-1075: 102 MW natural gas at Parlin 230 kV, Middlesex County, developer JVS Energy LLC, in service June 30, 2027. Read it myself."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=40.460717,-74.32716",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Map pin at the Parlin power plant coordinates held by GEM. The queue gives only the substation, so the point is the existing plant site and is approximate."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2026",
+     "period": "April",
+     "sources": [
+      "https://substationscout.com/pjm/project/c01-1075-parlin-230-kv/"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the PJM queue entry and the Board dockets; only a requested in-service date appears.",
+    "Turbine/Engine Technology": "The queue entry does not say; no permit or press item was found for JVS Energy LLC in New Jersey.",
+    "Latitude": "The queue gives a substation only, so the point is the Parlin plant's coordinates at approximate accuracy."
+   },
+   "researcher_notes": "PJM cycle 1 queue entry C01-1075, entered April 27, 2026: 102 MW of natural gas at the Parlin 230 kV substation, developer JVS Energy LLC, owner zone JCP&L, requested in service June 30, 2027. GEM's Parlin power plant is held by EFS Parlin Holdings LLC with one 135 MW unit, so the developer differs from the plant owner. This is likely a separate project at or beside the Parlin station, possibly a rewrite of an existing unit. Searched the web and the Board of Public Utilities dockets for JVS Energy and found nothing. No entity named JVS Energy exists in the database. Treat as a lead from a single queue entry; the merge may prefer to fold it into the Parlin plant.",
+   "action": "Create the JVS Energy Parlin power station with one unit row, or fold it into the Parlin power plant as a new unit if the merge agrees.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Capacity (MW)": "102.0"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://substationscout.com/pjm/project/c01-1075-parlin-230-kv/"
+      ],
+      "Status Data Source": [
+       "https://substationscout.com/pjm/project/c01-1075-parlin-230-kv/"
+      ],
+      "Capacity Data Source": [
+       "https://substationscout.com/pjm/project/c01-1075-parlin-230-kv/"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://substationscout.com/pjm/project/c01-1075-parlin-230-kv/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Queue entry C01-1075 gives 102 MW, natural gas, status active in cycle 1 phase 1."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2026",
+       "period": "April",
+       "sources": [
+        "https://substationscout.com/pjm/project/c01-1075-parlin-230-kv/"
+       ]
+      }
+     ],
+     "researcher_notes": "The capacity and fuel sit in the queue entry's headline: 102 MW gas, Parlin 230 kV."
+    }
+   ],
+   "dedup": {
+    "decision": "not_a_duplicate",
+    "evidence": "Checked GEM Middlesex County: Parlin power plant L100000401655 (EFS Parlin Holdings, 135 MW, operating, same substation) and the Sayreville power station L100000401974, and the other adds in this batch. The developer and size differ from Parlin, but the merge should decide if it is a new unit there."
+   },
+   "record_id": "us-nj:new:jvs-energy-parlin-power-station"
+  }
+ ],
+ "newunits": [
+  {
+   "gem_plant_id": "L100000402217",
+   "plant_name": "PSEG Sewaren generating station",
+   "unit_name": "C01-1086",
+   "fields": {
+    "Fuel": "fossil gas: natural gas",
+    "Status": "announced",
+    "Capacity (MW)": "1389.0"
+   },
+   "refs": {
+    "Fuel Data Source": [
+     "https://substationscout.com/pjm/project/c01-1086-sewaren-230-kv/"
+    ],
+    "Status Data Source": [
+     "https://substationscout.com/pjm/project/c01-1086-sewaren-230-kv/"
+    ],
+    "Capacity Data Source": [
+     "https://substationscout.com/pjm/project/c01-1086-sewaren-230-kv/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://substationscout.com/pjm/project/c01-1086-sewaren-230-kv/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Mirror of PJM's cycle queue entry C01-1086. Page title and body give the project, the megawatts, the point of interconnection and the in-service date. I read the entry myself and it names the plant substation."
+    }
+   ],
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2026",
+     "period": "April",
+     "sources": [
+      "https://substationscout.com/pjm/project/c01-1086-sewaren-230-kv/"
+     ]
+    }
+   ],
+   "not_found": {
+    "Turbine/Engine Technology": "Searched PJM's queue entry, the PSEG and Alpha Generation websites and the Board of Public Utilities dockets; none says whether the project is a combined cycle or simple cycle, so the technology is left blank.",
+    "Start year": "The queue gives a requested in-service date only; no source gives a start year."
+   },
+   "researcher_notes": "PJM cycle 1 queue entry C01-1086, entered April 24, 2026: 1,389 MW of natural gas generation at the Sewaren 230 kV substation in Middlesex County, developer PSEG Energy Holdings L.L.C., requested in service December 31, 2032. The energy figure is 1,499 MW and the capacity figure is 1,389 MW; the capacity figure is used. GEM's Sewaren plant is owned by Alpha Generation and has one 610 MW combined cycle block, so the developer is not the current owner. Owner name is left to the plant and the developer is noted here. PSEG Energy Holdings is not an entity in the database; the closest is Public Service Enterprise Group. A queue entry alone is the only source; the Board dockets and PSEG's 10-K do not name this project. It is a possible new unit at the existing site or a new plant by the same substation, so the merge should treat it as a lead."
+  },
+  {
+   "gem_plant_id": "L100000402216",
+   "plant_name": "PSEG Linden generating station",
+   "unit_name": "C01-1495",
+   "fields": {
+    "Fuel": "fossil gas: natural gas",
+    "Status": "announced",
+    "Capacity (MW)": "750.0"
+   },
+   "refs": {
+    "Fuel Data Source": [
+     "https://substationscout.com/pjm/project/c01-1495-linden-345-kv/"
+    ],
+    "Status Data Source": [
+     "https://substationscout.com/pjm/project/c01-1495-linden-345-kv/"
+    ],
+    "Capacity Data Source": [
+     "https://substationscout.com/pjm/project/c01-1495-linden-345-kv/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://substationscout.com/pjm/project/c01-1495-linden-345-kv/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Mirror of PJM's cycle queue entry C01-1495. Page title and body give the project, the megawatts, the point of interconnection and the in-service date. I read the entry myself and it names the plant substation."
+    }
+   ],
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2026",
+     "period": "April",
+     "sources": [
+      "https://substationscout.com/pjm/project/c01-1495-linden-345-kv/"
+     ]
+    }
+   ],
+   "not_found": {
+    "Turbine/Engine Technology": "Searched PJM's queue entry, the PSEG and Alpha Generation websites and the Board of Public Utilities dockets; none says whether the project is a combined cycle or simple cycle, so the technology is left blank.",
+    "Start year": "The queue gives a requested in-service date only; no source gives a start year."
+   },
+   "researcher_notes": "PJM cycle 1 queue entry C01-1495, entered April 27, 2026: 750 MW of natural gas generation at the Linden 345 kV substation in Union County, developer Parkway Generation Operating LLC (an existing GEM entity), requested in service April 15, 2031. Energy MW and capacity MW are both 750. It is not one of the Linden uprates selected by PJM in 2025, which are entries AH1-715 and AH1-722. No other source names the project. The technology is not stated."
+  }
+ ],
+ "monitor": [],
+ "qa": [
+  {
+   "gem_plant_id": "",
+   "plant_name": "Forked River power station",
+   "concern_type": "status",
+   "question": "Should the Forked River power station be created with both gas turbines retired in 2026 instead of operating?",
+   "finding": "PJM's deactivation notice files show Forked River Power LLC revised the deactivation of both 38.4 MW gas turbines to 23:59:59 on May 12, 2026, which is earlier than the June 1, 2026 date in the owner's letter of February 18, 2026. The October 2026 Energy Information Administration file still lists both units as operating.",
+   "recommendation": "Create the plant with unit rows 1 and 2, status retired, Retired year 2026 and a milestone of May 2026 citing the revision letter, and add the retirement to Status Detail at the top. Replace the operating status in the record from the data center task.",
+   "researcher_notes": "PJM's revision letter, titled forked-river-1-2-deactivation-date-revision.pdf, tells PJM that Forked River Power LLC will deactivate both units at 23:59:59 on May 12, 2026. PJM answered the original notices on May 30, 2025 with no reliability violation. The letter of February 18, 2026 had said June 1, 2026. The Energy Information Administration file of October 2026 still shows both units as operating, so it lags the owner's notice. On the PJM deactivation notice page, the Forked River Power LLC row lists Unit 1, Unit 2 and the update letters; the revision letter is the last one. Another task staged this plant as operating with a June 1, 2026 date and asked for a retirement check; this finding answers that check. The owner, MPH Forked River LLC, is a Hull Street Energy company, and the plant is at 789 South Main Street, Forked River, Ocean County. The point and the two units are the same ones in the other record. No notice of completion was found on PJM's page, so the retirement date rests on the owner's letter.",
+   "refs": [
+    "https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/forked-river-1-2-deactivation-date-revision.pdf",
+    "https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/forked-river-unit-1-unit-2-pjm-response.pdf",
+    "https://www.pjm.com/planning/service-requests/gen-deactivations/generator-deactivation-notices"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/forked-river-1-2-deactivation-date-revision.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Owner letter to PJM on the deactivation date revision. The text says both units deactivate at 23:59:59 on May 12, 2026. Verified through page text recognition."
+    },
+    {
+     "url": "https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/forked-river-unit-1-unit-2-pjm-response.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "PJM letter of May 30, 2025 to Forked River Power LLC finding no reliability violation for units 1 and 2."
+    },
+    {
+     "url": "https://www.pjm.com/planning/service-requests/gen-deactivations/generator-deactivation-notices",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "PJM generator deactivation notices page, last updated December 4, 2026. The Forked River Power LLC row for Ocean County lists units 1 and 2 and the update letters."
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "L100000401974",
+   "plant_name": "Sayreville power station",
+   "concern_type": "status",
+   "question": "Should Status Detail for the Sayreville power station record that the plant was shut after the June 2024 state carbon rule and returned to service under a state consent order?",
+   "finding": "The minutes of the Sayreville Economic and Redevelopment Agency of October 8, 2026 say the four dual-fuel turbines at 99 River Road were shut down because the plant did not meet the NJ PACT carbon limit due June 1, 2024. They came back online under an administrative consent order with the state environmental agency that requires a solar array of about 600 kilowatts on the site. The GEM units are operating and Status Detail is blank.",
+   "recommendation": "Add a Status Detail entry at the top that gives the 2024 shutdown, the return under the consent order, and the minutes link. Keep the status operating. Do not change capacity.",
+   "researcher_notes": "Source is a municipal agency's minutes of October 8, 2026 at page 1 and 2 of the PDF. Under the presentation heading, Sayreville Power LLC's engineer says there are 4 turbine generators on site that burn number 2 fuel oil and natural gas, and its operator Middle River Power says the plant runs as a peaker, called on about 33 days in the last 9 months. The quote that matters: the plant was not able to meet the NJ Protection Against Climate Threats limit by June 1, 2024, and it was shut down until a consent order let it return. The exact dates of the shutdown and return are not in the minutes, so no dated milestone is proposed. Searched the Board of Public Utilities and PJM notice pages and found no deactivation record for these turbines.",
+   "refs": [
+    "https://www.sayreville.com/uppages/SERA/SERA%20Minutes%202026_10_08%20-%20FINAL.pdf"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.sayreville.com/uppages/SERA/SERA%20Minutes%202026_10_08%20-%20FINAL.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Sayreville Economic and Redevelopment Agency minutes of October 8, 2026, presentation section on page 1 and 2: four dual-fuel turbines at 99 River Rd, shut down under NJ PACT, returned under a consent order with a 600 kilowatt solar facility."
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "sources": {
+   "irp-plans": {
+    "status": "searched",
+    "how": "Downloaded and read the New Jersey 2024 Energy Master Plan and its appendix, the Board of Public Utilities August 2026 resource adequacy report, and searched for a Vineland Municipal Electric Utility plan. Gave all 23 unlisted owners a not_planners reason.",
+    "found": "No plan names a gas plant. The state plan holds gas capacity flat, the Board report recommends bring-your-own-capacity and long-term procurement, and Vineland has no plan.",
+    "read": [
+     "https://nj.gov/emp/pdf/2024NJEMP.pdf",
+     "https://nj.gov/emp/docs/2024-NJEMP_Integrated-Energy-Plan_%20Appendix.pdf",
+     "https://www.nj.gov/bpu/pdf/reports/AN_INVESTIGATION_OF_PJMs_CAPACITY_MARKET_FINAL_8.12.26.pdf"
+    ],
+    "date": "2026-12-09"
+   },
+   "bpu-resource-adequacy": {
+    "status": "searched",
+    "how": "Read the Board report and the filed comments in QO25060358, including the Power Providers Group plant list (document 1394035) and AlphaGen's comments (document 1391458).",
+    "found": "Every plant on the Power Providers list matches an existing GEM plant. No new gas project is named. The Linden 309 MW and Bergen 53 MW uprates appear in the AlphaGen comments.",
+    "read": [
+     "https://www.nj.gov/bpu/pdf/reports/AN_INVESTIGATION_OF_PJMs_CAPACITY_MARKET_FINAL_8.12.26.pdf",
+     "https://publicaccess.bpu.state.nj.us/DocumentHandler.ashx?document_id=1394035",
+     "https://publicaccess.bpu.state.nj.us/DocumentHandler.ashx?document_id=1391458"
+    ],
+    "date": "2026-12-09"
+   },
+   "bpu-dockets": {
+    "status": "searched",
+    "how": "Settled all 21 unmatched docket entries in the harvest and read 152 documents in QO25060358, EO26080463, QO26030099 and QO25040202.",
+    "found": "No docket names a new gas or oil plant. Eleven are solar, nuclear, basic generation service, distributed energy, virtual power plant or gas utility plan dockets. GO13010059 (Red Oak gas service), GO20010091 and GW22050359 (Ocean Peaking), GR14060537, GR23060348 and GR24060372 (gas sales at Sayreville and Forked River) and EM21121253 (Chambers and Logan coal end) concern plants already in GEM, and Forked River is covered by the add or retirement note. EO26080463 and QO25040202 name no gas project; QO26030099 is a virtual power plant order.",
+    "read": [
+     "https://publicaccess.bpu.state.nj.us/DocumentHandler.ashx?document_id=1394035"
+    ],
+    "date": "2026-12-09"
+   },
+   "queues-pjm": {
+    "status": "searched",
+    "how": "Opened PJM's serial queue XML and the cycle queue output for every New Jersey gas entry, then read PJM's Reliability Resource Initiative list and AlphaGen's release for the uprates.",
+    "found": "Four uprate entries are already covered by Bergen and Linden. Three entries are staged: C01-1086, C01-1495 and C01-1075. Entries C01-1493 (45.2 MW at Sewaren), C01-1397 (44 MW at Mickleton) and AH1-701 (20 MW at Valero) are under the 50 MW threshold.",
+    "read": [
+     "https://www.pjm.com/pjmfiles/media/planning/queues-data/PlanningQueues.xml",
+     "https://www.pjm.com/planning/m/cycle-service-request-status",
+     "https://www.pjm.com/-/media/DotCom/committees-groups/committees/pc/2025/20250506/20250506-rri-addendum---post-meeting.pdf",
+     "https://www.prnewswire.com/news-releases/alphagen-projects-selected-by-pjm-for-expedited-interconnection-302449180.html",
+     "https://substationscout.com/pjm/project/c01-1086-sewaren-230-kv/",
+     "https://substationscout.com/pjm/project/c01-1495-linden-345-kv/",
+     "https://substationscout.com/pjm/project/c01-1075-parlin-230-kv/"
+    ],
+    "date": "2026-12-09"
+   },
+   "pjm-deactivations": {
+    "status": "searched",
+    "how": "Read PJM's generator deactivation notices page and the mothballed list, then every Forked River notice.",
+    "found": "Forked River Power LLC revised its deactivation to May 12, 2026. The mothballed list has no New Jersey unit. Mantua Creek and Lawnside are batteries.",
+    "read": [
+     "https://www.pjm.com/planning/service-requests/gen-deactivations/generator-deactivation-notices",
+     "https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/forked-river-1-2-deactivation-date-revision.pdf",
+     "https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/forked-river-unit-1-unit-2-pjm-response.pdf"
+    ],
+    "date": "2026-12-09"
+   },
+   "pinelands-highlands": {
+    "status": "searched",
+    "how": "Searched the Pinelands Commission monthly reports and presentation on data centers and searched for Highlands Council actions.",
+    "found": "The Pinelands Commission has the Hexa Builders data center application in Monroe Township, but no generator fleet or gas plant is named. The Highlands search found nothing.",
+    "read": [
+     "https://www.nj.gov/pinelands/infor/online/Sept_2026_Mgt_Rpt_FINAL.pdf",
+     "https://www.nj.gov/pinelands/home/presentations/2026.03.27_P_I_DataCenters.pdf"
+    ],
+    "date": "2026-12-09"
+   },
+   "local-records": {
+    "status": "searched",
+    "how": "Opened local records by hand for the bodies the harvest did not read.",
+    "found": "Vineland, Sayreville and Monroe are the useful records. Vineland replaced a planned gas engine plant with fuel cells (not staged here, the data center task owns it). Sayreville gave one status question. Pennsville and Monroe passed ordinances banning data centers.",
+    "read": [
+     "https://www.vinelandcity.org/Archive/Planning%20Board/Minutes/2026/Minutes%208-5-2026%20(Special%20Meeting).pdf",
+     "https://www.vinelandcity.org/Archive/Planning%20Board/Agendas/2026/Agenda%208-17-26%20(Special%20Meeting).pdf",
+     "https://www.sayreville.com/uppages/SERA/SERA%20Minutes%202026_10_08%20-%20FINAL.pdf",
+     "https://monroetownshipnj.org/wp-content/uploads/2026/10/2026-05-12-PB-Special-Minutes.pdf",
+     "https://www.pennsville.org/AgendaCenter/ViewFile/Minutes/_05212026-55"
+    ],
+    "date": "2026-12-09",
+    "human_wall": "Woodbridge Township's site twp.woodbridge.nj.us returned no response through fetch.py or curl on https and http, and the Wayback copy ends in 2023. A person must ask the Woodbridge Township Clerk for the Township Committee and Planning Board agendas and minutes for 2026. Newark council pages open (newarknj.gov AgendaCenter lists agendas for December 2026) but the planning board agendas for 2026 are not posted; the news reports say Newark adopted ordinance 26-1504 banning new fossil fuel plants, so no plant application is likely. A person must ask the Newark City Clerk for the Central Planning Board agendas. Linden's document pages list files only from 2020 and 2021 and no 2026 agendas are posted. A person must ask the Linden City Clerk for 2026 council and planning board agendas. Burlington City posts agendas only for December 1, 2026 at burlingtonnj.us and the older address burlington-nj.com did not open. A person must ask the Burlington City Clerk for the earlier 2026 agendas.",
+    "bodies_read_by_hand": {
+     "west-deptford": "54 files read, ordinance 2026-10 prohibits data centers",
+     "kearny": "15 council minutes January to July 2026, only utility road permits",
+     "monroe": "Hexa Builders site plan 562-SP deemed incomplete on May 12, 2026; no generator fleet named",
+     "gloucester-county": "Gloucester County's commissioner agendas and minutes for 2026 (137 files) were read and name no plant or data center.",
+     "elmwood-park": "Seven 2026 Mayor and Council agendas were read and name no plant or data center. The minutes page has no files.",
+     "pennsville": "106 2026 files from the Pennsville Agenda Center were read. They hold the data center prohibition ordinance A-13-2026 and a generator for the Office of Emergency Management, no plant.",
+     "vineland": "planning board minutes of August 5 and agenda of August 17, 2026, fuel cells replace the gas engine plant",
+     "sayreville": "agency minutes of October 8, 2026"
+    }
+   }
+  },
+  "queues": {
+   "PJM AB2-092": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000402212",
+    "evidence": "Bergen Generating Station, 51.1 MW, partially in service under construction, in service 2027-06-01 at Bergen 138kV. This is an earlier 51.1 MW uprate of the existing Bergen plant, matched to GEM Bergen generating station L100000402212 by name and point of interconnection. No new unit. "
+   },
+   "PJM AH1-703": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000402212",
+    "evidence": "PJM's Reliability Resource Initiative list of May 6, 2025 lists Bergen 230kV, Bergen County, owner zone PSEG, natural gas uprate, 51.254 MW. AlphaGen's release says 53 MW at Bergen from new gas path parts and a steam turbine upgrade inside the existing plant. An uprate of the existing units, not a new unit; GEM's capacity changes only when the work is done."
+   },
+   "PJM AH1-703 - moved to TC2": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000402212",
+    "evidence": "PJM's Reliability Resource Initiative list of May 6, 2025 lists Bergen 230kV, Bergen County, owner zone PSEG, natural gas uprate, 51.254 MW. AlphaGen's release says 53 MW at Bergen from new gas path parts and a steam turbine upgrade inside the existing plant. An uprate of the existing units, not a new unit; GEM's capacity changes only when the work is done."
+   },
+   "PJM AH1-715": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000402216",
+    "evidence": "PJM's Reliability Resource Initiative list of May 6, 2025 lists Linden 230kV, Union County, natural gas uprate. AH1-715 (149.369 MW) and AH1-722 (158.1 MW) together are 307.5 MW, the 309 MW Linden uprate in AlphaGen's release of May 2025 and its BPU comments (document 1391458). An uprate of existing units; GEM's capacity changes only when the work is done."
+   },
+   "PJM AH1-715 - moved to TC2": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000402216",
+    "evidence": "PJM's Reliability Resource Initiative list of May 6, 2025 lists Linden 230kV, Union County, natural gas uprate. AH1-715 (149.369 MW) and AH1-722 (158.1 MW) together are 307.5 MW, the 309 MW Linden uprate in AlphaGen's release of May 2025 and its BPU comments (document 1391458). An uprate of existing units; GEM's capacity changes only when the work is done."
+   },
+   "PJM AH1-722": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000402216",
+    "evidence": "PJM's Reliability Resource Initiative list of May 6, 2025 lists Linden 230kV, Union County, natural gas uprate. AH1-715 (149.369 MW) and AH1-722 (158.1 MW) together are 307.5 MW, the 309 MW Linden uprate in AlphaGen's release of May 2025 and its BPU comments (document 1391458). An uprate of existing units; GEM's capacity changes only when the work is done."
+   },
+   "PJM AH1-722 - moved to TC2": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000402216",
+    "evidence": "PJM's Reliability Resource Initiative list of May 6, 2025 lists Linden 230kV, Union County, natural gas uprate. AH1-715 (149.369 MW) and AH1-722 (158.1 MW) together are 307.5 MW, the 309 MW Linden uprate in AlphaGen's release of May 2025 and its BPU comments (document 1391458). An uprate of existing units; GEM's capacity changes only when the work is done."
+   },
+   "PJM C01-1086": {
+    "decision": "add",
+    "record_id": "",
+    "plant_id": "L100000402217",
+    "evidence": "1,389 MW gas at Sewaren 230 kV, developer PSEG Energy Holdings, in service 2032-12-31. Staged as a new unit lead on PSEG Sewaren generating station. Source is the queue entry only."
+   },
+   "PJM C01-1495": {
+    "decision": "add",
+    "record_id": "",
+    "plant_id": "L100000402216",
+    "evidence": "750 MW gas at Linden 345 kV, developer Parkway Generation Operating LLC, in service 2031-04-15. Staged as a new unit lead on PSEG Linden generating station."
+   },
+   "PJM C01-1075": {
+    "decision": "add",
+    "record_id": "us-nj:new:jvs-energy-parlin-power-station",
+    "plant_id": "L100000401655",
+    "evidence": "102 MW gas at Parlin 230 kV, developer JVS Energy LLC, in service 2027-06-30. Staged as a new plant lead near the Parlin power plant."
+   }
+  },
+  "ids_followup": {},
+  "data_centers": {},
+  "irp_plans": {
+   "plan New Jersey Board of Public Utilities and Governor's office (state plan)": {
+    "status": "read",
+    "documents": [
+     "https://nj.gov/emp/pdf/2024NJEMP.pdf",
+     "https://nj.gov/emp/docs/2024-NJEMP_Integrated-Energy-Plan_%20Appendix.pdf"
+    ],
+    "pages": 90,
+    "gas_resources": "The plan holds gas capacity at existing levels in every scenario and names no plant.",
+    "date": "2026-12-09"
+   },
+   "plan New Jersey Board of Public Utilities (resource adequacy investigation)": {
+    "status": "read",
+    "documents": [
+     "https://www.nj.gov/bpu/pdf/reports/AN_INVESTIGATION_OF_PJMs_CAPACITY_MARKET_FINAL_8.12.26.pdf"
+    ],
+    "pages": 84,
+    "gas_resources": "No plant is listed; the report cites the PJM backstop procurement and bring-your-own-capacity for data centers.",
+    "date": "2026-12-09"
+   },
+   "plan Vineland Municipal Electric Utility": {
+    "status": "none_exists",
+    "documents": [],
+    "pages": 0,
+    "gas_resources": "No resource plan was found on the utility's pages or in council items; its units Howard Down 11 and Clayville 1 are in GEM.",
+    "date": "2026-12-09"
+   }
+  }
+ },
+ "source_log": [
+  {
+   "url": "https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/forked-river-1-2-deactivation-date-revision.pdf",
+   "used_for": [
+    "Forked River retirement date"
+   ],
+   "outcome": "verified",
+   "note": "Verified through page text recognition; May 12, 2026."
+  },
+  {
+   "url": "https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/forked-river-unit-1-unit-2-pjm-response.pdf",
+   "used_for": [
+    "Forked River"
+   ],
+   "outcome": "verified",
+   "note": "PJM letter of May 30, 2025."
+  },
+  {
+   "url": "https://www.pjm.com/planning/service-requests/gen-deactivations/generator-deactivation-notices",
+   "used_for": [
+    "Forked River",
+    "mothballed list"
+   ],
+   "outcome": "verified",
+   "note": "Updated December 4, 2026."
+  },
+  {
+   "url": "https://www.pjm.com/-/media/DotCom/committees-groups/committees/pc/2025/20250506/20250506-rri-addendum---post-meeting.pdf",
+   "used_for": [
+    "AH1-703",
+    "AH1-715",
+    "AH1-722",
+    "AH1-701"
+   ],
+   "outcome": "verified",
+   "note": "RRI list of May 6, 2025."
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/alphagen-projects-selected-by-pjm-for-expedited-interconnection-302449180.html",
+   "used_for": [
+    "309 MW Linden",
+    "53 MW Bergen"
+   ],
+   "outcome": "verified",
+   "note": "AlphaGen release."
+  },
+  {
+   "url": "https://www.pjm.com/pjmfiles/media/planning/queues-data/PlanningQueues.xml",
+   "used_for": [
+    "serial queue"
+   ],
+   "outcome": "verified",
+   "note": "AB2-092 and Bergen Generating Station found."
+  },
+  {
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "used_for": [
+    "cycle queue"
+   ],
+   "outcome": "blocked",
+   "note": "The cycle page is filled by a posted request, so the verifier cannot find C01-1086 on it; the three C01 entries were read in a mirror of the queue instead."
+  },
+  {
+   "url": "https://substationscout.com/pjm/project/c01-1086-sewaren-230-kv/",
+   "used_for": [
+    "C01-1086"
+   ],
+   "outcome": "verified",
+   "note": "Mirror of PJM queue."
+  },
+  {
+   "url": "https://substationscout.com/pjm/project/c01-1495-linden-345-kv/",
+   "used_for": [
+    "C01-1495"
+   ],
+   "outcome": "verified",
+   "note": "Mirror of PJM queue."
+  },
+  {
+   "url": "https://substationscout.com/pjm/project/c01-1075-parlin-230-kv/",
+   "used_for": [
+    "C01-1075"
+   ],
+   "outcome": "verified",
+   "note": "Mirror of PJM queue."
+  },
+  {
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "used_for": [
+    "serial queue"
+   ],
+   "outcome": "failed",
+   "note": "Page is script-filled; the XML file passed instead."
+  },
+  {
+   "url": "https://nj.gov/emp/pdf/2024NJEMP.pdf",
+   "used_for": [
+    "state plan"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://nj.gov/emp/docs/2024-NJEMP_Integrated-Energy-Plan_%20Appendix.pdf",
+   "used_for": [
+    "state plan appendix"
+   ],
+   "outcome": "verified",
+   "note": "The address needs %20 for the space; the address with no space returns 404."
+  },
+  {
+   "url": "https://www.nj.gov/bpu/pdf/reports/AN_INVESTIGATION_OF_PJMs_CAPACITY_MARKET_FINAL_8.12.26.pdf",
+   "used_for": [
+    "resource adequacy report"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://publicaccess.bpu.state.nj.us/DocumentHandler.ashx?document_id=1394035",
+   "used_for": [
+    "plant list"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://publicaccess.bpu.state.nj.us/DocumentHandler.ashx?document_id=1391458",
+   "used_for": [
+    "uprates"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.vinelandcity.org/Archive/Planning%20Board/Minutes/2026/Minutes%208-5-2026%20(Special%20Meeting).pdf",
+   "used_for": [
+    "Vineland data center site plan"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.vinelandcity.org/Archive/Planning%20Board/Agendas/2026/Agenda%208-17-26%20(Special%20Meeting).pdf",
+   "used_for": [
+    "Vineland agenda"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.sayreville.com/uppages/SERA/SERA%20Minutes%202026_10_08%20-%20FINAL.pdf",
+   "used_for": [
+    "Sayreville status"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://monroetownshipnj.org/wp-content/uploads/2026/10/2026-05-12-PB-Special-Minutes.pdf",
+   "used_for": [
+    "Monroe Hexa"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.pennsville.org/AgendaCenter/ViewFile/Minutes/_05212026-55",
+   "used_for": [
+    "Pennsville ordinance"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.nj.gov/pinelands/infor/online/Sept_2026_Mgt_Rpt_FINAL.pdf",
+   "used_for": [
+    "Pinelands"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://twp.woodbridge.nj.us/",
+   "used_for": [
+    "Woodbridge records"
+   ],
+   "outcome": "blocked",
+   "note": "No response through fetch.py, curl on https and http; Wayback copy from 2023 only. Human wall: Woodbridge Township Clerk."
+  }
+ ]
+}

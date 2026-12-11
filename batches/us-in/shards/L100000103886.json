@@ -1,0 +1,172 @@
+{
+ "meta": {
+  "plant_id": "L100000103886",
+  "plant_name": "F. B. Culley power station",
+  "state": "Indiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T22:51:14-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001028193",
+   "unit_name": "Unit 3, timepoint 2",
+   "findings": {
+    "Status": {
+     "value": "shelved",
+     "refs": [
+      "https://www.in.gov/iurc/files/CEIS_2025_IRP-Non-Technical_Summary.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.in.gov/iurc/files/CEIS_2025_IRP-Non-Technical_Summary.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "irp": false,
+     "milestones": [
+      {
+       "status": "shelved",
+       "year": 2025,
+       "period": "October",
+       "sources": [
+        "https://www.in.gov/iurc/files/CEIS_2025_IRP-Non-Technical_Summary.pdf"
+       ],
+       "note": "The 2025 resource plan, dated October 2025 in the database's Latest Activity, defers the gas conversion."
+      }
+     ],
+     "note": "The status stays shelved.\n\nWhere to find it:\n- Open the 2025 resource plan summary at https://www.in.gov/iurc/files/CEIS_2025_IRP-Non-Technical_Summary.pdf. On page 6 of the file, the text says 'the decision on F.B. Culley 3’s replacement will be decided in a future IRP' and the preferred portfolio 'allows F.B. Culley 3 to continue to run on coal'.\n- The October 2026 EIA-860M table (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx) lists generator 3 at plant 1012 as operating coal steam, 265.2 MW. That row is the existing coal unit, which still runs. It does not contradict a shelved gas conversion.\n- The exact day of the plan filing is not printed in the summary. October 2025 comes from the Latest Activity date already in the database."
+    },
+    "Status Detail": {
+     "value": "In its 2025 resource plan, filed in October 2025, CenterPoint Energy Indiana South paused the decision to convert F.B. Culley 3 to natural gas and left it running on coal until a future plan. https://www.in.gov/iurc/files/CEIS_2025_IRP-Non-Technical_Summary.pdf",
+     "refs": [
+      "https://www.in.gov/iurc/files/CEIS_2025_IRP-Non-Technical_Summary.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.in.gov/iurc/files/CEIS_2025_IRP-Non-Technical_Summary.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "irp": true,
+     "note": "New top line for the Status Detail box. The source is the 2025 plan summary at https://www.in.gov/iurc/files/CEIS_2025_IRP-Non-Technical_Summary.pdf, page 6, which says the replacement decision for Culley 3 'will be decided in a future IRP'."
+    },
+    "Conversion/replacement?": {
+     "value": "conversion",
+     "refs": [
+      "https://www.in.gov/iurc/files/CEIS_2025_IRP-Non-Technical_Summary.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.in.gov/iurc/files/CEIS_2025_IRP-Non-Technical_Summary.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "irp": true,
+     "note": "The 2025 plan summary at https://www.in.gov/iurc/files/CEIS_2025_IRP-Non-Technical_Summary.pdf says the earlier plan was to 'convert F.B. Culley 3 to natural gas by 2027'. That is a conversion of the coal unit. See the first paragraphs of page 6 under the preferred portfolio."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Start year",
+    "Equipment Manufacturer/Model"
+   ],
+   "notes": "The gas conversion is still on hold. The coal unit keeps running."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001028193",
+   "concern_type": "Status",
+   "question": "Should the shelved Culley 3 gas conversion stay shelved?",
+   "finding": "The 2025 resource plan postpones the conversion to a future plan. EIA still lists the coal unit as operating. No document shows the project cancelled or revived.",
+   "recommendation": "Leave the status as shelved. Check again after CenterPoint files its next resource plan.",
+   "note": "Sources: the plan summary at https://www.in.gov/iurc/files/CEIS_2025_IRP-Non-Technical_Summary.pdf page 6, and the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 1012, generator 3, 265.2 MW, operating since June 1973. I could not read the Environmental Integrity Project page for this facility because it loads by script and showed no text. Its 'proposed' label probably reflects the conversion plan. The Sierra Club list was not used.",
+   "refs": [
+    "https://www.in.gov/iurc/files/CEIS_2025_IRP-Non-Technical_Summary.pdf",
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001028193",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a document that states Backup Power for Culley 3?",
+   "finding": "No document found says anything about backup power for this unit. It is a grid power unit.",
+   "recommendation": "Leave Backup Power as no. No source was found, so the data source box stays empty.",
+   "note": "I read the plan summary at https://www.in.gov/iurc/files/CEIS_2025_IRP-Non-Technical_Summary.pdf and the federal order status report in case 46350 at https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/9888070b-98bd-f111-aaae-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=46350_Fed%20Mandate_CEIS_Third%20Quarterly%20Status%20Report_093026.pdf, which is about Culley Unit 2 staying open under a Department of Energy order. Neither mentions backup power for unit 3.",
+   "refs": [
+    "https://www.in.gov/iurc/files/CEIS_2025_IRP-Non-Technical_Summary.pdf",
+    "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/9888070b-98bd-f111-aaae-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=46350_Fed%20Mandate_CEIS_Third%20Quarterly%20Status%20Report_093026.pdf"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001028193",
+   "concern_type": "other",
+   "question": "Should the Culley 2 federal order be noted anywhere?",
+   "finding": "The Department of Energy ordered Culley Unit 2, a 103.7 MW coal unit, to stay available from September 2026. EIA lists its planned retirement as December 2026.",
+   "recommendation": "Pass this to the coal tracker team. It does not change the gas conversion record.",
+   "note": "See the status report in case 46350 at https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/9888070b-98bd-f111-aaae-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=46350_Fed%20Mandate_CEIS_Third%20Quarterly%20Status%20Report_093026.pdf, where the text says 'DOE Order 4 is effective from September 20, 2026'.",
+   "refs": [
+    "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/9888070b-98bd-f111-aaae-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=46350_Fed%20Mandate_CEIS_Third%20Quarterly%20Status%20Report_093026.pdf"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.in.gov/iurc/files/CEIS_2025_IRP-Non-Technical_Summary.pdf",
+   "used_for": [
+    "Status",
+    "Status Detail",
+    "Conversion/replacement?"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Plant 1012 generator 3 row read in the file."
+  },
+  {
+   "url": "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/9888070b-98bd-f111-aaae-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=46350_Fed%20Mandate_CEIS_Third%20Quarterly%20Status%20Report_093026.pdf",
+   "used_for": [
+    "qa"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://oilandgaswatch.org/facility/rec_d4f1u5gq7easr8ra1f0g",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "failed",
+   "note": "Loaded in a real Chrome on December 10, 2026 and the site answers with its own Not Found page for this record. The Wayback lookup lists one October 14, 2026 snapshot that was not read here. The status rests on the commission cases cited in the record, not on this page."
+  }
+ ]
+}

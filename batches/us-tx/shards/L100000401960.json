@@ -1,0 +1,49 @@
+{
+ "meta": {
+  "plant_id": "L100000401960",
+  "plant_name": "Freeport Pretreatment Facility power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T10:53:22-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402913",
+   "unit_name": "65GTG",
+   "findings": {},
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The EIA table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists generator 65GTG at plant 59145 on the Operating sheet, 87.0 MW, natural gas combustion turbine, operating since September 2019, no planned retirement. No retirement, mothballing or owner change was found. I searched for a document that states whether this unit is a backup power unit. The EIA table for October 2026 has no backup power field, and a web search found no owner or permit document that says so. The value stays as it is and no source was found."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402913",
+   "concern_type": "Notes",
+   "question": "Should the Texas environmental agency number be added to the Notes for this plant?",
+   "finding": "The harvested number table for Texas has no match for this plant, and the agency's own sites were down on December 10, 2026.",
+   "recommendation": "Look up the plant's regulated entity number on the Central Registry open data on data.texas.gov once the agency sites return, and add it to Notes above the existing text.",
+   "note": "No number was found and no ERCOT interconnection number was found either.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read the Operating and Retired sheets of the October 2026 EIA-860M file for the plant."
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "meta": {
+  "plant_id": "L100000402158",
+  "plant_name": "Hartwell energy facility",
+  "state": "Georgia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T23:45:23-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403294",
+   "unit_name": "MAG1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Re-checked, no change. The EIA-860M table for October 2026 (released November 24, 2026) at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, lists plant 54538, generator MAG1, status OP, nameplate 180.0 MW, operating year 1994. It shows no planned retirement month or year. The EIA file is a spreadsheet, so the verifier only proved it loads."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://epd.georgia.gov/document/document/pa0924-2/download"
+     ],
+     "verifications": [
+      {
+       "url": "https://epd.georgia.gov/document/document/pa0924-2/download",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the Georgia Environmental Protection Division public advisory at https://epd.georgia.gov/document/document/pa0924-2/download. It lists HARTWELL ENERGY FACILITY, Hart County, application 29309, as a 'Proposed Permit: Peak Power Generation' for an Acid Rain renewal. A peak power generation permit means the units serve the grid at times of high demand. They are not an emergency backup set for a single site, so Backup Power stays no. The October 2026 EIA-860M table also lists the sector as Electric Utility, not an industrial or data center user."
+    }
+   },
+   "not_found": [],
+   "notes": "Unit MAG1 is still operating in the October 2026 EIA-860M table with no planned retirement. Georgia EPD calls the plant's air permit category Peak Power Generation, so the unit is grid peaking power and not backup power. No retirement, mothballing or ownership change was found in the EIA table."
+  },
+  {
+   "gem_unit_id": "G100000403295",
+   "unit_name": "MAG2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Re-checked, no change. The EIA-860M table for October 2026 (released November 24, 2026) at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, lists plant 54538, generator MAG2, status OP, nameplate 180.0 MW, operating year 1994. It shows no planned retirement month or year. The EIA file is a spreadsheet, so the verifier only proved it loads."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://epd.georgia.gov/document/document/pa0924-2/download"
+     ],
+     "verifications": [
+      {
+       "url": "https://epd.georgia.gov/document/document/pa0924-2/download",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the Georgia Environmental Protection Division public advisory at https://epd.georgia.gov/document/document/pa0924-2/download. It lists HARTWELL ENERGY FACILITY, Hart County, application 29309, as a 'Proposed Permit: Peak Power Generation' for an Acid Rain renewal. A peak power generation permit means the units serve the grid at times of high demand. They are not an emergency backup set for a single site, so Backup Power stays no. The October 2026 EIA-860M table also lists the sector as Electric Utility, not an industrial or data center user."
+    }
+   },
+   "not_found": [],
+   "notes": "Unit MAG2 is still operating in the October 2026 EIA-860M table with no planned retirement. Georgia EPD calls the plant's air permit category Peak Power Generation, so the unit is grid peaking power and not backup power. No retirement, mothballing or ownership change was found in the EIA table."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Loaded; row read from the file by python."
+  },
+  {
+   "url": "https://epd.georgia.gov/document/document/pa0924-2/download",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Georgia EPD weekly public advisory listing the plant's permit as Peak Power Generation."
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "meta": {
+  "plant_id": "L100001062351",
+  "plant_name": "Hoosier Energy 2023 IRP power station 1",
+  "state": "Indiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T22:47:57-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001071610",
+   "unit_name": "1 IRP",
+   "findings": {
+    "Status Detail": {
+     "value": "April 2024: Hoosier Energy's 2023 integrated resource plan lists a new 200 MW gas combustion turbine in 2029 in its preferred plan. This is where the unit first appears.",
+     "refs": [
+      "https://www.in.gov/iurc/files/HoosierEnergy_IntegratedResourcePlan-Volume1-040124.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.in.gov/iurc/files/HoosierEnergy_IntegratedResourcePlan-Volume1-040124.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "irp": true,
+     "milestones": [
+      {
+       "status": "announced",
+       "year": 2024,
+       "period": "April",
+       "sources": [
+        "https://www.in.gov/iurc/files/HoosierEnergy_IntegratedResourcePlan-Volume1-040124.pdf"
+       ],
+       "note": "The plan is dated April 2024 on every page footer, and it was filed with the commission that month."
+      }
+     ],
+     "note": "This is the Hoosier Energy 2023 integrated resource plan filed with the Indiana Utility Regulatory Commission in April 2024. Open the plan at https://www.in.gov/iurc/files/HoosierEnergy_IntegratedResourcePlan-Volume1-040124.pdf and go to page 205 of the file (printed page 204), Table 20, titled Hoosier Energy Preferred Integrated Resource Plan. Go to the 2029 row, which reads 'New Gas CT (200 MW); Battery Storage (80 MW)'. That row is the first appearance of this unit, so the announced step dates from April 2024. The Table 20 columns are Year, Resource Subtractions and Resource Additions. The plan gives only the month and year in its footer, so no day is known."
+    }
+   },
+   "not_found": [
+    "Latitude",
+    "Longitude",
+    "Location accuracy",
+    "City",
+    "Backup Power",
+    "Equipment Manufacturer/Model"
+   ],
+   "notes": "This is a resource plan placeholder, not a built or sited project. No plant address, city, turbine maker or backup power statement exists in either plan, so the location and backup power items could not be filled."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001071610",
+   "concern_type": "Status",
+   "question": "Does this plan placeholder still match the newest Hoosier Energy resource plan?",
+   "finding": "The 2026 plan, Table 22 on printed page 96, has no 2029 gas addition. Its gas additions are 250 MW of combined cycle in 2031, 50 MW in 2032, 350 MW in 2033, 50 MW of combustion turbine in 2036 and 2039 and 400 MW in 2044. The 2029 combustion turbine from the 2023 plan is gone.",
+   "recommendation": "Ask the project manager whether to keep this placeholder at 200 MW and 2029, or replace it with the 2026 plan's entries. Until then leave it as it is.",
+   "note": "Read the 2026 plan filed October 30, 2026 in cause 46489. Open https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/d9270197-d9d6-f111-a05c-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=HEIRPV-%20Part%202.pdf and go to Section 5.3, Table 22, Hoosier Energy Preferred Plan, printed pages 96 and 97. The current values in GEM (200 MW, start year 2029, gas turbine) match the 2023 plan, Table 20 at https://www.in.gov/iurc/files/HoosierEnergy_IntegratedResourcePlan-Volume1-040124.pdf. The 2026 plan does not say where any gas unit would be built, so no site is known. Plan text is partly scanned, so the quantity '50 MW' reads as 'SO MW' in the text layer.",
+   "refs": [
+    "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/d9270197-d9d6-f111-a05c-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=HEIRPV-%20Part%202.pdf",
+    "https://www.in.gov/iurc/files/HoosierEnergy_IntegratedResourcePlan-Volume1-040124.pdf"
+   ],
+   "irp": true
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.in.gov/iurc/files/HoosierEnergy_IntegratedResourcePlan-Volume1-040124.pdf",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Plan table 20 read in full for this plant."
+  },
+  {
+   "url": "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/d9270197-d9d6-f111-a05c-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=HEIRPV-%20Part%202.pdf",
+   "used_for": [
+    "qa"
+   ],
+   "outcome": "verified",
+   "note": "2026 plan Table 22 compared with the placeholder."
+  }
+ ]
+}

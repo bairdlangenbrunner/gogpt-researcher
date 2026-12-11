@@ -1,0 +1,158 @@
+{
+ "meta": {
+  "plant_id": "L100000401879",
+  "plant_name": "Wheatland generating facility",
+  "state": "Indiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T22:53:23-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402764",
+   "unit_name": "CTG1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Operating check.\n\nStatus:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating. Plant 55224, Wheatland Generating Facility, Knox County, generator CTG1, status '(OP) Operating', nameplate 125.1 MW, operating year 2000, owner Duke Energy Indiana, LLC.\n- No planned retirement is filled in and the unit is not on the Retired sheet. Status stays operating."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Still operating in the October 2026 EIA table. No retirement notice or owner change was found in a general web search. No document was found that states the Backup Power value."
+  },
+  {
+   "gem_unit_id": "G100000402765",
+   "unit_name": "CTG2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Operating check.\n\nStatus:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating. Plant 55224, Wheatland Generating Facility, Knox County, generator CTG2, status '(OP) Operating', nameplate 125.1 MW, operating year 2000, owner Duke Energy Indiana, LLC.\n- No planned retirement is filled in and the unit is not on the Retired sheet. Status stays operating."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Still operating in the October 2026 EIA table. No retirement notice or owner change was found in a general web search. No document was found that states the Backup Power value."
+  },
+  {
+   "gem_unit_id": "G100000402766",
+   "unit_name": "CTG3",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Operating check.\n\nStatus:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating. Plant 55224, Wheatland Generating Facility, Knox County, generator CTG3, status '(OP) Operating', nameplate 125.1 MW, operating year 2000, owner Duke Energy Indiana, LLC.\n- No planned retirement is filled in and the unit is not on the Retired sheet. Status stays operating."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Still operating in the October 2026 EIA table. No retirement notice or owner change was found in a general web search. No document was found that states the Backup Power value."
+  },
+  {
+   "gem_unit_id": "G100000402767",
+   "unit_name": "CTG4",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Operating check.\n\nStatus:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating. Plant 55224, Wheatland Generating Facility, Knox County, generator CTG4, status '(OP) Operating', nameplate 125.1 MW, operating year 2000, owner Duke Energy Indiana, LLC.\n- No planned retirement is filled in and the unit is not on the Retired sheet. Status stays operating."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Still operating in the October 2026 EIA table. No retirement notice or owner change was found in a general web search. No document was found that states the Backup Power value."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402764",
+   "concern_type": "Backup Power",
+   "question": "Is there a document that states Backup Power for Wheatland units CTG1 to CTG4?",
+   "finding": "The EIA-860M table for October 2026 lists the four units as grid-connected electric utility gas turbines owned by Duke Energy Indiana. No document states a Backup Power value.",
+   "recommendation": "Leave Backup Power as no. The units are utility peaking turbines, not backup engines at a data center or industrial site.",
+   "note": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 55224, sector 'Electric Utility'. I also looked at the Duke Energy Indiana 2024 resource plan executive summary at https://in.gov/iurc/files/2024-dei-irp-executive-summary.pdf. Wheatland appears only on a map in it, with no text about backup use. The Indiana air permit index for the plant was not read for this field.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read rows for plant 55224."
+  },
+  {
+   "url": "https://in.gov/iurc/files/2024-dei-irp-executive-summary.pdf",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "not relevant",
+   "note": "Wheatland only on a map."
+  }
+ ]
+}

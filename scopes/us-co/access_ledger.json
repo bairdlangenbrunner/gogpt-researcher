@@ -1,0 +1,2202 @@
+{
+ "scope": "us-co",
+ "generated": "2026-12-10T14:15:19",
+ "sources_listed": 17,
+ "summary": {
+  "opened": 17,
+  "partial": 3,
+  "could_not_open": 7,
+  "incomplete_give_ups": 7,
+  "other_cited_pages_that_load": 3
+ },
+ "opened": [
+  {
+   "source_id": "cdphe-hyland-air",
+   "source_name": "CDPHE Air Pollution Control Division permit records (CDPHERM Public Access, Hyland OnBase, query 298 CDPHERM Air Stationary Source Permitting)",
+   "address": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/CustomQuery/KeywordSearch",
+   "role": "permit_record",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 147,
+    "bytes_saved": 396827816,
+    "items_listed_as_read": 6,
+    "proof_bytes": 4947,
+    "saved_copy": "scopes/us-co/work/access/cdphe-hyland-air.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/CustomQuery/KeywordSearch",
+     "date": "2026-12-10T14:07:46",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route direct_post",
+     "origin": "access_proof",
+     "source_id": "cdphe-hyland-air"
+    },
+    {
+     "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/CustomQuery/GetCustomQueries",
+     "date": "2026-12-10T08:01:00",
+     "route": "site_api",
+     "result": "ok",
+     "detail": "The query list names query 298 for air stationary source permitting and the other air queries.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "cdphe-hyland-air"
+    },
+    {
+     "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/<row id>/",
+     "date": "2026-12-10T08:04:00",
+     "route": "site_api",
+     "result": "ok",
+     "detail": "A document row ID returns the permit PDF (512 KB, valid PDF header).",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "cdphe-hyland-air"
+    },
+    {
+     "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/CustomQuery/KeywordSearch",
+     "date": "2026-12-10T14:07:46",
+     "route": "site_api",
+     "result": "ok",
+     "detail": "route direct_post",
+     "origin": "access_proof",
+     "source_id": "cdphe-hyland-air"
+    },
+    {
+     "url": "oitco.hylandcloud.com/cdphermpublicaccess/api/customquery/keywordsearch",
+     "date": "2026-12-10T14:07:47",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "147 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "cdphe-hyland-air"
+    },
+    {
+     "url": "https://oitco.hylandcloud.com/cdphermpop/docpop/docpop.aspx?docid=<handle>",
+     "date": "2026-12-10T08:05:00",
+     "route": "other_copy",
+     "result": "partial",
+     "detail": "The citable pop-up address returns an HTML wrapper around the PDF rather than the PDF.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "cdphe-hyland-air"
+    },
+    {
+     "url": "https://data.colorado.gov/resource/",
+     "date": "2026-12-10T08:16:00",
+     "route": "search",
+     "result": "fail",
+     "detail": "Catalog searches for air permits returned other states' datasets and no Colorado permit dataset.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "cdphe-hyland-air"
+    }
+   ],
+   "worked_via": "a harvester script (147 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [
+    {
+     "url": "https://oitco.hylandcloud.com/cdphermpop/docpop/docpop.aspx?docid=<handle>",
+     "date": "2026-12-10T08:05:00",
+     "route": "other_copy",
+     "result": "partial",
+     "detail": "The citable pop-up address returns an HTML wrapper around the PDF rather than the PDF.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "cdphe-hyland-air"
+    }
+   ],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T14:07:47"
+  },
+  {
+   "source_id": "cdphe-notices",
+   "source_name": "CDPHE Air Pollution Control Division air permit public notices (Google Drive folders per notice)",
+   "address": "https://cdphe.colorado.gov/apcd/air-permit-public-notices",
+   "role": "permit_notices",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 3,
+    "bytes_saved": 12000,
+    "items_listed_as_read": 2,
+    "proof_bytes": 141882,
+    "saved_copy": "scopes/us-co/work/access/cdphe-notices.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://cdphe.colorado.gov/apcd/air-permit-public-notices",
+     "date": "2026-12-10T14:07:47",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "cdphe-notices"
+    },
+    {
+     "url": "https://cdphe.colorado.gov/air-permits",
+     "date": "2026-12-10T08:08:00",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "A guessed address returned 404.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "cdphe-notices"
+    },
+    {
+     "url": "https://cdphe.colorado.gov/apcd-public-notices",
+     "date": "2026-12-10T08:09:00",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "A guessed address returned 404.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "cdphe-notices"
+    },
+    {
+     "url": "https://cdphe.colorado.gov/air-pollution-control-division",
+     "date": "2026-12-10T08:10:00",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "A guessed address returned 404.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "cdphe-notices"
+    },
+    {
+     "url": "https://cdphe.colorado.gov/air-quality-public-notices",
+     "date": "2026-12-10T08:11:00",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "A guessed address returned 404.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "cdphe-notices"
+    },
+    {
+     "url": "cdphe.colorado.gov/apcd/air-permit-public-notices",
+     "date": "2026-12-10T14:07:47",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "3 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "cdphe-notices"
+    },
+    {
+     "url": "https://drive.google.com/embeddedfolderview?id=1nwVOnI70DfdPeQwEmAFLM1V7T9mseYXs",
+     "date": "2026-12-10T08:07:00",
+     "route": "other_copy",
+     "result": "ok",
+     "detail": "The embedded folder view lists the draft permit, technical review, notice and application file names.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "cdphe-notices"
+    }
+   ],
+   "worked_via": "a harvester script (3 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [
+    {
+     "url": "https://drive.google.com/embeddedfolderview?id=1nwVOnI70DfdPeQwEmAFLM1V7T9mseYXs",
+     "date": "2026-12-10T08:07:00",
+     "route": "other_copy",
+     "result": "ok",
+     "detail": "The embedded folder view lists the draft permit, technical review, notice and application file names.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "cdphe-notices"
+    }
+   ],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T14:07:47"
+  },
+  {
+   "source_id": "cdphe-title-v",
+   "source_name": "CDPHE Title V operating permits (index by company, with each permit and its technical review document)",
+   "address": "https://cdphe.colorado.gov/apcd/title-v-operating-permits",
+   "role": "permit_record",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 3,
+    "bytes_saved": 12000,
+    "items_listed_as_read": 1,
+    "proof_bytes": 266136,
+    "saved_copy": "scopes/us-co/work/access/cdphe-title-v.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://cdphe.colorado.gov/apcd/records",
+     "date": "2026-12-10T08:13:00",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "The records page links the interactive records map, the public access viewer and yearly permitting document lists.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "cdphe-title-v"
+    },
+    {
+     "url": "https://cdphe.colorado.gov/apcd/title-v-operating-permits",
+     "date": "2026-12-10T14:07:47",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "cdphe-title-v"
+    },
+    {
+     "url": "cdphe.colorado.gov/apcd/title-v-operating-permits",
+     "date": "2026-12-10T14:07:47",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "3 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "cdphe-title-v"
+    }
+   ],
+   "worked_via": "a harvester script (3 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T14:07:47"
+  },
+  {
+   "source_id": "cdphe-inprogress-tableau",
+   "source_name": "CDPHE in-progress permits dashboard (Tableau)",
+   "address": "https://cohealthviz.dphe.state.co.us/t/APCDPublic/views/Inprogresspermits/Inprogresspermits",
+   "role": "permit_notices",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 3,
+    "bytes_saved": 3825,
+    "items_listed_as_read": 1,
+    "proof_bytes": 1275,
+    "saved_copy": "scopes/us-co/work/access/cdphe-inprogress-tableau.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://cdphe.colorado.gov/APCD/data-access",
+     "date": "2026-12-10T08:15:00",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "The data access page names the Tableau dashboards.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "cdphe-inprogress-tableau"
+    },
+    {
+     "url": "https://cohealthviz.dphe.state.co.us/t/APCDPublic/views/Inprogresspermits/Inprogresspermits.png",
+     "date": "2026-12-10T13:56:10",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "OK",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://cohealthviz.dphe.state.co.us/#/site/APCDPublic/views/Inprogresspermits/Inprogresspermits",
+     "date": "2026-12-10T14:07:47",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "cdphe-inprogress-tableau"
+    },
+    {
+     "url": "https://cohealthviz.dphe.state.co.us/t/APCDPublic/views/Inprogresspermits/Inprogresspermits",
+     "date": "2026-12-10T14:07:47",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "cdphe-inprogress-tableau"
+    },
+    {
+     "url": "https://cohealthviz.dphe.state.co.us/t/APCDPublic/views/Inprogresspermits/Inprogresspermits.png",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "partial",
+     "detail": "The dashboard draws as an image that shows 1,523 in-progress construction permits, but only the first rows of the table are visible.",
+     "origin": "attempt:hand",
+     "source_id": "cdphe-inprogress-tableau"
+    },
+    {
+     "url": "https://cohealthviz.dphe.state.co.us/t/APCDPublic/views/Inprogresspermits/Inprogresspermits.csv",
+     "date": "2026-12-10",
+     "route": "site_api",
+     "result": "partial",
+     "detail": "The csv address returns only the accessibility sheet, and the underlying data export of the table sheet returned 404 from the view server.",
+     "origin": "attempt:hand",
+     "source_id": "cdphe-inprogress-tableau"
+    },
+    {
+     "url": "cohealthviz.dphe.state.co.us",
+     "date": "2026-12-10T14:07:47",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "3 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "cdphe-inprogress-tableau"
+    }
+   ],
+   "worked_via": "a harvester script (3 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "The in-progress permits view only draws in a browser. A person opens the address, filters to Electric Power Generation and to data centers, and exports the table as a CSV through the download button. No script signs in.",
+   "depends_on": [],
+   "date": "2026-12-10T14:07:47"
+  },
+  {
+   "source_id": "puc-efilings-docket",
+   "source_name": "Colorado Public Utilities Commission E-Filings: proceeding page (every filing, decision and document of one docket)",
+   "address": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=24A-0442E",
+   "role": "",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 437,
+    "bytes_saved": 293805773,
+    "items_listed_as_read": 3,
+    "proof_bytes": 1869756,
+    "saved_copy": "scopes/us-co/work/access/puc-efilings-docket.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=24A-0442E",
+     "date": "2026-12-10T14:07:47",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "puc-efilings-docket"
+    },
+    {
+     "url": "https://www.dora.state.co.us/pls/efi/EFI_SEARCH_UI.getDocumentResults",
+     "date": "2026-12-10T08:22:00",
+     "route": "site_api",
+     "result": "fail",
+     "detail": "The document search endpoint timed out once and the harvester reads proceeding pages instead.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "puc-efilings-docket"
+    },
+    {
+     "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=21A-0141E",
+     "date": "2026-12-10T08:18:00",
+     "route": "harvester",
+     "result": "partial",
+     "detail": "The 2021 plan page is 3.4 MB and takes about 68 seconds, so fetch.py gives up at its default wait but a five minute request loads it.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "puc-efilings-docket"
+    },
+    {
+     "url": "dora.state.co.us/pls/efi/efi.show_docket?p_session_id=&p_docket_id=24a-0442e",
+     "date": "2026-12-10T14:09:12",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "437 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "puc-efilings-docket"
+    }
+   ],
+   "worked_via": "a harvester script (437 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T14:09:12"
+  },
+  {
+   "source_id": "puc-efilings-list",
+   "source_name": "Colorado PUC E-Filings: proceeding list by date window",
+   "address": "https://www.dora.state.co.us/pls/efi/EFI_SEARCH_UI.getProceedingResults?p_session_id=&p_proceeding=&p_title=&p_industry=&p_docket_status=&p_after=12/01/2026&p_before=12/10/2026&p_cache=ac1&p_sort=START_DATE&p_direction=DESC",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 3,
+    "bytes_saved": 11709,
+    "items_listed_as_read": 1,
+    "proof_bytes": 3903,
+    "saved_copy": "scopes/us-co/work/access/puc-efilings-list.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.dora.state.co.us/pls/efi/EFI_SEARCH_UI.getProceedingResults?p_session_id=&p_proceeding=&p_title=&p_industry=&p_docket_status=&p_after=12/01/2026&p_before=12/10/2026&p_cache=ac1&p_sort=START_DATE&p_direction=DESC",
+     "date": "2026-12-10T14:08:25",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "puc-efilings-list"
+    },
+    {
+     "url": "https://www.dora.state.co.us/pls/efi/EFI_SEARCH_UI.getProceedingResults",
+     "date": "2026-12-10T08:20:00",
+     "route": "site_api",
+     "result": "fail",
+     "detail": "A request with a missing parameter returned an Oracle argument error, and a title-only search returned no rows.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "puc-efilings-list"
+    },
+    {
+     "url": "https://www.dora.state.co.us/pls/efi/EFI_SEARCH_UI.getProceedingResults",
+     "date": "2026-12-10T08:21:00",
+     "route": "harvester",
+     "result": "partial",
+     "detail": "The date list returned 507 electric proceedings from 2021 on but missed docket 21A-0141E, so application numbers are asked one at a time.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "puc-efilings-list"
+    },
+    {
+     "url": "dora.state.co.us/pls/efi/efi_search_ui.getproceedingresults?p_session_id=&p_proceeding=&p_title=&p_industry=&p_docket_status=&p_after=12/01/2026&p_before=12/10/2026&p_cache=ac1&p_sort=start_date&p_direction=desc",
+     "date": "2026-12-10T14:08:26",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "3 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "puc-efilings-list"
+    }
+   ],
+   "worked_via": "a harvester script (3 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T14:08:26"
+  },
+  {
+   "source_id": "puc-efilings-document",
+   "source_name": "Colorado PUC E-Filings: a filed document (an application or testimony PDF)",
+   "address": "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1079242&p_session_id=",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 3,
+    "bytes_saved": 263748,
+    "items_listed_as_read": 1,
+    "proof_bytes": 87916,
+    "saved_copy": "scopes/us-co/work/access/puc-efilings-document.pdf"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1079242&p_session_id=",
+     "date": "2026-12-10T14:08:26",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "puc-efilings-document"
+    },
+    {
+     "url": "dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1079242&p_session_id=",
+     "date": "2026-12-10T14:08:29",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "3 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "puc-efilings-document"
+    }
+   ],
+   "worked_via": "a harvester script (3 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T14:08:29"
+  },
+  {
+   "source_id": "epa-echo",
+   "source_name": "EPA ECHO air facility list for Colorado electric services (SIC 4911)",
+   "address": "https://echodata.epa.gov/echo/echo_rest_services.get_facilities?output=JSON&p_st=CO&p_sic=4911",
+   "role": "",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 3,
+    "bytes_saved": 1045,
+    "items_listed_as_read": 2,
+    "proof_bytes": 348,
+    "saved_copy": "scopes/us-co/work/access/epa-echo.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://echodata.epa.gov/echo/echo_rest_services.get_facilities?output=JSON&p_st=CO&p_sic=4911",
+     "date": "2026-12-10T14:08:29",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "epa-echo"
+    },
+    {
+     "url": "https://echodata.epa.gov/echo/echo_rest_services.get_facilities?output=JSON&p_st=CO&p_sic=4911",
+     "date": "2026-12-10T08:24:00",
+     "route": "site_api",
+     "result": "ok",
+     "detail": "ECHO lists 268 Colorado electric services facilities.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "epa-echo"
+    },
+    {
+     "url": "https://echodata.epa.gov/echo/air_rest_services.get_facilities",
+     "date": "2026-12-10T08:25:00",
+     "route": "site_api",
+     "result": "ok",
+     "detail": "The air service and its query ID paging return facility rows.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "epa-echo"
+    },
+    {
+     "url": "echodata.epa.gov/echo/echo_rest_services.get_facilities?output=json&p_st=co&p_sic=4911",
+     "date": "2026-12-10T14:08:30",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "3 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "epa-echo"
+    }
+   ],
+   "worked_via": "a harvester script (3 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T14:08:30"
+  },
+  {
+   "source_id": "local-planning-records",
+   "source_name": "City and county planning records (agendas, packets, minutes, special use permits, use by special review, rezonings, development agreements, tax abatements)",
+   "address": "https://adcogov.legistar.com/Calendar.aspx",
+   "role": "local_records",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 3,
+    "bytes_saved": 12000,
+    "items_listed_as_read": 13,
+    "proof_bytes": 160888,
+    "saved_copy": "scopes/us-co/work/access/local-planning-records.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.weld.gov/",
+     "date": "2026-12-10T08:43:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "A plain request returned 403 Access Denied.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://www.larimer.gov/",
+     "date": "2026-12-10T08:44:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "A plain request returned 403 with a browser check.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://www.c3gov.com/",
+     "date": "2026-12-10T08:45:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "A plain request returned 403.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://www.lovgov.org/",
+     "date": "2026-12-10T08:46:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "A plain request returned 403.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://www.fcgov.com/utilities/",
+     "date": "2026-12-10T08:47:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "A plain request returned 403 and redirected to fortcollins.gov.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://www.cityofbrush.com/",
+     "date": "2026-12-10T08:48:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "The host did not connect from this network.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://www.fortlupton.org/",
+     "date": "2026-12-10T08:49:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "The host did not connect from this network.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://www.cityofkeenesburg.com/",
+     "date": "2026-12-10T08:50:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "The host did not connect from this network.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://www.moffatcounty.net/",
+     "date": "2026-12-10T08:51:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "The host did not connect from this network.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://www.cityoflimon.com/",
+     "date": "2026-12-10T08:53:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "The host did not connect from this network.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://www.elpasoco.com/",
+     "date": "2026-12-10T08:54:00",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "The county or city home page answers; no listable agenda archive was found by script, so its pages are read as index pages or by name search.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://morgancounty.colorado.gov/",
+     "date": "2026-12-10T08:55:00",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "The county or city home page answers; no listable agenda archive was found by script, so its pages are read as index pages or by name search.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://www.jeffco.us/",
+     "date": "2026-12-10T08:56:00",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "The county or city home page answers; no listable agenda archive was found by script, so its pages are read as index pages or by name search.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://bouldercounty.gov/",
+     "date": "2026-12-10T08:57:00",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "The county or city home page answers; no listable agenda archive was found by script, so its pages are read as index pages or by name search.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://www.co.routt.co.us/",
+     "date": "2026-12-10T08:58:00",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "The county or city home page answers; no listable agenda archive was found by script, so its pages are read as index pages or by name search.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://www.brightonco.gov/",
+     "date": "2026-12-10T08:59:00",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "The county or city home page answers; no listable agenda archive was found by script, so its pages are read as index pages or by name search.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://estespark.colorado.gov/",
+     "date": "2026-12-10T09:00:00",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "The county or city home page answers; no listable agenda archive was found by script, so its pages are read as index pages or by name search.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://longmontcolorado.gov/",
+     "date": "2026-12-10T09:01:00",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "The county or city home page answers; no listable agenda archive was found by script, so its pages are read as index pages or by name search.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://www.weld.gov/Government/Departments/Commissioners/Commissioner-Public-Meetings",
+     "date": "2026-12-10T09:10:00",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "fetch.py's browser-fingerprint route returns the Weld commissioners meetings page that a plain request gets Access Denied for.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://www.larimer.gov/bocc",
+     "date": "2026-12-10T09:11:00",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "fetch.py's browser-fingerprint route returns the Larimer commissioners page that a plain request gets a browser check for.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://www.fortcollins.gov/Government/Records-and-Documents/Agendas",
+     "date": "2026-12-10T09:12:00",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "The browser-fingerprint route returns the Fort Collins agendas page that fcgov.com blocked for a plain request.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://www.c3gov.com/Government/City-Council/Meetings",
+     "date": "2026-12-10T09:13:00",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "The browser-fingerprint route returns the Commerce City council meetings page.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://www.agendasuite.org/iip/elpaso",
+     "date": "2026-12-10T09:14:00",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "The El Paso County agenda suite address is linked from the commissioners page.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://pub-bouldercounty.escribemeetings.com",
+     "date": "2026-12-10T09:15:00",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "Boulder County meetings are on an eSCRIBE site linked from its home page.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://www.loveland.gov/",
+     "date": "2026-12-10T09:16:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "No connection on a plain request or the browser-fingerprint route.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://www.larimer.gov/AgendaCenter",
+     "date": "2026-12-10T09:17:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "A plain request returned 403.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://adcogov.legistar.com/Calendar.aspx",
+     "date": "2026-12-10T14:08:30",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://webapi.legistar.com/v1/adcogov/events",
+     "date": "2026-12-10T08:26:00",
+     "route": "site_api",
+     "result": "ok",
+     "detail": "The Legistar web API answers for adcogov and lists meetings with agenda files.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://webapi.legistar.com/v1/arapahoe/events",
+     "date": "2026-12-10T08:27:00",
+     "route": "site_api",
+     "result": "ok",
+     "detail": "The Legistar web API answers for arapahoe and lists meetings with agenda files.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://webapi.legistar.com/v1/denver/events",
+     "date": "2026-12-10T08:28:00",
+     "route": "site_api",
+     "result": "ok",
+     "detail": "The Legistar web API answers for denver and lists meetings with agenda files.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://webapi.legistar.com/v1/pueblocounty/events",
+     "date": "2026-12-10T08:29:00",
+     "route": "site_api",
+     "result": "ok",
+     "detail": "The Legistar web API answers for pueblocounty and lists meetings with agenda files.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://webapi.legistar.com/v1/coloradosprings/events",
+     "date": "2026-12-10T08:30:00",
+     "route": "site_api",
+     "result": "ok",
+     "detail": "The Legistar web API answers for coloradosprings and lists meetings with agenda files.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://webapi.legistar.com/v1/douglascounty/events",
+     "date": "2026-12-10T08:31:00",
+     "route": "site_api",
+     "result": "ok",
+     "detail": "The Legistar web API answers for douglascounty and lists meetings with agenda files.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://webapi.legistar.com/v1/mesa/events",
+     "date": "2026-12-10T08:32:00",
+     "route": "site_api",
+     "result": "ok",
+     "detail": "The Legistar web API answers for mesa and lists meetings with agenda files.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://webapi.legistar.com/v1/weld/events",
+     "date": "2026-12-10T08:33:00",
+     "route": "site_api",
+     "result": "fail",
+     "detail": "The Legistar web API has no client named weld.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://webapi.legistar.com/v1/larimer/events",
+     "date": "2026-12-10T08:34:00",
+     "route": "site_api",
+     "result": "fail",
+     "detail": "The Legistar web API has no client named larimer.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://webapi.legistar.com/v1/elpasoco/events",
+     "date": "2026-12-10T08:35:00",
+     "route": "site_api",
+     "result": "fail",
+     "detail": "The Legistar web API has no client named elpasoco.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://webapi.legistar.com/v1/jeffco/events",
+     "date": "2026-12-10T08:36:00",
+     "route": "site_api",
+     "result": "fail",
+     "detail": "The Legistar web API has no client named jeffco.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://webapi.legistar.com/v1/bouldercounty/events",
+     "date": "2026-12-10T08:37:00",
+     "route": "site_api",
+     "result": "fail",
+     "detail": "The Legistar web API has no client named bouldercounty.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://webapi.legistar.com/v1/aurora/events",
+     "date": "2026-12-10T08:38:00",
+     "route": "site_api",
+     "result": "fail",
+     "detail": "The Legistar web API has no client named aurora.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://webapi.legistar.com/v1/fortcollins/events",
+     "date": "2026-12-10T08:39:00",
+     "route": "site_api",
+     "result": "fail",
+     "detail": "The Legistar web API has no client named fortcollins.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://longmont.primegov.com/api/v2/PublicPortal/ListUpcomingMeetings",
+     "date": "2026-12-10T08:40:00",
+     "route": "site_api",
+     "result": "ok",
+     "detail": "The PrimeGov portal lists Longmont meetings with compiled document links.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://www.brightonco.gov/AgendaCenter",
+     "date": "2026-12-10T08:41:00",
+     "route": "site_api",
+     "result": "ok",
+     "detail": "The CivicPlus Agenda Center lists council, planning commission and board of adjustment agendas by year.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://www.pueblo.us/AgendaCenter",
+     "date": "2026-12-10T08:42:00",
+     "route": "site_api",
+     "result": "ok",
+     "detail": "The City of Pueblo Agenda Center lists city council agendas by year.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "adcogov.legistar.com/calendar.aspx",
+     "date": "2026-12-10T14:08:32",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "3 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "local-planning-records"
+    }
+   ],
+   "worked_via": "a harvester script (3 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "Fort Lupton, Keenesburg, Platteville, Brush, Limon, Wellington, Estes Park, Loveland and the small town boards post nothing a script could list on 2026-12-10 (no connection on any route, or no archive). They are named under not_scripted in local_records.json. A person asks each clerk for the agendas and packets that name the plant. Weld and Larimer counties answer only the browser-fingerprint route of fetch.py, which the harvester uses. No script signs in.",
+   "depends_on": [],
+   "date": "2026-12-10T14:08:32"
+  },
+  {
+   "source_id": "queues-lbnl",
+   "source_name": "LBNL Queued Up interconnection data for the Colorado entities (PSCo, TSGT, PRPA, BHCT, CSU, WAPA-RM, SPP)",
+   "address": "https://emp.lbl.gov/queues",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 3,
+    "bytes_saved": 12000,
+    "items_listed_as_read": 2,
+    "proof_bytes": 50765,
+    "saved_copy": "scopes/us-co/work/access/queues-lbnl.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://emp.lbl.gov/queues",
+     "date": "2026-12-10T14:08:32",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route cf_impersonate",
+     "origin": "access_proof",
+     "source_id": "queues-lbnl"
+    },
+    {
+     "url": "emp.lbl.gov/queues",
+     "date": "2026-12-10T14:08:33",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "3 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "queues-lbnl"
+    }
+   ],
+   "worked_via": "a harvester script (3 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T14:08:33"
+  },
+  {
+   "source_id": "queues-spp",
+   "source_name": "SPP generator interconnection active queue (Colorado rows)",
+   "address": "https://opsportal.spp.org/Studies/GIActive",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 2,
+    "bytes_saved": 8000,
+    "items_listed_as_read": 1,
+    "proof_bytes": 772992,
+    "saved_copy": "scopes/us-co/work/access/queues-spp.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://opsportal.spp.org/Studies/GIActive",
+     "date": "2026-12-10T14:08:33",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "queues-spp"
+    },
+    {
+     "url": "opsportal.spp.org/studies/giactive",
+     "date": "2026-12-10T14:08:34",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "2 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "queues-spp"
+    }
+   ],
+   "worked_via": "a harvester script (2 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T14:08:34"
+  },
+  {
+   "source_id": "queues-utility-oasis",
+   "source_name": "Xcel Energy (PSCo), Tri-State, Platte River, Black Hills Colorado and Colorado Springs Utilities own interconnection queues (OATI OASIS)",
+   "address": "https://oasis.oati.com/PSCO/",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 5,
+    "proof_bytes": 0,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://oasis.oati.com/PSCO/",
+     "date": "2026-12-10T14:08:34",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "status 000",
+     "origin": "fetch_failures",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.oasis.oati.com/PSCO/",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "partial",
+     "detail": "The www host answers with a frame that loads the webSmartOASIS home page, but the queue postings are drawn by script after sign-in and no file list is returned to a plain request.",
+     "origin": "attempt:hand",
+     "source_id": "queues-utility-oasis"
+    },
+    {
+     "url": "https://oasis.oati.com/tsgt/",
+     "date": "2026-12-10T09:03:00",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "The Tri-State OASIS host gave no connection on a plain request or browser fingerprint.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "queues-utility-oasis"
+    },
+    {
+     "url": "https://www.oasis.oati.com/woa/docs/PSCO/PSCOdocs/index.html",
+     "date": "2026-12-10",
+     "route": "site_api",
+     "result": "fail",
+     "detail": "Guessed posting folder addresses for Public Service Company of Colorado, Tri-State, Platte River and Black Hills all returned 404.",
+     "origin": "attempt:hand",
+     "source_id": "queues-utility-oasis"
+    },
+    {
+     "url": "https://web.archive.org/web/2026/https://www.oasis.oati.com/PSCO/",
+     "date": "2026-12-10",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "No saved copy of the Public Service Company of Colorado OASIS queue page was found.",
+     "origin": "attempt:hand",
+     "source_id": "queues-utility-oasis"
+    },
+    {
+     "url": "http://web.archive.org/web/20250405224352/https://www.oasis.oati.com/psco/",
+     "date": "2026-12-10",
+     "route": "wayback",
+     "result": "partial",
+     "detail": "Correction to the earlier wayback line: snapshots from April 2025 and November 2025 exist, but they hold only the empty frame page, not any queue posting.",
+     "origin": "attempt:hand",
+     "source_id": "queues-utility-oasis"
+    },
+    {
+     "url": "http://web.archive.org/web/20251130063858/https://www.oasis.oati.com/tsgt/",
+     "date": "2026-12-10",
+     "route": "wayback",
+     "result": "partial",
+     "detail": "Correction to the earlier archive line: the Tri-State snapshot of November 30, 2025 also holds only the frame page with no queue posting.",
+     "origin": "attempt:hand",
+     "source_id": "queues-utility-oasis"
+    },
+    {
+     "url": "https://oasis.oati.com/PSCO/",
+     "date": "2026-12-10T09:04:00",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "No saved copy of a queue table was found.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "queues-utility-oasis"
+    },
+    {
+     "url": "https://web.archive.org/web/2026/https://www.oasis.oati.com/TSGT/",
+     "date": "2026-12-10",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "No saved copy of the Tri-State, Platte River or Black Hills OASIS pages was found.",
+     "origin": "attempt:hand",
+     "source_id": "queues-utility-oasis"
+    },
+    {
+     "url": "https://www.interconnection.fyi/project/psco-gi-2026-11",
+     "date": "2026-12-10",
+     "route": "other_copy",
+     "result": "ok",
+     "detail": "A queue tracker lists every Public Service Company of Colorado request through GI-2026-38 filed in April 2026, which fills the gap after the Berkeley Lab file ends.",
+     "origin": "attempt:hand",
+     "source_id": "queues-utility-oasis"
+    },
+    {
+     "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+     "date": "2026-12-10",
+     "route": "other_copy",
+     "result": "ok",
+     "detail": "Tri-State and Colorado Springs Utilities requests that moved to the Southwest Power Pool are in its open queue file, read in full.",
+     "origin": "attempt:hand",
+     "source_id": "queues-utility-oasis"
+    }
+   ],
+   "worked_via": "another copy of the document (Tri-State and Colorado Springs Utilities requests that moved to the Southwest Power Pool are in its open queue file, read in full.)",
+   "archive": {
+    "wayback": {
+     "result": "fail",
+     "date": "2026-12-10T09:04:00",
+     "detail": "No saved copy of a queue table was found."
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "No saved copy of the Tri-State, Platte River or Black Hills OASIS pages was found."
+    }
+   },
+   "other_copies": [
+    {
+     "url": "https://www.interconnection.fyi/project/psco-gi-2026-11",
+     "date": "2026-12-10",
+     "route": "other_copy",
+     "result": "ok",
+     "detail": "A queue tracker lists every Public Service Company of Colorado request through GI-2026-38 filed in April 2026, which fills the gap after the Berkeley Lab file ends.",
+     "origin": "attempt:hand",
+     "source_id": "queues-utility-oasis"
+    },
+    {
+     "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+     "date": "2026-12-10",
+     "route": "other_copy",
+     "result": "ok",
+     "detail": "Tri-State and Colorado Springs Utilities requests that moved to the Southwest Power Pool are in its open queue file, read in full.",
+     "origin": "attempt:hand",
+     "source_id": "queues-utility-oasis"
+    }
+   ],
+   "human_wall": "oasis.oati.com gave no reply on 2026-12-10 on any route from this network (plain request, browser fingerprint, host variants, Wayback has no copy of the queue tables). A person opens oasis.oati.com/PSCO in a browser, chooses the generator interconnection queue under the Interconnection menu (public, no sign-in) and exports the table; the same for TSGT (Tri-State), PRPA and BHCT; Colorado Springs Utilities posts its requests on csu.org. No script signs in.",
+   "depends_on": [],
+   "date": "2026-12-10T14:08:34"
+  },
+  {
+   "source_id": "irp-plans",
+   "source_name": "Colorado utility resource plans (Xcel, Black Hills, Tri-State, Platte River, Colorado Springs Utilities, Holy Cross, United Power and the municipals)",
+   "address": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=21A-0141E",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 20,
+    "proof_bytes": 1869756,
+    "saved_copy": "scopes/us-co/work/access/irp-plans.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.unitedpower.com/innovating-energy",
+     "date": "2026-12-10",
+     "route": "fetch_ladder",
+     "result": "partial",
+     "detail": "United Power's home and Innovating Energy pages load and name the 162 MW Mountain Peak gas plant, but the site has no resource plan page and its about-us address answers 404.",
+     "origin": "attempt:hand",
+     "source_id": "irp-plans"
+    },
+    {
+     "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=21A-0141E",
+     "date": "2026-12-10T08:57:53",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "status 000",
+     "origin": "fetch_failures",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.xcelenergy.com/company/rates_and_regulations/filings",
+     "date": "2026-12-10T09:12:00",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "Xcel's filings page answers; its electric resource plan page address returned 404.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "irp-plans"
+    },
+    {
+     "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=24A-0442E",
+     "date": "2026-12-10T14:08:34",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "irp-plans"
+    },
+    {
+     "url": "https://www.csu.org/about-us/integrated-resource-plan",
+     "date": "2026-12-10T09:13:00",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "A guessed Colorado Springs Utilities plan page returned 404 and the site search shows no resource plan.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "irp-plans"
+    },
+    {
+     "url": "https://www.unitedpower.com/power-supply",
+     "date": "2026-12-10T09:14:00",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "A guessed United Power plan page returned 404.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "irp-plans"
+    },
+    {
+     "url": "https://www.blackhillsenergy.com/regulatory",
+     "date": "2026-12-10T09:15:00",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "A guessed Black Hills regulatory page returned 404; the plan is read from the commission docket.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "irp-plans"
+    },
+    {
+     "url": "https://www.unitedpower.com/innovating-energy",
+     "date": "2026-12-10",
+     "route": "search",
+     "result": "partial",
+     "detail": "Web searches for a United Power resource plan or clean energy plan found news about its Tri-State exit and Guzman Energy supply but no plan document.",
+     "origin": "attempt:hand",
+     "source_id": "irp-plans"
+    }
+   ],
+   "worked_via": "the fetch ladder (route curl)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T14:08:34"
+  },
+  {
+   "source_id": "prpa-2024-irp",
+   "source_name": "Platte River Power Authority 2024 Integrated Resource Plan (PDF)",
+   "address": "https://prpa.org/wp-content/uploads/2023/04/2024-Integrated-Resource-Plan.pdf",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 3,
+    "bytes_saved": 21020028,
+    "items_listed_as_read": 4,
+    "proof_bytes": 7006676,
+    "saved_copy": "scopes/us-co/work/access/prpa-2024-irp.pdf"
+   },
+   "routes_tried": [
+    {
+     "url": "https://prpa.org/wp-content/uploads/2023/04/2024-Integrated-Resource-Plan.pdf",
+     "date": "2026-12-10T14:09:12",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "prpa-2024-irp"
+    },
+    {
+     "url": "https://platteriverpower.com/",
+     "date": "2026-12-10T09:10:00",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "That host is not Platte River Power Authority and did not connect; the real site is prpa.org.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "prpa-2024-irp"
+    },
+    {
+     "url": "prpa.org/wp-content/uploads/2023/04/2024-integrated-resource-plan.pdf",
+     "date": "2026-12-10T14:09:14",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "3 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "prpa-2024-irp"
+    }
+   ],
+   "worked_via": "a harvester script (3 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T14:09:14"
+  },
+  {
+   "source_id": "holycross-power-supply-roadmap",
+   "source_name": "Holy Cross Energy power supply roadmap (PDF)",
+   "address": "https://www.holycross.com/wp-content/uploads/2024/05/HCE_PowerSupplyRoadmap2023_upload.pdf",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 3,
+    "bytes_saved": 33698763,
+    "items_listed_as_read": 1,
+    "proof_bytes": 11232921,
+    "saved_copy": "scopes/us-co/work/access/holycross-power-supply-roadmap.pdf"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.holycross.com/wp-content/uploads/2024/05/HCE_PowerSupplyRoadmap2023_upload.pdf",
+     "date": "2026-12-10T14:09:14",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "holycross-power-supply-roadmap"
+    },
+    {
+     "url": "holycross.com/wp-content/uploads/2024/05/hce_powersupplyroadmap2023_upload.pdf",
+     "date": "2026-12-10T14:09:16",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "3 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "holycross-power-supply-roadmap"
+    }
+   ],
+   "worked_via": "a harvester script (3 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T14:09:16"
+  },
+  {
+   "source_id": "tristate-resource-planning",
+   "source_name": "Tri-State Generation and Transmission resource planning page",
+   "address": "https://tristate.coop/resource-planning/",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 3,
+    "bytes_saved": 12000,
+    "items_listed_as_read": 7,
+    "proof_bytes": 97800,
+    "saved_copy": "scopes/us-co/work/access/tristate-resource-planning.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://tristate.coop/resource-planning/",
+     "date": "2026-12-10T14:09:16",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "tristate-resource-planning"
+    },
+    {
+     "url": "https://tristate.coop/oasis",
+     "date": "2026-12-10T09:08:00",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "A guessed OASIS page returned 404.",
+     "origin": "attempt:stage-a us-co",
+     "source_id": "tristate-resource-planning"
+    },
+    {
+     "url": "tristate.coop/resource-planning",
+     "date": "2026-12-10T14:09:16",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "3 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "tristate-resource-planning"
+    }
+   ],
+   "worked_via": "a harvester script (3 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T14:09:16"
+  },
+  {
+   "source_id": "csu-front-range",
+   "source_name": "Colorado Springs Utilities power plant pages (Front Range, Nixon)",
+   "address": "https://www.csu.org/facilities/front-range-power-plant",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 3,
+    "bytes_saved": 12006,
+    "items_listed_as_read": 1,
+    "proof_bytes": 595238,
+    "saved_copy": "scopes/us-co/work/access/csu-front-range.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.csu.org/facilities/front-range-power-plant",
+     "date": "2026-12-10T14:09:16",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "csu-front-range"
+    },
+    {
+     "url": "csu.org/facilities/front-range-power-plant",
+     "date": "2026-12-10T14:09:17",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "3 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "csu-front-range"
+    }
+   ],
+   "worked_via": "a harvester script (3 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T14:09:17"
+  }
+ ],
+ "partial": [
+  {
+   "source_id": "",
+   "source_name": "cited page on adamscountyco.gov",
+   "address": "https://adamscountyco.gov/about-adams-county/public-meetings/",
+   "role": "",
+   "portal": false,
+   "section": "partial",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://adamscountyco.gov/about-adams-county/public-meetings/",
+     "date": "2026-12-10",
+     "route": "search",
+     "result": "partial",
+     "detail": "These bodies were searched by name in news and notices but their agenda files were not read in full.",
+     "origin": "attempt:hand",
+     "source_id": "El Paso County and Aurora agendas"
+    }
+   ],
+   "worked_via": "",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10"
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on webapi.legistar.com",
+   "address": "https://webapi.legistar.com/v1/adcogov/events",
+   "role": "",
+   "portal": false,
+   "section": "partial",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://webapi.legistar.com/v1/adcogov/events",
+     "date": "2026-12-10",
+     "route": "site_api",
+     "result": "partial",
+     "detail": "The Legistar interface answers but its newest meeting is September 2022, so 2026 agendas are not there.",
+     "origin": "attempt:hand",
+     "source_id": "Adams County commissioners meetings"
+    }
+   ],
+   "worked_via": "",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10"
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on webapi.legistar.com",
+   "address": "https://webapi.legistar.com/v1/pueblocounty/events",
+   "role": "",
+   "portal": false,
+   "section": "partial",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://webapi.legistar.com/v1/pueblocounty/events",
+     "date": "2026-12-10",
+     "route": "site_api",
+     "result": "partial",
+     "detail": "Sorting by newest date still ends in October 2021. The Pueblo City Commission on Energy agenda of December 9, 2026 was read through the city's CivicClerk site instead.",
+     "origin": "attempt:merge-us-co",
+     "source_id": "Pueblo County commissioners meetings"
+    }
+   ],
+   "worked_via": "",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10"
+  }
+ ],
+ "could_not_open": [
+  {
+   "source_id": "",
+   "source_name": "cited page on alamosanews.com",
+   "address": "https://alamosanews.com/article/xcel-to-replace-aging-alamosa-plant",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://alamosanews.com/article/xcel-to-replace-aging-alamosa-plant",
+     "date": "2026-12-10T14:07:46",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 404",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://alamosanews.com/article/xcel-to-replace-aging-alamosa-plant",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "fail",
+     "detail": "Chrome load answered 404 with 51876 characters",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://alamosanews.com/article/xcel-to-replace-aging-alamosa-plant",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "no variant opened: https://alamosanews.com/article/xcel-to-replace-aging-alamosa-plant/: 404; https://www.alamosanews.com/article/xcel-to-replace-aging-alamosa-plant: 404; https://www.alamosanews.com/article/xcel-to-replace-aging-alamosa-plant/: 404; http://alamosanews.com/article/xcel-to-replace-aging-alamosa-plant: 404; http://alamosanews.com/article/xcel-to-replace-aging-alamosa-plant/: 404; http://www.alamosanews.com/article/xcel-to-replace-aging-alamosa-plant: 404; http://www.alamosanews.com/article/xcel-to-replace-aging-alamosa-plant/: 404",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://alamosanews.com/article/xcel-to-replace-aging-alamosa-plant",
+     "date": "2026-12-10T14:07:46",
+     "route": "wayback",
+     "result": "ok",
+     "detail": "1 saved copies",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://alamosanews.com/article/xcel-to-replace-aging-alamosa-plant",
+     "date": "2026-12-10",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://alamosanews.com/article/xcel-to-replace-aging-alamosa-plant",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: dead: Returned 404 through fetch.py on December 10, 2026. The Wayback Machine has a saved copy of December 20, 2023, read and listed below.",
+     "origin": "shard",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "ok",
+     "date": "2026-12-10T14:07:46",
+     "detail": "1 saved copies"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)"
+    }
+   },
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T14:07:46",
+   "missing_routes": [
+    "site_api",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on minutes.weld.gov",
+   "address": "https://minutes.weld.gov/WebLink/ElectronicFile.aspx?docid=162271&dbid=0&repo=CTBIMAGES",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://minutes.weld.gov/WebLink/ElectronicFile.aspx?docid=162271&dbid=0&repo=CTBIMAGES",
+     "date": "2026-12-10",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "the fetch ladder ended with status 200",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://minutes.weld.gov/WebLink/ElectronicFile.aspx?docid=162271&dbid=0&repo=CTBIMAGES",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "fail",
+     "detail": "Chrome load answered 200 with 39 characters",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://minutes.weld.gov/WebLink/ElectronicFile.aspx?docid=162271&dbid=0&repo=CTBIMAGES",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "The electronic file and page image addresses return an error page, not the PDF, even with a session cookie.",
+     "origin": "attempt:hand",
+     "source_id": "Weld County commissioners minutes"
+    },
+    {
+     "url": "https://minutes.weld.gov/WebLink/ElectronicFile.aspx?docid=162271&dbid=0&repo=CTBIMAGES",
+     "date": "2026-12-10",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "the Wayback index has no copy of the address or of its path",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://minutes.weld.gov/WebLink/ElectronicFile.aspx?docid=162271&dbid=0&repo=CTBIMAGES",
+     "date": "2026-12-10",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "the Wayback index has no copy of the address or of its path"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)"
+    }
+   },
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10",
+   "missing_routes": [
+    "site_api",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on moffatcounty.colorado.gov",
+   "address": "https://moffatcounty.colorado.gov/sites/moffatcounty/files/Tri-State23ERPDefSttlmnt%20Agreement.pdf",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://moffatcounty.colorado.gov/sites/moffatcounty/files/Tri-State23ERPDefSttlmnt%20Agreement.pdf",
+     "date": "2026-12-10T14:07:46",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 404",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://moffatcounty.colorado.gov/sites/moffatcounty/files/Tri-State23ERPDefSttlmnt%20Agreement.pdf",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "fail",
+     "detail": "Chrome load answered 404 with 204256 characters",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://moffatcounty.colorado.gov/sites/moffatcounty/files/Tri-State23ERPDefSttlmnt%20Agreement.pdf",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "no variant opened: https://moffatcounty.colorado.gov/sites/moffatcounty/files/Tri-State23ERPDefSttlmnt%20Agreement.pdf/: 404; https://www.moffatcounty.colorado.gov/sites/moffatcounty/files/Tri-State23ERPDefSttlmnt%20Agreement.pdf: 000; https://www.moffatcounty.colorado.gov/sites/moffatcounty/files/Tri-State23ERPDefSttlmnt%20Agreement.pdf/: 000; http://moffatcounty.colorado.gov/sites/moffatcounty/files/Tri-State23ERPDefSttlmnt%20Agreement.pdf: 404; http://moffatcounty.colorado.gov/sites/moffatcounty/files/Tri-State23ERPDefSttlmnt%20Agreement.pdf/: 404; http://www.moffatcounty.colorado.gov/sites/moffatcounty/files/Tri-State23ERPDefSttlmnt%20Agreement.pdf: 000; http://www.moffatcounty.colorado.gov/sites/moffatcounty/files/Tri-State23ERPDefSttlmnt%20Agreement.pdf/: 000",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://moffatcounty.colorado.gov/sites/moffatcounty/files/Tri-State23ERPDefSttlmnt%20Agreement.pdf",
+     "date": "2026-12-10T14:07:46",
+     "route": "wayback",
+     "result": "ok",
+     "detail": "5 saved copies",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://moffatcounty.colorado.gov/sites/moffatcounty/files/Tri-State23ERPDefSttlmnt%20Agreement.pdf",
+     "date": "2026-12-10",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://moffatcounty.colorado.gov/sites/moffatcounty/files/Tri-State23ERPDefSttlmnt%20Agreement.pdf",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: dead: HTTP 404 live through fetch.py and the verifier. The Wayback snapshot of March 15, 2025 loads and is listed below as read.",
+     "origin": "shard",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "ok",
+     "date": "2026-12-10T14:07:46",
+     "detail": "5 saved copies"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)"
+    }
+   },
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T14:07:46",
+   "missing_routes": [
+    "site_api",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on oilandgaswatch.org",
+   "address": "https://oilandgaswatch.org/facility/rec_d4f1u5oq7easr8ra1fk0",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://oilandgaswatch.org/facility/rec_d4f1u5oq7easr8ra1fk0",
+     "date": "2026-12-10T14:07:46",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "soft-error page (title: '404 Not Found | EIP Oil &amp; Gas Watch')",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://oilandgaswatch.org/facility/rec_d4f1u5oq7easr8ra1fk0",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "ok",
+     "detail": "https://oilandgaswatch.org/facility/rec_d4f1u5oq7easr8ra1fk0/ answered 200",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://oilandgaswatch.org/facility/rec_d4f1u5oq7easr8ra1fk0",
+     "date": "2026-12-10T14:07:46",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "no saved copy",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://oilandgaswatch.org/facility/rec_d4f1u5oq7easr8ra1fk0",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: dead: Opened with fetch.py and with its real Chrome load on December 10, 2026. The site answers Page not found for this project. The status rests on Tri-State's notice and Big Pivots.",
+     "origin": "shard",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "fail",
+     "date": "2026-12-10T14:07:46",
+     "detail": "no saved copy"
+    }
+   },
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T14:07:46",
+   "missing_routes": [
+    "render",
+    "site_api",
+    "archive_today",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on spp.org",
+   "address": "https://www.spp.org/documents/",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.spp.org/documents/",
+     "date": "2026-12-10T08:55:53",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "status 404",
+     "origin": "fetch_failures",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.spp.org/documents/",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "fail",
+     "detail": "Chrome load answered 404 with 62175 characters",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.spp.org/documents/",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "no variant opened: https://spp.org/documents: 404; https://spp.org/documents/: 404; https://www.spp.org/documents: 404; http://spp.org/documents: 404; http://spp.org/documents/: 404; http://www.spp.org/documents: 404; http://www.spp.org/documents/: 404",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.spp.org/documents/",
+     "date": "2026-12-10",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "the Wayback index has no copy of the address or of its path",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.spp.org/documents/",
+     "date": "2026-12-10",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "the Wayback index has no copy of the address or of its path"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)"
+    }
+   },
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T08:55:53",
+   "missing_routes": [
+    "site_api",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on webapi.legistar.com",
+   "address": "https://webapi.legistar.com/v1/adamscounty/events",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://webapi.legistar.com/v1/adamscounty/events",
+     "date": "2026-12-10",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "the fetch ladder ended with status 403",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://webapi.legistar.com/v1/adamscounty/events",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "fail",
+     "detail": "Chrome load answered 403 with 316 characters",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://webapi.legistar.com/v1/adamscounty/events",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "A second Legistar client name for Adams County answered Access Denied; the working client adcogov stops in September 2022.",
+     "origin": "attempt:merge-us-co",
+     "source_id": "Adams County commissioners meetings"
+    },
+    {
+     "url": "https://webapi.legistar.com/v1/adamscounty/events",
+     "date": "2026-12-10",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "the Wayback index has no copy of the address or of its path",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://webapi.legistar.com/v1/adamscounty/events",
+     "date": "2026-12-10",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "the Wayback index has no copy of the address or of its path"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)"
+    }
+   },
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10",
+   "missing_routes": [
+    "site_api",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on webapi.legistar.com",
+   "address": "https://webapi.legistar.com/v1/elpasoco/events",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://webapi.legistar.com/v1/elpasoco/events",
+     "date": "2026-12-10",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "the fetch ladder ended with status 403",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://webapi.legistar.com/v1/elpasoco/events",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "fail",
+     "detail": "Chrome load answered 403 with 315 characters",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://webapi.legistar.com/v1/elpasoco/events",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "no variant opened: https://webapi.legistar.com/v1/elpasoco/events/: 403; https://www.webapi.legistar.com/v1/elpasoco/events: 000; https://www.webapi.legistar.com/v1/elpasoco/events/: 000; http://webapi.legistar.com/v1/elpasoco/events: 403; http://webapi.legistar.com/v1/elpasoco/events/: 403; http://www.webapi.legistar.com/v1/elpasoco/events: 301; http://www.webapi.legistar.com/v1/elpasoco/events/: 301",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://webapi.legistar.com/v1/elpasoco/events",
+     "date": "2026-12-10",
+     "route": "site_api",
+     "result": "fail",
+     "detail": "The Legistar web interface refused the client names elpasoco and auroragov with Access Denied, so their agendas were searched by name in news and county notices instead.",
+     "origin": "attempt:merge-us-co",
+     "source_id": "El Paso County and Aurora agendas"
+    },
+    {
+     "url": "https://webapi.legistar.com/v1/elpasoco/events",
+     "date": "2026-12-10",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "the Wayback index has no copy of the address or of its path",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://webapi.legistar.com/v1/elpasoco/events",
+     "date": "2026-12-10",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "the Wayback index has no copy of the address or of its path"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)"
+    }
+   },
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10",
+   "missing_routes": [
+    "other_copy"
+   ],
+   "complete": false
+  }
+ ],
+ "staging_newest": "2026-12-10T13:58:58"
+}

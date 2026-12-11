@@ -103,6 +103,25 @@ Diesel; a type of Other or blank is fuel not shown. Size is mw_1. An Upgrade row
 is kept and its project type shown, since an uprate at a GEM plant is a Status
 Detail line, not a new unit.
 
+ERCOT (Texas; built 2026-12-10). ERCOT publishes the monthly Generator Interconnection Status (GIS)
+report as a public workbook, no login. The listing is
+`https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933` (about 105 KB of HTML, plain GET); each
+row's title carries the posting date and file name (`RPT.00015933....20261201....GIS_Report_November2026.xlsx`)
+and its link `/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=<id>` serves the file (about
+0.7 MB, plain GET). The newest posting date wins. Cached a week in work/ercot/. Tabs read: "Project Details -
+Large Gen" (a request reaches it once it has asked for a Full Interconnection Study; the header row starts
+"INR") and "Project Details - Small Gen" (under 10 MW), both of which leave out inactive projects;
+"Inactive Projects" and "Cancellation Update" mark gas and oil requests that left the queue (status Inactive
+or Cancelled, withdrawn date set; an INR on a live tab wins); "Commissioning Update" lists the month's
+approvals, and a request with a "Commercial Operation Approved" line is status "In Service". Fuel codes: GAS
+and OIL count as gas or oil; a blank fuel is fuel not shown; OTH (batteries, rail traction), SOL, WIN, NUC,
+HYD and WAT do not. Capacity is the "Capacity (MW)" column; zero or a negative number (a repower is reported
+as net change) is size not shown. Every ERCOT request is in Texas, so only state TX keeps entries; any other
+state reads the file (the completeness line still shows the rows) and keeps none. The settings need only the
+market name ERCOT in `markets`. `--ercot-file FILE` reads a saved workbook with no network. The citation is
+the report listing page. A brand-new request that has not asked for a Full Interconnection Study is not in
+the report: the `how` line says so.
+
 Output (batches/us-<st>/harvest/): `queues.json` and `queues.md`, the shape
 `build_state_brief.py --harvest` reads (same keys as the Mississippi output).
 
@@ -132,7 +151,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from fetch import fetch_page  # noqa: E402
-from harvest_lib import CSV, REPO, clean_ws, norm_county  # noqa: E402
+from harvest_lib import CSV, REPO, clean_ws, log_download, norm_county  # noqa: E402
 from paths import SCOPES_DIR  # noqa: E402
 
 MISO_API = "https://www.misoenergy.org/api/giqueue/getprojects"
@@ -147,10 +166,14 @@ LBNL_PAGE = "https://emp.lbl.gov/queues"
 LBNL_SHEET = "03. Complete Queue Data"
 LBNL_CACHE = REPO / "work" / "lbnl"
 LBNL_MAX_AGE_DAYS = 7
+ERCOT_LIST = "https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933"
+ERCOT_DOWNLOAD = "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId="
+ERCOT_CACHE = REPO / "work" / "ercot"
+ERCOT_MAX_AGE_DAYS = 7
 
-READERS = ("MISO", "PJM", "SPP")
+READERS = ("MISO", "PJM", "SPP", "ERCOT")
 # rows each full file held when last seen, roughly halved: fewer means a broken download
-MIN_ROWS = {"MISO": 2000, "PJM serial": 4500, "PJM cycle": 900, "SPP": 500, "LBNL": 20000}
+MIN_ROWS = {"MISO": 2000, "PJM serial": 4500, "PJM cycle": 900, "SPP": 500, "LBNL": 20000, "ERCOT": 800}
 WITHDRAWN = re.compile(r"withdrawn|terminated|cancel+ed|deactivated", re.I)
 IN_SERVICE = re.compile(r"^\s*in service\s*$|commercial operation|^operational$", re.I)  # not "partially in service"
 
@@ -513,6 +536,166 @@ def lbnl_entries(rows, cfg, state, market, url):
     return out
 
 
+# --------------------------------------------------------------- ERCOT ---
+
+def ercot_latest(listing_html):
+    """(file name, doclookupId, posting date YYYYMMDD) of the newest GIS report in the MIS listing."""
+    best = None
+    for m in re.finditer(r"RPT\.00015933\.\d+\.(\d{8})\.\d+\.(GIS_Report[^<]*?\.xlsx)</td>.*?doclookupId=(\d+)",
+                         listing_html, re.S):
+        day, name, doc = m.groups()
+        if best is None or day > best[2]:
+            best = (name, doc, day)
+    if not best:
+        raise RuntimeError("ERCOT report listing names no GIS_Report workbook")
+    return best
+
+
+def fetch_ercot():
+    """(path to the cached newest GIS workbook, its address); downloads again when not cached this week."""
+    import subprocess
+    ERCOT_CACHE.mkdir(parents=True, exist_ok=True)
+    page = fetch_page(ERCOT_LIST, timeout=60)
+    if page.status != "200":
+        raise RuntimeError(f"ERCOT report listing HTTP {page.status}")
+    name, doc, day = ercot_latest(page.text)
+    url = ERCOT_DOWNLOAD + doc
+    dest = ERCOT_CACHE / f"{day}_{name}"
+    fresh = dest.exists() and (dt.datetime.now().timestamp() - dest.stat().st_mtime) < ERCOT_MAX_AGE_DAYS * 86400
+    if not fresh:
+        tmp = dest.with_suffix(".part")
+        subprocess.run(["curl", "-sSL", "--compressed", "-A", "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
+                        "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36",
+                        "-o", str(tmp), "--fail", url], check=True, timeout=300)
+        if tmp.read_bytes()[:4] != b"PK\x03\x04":
+            raise RuntimeError(f"ERCOT download is not a workbook: {url}")
+        tmp.replace(dest)
+        log_download(dest, url, "pull_queues.py ERCOT GIS report")  # no-op outside scopes/, like the LBNL cache
+    return dest, url
+
+
+def _ercot_table(ws, first_header="INR"):
+    """Dict rows of a tab whose header row starts with `first_header`; rows with no INR are dropped."""
+    head, out = None, []
+    for r in ws.iter_rows(values_only=True):
+        if head is None:
+            if r and str(r[0] or "").strip() == first_header:
+                head = [clean_ws(h) if h is not None else "" for h in r]
+            continue
+        row = {h: v for h, v in zip(head, r) if h}
+        if "INR" in str(row.get("INR") or ""):
+            out.append(row)
+    return out
+
+
+def ercot_read(path):
+    """{'large': rows, 'small': rows, 'inactive': rows, 'cancelled': rows, 'commercial': set of INR}."""
+    import openpyxl
+    wb = openpyxl.load_workbook(path, read_only=True, data_only=True)
+    names = set(wb.sheetnames)
+    out = {"large": [], "small": [], "inactive": [], "cancelled": [], "commercial": set()}
+    for key, tab in (("large", "Project Details - Large Gen"), ("small", "Project Details - Small Gen"),
+                     ("inactive", "Inactive Projects"), ("cancelled", "Cancellation Update")):
+        if tab in names:
+            out[key] = _ercot_table(wb[tab])
+    if "Commissioning Update" in names:
+        for r in _ercot_table(wb["Commissioning Update"], "Commissioning Category"):
+            if str(r.get("Commissioning Category") or "").startswith("Commercial Operation"):
+                out["commercial"].add(clean_ws(r.get("INR")))
+    wb.close()
+    return out
+
+
+def ercot_mw(v):
+    try:
+        v = float(v)
+    except (TypeError, ValueError):
+        return None
+    return v if v > 0 else None  # zero or a negative repower net change: size not shown
+
+
+def ercot_day(v):
+    if isinstance(v, dt.datetime):
+        return v.date().isoformat()
+    return str(v)[:10] if v else ""
+
+
+def ercot_entries(data, cfg, state):
+    """Gas, oil and fuel-not-shown requests of ERCOT (all in Texas, so none for another state).
+    Live requests come from the large and small generator tabs; inactive and cancelled gas or oil
+    requests not on those tabs are kept as withdrawn."""
+    if state != "TX":
+        return []
+    out, seen = [], set()
+    commercial = data.get("commercial") or set()
+
+    def base(inr, name, fuel, county, mw, owner, tech):
+        fuel = clean_ws(fuel)
+        return {
+            "source": "ERCOT", "queue_id": clean_ws(inr), "project_name": clean_ws(name),
+            "county": clean_ws(county), "state": "TX",
+            "fuel": fuel or "(not shown)", "facility_type": clean_ws(tech), "mw": ercot_mw(mw),
+            "owner": clean_ws(owner), "url": ERCOT_LIST,
+            "gas_oil": fuel.upper() in ("GAS", "OIL", "DIESEL", "NATURAL GAS"),
+            "fuel_unknown": fuel == "",
+        }
+
+    for kind, rows in (("Large", data.get("large") or []), ("Small", data.get("small") or [])):
+        for r in rows:
+            e = base(r.get("INR"), r.get("Project Name"), r.get("Fuel") or "", r.get("County"),
+                     r.get("Capacity (MW)"), r.get("Interconnecting Entity"), r.get("Technology"))
+            seen.add(e["queue_id"])
+            if not (e["gas_oil"] or e["fuel_unknown"]):
+                continue
+            e["fuel"] = {"GAS": "Gas", "OIL": "Oil"}.get(e["fuel"].upper(), e["fuel"])
+            sync, ener = r.get("Approved for Synchronization"), r.get("Approved for Energization")
+            if e["queue_id"] in commercial:
+                status = "In Service"
+            elif sync:
+                status = f"Synchronized {ercot_day(sync)}, commissioning"
+            elif ener:
+                status = f"Energized {ercot_day(ener)}, commissioning"
+            else:
+                status = "Active"
+            notes = []
+            for label, key in (("screening study complete", "Screening Study Complete"),
+                               ("full interconnection study requested", "FIS Requested"),
+                               ("full interconnection study approved", "FIS Approved"),
+                               ("interconnection agreement signed", "IA Signed")):
+                if r.get(key):
+                    notes.append(f"{label} {ercot_day(r[key])}")
+            if r.get("Comment"):
+                notes.append(f"ERCOT comment: {clean_ws(r['Comment'])}")
+            if ercot_mw(r.get("Capacity (MW)")) is None:
+                notes.append(f"capacity shown as {r.get('Capacity (MW)')} MW (a repower is reported as net change)")
+            e.update({
+                "status": status,
+                "stage": f"{kind} generator" + (f" / {clean_ws(r.get('GIM Study Phase'))}" if r.get("GIM Study Phase") else ""),
+                "queue_date": ercot_day(r.get("Screening Study Started") or r.get("FIS Requested")),
+                "in_service": ercot_day(r.get("Projected COD")),
+                "withdrawn": "",
+                "poi": clean_ws(r.get("POI Location")),
+                "note": "; ".join(notes),
+            })
+            out.append(e)
+    for kind, rows, dkey in (("Inactive", data.get("inactive") or [], "Inactive Date"),
+                             ("Cancelled", data.get("cancelled") or [], "Cancel Date")):
+        for r in rows:
+            inr = clean_ws(r.get("INR"))
+            if inr in seen:
+                continue
+            e = base(inr, r.get("Project Name"), r.get("Fuel") or "", r.get("County"), r.get("MW **"),
+                     "", r.get("Size Category"))
+            if not (e["gas_oil"] or e["fuel_unknown"]):
+                continue
+            seen.add(inr)
+            e.update({"status": f"{kind} (withdrawn from the queue)", "stage": f"{kind} projects tab",
+                      "queue_date": "", "in_service": "", "withdrawn": ercot_day(r.get(dkey)), "poi": "",
+                      "note": f"{kind} {ercot_day(r.get(dkey))}"})
+            out.append(e)
+    return out
+
+
 # ---------------------------------------------------------------- match ---
 
 def load_plants(state_name, known, csv_path=None):
@@ -669,6 +852,7 @@ def main():
     ap.add_argument("--state", required=True, help="postal code with a scopes/us-<st>/queues.json, for example MI")
     ap.add_argument("--scope", help="batch scope, default us-<state>")
     ap.add_argument("--out", help="output folder, default batches/<scope>/harvest")
+    ap.add_argument("--ercot-file", metavar="GIS_XLSX", help="read this saved ERCOT GIS workbook instead of downloading the newest")
     ap.add_argument("--match-only", metavar="QUEUES_JSON", help="re-match a saved queues.json, no network")
     a = ap.parse_args()
     st = a.state.upper()
@@ -740,7 +924,27 @@ def main():
             except Exception as e:  # noqa: BLE001
                 log(f"SPP failed: {e}")
                 sources.append(source_record("SPP", "SPP", SPP_PAGE, f"NOT REACHED: {e}"))
-        lbnl_markets = [m for m in cfg["markets"] if m in (cfg.get("lbnl_entities") or {})]
+        if "ERCOT" in cfg["markets"]:
+            try:
+                path, url = (Path(a.ercot_file), ERCOT_LIST) if a.ercot_file else fetch_ercot()
+                data = ercot_read(path)
+                ee = ercot_entries(data, cfg, st)
+                nrows = len(data["large"]) + len(data["small"])
+                entries += ee
+                sources.append(source_record(
+                    "ERCOT Generator Interconnection Status (GIS) report", "ERCOT", ERCOT_LIST,
+                    f"open workbook {path.name} from the ERCOT report listing {ERCOT_LIST}, plain GET; "
+                    f"{len(data['large'])} large and {len(data['small'])} small generator requests, "
+                    f"{len(data['inactive'])} inactive, {len(data['cancelled'])} cancelled this month; "
+                    f"{len(ee)} {cfg['name']} gas, oil or fuel-not-shown requests"
+                    + ("" if st == "TX" else " (ERCOT serves Texas only)")
+                    + "; ERCOT lists a request only after it asks for a Full Interconnection Study, "
+                      "so a brand-new request can be missing",
+                    rows=nrows, state_rows=nrows if st == "TX" else 0, entries=ee, floor="ERCOT"))
+            except Exception as e:  # noqa: BLE001
+                log(f"ERCOT failed: {e}")
+                sources.append(source_record("ERCOT", "ERCOT", ERCOT_LIST, f"NOT REACHED: {e}"))
+        lbnl_markets = [m for m in cfg["markets"] if m in (cfg.get("lbnl_entities") or {}) and m != "ERCOT"]
         if lbnl_markets:
             try:
                 path, url = fetch_lbnl()

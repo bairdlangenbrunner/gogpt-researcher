@@ -1,0 +1,249 @@
+[
+  {
+    "id": "epd-air-permit-search",
+    "role": "permit_record",
+    "name": "Georgia EPD Air Permit Search (every air permit by facility, with the permit and narrative PDFs)",
+    "url": "https://air.gaepd.org/Permits/Search?Name=QTS+Fayetteville",
+    "what": "The complete record of Georgia air permits, 6,973 facilities. A GET form: Name, Permit (a substring of the permit number, which starts with the SIC code, so Permit=4911 lists power plants and Permit=7374 data centers), DateFrom, DateTo and p for the page, 25 rows a page. Each row links the permit PDF (/Permits/View/OP-<id>) and the narrative PDF (/Permits/View/ON-<id>). Use scopes/us-ga/work/permits/*.md and batches/us-ga/harvest/facilities.json from scopes/us-ga/harvest_permits.py, which searches every GEM plant by name and every power and data center permit by SIC code. Searching by facility ID does not work, search by name.",
+    "proof": {
+      "kind": "table",
+      "expect": "QTS Fayetteville I",
+      "min_rows": 1
+    }
+  },
+  {
+    "id": "epd-permit-pdf",
+    "role": "permit_record",
+    "name": "Georgia EPD permit PDF sample (QTS Fayetteville I)",
+    "url": "https://air.gaepd.org/Permits/View/OP-29366",
+    "what": "One permit PDF as served by the search. It lists every emission unit with its rating, and the narrative (ON- address) gives the project description. Read for every GEM plant and every lead found by name in the Air Permit Search, through scopes/us-ga/harvest_permits.py.",
+    "proof": {
+      "kind": "pdf",
+      "expect": "emergency generator"
+    }
+  },
+  {
+    "id": "epd-public-advisories",
+    "role": "permit_notices",
+    "name": "Georgia EPD weekly permitting public advisories and public notices",
+    "url": "https://epd.georgia.gov/permitting-public-advisories-and-public-notices",
+    "what": "The notice feed for permits that go to public notice, with new applications and draft permits by county. Only the newest few are linked on the page. Every week since January 2023 is a PDF at https://epd.georgia.gov/document/document/pa<MMYY>-<n>[a|b]/download, which harvest_permits.py walks. A notice feed lists only permits that went to public notice, so the Air Permit Search above is the record.",
+    "proof": {
+      "kind": "html",
+      "expect": "Public Advisor"
+    }
+  },
+  {
+    "id": "epd-advisory-pdf",
+    "role": "permit_notices",
+    "name": "Georgia EPD public advisory PDF sample",
+    "url": "https://epd.georgia.gov/document/document/pa0126-1/download",
+    "what": "One weekly advisory, grouped by county with facility, application number, address, notice type and reason for application.",
+    "proof": {
+      "kind": "pdf",
+      "expect": "ADVISOR"
+    }
+  },
+  {
+    "id": "psc-facts-docket",
+    "role": "commission_docket",
+    "name": "Georgia Public Service Commission FACTS docket page (Georgia Power 2025 certification, docket 56003)",
+    "url": "https://psc.ga.gov/search/facts-docket/?docketId=56003",
+    "what": "Docket title, industry, date and status. Dockets run in one series for every industry, to about 57200 in 2026. The seeds are 56002 (2025 integrated resource plan), 56298 and 56310 (the all-source request for proposals and the roughly 10 GW certification, order filed 2025-12-30), 56003 (the demand-side management application) and 55378 (the 2023 plan update).",
+    "proof": {
+      "kind": "html",
+      "expect": "Docket"
+    }
+  },
+  {
+    "id": "psc-facts-documents",
+    "role": "commission_docket",
+    "name": "Georgia PSC FACTS document list (JSON) for the 2025 integrated resource plan, docket 56002",
+    "url": "https://psc.ga.gov/search/service-facts-docket/?docketId=56002&sortDirection=DESC&sortColumn=Filed&searchText=&pageSize=500&pageNumber=1",
+    "what": "Every filing in a docket as JSON. It needs sortColumn=Filed and pageNumber or the body is empty; pageSize=500 returns the whole docket. The searchText field returned nothing for a word that is in the filings, so filter in the harvester.",
+    "proof": {
+      "kind": "json",
+      "json": {
+        "path": "resultsItems",
+        "min": 1
+      }
+    }
+  },
+  {
+    "id": "psc-facts-document",
+    "role": "commission_docket",
+    "name": "Georgia PSC FACTS document page (attachment links)",
+    "url": "https://psc.ga.gov/search/facts-document/?documentId=229456",
+    "what": "One filing with its attachments, each at https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/<document>/<attachment>, which plain GET serves (pdf, docx, xlsx and zip, some very large: the 2025 plan zip is 104 MB).",
+    "proof": {
+      "kind": "html",
+      "expect": "Attachments"
+    }
+  },
+  {
+    "id": "southern-queue",
+    "role": "queue",
+    "name": "Southern Company generator interconnection queue (Georgia Power, Power BI report)",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiN2U3YjcxMDAtZTgzMy00N2RjLWFlZDctYmM0YzY2NGNmZTMzIiwidCI6ImMwYTAyZTJkLTExODYtNDEwYS04ODk1LTBhNGEyNTJlYmYxNyIsImMiOjN9",
+    "what": "Active, inactive, completed and surplus requests for Georgia Power, Alabama Power, Mississippi Power and Southern Power. The report is read through its public Power BI query by scopes/us-ga/pull_queues_georgia.py (it reuses the reader in scopes/us-ms/pull_queues_mississippi.py), and Georgia rows are those whose location ends in GA (the file has typos such as 'Talbot Couty, GA'). The public page that frames the report is https://www.southerncompany.info/power-bi/transmission-policy-services/index.html.",
+    "proof": {
+      "kind": "html",
+      "expect": "Power BI"
+    }
+  },
+  {
+    "id": "georgia-transmission-queue",
+    "role": "queue",
+    "name": "Georgia Transmission Corporation OASIS generation interconnection queue",
+    "url": "https://www.oasis.oati.com/GTC/",
+    "what": "The queue of the transmission owner that serves the electric membership corporations and Oglethorpe Power. It is inside the OATI OASIS framed application.",
+    "proof": {
+      "kind": "html",
+      "expect": "OASIS",
+      "insecure": true
+    },
+    "human_wall": "The OASIS page is a framed OATI application (iframe to /webSmartOASIS/HomePage?ProviderName=GTC) with the queue behind a script session, and guessed document addresses under woa/docs/GTC return 404 or empty. A person opens the queue in a browser and exports it, or asks Georgia Transmission for the current list. Until then interconnection.fyi lists GTC-GI numbers as a lead only, never cited."
+  },
+  {
+    "id": "tva-queue",
+    "role": "queue",
+    "name": "Tennessee Valley Authority generator interconnection queue (north Georgia)",
+    "url": "https://www.oasis.oati.com/TVA/",
+    "what": "TVA serves a few north Georgia counties and its queue is another OATI OASIS application.",
+    "proof": {
+      "kind": "html",
+      "expect": "OASIS",
+      "insecure": true
+    },
+    "human_wall": "The queue is behind the OATI OASIS framed application with no public file. A person opens it in a browser, or asks TVA. Only requests in Georgia counties matter."
+  },
+  {
+    "id": "irp-plans",
+    "role": "resource_plan",
+    "name": "Georgia resource plans (scopes/us-ga/irp_plans.json)",
+    "url": "https://psc.ga.gov/search/facts-docket/?docketId=56002",
+    "what": "Georgia Power 2025 plan (docket 56002), the 2025 certification dockets 56298 and 56310, the 2023 plan update 55378, Oglethorpe Power, Georgia Transmission, MEAG Power and Dalton Utilities, plus the cooperatives and cities that buy from them listed under not_planners with the reason.",
+    "proof": {
+      "kind": "html",
+      "expect": "Docket"
+    }
+  },
+  {
+    "id": "epa-echo-ga",
+    "role": "permit_record",
+    "name": "EPA ECHO air facility search for Georgia (power plants, SIC 4911)",
+    "url": "https://echodata.epa.gov/echo/air_rest_services.get_facilities?output=JSON&p_st=GA&p_sic=4911",
+    "what": "A second record of Georgia power plant air facilities, used to catch a facility the state search missed. Compared by facility name against every GEM plant and every lead.",
+    "proof": {
+      "kind": "json",
+      "json": {
+        "path": "Results",
+        "min": 1
+      }
+    }
+  },
+  {
+    "id": "epa-rblc",
+    "role": "permit_record",
+    "name": "EPA RACT/BACT/LAER Clearinghouse (determinations for turbines and engines)",
+    "url": "https://cdxoarapps.epa.gov/oar-rblc/?tabIndex=0",
+    "what": "Best-available-control-technology determinations by state, which name every large turbine and engine project with its size. Searched by facility name for every GEM plant and every lead when the clearinghouse can be opened.",
+    "proof": {
+      "kind": "html",
+      "expect": "RBLC"
+    },
+    "human_wall": "The old address cfpub.epa.gov/rblc returns 404 and the new dashboard is a script application with no data address found. A person filters the dashboard to Georgia (process type for turbines and engines) and exports the table to scopes/us-ga/work/."
+  },
+  {
+    "id": "ga-sos-business-search",
+    "role": "other",
+    "name": "Georgia Secretary of State business search (LLCs behind a lead)",
+    "url": "https://ecorp.sos.ga.gov/BusinessSearch",
+    "what": "Names the registered agent, principal office and status of the LLC an air permit or queue entry names. The search page loads through the fetch ladder and the search itself works as a post with a Chrome fingerprint client; scopes/us-ga/sos_lookup.py does it (VoltaGrid LLC, control number 26059860, found 2026-12-10).",
+    "proof": {
+      "kind": "html",
+      "expect": "Business Search"
+    }
+  },
+  {
+    "id": "sec-edgar-southern",
+    "role": "other",
+    "name": "SEC EDGAR submissions for Southern Company (declared identity)",
+    "url": "https://data.sec.gov/submissions/CIK0000041091.json",
+    "what": "Southern Company filings, which name Georgia Power and Southern Power projects, and the same route reads Oglethorpe Power (CIK 788816).",
+    "proof": {
+      "kind": "json",
+      "json": {
+        "path": "filings",
+        "min": 1
+      }
+    }
+  },
+  {
+    "id": "local-records",
+    "role": "local_records",
+    "name": "Georgia county, city and development authority meeting records (scopes/us-ga/harvest_local.py)",
+    "url": "https://douglascountyga.portal.civicclerk.com/",
+    "what": "Georgia has no siting board, so a data center campus or plant first appears on a county, city or authority agenda. harvest_local.py reads 13 CivicClerk tenants through their JSON call (douglascountyga, cowetacoga, cobbcoga, columbiacoga, henrycoga, jacksoncoga, floydcountyga, carrollcoga, maconbibbcoga, buttsco, greenecoga, putnamcoga, mitchellcoga) and 28 index pages, writing batches/us-ga/harvest/local_records.md. Open every body that sits in a county with a GEM plant, an in-development plant or a data center lead. These records are opened for every lead and every in-development plant in those counties.",
+    "proof": {
+      "kind": "html",
+      "expect": "CivicClerk"
+    },
+    "human_wall": "Bodies no script reads are listed in the harvest's not-scripted section: Clayton County (Sucuri challenge), Warner Robins and Bainbridge (client challenge page), Fulton County and Atlanta, Bartow, Monroe, Twiggs, Lamar, Glynn, Early, Chatham and Savannah (file lists built by script), and Palmetto, Kathleen, Camilla, Baconton, Port Wentworth, Pike County and the Douglas and Coweta development authorities (no site found). For each, a person asks the clerk or authority for agendas, minutes and packets since 2024 that name a plant, generator or data center, and saves them to scopes/us-ga/work/local/."
+  },
+  {
+    "id": "meag-power",
+    "role": "resource_plan",
+    "name": "MEAG Power",
+    "url": "https://www.meagpower.org/",
+    "what": "The municipal power agency, which bought a Wansley site and publishes a vision document.",
+    "proof": {
+      "kind": "html",
+      "expect": "MEAG"
+    }
+  },
+  {
+    "id": "georgia-transmission-site",
+    "role": "resource_plan",
+    "name": "Georgia Transmission Corporation",
+    "url": "https://www.gatransmission.com/",
+    "what": "Transmission owner for the cooperatives, with its Gridovation plan.",
+    "proof": {
+      "kind": "html",
+      "expect": "Georgia Transmission"
+    }
+  },
+  {
+    "id": "oglethorpe-power",
+    "role": "resource_plan",
+    "name": "Oglethorpe Power Corporation",
+    "url": "https://opc.com/",
+    "what": "Owner of Smarr and the Talbot units, with the 10-K naming planned units. Plain curl gets 403, the fetch ladder with a browser agent gets the page.",
+    "proof": {
+      "kind": "html",
+      "expect": "Oglethorpe"
+    }
+  },
+  {
+    "id": "georgia-recorder",
+    "role": "other",
+    "name": "Georgia Recorder (state news)",
+    "url": "https://georgiarecorder.com/",
+    "what": "Reporting on Georgia Power certification, data centers and queues.",
+    "proof": {
+      "kind": "html",
+      "expect": "Georgia Recorder"
+    }
+  },
+  {
+    "id": "utility-dive-ga",
+    "role": "other",
+    "name": "Utility Dive Georgia Power coverage",
+    "url": "https://www.utilitydive.com/",
+    "what": "Trade press on Georgia Power buildout.",
+    "proof": {
+      "kind": "html",
+      "expect": "Utility Dive"
+    }
+  }
+]

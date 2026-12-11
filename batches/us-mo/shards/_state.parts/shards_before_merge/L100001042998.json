@@ -1,0 +1,423 @@
+{
+ "meta": {
+  "plant_id": "L100001042998",
+  "plant_name": "Mullin Creek Generating Station",
+  "state": "Missouri",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T09:40:33-05:00",
+  "done": true,
+  "urls_attempted": 11,
+  "urls_verified": 11
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001048431",
+   "unit_name": "MC1",
+   "findings": {
+    "Status": {
+     "value": "pre-construction",
+     "refs": [
+      "https://efis.psc.mo.gov/Document/Display/841814"
+     ],
+     "verifications": [
+      {
+       "url": "https://efis.psc.mo.gov/Document/Display/841814",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This restates the current status and gives a live source to replace the Missouri Public Service Commission press release link that no longer opens.\n\nStatus:\n- Open the commission's report and order of July 31, 2025 in case EA-2025-0075 at https://efis.psc.mo.gov/Document/Display/841814 and read the first paragraphs. They say the commission grants a certificate of convenience and necessity for , a 440 MW simple-cycle gas turbine plant in Nodaway County.\n- A certificate allows construction. It does not start it. The order says construction has not begun, so the unit stays pre-construction.",
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2024,
+       "period": "September",
+       "sources": [
+        "https://efis.psc.mo.gov/Document/Display/841814"
+       ],
+       "note": "CCN application for Mullin Creek #1 was filed on September 3, 2024 in case EA-2025-0075; the commission granted it by order dated July 31, 2025"
+      }
+     ]
+    },
+    "Status Detail": {
+     "value": "Dec 2026: The Missouri Department of Natural Resources opened the draft air construction permit for the Mullin Creek Generating Station, two Mitsubishi M501JAC simple cycle turbines, for public comment from October 30 to December 9, 2026. The application projects construction in 2027 and startup in 2030.",
+     "refs": [
+      "https://dnr.mo.gov/sites/dnr/files/vfc/2026/10/main/evergy-mullen-creek-energy-center-application-and-additional-information.pdf",
+      "https://dnr.mo.gov/calendar/event/314691"
+     ],
+     "verifications": [
+      {
+       "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2026/10/main/evergy-mullen-creek-energy-center-application-and-additional-information.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://dnr.mo.gov/calendar/event/314691",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "New entry for the top of the Status Detail box. The older text stays below it.\n\nWhere to check:\n- Air permit application: open https://dnr.mo.gov/sites/dnr/files/vfc/2026/10/main/evergy-mullen-creek-energy-center-application-and-additional-information.pdf and read the introduction, section 1.0. It says Evergy proposes two Mitsubishi M501JAC simple cycle turbines near Barnard. The projected startup date on the application form is 2030.\n- Public comment notice: open https://dnr.mo.gov/calendar/event/314691. It shows the draft air construction permit comment period from October 30, 2026 to December 9, 2026."
+    },
+    "Start year": {
+     "value": "2030",
+     "refs": [
+      "https://efis.psc.mo.gov/Document/Display/841814",
+      "https://dnr.mo.gov/sites/dnr/files/vfc/2026/10/main/evergy-mullen-creek-energy-center-application-and-additional-information.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://efis.psc.mo.gov/Document/Display/841814",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2026/10/main/evergy-mullen-creek-energy-center-application-and-additional-information.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Start year is already 2030 and the sources agree.\n\nWhere to check:\n- https://efis.psc.mo.gov/Document/Display/841814 finding 38 says Mullin Creek #1 meets the 2030 thermal resource need in the 2024 resource plan.\n- https://dnr.mo.gov/sites/dnr/files/vfc/2026/10/main/evergy-mullen-creek-energy-center-application-and-additional-information.pdf the permit application form lists the projected date of operation startup as 2030.\n- The Southwest Power Pool queue entries for this site list in-service dates of April 2029 and January 2030. The October 2026 EIA-860M planned sheet lists MC1 at planned operation January 2030.\n- The human adds a scheduled event for 2030. The Event Year is 2030 and the Source Year is 2026. Existing events are never changed."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://efis.psc.mo.gov/Document/Display/841814"
+     ],
+     "verifications": [
+      {
+       "url": "https://efis.psc.mo.gov/Document/Display/841814",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The value stays no. Each unit is a grid resource, not an emergency or data center backup fleet.\n\nWhere to check:\n- Open https://efis.psc.mo.gov/Document/Display/841814. The order calls the plant a simple-cycle gas turbine that meets the utility's capacity and energy need under its resource plan. It adds that the plant can run on liquid fuel for 48 hours at full load, which is a fuel backup, not a backup power role."
+    },
+    "Equipment Manufacturer/Model": {
+     "value": "Mitsubishi Power: M501JAC",
+     "refs": [
+      "https://dnr.mo.gov/sites/dnr/files/vfc/2026/10/main/evergy-mullen-creek-energy-center-application-and-additional-information.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2026/10/main/evergy-mullen-creek-energy-center-application-and-additional-information.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The model is confirmed.\n\nWhere to check:\n- Open https://dnr.mo.gov/sites/dnr/files/vfc/2026/10/main/evergy-mullen-creek-energy-center-application-and-additional-information.pdf, section 1.0. It says 'two Mitsubishi Model M501JAC simple cycle combustion turbines'. Section 2 lists SCCT 1 and SCCT 2 as natural gas and ultra low sulfur diesel fired simple cycle combustion turbines."
+    },
+    "Turbine/Engine Technology": {
+     "value": "gas turbine",
+     "refs": [
+      "https://dnr.mo.gov/sites/dnr/files/vfc/2026/10/main/evergy-mullen-creek-energy-center-application-and-additional-information.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2026/10/main/evergy-mullen-creek-energy-center-application-and-additional-information.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Simple cycle frame turbines are gas turbines.\n\nWhere to check:\n- Open https://dnr.mo.gov/sites/dnr/files/vfc/2026/10/main/evergy-mullen-creek-energy-center-application-and-additional-information.pdf, section 1.0, the sentence quoted above on the two M501JAC simple cycle combustion turbines."
+    }
+   },
+   "not_found": [
+    "Latest Activity (not needed, the project is moving)",
+    "CHP",
+    "Operator(s)",
+    "Number Of Engines",
+    "Capacity Per Engine"
+   ],
+   "notes": "MC1 is the Evergy Missouri West unit. The capacity of 443 MW was set by the last researcher from the air permit application. The commission order and the EIA table give other figures. The order says 440 MW, and the EIA October 2026 planned sheet says 489.7 MW nameplate for MC1 at plant 68296, with coordinates that point to Kansas. The 443 MW value was left as it is because the air permit is the newer and more specific document. The Southwest Power Pool queue lists two entries of 460.2 MW at the Mullin Creek 345 kV substation, ERAS-2025-013 and ERAS-2025-007. They match the two units and are not new units."
+  },
+  {
+   "gem_unit_id": "G100001096471",
+   "unit_name": "MC2",
+   "findings": {
+    "Status": {
+     "value": "pre-construction",
+     "refs": [
+      "https://efis.psc.mo.gov/Document/Display/902006"
+     ],
+     "verifications": [
+      {
+       "url": "https://efis.psc.mo.gov/Document/Display/902006",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This restates the current status and gives a live source to replace the Missouri Public Service Commission press release link that no longer opens.\n\nStatus:\n- Open the commission's report and order of December 9, 2026 in case EA-2026-0154 at https://efis.psc.mo.gov/Document/Display/902006 and read the first paragraphs. They say the commission grants a certificate of convenience and necessity for , a 440 MW simple-cycle gas turbine plant in Nodaway County.\n- A certificate allows construction. It does not start it. The order says construction has not begun, so the unit stays pre-construction.",
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2025,
+       "period": "December",
+       "sources": [
+        "https://efis.psc.mo.gov/Document/Display/902006"
+       ],
+       "note": "CCN application for Mullin Creek #2 was filed on December 19, 2025 in case EA-2026-0154; the commission granted it by order dated December 9, 2026"
+      }
+     ]
+    },
+    "Status Detail": {
+     "value": "Dec 9, 2026: The Missouri Public Service Commission issued its report and order in case EA-2026-0154 granting Evergy Metro a certificate of convenience and necessity for Mullin Creek #2, a 440 MW simple cycle gas turbine. The order takes effect January 8, 2027. Construction is scheduled to begin in early 2027 with in service in December 2030. The draft air permit for the site was open for public comment from October 30 to December 9, 2026.",
+     "refs": [
+      "https://efis.psc.mo.gov/Document/Display/902006",
+      "https://dnr.mo.gov/sites/dnr/files/vfc/2026/10/main/evergy-mullen-creek-energy-center-application-and-additional-information.pdf",
+      "https://dnr.mo.gov/calendar/event/314691"
+     ],
+     "verifications": [
+      {
+       "url": "https://efis.psc.mo.gov/Document/Display/902006",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2026/10/main/evergy-mullen-creek-energy-center-application-and-additional-information.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://dnr.mo.gov/calendar/event/314691",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "New entry for the top of the Status Detail box. The older text stays below it.\n\nWhere to check:\n- Air permit application: open https://dnr.mo.gov/sites/dnr/files/vfc/2026/10/main/evergy-mullen-creek-energy-center-application-and-additional-information.pdf and read the introduction, section 1.0. It says Evergy proposes two Mitsubishi M501JAC simple cycle turbines near Barnard. The projected startup date on the application form is 2030.\n- Public comment notice: open https://dnr.mo.gov/calendar/event/314691. It shows the draft air construction permit comment period from October 30, 2026 to December 9, 2026.\n- Commission order: open https://efis.psc.mo.gov/Document/Display/902006. The first page shows the issue date of December 9, 2026 and the effective date of January 8, 2027. Finding 6 says construction is scheduled to begin in early 2027 and the estimated in-service date is December 2030."
+    },
+    "Start year": {
+     "value": "2030",
+     "refs": [
+      "https://efis.psc.mo.gov/Document/Display/902006",
+      "https://dnr.mo.gov/sites/dnr/files/vfc/2026/10/main/evergy-mullen-creek-energy-center-application-and-additional-information.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://efis.psc.mo.gov/Document/Display/902006",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2026/10/main/evergy-mullen-creek-energy-center-application-and-additional-information.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Start year is already 2030 and the sources agree.\n\nWhere to check:\n- https://efis.psc.mo.gov/Document/Display/902006 finding 6 says the estimated in-service date is December 2030.\n- https://dnr.mo.gov/sites/dnr/files/vfc/2026/10/main/evergy-mullen-creek-energy-center-application-and-additional-information.pdf the permit application form lists the projected date of operation startup as 2030.\n- The Southwest Power Pool queue entries for this site list in-service dates of April 2029 and January 2030. The October 2026 EIA-860M planned sheet lists MC1 at planned operation January 2030.\n- The human adds a scheduled event for 2030. The Event Year is 2030 and the Source Year is 2026. Existing events are never changed."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://efis.psc.mo.gov/Document/Display/902006"
+     ],
+     "verifications": [
+      {
+       "url": "https://efis.psc.mo.gov/Document/Display/902006",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The value stays no. Each unit is a grid resource, not an emergency or data center backup fleet.\n\nWhere to check:\n- Open https://efis.psc.mo.gov/Document/Display/902006. The order calls the plant a simple-cycle gas turbine that meets the utility's capacity and energy need under its resource plan. It adds that the plant can run on liquid fuel for 48 hours at full load, which is a fuel backup, not a backup power role."
+    },
+    "Equipment Manufacturer/Model": {
+     "value": "Mitsubishi Power: M501JAC",
+     "refs": [
+      "https://dnr.mo.gov/sites/dnr/files/vfc/2026/10/main/evergy-mullen-creek-energy-center-application-and-additional-information.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2026/10/main/evergy-mullen-creek-energy-center-application-and-additional-information.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The model is confirmed.\n\nWhere to check:\n- Open https://dnr.mo.gov/sites/dnr/files/vfc/2026/10/main/evergy-mullen-creek-energy-center-application-and-additional-information.pdf, section 1.0. It says 'two Mitsubishi Model M501JAC simple cycle combustion turbines'. Section 2 lists SCCT 1 and SCCT 2 as natural gas and ultra low sulfur diesel fired simple cycle combustion turbines."
+    },
+    "Turbine/Engine Technology": {
+     "value": "gas turbine",
+     "refs": [
+      "https://dnr.mo.gov/sites/dnr/files/vfc/2026/10/main/evergy-mullen-creek-energy-center-application-and-additional-information.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2026/10/main/evergy-mullen-creek-energy-center-application-and-additional-information.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Simple cycle frame turbines are gas turbines.\n\nWhere to check:\n- Open https://dnr.mo.gov/sites/dnr/files/vfc/2026/10/main/evergy-mullen-creek-energy-center-application-and-additional-information.pdf, section 1.0, the sentence quoted above on the two M501JAC simple cycle combustion turbines."
+    }
+   },
+   "not_found": [
+    "Latest Activity (not needed, the project is moving)",
+    "CHP",
+    "Operator(s)",
+    "Number Of Engines",
+    "Capacity Per Engine"
+   ],
+   "notes": "MC2 is the Evergy Metro unit. The capacity of 443 MW was set by the last researcher from the air permit application and is kept. The commission order says 440 MW. The last researcher's note says the 2026 resource plan shows 2031 for this unit, but the commission order of December 9, 2026 finds an estimated in-service date of December 2030, so the start year 2030 stays."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001048431",
+   "concern_type": "Owner(s)",
+   "question": "Should the owner of Mullin Creek unit MC1 be Evergy Missouri West instead of Evergy Inc?",
+   "finding": "The commission order of July 31, 2025 says Evergy Missouri West will build and own 100% of Mullin Creek #1. The EIA-860M table for October 2026 also lists Evergy Missouri West. The air permit application names Evergy Inc as applicant.",
+   "recommendation": "Change the owner of MC1 to Evergy Missouri West [100%], using the existing entity, and keep the air permit as a supporting source.",
+   "note": "Where to check:\n- Open https://efis.psc.mo.gov/Document/Display/841814 and find finding 10. It says 'Evergy Missouri West will build and own 100% of Mullin Creek #1'.\n- The last researcher kept Evergy Inc because the air permit application names it. The commission order is a closer statement of who holds the plant.\n- The entity Evergy Missouri West exists in the entity system.",
+   "refs": [
+    "https://efis.psc.mo.gov/Document/Display/841814",
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {
+    "Owner(s)": "Evergy Missouri West [100%]"
+   }
+  },
+  {
+   "gem_unit_id": "G100001096471",
+   "concern_type": "Owner(s)",
+   "question": "Should the owner of Mullin Creek unit MC2 be Evergy Metro instead of Evergy Inc?",
+   "finding": "The commission order of December 9, 2026 finds that Mullin Creek #2 will be 100% owned by Evergy Metro. The air permit application names Evergy Inc as applicant.",
+   "recommendation": "Change the owner of MC2 to Evergy Metro [100%], using the existing entity, once the reviewer accepts that a certificate order is enough for a plant not yet built.",
+   "note": "Where to check:\n- Open https://efis.psc.mo.gov/Document/Display/902006 and find finding 7. It says 'Mullin Creek #2 will be 100% owned by Evergy Metro'.\n- No sale has closed here. It is the stated ownership of a new build, so the owner was not changed in the findings.\n- The entity Evergy Metro exists in the entity system.",
+   "refs": [
+    "https://efis.psc.mo.gov/Document/Display/902006"
+   ],
+   "proposed_value": {
+    "Owner(s)": "Evergy Metro [100%]"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "Evergy Missouri West",
+   "role": "owner",
+   "lookup_result": "Bare local lookup found nothing; the --pg lookup says the entity exists in the entity system, so reuse it."
+  },
+  {
+   "entity_name": "Evergy Metro",
+   "role": "owner",
+   "lookup_result": "Bare local lookup found nothing; the --pg lookup says the entity exists in the entity system, so reuse it."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://efis.psc.mo.gov/Document/Display/841814",
+   "used_for": [
+    "Status",
+    "Backup Power",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Commission order July 31, 2025, loaded through real Chrome clearance, passes."
+  },
+  {
+   "url": "https://efis.psc.mo.gov/Document/Display/902006",
+   "used_for": [
+    "Status",
+    "Status Detail",
+    "Start year",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Commission order December 9, 2026, passes."
+  },
+  {
+   "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2026/10/main/evergy-mullen-creek-energy-center-application-and-additional-information.pdf",
+   "used_for": [
+    "Equipment Manufacturer/Model",
+    "Turbine/Engine Technology",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Air permit application, read in full from the harvested text."
+  },
+  {
+   "url": "https://dnr.mo.gov/calendar/event/314691",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Public notice of the draft permit comment period."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Planned sheet row for plant 68296, generator MC1, 489.7 MW, planned January 2030."
+  },
+  {
+   "url": "https://opsportal.spp.org/Studies/GIActive",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Queue entries ERAS-2025-013 and ERAS-2025-007 name the Mullin Creek 345 kV substation."
+  },
+  {
+   "url": "https://www.nwmissourinews.com/news/article_a1338d42-8e3d-4600-82b4-9f8e7a461af1.html",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "News article calls it a peaking plant; not used as a source for the value."
+  },
+  {
+   "url": "https://psc.mo.gov/Electric/PSC_Grants_CCNs_to_Evergy_for_Construction_Operation_of_Natural_Gas_and_Solar_Electric_Generation_Facilities--pr-26-09",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Existing link listed as gone; replaced with the two commission orders. Not dropped."
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "meta": {
+  "plant_id": "L100000402191",
+  "plant_name": "Panda Liberty Generation Plant",
+  "state": "Pennsylvania",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T11:04:53-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403361",
+   "unit_name": "GEN1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 58420 (EIA calls it Hamilton Liberty), generator GEN1, status Operating, nameplate 435.0 MW, operating June 2016, no planned retirement. So the unit is still operating and no retirement, mothballing or planned retirement is listed."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "I found no document that states a Backup Power value for this unit. The EIA table has no field for it. Operating status was re-checked in the October 2026 EIA table."
+  },
+  {
+   "gem_unit_id": "G100000403362",
+   "unit_name": "GEN2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 58420 (EIA calls it Hamilton Liberty), generator GEN2, status Operating, nameplate 435.0 MW, operating July 2016, no planned retirement. So the unit is still operating and no retirement, mothballing or planned retirement is listed."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "I found no document that states a Backup Power value for this unit. The EIA table has no field for it. Operating status was re-checked in the October 2026 EIA table."
+  }
+ ],
+ "plant_findings": {
+  "Owner(s)": {
+   "value": "Hamilton Liberty LLC [100%]",
+   "refs": [
+    "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1414543%5B08-00045%5D_Issued_v1.pdf"
+   ],
+   "verifications": [
+    {
+     "url": "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1414543%5B08-00045%5D_Issued_v1.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "This answers the open comment on the owner.\n\nOwner:\n- Open the Pennsylvania DEP Title V operating permit 08-00045, issued October 2023, at https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1414543%5B08-00045%5D_Issued_v1.pdf. Under Owner Information on page 1 it reads 'Name: HAMILTON LIBERTY LLC'. The plant line reads 'HAMILTON LIBERTY LLC/HAMILTON LIBERTY LLC'.\n- GEM shows 'Hamilton Liberty O&M LLC'. That is the name the EIA-860M table for October 2026 uses at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx as the plant's entity name. The O&M name is an operating company, not the permit holder.\n- Only one source names the owner, and no sale document was found, so confidence is medium. Parent company not found."
+  }
+ },
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "Hamilton Liberty LLC",
+   "role": "owner",
+   "lookup_result": "entity_lookup.py with and without --pg found no match for 'Hamilton Liberty' or 'Hamilton Liberty LLC'; a new entity is needed unless the entity system holds it under another name."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Loaded; rows for the plant read from the downloaded file."
+  },
+  {
+   "url": "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1414543%5B08-00045%5D_Issued_v1.pdf",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "First try with unencoded brackets returned 404; the percent-encoded address works."
+  }
+ ]
+}

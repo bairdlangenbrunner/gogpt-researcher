@@ -1,0 +1,110 @@
+{
+ "meta": {
+  "plant_id": "L100001080799",
+  "plant_name": "Fannin County Power Plant",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T15:07:11-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 0
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001090737",
+   "unit_name": "Block 1",
+   "findings": {},
+   "not_found": [
+    "Backup Power: no document found that states it",
+    "Status Detail: date of the pre-construction step not found",
+    "Status (any change): nothing found",
+    "Start year",
+    "Latest Activity",
+    "Backup Power Data Source",
+    "Replacement links for the dead TCEQ records links"
+   ],
+   "notes": "I could not confirm anything new for this unit. The Texas environmental agency's websites were down on December 10, 2026 after a cyber incident. The Central Registry page for RN112249347 failed to load and no saved copy exists. Web searches for Fort Worth Power Core LLC found only a Global Energy Monitor page, which cannot be cited. The EIA-860M table for October 2026 has no plant or generator named Fannin County. The dated step for pre-construction is the air permit registration 180887, affiliated with the site since July 17, 2025 according to the harvested Central Registry listing, but I could not open a document to cite."
+  },
+  {
+   "gem_unit_id": "G100001090739",
+   "unit_name": "Block 2",
+   "findings": {},
+   "not_found": [
+    "Backup Power: no document found that states it",
+    "Status Detail: date of the pre-construction step not found",
+    "Status (any change): nothing found",
+    "Start year",
+    "Latest Activity",
+    "Backup Power Data Source",
+    "Replacement links for the dead TCEQ records links"
+   ],
+   "notes": "I could not confirm anything new for this unit. The Texas environmental agency's websites were down on December 10, 2026 after a cyber incident. The Central Registry page for RN112249347 failed to load and no saved copy exists. Web searches for Fort Worth Power Core LLC found only a Global Energy Monitor page, which cannot be cited. The EIA-860M table for October 2026 has no plant or generator named Fannin County. The dated step for pre-construction is the air permit registration 180887, affiliated with the site since July 17, 2025 according to the harvested Central Registry listing, but I could not open a document to cite."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001090737",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Can the undated pre-construction step be dated from a document?",
+   "finding": "I searched the Texas Central Registry page for RN112249347, the Texas agency's records search, EIA-860M for October 2026 and the web. Nothing citable was found. The agency's sites were down on December 10, 2026.",
+   "recommendation": "Retry the Texas agency records search for registration 180887 once the sites are back, and date the step by the application date. I looked at the pages named in the note and found no dated document.",
+   "note": "The harvested Central Registry listing says registration 180887 has been affiliated with the site since July 17, 2025. Its address is https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN112249347 and it did not load. No saved copy exists. The same applies to Backup Power for both blocks and to the dead records links for dID 9018296 and 9016399.",
+   "refs": []
+  },
+  {
+   "gem_unit_id": "G100001090739",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Can Block 2's undated pre-construction step and Backup Power source be found?",
+   "finding": "I looked in the same places as for Block 1 and found no document that gives a date or states Backup Power.",
+   "recommendation": "Handle together with Block 1 once the Texas agency records are reachable again. I looked at the pages named in the note and found nothing to cite.",
+   "note": "The Texas agency Central Registry page at https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN112249347 would not load on December 10, 2026.",
+   "refs": []
+  },
+  {
+   "gem_unit_id": "G100001090737",
+   "concern_type": "existence",
+   "question": "Does the ERCOT queue entry 29INR0191 describe this plant?",
+   "finding": "The harvest lists ERCOT entry 29INR0191, gas, 990.59 MW, queued June 4, 2026, at the 345 kV Valley South point. GEM shows 446 MW in two blocks. I did not open the ERCOT report.",
+   "recommendation": "Open the ERCOT generation interconnection report at https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933 and check whether 29INR0191 names this plant. If it does, add the number to Notes above the existing text.",
+   "note": "I could not tie the entry to Fannin County from any source I could read, so I did not add it to Notes.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN112249347",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "failed",
+   "note": "HTTP 000 on December 10, 2026 during the agency cyber incident. Verifier found no Wayback snapshot."
+  },
+  {
+   "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=9018296&Rendition=Web&SearchID=15239195&searchType=External",
+   "used_for": [
+    "Capacity (MW)",
+    "Fuel",
+    "Status"
+   ],
+   "outcome": "failed",
+   "note": "Fetch ladder returned the Wayback viewer shell with no document. Not marked dead because the agency was down. A person can file a records request."
+  },
+  {
+   "url": "https://www.gem.wiki/Fannin_County_Power_Plant",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "Never cited."
+  }
+ ]
+}

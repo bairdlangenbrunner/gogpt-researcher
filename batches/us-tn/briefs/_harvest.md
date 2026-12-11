@@ -1,0 +1,153 @@
+# Pre-sweep harvest: items that match no GEM plant
+
+These are leads for new plants, uprates or retirements. A queue entry or a docket title is not proof. Read the source, then stage a new plant, a monitor item or nothing, and say which.
+
+## Public Service Commission dockets
+
+- Docket East-Tenn-Natural-Gas-Loudon-Expansion-Project, Tennessee Valley Authority, filed date not shown: East Tenn. Natural Gas Loudon Expansion Project
+- Docket Potential-Retirement-of-Bull-Run-Fossil-Plant, Tennessee Valley Authority, filed date not shown: Potential Retirement of Bull Run Fossil Plant (Reviews NEPA Potential Retirement of Bull Run Fossil Plant Anderson County, Tennessee)
+
+## Interconnection queue entries, gas and oil
+
+- TVA 207: no project name; Gas; 1183.0 MW; withdrawn; Rhea; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 224: no project name; Gas; 130.0 MW; withdrawn; Grundy; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 228: no project name; Gas; 640.0 MW; withdrawn; Anderson; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 251: no project name; Gas; 1156.0 MW; withdrawn; Tipton; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 25RSC-001: no project name; Gas; 691.6 MW; active; Fayette; point of interconnection TVA's Stanton 500kV Substation; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 266: no project name; Gas; 940.0 MW; withdrawn; Davidson; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 267: no project name; Gas; 1220.0 MW; withdrawn; Davidson; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 311: no project name; Gas; 192.0 MW; withdrawn; Morgan; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 564: no project name; Gas; 1224.0 MW; withdrawn; Trousdale; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 565: no project name; Gas; 1098.0 MW; withdrawn; Trousdale; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 619: no project name; Gas; 1600.0 MW; withdrawn; Trousdale; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 620: no project name; Gas; 1600.0 MW; active; Trousdale; point of interconnection New Central Region Gas Plant; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 621: no project name; Gas; 2405.0 MW; withdrawn; Trousdale; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 622: no project name; Gas; 800.0 MW; active; Trousdale; point of interconnection New Swqitchyard near Hartsville Switchyard; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 623: no project name; Gas; 800.0 MW; withdrawn; Trousdale; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 626: no project name; Gas; 2405.0 MW; withdrawn; Trousdale; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 10: no project name; Other; 350.0 MW; operational; Humphreys; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 103: no project name; Other; 900.0 MW; withdrawn; Shelby; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 104: no project name; Other; 500.0 MW; withdrawn; Hardin; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 109: no project name; Other; 250.0 MW; withdrawn; Shelby; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 11: no project name; Other; 350.0 MW; operational; Sumner; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 110: no project name; Other; 750.0 MW; withdrawn; Shelby; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 111: no project name; Other; 555.0 MW; withdrawn; Maury; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 112: no project name; Other; 280.0 MW; withdrawn; Weakley; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 113: no project name; Other; 555.0 MW; withdrawn; Cheatham; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 115: no project name; Other; 555.0 MW; withdrawn; Humphreys; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 116: no project name; Other; 555.0 MW; withdrawn; Weakley; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 117: no project name; Other; 555.0 MW; withdrawn; Franklin; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 126: no project name; Other; 620.0 MW; withdrawn; Hawkins; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 127: no project name; Other; 620.0 MW; withdrawn; Hawkins; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 128: no project name; Other; 1240.0 MW; withdrawn; Hawkins; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 134: no project name; Other; 550.0 MW; withdrawn; Franklin; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 135: no project name; Other; 1820.0 MW; withdrawn; Hawkins; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 136: no project name; Other; 1820.0 MW; withdrawn; Hawkins; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 139: no project name; Other; 880.0 MW; withdrawn; Franklin; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 14: no project name; Other; 460.0 MW; operational; Haywood; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 141: no project name; Other; 630.0 MW; withdrawn; Montgomery; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 142: no project name; Other; 560.0 MW; withdrawn; Shelby; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 143: no project name; Other; 532.0 MW; withdrawn; Montgomery; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 144: no project name; Other; 555.0 MW; withdrawn; Hardin; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 147: no project name; Other; 800.0 MW; withdrawn; Maury; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 151: no project name; Other; 340.0 MW; withdrawn; Gibson; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 153: no project name; Other; 600.0 MW; withdrawn; Robertson; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 154: no project name; Other; 600.0 MW; withdrawn; Cheatham; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 155: no project name; Other; 1200.0 MW; withdrawn; Cheatham; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 156: no project name; Other; 17.0 MW; withdrawn; Anderson; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 158: no project name; Other; 20.0 MW; withdrawn; Campbell; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 159: no project name; Other; 600.0 MW; withdrawn; Hickman; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 160: no project name; Other; 20.0 MW; withdrawn; Johnson; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 161: no project name; Other; 550.0 MW; withdrawn; Fayette; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 162: no project name; Other; 1100.0 MW; withdrawn; Maury; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 164: no project name; Other; 1450.0 MW; withdrawn; Wilson; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 165: no project name; Other; 1450.0 MW; withdrawn; Maury; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 166: no project name; Other; 1100.0 MW; withdrawn; Davidson; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 169: no project name; Other; 1450.0 MW; withdrawn; Robertson; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 170: no project name; Other; 640.0 MW; withdrawn; Fayette; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 171: no project name; Other; 640.0 MW; withdrawn; Fayette; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 172: no project name; Other; 1070.0 MW; withdrawn; Haywood; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 173: no project name; Other; 1500.0 MW; withdrawn; Marion; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 176: no project name; Other; 586.0 MW; withdrawn; Maury; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 178: no project name; Other; 683.0 MW; withdrawn; Madison; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 179: no project name; Other; 752.0 MW; withdrawn; Madison; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 18: no project name; Other; 40.0 MW; operational; Anderson; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 180: no project name; Other; 25.0 MW; operational; Rhea; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 181: no project name; Other; 18.0 MW; operational; Sullivan; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 182: no project name; Other; 617.0 MW; withdrawn; Maury; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 183: no project name; Other; 926.0 MW; withdrawn; Maury; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 188: no project name; Other; 1820.0 MW; withdrawn; Hawkins; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 189: no project name; Other; 340.0 MW; withdrawn; Gibson; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 19: no project name; Other; 22.0 MW; operational; Stewart; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 190: no project name; Other; 555.0 MW; withdrawn; Hardin; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 193: no project name; Other; 600.0 MW; withdrawn; Hickman; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 196: no project name; Other; 20.0 MW; operational; Loudon; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 197: no project name; Other; 4.0 MW; operational; Hamilton; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 198: no project name; Other; 45.0 MW; operational; Anderson; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 20: no project name; Other; 22.0 MW; operational; Stewart; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 203: no project name; Other; 2.0 MW; operational; Warren; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 204: no project name; Other; 11.0 MW; operational; Rhea; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 237: no project name; Other; 16.0 MW; withdrawn; Mcnairy; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 239: no project name; Other; 202.0 MW; withdrawn; Morgan; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 25: no project name; Other; 350.0 MW; withdrawn; Humphreys; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 26: no project name; Other; 700.0 MW; withdrawn; Humphreys; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 27: no project name; Other; 1170.0 MW; withdrawn; Humphreys; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 29: no project name; Other; 320.0 MW; withdrawn; Wilson; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 30: no project name; Other; 700.0 MW; withdrawn; Shelby; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 31: no project name; Other; 1170.0 MW; withdrawn; Shelby; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 32: no project name; Other; 700.0 MW; withdrawn; Shelby; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 33: no project name; Other; 1170.0 MW; withdrawn; Shelby; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 34: no project name; Other; 700.0 MW; withdrawn; Shelby; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 35: no project name; Other; 1170.0 MW; withdrawn; Shelby; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 36: no project name; Other; 700.0 MW; withdrawn; Shelby; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 37: no project name; Other; 1170.0 MW; withdrawn; Shelby; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 40: no project name; Other; 600.0 MW; operational; Weakley; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 43: no project name; Other; 700.0 MW; withdrawn; Shelby; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 45: no project name; Other; 640.0 MW; withdrawn; Shelby; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 47: no project name; Other; 251.0 MW; withdrawn; Shelby; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 48: no project name; Other; 203.0 MW; withdrawn; Davidson; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 49: no project name; Other; 229.0 MW; withdrawn; Hamilton; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 5: no project name; Other; 700.0 MW; operational; Shelby; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 59: no project name; Other; 300.0 MW; operational; Haywood; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 6: no project name; Other; 1170.0 MW; withdrawn; Shelby; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 64: no project name; Other; 510.0 MW; withdrawn; Haywood; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 7: no project name; Other; 700.0 MW; withdrawn; Wilson; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 74: no project name; Other; 650.0 MW; withdrawn; Haywood; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 75: no project name; Other; 544.0 MW; withdrawn; Shelby; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 76: no project name; Other; 544.0 MW; withdrawn; Shelby; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 78: no project name; Other; 235.0 MW; withdrawn; Obion; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 79: no project name; Other; 20.0 MW; operational; Hardeman; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 81: no project name; Other; 800.0 MW; withdrawn; Haywood; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 82: no project name; Other; 400.0 MW; withdrawn; Haywood; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 85: no project name; Other; 640.0 MW; withdrawn; Haywood; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 86: no project name; Other; 620.0 MW; withdrawn; Haywood; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 87: no project name; Other; 320.0 MW; withdrawn; Maury; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 88: no project name; Other; 555.0 MW; withdrawn; Maury; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 89: no project name; Other; 320.0 MW; withdrawn; Maury; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 9: no project name; Other; 700.0 MW; withdrawn; Humphreys; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 90: no project name; Other; 640.0 MW; withdrawn; Maury; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 91: no project name; Other; 640.0 MW; withdrawn; Dickson; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 94: no project name; Other; 548.0 MW; withdrawn; Haywood; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 95: no project name; Other; 548.0 MW; withdrawn; Haywood; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 96: no project name; Other; 850.0 MW; withdrawn; Haywood; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 98: no project name; Other; 931.0 MW; withdrawn; Shelby; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 99: no project name; Other; 850.0 MW; withdrawn; Maury; point of interconnection not shown; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+
+## Local planning and fiscal court records
+
+Read local_records.md in the harvest folder in full. Each lead it names, and each power or data center project it mentions with no GEM plant, is answered: a new plant, a monitor item or nothing, with the reason. Bodies with no posted minutes are listed there too; say what a person must do to read them.
+- 2026-11-24, memphis-council: leads Data Center. https://memphistn.gov/wp-content/uploads/2026/11/REVISED-AG-11-24-2026.pdf
+- 2026-11-20, memphis-council: leads TVA, Tennessee Valley Authority, data centers. https://memphistn.gov/wp-content/uploads/2026/11/2027-Budget-Book_MLGW-Board-Approved_10.29.26-Compressed.pdf
+- 2026-11-11, memphis-council: leads Data Center. https://memphistn.gov/wp-content/uploads/2026/11/11-Nov-24-Committee-Agenda-REVISED.pdf
+- 2026-11-11, memphis-council: leads DATA CENTER, Data Center, TVA, data center, data centers. https://memphistn.gov/wp-content/uploads/2026/11/11-Nov-24-Committee-Documents-COMBINED.pdf
+- date not shown, haywood-brownsville: leads vantage. https://assets.locable.com/pdfs/8190/attachments-original-1745489286-INTERIM-DEVELOPMENT-AND-DESIGN-GUIDELINES.pdf?1745489286
+- date not shown, haywood-brownsville: leads vantage. https://assets.locable.com/pdfs/8725/attachments-original-1753823334-2025_SS4A_Brownsville_Final_Plan_20250108.pdf?1753823334
+- date not shown, haywood-brownsville: leads vantage. https://assets.locable.com/pdfs/9377/attachments-original-1764861038-Brownsville_Sudivision_Regs-2024.pdf?1764861038
+- date not shown, haywood-brownsville: leads Megasite. https://assets.locable.com/pdfs/9380/attachments-original-1764867421-23005-HaywoodFutureLandUsePlan_Report-240312-sm.pdf?1764867421
+- 2026-04-20, roane: leads TVA. https://roanecountytn.gov/wp-content/uploads/2026/04/2025-Annual-Report_FINAL-1.pdf
+- 2026-12-08, sumner: leads TVA. https://www.gallatintn.gov/AgendaCenter/ViewFile/Agenda/_12082026-1014
+- 2026-11-17, sumner: leads TVA. https://www.gallatintn.gov/AgendaCenter/ViewFile/Agenda/_11172026-1011
+- 2026-11-10, sumner: leads TVA, data centers. https://www.gallatintn.gov/AgendaCenter/ViewFile/Agenda/_11102026-1009
+- 2026-11-03, sumner: leads DATA CENTER, Data Center, Data Centers, data center, data centers. https://www.gallatintn.gov/AgendaCenter/ViewFile/Agenda/_11032026-1008
+- 2026-10-27, sumner: leads TVA. https://www.gallatintn.gov/AgendaCenter/ViewFile/Agenda/_10272026-1006
+- 2026-10-13, sumner: leads TVA, Tennessee Valley Authority, data centers, vantage. https://www.gallatintn.gov/AgendaCenter/ViewFile/Agenda/_10132026-1003

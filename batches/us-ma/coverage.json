@@ -1,0 +1,260 @@
+{
+ "sources": {
+  "massdep-operating": {
+   "status": "searched",
+   "how": "Searched by name for every GEM plant and every lead: read the facilities file of 119 entries from scopes/us-ma/harvest_permits.py (28 matched, 91 unmatched) and opened the Title V permit text for every unmatched entry that could hold a gas or oil generator. Because the harvester's name rules were tightened without a full rerun, every permit cited for a GEM plant was checked against the plant's town, address and owner before use.",
+   "found": "The harvester's name rules had left real GEM plants unmatched (Berkshire Power, Masspower, Pittsfield, Salem Harbor, Milford, Millennium, ANP Bellingham and Blackstone, Fore River, Stony Brook, Canal, Taunton Cleary Flood appear in the ECHO list), and I confirmed each by town, owner and capacity against the federal file before treating it as in GEM. Unmatched non-GEM entries with generators: Medical Area Total Energy Plant (CTs 38.8 MW, watch item), Chicopee Electric Light (three diesel engines, under 50 MW), Hudson Light and Power (five engines), Marblehead Wilkins Station, Shrewsbury Electric (five diesel sets), Plainville and MM Taunton and CommonWealth New Bedford (landfill gas engines), Exelon Framingham (three oil turbines, 42.6 MW). None reaches the threshold. Markley Group Lowell was not in the harvest; its approvals NE-22-016, NE-24-014 and NE-25-002 are known from the state decision, two court filings and a saved copy of the MassDEP fact sheet, and it is an add.",
+   "read": [
+    "batches/us-ma/harvest/facilities.json",
+    "scopes/us-ma/work/permits/docs/boston-medical-area-total-energy-plant-inc.txt",
+    "scopes/us-ma/work/permits/docs/chicopee-chicopee-electric-light.txt",
+    "scopes/us-ma/work/permits/docs/hudson-hudson-light-power.txt",
+    "scopes/us-ma/work/permits/docs/marblehead-marblehead-municipal-light-department-wilkins-station.txt",
+    "scopes/us-ma/work/permits/docs/shrewsbury-shrewsbury-electric-cable-operations-0.txt",
+    "scopes/us-ma/work/permits/docs/plainville-plainville-generating-co-llc.txt",
+    "scopes/us-ma/work/permits/docs/taunton-mm-taunton-energy-llc.txt",
+    "scopes/us-ma/work/permits/docs/dartmouth-commonwealth-new-bedford-energy-llc.txt"
+   ],
+   "date": "2026-12-09"
+  },
+  "massdep-notices": {
+   "status": "searched",
+   "how": "Read the MassDEP public hearings page (no open permit notice) and the MEPA Environmental Monitor through its own data service with the page's public key, searching 25 terms for submittals since January 2025.",
+   "found": "35 projects listed; none is a gas or oil generator or data center power plant. Trimount Energy Storage in Everett is a battery.",
+   "read": [
+    "https://www.mass.gov/info-details/massdep-public-hearings-comment-opportunities",
+    "https://eeaonline.eea.state.ma.us/EEA/MEPA-eMonitor/home"
+   ],
+   "date": "2026-12-09"
+  },
+  "dpu-efsb-dockets": {
+   "status": "searched",
+   "how": "Read the eight unmatched dockets' titles, applicants and dates in the harvest file and searched the web for each docket.",
+   "found": "EFSB 22-01, D.P.U. 23-22 and 24-135 are transmission or substation petitions; 23-PL-21 is the Northeast Energy Center LNG docket at Charlton; EFSB 26-01 and 26-02 are batteries; 26-DC and 26-164 concern data center interconnection and large loads. None names a gas or oil generating project. The three matched dockets (22-18 and 22-02 for Medway, 25-05 Mystic) are for the plant agents. The filings inside the dockets could not be downloaded (see the Fileroom wall), so the answers rest on the dockets' titles and applicants. The docket list itself was read in full; only the filings inside the dockets could not be downloaded.",
+   "read": [
+    "batches/us-ma/harvest/psc_dockets.json",
+    "https://eeaonline.eea.state.ma.us/dpu/fileroom/"
+   ],
+   "date": "2026-12-09"
+  },
+  "epa-echo": {
+   "status": "searched",
+   "how": "Read the 39 ECHO power facility rows in the facilities file against the federal generator file.",
+   "found": "No ECHO facility without a GEM plant is a gas or oil plant of 50 MW or more.",
+   "read": [
+    "batches/us-ma/harvest/facilities.json"
+   ],
+   "date": "2026-12-09"
+  },
+  "local-planning-records": {
+   "status": "searched",
+   "how": "Read the harvest's 67 records and tried every town the script could not read: Bellingham, Dighton, West Springfield, Ludlow, Peabody, Medway, Everett and Springfield now load through scripts/fetch.py; Milford does not answer by any of three routes (fetch ladder, plain curl, Wayback has no recent copy). Searched news for each lead and the data center towns.",
+   "found": "The harvest's hits are mostly the word speaker and a Braintree data center bylaw moratorium; no generator application. Lowell's Markley data center and the Tanner Street sale came from the court record, not from the agendas. Westfield's data center died at the planning board on October 14, 2026. Lowell Planning Board minutes of April 6, 2026 show Tanner Street Investco asking to split the 2 Tanner Street lot with no use named. The Westfield Planning Board minutes of October 13, 2026 record the denial of the Servistar permit extension. Sutton: opened the town's Planning Board and Select Board agendas and minutes for 2025 and 2026 on the Sutton agenda center (86 files). The Select Board minutes of November 10, 2026 (https://www.suttonma.org/AgendaCenter/ViewFile/Minutes/_11102026-489) record an informational briefing on the UGPG Lot 1 data center, two 250,000 square foot buildings by 2029 and eight more by 2033, which would need a bylaw passed at Town Meeting; a board member asks whether the power generators would be gas turbines, and no generator, size or fuel is named. The Planning Board minutes of September 14, 2026 discuss drafting data center bylaws. A watch item is staged.",
+   "read": [
+    "batches/us-ma/harvest/local_records.json",
+    "batches/us-ma/harvest/local_records.md",
+    "https://www.lowellma.gov/AgendaCenter/ViewFile/Minutes/_04062026-3865",
+    "https://www.cityofwestfield.org/AgendaCenter/ViewFile/Minutes/_10132026-8701",
+    "https://www.suttonma.org/AgendaCenter"
+   ],
+   "date": "2026-12-09"
+  },
+  "market ISO-NE": {
+   "status": "searched",
+   "how": "Downloaded the public queue file and the IRTT report and read every Massachusetts row.",
+   "found": "See queues. One gas request, C2026-L-045.",
+   "read": [
+    "https://www.iso-ne.com/static-assets/documents/100042/interconnection-cluster-public-queue.xlsx",
+    "https://irtt.iso-ne.com/reports/external"
+   ],
+   "date": "2026-12-09"
+  },
+  "eia-860m": {
+   "status": "searched",
+   "how": "Read the October 2026 file's Operating, Planned, Canceled or Postponed and Retired sheets for Massachusetts.",
+   "found": "No planned gas or oil unit. Canal UN2R (330 MW), Stony Brook 3A and CT4 are cancelled or postponed. Plant 10883 is a watch item.",
+   "read": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "date": "2026-12-09"
+  },
+  "data-centers": {
+   "status": "searched",
+   "how": "The permit harvest listed no site. Searched news and court records for Massachusetts data centers with generators.",
+   "found": "Markley Group Lowell is an add (27 diesel generators, at least 60 MW). Westfield is a watch item. Sutton has no filed application or named generator.",
+   "read": [
+    "https://www.mass.gov/doc/markley-group-llc-recommended-final-decision-2025-022/download",
+    "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf",
+    "https://www.clf.org/wp-content/uploads/2026/04/2026-04-26-HFL-Complaint_Stamped.pdf",
+    "https://www.wgbh.org/news/local/2026-10-15/westfield-planning-board-denies-permit-extension-for-hyperscale-data-center-project"
+   ],
+   "date": "2026-12-09"
+  },
+  "irp-plans": {
+   "status": "searched",
+   "how": "See irp_plans.",
+   "found": "No plan names a new gas or oil plant. The Clean Energy and Climate Plan was read in full only in its electricity chapters; every other page was searched by keyword and each hit opened.",
+   "read": [
+    "scopes/us-ma/irp_plans.json"
+   ],
+   "date": "2026-12-09"
+  },
+  "captive-lng": {
+   "status": "searched",
+   "how": "Read the captive LNG brief built by captive_lng.py from the LNG team's workbook and the LNG tracker download (work/captive_us-massachusetts.md).",
+   "found": "No Massachusetts terminal qualifies. The sheet excludes Neptune LNG (two 11.4 MW ship engines, 22.8 MW, mothballed) and Northeast Gateway (ship steam turbine generators, no MW figure, idled). Both are floating regasification ports offshore, under the 50 MW threshold or with no figure, and no new evidence was found, so nothing is staged.",
+   "read": [
+    "work/captive_us-massachusetts.md",
+    "batches/us-ma/briefs/_captive.md"
+   ],
+   "date": "2026-12-09"
+  },
+  "business-registry": {
+   "status": "blocked",
+   "how": "Opened the Secretary of the Commonwealth business search page for Tanner Street Investco, LLC and Markley Group, LLC.",
+   "found": "Needed for one lead only. Tanner Street Investco, LLC is named with its sole member in the court complaint, paragraph 30, so the registry was not needed to name the buyer; Markley Group, LLC is named in the state decision.",
+   "access": "fetch.py loads the business search page, but each lookup first asks a person to pass a human check, which no script may answer. The Wayback Machine (web.archive.org) keeps no copies of lookup results for either company. A person can look up Tanner Street Investco, LLC there to confirm its officers.",
+   "read": [
+    "https://corp.sec.state.ma.us/corpweb/CorpSearch/CorpSearch.aspx"
+   ],
+   "date": "2026-12-09"
+  }
+ },
+ "permit_record": {
+  "massdep-operating": {
+   "status": "searched",
+   "how": "Searched by name for every GEM plant and every non-GEM facility with generators.",
+   "found": "See sources.massdep-operating.",
+   "date": "2026-12-09"
+  }
+ },
+ "local_records": {
+  "local-planning-records": {
+   "status": "searched",
+   "how": "See sources.local-planning-records.",
+   "found": "See sources.local-planning-records.",
+   "date": "2026-12-09"
+  }
+ },
+ "queues": {
+  "market ISO-NE": {
+   "decision": "read_by_hand",
+   "record_id": "",
+   "plant_id": "L100000402142",
+   "evidence": "Read by hand: the ISO New England public queue file (https://www.iso-ne.com/static-assets/documents/100042/interconnection-cluster-public-queue.xlsx, sheet Public Queue) was downloaded on 2026-12-09, with requests through November 19, 2026, and every Massachusetts row read: 21 batteries, one gas turbine request and one transmission upgrade. The older requests in the interconnection report at https://irtt.iso-ne.com/reports/external were read too and hold no active Massachusetts gas or oil request. The one gas request is C2026-L-045, answered under its own key."
+  },
+  "ISO-NE C2026-L-045": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000402142",
+   "evidence": "Gas turbine, Barnstable County, Eversource 345 kV Canal Substation, 350 MW summer and 370 MW winter, 17 MW net change and no change in capacity rights, in service October 2028. It is an increase at the existing Canal plant, most likely Canal 3 (330 MW), so no new unit is added; a question on Canal 3 is staged."
+  }
+ },
+ "ids_followup": {
+  "10883": {
+   "decision": "below_threshold",
+   "evidence": "Medical Area Total Energy Plant: three gas turbines of 12.5, 12.5 and 13.8 MW (38.8 MW), two 11 MW steam turbines fed by a shared header with five boilers, and five 6.8 MW standby diesel sets, in the October 2026 federal file. The federal file codes the turbines GT and ST, not as combined cycle parts, so there is no combined cycle block; no unit reaches 50 MW. Staged as a watch item, under_threshold.",
+   "gem_plant_id": ""
+  }
+ },
+ "data_centers": {
+  "markley-group-lowell": {
+   "decision": "add",
+   "record_id": "us-ma:new:markley-group-lowell-data-center-power-station",
+   "plant_id": "",
+   "note": "27 diesel generators, 20 of them 3,000 kW (60 MW), counted from the state decision, the Yale appeal and the court complaint, and the seven first generators confirmed by a saved copy of the MassDEP fact sheet. Lowell Planning Board minutes of April 6, 2026 were read for the nearby Tanner Street parcel.",
+   "checked": "2026-12-09"
+  },
+  "westfield-servistar": {
+   "decision": "add",
+   "record_id": "us-ma:new:servistar-westfield-data-center-power-station",
+   "plant_id": "",
+   "note": "Special permit extension denied by the Westfield Planning Board on October 14, 2026, as GBH News reports; no generator count or size anywhere, but the 2021 application names natural gas emergency generation, so it is added as a cancelled plant with a blank capacity. The Westfield Planning Board minutes of October 13, 2026 record the motion to deny and name no generator size. ",
+   "checked": "2026-12-09"
+  },
+  "sutton-kraft": {
+   "decision": "no_generators",
+   "record_id": "",
+   "plant_id": "",
+   "note": "Reported as up to ten hyperscale buildings with no filed application and no generator named. Sutton: opened the town's Planning Board and Select Board agendas and minutes for 2025 and 2026 on the Sutton agenda center (86 files). The Select Board minutes of November 10, 2026 (https://www.suttonma.org/AgendaCenter/ViewFile/Minutes/_11102026-489) record an informational briefing on the UGPG Lot 1 data center, two 250,000 square foot buildings by 2029 and eight more by 2033, which would need a bylaw passed at Town Meeting; a board member asks whether the power generators would be gas turbines, and no generator, size or fuel is named. The Planning Board minutes of September 14, 2026 discuss drafting data center bylaws. A watch item is staged.",
+   "checked": "2026-12-09"
+  }
+ },
+ "irp_plans": {
+  "plan Massachusetts Department of Energy Resources": {
+   "status": "read",
+   "documents": [
+    "https://www.cleanegroup.org/wp-content/uploads/Decarbonizing-the-Peak-Report.pdf",
+    "https://www.mass.gov/doc/summary-of-working-group-status-decarbonizing-the-peak-focus-area-working-group/download",
+    "https://mass.gov/doc/decarbonizing-the-peak-dtp-focus-area-work-group-fawg-core-strategic-findings/download"
+   ],
+   "pages": "Decarbonizing the Peak report: 1 to 28; working group summary: 1 to 43 (tables on 12 and 13, case studies on 21); core findings: 1 to 3",
+   "gas_resources": "The report and the working group name existing peakers (Canal, Salem Harbor, Stony Brook, Medway, Masspower, Milford, Potter, Dighton, Pittsfield, Waters River, Northeast Reliability Center) and propose retiring them; no new gas or oil plant.",
+   "date": "2026-12-09",
+   "evidence": "Read the February 2026 report Decarbonizing the Peak (28 pages, by the Massachusetts Clean Peak Coalition with analysis by Synapse Energy Economics) from the cover to the appendix. Read the state working group's summary of status (43 pages) including the peaker table on pages 12 and 13 and the case studies on page 21, and the working group's three page core findings document. The report and the working group name existing peakers (Canal, Salem Harbor, Stony Brook, Exelon West Medway II, Masspower, Milford, Potter, Dighton, Pittsfield, Waters River, Northeast Reliability Center in Peabody, M Street, Framingham) and propose retiring them by 2050. None proposes a new gas or oil plant. The Peak Potential report of April 2026 from the Department of Energy Resources covers load management and was not read as a source of plants.",
+   "read_by_hand": "Read by hand: Read the February 2026 report Decarbonizing the Peak (28 pages, by the Massachusetts Clean Peak Coalition with analysis by Synapse Energy Economics) from the cover to the appendix. Read the state working group's summary of status (43 pages) including the peaker table on pages 12 and 13 and the case ",
+   "newer_checked": "The February 2026 report and the September 2026 Energy Transformation Advisory Board vote are the newest found. The Department of Energy Resources' own Decarbonizing the Peak page names no separate report.",
+   "names_checked": "Canal Station 1,495 MW (matches GEM Canal power station); Northeast Reliability Center, Peabody, 60 MW gas, recently commissioned (matches the GEM MMWEC Simple Cycle Gas Turbine power station, 65 MW; qa staged for the other name); West Springfield retired and converting to a 45 MW battery (battery, never staged); Waters River 64.9 MW (GEM Waters River 43.6 MW plus a 21.3 MW unit EIA lists as retired in 2026)",
+   "additions": [],
+   "options": []
+  },
+  "plan Executive Office of Energy and Environmental Affairs (Clean Energy and Climate Plan)": {
+   "status": "partial",
+   "documents": [
+    "https://www.mass.gov/doc/clean-energy-and-climate-plan-for-2025-and-2030/download",
+    "https://www.mass.gov/doc/2050-clean-energy-and-climate-plan/download",
+    "https://www.mass.gov/doc/appendices-to-the-clean-energy-and-climate-plan-for-2025-and-2030/download"
+   ],
+   "pages": "Partial read, for the report. Read in full: 2025 and 2030 plan chapter 6, pages 78 to 84, and pages 15, 35, 38, 41 and 42; 2050 plan chapter 5c, pages 89 to 92, and pages 14 and 128; appendices pages 58, 96 to 103, 99, 121 and 171. The other pages of the 495 were searched by keyword (peaker, new gas, gas-fired, combined cycle, power plant and each plant name) and every hit was opened, but were not read start to end.",
+   "gas_resources": "Policy plans with no gas or oil plant named to build; electricity chapters read in full, other pages searched and hits opened.",
+   "date": "2026-12-09",
+   "evidence": "The three documents total 495 pages. Read in full by hand: the electricity chapters, which are chapter 6 of the 2025 and 2030 plan (pages 78 to 84), chapter 5c of the 2050 plan (pages 89 to 92) and page 128 of the 2050 plan on gas systems, plus pages 35, 58, 99, 121 and 171 of the appendices where a page text search found peaker, gas-fired or new gas wording. Every other page of the three documents was searched for peaker, new gas, gas-fired, combined cycle, power plant, Brayton, Mystic, Canal, Salem Harbor, Kendall, Stony Brook, Medway, Bellingham, Blackstone and Millennium and the pages with a hit were opened. The plans are policy plans: they model regional capacity by fuel but name no gas or oil plant to build or keep. The only plant named is Brayton Point, the last coal plant, closed in 2017 (2050 plan page 14). They say gas and oil plants are the fallback to firm hydro and wind in a deep decarbonization pathway (2025 and 2030 plan page 81).",
+   "read_by_hand": "Read by hand: The three documents total 495 pages. Read in full by hand: the electricity chapters, which are chapter 6 of the 2025 and 2030 plan (pages 78 to 84), chapter 5c of the 2050 plan (pages 89 to 92) and page 128 of the 2050 plan on gas systems, plus pages 35, 58, 99, 121 and 171 of the appendices where a",
+   "newer_checked": "The 2035 plan kickoff is mentioned in a September 2025 advisory deck. No 2035 plan document is posted as of 2026-12-09.",
+   "names_checked": "Brayton Point (retired coal, GEM Brayton Point power station, retired); No gas or oil plant is named as a new build, so no record or watch item follows; Municipal Light Plant (appendices page 7): a general mention of municipal light plants as a class, not a named plant, so no record follows.",
+   "additions": [],
+   "options": []
+  },
+  "plan Massachusetts Municipal Wholesale Electric Company": {
+   "status": "read",
+   "documents": [
+    "https://www.mmwec.org/wp-content/uploads/Joint-Action-News-Winter-2026.pdf",
+    "https://www.mmwec.org/wp-content/uploads/Joint-Action-News-Summer-2025.pdf"
+   ],
+   "pages": "Winter 2026 newsletter pages 1 to 8; Summer 2025 newsletter pages 1 to 12. MMWEC posts no resource plan.",
+   "gas_resources": "No resource plan posted; Stony Brook is 354 MW intermediate and 172 MW peaking, in GEM.",
+   "date": "2026-12-09",
+   "evidence": "No resource plan, power supply plan or integrated resource plan from the Massachusetts Municipal Wholesale Electric Company is posted. Searched its site, a web search, and the DPU Fileroom docket list (it files no plan docket). Read the Winter 2026 member newsletter (pages 1 to 8) and the Summer 2025 newsletter (all pages). The Winter 2026 issue says the Stony Brook Energy Center has a 354 MW intermediate unit and a 172 MW peaking unit, and MMWEC owns about 90.75 percent of the intermediate unit, which is 321 MW. GEM holds Stony Brook units 1 and 2 (85 MW each), CC1 (366 MW) and the shelved 3A and CC_set, so no change follows. The Peabody gas peaker (GEM MMWEC Simple Cycle Gas Turbine power station, 65 MW) is already in GEM. The Summer 2025 issue lists member batteries only.",
+   "read_by_hand": "Read by hand: No resource plan, power supply plan or integrated resource plan from the Massachusetts Municipal Wholesale Electric Company is posted. Searched its site, a web search, and the DPU Fileroom docket list (it files no plan docket). Read the Winter 2026 member newsletter (pages 1 to 8) and the Summer 202",
+   "newer_checked": "No newer plan found on mmwec.org.",
+   "names_checked": "Stony Brook Energy Center; Peabody simple cycle turbine; Stony Brook Unit 3 and CT4, the shelved units: neither newsletter mentions them.",
+   "additions": [],
+   "options": []
+  },
+  "plan Municipal light plants (Braintree Electric Light, Taunton Municipal Lighting Plant, Peabody, Holyoke, Westfield and others that own or buy from a plant in the export)": {
+   "status": "read",
+   "documents": [
+    "https://www.beld.com/wp-content/uploads/2026/06/2026-5-19-Open-Session-Minutes.pdf"
+   ],
+   "pages": "Braintree minutes May 19, 2026: 1 to 5; Braintree minutes December 16, 2025: search hit only",
+   "gas_resources": "No plan found or filed; no new gas or oil unit named.",
+   "date": "2026-12-09",
+   "evidence": "Municipal light plants file no resource plans with the state. Searched each plant's own site and its board packets. Braintree Electric Light Department: read the open session minutes of May 19, 2026 (no Potter 2 or power supply plan item) and found the December 16, 2025 minutes mention a power supply hedge of 90.1 percent for the year, with no plan or retirement. Taunton Municipal Lighting Plant: its 2023 annual report says Cleary Flood unit 8 is being prepared for decommissioning (GEM Cleary Flood CC1 stays operating) and no plan is posted. Peabody Municipal Light Plant, Holyoke Gas and Electric, Chicopee Electric Light, Hudson, Shrewsbury and Marblehead: no plan found. No gas or oil addition is named.",
+   "read_by_hand": "Read by hand: Municipal light plants file no resource plans with the state. Searched each plant's own site and its board packets. Braintree Electric Light Department: read the open session minutes of May 19, 2026 (no Potter 2 or power supply plan item) and found the December 16, 2025 minutes mention a power suppl",
+   "newer_checked": "None newer found.",
+   "names_checked": "Potter Station 2 (POT2 retired, WAT1 and WAT2 operating); Cleary Flood",
+   "additions": [],
+   "options": []
+  }
+ },
+ "dedup": {
+  "us-ma:new:markley-group-lowell-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Checked the unfiltered export for Lowell and Middlesex County: the only GEM plant in Lowell is Tanner Street Generation (L100000401745), a retired 85 MW combined cycle plant at 2 Tanner Street. The Markley fleet is at 1 Markley Way, about 0.57 km east, on a different parcel (complaint paragraph 30 puts Tanner Street one third of a mile west of the data center). The Lowell Planning Board minutes of April 6, 2026 show the Tanner Street parcel, bought by a Markley-linked company, being split into lots with no use named, so the two are separate. No other add is in Middlesex County."
+  },
+  "us-ma:new:servistar-westfield-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "The duplicate check found no GEM plant of any fuel with this name or within 10 kilometers of 199 Servistar Industrial Way, Westfield, and no other record in this batch overlaps it. The 2021 application mentions an earlier 431 MW gas plant proposal on the same land; no GEM plant in the export has a Westfield location."
+  }
+ }
+}

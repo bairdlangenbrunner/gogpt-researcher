@@ -1,0 +1,81 @@
+{
+ "meta": {
+  "plant_id": "L100000401769",
+  "plant_name": "York I Energy Center",
+  "state": "Pennsylvania",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T11:04:59-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401953",
+   "unit_name": "CCB1",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power:\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists plant 55524, generators CTG1, CTG2, CTG3 and STG1 (status OP, operating 3/2011) on its Operating sheet as an independent power producer with no combined heat and power, selling to the grid.\n- Nothing in the file describes the unit as a backup unit. So the value no stands.\n- No document that says 'not a backup unit' in so many words exists. The value is implied by the plant's role as a grid power plant."
+    }
+   },
+   "not_found": [],
+   "notes": "The block is still operating. The four generators CTG1, CTG2, CTG3 and STG1 total 120+120+120+200 = 560 MW in the October 2026 EIA table, matching GEM. The ownership sale to LS Power is raised as a question. The Pennsylvania-wide leads named in the brief (Homer City, Susquehanna, Bruce Mansfield, Hatfield and Lackawanna 500 kV, Springdale, the PUC dockets) name other plants. Each is answered in that plant's own record or in the statewide records, so none is repeated here."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401953",
+   "concern_type": "Owner(s)",
+   "question": "Should York I's owner change from Calpine Mid Merit LLC to the LS Power buyer?",
+   "finding": "Constellation announced on November 25, 2026 that it completed the sale of York 1 and York 2 to LS Power. The press release does not name the LS Power company that now holds the plant.",
+   "recommendation": "Find the buying LS Power entity in a second independent source, then change the owner to that entity at 100 percent. Until then leave the owner as it is and add the pending detail to Notes.",
+   "note": "Source:\n- Open the Constellation press release at https://www.constellationenergy.com/news/2026/11/constellation-completes-divestiture-of-legacy-calpine-pjm-generation-assets-to-ls-power.html. The first paragraph says it 'has completed the sale of approximately 4.4 gigawatts of predominantly natural gas-fired generation assets in PJM to LS Power' and lists 'the Bethlehem, York 1, York 2, Hay Road and Edge Moor facilities'.\n- It is dated November 25, 2026. It says the sale agreement was signed in March 2026.\n\nWhat is missing:\n- The release names the buyer only as LS Power. A web search showed other news coverage but I did not open a second publisher or find the legal name of the owning company.\n- The existing note from October 2025 says Constellation proposed to divest this plant, so this sale is the outcome of that.\n\nOther:\n- The October 2026 EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx still lists the plant 55524 owner as Calpine Mid-Merit LLC.\n- The same EIA plant code also lists CTG5, CTG6 and STG2 (889.4 MW, started 2019), which are York II, a separate plant in GEM.",
+   "refs": [
+    "https://www.constellationenergy.com/news/2026/11/constellation-completes-divestiture-of-legacy-calpine-pjm-generation-assets-to-ls-power.html",
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {
+    "Owner(s)": "LS Power entity name to be confirmed [100%]"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Read the Operating sheet of the October 2026 file with python and filtered on the plant code. The file loads and shows the plant."
+  },
+  {
+   "url": "https://www.constellationenergy.com/news/2026/11/constellation-completes-divestiture-of-legacy-calpine-pjm-generation-assets-to-ls-power.html",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Press release names York 1 and the November 25, 2026 closing. Buyer named only as LS Power."
+  }
+ ]
+}

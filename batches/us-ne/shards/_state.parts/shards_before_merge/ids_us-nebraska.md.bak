@@ -1,0 +1,92 @@
+# ID matching for Nebraska
+
+Read 2026-12-10. Sources: october_generator2026.xlsx (EIA-860M, released November 24, 2026), the EIP tab "EIP 07/28/26 data filtered", and the Sierra Club tab "MATCHED IDs" (reference only; never cite or share it).
+
+GEM plants checked: 15. Research tasks: 31. IDs to add by hand: 2. Sheet rows to fill: 0 Sierra Club, 0 EIP. Possible new plants: 3. Problems: 1.
+
+## IDs to add in the web UI
+
+These matches are confident. Type the value into the Other IDs field, keeping what is already there.
+
+| Plant | Unit | Field | Add | Already there | Why |
+|---|---|---|---|---|---|
+| North Omaha Station (L100000104041) |  | Other IDs (location) | EIA: 2244 | EIA: 2291, EIP: rec_d4f1u60q7easr8ra1fng | the EIA-860M file for October 2026 lists the generators GEM calls 4, 5 under plant 2244 "North Denver" (Adams County, 220.6 km from GEM's coordinates), not under 2291. Keep the existing code and add this one. |
+| Princeton Road Station (L100001048166) |  | Other IDs (location) | EIA: 69808 | EIP: rec_d4f1u60q7easr8ra1fu0 | the EIA-860M file for October 2026 lists plant 69808 "Princeton Road Station" (Lancaster County), 0.6 km from GEM's coordinates, gas and oil generators: generator R01, 18.1 MW, natural gas internal combustion engine, planned for installation, but regulatory approvals not initiated, planned for 2029; generator R02, 18.1 MW, natural gas internal combustion engine, planned for installation, but regulatory approvals not initiated, planned for 2029; generator R03, 18.1 MW, natural gas internal combustion engine, planned for installation, but regulatory approvals not initiated, planned for 2029; generator R04, 18.1 MW, natural gas internal combustion engine, planned for installation, but regulatory approvals not initiated, planned for 2029; generator R05, 18.1 MW, natural gas internal combustion engine, planned for installation, but regulatory approvals not initiated, planned for 2029; generator R06, 18.1 MW, natural gas internal combustion engine, planned for installation, but regulatory approvals not initiated, planned for 2029. |
+
+## Research tasks
+
+These go into the briefs through `build_state_brief.py --ids`.
+
+### Beatrice power station (L100000402113)
+
+- 2 (G100001055226): The EIP Oil & Gas Watch data of 2026-07-28 lists "Beatrice Power Station" as proposed (https://oilandgaswatch.org/facility/rec_d4f1u58q7easr8ra1ebg), while GEM says cancelled. Check which is right and report the status with a public source; EIP's own source documents are a good start.
+
+### Cass County power station (L100000402172)
+
+- CT-3 (G100001028274): The EIA-860M file for October 2026 (plant 55972) shows generator CT-3, 264 MW, natural gas fired combustion turbine, regulatory approvals received. not under construction, planned for 2029, which reads as pre-construction, while GEM says construction. Check which is right and report the status with a public source. A status change needs two independent publishers for high confidence.
+- CT-4 (G100001028275): The EIA-860M file for October 2026 (plant 55972) shows generator CT-4, 264 MW, natural gas fired combustion turbine, regulatory approvals received. not under construction, planned for 2029, which reads as pre-construction, while GEM says construction. Check which is right and report the status with a public source. A status change needs two independent publishers for high confidence.
+- CT-5 (G100001028276): The EIA-860M file for October 2026 (plant 55972) shows generator CT-5, 264 MW, natural gas fired combustion turbine, regulatory approvals received. not under construction, planned for 2029, which reads as pre-construction, while GEM says construction. Check which is right and report the status with a public source. A status change needs two independent publishers for high confidence.
+- CT-1 (G100000403337): The EIP Oil & Gas Watch data of 2026-07-28 lists "Cass County Power Station" as proposed (https://oilandgaswatch.org/facility/rec_d4f1u58q7easr8ra1ek0), while GEM says operating. Check which is right and report the status with a public source; EIP's own source documents are a good start.
+- CT-3 (G100001028274): The Sierra Club list (April '26, reference only, never cited) flags status change for this unit, with status under construction and 225 MW. Look for a public source that shows what changed and report it; never cite the Sierra Club data.
+- CT-4 (G100001028275): The Sierra Club list (April '26, reference only, never cited) flags status change for this unit, with status under construction and 225 MW. Look for a public source that shows what changed and report it; never cite the Sierra Club data.
+- CT-5 (G100001028276): The Sierra Club list (April '26, reference only, never cited) flags status change for this unit, with status under construction and 225 MW. Look for a public source that shows what changed and report it; never cite the Sierra Club data.
+
+### North Omaha Station (L100000104041)
+
+- Unit 1, timepoint 2 (G100001017877): The EIA-860M file for October 2026 (plant 2291) gives operating year 1954, while GEM's start year is 2016. Check which is right.
+- Unit 1, timepoint 2 (G100001017877): The EIA-860M file for October 2026 (plant 2291) gives a planned retirement year of 2028, and GEM has none. Check the plan and report it with a source.
+- Unit 2, timepoint 2 (G100001017995): The EIA-860M file for October 2026 (plant 2291) gives operating year 1957, while GEM's start year is 2016. Check which is right.
+- Unit 2, timepoint 2 (G100001017995): The EIA-860M file for October 2026 (plant 2291) gives a planned retirement year of 2028, and GEM has none. Check the plan and report it with a source.
+- Unit 3, timepoint 2 (G100001017910): The EIA-860M file for October 2026 (plant 2291) gives operating year 1959, while GEM's start year is 2016. Check which is right.
+- Unit 3, timepoint 2 (G100001017910): The EIA-860M file for October 2026 (plant 2291) gives a planned retirement year of 2028, and GEM has none. Check the plan and report it with a source.
+- Unit 4, timepoint 2 (G100001017878): The EIA-860M file for October 2026 (plant 2244) shows generator 4, 17 MW, natural gas steam turbine, standby/backup: available for service but not normally used, operating since 1957, which reads as operating, while GEM says shelved. Check which is right and report the status with a public source. A status change needs two independent publishers for high confidence.
+- Unit 5, timepoint 2 (G100001017879): The EIA-860M file for October 2026 (plant 2244) shows generator 5, 22 MW, natural gas steam turbine, standby/backup: available for service but not normally used, operating since 1967, which reads as operating, while GEM says shelved. Check which is right and report the status with a public source. A status change needs two independent publishers for high confidence.
+- Unit 1, timepoint 2 (G100001017877): The EIP Oil & Gas Watch data of 2026-07-28 lists "North Omaha Station" as under construction (https://oilandgaswatch.org/facility/rec_d4f1u60q7easr8ra1fng), while GEM says operating. Check which is right and report the status with a public source; EIP's own source documents are a good start.
+- Unit 4, timepoint 2 (G100001017878): The Sierra Club list (April '26, reference only, never cited) shows this unit as planned, while GEM says shelved. Find a public source that settles the status; never cite the Sierra Club data.
+- Unit 5, timepoint 2 (G100001017879): The Sierra Club list (April '26, reference only, never cited) shows this unit as planned, while GEM says shelved. Find a public source that settles the status; never cite the Sierra Club data.
+
+### Princeton Road Station (L100001048166)
+
+- CT1 (G100001055218): This unit has no EIA generator id. The EIA-860M file for October 2026 lists at plant 69808: generator CT1, 265.4 MW, natural gas fired combustion turbine, planned for installation, but regulatory approvals not initiated, planned for 2029 (other possible matches: CT2). Say in a question which generator id or ids belong to this unit; do not report them as values.
+- CT2 (G100001055224): This unit has no EIA generator id. The EIA-860M file for October 2026 lists at plant 69808: generator CT1, 265.4 MW, natural gas fired combustion turbine, planned for installation, but regulatory approvals not initiated, planned for 2029 (other possible matches: CT2). Say in a question which generator id or ids belong to this unit; do not report them as values.
+- CT4 (G100001101291): This unit has no EIA generator id. The EIA-860M file for October 2026 lists at plant 69808: generator CT1, 265.4 MW, natural gas fired combustion turbine, planned for installation, but regulatory approvals not initiated, planned for 2029 (other possible matches: CT2). Say in a question which generator id or ids belong to this unit; do not report them as values.
+- CT5 (G100001101292): This unit has no EIA generator id. The EIA-860M file for October 2026 lists at plant 69808: generator CT1, 265.4 MW, natural gas fired combustion turbine, planned for installation, but regulatory approvals not initiated, planned for 2029 (other possible matches: CT2). Say in a question which generator id or ids belong to this unit; do not report them as values.
+- CT6 (G100001101293): This unit has no EIA generator id. The EIA-860M file for October 2026 lists at plant 69808: generator CT1, 265.4 MW, natural gas fired combustion turbine, planned for installation, but regulatory approvals not initiated, planned for 2029 (other possible matches: CT2). Say in a question which generator id or ids belong to this unit; do not report them as values.
+- CT1 (G100001055218): The EIP Oil & Gas Watch data of 2026-07-28 lists "Princeton Road Station" as proposed (https://oilandgaswatch.org/facility/rec_d4f1u60q7easr8ra1fu0), while GEM says construction. Check which is right and report the status with a public source; EIP's own source documents are a good start.
+- R01-12 (G100001055219): The Sierra Club list (April '26, reference only, never cited) shows this unit as planned, while GEM says construction. Find a public source that settles the status; never cite the Sierra Club data.
+
+### Standing Bear Lake Station (L100000408880)
+
+- 1 (G100000413024): The EIP Oil & Gas Watch data of 2026-07-28 lists "Standing Bear Lake Station" as under construction (https://oilandgaswatch.org/facility/rec_d4f1u60q7easr8ra1g4g), while GEM says operating. Check which is right and report the status with a public source; EIP's own source documents are a good start.
+
+### Terry Bundy generating station (L100000402048)
+
+- GT1 (G100001055623): This unit has no EIA generator id. The EIA-860M file for October 2026 lists at plant 7887: generator 5, 52 MW, natural gas fired combustion turbine, regulatory approvals pending. not under construction, planned for 2029 (other possible matches: 6). Say in a question which generator id or ids belong to this unit; do not report them as values.
+- GT2 (G100001055625): This unit has no EIA generator id. The EIA-860M file for October 2026 lists at plant 7887: generator 5, 52 MW, natural gas fired combustion turbine, regulatory approvals pending. not under construction, planned for 2029 (other possible matches: 6). Say in a question which generator id or ids belong to this unit; do not report them as values.
+- 4 (G100000403074): The EIP Oil & Gas Watch data of 2026-07-28 lists "Terry Bundy generating Station" as proposed (https://oilandgaswatch.org/facility/rec_d4f1u60q7easr8ra1g70), while GEM says operating. Check which is right and report the status with a public source; EIP's own source documents are a good start.
+
+### Turtle Creek power station (L100000407374)
+
+- 3 (G100001018302): The EIA-860M file for October 2026 (plant 64547) shows generator 3, 264 MW, natural gas fired combustion turbine, regulatory approvals received. not under construction, planned for 2028, which reads as pre-construction, while GEM says construction. Check which is right and report the status with a public source. A status change needs two independent publishers for high confidence.
+
+## Sierra Club sheet: GEM IDs for blank rows
+
+None.
+
+## EIP sheet: GEM IDs for blank rows
+
+None.
+
+## Possible new plants
+
+Listed by a source but matched to no GEM plant. Each is a discovery lead, not a finding: check the 50 MW threshold and the usual evidence bar before staging anything.
+
+| Source | Name | IDs | County | Owner | MW | Status | Basis |
+|---|---|---|---|---|---|---|---|
+| sierra_club | NPPD CT1 |  |  | Nebraska Public Power District | 132.0 | Planned | the Sierra Club list (April '26, reference only, never cited): no GEM match |
+| sierra_club | NPPD CC1 |  |  | Nebraska Public Power District | 1000.0 | Planned | the Sierra Club list (April '26, reference only, never cited): no GEM match |
+| sierra_club | NPPD CT2 |  |  | Nebraska Public Power District | 414.0 | Planned | the Sierra Club list (April '26, reference only, never cited): no GEM match |
+
+## Problems
+
+- EIP row "Tenaska Gas Power Plant" points at L100001046650, which is not a Nebraska plant in the scoped export.

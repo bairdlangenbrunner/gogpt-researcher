@@ -1,0 +1,131 @@
+{
+ "meta": {
+  "plant_id": "L100000402447",
+  "plant_name": "Freeport Energy power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T10:53:22-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403880",
+   "unit_name": "G-37",
+   "findings": {
+    "Status": {
+     "value": "retired",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The EIA table for October 2026 lists this generator as retired.\n\nStatus:\n- Open the file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the sheet named Retired.\n- The row for plant 52120, generator G-37, reads: natural gas fired combustion turbine, nameplate 75.0 MW, operating April 1978, retirement June 2023.\n- GEM shows operating. The same file does not list G-37 on the Operating sheet.\n- Only this one publisher was found, so the change is marked medium. A web search found no second source and no news of the retirement.\n\nRetired year:\n- The same row gives 2023.",
+     "milestones": [
+      {
+       "status": "retired",
+       "year": 2023,
+       "period": "June",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "The EIA table gives a retirement month of June 2023."
+      }
+     ]
+    },
+    "Retired year": {
+     "value": "2023",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The EIA table for October 2026, sheet Retired, row for plant 52120 generator G-37, gives retirement year 2023 and month 6. Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The EIA table shows this unit as retired in June 2023, so the status change is reported with one source. I searched for a document that states whether this unit is a backup power unit. The EIA table for October 2026 has no backup power field, and a web search found no owner or permit document that says so. The value stays as it is and no source was found."
+  },
+  {
+   "gem_unit_id": "G100000401735",
+   "unit_name": "PLTB",
+   "findings": {},
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The EIA table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx shows combined cycle generators G-61, G-63, G-64, G-65, G-66 and G-67 at plant 52120 on the Operating sheet, with G-64 and G-66 out of service and not expected to return. Nothing there changes this unit's record. No retirement, mothballing or owner change was found. I searched for a document that states whether this unit is a backup power unit. The EIA table for October 2026 has no backup power field, and a web search found no owner or permit document that says so. The value stays as it is and no source was found."
+  },
+  {
+   "gem_unit_id": "G100000414269",
+   "unit_name": "PLTB2",
+   "findings": {},
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "This unit is already retired in GEM. The EIA table for October 2026 sheet Retired lists generator G-62, 94.5 MW, retired August 2011, which is a different record, and nothing in the table confirms a 2022 retirement. I searched for a document that states whether this unit is a backup power unit. The EIA table for October 2026 has no backup power field, and a web search found no owner or permit document that says so. The value stays as it is and no source was found."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000414269",
+   "concern_type": "Retired year",
+   "question": "Does the EIA table support the 2022 retirement of unit PLTB2?",
+   "finding": "The October 2026 EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx has no generator named PLTB2 and no retirement in 2022 on the Retired sheet for plant 52120. Its Operating sheet lists six combined cycle generators under unit code PLTB.",
+   "recommendation": "Leave the record as it is. Ask the project manager whether another source dated the 2022 retirement, because S&P Global reported in June 2022 that Olin idled power units at Freeport.",
+   "note": "The June 2022 S&P Global article is at https://www.spglobal.com/energy/en/news-research/latest-news/chemicals/061422-olin-to-idle-significant-portion-of-texas-chlor-alkali-edc-capacity. I did not open it in full.",
+   "refs": []
+  },
+  {
+   "gem_unit_id": "G100000401735",
+   "concern_type": "Notes",
+   "question": "Should the Texas environmental agency number be added to the Notes for Freeport Energy?",
+   "finding": "The harvested number table for Texas has no match for this plant, and the agency's own sites were down on December 10, 2026.",
+   "recommendation": "Look up the plant's regulated entity number on the Central Registry open data on data.texas.gov once the agency sites return, and add it to Notes above the existing text.",
+   "note": "No number was found and no ERCOT interconnection number was found either.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Retired year"
+   ],
+   "outcome": "verified",
+   "note": "Read the Operating and Retired sheets of the October 2026 EIA-860M file for the plant."
+  },
+  {
+   "url": "https://www.spglobal.com/energy/en/news-research/latest-news/chemicals/061422-olin-to-idle-significant-portion-of-texas-chlor-alkali-edc-capacity",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "not relevant",
+   "note": "A June 2022 news item about idled Olin power units. Not opened in full and not cited."
+  }
+ ]
+}

@@ -1,0 +1,293 @@
+# Pre-sweep harvest: items that match no GEM plant
+
+These are leads for new plants, uprates or retirements. A queue entry or a docket title is not proof. Read the source, then stage a new plant, a monitor item or nothing, and say which.
+
+## Public Service Commission dockets
+
+- Docket E, G999/CI-26-341, applicant not shown, filed date not shown: In the Matter of Commission Investigation into Rate-Regulated Electric and Natural Gas Utility Service Affordability
+- Docket E002,G002/M-22-656, Northern States Power Company dba Xcel Energy-Elec, Northern States Power Company dba Xcel Energy-Gas, filed date not shown: Petition for approval of a tariff modification to our Minnesota Electric and Natural Gas Rate Books to add the month of February to the extended billing period months.
+- Docket E002,G002/M-24-130, Northern States Power Company dba Xcel Energy-Elec, Northern States Power Company dba Xcel Energy-Gas, filed date not shown: Petition for approval of a tariff modification to our Minnesota Electric and Natural Gas Rate Books.
+- Docket E002/CN-24-68, Northern States Power Company dba Xcel Energy-Elec, filed 2024-02-07: In the Matter of the Application of Northern States Power Company dba Xcel Energy for a Certificate of Need for Additional Spent Fuel Storage at the Prairie Island Nuclear Generating Plant.
+- Docket E002/GS-23-217, Northern States Power Company dba Xcel Energy-Elec, filed 2023-06-16: In the Matter of the Application of Xcel Energy for a Site Permit for the up to 250MW Sherco Solar 3 Solar Energy Generating System in Sherburne County, Minnesota.
+- Docket E002/GS-26-213, Northern States Power Company dba Xcel Energy-Elec, filed 2026-08-28: In the Matter of the Application of Xcel Energy for a Site Permit for the up to 200 Megawatt Sherco Solar 4 Energy Generating System in Sherburne County, Minnesota
+- Docket E002/M-22-263, Northern States Power Company dba Xcel Energy-Elec, filed 2022-06-29: In the Matter of Xcel Energy's Site Remediation Plans for the Sherburne County Generating Station (SHERCO).
+- Docket E002/M-22-264, Northern States Power Company dba Xcel Energy-Elec, filed 2022-06-29: In the Matter of Xcel Energy's Site Remediation Plans for Decommissioning the Allen S. King Generating Station (King).
+- Docket E002/M-22-403, Northern States Power Company dba Xcel Energy-Elec, filed 2022-07-20: Request for Proposals (RFP) for solar or solar-plus-storage hybrid generation resources.
+- Docket E002/M-22-572, Northern States Power Company dba Xcel Energy-Elec, filed 2022-10-31: Petition Contracts for Provision of Electric Service to a New Large Customers Minnesota Data Center Project.
+- Docket E002/TL-26-214, Northern States Power Company dba Xcel Energy-Elec, filed 2026-08-28: In the Matter of the Application of Xcel Energy for a Route Permit for a 345 Kilovolt Transmission Line for the Sherco Solar 4 Energy Generating System in Sherburne County, Minnesota.
+- Docket E015/M-24-383, Minnesota Power, filed 2024-12-19: Highly Confidential/Highly Trade Secret Documents Relating to the Property Acquisition of Minnesota Power for Acquisition of ALLETE by Canada Pension Plan Investment Board and Global Infrastructure Partners Docket PA-24-198.
+- Docket E015/PA-24-198, Minnesota Power, filed 2024-06-14: Petition of Minnesota Power for Acquisition of ALLETE by Canada Pension Plan Investment Board and Global Infrastructure Partners. Highly Confidential/Highly Trade Secret Documents file in M-24-383.
+- Docket E015/PA-25-367, Minnesota Power, filed 2025-09-30: Request for Approval to Purchase the Camp Ripley Solar Generation Assets
+- Docket E015/PA-25-368, Minnesota Power, filed 2025-09-30: Request for Approval to Purchase the Camp Ripley Solar Generation Assets.
+- Docket E999/PR-22-18, applicant not shown, filed 2022-10-19: Power Plant Siting and Transmission Line Routing Program Annual Hearing. (Old Docket 20-18).
+- Docket E999/PR-23-18, applicant not shown, filed 2023-11-28: Power Plant Siting and Transmission Line Routing Program Annual Hearing.
+- Docket E999/PR-24-18, applicant not shown, filed 2024-11-19: Power Plant Siting and Transmission Line Routing Program Annual Hearing.
+- Docket E999/PR-25-18, applicant not shown, filed 2025-11-19: Power Plant Siting and Transmission Line Routing Program Annual Hearing. (Minn. Stat. 216E.07)
+- Docket E999/PR-26-18, applicant not shown, filed 2026-11-19: Power Plant Siting and Transmission Line Routing Program Annual Hearing. (Minn. Stat. 216E.07).
+- Docket ET2/RP-22-75, Great River Energy, filed 2022-02-16: 2022-2036 Integrated Resource Plan.
+- Docket ET2/RP-26-145, Great River Energy, filed 2026-04-01: Integrated Resource Plan.
+- Docket ET3/RP-22-313, Dairyland Power Cooperative, filed date not shown: 2022 OPTIONAL INTERGRATED RESOURCE PLAN (IRP).
+- Docket ET3/RP-23-259, Dairyland Power Cooperative, filed date not shown: OPTIONAL INTEGRATED RESOURCE PLAN (O-IRP)
+- Docket ET3/RP-24-233, Dairyland Power Cooperative, filed date not shown: 2024 INTEGRATED RESOURCE PLAN
+- Docket ET3/RP-25-271, Dairyland Power Cooperative, filed date not shown: 2025 INTEGRATED RESOURCE PLAN.
+- Docket ET6/RP-22-312, Minnkota Power Cooperative, Inc., filed date not shown: Resource Plan.
+- Docket ET6/RP-25-417, Minnkota Power Cooperative, Inc., filed date not shown: 2025 Resource Plan
+- Docket ET6125/RP-22-311, Basin Electric Power Cooperative, filed 2022-06-30: Optional Integrated Resource Plan (IRP).
+- Docket ET6125/RP-25-266, Basin Electric Power Cooperative, filed date not shown: Optional Integrated Resource Plan (IRP).
+- Docket ET6133/RP-25-302, MN Municipal Power Agency, filed date not shown: 2025-2039 Integrated Resource Plan.
+- Docket ET9/RP-24-356, Southern MN Municipal Power Agency, filed date not shown: 2025-2039 Integrated Resource Plan.
+- Docket G002,G022,G004,G011,G008/CI-22-548, CenterPoint Energy, Great Plains Natural Gas Company, Greater Minnesota Gas, Inc., Minnesota Energy Resources, Northern States Power Company dba Xcel Energy-Gas, filed date not shown: Exploration of Comparative Performance Metrics and Other Improvements to Natural Gas Utility Service Quality Reports.
+- Docket G002/AI-25-259, Northern States Power Company dba Xcel Energy-Gas, filed date not shown: Reaffirmation Of Affiliate Interest Arrangement Accounting Treatment Natural Gas Innovation Act Plan.
+- Docket G002/M-22-160, Northern States Power Company dba Xcel Energy-Gas, filed date not shown: 2022/2023 Natural Gas CIP Adjustment Factor.
+- Docket G002/M-22-210, Northern States Power Company dba Xcel Energy-Gas, filed date not shown: 2021 Natural Gas Service Quality Performance Report.
+- Docket G002/M-23-146, Northern States Power Company dba Xcel Energy-Gas, filed date not shown: 2023/2024 NATURAL GAS CIP ADJUSTMENT FACTOR
+- Docket G002/M-23-518, Northern States Power Company dba Xcel Energy-Gas, filed date not shown: NATURAL GAS INNOVATION ACT PLAN (NGIA).
+- Docket G002/M-26-253, Northern States Power Company dba Xcel Energy-Gas, filed date not shown: Petition for Approval of a Renewable Natural Gas Interconnection Tariff.
+- Docket G004/CIP-23-97, Great Plains Natural Gas Company, filed date not shown: 2024-2026 Great Plains Natural Gas Company CIP Triennial Plan.
+- Docket G004/CIP-26-95, Great Plains Natural Gas Company, filed date not shown: 2027-2029 Great Plains Natural Gas Company CIP Triennial Plan.
+- Docket G004/GR-26-335, Great Plains Natural Gas Company, filed date not shown: Great Plains Natural Gas Company General Rate Case Base Cost of Fuel and Purchased Energy MR-26-336.
+- Docket G004/M-23-487, Great Plains Natural Gas Company, filed date not shown: Request by Great Plains Natural Gas Co., a Division of Montana Dakota Utilities Co., for a Variance and Notice of Refund Plan for Northern Natural Gas Pipeline Refund.
+- Docket G004/M-24-73, Great Plains Natural Gas Company, filed date not shown: Petition for Approval of a New Rate Schedule Renewable Natural Gas Producer Access and Interconnection Service Rate.
+- Docket G004/PR-25-407, Great Plains Natural Gas Company, filed date not shown: IRS Form 3115 - Natural Gas Safe Harbor for Repairs
+- Docket G008/GP-26-348, CenterPoint Energy, filed date not shown: In the Matter of the Application of CenterPoint Energy for a Route Permit for the Renewable Natural Gas Pipeline Dem-Con Project in Shakopee, Minnesota.
+- Docket G008/M-23-215, CenterPoint Energy, filed date not shown: CenterPoint Energy Natural Gas Innovation Act (NGIA) Innovation Plan.
+- Docket G008/M-23-360, CenterPoint Energy, filed date not shown: Request for Approval of an Extension of Rule Variances to MN Rules to Recover the Costs of Certain Natural Gas Financial Instruments Through the Purchased Gas Adjustment Clause.
+- Docket G011/M-22-195, Minnesota Energy Resources, filed date not shown: Petition for Approval of Natural Gas Extension Project (NGEP) Rider True-Up for 2021, Rider Revenue Deficiency for 2023, and Revised Surcharge Factors.
+- Docket G011/M-23-489, Minnesota Energy Resources, filed date not shown: Petition for Approval of a Renewable Natural Gas Interconnection Tariff
+- Docket G011/M-25-288, Minnesota Energy Resources, filed date not shown: Approval of a Proposed Modification to a Tariff in Section 9, Extension of Natural Gas Service.
+- Docket G022/M-24-236, Greater Minnesota Gas, Inc., filed date not shown: Tariff revision proposing the addition of a new rate class to establish renewable natural gas interconnection service.
+- Docket G6915/GP-23-391, Dooley's Natural Gas, LLC, filed date not shown: In the Matter of the Application of Dooley’s Natural Gas for a Route Permit for the Swift Pipeline Project in Chippewa, Kandiyohi, and Swift Counties.
+- Docket G6915/GP-23-392, Dooley's Natural Gas, LLC, filed date not shown: In the Matter of the Application of Dooley’s Natural Gas for a Route Permit for the Swift Pipeline Project in Chippewa, Kandiyohi, and Swift Counties.
+- Docket G6915/GP-26-148, Dooley's Natural Gas, LLC, filed date not shown: In the Matter of the Pipeline Information Book for Dooley’s Natural Gas, LLC’s Proposed Pipeline in Stevens County, Minnesota.
+- Docket G999/CI-24-202, applicant not shown, filed date not shown: In the Matter of Establishing Standardized Reporting Requirements for Any Gas Utility Providing Renewable Natural Gas Interconnection Services
+- Docket IP7112/CN-23-206, Timberwolf Solar LLC, filed date not shown: In the Matter of the Application of Timberwolf Solar LLC for a Certificate of Need for solar arrays capable of generating up to 100 MW; Timberwolf Solar Project in Mower County, Minnesota.
+- Docket IP7115/GS-23-423, BENTON SOLAR, LLC, filed date not shown: In the Matter of the Application of Benton Solar, LLC for a Site Permit for the 100 MW Solar Energy Generating System for the Benton Solar Project in Benton County, Minnesota.
+- Docket IP7132/GS-24-215, Coneflower Energy, LLC, filed date not shown: In the Matter of the Application of Coneflower Energy, LLC for a Site Permit for the up to 235 megawatt (MW) solar energy generating system in Lyon County, MN.
+- Docket IP7153/GS-25-89, Summit Lake Solar, LLC, filed date not shown: In the Matter of Application of Summit Lake Solar, LLC for an up to 200 MW Solar Energy Generating System Site Permit for the Summit Lake Solar Project in Nobles County, MN.
+- Docket IP7186/ESS-26-235, Gopher State Firm Power, LLC, filed 2026-11-23: In the Matter of the Application of Gopher State Firm Power, LLC for a Site Permit for the up to 200 MW Gopher State Battery Energy Storage System Project in Renville County, Minnesota.
+- Docket IP7197/GS-26-350, Thousand Lakes Solar LLC, filed date not shown: In the Matter of the Application of Thousand Lakes Solar LLC for a Site Permit for the up to 160 MW Solar Energy Generating System in Otter Tail County, Minnesota.
+- Docket IP7199/GS-26-352, Thousand Lakes Solar II LLC, filed date not shown: In the Matter of the Application of Thousand Lakes Solar II LLC for a Site Permit for the up to 200 MW Solar Energy Generating System in Otter Tail and Wilkin Counties, Minnesota.
+- Docket IP7201/GS-26-363, Gemini Solar, LLC, filed date not shown: In the Matter of the Application of Gemini Solar, LLC, for a Site Permit for the 150MW Gemini Solar Energy Generating System in Polk County, MN.
+- Docket IP7205/GS-26-402, White Tail Solar ES 1 LLC, filed date not shown: White Tail Solar ES 1 LLC is proposing to construct an up to 200-megawatt photovoltaic solar energy generating system and associated facilities in Olmsted County, Minnesota.
+- Docket IP7206/GS-26-406, White Tail Solar ES 2 LLC, filed date not shown: White Tail Solar ES 2 LLC is proposing to construct an up to 200-megawatt photovoltaic solar energy generating system and associated facilities in Olmsted County, Minnesota.
+- Docket PL7108/GP-23-43, Heartland Corn Products, filed date not shown: In the Matter of the Application of Heartland Corn Products for a Route Permit for the Heartland Corn Natural Gas Pipeline Project in Sibley County, MN.
+- Docket PT7157,G6280/PA-25-376, City of Slayton, Northwest Natural Gas of Murray County LLC., filed date not shown: Request for Approval for Northwest Natural Gas to sell a portion of its natural gas distribution system to the City of Slayton.
+
+## Interconnection queue entries, gas and oil
+
+- MISO J916: no project name; Diesel; 2.0 MW; Withdrawn; Cottonwood County; point of interconnection Mountain Lake 69kV Substation; ITC MIDWEST. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J2116: no project name; Diesel; 18.0 MW; Active; Cook; point of interconnection COVIL; GREAT RIVER ENERGY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J3163: no project name; Hybrid; 481.0 MW; Active; Cass; point of interconnection BISON; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4181: no project name; (not shown); 755.0 MW; Withdrawn; county not shown; point of interconnection not shown; MINNESOTA POWER INC.. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4180: no project name; (not shown); 755.0 MW; Active; county not shown; point of interconnection not shown; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4187: no project name; (not shown); 755.0 MW; Active; county not shown; point of interconnection not shown; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO R5092: no project name; (not shown); 185.0 MW; Active; Washington; point of interconnection 4JORD - 4ASHLEY 138.0kV; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4306: no project name; (not shown); 300.0 MW; Active; Ford; point of interconnection Other_; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4288: no project name; (not shown); 140.0 MW; Active; county not shown; point of interconnection not shown; GREAT RIVER ENERGY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4470: no project name; (not shown); 188.75 MW; Active; county not shown; point of interconnection not shown; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4442: no project name; (not shown); 584.0 MW; Active; county not shown; point of interconnection not shown; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4289: no project name; (not shown); 215.0 MW; Active; Goodhue; point of interconnection North Rochester - Prairie Island 345.0kV; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4457: no project name; (not shown); 300.0 MW; Active; county not shown; point of interconnection not shown; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4479: no project name; (not shown); 320.0 MW; Active; county not shown; point of interconnection not shown; OTTER TAIL POWER COMPANY OTP. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4427: no project name; (not shown); 250.0 MW; Active; county not shown; point of interconnection not shown; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4514: no project name; (not shown); 250.0 MW; Active; county not shown; point of interconnection not shown; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4338: no project name; (not shown); 300.0 MW; Active; county not shown; point of interconnection not shown; GREAT RIVER ENERGY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4486: no project name; (not shown); 100.0 MW; Active; county not shown; point of interconnection not shown; GREAT RIVER ENERGY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4482: no project name; (not shown); 200.0 MW; Active; county not shown; point of interconnection not shown; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4370: no project name; (not shown); 400.0 MW; Active; county not shown; point of interconnection not shown; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4509: no project name; (not shown); 76.6 MW; Active; county not shown; point of interconnection not shown; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4432: no project name; (not shown); 420.0 MW; Active; county not shown; point of interconnection not shown; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4503: no project name; (not shown); 100.0 MW; Active; county not shown; point of interconnection not shown; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4372: no project name; (not shown); 470.0 MW; Active; county not shown; point of interconnection not shown; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4431: no project name; (not shown); 200.0 MW; Active; county not shown; point of interconnection not shown; GREAT RIVER ENERGY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4450: no project name; (not shown); 235.0 MW; Active; county not shown; point of interconnection not shown; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4375: no project name; (not shown); 250.0 MW; Active; county not shown; point of interconnection not shown; OTTER TAIL POWER COMPANY OTP. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4396: no project name; (not shown); 250.0 MW; Active; county not shown; point of interconnection not shown; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4374: no project name; (not shown); 250.0 MW; Active; county not shown; point of interconnection not shown; OTTER TAIL POWER COMPANY OTP. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4376: no project name; (not shown); 250.0 MW; Active; county not shown; point of interconnection not shown; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4453: no project name; (not shown); 200.0 MW; Active; county not shown; point of interconnection not shown; OTTER TAIL POWER COMPANY OTP. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4394: no project name; (not shown); 400.0 MW; Active; county not shown; point of interconnection not shown; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4395: no project name; (not shown); 100.0 MW; Active; county not shown; point of interconnection not shown; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4397: no project name; (not shown); 300.0 MW; Active; county not shown; point of interconnection not shown; MINNESOTA POWER INC.. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4523: no project name; (not shown); 108.93 MW; Active; county not shown; point of interconnection not shown; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4484: no project name; (not shown); 283.14 MW; Active; county not shown; point of interconnection not shown; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4476: no project name; (not shown); 300.0 MW; Active; county not shown; point of interconnection not shown; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4489: no project name; (not shown); 350.0 MW; Active; county not shown; point of interconnection not shown; GREAT RIVER ENERGY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4430: no project name; (not shown); 125.0 MW; Active; county not shown; point of interconnection not shown; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4348: no project name; (not shown); 200.0 MW; Active; county not shown; point of interconnection not shown; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4422: no project name; (not shown); 350.0 MW; Active; Clinton; point of interconnection GREENWOOD - RAPSON 345.0kV; OTTER TAIL POWER COMPANY OTP. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4240: no project name; (not shown); 250.0 MW; Active; Grant; point of interconnection Big Stone South 345 kV substation; OTTER TAIL POWER COMPANY OTP. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO S1166: no project name; (not shown); 108.93 MW; Active; county not shown; point of interconnection not shown; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4355: no project name; (not shown); 500.0 MW; Active; Redwood; point of interconnection Cedar Mountain - Lyon County 345.0kV; MINNESOTA MUNICIPAL POWER AGENCY M2PA. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4391: no project name; (not shown); 392.0 MW; Active; county not shown; point of interconnection not shown; GREAT RIVER ENERGY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4364: no project name; (not shown); 200.0 MW; Active; county not shown; point of interconnection not shown; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4499: no project name; (not shown); 280.0 MW; Active; county not shown; point of interconnection not shown; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4516: no project name; (not shown); 280.0 MW; Active; county not shown; point of interconnection not shown; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4305: no project name; (not shown); 200.0 MW; Active; county not shown; point of interconnection not shown; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4481: no project name; (not shown); 110.0 MW; Active; county not shown; point of interconnection not shown; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4333: no project name; (not shown); 490.0 MW; Active; county not shown; point of interconnection not shown; GREAT RIVER ENERGY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4500: no project name; (not shown); 110.0 MW; Active; county not shown; point of interconnection not shown; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4408: no project name; (not shown); 500.0 MW; Active; county not shown; point of interconnection not shown; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4311: no project name; (not shown); 200.0 MW; Active; county not shown; point of interconnection not shown; OTTER TAIL POWER COMPANY OTP. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4392: no project name; (not shown); 16.0 MW; Active; county not shown; point of interconnection not shown; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO S1140: no project name; (not shown); 200.0 MW; Active; Clinton; point of interconnection Calamus East; GREAT RIVER ENERGY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO S1160: no project name; (not shown); size not shown MW; Active; county not shown; point of interconnection not shown; OTTER TAIL POWER COMPANY OTP. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO S1009: no project name; (not shown); 258.92 MW; Done; county not shown; point of interconnection Pleasant Valley 161kV Substation; GREAT RIVER ENERGY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4251: no project name; (not shown); 200.0 MW; Active; county not shown; point of interconnection not shown; SOUTHERN MINNESOTA MUNICIPAL POWER AGENCY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO S1013: no project name; (not shown); 200.0 MW; Done; county not shown; point of interconnection Lakefield Junction 345kV; ITC MIDWEST. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO R1005: no project name; (not shown); 49.0 MW; Withdrawn; Sherburne; point of interconnection Elk River Station: S6 69 kV; GREAT RIVER ENERGY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO R1001: no project name; (not shown); 49.9 MW; Done; Otter Tail; point of interconnection Hoot Lake 115KV; OTTER TAIL POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO R1036: no project name; (not shown); 710.0 MW; Done; Sherburne; point of interconnection Sherburne County 345kV Substation; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO S1185: no project name; (not shown); size not shown MW; Active; Faribault; point of interconnection Huntley - Blue Earth 161 kV; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO S1154: no project name; (not shown); 150.0 MW; Active; county not shown; point of interconnection not shown; GREAT RIVER ENERGY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4223: no project name; (not shown); 250.0 MW; Active; county not shown; point of interconnection not shown; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO R5089: no project name; (not shown); size not shown MW; Active; county not shown; point of interconnection not shown; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO S1148: no project name; (not shown); size not shown MW; Active; Rock; point of interconnection Magnolia; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO R5090: no project name; (not shown); size not shown MW; Active; county not shown; point of interconnection not shown; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4224: no project name; (not shown); 250.0 MW; Active; county not shown; point of interconnection not shown; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO S1173: no project name; (not shown); 100.0 MW; Active; Union; point of interconnection HUTTIG SS - STRONG SS 115.0kV; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4230: no project name; (not shown); 250.0 MW; Active; county not shown; point of interconnection not shown; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4225: no project name; (not shown); 250.0 MW; Active; county not shown; point of interconnection not shown; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4252: no project name; (not shown); 250.0 MW; Active; county not shown; point of interconnection not shown; GREAT RIVER ENERGY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4250: no project name; (not shown); 200.0 MW; Active; county not shown; point of interconnection not shown; GREAT RIVER ENERGY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4297: no project name; (not shown); 200.0 MW; Active; county not shown; point of interconnection not shown; OTTER TAIL POWER COMPANY OTP. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4280: no project name; (not shown); 245.8 MW; Active; county not shown; point of interconnection not shown; OTTER TAIL POWER COMPANY OTP. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4515: no project name; (not shown); 240.0 MW; Active; county not shown; point of interconnection not shown; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J4300: no project name; (not shown); 238.7 MW; Active; county not shown; point of interconnection not shown; OTTER TAIL POWER COMPANY OTP. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO R1038: no project name; (not shown); 100.0 MW; Done; Benton; point of interconnection Mayhew Lake 115kV; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO S1072: no project name; (not shown); 10.0 MW; Active; Sherburne; point of interconnection Sherburne 345kV; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO S1055: no project name; (not shown); 50.0 MW; Active; Beltrami; point of interconnection Wilton (endpoint 1) to Bagley (endpoint 2) 115kV; OTTER TAIL POWER COMPANY OTP. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO R1045: no project name; (not shown); 237.0 MW; Done; Chippewa; point of interconnection Wheaton 161kV; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO R1051: no project name; (not shown); 55.0 MW; Done; Scott County; point of interconnection Blue Lake 115kV; . Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO S1053: no project name; (not shown); 100.0 MW; Active; Chisago; point of interconnection Chisago County Substation; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO R1050: no project name; (not shown); 135.5 MW; Done; Scott; point of interconnection Blue Lake 115kV; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO S1054: no project name; (not shown); 300.0 MW; Active; Cottonwood; point of interconnection Lakefield Junction 345kV; NORTHERN STATES POWER COMPANY. Citation page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+
+## Local planning and fiscal court records
+
+Read local_records.md in the harvest folder in full. Each lead it names, and each power or data center project it mentions with no GEM plant, is answered: a new plant, a monitor item or nothing, with the reason. Bodies with no posted minutes are listed there too; say what a person must do to read them.
+- 2026-12-08, farmington: leads Farmington data center (Tract). https://farmington.civicweb.net/document/180974/Planning%20Commission%20-%20Dec%2008%202026.pdf?handle=0D9AB3B103A54B54A352FCCE4BA5E786
+- 2026-12-07, farmington: leads Farmington data center (Tract), Xcel Energy generation. https://farmington.civicweb.net/document/180954/Regular%20Council%20-%20Dec%2007%202026.pdf?handle=E25BB05E054142CB89BB7501FD193E27
+- 2026-11-16, farmington: leads Farmington data center (Tract). https://farmington.civicweb.net/document/180414/Regular%20Council%20-%20Nov%2016%202026.pdf?handle=95DF211BD51D4BBB8148B51B5E0DFA2D
+- 2026-11-16, farmington: leads Farmington data center (Tract). https://farmington.civicweb.net/document/180408/Economic%20Development%20Authority%20-%20Nov%2016%202026.pdf?handle=A520C88E5B61482CA368E2F883660156
+- 2026-11-10, farmington: leads Farmington data center (Tract). https://farmington.civicweb.net/document/180114/Planning%20Commission%20-%20Nov%2010%202026.pdf?handle=1F89EB1734C74BDEBD2B735BE294C155
+- 2026-11-09, farmington: leads Farmington data center (Tract). https://farmington.civicweb.net/document/180083/Special%20Council%20-%20Nov%2009%202026.pdf?handle=81728FD52BB4404089785CA535643B9A
+- 2026-11-02, farmington: leads Farmington data center (Tract), Rosemount data center (Meta). https://farmington.civicweb.net/document/179780/Regular%20Council%20-%20Nov%2002%202026.pdf?handle=A16F38D44C134FA88561DA13F48CDC0F
+- 2026-10-26, farmington: leads Farmington data center (Tract). https://farmington.civicweb.net/document/179515/Water%20Board%20-%20Oct%2026%202026.pdf?handle=0D006963F8B147F393F68A11676EBA22
+- 2026-10-19, farmington: leads Farmington data center (Tract). https://farmington.civicweb.net/document/179386/Economic%20Development%20Authority%20-%20Oct%2019%202026.pdf?handle=F6FE6C8183734AD69BE795112EC5E86C
+- 2026-09-29, farmington: leads Farmington data center (Tract). https://farmington.civicweb.net/document/178786/Special%20Work%20Session%20-%20Sep%2029%202026.pdf?handle=8F932EE8144C4B51927E1C7FAB4A4BC7
+- 2026-09-21, farmington: leads Farmington data center (Tract). https://farmington.civicweb.net/document/178691/Economic%20Development%20Authority%20-%20Sep%2021%202026.pdf?handle=89099B1B3CDE46A69994D8D973851C11
+- 2026-11-04, monticello: leads Xcel Energy generation. https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_11042026-1387?packet=true
+- 2026-10-26, monticello: leads Xcel Energy generation. https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_10262026-1390?packet=true
+- 2026-10-12, monticello: leads Xcel Energy generation. https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_10122026-1379
+- 2026-10-12, monticello: leads Xcel Energy generation. https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_10122026-1379?packet=true
+- 2026-10-12, monticello: leads Xcel Energy generation. https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_10122026-1376
+- 2026-10-12, monticello: leads Xcel Energy generation. https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_10122026-1376?packet=true
+- 2026-10-06, monticello: leads Data center developers, Monticello data center. https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_10062026-1373?packet=true
+- 2026-09-09, monticello: leads Xcel Energy generation. https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_09092026-1358?packet=true
+- 2026-09-09, monticello: leads Xcel Energy generation. https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_09092026-1360?packet=true
+- 2026-09-01, monticello: leads Xcel Energy generation. https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_09012026-1357?packet=true
+- 2026-07-13, monticello: leads Xcel Energy generation. https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_07132026-1335?packet=true
+- 2026-07-08, monticello: leads Xcel Energy generation. https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_07082026-1329
+- 2026-05-26, monticello: leads Monticello data center, Xcel Energy generation. https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_05262026-1318?packet=true
+- 2026-05-05, monticello: leads Monticello data center. https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_05052026-1303?packet=true
+- 2026-04-13, monticello: leads Monticello data center. https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_04132026-1301
+- 2026-04-13, monticello: leads Data center developers, Monticello data center, Xcel Energy generation. https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_04132026-1301?packet=true
+- 2026-04-07, monticello: leads Monticello data center. https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_04072026-1277?packet=true
+- 2026-04-01, monticello: leads Monticello data center. https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_04012026-1276?packet=true
+- 2026-03-23, monticello: leads Monticello data center, Xcel Energy generation. https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_03232026-1274?packet=true
+- 2026-03-09, monticello: leads Monticello data center, Xcel Energy generation. https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_03092026-1267
+- 2026-03-09, monticello: leads Monticello data center, Xcel Energy generation. https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_03092026-1267?packet=true
+- 2026-02-23, monticello: leads Xcel Energy generation. https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_02232026-1257
+- 2026-01-15, monticello: leads Data center developers, Monticello data center, Xcel Energy generation. https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_01152026-1233?packet=true
+- 2026-01-15, monticello: leads Data center developers, Monticello data center, Xcel Energy generation. https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_01152026-1232?packet=true
+- 2026-01-12, monticello: leads Monticello data center. https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_01122026-1229
+- 2026-01-06, monticello: leads Monticello data center, Xcel Energy generation. https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_01062026-1226?packet=true
+- 2025-12-15, monticello: leads Monticello data center, Sherco and King gas. https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_12152025-1218?packet=true
+- 2025-12-15, monticello: leads Monticello data center, Sherco and King gas. https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_12152025-1219?packet=true
+- 2025-11-05, monticello: leads Monticello data center. https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_11052025-1188
+- 2025-11-03, monticello: leads Farmington data center (Tract), Monticello data center, Xcel Energy generation. https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_11032025-1184?packet=true
+- 2025-07-14, monticello: leads Xcel Energy generation. https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_07142025-1118?packet=true
+- 2025-03-04, monticello: leads Data center developers. https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_03042025-1043
+- 2025-03-04, monticello: leads Data center developers, Monticello data center. https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_03042025-1043?packet=true
+- 2024-12-03, monticello: leads Rosemount data center (Meta). https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_12032024-972?packet=true
+- 2024-09-23, monticello: leads Monticello data center, Xcel Energy generation. https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_09232024-922
+- 2024-09-23, monticello: leads Data center developers, Monticello data center, Rosemount data center (Meta), Xcel Energy generation. https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_09232024-922?packet=true
+- 2026-07-13, becker: leads Becker data center. https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_07132026-559
+- 2026-06-08, becker: leads Becker data center. https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Minutes/_06082026-553
+- 2026-05-05, becker: leads Becker data center. https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_05052026-544
+- 2026-04-21, becker: leads Becker data center. https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Minutes/_04212026-543
+- 2025-12-08, becker: leads Becker data center. https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_12082025-518
+- 2025-12-08, becker: leads Becker data center. https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Minutes/_12082025-518
+- 2025-11-10, becker: leads Becker data center. https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Minutes/_11102025-512
+- 2024-09-24, owatonna: leads SMMPA, MMPA and MRES generation. https://www.ci.owatonna.mn.us/AgendaCenter/ViewFile/Minutes/_09242024-967
+- 2024-08-27, owatonna: leads SMMPA, MMPA and MRES generation. https://www.ci.owatonna.mn.us/AgendaCenter/ViewFile/Agenda/_08272024-962
+- 2024-05-28, owatonna: leads SMMPA, MMPA and MRES generation. https://www.ci.owatonna.mn.us/AgendaCenter/ViewFile/Agenda/_05282024-956
+- 2026-02-19, sherburne-county: leads SMMPA, MMPA and MRES generation. https://www.co.sherburne.mn.us/AgendaCenter/ViewFile/Minutes/_02192026-629
+- 2025-09-11, sherburne-county: leads SMMPA, MMPA and MRES generation. https://www.co.sherburne.mn.us/AgendaCenter/ViewFile/Minutes/_09112025-613
+- 2027-01-01, goodhue-county: leads Xcel Energy generation. https://goodhuecountymn.gov/files/agenda_items/2027_sheriff_salary_request_72632.pdf
+- 2025-10-21, goodhue-county: leads Pine Island data center. https://goodhuecountymn.gov/files/meetings/2025-10-21_board_of_commissioners_minutes_9070.pdf
+- 2025-10-21, goodhue-county: leads Pine Island data center. https://goodhuecountymn.gov/files/agenda_items/october_21_2025_county_board_meeting_minutes_69617.pdf
+- 2026-12-07, hermantown: leads Data center developers, Hermantown data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=8424,plainText=false)
+- 2026-11-16, hermantown: leads Data center developers, Hermantown data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6419,plainText=false)
+- 2026-11-02, hermantown: leads Data center developers, Hermantown data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6404,plainText=false)
+- 2026-11-02, hermantown: leads Hermantown data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7413,plainText=false)
+- 2026-10-30, hermantown: leads Hermantown data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6389,plainText=false)
+- 2026-10-30, hermantown: leads Data center developers, Hermantown data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6390,plainText=false)
+- 2026-10-30, hermantown: leads Hermantown data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7412,plainText=false)
+- 2026-10-26, hermantown: leads Data center developers, Hermantown data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6385,plainText=false)
+- 2026-10-21, hermantown: leads Hermantown data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6410,plainText=false)
+- 2026-10-19, hermantown: leads Data center developers, Hermantown data center, North Mankato and Hampton data centers (Oppidan), Pine Island data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6366,plainText=false)
+- 2026-10-08, hermantown: leads Data center developers, Hermantown data center, Pine Island data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6350,plainText=false)
+- 2026-10-08, hermantown: leads Hermantown data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6372,plainText=false)
+- 2026-09-21, hermantown: leads Hermantown data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6336,plainText=false)
+- 2026-09-08, hermantown: leads Hermantown data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6322,plainText=false)
+- 2026-09-08, hermantown: leads Hermantown data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6337,plainText=false)
+- 2026-08-17, hermantown: leads Data center developers, Hermantown data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6315,plainText=false)
+- 2026-08-17, hermantown: leads Hermantown data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6327,plainText=false)
+- 2026-08-03, hermantown: leads Data center developers, Hermantown data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5306,plainText=false)
+- 2026-08-03, hermantown: leads Data center developers, Hermantown data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6317,plainText=false)
+- 2026-07-20, hermantown: leads Data center developers, Hermantown data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5299,plainText=false)
+- 2026-07-20, hermantown: leads Data center developers, Hermantown data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5308,plainText=false)
+- 2026-07-06, hermantown: leads Data center developers, Hermantown data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4287,plainText=false)
+- 2026-07-06, hermantown: leads Data center developers, Hermantown data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5301,plainText=false)
+- 2026-06-15, hermantown: leads Data center developers, Hermantown data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4280,plainText=false)
+- 2026-06-15, hermantown: leads Data center developers, Hermantown data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4290,plainText=false)
+- 2026-06-01, hermantown: leads Data center developers, Hermantown data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4269,plainText=false)
+- 2026-06-01, hermantown: leads Data center developers, Hermantown data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4281,plainText=false)
+- 2026-05-18, hermantown: leads Hermantown data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4272,plainText=false)
+- 2026-05-04, hermantown: leads Hermantown data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4228,plainText=false)
+- 2026-05-04, hermantown: leads Data center developers, Hermantown data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4229,plainText=false)
+- 2026-05-04, hermantown: leads Data center developers, Hermantown data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4254,plainText=false)
+- 2026-04-27, hermantown: leads Hermantown data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4220,plainText=false)
+- 2026-04-27, hermantown: leads Hermantown data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4231,plainText=false)
+- 2026-04-20, hermantown: leads Hermantown data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4215,plainText=false)
+- 2026-04-20, hermantown: leads Data center developers, Hermantown data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4230,plainText=false)
+- 2026-04-06, hermantown: leads Data center developers, Hermantown data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4208,plainText=false)
+- 2026-04-06, hermantown: leads Hermantown data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4225,plainText=false)
+- 2026-03-16, hermantown: leads Hermantown data center, North Mankato and Hampton data centers (Oppidan). https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4201,plainText=false)
+- 2026-03-16, hermantown: leads Data center developers, Hermantown data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4223,plainText=false)
+- 2026-03-02, hermantown: leads Hermantown data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4222,plainText=false)
+- 2026-02-17, hermantown: leads Hermantown data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2192,plainText=false)
+- 2026-02-02, hermantown: leads North Mankato and Hampton data centers (Oppidan). https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2183,plainText=false)
+- 2026-02-02, hermantown: leads Hermantown data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3187,plainText=false)
+- 2025-12-15, hermantown: leads Hermantown data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1154,plainText=false)
+- 2025-12-01, hermantown: leads Hermantown data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1148,plainText=false)
+- 2025-11-17, hermantown: leads Hermantown data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1130,plainText=false)
+- 2025-11-17, hermantown: leads Hermantown data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1145,plainText=false)
+- 2025-11-03, hermantown: leads Hermantown data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1115,plainText=false)
+- 2025-11-03, hermantown: leads Hermantown data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1119,plainText=false)
+- 2025-10-20, hermantown: leads Hermantown data center, North Mankato and Hampton data centers (Oppidan). https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=111,plainText=false)
+- 2025-10-06, hermantown: leads Data center developers, Hermantown data center. https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=101,plainText=false)
+- 2025-09-15, hermantown: leads North Mankato and Hampton data centers (Oppidan). https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=88,plainText=false)
+- 2025-09-02, hermantown: leads North Mankato and Hampton data centers (Oppidan). https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=76,plainText=false)
+- 2025-07-21, hermantown: leads North Mankato and Hampton data centers (Oppidan). https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=54,plainText=false)
+- 2025-07-07, hermantown: leads North Mankato and Hampton data centers (Oppidan). https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=40,plainText=false)
+- 2025-07-07, hermantown: leads North Mankato and Hampton data centers (Oppidan). https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=41,plainText=false)
+- 2026-09-22, dakota-county: leads Farmington data center (Tract). https://dakota.legistar1.com/dakota/meetings/2026/9/1510_M_Board_of_Commissioners_26-09-22_Minutes.pdf
+- 2026-04-07, dakota-county: leads Cannon Falls data center, Farmington data center (Tract), Rosemount data center (Meta). https://webapi.legistar.com/v1/dakota/Matters/6422/Attachments/7830/File
+- 2024-09-24, dakota-county: leads Farmington data center (Tract). https://dakota.legistar1.com/dakota/meetings/2024/9/1222_M_Board_of_Commissioners_24-09-24_Minutes.pdf
+- 2024-04-09, dakota-county: leads Xcel Energy generation. https://dakota.legistar1.com/dakota/meetings/2024/4/1210_M_Board_of_Commissioners_24-04-09_Minutes.pdf
+- 2024-08-05, northfield: leads Becker data center, Data center developers, Rosemount data center (Meta), Xcel Energy generation. https://webapi.legistar.com/v1/northfield/Matters/13547/Attachments/31051/File
+- 2024-06-24, northfield: leads Becker data center, Data center developers, Rosemount data center (Meta), Xcel Energy generation. https://webapi.legistar.com/v1/northfield/Matters/13420/Attachments/30556/File
+- 2024-04-22, northfield: leads Becker data center, Data center developers, Rosemount data center (Meta), Xcel Energy generation. https://webapi.legistar.com/v1/northfield/Matters/13183/Attachments/29781/File

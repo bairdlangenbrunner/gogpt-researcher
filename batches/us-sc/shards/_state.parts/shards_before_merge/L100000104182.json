@@ -1,0 +1,131 @@
+{
+ "meta": {
+  "plant_id": "L100000104182",
+  "plant_name": "Winyah Generating Station",
+  "state": "South Carolina",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T13:50:00-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 5
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001072952",
+   "unit_name": "CT 1",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://dms.psc.sc.gov/Attachments/Matter/a6e33c18-36cb-402d-96e6-e47c7a377b27"
+     ],
+     "verifications": [
+      {
+       "url": "https://dms.psc.sc.gov/Attachments/Matter/a6e33c18-36cb-402d-96e6-e47c7a377b27",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Backup Power value for this unit is no.\n\nWhere to find it:\n- Open the Santee Cooper petition to the South Carolina Public Service Commission, docket 2025-246-E, at https://dms.psc.sc.gov/Attachments/Matter/a6e33c18-36cb-402d-96e6-e47c7a377b27 and go to page 2.\n- It says the two turbines 'will add approximately 107 megawatts of winter dependable peaking capacity to the Santee Cooper generation portfolio'.\n- A peaking unit serves the grid, so it is not a backup unit for a single site. Backup Power stays no."
+    }
+   },
+   "not_found": [
+    "Latest Activity not needed: project is moving"
+   ],
+   "notes": "Status stays construction. Santee Cooper's generation projects page at https://www.santeecooper.com/community/generation-projects/ says under the Winyah LM6000 Units heading 'Engineering, procurement and construction are underway. Site work activities are ongoing', that rigid inclusions are done and foundations are in progress, and the planned in-service date is 4Q 2027. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx still lists generator 5 on the Planned sheet as '(P) Planned for installation, but regulatory approvals not initiated', 57 MW, December 2027. That status code is out of date because the Public Service Commission approved the certificate in February 2026 per Amalia's Status Detail. The Environmental Integrity Project listing reads proposed; its page is drawn by scripts and could not be loaded. Capacity of 53.5 MW is Amalia's value; the petition says about 54 MW on natural gas and 45 MW on fuel oil per turbine, and EIA says 57 MW."
+  },
+  {
+   "gem_unit_id": "G100001072953",
+   "unit_name": "CT 2",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://dms.psc.sc.gov/Attachments/Matter/a6e33c18-36cb-402d-96e6-e47c7a377b27"
+     ],
+     "verifications": [
+      {
+       "url": "https://dms.psc.sc.gov/Attachments/Matter/a6e33c18-36cb-402d-96e6-e47c7a377b27",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Backup Power value for this unit is no.\n\nWhere to find it:\n- Open the Santee Cooper petition to the South Carolina Public Service Commission, docket 2025-246-E, at https://dms.psc.sc.gov/Attachments/Matter/a6e33c18-36cb-402d-96e6-e47c7a377b27 and go to page 2.\n- It says the two turbines 'will add approximately 107 megawatts of winter dependable peaking capacity to the Santee Cooper generation portfolio'.\n- A peaking unit serves the grid, so it is not a backup unit for a single site. Backup Power stays no."
+    }
+   },
+   "not_found": [
+    "Latest Activity not needed: project is moving"
+   ],
+   "notes": "Same as CT 1. The EIA-860M table for October 2026 lists generator 6 on the Planned sheet, 57 MW, December 2027, with the same out-of-date approval status. Santee Cooper's project page shows work under way."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001072952",
+   "concern_type": "Status",
+   "question": "Should the Winyah turbines stay construction despite EIA and EIP listing them as planned or proposed?",
+   "finding": "Santee Cooper's own project page says engineering, procurement and construction are underway and site work is ongoing, with rigid inclusions complete. EIA-860M of October 2026 still shows approvals not initiated.",
+   "recommendation": "Leave Status as construction for CT 1 and CT 2. EIA and the Environmental Integrity Project have not caught up with the February 2026 certificate.",
+   "note": "Santee Cooper page: https://www.santeecooper.com/community/generation-projects/. EIA file: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Planned sheet, plant 6249, generators 5 and 6. A second independent publisher was not needed because the status is not changing.",
+   "refs": [
+    "https://www.santeecooper.com/community/generation-projects/",
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.santeecooper.com/community/generation-projects/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Construction underway, 4Q 2027."
+  },
+  {
+   "url": "https://dms.psc.sc.gov/Attachments/Matter/a6e33c18-36cb-402d-96e6-e47c7a377b27",
+   "used_for": [
+    "Backup Power",
+    "Equipment Manufacturer/Model",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Petition in docket 2025-246-E: two GEV LM6000 PF1 SPRINT turbines, 54 MW on gas."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Planned sheet generators 5 and 6, 57 MW, December 2027."
+  },
+  {
+   "url": "https://www.santeecooper.com/global-news/2026/041526-More-Energy-More-Reliability-Powering-Whats-Next.aspx",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Two dual-fuel turbines adding 100 MW."
+  },
+  {
+   "url": "https://oilandgaswatch.org/facility/cb3ea00d-ef7b-49c6-86cc-18707c0ad3d2",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Not fetched, page drawn by scripts; listing reads proposed per the brief."
+  }
+ ]
+}

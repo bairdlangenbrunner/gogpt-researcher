@@ -1,0 +1,275 @@
+{
+ "meta": {
+  "plant_id": "L100000104179",
+  "plant_name": "W.S. Lee Steam Station",
+  "state": "South Carolina",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T13:46:33-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401663",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 3264. Generators CT11, CT12 and ST10 (unit code CC1) have nameplate 242.3, 242.3 and 362.1 MW and operating year 2018. The row is listed as status OP Operating with no planned retirement year. I read the row from the downloaded file."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://duke-energy.com/our-company/about-us/new-generation/natural-gas/w-s-lee-station"
+     ],
+     "verifications": [
+      {
+       "url": "https://duke-energy.com/our-company/about-us/new-generation/natural-gas/w-s-lee-station",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "A Duke Energy page at https://duke-energy.com/our-company/about-us/new-generation/natural-gas/w-s-lee-station says in its first paragraph that the new 750-megawatt combined-cycle plant 'began serving customers on April 5, 2018'. That is routine grid service, not standby duty. So Backup Power stays no. The page does not use the words backup power."
+    }
+   },
+   "not_found": [
+    "Retired year",
+    "Planned retire"
+   ],
+   "notes": "Still operating in the October 2026 EIA table. No retirement, mothballing or owner change found. EIA shows a planned uprate of 59 MW summer capacity in June 2028 on ST10 only; this is not a change to current values."
+  },
+  {
+   "gem_unit_id": "G100001018036",
+   "unit_name": "Unit 3, timepoint 2",
+   "findings": {
+    "Start year": {
+     "value": "2015",
+     "refs": [
+      "https://duke-energy.com/our-company/about-us/power-plants/w-s-lee-station",
+      "https://duke-energy.com/our-company/about-us/new-generation/natural-gas/w-s-lee-station",
+      "https://www.power-eng.com/coal/duke-completes-conversion-of-lee-station-from-coal-to-gas/"
+     ],
+     "verifications": [
+      {
+       "url": "https://duke-energy.com/our-company/about-us/power-plants/w-s-lee-station",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://duke-energy.com/our-company/about-us/new-generation/natural-gas/w-s-lee-station",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.power-eng.com/coal/duke-completes-conversion-of-lee-station-from-coal-to-gas/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "The gas start year of 1958 comes from the EIA table, which lists the unit as a gas steam unit from its original 1958 start as a coal unit. Duke Energy says at https://duke-energy.com/our-company/about-us/power-plants/w-s-lee-station in the paragraph that starts 'In 2014, Duke Energy retired': 'converted a third unit ... to natural gas in 2015'. The page at https://duke-energy.com/our-company/about-us/new-generation/natural-gas/w-s-lee-station repeats this in its last paragraph. A Power Engineering article from April 2018 at https://www.power-eng.com/coal/duke-completes-conversion-of-lee-station-from-coal-to-gas/ says the conversion project began in March 2015. So the unit first ran on gas in 2015, after the coal unit's retirement."
+    },
+    "Conversion/replacement?": {
+     "value": "conversion",
+     "refs": [
+      "https://duke-energy.com/our-company/about-us/power-plants/w-s-lee-station"
+     ],
+     "verifications": [
+      {
+       "url": "https://duke-energy.com/our-company/about-us/power-plants/w-s-lee-station",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Duke Energy says at https://duke-energy.com/our-company/about-us/power-plants/w-s-lee-station that it 'converted a third unit ... to natural gas in 2015'. That supports conversion."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://duke-energy.com/our-company/about-us/new-generation/natural-gas/w-s-lee-station"
+     ],
+     "verifications": [
+      {
+       "url": "https://duke-energy.com/our-company/about-us/new-generation/natural-gas/w-s-lee-station",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The Duke Energy page at https://duke-energy.com/our-company/about-us/new-generation/natural-gas/w-s-lee-station says Duke 'operates a 180-megawatt natural gas boiler' at the station, a steam unit that served the grid. Nothing describes backup duty. The unit retired in March 2022 per the EIA table."
+    }
+   },
+   "not_found": [
+    "Latest Activity"
+   ],
+   "notes": "The EIA-860M retired table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists generator 3, 163.2 MW, natural gas steam turbine, operating December 1958, retired March 2022. Retired status already matches."
+  },
+  {
+   "gem_unit_id": "G100000402733",
+   "unit_name": "Unit 7",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 3264. Generator 7 has nameplate 54.0 MW and operating year 2007. The row is listed as status OP Operating with no planned retirement year. I read the row from the downloaded file."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://duke-energy.com/our-company/about-us/new-generation/natural-gas/w-s-lee-station"
+     ],
+     "verifications": [
+      {
+       "url": "https://duke-energy.com/our-company/about-us/new-generation/natural-gas/w-s-lee-station",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The Duke Energy page at https://duke-energy.com/our-company/about-us/new-generation/natural-gas/w-s-lee-station says Duke operates 'two dual-fuel 42-megawatt simple-cycle units at the station' as part of its system. It does not call them standby. The page does not use the words backup or peaking, so this is an inference from utility ownership."
+    }
+   },
+   "not_found": [
+    "Retired year",
+    "Planned retire"
+   ],
+   "notes": "Still operating. No retirement or owner change found."
+  },
+  {
+   "gem_unit_id": "G100000402734",
+   "unit_name": "Unit 8",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 3264. Generator 8 has nameplate 54.0 MW and operating year 2007. The row is listed as status OP Operating with no planned retirement year. I read the row from the downloaded file."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://duke-energy.com/our-company/about-us/new-generation/natural-gas/w-s-lee-station"
+     ],
+     "verifications": [
+      {
+       "url": "https://duke-energy.com/our-company/about-us/new-generation/natural-gas/w-s-lee-station",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Same Duke Energy page at https://duke-energy.com/our-company/about-us/new-generation/natural-gas/w-s-lee-station: 'two dual-fuel 42-megawatt simple-cycle units at the station'. It does not call them standby, so this is an inference from utility ownership."
+    }
+   },
+   "not_found": [
+    "Retired year",
+    "Planned retire"
+   ],
+   "notes": "Still operating. No retirement or owner change found."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401663",
+   "concern_type": "Other IDs (unit)",
+   "question": "Does queue entry 978030 uprate the combined cycle unit?",
+   "finding": "Duke queue entries 956475, 957514, 957517 and 978030 name the W.S. Lee site. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists a 59 MW summer uprate on generator ST10 for June 2028.",
+   "recommendation": "Leave as is. Add an uprate note when Duke or EIA confirms the final capacity.",
+   "note": "I did not open the Duke cluster study itself. The small 5 MW entries name Lee CT unit 7 and 8 substations. They may be uprates of those units.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://duke-energy.com/our-company/about-us/power-plants/w-s-lee-station",
+   "used_for": [
+    "Start year",
+    "Conversion/replacement?"
+   ],
+   "outcome": "verified",
+   "note": "Duke station page."
+  },
+  {
+   "url": "https://duke-energy.com/our-company/about-us/new-generation/natural-gas/w-s-lee-station",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Duke new plant page."
+  },
+  {
+   "url": "https://www.power-eng.com/coal/duke-completes-conversion-of-lee-station-from-coal-to-gas/",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Power Engineering article, April 2018."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026, read locally."
+  }
+ ]
+}

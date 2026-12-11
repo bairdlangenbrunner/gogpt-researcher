@@ -1,0 +1,135 @@
+{
+ "meta": {
+  "plant_id": "L100001063919",
+  "plant_name": "Gulfstream LNG power station",
+  "state": "Louisiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:19:32-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001073501",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "pre-construction",
+     "refs": [
+      "https://www.ferc.gov/gulfstream-lng-terminal-project",
+      "https://www.energy.gov/sites/default/files/2026-10/GulfstreamLNGDevelopmentLLC%20-%20Semi-Annual%20Report%20%2809-30-26%29.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.ferc.gov/gulfstream-lng-terminal-project",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.energy.gov/sites/default/files/2026-10/GulfstreamLNGDevelopmentLLC%20-%20Semi-Annual%20Report%20%2809-30-26%29.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The status stays pre-construction.\n\nSource:\n- The Federal Energy Regulatory Commission project page at https://www.ferc.gov/gulfstream-lng-terminal-project says staff accepted the Gulfstream LNG application into the formal certificate proceeding on July 21, 2025, under docket CP25-519.\n- A Department of Energy semi-annual report as of September 30, 2026 at https://www.energy.gov/sites/default/files/2026-10/GulfstreamLNGDevelopmentLLC%20-%20Semi-Annual%20Report%20%2809-30-26%29.pdf says the company is still responding to the commission's questions on its resource reports. So no approval and no construction yet.",
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2025,
+       "period": "July",
+       "sources": [
+        "https://www.ferc.gov/gulfstream-lng-terminal-project"
+       ],
+       "note": "The commission accepted the formal application on July 21, 2025. The earlier pre-filing request was in April 2024."
+      }
+     ]
+    },
+    "Status Detail": {
+     "value": "July 2025: the Federal Energy Regulatory Commission accepted the Gulfstream LNG application into its formal review, docket CP25-519.\nhttps://www.ferc.gov/gulfstream-lng-terminal-project",
+     "refs": [
+      "https://www.ferc.gov/gulfstream-lng-terminal-project"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.ferc.gov/gulfstream-lng-terminal-project",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Dated pre-construction step.\n\nApplication:\n- Open the commission project page at https://www.ferc.gov/gulfstream-lng-terminal-project. It says staff accepted the application on July 21, 2025 under docket CP25-519. The new line goes above the existing Status Detail text.",
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2025,
+       "period": "July",
+       "sources": [
+        "https://www.ferc.gov/gulfstream-lng-terminal-project"
+       ],
+       "note": "The commission accepted the formal application on July 21, 2025."
+      }
+     ]
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Backup Power",
+    "City",
+    "Latitude",
+    "Longitude",
+    "Start year",
+    "Capacity (MW)"
+   ],
+   "notes": "The project is moving, with updated resource reports filed through 2026, so Latest Activity is not filled. I did not find a document naming the turbine model or backup power, the city, or a better coordinate. The 275 MW capacity and 2030 start year were not re-checked against the resource reports."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001073501",
+   "concern_type": "location",
+   "question": "Can the Gulfstream LNG site point be made exact?",
+   "finding": "GEM's point is approximate at 29.55335, -89.78264. I did not complete the location ladder or find an address in a primary document.",
+   "recommendation": "Leave the point as is. Read the site description in the resource reports under docket CP25-519 at https://www.ferc.gov/gulfstream-lng-terminal-project and place the point in Plaquemines Parish.",
+   "note": "No city was found, so City is left blank. The air permit harvest found nothing for this project.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.ferc.gov/gulfstream-lng-terminal-project",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Passed on July 21, 2025 and CP25-519."
+  },
+  {
+   "url": "https://www.energy.gov/sites/default/files/2026-10/GulfstreamLNGDevelopmentLLC%20-%20Semi-Annual%20Report%20%2809-30-26%29.pdf",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Passed on CP25-519 and Gulfstream."
+  },
+  {
+   "url": "https://www.ferc.gov/sites/default/files/2026-09/LNG%20Maps%20for%20the%20Web%20%282026-09-22%29%20-%20Exports.pdf",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "FERC list shows project pending."
+  }
+ ]
+}

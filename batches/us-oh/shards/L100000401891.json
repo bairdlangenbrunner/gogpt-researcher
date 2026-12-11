@@ -1,0 +1,85 @@
+{
+ "meta": {
+  "plant_id": "L100000401891",
+  "plant_name": "Washington energy facility (OH)",
+  "state": "Ohio",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:00:00-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401911",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists plant 55397, generators CT1, CT2 and ST1 in combined cycle block CC1, status OP (Operating), operating year 2002, no planned retirement. Nameplate is 198.9 plus 198.9 plus 317.1 MW, which is 715 MW."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Equipment Manufacturer/Model"
+   ],
+   "notes": "Still operating with no retirement date in the EIA table. Capacity of 715 MW matches. The Ohio EPA search matched only an unrelated pipeline compressor station, so no air permit was found for this plant."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401911",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a document that states Backup Power for this plant?",
+   "finding": "The database shows Backup Power as no with no source. I searched for a document that states it and found none.",
+   "recommendation": "Leave Backup Power as no, because no document says anything about it. The EIA table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists the plant under the sector IPP Non-CHP, a grid-selling power producer.",
+   "note": "Looked in: the EIA monthly generator table for October 2026, and the Ohio EPA air permit index for this plant. No permit or page names the plant as backup power.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000401911",
+   "concern_type": "Owner(s)",
+   "question": "Is the owner still Dynegy Washington Energy Facility?",
+   "finding": "The EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx still lists the entity as Dynegy Washington Energy Facility, so it agrees with GEM.",
+   "recommendation": "Leave as is. A sale to a parent such as Vistra would need a dated closed transaction.",
+   "note": "No ownership change searched beyond the EIA table.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Rows read for plant 55397."
+  }
+ ]
+}

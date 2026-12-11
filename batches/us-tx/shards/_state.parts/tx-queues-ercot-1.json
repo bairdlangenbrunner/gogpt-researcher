@@ -1,0 +1,2515 @@
+{
+ "meta": {
+  "task": "tx-queues-ercot-1",
+  "model": "claude-sonnet-5-5",
+  "generated": "2026-12-11T11:30:19-05:00",
+  "done": true,
+  "urls_attempted": 21,
+  "urls_verified": 0,
+  "searched": [
+   "Read the ERCOT November 2026 report row for each of 63 requests.",
+   "Searched the web for each new request for a permit, county record or company release and found only lead sites, a tax abatement application, a radio story and a planning document.",
+   "Ran entity lookups for the applicants; none matched an existing entity by exact name. Near matches such as Trailblazer Energy Resources, BKV, BPX Operating and Howard Midstream Energy Partners were judged different or unconfirmed."
+  ]
+ },
+ "newplants": [
+  {
+   "plant_name": "Hydra-Gen Central power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Grimes",
+    "Latitude": "30.62",
+    "Longitude": "-96.07",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Hydra-Gen Energy Unlimited [100%]",
+    "Notes": "ERCOT IRN: 26INR0370"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=30.62,-96.07"
+    ],
+    "Owners Data Source": [
+     "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+    ],
+    "links": [
+     "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+     "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/26INR0370/central-power-station"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "ERCOT report; see each unit."
+    },
+    {
+     "url": "https://www.google.com/maps?q=30.62,-96.07",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A map pin at 30.62, -96.07, which is the middle of Grimes County or the named town. It is an approximate point set from the county, not a surveyed site."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [],
+   "not_found": {},
+   "researcher_notes": "Found in the ERCOT Generator Interconnection Status report of December 1, 2026 (Project Details - Large Gen, rows 843). Owner is the queue applicant named in the Interconnecting Entity column, staged at 100 percent. The entity search found no matching GEM entity under this exact name. The queue applicant is Hydra-Gen Energy Unlimited. The point of interconnection is the Gibbons Creek 345 kV station in Grimes County. The Tyler Rose plant in the same county is a different developer (ProEnergy) with requests 29INR0333 and 29INR0336, so this is not part of it. No permit, county record or company release naming the project was found in the web searches. The map point is approximate at county level. No better source than the queue was found.",
+   "action": "Create the plant Hydra-Gen Central power station with the unit rows below and put the ERCOT request numbers in Notes.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "750.0"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ],
+      "Status Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+       "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/26INR0370/central-power-station"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ],
+      "Capacity Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The ERCOT Generator Interconnection Status report of December 1, 2026, sheet Project Details - Large Gen, row 843, reads 26INR0370 Central Power Station, county Grimes, fuel GAS, technology GT, capacity 750, No interconnection agreement, projected 2027-05-01."
+      },
+      {
+       "url": "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/26INR0370/central-power-station",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "A lead site page for 26INR0370, used only to confirm the project name and county; it is not the source of any value."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2024",
+       "period": "March",
+       "sources": [
+        "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+       ]
+      }
+     ],
+     "not_found": {
+      "Start year": "The report gives a projected commercial operation date of 2027-05-01 but no start year is entered because the date is a developer estimate; searched the report and lead sites."
+     },
+     "researcher_notes": "All values are from the ERCOT report, sheet Project Details - Large Gen, row 843. The projected date is 2027-05-01. No signed interconnection agreement is shown, so the status is announced."
+    }
+   ],
+   "record_id": "us-tx:new:hydra-gen-central-power-station"
+  },
+  {
+   "plant_name": "Electric E Midland power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Midland",
+    "Latitude": "31.99",
+    "Longitude": "-102.08",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Electric E Power Marketing [100%]",
+    "Notes": "ERCOT IRN: 26INR0597"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=31.99,-102.08"
+    ],
+    "Owners Data Source": [
+     "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+    ],
+    "links": [
+     "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+     "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/26INR0597/electric-e---west-texas-generation-2"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "ERCOT report; see each unit."
+    },
+    {
+     "url": "https://www.google.com/maps?q=31.99,-102.08",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A map pin at 31.99, -102.08, which is the middle of Midland County or the named town. It is an approximate point set from the county, not a surveyed site."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [],
+   "not_found": {},
+   "researcher_notes": "Found in the ERCOT Generator Interconnection Status report of December 1, 2026 (Project Details - Large Gen, rows 934). Owner is the queue applicant named in the Interconnecting Entity column, staged at 100 percent. The entity search found no matching GEM entity under this exact name. The report shows capacity 0 for this request, so capacity is left blank. The same applicant has a sister request 26INR0529, Electric E West Texas Generation, which is not in this task file. The map point is approximate at county level. No better source than the queue was found.",
+   "action": "Create the plant Electric E Midland power station with the unit rows below and put the ERCOT request numbers in Notes.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "gas turbine"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ],
+      "Status Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+       "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/26INR0597/electric-e---west-texas-generation-2"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The ERCOT Generator Interconnection Status report of December 1, 2026, sheet Project Details - Large Gen, row 934, reads 26INR0597 Electric E - West Texas Generation 2, county Midland, fuel GAS, technology GT, capacity 0, No interconnection agreement, projected 2028-09-19."
+      },
+      {
+       "url": "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/26INR0597/electric-e---west-texas-generation-2",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "A lead site page for 26INR0597, used only to confirm the project name and county; it is not the source of any value."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2024",
+       "period": "December",
+       "sources": [
+        "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+       ]
+      }
+     ],
+     "not_found": {
+      "Capacity (MW)": "The report shows capacity 0 for this request and no other document naming a size was found in web searches.",
+      "Start year": "The report gives a projected commercial operation date of 2028-09-19 but no start year is entered because the date is a developer estimate; searched the report and lead sites."
+     },
+     "researcher_notes": "All values are from the ERCOT report, sheet Project Details - Large Gen, row 934. The projected date is 2028-09-19. No signed interconnection agreement is shown, so the status is announced."
+    }
+   ],
+   "record_id": "us-tx:new:electric-e-midland-power-station"
+  },
+  {
+   "plant_name": "August Partners Reeves power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Reeves",
+    "Latitude": "31.42",
+    "Longitude": "-103.49",
+    "Location accuracy": "approximate",
+    "Owner(s)": "August Partners LLC [100%]",
+    "Notes": "ERCOT IRN: 26INR0685"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=31.42,-103.49"
+    ],
+    "Owners Data Source": [
+     "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+    ],
+    "links": [
+     "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+     "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/26INR0685/campus-capital-west-texas-natural-gas-reciprocating-power-i"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "ERCOT report; see each unit."
+    },
+    {
+     "url": "https://www.google.com/maps?q=31.42,-103.49",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A map pin at 31.42, -103.49, which is the middle of Reeves County or the named town. It is an approximate point set from the county, not a surveyed site."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [],
+   "not_found": {},
+   "researcher_notes": "Found in the ERCOT Generator Interconnection Status report of December 1, 2026 (Project Details - Large Gen, rows 963). Owner is the queue applicant named in the Interconnecting Entity column, staged at 100 percent. The entity search found no matching GEM entity under this exact name. The queue name is Campus Capital West Texas Natural Gas Reciprocating Power I. A lead site lists the same request as Exergy Energy West Texas Natural Gas Reciprocating Power I, so the project name varies between sources. No permit or company release was found. The map point is approximate at county level. No better source than the queue was found.",
+   "action": "Create the plant August Partners Reeves power station with the unit rows below and put the ERCOT request numbers in Notes.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "internal combustion",
+      "Capacity (MW)": "400.0"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ],
+      "Status Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+       "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/26INR0685/campus-capital-west-texas-natural-gas-reciprocating-power-i"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ],
+      "Capacity Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The ERCOT Generator Interconnection Status report of December 1, 2026, sheet Project Details - Large Gen, row 963, reads 26INR0685 Campus Capital West Texas Natural Gas Reciprocating Power I, county Reeves, fuel GAS, technology IC, capacity 400, No interconnection agreement, projected 2027-05-01."
+      },
+      {
+       "url": "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/26INR0685/campus-capital-west-texas-natural-gas-reciprocating-power-i",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "A lead site page for 26INR0685, used only to confirm the project name and county; it is not the source of any value."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2025",
+       "period": "July",
+       "sources": [
+        "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+       ]
+      }
+     ],
+     "not_found": {
+      "Start year": "The report gives a projected commercial operation date of 2027-05-01 but no start year is entered because the date is a developer estimate; searched the report and lead sites."
+     },
+     "researcher_notes": "All values are from the ERCOT report, sheet Project Details - Large Gen, row 963. The projected date is 2027-05-01. No signed interconnection agreement is shown, so the status is announced."
+    }
+   ],
+   "record_id": "us-tx:new:august-partners-reeves-power-station"
+  },
+  {
+   "plant_name": "Lone Star Industrial Park power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Morris",
+    "Latitude": "33.00",
+    "Longitude": "-94.70",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Lone Star Industrial Park LLC [100%]",
+    "Notes": "ERCOT IRN: 27INR0324",
+    "City": "Lone Star"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=33.00,-94.70"
+    ],
+    "Owners Data Source": [
+     "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+    ],
+    "links": [
+     "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+     "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/27INR0324/lone-star-industrial-park-gas-power-project-"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "ERCOT report; see each unit."
+    },
+    {
+     "url": "https://www.google.com/maps?q=33.00,-94.70",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A map pin at 33.00, -94.70, which is the middle of Morris County or the named town. It is an approximate point set from the county, not a surveyed site."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [],
+   "not_found": {},
+   "researcher_notes": "Found in the ERCOT Generator Interconnection Status report of December 1, 2026 (Project Details - Large Gen, rows 1113). Owner is the queue applicant named in the Interconnecting Entity column, staged at 100 percent. The entity search found no matching GEM entity under this exact name. This is in Morris County, northeast Texas, at the Monticello 138 kV point. It is not the Lone Star Data Center Power Plant that GEM already lists in Glasscock County for Pace. The map point is approximate at county level. No better source than the queue was found.",
+   "action": "Create the plant Lone Star Industrial Park power station with the unit rows below and put the ERCOT request numbers in Notes.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "internal combustion",
+      "Capacity (MW)": "166.0"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ],
+      "Status Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+       "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/27INR0324/lone-star-industrial-park-gas-power-project-"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ],
+      "Capacity Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The ERCOT Generator Interconnection Status report of December 1, 2026, sheet Project Details - Large Gen, row 1113, reads 27INR0324 LONE STAR INDUSTRIAL PARK GAS POWER PROJECT, county Morris, fuel GAS, technology IC, capacity 166, No interconnection agreement, projected 2028-05-11."
+      },
+      {
+       "url": "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/27INR0324/lone-star-industrial-park-gas-power-project-",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "A lead site page for 27INR0324, used only to confirm the project name and county; it is not the source of any value."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2024",
+       "period": "September",
+       "sources": [
+        "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+       ]
+      }
+     ],
+     "not_found": {
+      "Start year": "The report gives a projected commercial operation date of 2028-05-11 but no start year is entered because the date is a developer estimate; searched the report and lead sites."
+     },
+     "researcher_notes": "All values are from the ERCOT report, sheet Project Details - Large Gen, row 1113. The projected date is 2028-05-11. No signed interconnection agreement is shown, so the status is announced."
+    }
+   ],
+   "record_id": "us-tx:new:lone-star-industrial-park-power-station"
+  },
+  {
+   "plant_name": "HEP Power Generation Jalisco power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Nueces",
+    "Latitude": "27.81",
+    "Longitude": "-97.45",
+    "Location accuracy": "approximate",
+    "Owner(s)": "HEP Power Generation LLC [100%]",
+    "Notes": "ERCOT IRN: 27INR0337\nERCOT IRN: 28INR0121",
+    "City": "Corpus Christi"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=27.81,-97.45"
+    ],
+    "Owners Data Source": [
+     "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+    ],
+    "links": [
+     "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+     "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/28INR0121/jalisco-peaker"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "ERCOT report; see each unit."
+    },
+    {
+     "url": "https://www.google.com/maps?q=27.81,-97.45",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A map pin at 27.81, -97.45, which is the middle of Nueces County or the named town. It is an approximate point set from the county, not a surveyed site."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [],
+   "not_found": {},
+   "researcher_notes": "Found in the ERCOT Generator Interconnection Status report of December 1, 2026 (Project Details - Large Gen, rows 1121, 1297). Owner is the queue applicant named in the Interconnecting Entity column, staged at 100 percent. The entity search found no matching GEM entity under this exact name. Two requests from the same applicant at the same Javelina 138 kV point. Unit 1 is the combined cycle cogeneration request Jalisco Cogen at 167.8 MW. Unit 2 is the simple cycle request Jalisco Peaker at 183.6 MW. GEM already has the Javelina Power Plant of Howard Midstream Energy Partners (326 MW, announced) at the same substation, and Howard Energy Partners earlier said it would keep pursuing power at its Javelina processing plant. No document ties the two. A question for the reviewer is in the question records. The map point is approximate at county level. No better source than the queue was found.",
+   "action": "Create the plant HEP Power Generation Jalisco power station with the unit rows below and put the ERCOT request numbers in Notes.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "combined cycle",
+      "Capacity (MW)": "167.8"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ],
+      "Status Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ],
+      "Capacity Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The ERCOT Generator Interconnection Status report of December 1, 2026, sheet Project Details - Large Gen, row 1121, reads 27INR0337 Jalisco Cogen, county Nueces, fuel GAS, technology CC, capacity 167.8, No interconnection agreement, projected 2029-05-31."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2024",
+       "period": "August",
+       "sources": [
+        "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+       ]
+      }
+     ],
+     "not_found": {
+      "Start year": "The report gives a projected commercial operation date of 2029-05-31 but no start year is entered because the date is a developer estimate; searched the report and lead sites."
+     },
+     "researcher_notes": "All values are from the ERCOT report, sheet Project Details - Large Gen, row 1121. The projected date is 2029-05-31. No signed interconnection agreement is shown, so the status is announced."
+    },
+    {
+     "unit_name": "2",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "183.6"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ],
+      "Status Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+       "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/28INR0121/jalisco-peaker"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ],
+      "Capacity Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The ERCOT Generator Interconnection Status report of December 1, 2026, sheet Project Details - Large Gen, row 1297, reads 28INR0121 Jalisco Peaker, county Nueces, fuel GAS, technology GT, capacity 183.6, No interconnection agreement, projected 2029-05-31."
+      },
+      {
+       "url": "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/28INR0121/jalisco-peaker",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "A lead site page for 28INR0121, used only to confirm the project name and county; it is not the source of any value."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2024",
+       "period": "August",
+       "sources": [
+        "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+       ]
+      }
+     ],
+     "not_found": {
+      "Start year": "The report gives a projected commercial operation date of 2029-05-31 but no start year is entered because the date is a developer estimate; searched the report and lead sites."
+     },
+     "researcher_notes": "All values are from the ERCOT report, sheet Project Details - Large Gen, row 1297. The projected date is 2029-05-31. No signed interconnection agreement is shown, so the status is announced."
+    }
+   ],
+   "record_id": "us-tx:new:hep-power-generation-jalisco-power-station"
+  },
+  {
+   "plant_name": "Infrakey Waco Data Park power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "McLennan",
+    "Latitude": "31.62",
+    "Longitude": "-97.10",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Infrakey Capital LLC [100%]",
+    "Notes": "ERCOT IRN: 28INR0294\nERCOT IRN: 27INR0498",
+    "City": "Lacy Lakeview"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=31.62,-97.10"
+    ],
+    "Owners Data Source": [
+     "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+    ],
+    "links": [
+     "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+     "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/28INR0294/infrakey-waco-data-park-gas-1",
+     "https://www.kwbu.org/2025-11-21/talks-underway-for-10-billion-data-center-and-power-plant-north-of-waco"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "ERCOT report; see each unit."
+    },
+    {
+     "url": "https://www.google.com/maps?q=31.62,-97.10",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A map pin at 31.62, -97.10, which is the middle of McLennan County or the named town. It is an approximate point set from the county, not a surveyed site."
+    },
+    {
+     "url": "https://www.kwbu.org/2025-11-21/talks-underway-for-10-billion-data-center-and-power-plant-north-of-waco",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A document that names the project; used for context in the plant notes."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [],
+   "not_found": {},
+   "researcher_notes": "Found in the ERCOT Generator Interconnection Status report of December 1, 2026 (Project Details - Large Gen, rows 1373, 1205). Owner is the queue applicant named in the Interconnecting Entity column, staged at 100 percent. The entity search found no matching GEM entity under this exact name. Unit 1 is request Gas 1 at 180 MW. Unit 2 is request Gas 2, which shows capacity 0 in the report, so its capacity is blank. A November 2025 KWBU radio story on the Waco data center park names a gas plant for the site. The two requests are in the report at different points on the Bosque Switch 138 and 345 kV lines. The map point is approximate at county level. No better source than the queue was found.",
+   "action": "Create the plant Infrakey Waco Data Park power station with the unit rows below and put the ERCOT request numbers in Notes.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "180.0"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ],
+      "Status Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+       "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/28INR0294/infrakey-waco-data-park-gas-1"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ],
+      "Capacity Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The ERCOT Generator Interconnection Status report of December 1, 2026, sheet Project Details - Large Gen, row 1373, reads 28INR0294 Infrakey Waco Data Park Gas 1, county McLennan, fuel GAS, technology GT, capacity 180, No interconnection agreement, projected 2030-06-01."
+      },
+      {
+       "url": "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/28INR0294/infrakey-waco-data-park-gas-1",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "A lead site page for 28INR0294, used only to confirm the project name and county; it is not the source of any value."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2025",
+       "period": "April",
+       "sources": [
+        "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+       ]
+      }
+     ],
+     "not_found": {
+      "Start year": "The report gives a projected commercial operation date of 2030-06-01 but no start year is entered because the date is a developer estimate; searched the report and lead sites."
+     },
+     "researcher_notes": "All values are from the ERCOT report, sheet Project Details - Large Gen, row 1373. The projected date is 2030-06-01. No signed interconnection agreement is shown, so the status is announced."
+    },
+    {
+     "unit_name": "2",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "gas turbine"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ],
+      "Status Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The ERCOT Generator Interconnection Status report of December 1, 2026, sheet Project Details - Large Gen, row 1205, reads 27INR0498 Infrakey Waco Data Park Gas 2, county McLennan, fuel GAS, technology GT, capacity 0, No interconnection agreement, projected 2030-06-01."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2025",
+       "period": "April",
+       "sources": [
+        "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+       ]
+      }
+     ],
+     "not_found": {
+      "Capacity (MW)": "The report shows capacity 0 for this request and no other document naming a size was found in web searches.",
+      "Start year": "The report gives a projected commercial operation date of 2030-06-01 but no start year is entered because the date is a developer estimate; searched the report and lead sites."
+     },
+     "researcher_notes": "All values are from the ERCOT report, sheet Project Details - Large Gen, row 1205. The projected date is 2030-06-01. No signed interconnection agreement is shown, so the status is announced."
+    }
+   ],
+   "record_id": "us-tx:new:infrakey-waco-data-park-power-station"
+  },
+  {
+   "plant_name": "Trailblazer Infrastructure Nolan power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Nolan",
+    "Latitude": "32.47",
+    "Longitude": "-100.41",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Trailblazer Infrastructure LLC [100%]",
+    "Notes": "ERCOT IRN: 27INR0575",
+    "City": "Sweetwater"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=32.47,-100.41"
+    ],
+    "Owners Data Source": [
+     "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+    ],
+    "links": [
+     "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+     "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/27INR0575/trailblazer-natural-gas-generation-plant"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "ERCOT report; see each unit."
+    },
+    {
+     "url": "https://www.google.com/maps?q=32.47,-100.41",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A map pin at 32.47, -100.41, which is the middle of Nolan County or the named town. It is an approximate point set from the county, not a surveyed site."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [],
+   "not_found": {},
+   "researcher_notes": "Found in the ERCOT Generator Interconnection Status report of December 1, 2026 (Project Details - Large Gen, rows 1225). Owner is the queue applicant named in the Interconnecting Entity column, staged at 100 percent. The entity search found no matching GEM entity under this exact name. The point of interconnection is the Sweetwater East Switch 345 kV station. GEM has the Woodrow Data Center plant (130 and 239.4 MW) near Sweetwater from a different owner, Nolan Ranch DC Owner LLC. No document ties this request to it, so it is staged separately. The map point is approximate at county level. No better source than the queue was found.",
+   "action": "Create the plant Trailblazer Infrastructure Nolan power station with the unit rows below and put the ERCOT request numbers in Notes.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "1026.0"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ],
+      "Status Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+       "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/27INR0575/trailblazer-natural-gas-generation-plant"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ],
+      "Capacity Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The ERCOT Generator Interconnection Status report of December 1, 2026, sheet Project Details - Large Gen, row 1225, reads 27INR0575 Trailblazer Natural Gas Generation Plant, county Nolan, fuel GAS, technology GT, capacity 1026, No interconnection agreement, projected 2027-12-12."
+      },
+      {
+       "url": "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/27INR0575/trailblazer-natural-gas-generation-plant",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "A lead site page for 27INR0575, used only to confirm the project name and county; it is not the source of any value."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2026",
+       "period": "May",
+       "sources": [
+        "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+       ]
+      }
+     ],
+     "not_found": {
+      "Start year": "The report gives a projected commercial operation date of 2027-12-12 but no start year is entered because the date is a developer estimate; searched the report and lead sites."
+     },
+     "researcher_notes": "All values are from the ERCOT report, sheet Project Details - Large Gen, row 1225. The projected date is 2027-12-12. No signed interconnection agreement is shown, so the status is announced."
+    }
+   ],
+   "record_id": "us-tx:new:trailblazer-infrastructure-nolan-power-station"
+  },
+  {
+   "plant_name": "CleanAI Three Canes power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Freestone",
+    "Latitude": "31.72",
+    "Longitude": "-96.17",
+    "Location accuracy": "approximate",
+    "Owner(s)": "CleanAI LLC [100%]",
+    "Notes": "ERCOT IRN: 27INR0651\nERCOT IRN: 27INR0652",
+    "City": "Fairfield"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=31.72,-96.17"
+    ],
+    "Owners Data Source": [
+     "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+    ],
+    "links": [
+     "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "ERCOT report; see each unit."
+    },
+    {
+     "url": "https://www.google.com/maps?q=31.72,-96.17",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A map pin at 31.72, -96.17, which is the middle of Freestone County or the named town. It is an approximate point set from the county, not a surveyed site."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [],
+   "not_found": {},
+   "researcher_notes": "Found in the ERCOT Generator Interconnection Status report of December 1, 2026 (Project Details - Large Gen, rows 1249, 1250). Owner is the queue applicant named in the Interconnecting Entity column, staged at 100 percent. The entity search found no matching GEM entity under this exact name. Unit 1 is request Three Canes Gas P1 at the Tarantula Switching Station. Unit 2 is request P2 at the Outlaw Switch 345 kV line. Both show capacity 0, so capacity is blank. They are not the Calpine Freestone plant or the NRG Jewett plant that GEM lists in the same county. The map point is approximate at county level. No better source than the queue was found.",
+   "action": "Create the plant CleanAI Three Canes power station with the unit rows below and put the ERCOT request numbers in Notes.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "internal combustion"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ],
+      "Status Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The ERCOT Generator Interconnection Status report of December 1, 2026, sheet Project Details - Large Gen, row 1249, reads 27INR0651 Three Canes Gas P1, county Freestone, fuel GAS, technology IC, capacity 0, No interconnection agreement, projected 2027-11-30."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2026",
+       "period": "July",
+       "sources": [
+        "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+       ]
+      }
+     ],
+     "not_found": {
+      "Capacity (MW)": "The report shows capacity 0 for this request and no other document naming a size was found in web searches.",
+      "Start year": "The report gives a projected commercial operation date of 2027-11-30 but no start year is entered because the date is a developer estimate; searched the report and lead sites."
+     },
+     "researcher_notes": "All values are from the ERCOT report, sheet Project Details - Large Gen, row 1249. The projected date is 2027-11-30. No signed interconnection agreement is shown, so the status is announced."
+    },
+    {
+     "unit_name": "2",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "internal combustion"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ],
+      "Status Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The ERCOT Generator Interconnection Status report of December 1, 2026, sheet Project Details - Large Gen, row 1250, reads 27INR0652 Three Canes Gas P2, county Freestone, fuel GAS, technology IC, capacity 0, No interconnection agreement, projected 2027-11-30."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2026",
+       "period": "July",
+       "sources": [
+        "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+       ]
+      }
+     ],
+     "not_found": {
+      "Capacity (MW)": "The report shows capacity 0 for this request and no other document naming a size was found in web searches.",
+      "Start year": "The report gives a projected commercial operation date of 2027-11-30 but no start year is entered because the date is a developer estimate; searched the report and lead sites."
+     },
+     "researcher_notes": "All values are from the ERCOT report, sheet Project Details - Large Gen, row 1250. The projected date is 2027-11-30. No signed interconnection agreement is shown, so the status is announced."
+    }
+   ],
+   "record_id": "us-tx:new:cleanai-three-canes-power-station"
+  },
+  {
+   "plant_name": "BPX Neptune power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Reeves",
+    "Latitude": "31.50",
+    "Longitude": "-103.50",
+    "Location accuracy": "approximate",
+    "Owner(s)": "BPX Production Company [100%]",
+    "Notes": "ERCOT IRN: 28INR0219"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=31.50,-103.50"
+    ],
+    "Owners Data Source": [
+     "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+    ],
+    "links": [
+     "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+     "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/28INR0219/neptune-gas-generation-plant"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "ERCOT report; see each unit."
+    },
+    {
+     "url": "https://www.google.com/maps?q=31.50,-103.50",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A map pin at 31.50, -103.50, which is the middle of Reeves County or the named town. It is an approximate point set from the county, not a surveyed site."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [],
+   "not_found": {},
+   "researcher_notes": "Found in the ERCOT Generator Interconnection Status report of December 1, 2026 (Project Details - Large Gen, rows 1340). Owner is the queue applicant named in the Interconnecting Entity column, staged at 100 percent. The entity search found no matching GEM entity under this exact name. The applicant is BPX Production Company. BPX has oil processing sites in Reeves County, so this is likely oilfield power. No permit was found naming the project. The map point is approximate at county level. No better source than the queue was found.",
+   "action": "Create the plant BPX Neptune power station with the unit rows below and put the ERCOT request numbers in Notes.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "internal combustion",
+      "Capacity (MW)": "113.8"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ],
+      "Status Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+       "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/28INR0219/neptune-gas-generation-plant"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ],
+      "Capacity Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The ERCOT Generator Interconnection Status report of December 1, 2026, sheet Project Details - Large Gen, row 1340, reads 28INR0219 Neptune Gas Generation Plant, county Reeves, fuel GAS, technology IC, capacity 113.8, No interconnection agreement, projected 2028-03-15."
+      },
+      {
+       "url": "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/28INR0219/neptune-gas-generation-plant",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "A lead site page for 28INR0219, used only to confirm the project name and county; it is not the source of any value."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2024",
+       "period": "December",
+       "sources": [
+        "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+       ]
+      }
+     ],
+     "not_found": {
+      "Start year": "The report gives a projected commercial operation date of 2028-03-15 but no start year is entered because the date is a developer estimate; searched the report and lead sites."
+     },
+     "researcher_notes": "All values are from the ERCOT report, sheet Project Details - Large Gen, row 1340. The projected date is 2028-03-15. No signed interconnection agreement is shown, so the status is announced."
+    }
+   ],
+   "record_id": "us-tx:new:bpx-neptune-power-station"
+  },
+  {
+   "plant_name": "Cielo Vista power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Duval",
+    "Latitude": "27.76",
+    "Longitude": "-98.24",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Cielo Vista Power LLC [100%]",
+    "Notes": "ERCOT IRN: 28INR0325\nERCOT IRN: 28INR0497",
+    "City": "San Diego"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=27.76,-98.24"
+    ],
+    "Owners Data Source": [
+     "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+    ],
+    "links": [
+     "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+     "https://newtools.cira.state.tx.us/upload/page/11362/20260331_Cielo%20Vista%20Tax%20Abatement%20Application.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "ERCOT report; see each unit."
+    },
+    {
+     "url": "https://www.google.com/maps?q=27.76,-98.24",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A map pin at 27.76, -98.24, which is the middle of Duval County or the named town. It is an approximate point set from the county, not a surveyed site."
+    },
+    {
+     "url": "https://newtools.cira.state.tx.us/upload/page/11362/20260331_Cielo%20Vista%20Tax%20Abatement%20Application.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A document that names the project; used for context in the plant notes."
+    }
+   ],
+   "tier": "medium",
+   "checks": [],
+   "irp": false,
+   "milestones": [],
+   "not_found": {},
+   "researcher_notes": "Found in the ERCOT Generator Interconnection Status report of December 1, 2026 (Project Details - Large Gen, rows 1389, 1475). Owner is the queue applicant named in the Interconnecting Entity column, staged at 100 percent. The entity search found no matching GEM entity under this exact name. Unit 1 is request Cielo Vista Power Gas Plant at 343.8 MW. Unit 2 is request Cielo Vista Power II at 350.38 MW. The second request is filed by Cielo Vista Power II LLC. Both tap the same 345 kV line at Miguel. A March 2026 Duval County tax abatement application from Cielo Vista Power LLC describes a new power plant of about 540 million dollars on Highway 59 in north Duval County. The map point is approximate at county level. No better source than the queue was found.",
+   "action": "Create the plant Cielo Vista power station with the unit rows below and put the ERCOT request numbers in Notes.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "internal combustion",
+      "Capacity (MW)": "343.8"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ],
+      "Status Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ],
+      "Capacity Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The ERCOT Generator Interconnection Status report of December 1, 2026, sheet Project Details - Large Gen, row 1389, reads 28INR0325 Cielo Vista Power Gas Plant, county Duval, fuel GAS, technology IC, capacity 343.8, No interconnection agreement, projected 2029-03-30."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2025",
+       "period": "August",
+       "sources": [
+        "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+       ]
+      }
+     ],
+     "not_found": {
+      "Start year": "The report gives a projected commercial operation date of 2029-03-30 but no start year is entered because the date is a developer estimate; searched the report and lead sites."
+     },
+     "researcher_notes": "All values are from the ERCOT report, sheet Project Details - Large Gen, row 1389. The projected date is 2029-03-30. No signed interconnection agreement is shown, so the status is announced."
+    },
+    {
+     "unit_name": "2",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "internal combustion",
+      "Capacity (MW)": "350.38"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ],
+      "Status Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ],
+      "Capacity Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The ERCOT Generator Interconnection Status report of December 1, 2026, sheet Project Details - Large Gen, row 1475, reads 28INR0497 Cielo Vista Power II, county Duval, fuel GAS, technology IC, capacity 350.38, No interconnection agreement, projected 2029-03-30."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2026",
+       "period": "July",
+       "sources": [
+        "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+       ]
+      }
+     ],
+     "not_found": {
+      "Start year": "The report gives a projected commercial operation date of 2029-03-30 but no start year is entered because the date is a developer estimate; searched the report and lead sites."
+     },
+     "researcher_notes": "All values are from the ERCOT report, sheet Project Details - Large Gen, row 1475. The projected date is 2029-03-30. No signed interconnection agreement is shown, so the status is announced."
+    }
+   ],
+   "record_id": "us-tx:new:cielo-vista-power-station"
+  },
+  {
+   "plant_name": "Bair Energy Brazos Energy Security power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Fisher",
+    "Latitude": "32.74",
+    "Longitude": "-100.38",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Bair Energy LLC [100%]",
+    "Notes": "ERCOT IRN: 28INR0456",
+    "City": "Roby"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=32.74,-100.38"
+    ],
+    "Owners Data Source": [
+     "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+    ],
+    "links": [
+     "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+     "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/28INR0456/brazos-energy-security"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "ERCOT report; see each unit."
+    },
+    {
+     "url": "https://www.google.com/maps?q=32.74,-100.38",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A map pin at 32.74, -100.38, which is the middle of Fisher County or the named town. It is an approximate point set from the county, not a surveyed site."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [],
+   "not_found": {},
+   "researcher_notes": "Found in the ERCOT Generator Interconnection Status report of December 1, 2026 (Project Details - Large Gen, rows 1447). Owner is the queue applicant named in the Interconnecting Entity column, staged at 100 percent. The entity search found no matching GEM entity under this exact name. A very large combined cycle request of 2992 MW at the Tonkawa 345 kV switch in Fisher County. No permit or company release was found. The map point is approximate at county level. No better source than the queue was found.",
+   "action": "Create the plant Bair Energy Brazos Energy Security power station with the unit rows below and put the ERCOT request numbers in Notes.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "combined cycle",
+      "Capacity (MW)": "2992.0"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ],
+      "Status Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+       "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/28INR0456/brazos-energy-security"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ],
+      "Capacity Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The ERCOT Generator Interconnection Status report of December 1, 2026, sheet Project Details - Large Gen, row 1447, reads 28INR0456 Brazos Energy Security, county Fisher, fuel GAS, technology CC, capacity 2992, No interconnection agreement, projected 2030-09-22."
+      },
+      {
+       "url": "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/28INR0456/brazos-energy-security",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "A lead site page for 28INR0456, used only to confirm the project name and county; it is not the source of any value."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2025",
+       "period": "October",
+       "sources": [
+        "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+       ]
+      }
+     ],
+     "not_found": {
+      "Start year": "The report gives a projected commercial operation date of 2030-09-22 but no start year is entered because the date is a developer estimate; searched the report and lead sites."
+     },
+     "researcher_notes": "All values are from the ERCOT report, sheet Project Details - Large Gen, row 1447. The projected date is 2030-09-22. No signed interconnection agreement is shown, so the status is announced."
+    }
+   ],
+   "record_id": "us-tx:new:bair-energy-brazos-energy-security-power-station"
+  },
+  {
+   "plant_name": "RWE Blue Kite power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "San Patricio",
+    "Latitude": "27.95",
+    "Longitude": "-97.60",
+    "Location accuracy": "approximate",
+    "Owner(s)": "RWE Clean Energy Development LLC [100%]",
+    "Notes": "ERCOT IRN: 28INR0496"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=27.95,-97.60"
+    ],
+    "Owners Data Source": [
+     "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+    ],
+    "links": [
+     "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+     "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/28INR0496/blue-kite"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "ERCOT report; see each unit."
+    },
+    {
+     "url": "https://www.google.com/maps?q=27.95,-97.60",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A map pin at 27.95, -97.60, which is the middle of San Patricio County or the named town. It is an approximate point set from the county, not a surveyed site."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [],
+   "not_found": {},
+   "researcher_notes": "Found in the ERCOT Generator Interconnection Status report of December 1, 2026 (Project Details - Large Gen, rows 1474). Owner is the queue applicant named in the Interconnecting Entity column, staged at 100 percent. The entity search found no matching GEM entity under this exact name. The applicant is RWE Clean Energy Development LLC. GEM has an owner named RWE in Europe but no entity with this exact name. The point of interconnection is the White Point 345 kV station. The per-plant agent for the Ingleside cogeneration plant could not tie this request to that plant. The map point is approximate at county level. No better source than the queue was found.",
+   "action": "Create the plant RWE Blue Kite power station with the unit rows below and put the ERCOT request numbers in Notes.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "370.08"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ],
+      "Status Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+       "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/28INR0496/blue-kite"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ],
+      "Capacity Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The ERCOT Generator Interconnection Status report of December 1, 2026, sheet Project Details - Large Gen, row 1474, reads 28INR0496 Blue Kite, county San Patricio, fuel GAS, technology GT, capacity 370.08, No interconnection agreement, projected 2030-08-29."
+      },
+      {
+       "url": "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/28INR0496/blue-kite",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "A lead site page for 28INR0496, used only to confirm the project name and county; it is not the source of any value."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2026",
+       "period": "March",
+       "sources": [
+        "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+       ]
+      }
+     ],
+     "not_found": {
+      "Start year": "The report gives a projected commercial operation date of 2030-08-29 but no start year is entered because the date is a developer estimate; searched the report and lead sites."
+     },
+     "researcher_notes": "All values are from the ERCOT report, sheet Project Details - Large Gen, row 1474. The projected date is 2030-08-29. No signed interconnection agreement is shown, so the status is announced."
+    }
+   ],
+   "record_id": "us-tx:new:rwe-blue-kite-power-station"
+  },
+  {
+   "plant_name": "Kalnin Ventures TempleCloud power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Bell",
+    "Latitude": "31.10",
+    "Longitude": "-97.34",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Kalnin Ventures LLC [100%]",
+    "Notes": "ERCOT IRN: 28INR0508",
+    "City": "Temple"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=31.10,-97.34"
+    ],
+    "Owners Data Source": [
+     "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+    ],
+    "links": [
+     "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+     "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/28INR0508/templecloud-gas"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "ERCOT report; see each unit."
+    },
+    {
+     "url": "https://www.google.com/maps?q=31.10,-97.34",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A map pin at 31.10, -97.34, which is the middle of Bell County or the named town. It is an approximate point set from the county, not a surveyed site."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [],
+   "not_found": {},
+   "researcher_notes": "Found in the ERCOT Generator Interconnection Status report of December 1, 2026 (Project Details - Large Gen, rows 1479). Owner is the queue applicant named in the Interconnecting Entity column, staged at 100 percent. The entity search found no matching GEM entity under this exact name. The queue name is TempleCloud Gas. Kalnin is also the surname of the chief executive of BKV, which owns Temple plants, but no source says Kalnin Ventures is part of BKV, so no parent is staged. The map point is approximate at county level. No better source than the queue was found.",
+   "action": "Create the plant Kalnin Ventures TempleCloud power station with the unit rows below and put the ERCOT request numbers in Notes.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "internal combustion",
+      "Capacity (MW)": "1139.69"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ],
+      "Status Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+       "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/28INR0508/templecloud-gas"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ],
+      "Capacity Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The ERCOT Generator Interconnection Status report of December 1, 2026, sheet Project Details - Large Gen, row 1479, reads 28INR0508 TempleCloud Gas, county Bell, fuel GAS, technology IC, capacity 1139.69, No interconnection agreement, projected 2029-10-19."
+      },
+      {
+       "url": "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/28INR0508/templecloud-gas",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "A lead site page for 28INR0508, used only to confirm the project name and county; it is not the source of any value."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2026",
+       "period": "July",
+       "sources": [
+        "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+       ]
+      }
+     ],
+     "not_found": {
+      "Start year": "The report gives a projected commercial operation date of 2029-10-19 but no start year is entered because the date is a developer estimate; searched the report and lead sites."
+     },
+     "researcher_notes": "All values are from the ERCOT report, sheet Project Details - Large Gen, row 1479. The projected date is 2029-10-19. No signed interconnection agreement is shown, so the status is announced."
+    }
+   ],
+   "record_id": "us-tx:new:kalnin-ventures-templecloud-power-station"
+  },
+  {
+   "plant_name": "BKV Thunder Bird 2 power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Jack",
+    "Latitude": "33.23",
+    "Longitude": "-98.17",
+    "Location accuracy": "approximate",
+    "Owner(s)": "BKV Power Ventures Jack LLC [100%]",
+    "Notes": "ERCOT IRN: 28INR0509",
+    "City": "Jacksboro"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=33.23,-98.17"
+    ],
+    "Owners Data Source": [
+     "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+    ],
+    "links": [
+     "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+     "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/28INR0509/thunder-bird-2-gas"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "ERCOT report; see each unit."
+    },
+    {
+     "url": "https://www.google.com/maps?q=33.23,-98.17",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A map pin at 33.23, -98.17, which is the middle of Jack County or the named town. It is an approximate point set from the county, not a surveyed site."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [],
+   "not_found": {},
+   "researcher_notes": "Found in the ERCOT Generator Interconnection Status report of December 1, 2026 (Project Details - Large Gen, rows 1480). Owner is the queue applicant named in the Interconnecting Entity column, staged at 100 percent. The entity search found no matching GEM entity under this exact name. The sister request 30INR0110, Thunder Bird 1 Gas, has the same applicant, capacity and interconnection lines. It is in the second Texas queue task and should be added as another unit of this plant or as a separate plant by the merge step. BKV has said it is developing a second energy complex in Jack County. The map point is approximate at county level. No better source than the queue was found.",
+   "action": "Create the plant BKV Thunder Bird 2 power station with the unit rows below and put the ERCOT request numbers in Notes.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "combined cycle",
+      "Capacity (MW)": "1272.8"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ],
+      "Status Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+       "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/28INR0509/thunder-bird-2-gas"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ],
+      "Capacity Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The ERCOT Generator Interconnection Status report of December 1, 2026, sheet Project Details - Large Gen, row 1480, reads 28INR0509 Thunder Bird 2 Gas, county Jack, fuel GAS, technology CC, capacity 1272.8, No interconnection agreement, projected 2031-09-14."
+      },
+      {
+       "url": "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/28INR0509/thunder-bird-2-gas",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "A lead site page for 28INR0509, used only to confirm the project name and county; it is not the source of any value."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2026",
+       "period": "May",
+       "sources": [
+        "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+       ]
+      }
+     ],
+     "not_found": {
+      "Start year": "The report gives a projected commercial operation date of 2031-09-14 but no start year is entered because the date is a developer estimate; searched the report and lead sites."
+     },
+     "researcher_notes": "All values are from the ERCOT report, sheet Project Details - Large Gen, row 1480. The projected date is 2031-09-14. No signed interconnection agreement is shown, so the status is announced."
+    }
+   ],
+   "record_id": "us-tx:new:bkv-thunder-bird-2-power-station"
+  },
+  {
+   "plant_name": "Anawa La Gas power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Hidalgo",
+    "Latitude": "26.30",
+    "Longitude": "-98.16",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Anawa La Solar LLC [100%]",
+    "Notes": "ERCOT IRN: 28INR0524"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=26.30,-98.16"
+    ],
+    "Owners Data Source": [
+     "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+    ],
+    "links": [
+     "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+     "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/28INR0524/anawa-la-gas"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "ERCOT report; see each unit."
+    },
+    {
+     "url": "https://www.google.com/maps?q=26.30,-98.16",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A map pin at 26.30, -98.16, which is the middle of Hidalgo County or the named town. It is an approximate point set from the county, not a surveyed site."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [],
+   "not_found": {},
+   "researcher_notes": "Found in the ERCOT Generator Interconnection Status report of December 1, 2026 (Project Details - Large Gen, rows 1484). Owner is the queue applicant named in the Interconnecting Entity column, staged at 100 percent. The entity search found no matching GEM entity under this exact name. The applicant, Anawa La Solar LLC, also has solar and battery requests in Hidalgo County. The point of interconnection is the Liston to Bates 138 kV line. The map point is approximate at county level. No better source than the queue was found.",
+   "action": "Create the plant Anawa La Gas power station with the unit rows below and put the ERCOT request numbers in Notes.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "combined cycle",
+      "Capacity (MW)": "250.0"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ],
+      "Status Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+       "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/28INR0524/anawa-la-gas"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ],
+      "Capacity Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The ERCOT Generator Interconnection Status report of December 1, 2026, sheet Project Details - Large Gen, row 1484, reads 28INR0524 Anawa La Gas, county Hidalgo, fuel GAS, technology CC, capacity 250, No interconnection agreement, projected 2031-01-30."
+      },
+      {
+       "url": "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/28INR0524/anawa-la-gas",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "A lead site page for 28INR0524, used only to confirm the project name and county; it is not the source of any value."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2026",
+       "period": "June",
+       "sources": [
+        "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+       ]
+      }
+     ],
+     "not_found": {
+      "Start year": "The report gives a projected commercial operation date of 2031-01-30 but no start year is entered because the date is a developer estimate; searched the report and lead sites."
+     },
+     "researcher_notes": "All values are from the ERCOT report, sheet Project Details - Large Gen, row 1484. The projected date is 2031-01-30. No signed interconnection agreement is shown, so the status is announced."
+    }
+   ],
+   "record_id": "us-tx:new:anawa-la-gas-power-station"
+  },
+  {
+   "plant_name": "Wickson Creek power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Brazos",
+    "Latitude": "30.67",
+    "Longitude": "-96.30",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Wickson Creek Center LLC [100%]",
+    "Notes": "ERCOT IRN: 28INR0530"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=30.67,-96.30"
+    ],
+    "Owners Data Source": [
+     "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+    ],
+    "links": [
+     "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+     "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/28INR0530/wickson-creek-gas"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "ERCOT report; see each unit."
+    },
+    {
+     "url": "https://www.google.com/maps?q=30.67,-96.30",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A map pin at 30.67, -96.30, which is the middle of Brazos County or the named town. It is an approximate point set from the county, not a surveyed site."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [],
+   "not_found": {},
+   "researcher_notes": "Found in the ERCOT Generator Interconnection Status report of December 1, 2026 (Project Details - Large Gen, rows 1486). Owner is the queue applicant named in the Interconnecting Entity column, staged at 100 percent. The entity search found no matching GEM entity under this exact name. The point of interconnection is the Jack Creek 345 kV station. The per-plant agents for the Dansby and Texas A&M plants found no tie to this request. The map point is approximate at county level. No better source than the queue was found.",
+   "action": "Create the plant Wickson Creek power station with the unit rows below and put the ERCOT request numbers in Notes.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "1022.08"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ],
+      "Status Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+       "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/28INR0530/wickson-creek-gas"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ],
+      "Capacity Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The ERCOT Generator Interconnection Status report of December 1, 2026, sheet Project Details - Large Gen, row 1486, reads 28INR0530 Wickson Creek Gas, county Brazos, fuel GAS, technology GT, capacity 1022.08, No interconnection agreement, projected 2028-10-01."
+      },
+      {
+       "url": "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/28INR0530/wickson-creek-gas",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "A lead site page for 28INR0530, used only to confirm the project name and county; it is not the source of any value."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2026",
+       "period": "June",
+       "sources": [
+        "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+       ]
+      }
+     ],
+     "not_found": {
+      "Start year": "The report gives a projected commercial operation date of 2028-10-01 but no start year is entered because the date is a developer estimate; searched the report and lead sites."
+     },
+     "researcher_notes": "All values are from the ERCOT report, sheet Project Details - Large Gen, row 1486. The projected date is 2028-10-01. No signed interconnection agreement is shown, so the status is announced."
+    }
+   ],
+   "record_id": "us-tx:new:wickson-creek-power-station"
+  },
+  {
+   "plant_name": "Palomino Alpha power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Guadalupe",
+    "Latitude": "29.77",
+    "Longitude": "-98.00",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Palomino Alpha LLC [100%]",
+    "Notes": "ERCOT IRN: 28INR0532",
+    "City": "Zorn"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=29.77,-98.00"
+    ],
+    "Owners Data Source": [
+     "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+    ],
+    "links": [
+     "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+     "https://www.guadalupetx.gov/upload/page/0289/Palomino%20Alpha.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "ERCOT report; see each unit."
+    },
+    {
+     "url": "https://www.google.com/maps?q=29.77,-98.00",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A map pin at 29.77, -98.00, which is the middle of Guadalupe County or the named town. It is an approximate point set from the county, not a surveyed site."
+    },
+    {
+     "url": "https://www.guadalupetx.gov/upload/page/0289/Palomino%20Alpha.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A document that names the project; used for context in the plant notes."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [],
+   "not_found": {},
+   "researcher_notes": "Found in the ERCOT Generator Interconnection Status report of December 1, 2026 (Project Details - Large Gen, rows 1488). Owner is the queue applicant named in the Interconnecting Entity column, staged at 100 percent. The entity search found no matching GEM entity under this exact name. The queue name is Alpha Power Phase 1 and the interconnection is at Zorn. Later requests Alpha Power Phase 2 (29INR0363) and Phase 3 (30INR0143) follow in the queue. A City of Guadalupe County planning document named Palomino Alpha covers the data center site near Zorn. The map point is approximate at county level. No better source than the queue was found.",
+   "action": "Create the plant Palomino Alpha power station with the unit rows below and put the ERCOT request numbers in Notes.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "400.1"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ],
+      "Status Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ],
+      "Capacity Data Source": [
+       "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The ERCOT Generator Interconnection Status report of December 1, 2026, sheet Project Details - Large Gen, row 1488, reads 28INR0532 Alpha Power Phase 1, county Guadalupe, fuel GAS, technology GT, capacity 400.1, No interconnection agreement, projected 2028-12-31."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2026",
+       "period": "July",
+       "sources": [
+        "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+       ]
+      }
+     ],
+     "not_found": {
+      "Start year": "The report gives a projected commercial operation date of 2028-12-31 but no start year is entered because the date is a developer estimate; searched the report and lead sites."
+     },
+     "researcher_notes": "All values are from the ERCOT report, sheet Project Details - Large Gen, row 1488. The projected date is 2028-12-31. No signed interconnection agreement is shown, so the status is announced."
+    }
+   ],
+   "record_id": "us-tx:new:palomino-alpha-power-station"
+  }
+ ],
+ "newunits": [],
+ "monitor": [],
+ "qa": [
+  {
+   "gem_plant_id": "L100001043028",
+   "plant_name": "Javelina Power Plant",
+   "concern_type": "duplicate",
+   "question": "Are the Jalisco Cogen and Jalisco Peaker requests the same project as the Javelina Power Plant?",
+   "finding": "Howard Energy Partners filed a notice for a 326 MW plant at its Javelina processing plant in Corpus Christi and later withdrew from the state loan. The Jalisco requests are from HEP Power Generation LLC at the same Javelina 138 kV point and total 351.4 MW. No document links the names.",
+   "recommendation": "Ask the project manager whether HEP Power Generation is Howard Energy Partners. If it is, add the two request numbers to the Javelina Power Plant Notes and drop the new Jalisco plant.",
+   "researcher_notes": "GEM unit 1 of Javelina is 326 MW announced. The ERCOT report of December 1, 2026 (Project Details - Large Gen, rows 1121 and 1297) shows the Jalisco requests. Web searches found no company release naming Jalisco.",
+   "refs": [
+    "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Report rows for Jalisco Cogen and Jalisco Peaker."
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "sources": {
+   "queues-ercot": {
+    "status": "searched",
+    "how": "Opened the ERCOT Generator Interconnection Status report of December 1, 2026 (file 20261201_GIS_Report_November2026.xlsx, cached copy under work/ercot) and read the sheet Project Details - Large Gen row for each of the 63 request numbers, then matched each to GEM Texas plants by name, applicant, county, point of interconnection, capacity and the request numbers already in Notes. The report address was run through the verifier and passes. ERCOT lists a request only after a full interconnection study is requested, so a brand-new request can be missing.",
+    "found": "63 requests: 21 staged as adds, the rest matched to GEM plants.",
+    "read": [
+     "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+     "batches/us-tx/harvest/queues.json",
+     "scopes/us-tx/work/../../../work/ercot/20261201_GIS_Report_November2026.xlsx"
+    ],
+    "date": "2026-12-11"
+   }
+  },
+  "queues": {
+   "ERCOT 26INR0370": {
+    "decision": "add",
+    "record_id": "us-tx:new:hydra-gen-central-power-station",
+    "plant_id": "",
+    "evidence": "No GEM plant matches the applicant, name or point of interconnection. Staged as a new plant at announced because the report shows no signed interconnection agreement (sheet Project Details - Large Gen, row 843).",
+    "dedup": {
+     "decision": "not_a_duplicate",
+     "evidence": "Checked GEM Texas plants in the same county and at the same interconnection point and the other adds in this file. The queue applicant is Hydra-Gen Energy Unlimited. The point of interconnection is the Gibbons Creek 345 kV station in Grimes County. The Tyler Rose plant in the same county is a different developer ("
+    }
+   },
+   "ERCOT 26INR0597": {
+    "decision": "add",
+    "record_id": "us-tx:new:electric-e-midland-power-station",
+    "plant_id": "",
+    "evidence": "No GEM plant matches the applicant, name or point of interconnection. Staged as a new plant at announced because the report shows no signed interconnection agreement (sheet Project Details - Large Gen, row 934).",
+    "dedup": {
+     "decision": "not_a_duplicate",
+     "evidence": "Checked GEM Texas plants in the same county and at the same interconnection point and the other adds in this file. The report shows capacity 0 for this request, so capacity is left blank. The same applicant has a sister request 26INR0529, Electric E West Texas Generation, which is not in this task file."
+    }
+   },
+   "ERCOT 26INR0685": {
+    "decision": "add",
+    "record_id": "us-tx:new:august-partners-reeves-power-station",
+    "plant_id": "",
+    "evidence": "No GEM plant matches the applicant, name or point of interconnection. Staged as a new plant at announced because the report shows no signed interconnection agreement (sheet Project Details - Large Gen, row 963).",
+    "dedup": {
+     "decision": "not_a_duplicate",
+     "evidence": "Checked GEM Texas plants in the same county and at the same interconnection point and the other adds in this file. The queue name is Campus Capital West Texas Natural Gas Reciprocating Power I. A lead site lists the same request as Exergy Energy West Texas Natural Gas Reciprocating Power I, so the project name var"
+    }
+   },
+   "ERCOT 27INR0324": {
+    "decision": "add",
+    "record_id": "us-tx:new:lone-star-industrial-park-power-station",
+    "plant_id": "",
+    "evidence": "No GEM plant matches the applicant, name or point of interconnection. Staged as a new plant at announced because the report shows no signed interconnection agreement (sheet Project Details - Large Gen, row 1113).",
+    "dedup": {
+     "decision": "not_a_duplicate",
+     "evidence": "Checked GEM Texas plants in the same county and at the same interconnection point and the other adds in this file. This is in Morris County, northeast Texas, at the Monticello 138 kV point. It is not the Lone Star Data Center Power Plant that GEM already lists in Glasscock County for Pace."
+    }
+   },
+   "ERCOT 27INR0337": {
+    "decision": "add",
+    "record_id": "us-tx:new:hep-power-generation-jalisco-power-station",
+    "plant_id": "",
+    "evidence": "No GEM plant matches the applicant, name or point of interconnection. Staged as a new plant at announced because the report shows no signed interconnection agreement (sheet Project Details - Large Gen, row 1121).",
+    "dedup": {
+     "decision": "not_a_duplicate",
+     "evidence": "Checked GEM Texas plants in the same county and at the same interconnection point and the other adds in this file. Two requests from the same applicant at the same Javelina 138 kV point. Unit 1 is the combined cycle cogeneration request Jalisco Cogen at 167.8 MW. Unit 2 is the simple cycle request Jalisco Peaker a"
+    }
+   },
+   "ERCOT 28INR0121": {
+    "decision": "add",
+    "record_id": "us-tx:new:hep-power-generation-jalisco-power-station",
+    "plant_id": "",
+    "evidence": "No GEM plant matches the applicant, name or point of interconnection. Staged as a new plant at announced because the report shows no signed interconnection agreement (sheet Project Details - Large Gen, row 1297).",
+    "dedup": {
+     "decision": "not_a_duplicate",
+     "evidence": "Checked GEM Texas plants in the same county and at the same interconnection point and the other adds in this file. Two requests from the same applicant at the same Javelina 138 kV point. Unit 1 is the combined cycle cogeneration request Jalisco Cogen at 167.8 MW. Unit 2 is the simple cycle request Jalisco Peaker a"
+    }
+   },
+   "ERCOT 28INR0294": {
+    "decision": "add",
+    "record_id": "us-tx:new:infrakey-waco-data-park-power-station",
+    "plant_id": "",
+    "evidence": "No GEM plant matches the applicant, name or point of interconnection. Staged as a new plant at announced because the report shows no signed interconnection agreement (sheet Project Details - Large Gen, row 1373).",
+    "dedup": {
+     "decision": "not_a_duplicate",
+     "evidence": "Checked GEM Texas plants in the same county and at the same interconnection point and the other adds in this file. Unit 1 is request Gas 1 at 180 MW. Unit 2 is request Gas 2, which shows capacity 0 in the report, so its capacity is blank. A November 2025 KWBU radio story on the Waco data center park names a gas pl"
+    }
+   },
+   "ERCOT 27INR0498": {
+    "decision": "add",
+    "record_id": "us-tx:new:infrakey-waco-data-park-power-station",
+    "plant_id": "",
+    "evidence": "No GEM plant matches the applicant, name or point of interconnection. Staged as a new plant at announced because the report shows no signed interconnection agreement (sheet Project Details - Large Gen, row 1205).",
+    "dedup": {
+     "decision": "not_a_duplicate",
+     "evidence": "Checked GEM Texas plants in the same county and at the same interconnection point and the other adds in this file. Unit 1 is request Gas 1 at 180 MW. Unit 2 is request Gas 2, which shows capacity 0 in the report, so its capacity is blank. A November 2025 KWBU radio story on the Waco data center park names a gas pl"
+    }
+   },
+   "ERCOT 27INR0575": {
+    "decision": "add",
+    "record_id": "us-tx:new:trailblazer-infrastructure-nolan-power-station",
+    "plant_id": "",
+    "evidence": "No GEM plant matches the applicant, name or point of interconnection. Staged as a new plant at announced because the report shows no signed interconnection agreement (sheet Project Details - Large Gen, row 1225).",
+    "dedup": {
+     "decision": "not_a_duplicate",
+     "evidence": "Checked GEM Texas plants in the same county and at the same interconnection point and the other adds in this file. The point of interconnection is the Sweetwater East Switch 345 kV station. GEM has the Woodrow Data Center plant (130 and 239.4 MW) near Sweetwater from a different owner, Nolan Ranch DC Owner LLC. No"
+    }
+   },
+   "ERCOT 27INR0651": {
+    "decision": "add",
+    "record_id": "us-tx:new:cleanai-three-canes-power-station",
+    "plant_id": "",
+    "evidence": "No GEM plant matches the applicant, name or point of interconnection. Staged as a new plant at announced because the report shows no signed interconnection agreement (sheet Project Details - Large Gen, row 1249).",
+    "dedup": {
+     "decision": "not_a_duplicate",
+     "evidence": "Checked GEM Texas plants in the same county and at the same interconnection point and the other adds in this file. Unit 1 is request Three Canes Gas P1 at the Tarantula Switching Station. Unit 2 is request P2 at the Outlaw Switch 345 kV line. Both show capacity 0, so capacity is blank. They are not the Calpine Fre"
+    }
+   },
+   "ERCOT 27INR0652": {
+    "decision": "add",
+    "record_id": "us-tx:new:cleanai-three-canes-power-station",
+    "plant_id": "",
+    "evidence": "No GEM plant matches the applicant, name or point of interconnection. Staged as a new plant at announced because the report shows no signed interconnection agreement (sheet Project Details - Large Gen, row 1250).",
+    "dedup": {
+     "decision": "not_a_duplicate",
+     "evidence": "Checked GEM Texas plants in the same county and at the same interconnection point and the other adds in this file. Unit 1 is request Three Canes Gas P1 at the Tarantula Switching Station. Unit 2 is request P2 at the Outlaw Switch 345 kV line. Both show capacity 0, so capacity is blank. They are not the Calpine Fre"
+    }
+   },
+   "ERCOT 28INR0219": {
+    "decision": "add",
+    "record_id": "us-tx:new:bpx-neptune-power-station",
+    "plant_id": "",
+    "evidence": "No GEM plant matches the applicant, name or point of interconnection. Staged as a new plant at announced because the report shows no signed interconnection agreement (sheet Project Details - Large Gen, row 1340).",
+    "dedup": {
+     "decision": "not_a_duplicate",
+     "evidence": "Checked GEM Texas plants in the same county and at the same interconnection point and the other adds in this file. The applicant is BPX Production Company. BPX has oil processing sites in Reeves County, so this is likely oilfield power. No permit was found naming the project."
+    }
+   },
+   "ERCOT 28INR0325": {
+    "decision": "add",
+    "record_id": "us-tx:new:cielo-vista-power-station",
+    "plant_id": "",
+    "evidence": "No GEM plant matches the applicant, name or point of interconnection. Staged as a new plant at announced because the report shows no signed interconnection agreement (sheet Project Details - Large Gen, row 1389).",
+    "dedup": {
+     "decision": "not_a_duplicate",
+     "evidence": "Checked GEM Texas plants in the same county and at the same interconnection point and the other adds in this file. Unit 1 is request Cielo Vista Power Gas Plant at 343.8 MW. Unit 2 is request Cielo Vista Power II at 350.38 MW. The second request is filed by Cielo Vista Power II LLC. Both tap the same 345 kV line a"
+    }
+   },
+   "ERCOT 28INR0497": {
+    "decision": "add",
+    "record_id": "us-tx:new:cielo-vista-power-station",
+    "plant_id": "",
+    "evidence": "No GEM plant matches the applicant, name or point of interconnection. Staged as a new plant at announced because the report shows no signed interconnection agreement (sheet Project Details - Large Gen, row 1475).",
+    "dedup": {
+     "decision": "not_a_duplicate",
+     "evidence": "Checked GEM Texas plants in the same county and at the same interconnection point and the other adds in this file. Unit 1 is request Cielo Vista Power Gas Plant at 343.8 MW. Unit 2 is request Cielo Vista Power II at 350.38 MW. The second request is filed by Cielo Vista Power II LLC. Both tap the same 345 kV line a"
+    }
+   },
+   "ERCOT 28INR0456": {
+    "decision": "add",
+    "record_id": "us-tx:new:bair-energy-brazos-energy-security-power-station",
+    "plant_id": "",
+    "evidence": "No GEM plant matches the applicant, name or point of interconnection. Staged as a new plant at announced because the report shows no signed interconnection agreement (sheet Project Details - Large Gen, row 1447).",
+    "dedup": {
+     "decision": "not_a_duplicate",
+     "evidence": "Checked GEM Texas plants in the same county and at the same interconnection point and the other adds in this file. A very large combined cycle request of 2992 MW at the Tonkawa 345 kV switch in Fisher County. No permit or company release was found."
+    }
+   },
+   "ERCOT 28INR0496": {
+    "decision": "add",
+    "record_id": "us-tx:new:rwe-blue-kite-power-station",
+    "plant_id": "",
+    "evidence": "No GEM plant matches the applicant, name or point of interconnection. Staged as a new plant at announced because the report shows no signed interconnection agreement (sheet Project Details - Large Gen, row 1474).",
+    "dedup": {
+     "decision": "not_a_duplicate",
+     "evidence": "Checked GEM Texas plants in the same county and at the same interconnection point and the other adds in this file. The applicant is RWE Clean Energy Development LLC. GEM has an owner named RWE in Europe but no entity with this exact name. The point of interconnection is the White Point 345 kV station. The per-plan"
+    }
+   },
+   "ERCOT 28INR0508": {
+    "decision": "add",
+    "record_id": "us-tx:new:kalnin-ventures-templecloud-power-station",
+    "plant_id": "",
+    "evidence": "No GEM plant matches the applicant, name or point of interconnection. Staged as a new plant at announced because the report shows no signed interconnection agreement (sheet Project Details - Large Gen, row 1479).",
+    "dedup": {
+     "decision": "not_a_duplicate",
+     "evidence": "Checked GEM Texas plants in the same county and at the same interconnection point and the other adds in this file. The queue name is TempleCloud Gas. Kalnin is also the surname of the chief executive of BKV, which owns Temple plants, but no source says Kalnin Ventures is part of BKV, so no parent is staged."
+    }
+   },
+   "ERCOT 28INR0509": {
+    "decision": "add",
+    "record_id": "us-tx:new:bkv-thunder-bird-2-power-station",
+    "plant_id": "",
+    "evidence": "No GEM plant matches the applicant, name or point of interconnection. Staged as a new plant at announced because the report shows no signed interconnection agreement (sheet Project Details - Large Gen, row 1480).",
+    "dedup": {
+     "decision": "not_a_duplicate",
+     "evidence": "Checked GEM Texas plants in the same county and at the same interconnection point and the other adds in this file. The sister request 30INR0110, Thunder Bird 1 Gas, has the same applicant, capacity and interconnection lines. It is in the second Texas queue task and should be added as another unit of this plant or "
+    }
+   },
+   "ERCOT 28INR0524": {
+    "decision": "add",
+    "record_id": "us-tx:new:anawa-la-gas-power-station",
+    "plant_id": "",
+    "evidence": "No GEM plant matches the applicant, name or point of interconnection. Staged as a new plant at announced because the report shows no signed interconnection agreement (sheet Project Details - Large Gen, row 1484).",
+    "dedup": {
+     "decision": "not_a_duplicate",
+     "evidence": "Checked GEM Texas plants in the same county and at the same interconnection point and the other adds in this file. The applicant, Anawa La Solar LLC, also has solar and battery requests in Hidalgo County. The point of interconnection is the Liston to Bates 138 kV line."
+    }
+   },
+   "ERCOT 28INR0530": {
+    "decision": "add",
+    "record_id": "us-tx:new:wickson-creek-power-station",
+    "plant_id": "",
+    "evidence": "No GEM plant matches the applicant, name or point of interconnection. Staged as a new plant at announced because the report shows no signed interconnection agreement (sheet Project Details - Large Gen, row 1486).",
+    "dedup": {
+     "decision": "not_a_duplicate",
+     "evidence": "Checked GEM Texas plants in the same county and at the same interconnection point and the other adds in this file. The point of interconnection is the Jack Creek 345 kV station. The per-plant agents for the Dansby and Texas A&M plants found no tie to this request."
+    }
+   },
+   "ERCOT 28INR0532": {
+    "decision": "add",
+    "record_id": "us-tx:new:palomino-alpha-power-station",
+    "plant_id": "",
+    "evidence": "No GEM plant matches the applicant, name or point of interconnection. Staged as a new plant at announced because the report shows no signed interconnection agreement (sheet Project Details - Large Gen, row 1488).",
+    "dedup": {
+     "decision": "not_a_duplicate",
+     "evidence": "Checked GEM Texas plants in the same county and at the same interconnection point and the other adds in this file. The queue name is Alpha Power Phase 1 and the interconnection is at Zorn. Later requests Alpha Power Phase 2 (29INR0363) and Phase 3 (30INR0143) follow in the queue. A City of Guadalupe County plannin"
+    }
+   },
+   "ERCOT 18INR0009": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001045988",
+    "evidence": "GEM plant FGE Eagle Pines Project, announced, 1174 MW; Notes carry 18INR0009. The report shows 1173.5 MW, Cherokee County. Source: ERCOT report of December 1, 2026, sheet Project Details - Large Gen, row 50."
+   },
+   "ERCOT 22INR0497": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000104207",
+    "evidence": "GEM Oklaunion power station, unit Unit 1 timepoint 2, 680 MW pre-construction; Notes carry 22INR0497. Source: ERCOT report of December 1, 2026, sheet Project Details - Large Gen, row 186."
+   },
+   "ERCOT 23INR0029": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000402144",
+    "evidence": "GEM Cedar Bayou power station CC1 under construction, 721 MW; Notes carry 23INR0029. Report shows 697 MW. Source: ERCOT report of December 1, 2026, sheet Project Details - Large Gen, row 207."
+   },
+   "ERCOT 23INR0486": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100000402063",
+    "evidence": "A repower request. The report lists repower capacity as net change, so 66 MW is an uprate of the Lamar Power Project, not a new unit. Add the number to Notes and check the capacity of block BLK1. Source: ERCOT report of December 1, 2026, sheet Project Details - Large Gen, row 317."
+   },
+   "ERCOT 24INR0145": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000401994",
+    "evidence": "GEM Guadalupe generating station unit 1, pre-construction, 450 MW; Notes carry 24INR0145. Source: ERCOT report of December 1, 2026, sheet Project Details - Large Gen, row 369."
+   },
+   "ERCOT 24INR0410": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000402145",
+    "evidence": "GEM Greens Bayou power station unit 1, announced, 456 MW; Notes carry 24INR0410. Report shows 445 MW with a signed agreement, which would support pre-construction. Source: ERCOT report of December 1, 2026, sheet Project Details - Large Gen, row 443."
+   },
+   "ERCOT 24INR0567": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001047825",
+    "evidence": "GEM Wolf Hollow III power station, 352 MW; Notes carry 24INR0567. The report shows 306.32 MW, which the per-plant agent read as the export limit. Source: ERCOT report of December 1, 2026, sheet Project Details - Large Gen, row 489."
+   },
+   "ERCOT 24INR0576": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100001045978",
+    "evidence": "GEM Boling Generation power plant, Wharton County, pre-construction. Notes lack 24INR0576. Report shows 400 MW against GEM 552 MW. Add the number to Notes and check the capacity. Source: ERCOT report of December 1, 2026, sheet Project Details - Large Gen, row 493."
+   },
+   "ERCOT 25INR0008": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100001025975",
+    "evidence": "GEM CPV Basin Ranch Energy Center, 1350 MW, matches the report (BasRanch, CPV Basin Ranch LLC, signed agreement). Notes lack 25INR0008. Add it. Status in GEM is construction. Source: ERCOT report of December 1, 2026, sheet Project Details - Large Gen, row 503."
+   },
+   "ERCOT 26INR0261": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000401742",
+    "evidence": "GEM Bastrop energy center unit Peaker, pre-construction, 1170 MW; Notes carry 26INR0261. Report shows 1104 MW with a signed agreement. Source: ERCOT report of December 1, 2026, sheet Project Details - Large Gen, row 800."
+   },
+   "ERCOT 26INR0294": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001043022",
+    "evidence": "GEM Longleaf Generation Station, 600 MW; Notes carry 26INR0294. Source: ERCOT report of December 1, 2026, sheet Project Details - Large Gen, row 807."
+   },
+   "ERCOT 26INR0396": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001046496",
+    "evidence": "GEM Kodiak AGR1 power plant, 132 MW; Notes carry 26INR0396. Source: ERCOT report of December 1, 2026, sheet Project Details - Large Gen, row 856."
+   },
+   "ERCOT 26INR0408": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001047890",
+    "evidence": "GEM Stone Creek Peaker Plant, 204 MW; Notes carry 26INR0408. Source: ERCOT report of December 1, 2026, sheet Project Details - Large Gen, row 858."
+   },
+   "ERCOT 26INR0519": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001047826",
+    "evidence": "GEM Sky Global West Houston power plant; Notes carry 26INR0519. Report shows 324.58 MW, GEM 331.2. Source: ERCOT report of December 1, 2026, sheet Project Details - Large Gen, row 912."
+   },
+   "ERCOT 26INR0537": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100001045980",
+    "evidence": "GEM Comanche Creek generating station, 107 MW, Longfellow Power LLC, matches. Notes lack 26INR0537. Add it. Source: ERCOT report of December 1, 2026, sheet Project Details - Large Gen, row 921."
+   },
+   "ERCOT 26INR0560": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001045975",
+    "evidence": "GEM Bastrop County Power Plant units 1 and 2; Notes carry 26INR0560. Report shows 506.38 MW against 446 MW in GEM. Source: ERCOT report of December 1, 2026, sheet Project Details - Large Gen, row 931."
+   },
+   "ERCOT 26INR0664": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000104195",
+    "evidence": "GEM Coleto Creek power station Unit 1 timepoint 2, the gas conversion, 600 MW; Notes carry 26INR0664. The request is a fuel change only, 655 MW. Source: ERCOT report of December 1, 2026, sheet Project Details - Large Gen, row 962."
+   },
+   "ERCOT 27INR0071": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001023569",
+    "evidence": "GEM Sandow Lakes CC power station, 2 units of 645 MW, Milam County; Notes carry 27INR0071. Report shows 1291.6 MW. Source: ERCOT report of December 1, 2026, sheet Project Details - Large Gen, row 994."
+   },
+   "ERCOT 27INR0084": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000402414",
+    "evidence": "GEM Aegle Power Generation Station CC1, shelved, 1282 MW; Notes carry 27INR0084. The request is active at 1536.4 MW, so the shelved status may need a look. Source: ERCOT report of December 1, 2026, sheet Project Details - Large Gen, row 1000."
+   },
+   "ERCOT 27INR0095": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001045979",
+    "evidence": "GEM Bulldog Power Plant, 2 units of 311 MW; Notes carry 27INR0095. Source: ERCOT report of December 1, 2026, sheet Project Details - Large Gen, row 1005."
+   },
+   "ERCOT 27INR0181": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100000401982",
+    "evidence": "GEM Elk Station power plant unit ELK4, pre-construction, 210 MW, Golden Spread Electric Cooperative, matches Elk Unit 4. Notes lack 27INR0181. Add it. Source: ERCOT report of December 1, 2026, sheet Project Details - Large Gen, row 1043."
+   },
+   "ERCOT 27INR0297": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001047872",
+    "evidence": "GEM Pecos Power Plant units 1 and 2; Notes carry 27INR0297. Source: ERCOT report of December 1, 2026, sheet Project Details - Large Gen, row 1097."
+   },
+   "ERCOT 27INR0321": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001026080",
+    "evidence": "GEM Kerrville power plant, 124.2 MW, Colorado County; Notes carry 27INR0321. Report shows 121.8 MW. Source: ERCOT report of December 1, 2026, sheet Project Details - Large Gen, row 1111."
+   },
+   "ERCOT 27INR0497": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001047778",
+    "evidence": "GEM Sommervell County Power Plant, 2 units of 247.5 MW; Notes carry 27INR0497. Source: ERCOT report of December 1, 2026, sheet Project Details - Large Gen, row 1204."
+   },
+   "ERCOT 27INR0572": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001080704",
+    "evidence": "GEM Kilby power plant unit GT4-15, 373.2 MW; Notes carry 27INR0572. Report shows 371 MW. Source: ERCOT report of December 1, 2026, sheet Project Details - Large Gen, row 1224."
+   },
+   "ERCOT 27INR0581": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100001084656",
+    "evidence": "GEM Limitless Energy Hub Power Station, Wilbarger County, 13 units of 182 MW. Notes lack 27INR0581 in the export. The per-plant agent has staged a Notes line with 27INR0581 and 27INR0582. Source: ERCOT report of December 1, 2026, sheet Project Details - Large Gen, row 1228."
+   },
+   "ERCOT 27INR0582": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100001084656",
+    "evidence": "Same plant as 27INR0581. Limitless Energy Hub II LLC is the second request at the same 345 kV point. Source: ERCOT report of December 1, 2026, sheet Project Details - Large Gen, row 1229."
+   },
+   "ERCOT 27INR0606": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001047780",
+    "evidence": "GEM Williamson County Power Plant, 2 units of 223 MW; Notes carry 27INR0606. Source: ERCOT report of December 1, 2026, sheet Project Details - Large Gen, row 1233."
+   },
+   "ERCOT 27INR0631": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100001063901",
+    "evidence": "GEM Power Lane Steam Plant, Greenville, owner GEUS, matches. The older request 27INR0489 in Notes was cancelled and 27INR0631 replaced it at 104.5 MW. The per-plant agent has asked for the Notes change and for capacity 104.5. Source: ERCOT report of December 1, 2026, sheet Project Details - Large Gen, row 1246."
+   },
+   "ERCOT 27INR0653": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100001080787",
+    "evidence": "GEM Rock House Draw Generating Station, Longfellow Power LLC, Pecos County, matches. Notes lack 27INR0653. Add it. Report shows 523 MW against GEM 576 MW. Source: ERCOT report of December 1, 2026, sheet Project Details - Large Gen, row 1251."
+   },
+   "ERCOT 28INR0086": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100001080782",
+    "evidence": "GEM West Royal Energy Center, Upton County, matches (Invenergy). Notes lack 28INR0086. Add it. Report shows 888 MW, GEM 896 MW. Source: ERCOT report of December 1, 2026, sheet Project Details - Large Gen, row 1280."
+   },
+   "ERCOT 28INR0087": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001080798",
+    "evidence": "GEM North Royal Energy Center; Notes carry 28INR0087. Source: ERCOT report of December 1, 2026, sheet Project Details - Large Gen, row 1281."
+   },
+   "ERCOT 28INR0089": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001026079",
+    "evidence": "GEM EmberYork power plant, 900 MW; Notes carry 28INR0089. Source: ERCOT report of December 1, 2026, sheet Project Details - Large Gen, row 1283."
+   },
+   "ERCOT 28INR0090": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100001026078",
+    "evidence": "GEM EmberGreen power plant, Wharton County, matches (EmberGreen Energy Center). Notes lack 28INR0090. Add it. Report shows 1036 MW, GEM 900 MW. Source: ERCOT report of December 1, 2026, sheet Project Details - Large Gen, row 1284."
+   },
+   "ERCOT 28INR0100": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100001084691",
+    "evidence": "GEM Midlothian Energy Support Facility, owner MCV I LLC, 4 units of 94.5 MW = 378 MW, matches Digital Ranch Gas at 378 MW from MCV 1 LLC. The plant note says the end user was unknown; the queue name Digital Ranch points to a data center. Add 28INR0100 to Notes. Source: ERCOT report of December 1, 2026, sheet Project Details - Large Gen, row 1286."
+   },
+   "ERCOT 28INR0105": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001043027",
+    "evidence": "GEM Permian Power power station, Ward County; Notes carry 28INR0105. Source: ERCOT report of December 1, 2026, sheet Project Details - Large Gen, row 1289."
+   },
+   "ERCOT 28INR0108": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001043011",
+    "evidence": "GEM Rayburn Energy Station, 570 MW, under construction; Notes carry 28INR0108. Source: ERCOT report of December 1, 2026, sheet Project Details - Large Gen, row 1290."
+   },
+   "ERCOT 28INR0109": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001043027",
+    "evidence": "GEM Permian Power power station, Ward County; Notes carry 28INR0109. The two requests 28INR0105 and 28INR0109 are the two 440 MW units. Source: ERCOT report of December 1, 2026, sheet Project Details - Large Gen, row 1291."
+   },
+   "ERCOT 28INR0413": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100001047872",
+    "evidence": "GEM Pecos Power Plant, Pecos Power Plant LLC, matches Tolivar Phase 2. The per-plant agent has staged Notes with 28INR0413. Source: ERCOT report of December 1, 2026, sheet Project Details - Large Gen, row 1427."
+   },
+   "ERCOT 28INR0459": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001080704",
+    "evidence": "GEM Kilby power plant, Energy Forge One LLC; the plant status detail names 28INR0459. Request is Kilby1 Part 4 at 950 MW. Source: ERCOT report of December 1, 2026, sheet Project Details - Large Gen, row 1449."
+   },
+   "ERCOT 28INR0494": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100001081821",
+    "evidence": "GEM Misae Wilson Power Plant, Misae Gas Power LLC, Wilson County, matches the applicant. Report shows 402.88 MW, GEM 515 MW. GEM also has a Misae Dunamis power station of 515 MW in the same county, which may be a duplicate. Add the number to Notes on the Misae Wilson plant. Source: ERCOT report of December 1, 2026, sheet Project Details - Large Gen, row 1472."
+   },
+   "ERCOT 28INR0499": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100001084869",
+    "evidence": "GEM Alpha Digital Campus Power Plant, Reeves County, matches by point of interconnection and PowerBridge. The request is a 58.26 MW combined cycle with co-located load. Add 28INR0499 to Notes. The per-plant agent has staged a finding. Source: ERCOT report of December 1, 2026, sheet Project Details - Large Gen, row 1476."
+   }
+  },
+  "ids_followup": {},
+  "data_centers": {},
+  "irp_plans": {}
+ },
+ "source_log": [
+  {
+   "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+   "used_for": [
+    "all"
+   ],
+   "outcome": "verified",
+   "note": "Verifier reads the workbook and finds each project name and request number."
+  }
+ ]
+}

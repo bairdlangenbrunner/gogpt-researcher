@@ -1,0 +1,4662 @@
+{
+ "scope": "us-tn",
+ "generated": "2026-12-10T14:06:51",
+ "sources_listed": 47,
+ "summary": {
+  "opened": 47,
+  "partial": 4,
+  "could_not_open": 25,
+  "incomplete_give_ups": 25,
+  "other_cited_pages_that_load": 15
+ },
+ "opened": [
+  {
+   "source_id": "tdec-air-viewer",
+   "source_name": "TDEC Division of Air Pollution Control: Air Pollution Control Permits and Inspections Data Viewer (the complete state air permit record: every permit, its application, calculations, emission summary, letters and public comments)",
+   "address": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=19031",
+   "role": "permit_record",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 2,
+    "bytes_saved": 8000,
+    "items_listed_as_read": 11,
+    "proof_bytes": 35515,
+    "saved_copy": "scopes/us-tn/work/access/tdec-air-viewer.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=19031:34051:::::P34051_PERMIT_ID:101225",
+     "date": "2026-12-10",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "One permit page loaded through the browser clearance, then the next call hung for ten minutes; the firewall window is still closed, so the viewer waits for the 10:45 retry.",
+     "origin": "attempt:hand",
+     "source_id": "tdec-air-viewer"
+    },
+    {
+     "url": "\"https://dataviewers.tdec.tn.gov/dataviewers/f?p=19031\"",
+     "date": "2026-12-10T08:37:32-05:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 000, 0 chars, title '-'; notes []",
+     "origin": "attempt:stage-a us-tn",
+     "source_id": "tdec-air-viewer"
+    },
+    {
+     "url": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=19031:34051:::::P34051_PERMIT_ID:98595",
+     "date": "2026-12-10T08:41:41-05:00",
+     "route": "fetch_ladder",
+     "result": "partial",
+     "detail": "After about 40 requests in 20 minutes the AWS firewall answered HTTP 405 with a captcha action. The harvester must pace itself (about one request every two seconds) and earn a fresh clearance when it sees 202 or 405.",
+     "origin": "attempt:stage-a us-tn",
+     "source_id": "tdec-air-viewer"
+    },
+    {
+     "url": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=19031:34001::::::",
+     "date": "2026-12-10T13:27:25",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route cf_clearance",
+     "origin": "access_proof",
+     "source_id": "tdec-air-viewer"
+    },
+    {
+     "url": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=19031",
+     "date": "2026-12-10T13:27:25",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route cf_clearance",
+     "origin": "access_proof",
+     "source_id": "tdec-air-viewer"
+    },
+    {
+     "url": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=19031",
+     "date": "2026-12-10T09:13:49",
+     "route": "render",
+     "result": "fail",
+     "detail": "status 405",
+     "origin": "fetch_failures",
+     "source_id": ""
+    },
+    {
+     "url": "https://dataviewers.tdec.tn.gov/dataviewers/BGAPC.GET_DOCUMENTS?p_file=615244303598874104",
+     "date": "2026-12-10",
+     "route": "site_api",
+     "result": "ok",
+     "detail": "The Woolhawk permit, permit summary, calculations and application downloaded as PDFs and were read as text.",
+     "origin": "attempt:hand",
+     "source_id": "tdec-air-viewer"
+    },
+    {
+     "url": "https://dataviewers.tdec.tn.gov/dataviewers/wwv_flow.ajax",
+     "date": "2026-12-10T08:41:41-05:00",
+     "route": "site_api",
+     "result": "ok",
+     "detail": "Interactive report search works by POST of the APEX ajax call: p_widget_action QUICK_FILTER with f01 (toolbar element ids) and f02 (values); p_widget_num_return sets rows per page. A search for 'Kingston' returned the TVA Kingston Fossil Plant permits.",
+     "origin": "attempt:stage-a us-tn",
+     "source_id": "tdec-air-viewer"
+    },
+    {
+     "url": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=19031:34051:::::P34051_PERMIT_ID:98595",
+     "date": "2026-12-10T08:41:41-05:00",
+     "route": "site_api",
+     "result": "partial",
+     "detail": "Document list pagination (15 rows a page, 'Next') is an APEX classic report ajax call (apex.widget.report, action paginate). Two guesses returned only the first rows; the exact parameters are still to settle.",
+     "origin": "attempt:stage-a us-tn",
+     "source_id": "tdec-air-viewer"
+    },
+    {
+     "url": "https://dataviewers.tdec.tn.gov/dataviewers/BGAPC.GET_DOCUMENTS?p_file=746932495235370324",
+     "date": "2026-12-10T08:41:41-05:00",
+     "route": "site_api",
+     "result": "ok",
+     "detail": "Permit PDF for TVA Kingston Fossil Plant permit 981915 (gas plant, sources 25-48) downloaded: application/pdf, 1.38 MB.",
+     "origin": "attempt:stage-a us-tn",
+     "source_id": "tdec-air-viewer"
+    },
+    {
+     "url": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=19031",
+     "date": "2026-12-10T10:54:30",
+     "route": "harvester",
+     "result": "fail",
+     "detail": "status blocked; no firewall cookie could be earned",
+     "origin": "fetch_failures",
+     "source_id": ""
+    },
+    {
+     "url": "dataviewers.tdec.tn.gov/dataviewers/f?p=19031:34001::::::",
+     "date": "2026-12-10T13:27:26",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "2 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "tdec-air-viewer"
+    },
+    {
+     "url": "http://web.archive.org/cdx/search/cdx?url=dataviewers.tdec.tn.gov/dataviewers/f?p=19031*",
+     "date": "2026-12-10T09:11:17-05:00",
+     "route": "wayback",
+     "result": "partial",
+     "detail": "Wayback holds the viewer's home page only (2023 to 2026), not permit records",
+     "origin": "attempt:stage-a us-tn",
+     "source_id": "tdec-air-viewer"
+    }
+   ],
+   "worked_via": "a harvester script (2 documents saved; access_check: access proof sample)",
+   "archive": {
+    "wayback": {
+     "result": "partial",
+     "date": "2026-12-10T09:11:17-05:00",
+     "detail": "Wayback holds the viewer's home page only (2023 to 2026), not permit records"
+    }
+   },
+   "other_copies": [],
+   "human_wall": "The viewer's firewall answers a captcha (HTTP 405) after about 40 calls in 20 minutes or after repeated page loads. A person opens https://dataviewers.tdec.tn.gov/dataviewers/f?p=19031 in Chrome, solves the check, waits a few minutes, and the harvester then earns a fresh cookie from that Chrome. No script solves a captcha.",
+   "depends_on": [],
+   "date": "2026-12-10T13:27:26"
+  },
+  {
+   "source_id": "tdec-air-notices",
+   "source_name": "TDEC air notices and hearings (proposed permits, public meetings, draft rules)",
+   "address": "https://www.tn.gov/environment/ppo/air.html",
+   "role": "permit_notices",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 6,
+    "bytes_saved": 24000,
+    "items_listed_as_read": 3,
+    "proof_bytes": 161869,
+    "saved_copy": "scopes/us-tn/work/access/tdec-air-notices.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.tn.gov/environment/ppo/air.html",
+     "date": "2026-12-10T13:27:26",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "tdec-air-notices"
+    },
+    {
+     "url": "tn.gov/environment/ppo/air.html",
+     "date": "2026-12-10T13:27:26",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "6 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "tdec-air-notices"
+    },
+    {
+     "url": "https://tn.gov/content/dam/tn/environment/air/documents/publicnotices/apc_ppo-woolhawk-llc-982434.pdf",
+     "date": "2026-12-10",
+     "route": "wayback",
+     "result": "ok",
+     "detail": "The Meta Gallatin generator notice is gone from tn.gov and was read from a December 2024 Wayback snapshot.",
+     "origin": "attempt:hand",
+     "source_id": "tdec-air-notices"
+    }
+   ],
+   "worked_via": "a harvester script (6 documents saved; access_check: access proof sample)",
+   "archive": {
+    "wayback": {
+     "result": "ok",
+     "date": "2026-12-10",
+     "detail": "The Meta Gallatin generator notice is gone from tn.gov and was read from a December 2024 Wayback snapshot."
+    }
+   },
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:27:26"
+  },
+  {
+   "source_id": "schd-permit-record",
+   "source_name": "Shelby County Health Department Pollution Control: the air permit record for Memphis and all of Shelby County (TVA Allen, xAI Colossus 1 and the second xAI site, every Memphis plant)",
+   "address": "https://www.shelbytnhealth.com/310/Air-Pollution-Control-Public-Notices",
+   "role": "permit_record",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 12,
+    "bytes_saved": 48024,
+    "items_listed_as_read": 6,
+    "proof_bytes": 77900,
+    "saved_copy": "scopes/us-tn/work/access/schd-permit-record.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.shelbytnhealth.com/310/Air-Pollution-Control-Public-Notices",
+     "date": "2026-12-10T13:27:26",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "schd-permit-record"
+    },
+    {
+     "url": "shelbytnhealth.com/310/air-pollution-control-public-notices",
+     "date": "2026-12-10T13:27:27",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "12 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "schd-permit-record"
+    },
+    {
+     "url": "http://archive.org/wayback/available?url=https://www.shelbytnhealth.com/310/Air-Pollution-Control-Public-Notices",
+     "date": "2026-12-10T09:11:17-05:00",
+     "route": "wayback",
+     "result": "partial",
+     "detail": "Snapshot of the notices page 2026-10-18 only; no permit files for Allen or xAI",
+     "origin": "attempt:stage-a us-tn",
+     "source_id": "schd-permit-record"
+    },
+    {
+     "url": "https://cleanenergy.org/wp-content/uploads/SACE-SCHD-xAI-Comments-2025-04-30.pdf",
+     "date": "2026-12-10",
+     "route": "other_copy",
+     "result": "ok",
+     "detail": "A clean energy group's April 2025 comment letter quotes the xAI application and the health department review: 15 Solar SMT-130 turbines at 16.48 MW each, continuous power.",
+     "origin": "attempt:hand",
+     "source_id": "schd-permit-record"
+    },
+    {
+     "url": "https://www.yahoo.com/news/articles/memphis-board-dismisses-appeal-xai-221643600.html",
+     "date": "2026-12-10",
+     "route": "search",
+     "result": "ok",
+     "detail": "A December 15, 2025 news report gives the appeal outcome and the site address, 3231 Paul R. Lowry Road.",
+     "origin": "attempt:hand",
+     "source_id": "schd-permit-record"
+    },
+    {
+     "url": "https://www.shelbytnhealth.com/310/Air-Pollution-Control-Public-Notices",
+     "date": "2026-12-10T09:11:17-05:00",
+     "route": "search",
+     "result": "partial",
+     "detail": "Web search found news reports of the xAI permit of 2025-07-02 but not the permit file; records request needed",
+     "origin": "attempt:stage-a us-tn",
+     "source_id": "schd-permit-record"
+    }
+   ],
+   "worked_via": "a harvester script (12 documents saved; access_check: access proof sample)",
+   "archive": {
+    "wayback": {
+     "result": "partial",
+     "date": "2026-12-10T09:11:17-05:00",
+     "detail": "Snapshot of the notices page 2026-10-18 only; no permit files for Allen or xAI"
+    }
+   },
+   "other_copies": [
+    {
+     "url": "https://cleanenergy.org/wp-content/uploads/SACE-SCHD-xAI-Comments-2025-04-30.pdf",
+     "date": "2026-12-10",
+     "route": "other_copy",
+     "result": "ok",
+     "detail": "A clean energy group's April 2025 comment letter quotes the xAI application and the health department review: 15 Solar SMT-130 turbines at 16.48 MW each, continuous power.",
+     "origin": "attempt:hand",
+     "source_id": "schd-permit-record"
+    }
+   ],
+   "human_wall": "A person sends a Tennessee Public Records Act request to the Shelby County Health Department Pollution Control Section (1826 Sycamore View Road, Memphis) for the air permit files, applications and application evaluations of the TVA Allen plant and every xAI or CTC Property LLC site, because the department posts no permit search or archive. No script can file a request.",
+   "depends_on": [],
+   "date": "2026-12-10T13:27:27"
+  },
+  {
+   "source_id": "schd-notices",
+   "source_name": "Shelby County Health Department air pollution control public notices",
+   "address": "https://www.shelbytnhealth.com/310/Air-Pollution-Control-Public-Notices",
+   "role": "permit_notices",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 4,
+    "proof_bytes": 77900,
+    "saved_copy": "scopes/us-tn/work/access/schd-notices.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.shelbytnhealth.com/310/Air-Pollution-Control-Public-Notices",
+     "date": "2026-12-10T13:27:26",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "schd-notices"
+    }
+   ],
+   "worked_via": "the fetch ladder (route curl)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:27:26"
+  },
+  {
+   "source_id": "knox-air-permits",
+   "source_name": "Knox County Air Quality Management: air permits (Knoxville and Knox County issue their own)",
+   "address": "https://www.knoxcounty.org/airquality/title_v_operating_permit.php",
+   "role": "permit_record",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 7,
+    "bytes_saved": 41189,
+    "items_listed_as_read": 4,
+    "proof_bytes": 37319,
+    "saved_copy": "scopes/us-tn/work/access/knox-air-permits.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.knoxcounty.org/airquality/title_v_operating_permit.php",
+     "date": "2026-12-10T13:27:27",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "knox-air-permits"
+    },
+    {
+     "url": "knoxcounty.org/airquality/title_v_operating_permit.php",
+     "date": "2026-12-10T13:27:27",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "7 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "knox-air-permits"
+    }
+   ],
+   "worked_via": "a harvester script (7 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "A person sends a Tennessee Public Records Act request to Knox County Air Quality Management for any permit file in Knox County the research needs. Knox County holds no GEM plant today, so ask only if a lead appears.",
+   "depends_on": [],
+   "date": "2026-12-10T13:27:27"
+  },
+  {
+   "source_id": "knox-air-notices",
+   "source_name": "Knox County Air Quality Management public notices",
+   "address": "https://www.knoxcounty.org/airquality/public_notices.php",
+   "role": "permit_notices",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 6,
+    "bytes_saved": 24000,
+    "items_listed_as_read": 3,
+    "proof_bytes": 74531,
+    "saved_copy": "scopes/us-tn/work/access/knox-air-notices.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.knoxcounty.org/airquality/public_notices.php",
+     "date": "2026-12-10T13:27:27",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "knox-air-notices"
+    },
+    {
+     "url": "knoxcounty.org/airquality/public_notices.php",
+     "date": "2026-12-10T13:27:27",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "6 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "knox-air-notices"
+    }
+   ],
+   "worked_via": "a harvester script (6 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:27:27"
+  },
+  {
+   "source_id": "apcb-permits",
+   "source_name": "Chattanooga-Hamilton County Air Pollution Control Bureau: air permits (it issues its own)",
+   "address": "https://apcb.org/businesses/",
+   "role": "permit_record",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 6,
+    "bytes_saved": 24000,
+    "items_listed_as_read": 5,
+    "proof_bytes": 138966,
+    "saved_copy": "scopes/us-tn/work/access/apcb-permits.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://apcb.org/businesses/",
+     "date": "2026-12-10T13:27:27",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "apcb-permits"
+    },
+    {
+     "url": "apcb.org/businesses",
+     "date": "2026-12-10T13:27:28",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "6 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "apcb-permits"
+    }
+   ],
+   "worked_via": "a harvester script (6 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "A person sends a Tennessee Public Records Act request to the Chattanooga-Hamilton County Air Pollution Control Bureau only if a Hamilton County lead appears. No script can file a request.",
+   "depends_on": [],
+   "date": "2026-12-10T13:27:28"
+  },
+  {
+   "source_id": "apcb-notices",
+   "source_name": "Chattanooga-Hamilton County Air Pollution Control Bureau public notices",
+   "address": "https://apcb.org/public-notice-announcements/",
+   "role": "permit_notices",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 6,
+    "bytes_saved": 24000,
+    "items_listed_as_read": 3,
+    "proof_bytes": 126986,
+    "saved_copy": "scopes/us-tn/work/access/apcb-notices.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://apcb.org/public-notice-announcements/",
+     "date": "2026-12-10T13:27:28",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "apcb-notices"
+    },
+    {
+     "url": "apcb.org/public-notice-announcements",
+     "date": "2026-12-10T13:27:28",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "6 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "apcb-notices"
+    }
+   ],
+   "worked_via": "a harvester script (6 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:27:28"
+  },
+  {
+   "source_id": "nashville-air-permits",
+   "source_name": "Metro Nashville Public Health Department Pollution Control: air permits (Davidson County issues its own)",
+   "address": "https://www.nashville.gov/departments/health/environmental-health/air-pollution-control",
+   "role": "permit_record",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 6,
+    "bytes_saved": 24000,
+    "items_listed_as_read": 4,
+    "proof_bytes": 96682,
+    "saved_copy": "scopes/us-tn/work/access/nashville-air-permits.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.nashville.gov/departments/health/environmental-health/air-pollution-control",
+     "date": "2026-12-10T13:27:28",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "nashville-air-permits"
+    },
+    {
+     "url": "nashville.gov/departments/health/environmental-health/air-pollution-control",
+     "date": "2026-12-10T13:27:29",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "6 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "nashville-air-permits"
+    }
+   ],
+   "worked_via": "a harvester script (6 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "A person sends a Tennessee Public Records Act request to Metro Public Health Pollution Control (2500 Charlotte Avenue, Nashville) only if a Davidson County lead appears.",
+   "depends_on": [],
+   "date": "2026-12-10T13:27:29"
+  },
+  {
+   "source_id": "nashville-air-notices",
+   "source_name": "Metro Nashville Public Health public notices for air permits",
+   "address": "https://www.nashville.gov/departments/health/news",
+   "role": "permit_notices",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 6,
+    "bytes_saved": 24000,
+    "items_listed_as_read": 4,
+    "proof_bytes": 106748,
+    "saved_copy": "scopes/us-tn/work/access/nashville-air-notices.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.nashville.gov/departments/health/news/public-notice-applications-construct-or-modify-air-pollution-source-104",
+     "date": "2026-12-10",
+     "route": "fetch_ladder",
+     "result": "partial",
+     "detail": "The Nashville construction notice pages load but the attached source lists were not read.",
+     "origin": "attempt:hand",
+     "source_id": "nashville-air-notices"
+    },
+    {
+     "url": "https://www.nashville.gov/departments/health/news",
+     "date": "2026-12-10T13:27:29",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "nashville-air-notices"
+    },
+    {
+     "url": "nashville.gov/departments/health/news",
+     "date": "2026-12-10T13:27:31",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "6 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "nashville-air-notices"
+    }
+   ],
+   "worked_via": "a harvester script (6 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:27:31"
+  },
+  {
+   "source_id": "tva-nepa",
+   "source_name": "TVA environmental reviews (National Environmental Policy Act record): notice of intent, scoping, draft and final environmental impact statements and assessments, records of decision for every new gas project",
+   "address": "https://www.tva.com/environment/environmental-stewardship/environmental-reviews",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 9,
+    "bytes_saved": 1568218,
+    "items_listed_as_read": 4,
+    "proof_bytes": 266283,
+    "saved_copy": "scopes/us-tn/work/access/tva-nepa.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.tva.com/environment/environmental-stewardship/environmental-reviews",
+     "date": "2026-12-10T13:27:31",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route cf_impersonate",
+     "origin": "access_proof",
+     "source_id": "tva-nepa"
+    },
+    {
+     "url": "tva.com/environment/environmental-stewardship/environmental-reviews",
+     "date": "2026-12-10T13:27:32",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "9 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "tva-nepa"
+    }
+   ],
+   "worked_via": "a harvester script (9 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:27:32"
+  },
+  {
+   "source_id": "tva-irp-final",
+   "source_name": "TVA Final 2026 Integrated Resource Plan (approved by the Board in August 2026: 11 to 32 GW of new capacity needed through 2040, gas and storage first)",
+   "address": "https://www.tva.com/environment/final-2026-integrated-resource-plan",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 6,
+    "bytes_saved": 24000,
+    "items_listed_as_read": 2,
+    "proof_bytes": 207122,
+    "saved_copy": "scopes/us-tn/work/access/tva-irp-final.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.tva.com/environment/final-2026-integrated-resource-plan",
+     "date": "2026-12-10T13:27:32",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route cf_impersonate",
+     "origin": "access_proof",
+     "source_id": "tva-irp-final"
+    },
+    {
+     "url": "tva.com/environment/final-2026-integrated-resource-plan",
+     "date": "2026-12-10T13:27:32",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "6 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "tva-irp-final"
+    }
+   ],
+   "worked_via": "a harvester script (6 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:27:32"
+  },
+  {
+   "source_id": "tva-irp-draft",
+   "source_name": "TVA Draft 2025 Integrated Resource Plan and the preliminary 2026 plan (the earlier drafts the plan page links)",
+   "address": "https://www.tva.com/environment/integrated-resource-plan",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 6,
+    "bytes_saved": 24000,
+    "items_listed_as_read": 2,
+    "proof_bytes": 220569,
+    "saved_copy": "scopes/us-tn/work/access/tva-irp-draft.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.tva.com/environment/draft-2025-integrated-resource-plan",
+     "date": "2026-12-10T13:27:32",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route cf_impersonate",
+     "origin": "access_proof",
+     "source_id": "tva-irp-draft"
+    },
+    {
+     "url": "https://www.tva.com/environment/integrated-resource-plan",
+     "date": "2026-12-10T13:27:32",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route cf_impersonate",
+     "origin": "access_proof",
+     "source_id": "tva-irp-draft"
+    },
+    {
+     "url": "tva.com/environment/draft-2025-integrated-resource-plan",
+     "date": "2026-12-10T13:27:34",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "6 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "tva-irp-draft"
+    }
+   ],
+   "worked_via": "a harvester script (6 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:27:34"
+  },
+  {
+   "source_id": "tva-board",
+   "source_name": "TVA Board of Directors meetings: agendas, presentations, minutes, board actions",
+   "address": "https://www.tva.com/about-tva/our-leadership/board-of-directors",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 6,
+    "bytes_saved": 24000,
+    "items_listed_as_read": 6,
+    "proof_bytes": 185411,
+    "saved_copy": "scopes/us-tn/work/access/tva-board.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.tva.com/board",
+     "date": "2026-12-10T08:37:29-05:00",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "HTTP 200, 180175 chars, title 'Board of Directors'; notes ['cf_impersonate']",
+     "origin": "attempt:stage-a us-tn",
+     "source_id": "tva-board"
+    },
+    {
+     "url": "https://www.tva.com/about-tva/our-leadership/board-of-directors/meetings-archive/2024/08/22/default-calendar/tva-board-meeting---august-22--2024",
+     "date": "2026-12-10T13:27:25",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 404",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.tva.com/about-tva/our-leadership/board-of-directors",
+     "date": "2026-12-10T13:27:34",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route cf_impersonate",
+     "origin": "access_proof",
+     "source_id": "tva-board"
+    },
+    {
+     "url": "tva.com/about-tva/our-leadership/board-of-directors",
+     "date": "2026-12-10T13:27:34",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "6 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "tva-board"
+    },
+    {
+     "url": "https://www.tva.com/about-tva/our-leadership/board-of-directors/meetings-archive/2024/08/22/default-calendar/tva-board-meeting---august-22--2024",
+     "date": "2026-12-10T13:27:25",
+     "route": "wayback",
+     "result": "ok",
+     "detail": "1 saved copies",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.tva.com/about-tva/our-leadership/board-of-directors/meetings-archive/2024/08/22/default-calendar/tva-board-meeting---august-22--2024",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: dead: Existing link kept, not dropped. The live page fails after fetch.py. The Wayback copies of November 2024, January 2025 and June 2025 load but the meeting recap does not name Cheatham County; it covers nuclear funding, a rate increase and solar. The status now rests on the August 2026 board paper, FOX 17, the Nashville Focal and the Southern Environmental Law Center.",
+     "origin": "shard",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "a harvester script (6 documents saved; access_check: access proof sample)",
+   "archive": {
+    "wayback": {
+     "result": "ok",
+     "date": "2026-12-10T13:27:25",
+     "detail": "1 saved copies"
+    }
+   },
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:27:34"
+  },
+  {
+   "source_id": "tva-newsroom",
+   "source_name": "TVA newsroom and investor relations (news releases, 10-K and 10-Q generation project tables)",
+   "address": "https://www.tva.com/newsroom",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 6,
+    "bytes_saved": 24000,
+    "items_listed_as_read": 3,
+    "proof_bytes": 198805,
+    "saved_copy": "scopes/us-tn/work/access/tva-newsroom.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.tva.com/newsroom/articles/tva-approves-retirement-of-cumberland-replacement-of-one-unit-with-natural-gas",
+     "date": "2026-12-10T13:27:25",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 404",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.tva.com/newsroom",
+     "date": "2026-12-10T13:27:34",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route cf_impersonate",
+     "origin": "access_proof",
+     "source_id": "tva-newsroom"
+    },
+    {
+     "url": "tva.com/newsroom",
+     "date": "2026-12-10T13:27:34",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "6 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "tva-newsroom"
+    },
+    {
+     "url": "https://www.tva.com/newsroom/articles/tva-approves-retirement-of-cumberland-replacement-of-one-unit-with-natural-gas",
+     "date": "2026-12-10T13:27:25",
+     "route": "wayback",
+     "result": "ok",
+     "detail": "1 saved copies",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.tva.com/newsroom/articles/tva-approves-retirement-of-cumberland-replacement-of-one-unit-with-natural-gas",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: dead: HTTP 404 live after fetch.py. The Wayback copy of April 25, 2025 loads and says TVA will build a 1,450-megawatt combined cycle plant on the Cumberland reservation to be in operation by 2026; it gives no per-unit figure, so it does not show 777.8 MW. That saved copy is logged below.",
+     "origin": "shard",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "a harvester script (6 documents saved; access_check: access proof sample)",
+   "archive": {
+    "wayback": {
+     "result": "ok",
+     "date": "2026-12-10T13:27:25",
+     "detail": "1 saved copies"
+    }
+   },
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:27:34"
+  },
+  {
+   "source_id": "tva-sec",
+   "source_name": "TVA filings with the SEC (10-K, 10-Q, 8-K: construction in progress and new generation project tables)",
+   "address": "https://data.sec.gov/submissions/CIK0001376986.json",
+   "role": "",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 6,
+    "bytes_saved": 24000,
+    "items_listed_as_read": 2,
+    "proof_bytes": 60969,
+    "saved_copy": "scopes/us-tn/work/access/tva-sec.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://data.sec.gov/submissions/CIK0001376986.json",
+     "date": "2026-12-10T13:27:34",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route sec_declared_ua",
+     "origin": "access_proof",
+     "source_id": "tva-sec"
+    },
+    {
+     "url": "data.sec.gov/submissions/cik0001376986.json",
+     "date": "2026-12-10T13:27:35",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "6 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "tva-sec"
+    }
+   ],
+   "worked_via": "a harvester script (6 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:27:35"
+  },
+  {
+   "source_id": "tva-queue-lbnl",
+   "source_name": "TVA generator interconnection queue, as read from the Berkeley Lab Queued Up file (the TVA queue itself sits behind an OATI sign-in)",
+   "address": "https://emp.lbl.gov/queues",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 6,
+    "bytes_saved": 24000,
+    "items_listed_as_read": 2,
+    "proof_bytes": 50765,
+    "saved_copy": "scopes/us-tn/work/access/tva-queue-lbnl.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://emp.lbl.gov/queues",
+     "date": "2026-12-10T13:27:35",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route cf_impersonate",
+     "origin": "access_proof",
+     "source_id": "tva-queue-lbnl"
+    },
+    {
+     "url": "emp.lbl.gov/queues",
+     "date": "2026-12-10T13:27:35",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "6 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "tva-queue-lbnl"
+    },
+    {
+     "url": "https://www.courtlistener.com/docket/74864857/x/",
+     "date": "2026-12-10",
+     "route": "other_copy",
+     "result": "partial",
+     "detail": "The August 31, 2026 Kingston order is sealed and is not on CourtListener, so its content was read from the Sixth Circuit opinion.",
+     "origin": "attempt:tn-records-queues",
+     "source_id": "tva-queue-lbnl"
+    }
+   ],
+   "worked_via": "a harvester script (6 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [
+    {
+     "url": "https://www.courtlistener.com/docket/74864857/x/",
+     "date": "2026-12-10",
+     "route": "other_copy",
+     "result": "partial",
+     "detail": "The August 31, 2026 Kingston order is sealed and is not on CourtListener, so its content was read from the Sixth Circuit opinion.",
+     "origin": "attempt:tn-records-queues",
+     "source_id": "tva-queue-lbnl"
+    }
+   ],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:27:35"
+  },
+  {
+   "source_id": "tva-oasis",
+   "source_name": "TVA OASIS (OATI): generator interconnection queue and study reports",
+   "address": "https://www.oasis.oati.com/TVA/",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 6,
+    "bytes_saved": 2658,
+    "items_listed_as_read": 2,
+    "proof_bytes": 443,
+    "saved_copy": "scopes/us-tn/work/access/tva-oasis.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.oasis.oati.com/tva/index.html",
+     "date": "2026-12-10T08:42:06-05:00",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "HTTP 200, 455 chars, title 'OATI OASIS'; notes ['insecure_tls']",
+     "origin": "attempt:stage-a us-tn",
+     "source_id": "tva-oasis"
+    },
+    {
+     "url": "https://www.oasis.oati.com/woa/docs/TVA/TVADocs/",
+     "date": "2026-12-10T08:42:06-05:00",
+     "route": "fetch_ladder",
+     "result": "partial",
+     "detail": "HTTP 200, 0 chars, title '-'; notes ['insecure_tls']",
+     "origin": "attempt:stage-a us-tn",
+     "source_id": "tva-oasis"
+    },
+    {
+     "url": "https://www.oasis.oati.com/woa/docs/TVA/TVAdocs/OASIS_CurrentQueue.pdf",
+     "date": "2026-12-10T13:27:25",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 404",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.oasis.oati.com/TVA/",
+     "date": "2026-12-10T13:27:37",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "status 200",
+     "origin": "fetch_failures",
+     "source_id": ""
+    },
+    {
+     "url": "oasis.oati.com/tva",
+     "date": "2026-12-10T13:27:37",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "6 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "tva-oasis"
+    },
+    {
+     "url": "https://web.archive.org/web/20240617030212/https://www.oasis.oati.com/woa/docs/TVA/TVAdocs/OASIS_CurrentQueue.pdf",
+     "date": "2026-12-10",
+     "route": "wayback",
+     "result": "partial",
+     "detail": "Wayback holds TVA's own queue dated May 20, 2024, which was read in full; no newer saved copy exists.",
+     "origin": "attempt:tn-records-queues",
+     "source_id": "tva-oasis"
+    },
+    {
+     "url": "http://web.archive.org/cdx/search/cdx?url=oasis.oati.com/tva*",
+     "date": "2026-12-10T09:11:17-05:00",
+     "route": "wayback",
+     "result": "partial",
+     "detail": "Wayback holds only 2012-2014 copies of the OASIS login stub, no queue table",
+     "origin": "attempt:stage-a us-tn",
+     "source_id": "tva-oasis"
+    },
+    {
+     "url": "https://www.oasis.oati.com/woa/docs/TVA/TVAdocs/OASIS_CurrentQueue.pdf",
+     "date": "2026-12-10T13:27:25",
+     "route": "wayback",
+     "result": "ok",
+     "detail": "1 saved copies",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+     "date": "2026-12-10",
+     "route": "other_copy",
+     "result": "ok",
+     "detail": "The Berkeley Lab queue workbook carries every TVA row through December 24, 2025 and was read in full.",
+     "origin": "attempt:tn-records-queues",
+     "source_id": "tva-oasis"
+    },
+    {
+     "url": "https://www.oasis.oati.com/tva/index.html",
+     "date": "2026-12-10T09:11:17-05:00",
+     "route": "other_copy",
+     "result": "partial",
+     "detail": "The queue table is not public; the Berkeley Lab Queued Up file and the January 2025 posted TVA queue list are the public copies (route lbnl in queues.json)",
+     "origin": "attempt:stage-a us-tn",
+     "source_id": "tva-oasis"
+    },
+    {
+     "url": "https://www.oasis.oati.com/woa/docs/TVA/TVAdocs/OASIS_CurrentQueue.pdf",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: dead: The live address returns not found; Wayback copies were used.",
+     "origin": "shard",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "a harvester script (6 documents saved; access_check: access proof sample)",
+   "archive": {
+    "wayback": {
+     "result": "ok",
+     "date": "2026-12-10T13:27:25",
+     "detail": "1 saved copies"
+    }
+   },
+   "other_copies": [
+    {
+     "url": "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+     "date": "2026-12-10",
+     "route": "other_copy",
+     "result": "ok",
+     "detail": "The Berkeley Lab queue workbook carries every TVA row through December 24, 2025 and was read in full.",
+     "origin": "attempt:tn-records-queues",
+     "source_id": "tva-oasis"
+    },
+    {
+     "url": "https://www.oasis.oati.com/tva/index.html",
+     "date": "2026-12-10T09:11:17-05:00",
+     "route": "other_copy",
+     "result": "partial",
+     "detail": "The queue table is not public; the Berkeley Lab Queued Up file and the January 2025 posted TVA queue list are the public copies (route lbnl in queues.json)",
+     "origin": "attempt:stage-a us-tn",
+     "source_id": "tva-oasis"
+    }
+   ],
+   "human_wall": "A person with a TVA OASIS login (or a request to TVA Transmission Planning) exports the current generator interconnection queue table (queue number, MW, fuel, point of interconnection, county, status) so that requests filed after the Berkeley Lab file's cutoff can be answered. No script signs in.",
+   "depends_on": [],
+   "date": "2026-12-10T13:27:37"
+  },
+  {
+   "source_id": "tva-gi-peis",
+   "source_name": "TVA generator interconnection programmatic environmental impact statement (how TVA studies the queue)",
+   "address": "https://www.tva.com/environment/environmental-stewardship/environmental-reviews/nepa-detail/generator-interconnection-programmatic-environmental-impact-statement",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 6,
+    "bytes_saved": 24000,
+    "items_listed_as_read": 1,
+    "proof_bytes": 68289,
+    "saved_copy": "scopes/us-tn/work/access/tva-gi-peis.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.tva.com/environment/environmental-stewardship/environmental-reviews/nepa-detail/generator-interconnection-programmatic-environmental-impact-statement",
+     "date": "2026-12-10T13:27:37",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route cf_impersonate",
+     "origin": "access_proof",
+     "source_id": "tva-gi-peis"
+    },
+    {
+     "url": "tva.com/environment/environmental-stewardship/environmental-reviews/nepa-detail/generator-interconnection-programmatic-environmental-impact-statement",
+     "date": "2026-12-10T13:27:37",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "6 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "tva-gi-peis"
+    }
+   ],
+   "worked_via": "a harvester script (6 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:27:37"
+  },
+  {
+   "source_id": "irp-plans",
+   "source_name": "Tennessee resource plans: TVA (the only planning utility for the 17 plants), Memphis Light, Gas and Water's own supply plan, and what the local power companies publish",
+   "address": "https://www.mlgw.com/images/content/files/pdf/MLGW-IRP-Final-Report_Siemens-PTI_R108-20.pdf",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 7,
+    "bytes_saved": 105368374,
+    "items_listed_as_read": 3,
+    "proof_bytes": 17560729,
+    "saved_copy": "scopes/us-tn/work/access/irp-plans.pdf"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.mlgw.com/about/PowerSupplyAlternativesIRP",
+     "date": "2026-12-10",
+     "route": "fetch_ladder",
+     "result": "partial",
+     "detail": "The live page returns MLGW's error page on 2026-12-10, so the plan list could not be read from it.",
+     "origin": "attempt:hand",
+     "source_id": "irp-plans"
+    },
+    {
+     "url": "https://www.mlgw.com/IRP",
+     "date": "2026-12-10T09:01:46",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "status 200",
+     "origin": "fetch_failures",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.mlgw.com/images/content/files/pdf/MLGW-IRP-Final-Report_Siemens-PTI_R108-20.pdf",
+     "date": "2026-12-10T13:27:37",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "irp-plans"
+    },
+    {
+     "url": "mlgw.com/images/content/files/pdf/mlgw-irp-final-report_siemens-pti_r108-20.pdf",
+     "date": "2026-12-10T13:27:43",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "7 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "irp-plans"
+    },
+    {
+     "url": "https://web.archive.org/web/20250901164323/https://www.mlgw.com/about/PowerSupplyAlternativesIRP",
+     "date": "2026-12-10",
+     "route": "wayback",
+     "result": "ok",
+     "detail": "The September 2025 saved copy lists every MLGW plan document; the newest plan is the 2020 Siemens report and none is later.",
+     "origin": "attempt:hand",
+     "source_id": "irp-plans"
+    }
+   ],
+   "worked_via": "a harvester script (7 documents saved; access_check: access proof sample)",
+   "archive": {
+    "wayback": {
+     "result": "ok",
+     "date": "2026-12-10",
+     "detail": "The September 2025 saved copy lists every MLGW plan document; the newest plan is the 2020 Siemens report and none is later."
+    }
+   },
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:27:43"
+  },
+  {
+   "source_id": "mlgw-board",
+   "source_name": "Memphis Light, Gas and Water board and supply materials (the xAI power supply position, local generation)",
+   "address": "https://www.mlgw.com/about",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 5,
+    "bytes_saved": 20000,
+    "items_listed_as_read": 2,
+    "proof_bytes": 39222,
+    "saved_copy": "scopes/us-tn/work/access/mlgw-board.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.mlgw.com/about",
+     "date": "2026-12-10T13:27:43",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "mlgw-board"
+    },
+    {
+     "url": "mlgw.com/about",
+     "date": "2026-12-10T13:27:44",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "5 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "mlgw-board"
+    }
+   ],
+   "worked_via": "a harvester script (5 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:27:44"
+  },
+  {
+   "source_id": "local-records",
+   "source_name": "City, county and township planning records (agendas, packets, minutes, rezonings, special use permits, development agreements, tax abatements, industrial development boards)",
+   "address": "https://www.memphistn.gov/city-council-meeting-agenda",
+   "role": "local_records",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 28,
+    "bytes_saved": 90922276,
+    "items_listed_as_read": 8,
+    "proof_bytes": 328987,
+    "saved_copy": "scopes/us-tn/work/access/local-records.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://memphistn.gov/city-council-meeting-agenda/",
+     "date": "2026-12-10T13:27:44",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route cf_impersonate",
+     "origin": "access_proof",
+     "source_id": "local-records"
+    },
+    {
+     "url": "https://www.shelbycountytn.gov/Archive.aspx",
+     "date": "2026-12-10",
+     "route": "site_api",
+     "result": "ok",
+     "detail": "The Shelby County Archive Center works and gave the December 3, 2026 Land Use Control Board agenda, which has only a data center zoning text amendment.",
+     "origin": "attempt:tn-records-queues",
+     "source_id": "local-records"
+    },
+    {
+     "url": "memphistn.gov/city-council-meeting-agenda",
+     "date": "2026-12-10T13:27:47",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "28 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "local-records"
+    },
+    {
+     "url": "https://www.stewartcogov.com/",
+     "date": "2026-12-10",
+     "route": "search",
+     "result": "ok",
+     "detail": "A search found the real Stewart County site stewartcogov.com, whose calendar and commission meetings file load and show no gas plant items.",
+     "origin": "attempt:tn-records-queues",
+     "source_id": "local-records"
+    },
+    {
+     "url": "https://haywoodtn.gov/news/",
+     "date": "2026-12-10",
+     "route": "search",
+     "result": "ok",
+     "detail": "A search found the real Haywood County site haywoodtn.gov, whose news page loads and has no turbine items.",
+     "origin": "attempt:tn-records-queues",
+     "source_id": "local-records"
+    }
+   ],
+   "worked_via": "a harvester script (28 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "Stewart County and Cumberland City, Haywood County, Chattanooga and Hamilton County planning, Warren County and the smaller industrial development boards post no agendas a script could reach (the county sites did not connect on 2026-12-10). A person asks each clerk or industrial development board for the 2025 and 2026 agendas and any data center or power plant application, using the draft in drafts_for_baird.md.",
+   "depends_on": [],
+   "date": "2026-12-10T13:27:47"
+  },
+  {
+   "source_id": "nashville-legistar",
+   "source_name": "Metro Nashville Legistar web API (council, planning commission and zoning appeals meetings with agenda and minutes files)",
+   "address": "https://webapi.legistar.com/v1/nashville/bodies",
+   "role": "local_records",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 6,
+    "bytes_saved": 21748,
+    "items_listed_as_read": 1,
+    "proof_bytes": 11776,
+    "saved_copy": "scopes/us-tn/work/access/nashville-legistar.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://nashville.legistar.com/Calendar.aspx",
+     "date": "2026-12-10T08:42:41-05:00",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "HTTP 200, 1068338 chars, title 'Metropolitan Nashville and Davidson County, TN - Meeting Calendar'; notes []",
+     "origin": "attempt:stage-a us-tn",
+     "source_id": "nashville-legistar"
+    },
+    {
+     "url": "https://webapi.legistar.com/v1/nashville/events?$top=3&$orderby=EventDate%20desc",
+     "date": "2026-12-10T09:11:47",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "status 200",
+     "origin": "fetch_failures",
+     "source_id": ""
+    },
+    {
+     "url": "https://webapi.legistar.com/v1/nashville/bodies",
+     "date": "2026-12-10T13:27:45",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route cf_impersonate",
+     "origin": "access_proof",
+     "source_id": "nashville-legistar"
+    },
+    {
+     "url": "webapi.legistar.com/v1/nashville/bodies",
+     "date": "2026-12-10T13:27:46",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "6 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "nashville-legistar"
+    }
+   ],
+   "worked_via": "a harvester script (6 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:27:46"
+  },
+  {
+   "source_id": "shelby-agenda-center",
+   "source_name": "Shelby County government Agenda Center (county commission and committees)",
+   "address": "https://www.shelbycountytn.gov/AgendaCenter",
+   "role": "local_records",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 6,
+    "bytes_saved": 24012,
+    "items_listed_as_read": 2,
+    "proof_bytes": 127353,
+    "saved_copy": "scopes/us-tn/work/access/shelby-agenda-center.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.shelbycountytn.gov/AgendaCenter",
+     "date": "2026-12-10T13:27:46",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route cf_impersonate",
+     "origin": "access_proof",
+     "source_id": "shelby-agenda-center"
+    },
+    {
+     "url": "https://www.shelbycountytn.gov/AgendaCenter/UpdateCategoryList?year=2026&catID=1",
+     "date": "2026-12-10T09:11:17-05:00",
+     "route": "site_api",
+     "result": "fail",
+     "detail": "Category list calls for catID 1 to 40 return 404; the page holds no categories",
+     "origin": "attempt:stage-a us-tn",
+     "source_id": "shelby-agenda-center"
+    },
+    {
+     "url": "shelbycountytn.gov/agendacenter",
+     "date": "2026-12-10T13:27:46",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "6 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "shelby-agenda-center"
+    }
+   ],
+   "worked_via": "a harvester script (6 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:27:46"
+  },
+  {
+   "source_id": "local-memphis-council",
+   "source_name": "Memphis City Council agendas and documents (planning and zoning committee packets carry the Land Use Control Board recommendations)",
+   "address": "https://www.memphistn.gov/city-council-meeting-agenda",
+   "role": "local_records",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 1,
+    "proof_bytes": 328987,
+    "saved_copy": "scopes/us-tn/work/access/local-memphis-council.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://memphistn.gov/city-council-meeting-agenda/",
+     "date": "2026-12-10T13:27:46",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route cf_impersonate",
+     "origin": "access_proof",
+     "source_id": "local-memphis-council"
+    },
+    {
+     "url": "https://www.memphistn.gov/city-council-meeting-agenda",
+     "date": "2026-12-10",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "1 items listed as read in the run's answers",
+     "origin": "coverage",
+     "source_id": "local-memphis-council"
+    }
+   ],
+   "worked_via": "the fetch ladder (route cf_impersonate)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:27:46"
+  },
+  {
+   "source_id": "local-brownsville",
+   "source_name": "City of Brownsville (Lagoon Creek, Brownsville Peaking, Memphis Regional Megasite)",
+   "address": "https://www.brownsvilletn.gov/",
+   "role": "local_records",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 6,
+    "bytes_saved": 24000,
+    "items_listed_as_read": 1,
+    "proof_bytes": 40480,
+    "saved_copy": "scopes/us-tn/work/access/local-brownsville.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.brownsvilletn.gov/",
+     "date": "2026-12-10T13:27:47",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route cf_impersonate",
+     "origin": "access_proof",
+     "source_id": "local-brownsville"
+    },
+    {
+     "url": "brownsvilletn.gov",
+     "date": "2026-12-10T13:27:47",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "6 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "local-brownsville"
+    }
+   ],
+   "worked_via": "a harvester script (6 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:27:47"
+  },
+  {
+   "source_id": "local-cheatham",
+   "source_name": "Cheatham County government (Cheatham County Generation Site)",
+   "address": "https://www.cheathamcountytn.gov/",
+   "role": "local_records",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 18,
+    "bytes_saved": 1461002,
+    "items_listed_as_read": 1,
+    "proof_bytes": 16379,
+    "saved_copy": "scopes/us-tn/work/access/local-cheatham.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.cheathamcountytn.gov/",
+     "date": "2026-12-10T13:27:47",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "local-cheatham"
+    },
+    {
+     "url": "cheathamcountytn.gov",
+     "date": "2026-12-10T13:27:48",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "18 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "local-cheatham"
+    }
+   ],
+   "worked_via": "a harvester script (18 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:27:48"
+  },
+  {
+   "source_id": "local-weakley",
+   "source_name": "Weakley County (Gleason)",
+   "address": "https://www.weakleycountytn.gov/",
+   "role": "local_records",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 21,
+    "bytes_saved": 4246172,
+    "items_listed_as_read": 1,
+    "proof_bytes": 117235,
+    "saved_copy": "scopes/us-tn/work/access/local-weakley.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.weakleycountytn.gov/",
+     "date": "2026-12-10T13:27:48",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "local-weakley"
+    },
+    {
+     "url": "weakleycountytn.gov",
+     "date": "2026-12-10T13:27:49",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "21 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "local-weakley"
+    }
+   ],
+   "worked_via": "a harvester script (21 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:27:49"
+  },
+  {
+   "source_id": "local-hawkins",
+   "source_name": "Hawkins County (John Sevier)",
+   "address": "https://www.hawkinscountytn.gov/",
+   "role": "local_records",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 21,
+    "bytes_saved": 43705309,
+    "items_listed_as_read": 1,
+    "proof_bytes": 20184,
+    "saved_copy": "scopes/us-tn/work/access/local-hawkins.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.hawkinscountytn.gov/",
+     "date": "2026-12-10T13:27:49",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "local-hawkins"
+    },
+    {
+     "url": "hawkinscountytn.gov",
+     "date": "2026-12-10T13:27:49",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "21 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "local-hawkins"
+    }
+   ],
+   "worked_via": "a harvester script (21 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:27:49"
+  },
+  {
+   "source_id": "local-humphreys",
+   "source_name": "Humphreys County (Johnsonville)",
+   "address": "https://www.humphreyscountytn.gov/",
+   "role": "local_records",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 19,
+    "bytes_saved": 1292814,
+    "items_listed_as_read": 1,
+    "proof_bytes": 13547,
+    "saved_copy": "scopes/us-tn/work/access/local-humphreys.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.humphreyscountytn.gov/",
+     "date": "2026-12-10T13:27:49",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "local-humphreys"
+    },
+    {
+     "url": "humphreyscountytn.gov",
+     "date": "2026-12-10T13:27:50",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "19 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "local-humphreys"
+    }
+   ],
+   "worked_via": "a harvester script (19 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:27:50"
+  },
+  {
+   "source_id": "local-roane",
+   "source_name": "Roane County (Kingston)",
+   "address": "https://www.roanecountytn.gov/",
+   "role": "local_records",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 8,
+    "bytes_saved": 12642354,
+    "items_listed_as_read": 1,
+    "proof_bytes": 156207,
+    "saved_copy": "scopes/us-tn/work/access/local-roane.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.roanecountytn.gov/",
+     "date": "2026-12-10T13:27:50",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "local-roane"
+    },
+    {
+     "url": "roanecountytn.gov",
+     "date": "2026-12-10T13:27:52",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "8 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "local-roane"
+    }
+   ],
+   "worked_via": "a harvester script (8 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:27:52"
+  },
+  {
+   "source_id": "local-bradley",
+   "source_name": "Bradley County (Project River)",
+   "address": "https://www.bradleycountytn.gov/",
+   "role": "local_records",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 6,
+    "bytes_saved": 24000,
+    "items_listed_as_read": 2,
+    "proof_bytes": 71345,
+    "saved_copy": "scopes/us-tn/work/access/local-bradley.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.bradleycountytn.gov/",
+     "date": "2026-12-10T13:27:52",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route no_ua_retry",
+     "origin": "access_proof",
+     "source_id": "local-bradley"
+    },
+    {
+     "url": "bradleycountytn.gov",
+     "date": "2026-12-10T13:27:53",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "6 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "local-bradley"
+    }
+   ],
+   "worked_via": "a harvester script (6 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:27:53"
+  },
+  {
+   "source_id": "local-cleveland",
+   "source_name": "City of Cleveland (Project River)",
+   "address": "https://www.clevelandtn.gov/",
+   "role": "local_records",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 14,
+    "bytes_saved": 5474054,
+    "items_listed_as_read": 2,
+    "proof_bytes": 165213,
+    "saved_copy": "scopes/us-tn/work/access/local-cleveland.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.clevelandtn.gov/",
+     "date": "2026-12-10T13:27:53",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "local-cleveland"
+    },
+    {
+     "url": "clevelandtn.gov",
+     "date": "2026-12-10T13:27:54",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "14 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "local-cleveland"
+    }
+   ],
+   "worked_via": "a harvester script (14 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:27:54"
+  },
+  {
+   "source_id": "local-hamilton",
+   "source_name": "Hamilton County government",
+   "address": "https://www.hamiltontn.gov/",
+   "role": "local_records",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 16,
+    "bytes_saved": 28205951,
+    "items_listed_as_read": 1,
+    "proof_bytes": 42094,
+    "saved_copy": "scopes/us-tn/work/access/local-hamilton.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.hamiltontn.gov/",
+     "date": "2026-12-10T13:27:54",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "local-hamilton"
+    },
+    {
+     "url": "hamiltontn.gov",
+     "date": "2026-12-10T13:27:55",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "16 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "local-hamilton"
+    }
+   ],
+   "worked_via": "a harvester script (16 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:27:55"
+  },
+  {
+   "source_id": "local-knox-commission",
+   "source_name": "Knox County Commission",
+   "address": "https://www.knoxcounty.org/commission/",
+   "role": "local_records",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 7,
+    "bytes_saved": 27019,
+    "items_listed_as_read": 1,
+    "proof_bytes": 136519,
+    "saved_copy": "scopes/us-tn/work/access/local-knox-commission.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.knoxcounty.org/commission/",
+     "date": "2026-12-10T13:27:55",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "local-knox-commission"
+    },
+    {
+     "url": "https://commission.knoxcountytn.gov/",
+     "date": "2026-12-10T13:27:55",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "local-knox-commission"
+    },
+    {
+     "url": "https://www.knoxcounty.org/commission/",
+     "date": "2026-12-10",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "1 items listed as read in the run's answers",
+     "origin": "coverage",
+     "source_id": "local-knox-commission"
+    },
+    {
+     "url": "commission.knoxcountytn.gov",
+     "date": "2026-12-10T13:27:56",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "7 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "local-knox-commission"
+    }
+   ],
+   "worked_via": "a harvester script (7 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:27:56"
+  },
+  {
+   "source_id": "local-sumner",
+   "source_name": "Sumner County (Gallatin)",
+   "address": "https://www.sumnercountytn.gov/",
+   "role": "local_records",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 6,
+    "bytes_saved": 24000,
+    "items_listed_as_read": 2,
+    "proof_bytes": 151978,
+    "saved_copy": "scopes/us-tn/work/access/local-sumner.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://sumnercountytn.gov/",
+     "date": "2026-12-10T13:27:56",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route no_ua_retry",
+     "origin": "access_proof",
+     "source_id": "local-sumner"
+    },
+    {
+     "url": "sumnercountytn.gov",
+     "date": "2026-12-10T13:27:58",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "6 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "local-sumner"
+    }
+   ],
+   "worked_via": "a harvester script (6 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:27:58"
+  },
+  {
+   "source_id": "local-gallatin",
+   "source_name": "City of Gallatin (Gallatin)",
+   "address": "https://www.gallatintn.gov/",
+   "role": "local_records",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 18,
+    "bytes_saved": 367823605,
+    "items_listed_as_read": 2,
+    "proof_bytes": 183492,
+    "saved_copy": "scopes/us-tn/work/access/local-gallatin.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.gallatintn.gov/",
+     "date": "2026-12-10T13:27:58",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "local-gallatin"
+    },
+    {
+     "url": "gallatintn.gov",
+     "date": "2026-12-10T13:27:58",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "18 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "local-gallatin"
+    }
+   ],
+   "worked_via": "a harvester script (18 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:27:58"
+  },
+  {
+   "source_id": "local-anderson",
+   "source_name": "Anderson County (Bull Run site)",
+   "address": "https://www.andersoncountytn.gov/",
+   "role": "local_records",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 17,
+    "bytes_saved": 11673757,
+    "items_listed_as_read": 1,
+    "proof_bytes": 97203,
+    "saved_copy": "scopes/us-tn/work/access/local-anderson.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.andersoncountytn.gov/",
+     "date": "2026-12-10T13:27:58",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route cf_impersonate",
+     "origin": "access_proof",
+     "source_id": "local-anderson"
+    },
+    {
+     "url": "andersoncountytn.gov",
+     "date": "2026-12-10T13:28:00",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "17 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "local-anderson"
+    }
+   ],
+   "worked_via": "a harvester script (17 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:28:00"
+  },
+  {
+   "source_id": "tn-sos",
+   "source_name": "Tennessee Secretary of State business search (owners of new project companies)",
+   "address": "https://tncab.tnsos.gov/business-entity-search",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 5,
+    "bytes_saved": 20000,
+    "items_listed_as_read": 2,
+    "proof_bytes": 254970,
+    "saved_copy": "scopes/us-tn/work/access/tn-sos.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://tncab.tnsos.gov/business-entity-search",
+     "date": "2026-12-10T13:28:00",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "tn-sos"
+    },
+    {
+     "url": "tncab.tnsos.gov/business-entity-search",
+     "date": "2026-12-10T13:28:00",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "5 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "tn-sos"
+    }
+   ],
+   "worked_via": "a harvester script (5 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:28:00"
+  },
+  {
+   "source_id": "epa-echo",
+   "source_name": "EPA ECHO air facility search (SIC 4911, 4931, 7374 in Tennessee)",
+   "address": "https://echodata.epa.gov/echo/air_rest_services.get_facilities?output=JSON&p_st=TN&p_sic=4911",
+   "role": "",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 6,
+    "bytes_saved": 1536,
+    "items_listed_as_read": 3,
+    "proof_bytes": 256,
+    "saved_copy": "scopes/us-tn/work/access/epa-echo.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://echodata.epa.gov/echo/air_rest_services.get_facilities?output=JSON&p_st=TN&p_sic=4911",
+     "date": "2026-12-10T13:28:00",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "epa-echo"
+    },
+    {
+     "url": "https://echodata.epa.gov/echo/air_rest_services.get_facilities?output=JSON&p_st=TN&p_fn=Tennessee%20Valley%20Authority",
+     "date": "2026-12-10",
+     "route": "site_api",
+     "result": "partial",
+     "detail": "The EPA ECHO air service lists 27 TVA facilities with industry codes and registry numbers but gives no equipment lists or permit documents.",
+     "origin": "attempt:hand",
+     "source_id": "epa-echo"
+    },
+    {
+     "url": "echodata.epa.gov/echo/air_rest_services.get_facilities?output=json&p_st=tn&p_sic=4911",
+     "date": "2026-12-10T13:28:01",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "6 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "epa-echo"
+    }
+   ],
+   "worked_via": "a harvester script (6 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:28:01"
+  },
+  {
+   "source_id": "epa-region4-title5",
+   "source_name": "EPA Region 4 Tennessee Clean Air Act permitting page and proposed Title V permits under review",
+   "address": "https://www.epa.gov/caa-permitting/clean-air-act-permitting-tennessee",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 6,
+    "bytes_saved": 24000,
+    "items_listed_as_read": 5,
+    "proof_bytes": 59276,
+    "saved_copy": "scopes/us-tn/work/access/epa-region4-title5.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.epa.gov/caa-permitting/clean-air-act-permitting-tennessee",
+     "date": "2026-12-10T13:28:01",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "epa-region4-title5"
+    },
+    {
+     "url": "epa.gov/caa-permitting/clean-air-act-permitting-tennessee",
+     "date": "2026-12-10T13:28:04",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "6 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "epa-region4-title5"
+    }
+   ],
+   "worked_via": "a harvester script (6 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:28:04"
+  },
+  {
+   "source_id": "eia-860m",
+   "source_name": "EIA-860M newest monthly generator file",
+   "address": "https://www.eia.gov/electricity/data/eia860m/",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 12,
+    "bytes_saved": 48000,
+    "items_listed_as_read": 2,
+    "proof_bytes": 93649,
+    "saved_copy": "scopes/us-tn/work/access/eia-860m.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/",
+     "date": "2026-12-10T13:28:04",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "eia-860m"
+    },
+    {
+     "url": "eia.gov/electricity/data/eia860m",
+     "date": "2026-12-10T13:28:05",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "12 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "eia-860m"
+    }
+   ],
+   "worked_via": "a harvester script (12 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:28:05"
+  },
+  {
+   "source_id": "data-centers",
+   "source_name": "Tennessee data center gas generation and backup fleets (xAI Colossus 1 and 2, the Southaven plant, the 2026 self-generation law, other large load sites)",
+   "address": "https://tennesseelookout.com/2026/04/28/tennessee-bill-gives-data-centers-ability-to-self-power-with-limited-regulation/",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 6,
+    "bytes_saved": 24000,
+    "items_listed_as_read": 3,
+    "proof_bytes": 238517,
+    "saved_copy": "scopes/us-tn/work/access/data-centers.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://tennesseelookout.com/2026/04/28/tennessee-bill-gives-data-centers-ability-to-self-power-with-limited-regulation/",
+     "date": "2026-12-10T13:28:04",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route cf_impersonate",
+     "origin": "access_proof",
+     "source_id": "data-centers"
+    },
+    {
+     "url": "tennesseelookout.com/2026/04/28/tennessee-bill-gives-data-centers-ability-to-self-power-with-limited-regulation",
+     "date": "2026-12-10T13:28:05",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "6 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "data-centers"
+    }
+   ],
+   "worked_via": "a harvester script (6 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:28:05"
+  },
+  {
+   "source_id": "captive-lng-sheet",
+   "source_name": "Captive LNG workbook rows for Tennessee",
+   "address": "https://www.eia.gov/",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 6,
+    "bytes_saved": 24000,
+    "items_listed_as_read": 1,
+    "proof_bytes": 48593,
+    "saved_copy": "scopes/us-tn/work/access/captive-lng-sheet.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.eia.gov/",
+     "date": "2026-12-10T13:28:05",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "captive-lng-sheet"
+    },
+    {
+     "url": "eia.gov",
+     "date": "2026-12-10T13:28:05",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "6 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "captive-lng-sheet"
+    }
+   ],
+   "worked_via": "a harvester script (6 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:28:05"
+  },
+  {
+   "source_id": "industrial-cogeneration",
+   "source_name": "Industrial cogeneration and captive plants in Tennessee (paper mills, chemical plants, Eastman Kingsport, universities)",
+   "address": "https://www.eia.gov/electricity/data/eia860m/",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 5,
+    "proof_bytes": 93649,
+    "saved_copy": "scopes/us-tn/work/access/industrial-cogeneration.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/",
+     "date": "2026-12-10T13:28:05",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "industrial-cogeneration"
+    }
+   ],
+   "worked_via": "the fetch ladder (route curl)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:28:05"
+  },
+  {
+   "source_id": "xai-record",
+   "source_name": "xAI Memphis records held by advocacy groups and courts (permit documents, appeals, notices of intent to sue)",
+   "address": "https://www.selc.org/press-releases/mississippi-regulators-rubber-stamp-air-permit-for-xai-power-plant-ignoring-overwhelming-public-pushback/",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 6,
+    "bytes_saved": 24036,
+    "items_listed_as_read": 3,
+    "proof_bytes": 132654,
+    "saved_copy": "scopes/us-tn/work/access/xai-record.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.selc.org/press-release/mississippi-regulators-rubber-stamp-air-permit-for-xai-power-plant-ignoring-overwhelming-public-pushback/",
+     "date": "2026-12-10T13:28:05",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "xai-record"
+    },
+    {
+     "url": "https://www.selc.org/press-releases/mississippi-regulators-rubber-stamp-air-permit-for-xai-power-plant-ignoring-overwhelming-public-pushback/",
+     "date": "2026-12-10T13:28:05",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "xai-record"
+    },
+    {
+     "url": "selc.org/press-release/mississippi-regulators-rubber-stamp-air-permit-for-xai-power-plant-ignoring-overwhelming-public-pushback",
+     "date": "2026-12-10T13:28:06",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "6 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "xai-record"
+    }
+   ],
+   "worked_via": "a harvester script (6 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:28:06"
+  },
+  {
+   "source_id": "tn-news",
+   "source_name": "Tennessee news for power plant and data center announcements (Tennessee Lookout, WPLN, Daily Memphian, Commercial Appeal, Knox News, Times Free Press, Utility Dive, Power Engineering)",
+   "address": "https://tennesseelookout.com/?s=gas+turbines",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 6,
+    "bytes_saved": 24000,
+    "items_listed_as_read": 3,
+    "proof_bytes": 249386,
+    "saved_copy": "scopes/us-tn/work/access/tn-news.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://tennesseelookout.com/?s=gas+turbines",
+     "date": "2026-12-10T13:28:06",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route cf_impersonate",
+     "origin": "access_proof",
+     "source_id": "tn-news"
+    },
+    {
+     "url": "tennesseelookout.com/?s=gas+turbines",
+     "date": "2026-12-10T13:28:07",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "6 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "tn-news"
+    }
+   ],
+   "worked_via": "a harvester script (6 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:28:07"
+  }
+ ],
+ "partial": [
+  {
+   "source_id": "",
+   "source_name": "cited page on actionnews5.com",
+   "address": "https://www.actionnews5.com/2025/12/30/health-department-clears-tva-build-6-gas-turbines-boxtown/",
+   "role": "",
+   "portal": false,
+   "section": "partial",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.actionnews5.com/2025/12/30/health-department-clears-tva-build-6-gas-turbines-boxtown/",
+     "date": "2026-12-10",
+     "route": "other_copy",
+     "result": "partial",
+     "detail": "TDEC viewer is behind a firewall and Shelby County posts no permit file. Read the TVA final environmental statement and the TVA annual report instead; both say the construction air permit was approved in December 2025. Permit file itself not read.",
+     "origin": "attempt:allen-agent",
+     "source_id": "Allen aeroderivative air permit (Shelby County Health Department)"
+    }
+   ],
+   "worked_via": "",
+   "archive": {},
+   "other_copies": [
+    {
+     "url": "https://www.actionnews5.com/2025/12/30/health-department-clears-tva-build-6-gas-turbines-boxtown/",
+     "date": "2026-12-10",
+     "route": "other_copy",
+     "result": "partial",
+     "detail": "TDEC viewer is behind a firewall and Shelby County posts no permit file. Read the TVA final environmental statement and the TVA annual report instead; both say the construction air permit was approved in December 2025. Permit file itself not read.",
+     "origin": "attempt:allen-agent",
+     "source_id": "Allen aeroderivative air permit (Shelby County Health Department)"
+    }
+   ],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10"
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on memphis.legistar.com",
+   "address": "https://memphis.legistar.com/Calendar.aspx",
+   "role": "",
+   "portal": false,
+   "section": "partial",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://memphis.legistar.com/Calendar.aspx",
+     "date": "2026-12-10T08:42:38-05:00",
+     "route": "fetch_ladder",
+     "result": "partial",
+     "detail": "HTTP 200, 19 chars, title '-'; notes []",
+     "origin": "attempt:stage-a us-tn",
+     "source_id": "memphis-council"
+    },
+    {
+     "url": "https://memphis.legistar.com/Calendar.aspx",
+     "date": "2026-12-10T08:44:30-05:00",
+     "route": "render",
+     "result": "partial",
+     "detail": "HTTP 200, 58 chars, title '-'; notes ['browser_render']",
+     "origin": "attempt:stage-a us-tn",
+     "source_id": "memphis-council"
+    }
+   ],
+   "worked_via": "",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T08:44:30-05:00"
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on mlgw.com",
+   "address": "https://www.mlgw.com/IRP",
+   "role": "",
+   "portal": false,
+   "section": "partial",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.mlgw.com/IRP",
+     "date": "2026-12-10T08:42:02-05:00",
+     "route": "fetch_ladder",
+     "result": "partial",
+     "detail": "HTTP 200, 28508 chars, title 'Memphis Light, Gas and Water - Error'; notes []",
+     "origin": "attempt:stage-a us-tn",
+     "source_id": "mlgw-irp"
+    }
+   ],
+   "worked_via": "",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T08:42:02-05:00"
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on shelbycountytn.legistar.com",
+   "address": "https://shelbycountytn.legistar.com/Calendar.aspx",
+   "role": "",
+   "portal": false,
+   "section": "partial",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://shelbycountytn.legistar.com/Calendar.aspx",
+     "date": "2026-12-10T08:42:38-05:00",
+     "route": "fetch_ladder",
+     "result": "partial",
+     "detail": "HTTP 200, 19 chars, title '-'; notes []",
+     "origin": "attempt:stage-a us-tn",
+     "source_id": "shelby-county-commission"
+    },
+    {
+     "url": "https://shelbycountytn.legistar.com/Calendar.aspx",
+     "date": "2026-12-10T08:44:46-05:00",
+     "route": "render",
+     "result": "partial",
+     "detail": "HTTP 200, 58 chars, title '-'; notes ['browser_render']",
+     "origin": "attempt:stage-a us-tn",
+     "source_id": "shelby-commission"
+    }
+   ],
+   "worked_via": "",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T08:44:46-05:00"
+  }
+ ],
+ "could_not_open": [
+  {
+   "source_id": "",
+   "source_name": "cited page on \"https:",
+   "address": "\"https://webapi.legistar.com/v1/clevelandtn/events?$top=3\"",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "\"https://webapi.legistar.com/v1/clevelandtn/events?$top=3\"",
+     "date": "2026-12-10T08:42:46-05:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 000, 0 chars, title '-'; notes []",
+     "origin": "attempt:stage-a us-tn",
+     "source_id": "cleveland-api"
+    },
+    {
+     "url": "\"https://webapi.legistar.com/v1/clevelandtn/events?$top=3\"",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "fail",
+     "detail": "Chrome load failed: ClearanceError: CDP Page.navigate: {'code': -32000, 'message': 'Cannot navigate to invalid URL'}",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "\"https://webapi.legistar.com/v1/clevelandtn/events?$top=3\"",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "na",
+     "detail": "no variants: the address has no scheme and host to vary",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "\"https://webapi.legistar.com/v1/clevelandtn/events?$top=3\"",
+     "date": "2026-12-10",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "the Wayback index has no copy of the address or of its path",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "\"https://webapi.legistar.com/v1/clevelandtn/events?$top=3\"",
+     "date": "2026-12-10",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "the Wayback index has no copy of the address or of its path"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)"
+    }
+   },
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T08:42:46-05:00",
+   "missing_routes": [
+    "site_api",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on \"https:",
+   "address": "\"https://webapi.legistar.com/v1/memphis/events?$top=3&$orderby=EventDate%20desc\"",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "\"https://webapi.legistar.com/v1/memphis/events?$top=3&$orderby=EventDate%20desc\"",
+     "date": "2026-12-10T08:42:46-05:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 000, 0 chars, title '-'; notes []",
+     "origin": "attempt:stage-a us-tn",
+     "source_id": "memphis-council-api"
+    },
+    {
+     "url": "\"https://webapi.legistar.com/v1/memphis/events?$top=3&$orderby=EventDate%20desc\"",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "fail",
+     "detail": "Chrome load failed: ClearanceError: CDP Page.navigate: {'code': -32000, 'message': 'Cannot navigate to invalid URL'}",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "\"https://webapi.legistar.com/v1/memphis/events?$top=3&$orderby=EventDate%20desc\"",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "na",
+     "detail": "no variants: the address has no scheme and host to vary",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "\"https://webapi.legistar.com/v1/memphis/events?$top=3&$orderby=EventDate%20desc\"",
+     "date": "2026-12-10",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "the Wayback index has no copy of the address or of its path",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "\"https://webapi.legistar.com/v1/memphis/events?$top=3&$orderby=EventDate%20desc\"",
+     "date": "2026-12-10",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "the Wayback index has no copy of the address or of its path"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)"
+    }
+   },
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T08:42:46-05:00",
+   "missing_routes": [
+    "site_api",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on \"https:",
+   "address": "\"https://webapi.legistar.com/v1/nashville/events?$top=3&$orderby=EventDate%20desc\"",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "\"https://webapi.legistar.com/v1/nashville/events?$top=3&$orderby=EventDate%20desc\"",
+     "date": "2026-12-10T08:42:46-05:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 000, 0 chars, title '-'; notes []",
+     "origin": "attempt:stage-a us-tn",
+     "source_id": "nashville-api"
+    },
+    {
+     "url": "\"https://webapi.legistar.com/v1/nashville/events?$top=3&$orderby=EventDate%20desc\"",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "fail",
+     "detail": "Chrome load failed: ClearanceError: CDP Page.navigate: {'code': -32000, 'message': 'Cannot navigate to invalid URL'}",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "\"https://webapi.legistar.com/v1/nashville/events?$top=3&$orderby=EventDate%20desc\"",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "na",
+     "detail": "no variants: the address has no scheme and host to vary",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "\"https://webapi.legistar.com/v1/nashville/events?$top=3&$orderby=EventDate%20desc\"",
+     "date": "2026-12-10",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "the Wayback index did not answer (lookup failed, try again later)",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "\"https://webapi.legistar.com/v1/nashville/events?$top=3&$orderby=EventDate%20desc\"",
+     "date": "2026-12-10",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "the Wayback index did not answer (lookup failed, try again later)"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)"
+    }
+   },
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T08:42:46-05:00",
+   "missing_routes": [
+    "site_api",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on \"https:",
+   "address": "\"https://webapi.legistar.com/v1/shelbycountytn/events?$top=3&$orderby=EventDate%20desc\"",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "\"https://webapi.legistar.com/v1/shelbycountytn/events?$top=3&$orderby=EventDate%20desc\"",
+     "date": "2026-12-10T08:42:46-05:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 000, 0 chars, title '-'; notes []",
+     "origin": "attempt:stage-a us-tn",
+     "source_id": "shelby-commission-api"
+    },
+    {
+     "url": "\"https://webapi.legistar.com/v1/shelbycountytn/events?$top=3&$orderby=EventDate%20desc\"",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "fail",
+     "detail": "retry next chase: the shared Chrome lock was held for over 2 minutes",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "\"https://webapi.legistar.com/v1/shelbycountytn/events?$top=3&$orderby=EventDate%20desc\"",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "na",
+     "detail": "no variants: the address has no scheme and host to vary",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "\"https://webapi.legistar.com/v1/shelbycountytn/events?$top=3&$orderby=EventDate%20desc\"",
+     "date": "2026-12-10",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "the Wayback index has no copy of the address or of its path",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "\"https://webapi.legistar.com/v1/shelbycountytn/events?$top=3&$orderby=EventDate%20desc\"",
+     "date": "2026-12-10",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "the Wayback index has no copy of the address or of its path"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)"
+    }
+   },
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T08:42:46-05:00",
+   "missing_routes": [
+    "site_api",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on airpollution.chattanooga.gov",
+   "address": "https://www.airpollution.chattanooga.gov/",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.airpollution.chattanooga.gov/",
+     "date": "2026-12-10T08:36:59-05:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 000, 0 chars, title '-'; notes []",
+     "origin": "attempt:stage-a us-tn",
+     "source_id": "chatt-air"
+    },
+    {
+     "url": "https://www.airpollution.chattanooga.gov/",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "fail",
+     "detail": "Chrome load answered 000 with 185534 characters",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.airpollution.chattanooga.gov/",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "no variant opened: https://airpollution.chattanooga.gov: 000; https://airpollution.chattanooga.gov/: 000; https://www.airpollution.chattanooga.gov: 000; http://airpollution.chattanooga.gov: 000; http://airpollution.chattanooga.gov/: 000; http://www.airpollution.chattanooga.gov: 000; http://www.airpollution.chattanooga.gov/: 000",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.airpollution.chattanooga.gov/",
+     "date": "2026-12-10",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "the Wayback index has no copy of the address or of its path",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.airpollution.chattanooga.gov/",
+     "date": "2026-12-10",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "the Wayback index has no copy of the address or of its path"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)"
+    }
+   },
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T08:36:59-05:00",
+   "missing_routes": [
+    "site_api",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on andersoncountytn.org",
+   "address": "https://www.andersoncountytn.org/",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.andersoncountytn.org/",
+     "date": "2026-12-10T08:42:39-05:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 000, 0 chars, title '-'; notes []",
+     "origin": "attempt:stage-a us-tn",
+     "source_id": "anderson-county"
+    },
+    {
+     "url": "https://www.andersoncountytn.org/",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "ok",
+     "detail": "https://andersoncountytn.org answered 200",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T08:42:39-05:00",
+   "missing_routes": [
+    "render",
+    "site_api",
+    "wayback",
+    "archive_today",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on cheathamcountytn.gov",
+   "address": "https://www.cheathamcountytn.gov/government/meeting-agendas/",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.cheathamcountytn.gov/government/meeting-agendas/",
+     "date": "2026-12-10T08:53:23-05:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 404, 355 chars, title '404 Not Found'; notes []",
+     "origin": "attempt:stage-a us-tn",
+     "source_id": "cheatham-planning"
+    },
+    {
+     "url": "https://www.cheathamcountytn.gov/government/meeting-agendas/",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "fail",
+     "detail": "Chrome load answered 404 with 354 characters",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.cheathamcountytn.gov/government/meeting-agendas/",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "no variant opened: https://cheathamcountytn.gov/government/meeting-agendas: 404; https://cheathamcountytn.gov/government/meeting-agendas/: 404; https://www.cheathamcountytn.gov/government/meeting-agendas: 404; http://cheathamcountytn.gov/government/meeting-agendas: 404; http://cheathamcountytn.gov/government/meeting-agendas/: 404; http://www.cheathamcountytn.gov/government/meeting-agendas: 404; http://www.cheathamcountytn.gov/government/meeting-agendas/: 404",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.cheathamcountytn.gov/government/meeting-agendas/",
+     "date": "2026-12-10",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "the Wayback index has no copy of the address or of its path",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.cheathamcountytn.gov/government/meeting-agendas/",
+     "date": "2026-12-10",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "the Wayback index has no copy of the address or of its path"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)"
+    }
+   },
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T08:53:23-05:00",
+   "missing_routes": [
+    "site_api",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on haywoodcounty-tn.org",
+   "address": "https://www.haywoodcounty-tn.org/",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.haywoodcounty-tn.org/",
+     "date": "2026-12-10T08:53:22-05:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 000, 0 chars, title '-'; notes []",
+     "origin": "attempt:stage-a us-tn",
+     "source_id": "haywood-county"
+    },
+    {
+     "url": "https://www.haywoodcounty-tn.org/",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "fail",
+     "detail": "Chrome load answered 000 with 185478 characters",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.haywoodcounty-tn.org/",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "no variant opened: https://haywoodcounty-tn.org: 000; https://haywoodcounty-tn.org/: 000; https://www.haywoodcounty-tn.org: 000; http://haywoodcounty-tn.org: 000; http://haywoodcounty-tn.org/: 000; http://www.haywoodcounty-tn.org: 000; http://www.haywoodcounty-tn.org/: 000",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.haywoodcounty-tn.org/",
+     "date": "2026-12-10",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "the Wayback index has no copy of the address or of its path",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.haywoodcounty-tn.org/",
+     "date": "2026-12-10",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "the Wayback index has no copy of the address or of its path"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)"
+    }
+   },
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T08:53:22-05:00",
+   "missing_routes": [
+    "site_api",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on haywoodcountytn.gov",
+   "address": "https://www.haywoodcountytn.gov/",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.haywoodcountytn.gov/",
+     "date": "2026-12-10T08:42:38-05:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 000, 0 chars, title '-'; notes []",
+     "origin": "attempt:stage-a us-tn",
+     "source_id": "haywood-county"
+    },
+    {
+     "url": "https://www.haywoodcountytn.gov/",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "fail",
+     "detail": "Chrome load answered 000 with 185471 characters",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.haywoodcountytn.gov/",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "no variant opened: https://haywoodcountytn.gov: 000; https://haywoodcountytn.gov/: 000; https://www.haywoodcountytn.gov: 000; http://haywoodcountytn.gov: 000; http://haywoodcountytn.gov/: 000; http://www.haywoodcountytn.gov: 000; http://www.haywoodcountytn.gov/: 000",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.haywoodcountytn.gov/",
+     "date": "2026-12-10",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "the Wayback index has no copy of the address or of its path",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.haywoodcountytn.gov/",
+     "date": "2026-12-10",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "the Wayback index has no copy of the address or of its path"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)"
+    }
+   },
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T08:42:38-05:00",
+   "missing_routes": [
+    "site_api",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on haywoodcountytn.org",
+   "address": "https://www.haywoodcountytn.org",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.haywoodcountytn.org",
+     "date": "2026-12-10T13:27:25",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 000",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.haywoodcountytn.org",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "fail",
+     "detail": "Chrome load answered 000 with 185471 characters",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.haywoodcountytn.org",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "The Haywood County site does not connect from the fetch ladder.",
+     "origin": "attempt:hand",
+     "source_id": "local-haywood"
+    },
+    {
+     "url": "https://www.haywoodcountytn.org",
+     "date": "2026-12-10",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "the Wayback index has no copy of the address or of its path",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.haywoodcountytn.org",
+     "date": "2026-12-10",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.haywoodcountytn.org",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: No connection.",
+     "origin": "shard",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "the Wayback index has no copy of the address or of its path"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)"
+    }
+   },
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:27:25",
+   "missing_routes": [
+    "site_api",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on nashville.gov",
+   "address": "https://www.nashville.gov/departments/health/environmental-health/pollution-control",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.nashville.gov/departments/health/environmental-health/pollution-control",
+     "date": "2026-12-10T08:37:32-05:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 404, 48761 chars, title 'Page not found | Nashville.gov'; notes []",
+     "origin": "attempt:stage-a us-tn",
+     "source_id": "nash-pc"
+    },
+    {
+     "url": "https://www.nashville.gov/departments/health/environmental-health/pollution-control",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "fail",
+     "detail": "Chrome load answered 404 with 509690 characters",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.nashville.gov/departments/health/environmental-health/pollution-control",
+     "date": "2026-12-10T08:41:41-05:00",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "HTTP 404; the real address is still to find.",
+     "origin": "attempt:stage-a us-tn",
+     "source_id": "nashville-air"
+    },
+    {
+     "url": "https://www.nashville.gov/departments/health/environmental-health/pollution-control",
+     "date": "2026-12-10",
+     "route": "wayback",
+     "result": "partial",
+     "detail": "no copy of the exact address; a copy under the same path: https://web.archive.org/web/20261022222511/https://www.nashville.gov/departments/health/environmental-health?ajax_form=1",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.nashville.gov/departments/health/environmental-health/pollution-control",
+     "date": "2026-12-10",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "partial",
+     "date": "2026-12-10",
+     "detail": "no copy of the exact address; a copy under the same path: https://web.archive.org/web/20261022222511/https://www.nashville.gov/departments/health/environmental-health?ajax_form=1"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)"
+    }
+   },
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T08:41:41-05:00",
+   "missing_routes": [
+    "site_api",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on nashville.gov",
+   "address": "https://www.nashville.gov/Health-Department/Environmental-Health/Pollution-Control.aspx",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.nashville.gov/Health-Department/Environmental-Health/Pollution-Control.aspx",
+     "date": "2026-12-10T08:36:59-05:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 404, 48772 chars, title 'Page not found | Nashville.gov'; notes []",
+     "origin": "attempt:stage-a us-tn",
+     "source_id": "nash-air"
+    },
+    {
+     "url": "https://www.nashville.gov/Health-Department/Environmental-Health/Pollution-Control.aspx",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "fail",
+     "detail": "Chrome load answered 404 with 509723 characters",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.nashville.gov/Health-Department/Environmental-Health/Pollution-Control.aspx",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "no variant opened: https://nashville.gov/Health-Department/Environmental-Health/Pollution-Control.aspx: 404; https://nashville.gov/Health-Department/Environmental-Health/Pollution-Control.aspx/: 404; https://www.nashville.gov/Health-Department/Environmental-Health/Pollution-Control.aspx/: 404; http://nashville.gov/Health-Department/Environmental-Health/Pollution-Control.aspx: 404; http://nashville.gov/Health-Department/Environmental-Health/Pollution-Control.aspx/: 404; http://www.nashville.gov/Health-Department/Environmental-Health/Pollution-Control.aspx: 404; http://www.nashville.gov/Health-Department/Environmental-Health/Pollution-Control.aspx/: 404",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.nashville.gov/Health-Department/Environmental-Health/Pollution-Control.aspx",
+     "date": "2026-12-10",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "the Wayback index has no copy of the address or of its path",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.nashville.gov/Health-Department/Environmental-Health/Pollution-Control.aspx",
+     "date": "2026-12-10",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "the Wayback index has no copy of the address or of its path"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)"
+    }
+   },
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T08:36:59-05:00",
+   "missing_routes": [
+    "site_api",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on shelbycountytn.gov",
+   "address": "https://www.shelbycountytn.gov/3011/Land-Use-Control-Board",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.shelbycountytn.gov/3011/Land-Use-Control-Board",
+     "date": "2026-12-10T08:42:38-05:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 404, 110081 chars, title 'Custom404 • Shelby County, TN • CivicEngage'; notes ['cf_impersonate']",
+     "origin": "attempt:stage-a us-tn",
+     "source_id": "shelby-lucb"
+    },
+    {
+     "url": "https://www.shelbycountytn.gov/3011/Land-Use-Control-Board",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "fail",
+     "detail": "Chrome load answered 404 with 148021 characters",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.shelbycountytn.gov/3011/Land-Use-Control-Board",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "no variant opened: https://shelbycountytn.gov/3011/Land-Use-Control-Board: 404; https://shelbycountytn.gov/3011/Land-Use-Control-Board/: 404; https://www.shelbycountytn.gov/3011/Land-Use-Control-Board/: 404; http://shelbycountytn.gov/3011/Land-Use-Control-Board: 404; http://shelbycountytn.gov/3011/Land-Use-Control-Board/: 404; http://www.shelbycountytn.gov/3011/Land-Use-Control-Board: 404; http://www.shelbycountytn.gov/3011/Land-Use-Control-Board/: 404",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.shelbycountytn.gov/3011/Land-Use-Control-Board",
+     "date": "2026-12-10",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "the Wayback index has no copy of the address or of its path",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.shelbycountytn.gov/3011/Land-Use-Control-Board",
+     "date": "2026-12-10",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "the Wayback index has no copy of the address or of its path"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)"
+    }
+   },
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T08:42:38-05:00",
+   "missing_routes": [
+    "site_api",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on shelbytnhealth.com",
+   "address": "https://www.shelbytnhealth.com/463/Air-Pollution-Control",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.shelbytnhealth.com/463/Air-Pollution-Control",
+     "date": "2026-12-10T08:36:59-05:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 404, 72040 chars, title 'Custom404 • Shelby County Health Dept., TN • CivicEngage'; notes []",
+     "origin": "attempt:stage-a us-tn",
+     "source_id": "shelby-air"
+    },
+    {
+     "url": "https://www.shelbytnhealth.com/463/Air-Pollution-Control",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "fail",
+     "detail": "Chrome load answered 404 with 104452 characters",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.shelbytnhealth.com/463/Air-Pollution-Control",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "no variant opened: https://shelbytnhealth.com/463/Air-Pollution-Control: 404; https://shelbytnhealth.com/463/Air-Pollution-Control/: 404; https://www.shelbytnhealth.com/463/Air-Pollution-Control/: 404; http://shelbytnhealth.com/463/Air-Pollution-Control: 404; http://shelbytnhealth.com/463/Air-Pollution-Control/: 404; http://www.shelbytnhealth.com/463/Air-Pollution-Control: 404; http://www.shelbytnhealth.com/463/Air-Pollution-Control/: 404",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.shelbytnhealth.com/463/Air-Pollution-Control",
+     "date": "2026-12-10",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "the Wayback index has no copy of the address or of its path",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.shelbytnhealth.com/463/Air-Pollution-Control",
+     "date": "2026-12-10",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "the Wayback index has no copy of the address or of its path"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)"
+    }
+   },
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T08:36:59-05:00",
+   "missing_routes": [
+    "site_api",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on stewartcountytn.gov",
+   "address": "https://www.stewartcountytn.gov/",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.stewartcountytn.gov/",
+     "date": "2026-12-10T08:53:22-05:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 000, 0 chars, title '-'; notes []",
+     "origin": "attempt:stage-a us-tn",
+     "source_id": "stewart-county"
+    },
+    {
+     "url": "https://www.stewartcountytn.gov/",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "fail",
+     "detail": "Chrome load answered 000 with 185471 characters",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.stewartcountytn.gov/",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "no variant opened: https://stewartcountytn.gov: 000; https://stewartcountytn.gov/: 000; https://www.stewartcountytn.gov: 000; http://stewartcountytn.gov: 000; http://stewartcountytn.gov/: 000; http://www.stewartcountytn.gov: 000; http://www.stewartcountytn.gov/: 000",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.stewartcountytn.gov/",
+     "date": "2026-12-10",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "the Wayback index has no copy of the address or of its path",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.stewartcountytn.gov/",
+     "date": "2026-12-10",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "the Wayback index has no copy of the address or of its path"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)"
+    }
+   },
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T08:53:22-05:00",
+   "missing_routes": [
+    "site_api",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on stewartcountytn.org",
+   "address": "https://www.stewartcountytn.org/",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.stewartcountytn.org/",
+     "date": "2026-12-10T08:42:38-05:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 000, 0 chars, title '-'; notes []",
+     "origin": "attempt:stage-a us-tn",
+     "source_id": "stewart-county"
+    },
+    {
+     "url": "https://www.stewartcountytn.org/",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "fail",
+     "detail": "Chrome load answered 000 with 185471 characters",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.stewartcountytn.org/",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "no variant opened: https://stewartcountytn.org: 000; https://stewartcountytn.org/: 000; https://www.stewartcountytn.org: 000; http://stewartcountytn.org: 000; http://stewartcountytn.org/: 000; http://www.stewartcountytn.org: 000; http://www.stewartcountytn.org/: 000",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.stewartcountytn.org/",
+     "date": "2026-12-10",
+     "route": "wayback",
+     "result": "ok",
+     "detail": "saved copy https://web.archive.org/web/20221003234700/http://stewartcountytn.org/",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.stewartcountytn.org/",
+     "date": "2026-12-10",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "ok",
+     "date": "2026-12-10",
+     "detail": "saved copy https://web.archive.org/web/20221003234700/http://stewartcountytn.org/"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)"
+    }
+   },
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T08:42:38-05:00",
+   "missing_routes": [
+    "site_api",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on sumnertn.org",
+   "address": "https://www.sumnertn.org/",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.sumnertn.org/",
+     "date": "2026-12-10T08:42:39-05:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 301, 0 chars, title '-'; notes []",
+     "origin": "attempt:stage-a us-tn",
+     "source_id": "sumner-county"
+    },
+    {
+     "url": "https://www.sumnertn.org/",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "ok",
+     "detail": "Chrome load answered 200",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.sumnertn.org/",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "no variant opened: https://sumnertn.org: 301; https://sumnertn.org/: 301; https://www.sumnertn.org: 301; http://sumnertn.org: 301; http://sumnertn.org/: 301; http://www.sumnertn.org: 301; http://www.sumnertn.org/: 301",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T08:42:39-05:00",
+   "missing_routes": [
+    "site_api",
+    "wayback",
+    "archive_today",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on tfpdev.wehco.com",
+   "address": "https://tfpdev.wehco.com/news/2025/dec/29/tva-gas-construction-tops-3600-megawatts-after/",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://tfpdev.wehco.com/news/2025/dec/29/tva-gas-construction-tops-3600-megawatts-after/",
+     "date": "2026-12-10T13:27:25",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 404",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://tfpdev.wehco.com/news/2025/dec/29/tva-gas-construction-tops-3600-megawatts-after/",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "fail",
+     "detail": "Chrome load answered 404 with 883 characters",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://tfpdev.wehco.com/news/2025/dec/29/tva-gas-construction-tops-3600-megawatts-after/",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "no variant opened: https://tfpdev.wehco.com/news/2025/dec/29/tva-gas-construction-tops-3600-megawatts-after: 404; https://www.tfpdev.wehco.com/news/2025/dec/29/tva-gas-construction-tops-3600-megawatts-after: 000; https://www.tfpdev.wehco.com/news/2025/dec/29/tva-gas-construction-tops-3600-megawatts-after/: 000; http://tfpdev.wehco.com/news/2025/dec/29/tva-gas-construction-tops-3600-megawatts-after: 404; http://tfpdev.wehco.com/news/2025/dec/29/tva-gas-construction-tops-3600-megawatts-after/: 404; http://www.tfpdev.wehco.com/news/2025/dec/29/tva-gas-construction-tops-3600-megawatts-after: 000; http://www.tfpdev.wehco.com/news/2025/dec/29/tva-gas-construction-tops-3600-megawatts-after/: 000",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://tfpdev.wehco.com/news/2025/dec/29/tva-gas-construction-tops-3600-megawatts-after/",
+     "date": "2026-12-10T13:27:25",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "no saved copy",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://tfpdev.wehco.com/news/2025/dec/29/tva-gas-construction-tops-3600-megawatts-after/",
+     "date": "2026-12-10",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://tfpdev.wehco.com/news/2025/dec/29/tva-gas-construction-tops-3600-megawatts-after/",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: dead: The development copy of the Times Free Press address no longer loads. The same story is saved at https://web.archive.org/web/20260623003900/https://www.timesfreepress.com/news/2025/dec/29/tva-gas-construction-tops-3600-megawatts-after/ and passed the verifier with '350 megawatts expected 2030'. That saved copy is cited instead.",
+     "origin": "shard",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "fail",
+     "date": "2026-12-10T13:27:25",
+     "detail": "no saved copy"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)"
+    }
+   },
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:27:25",
+   "missing_routes": [
+    "site_api",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on tfpdev.wehco.com",
+   "address": "https://tfpdev.wehco.com/news/2026/sep/18/wright-family-requests-project-river-delay-to/",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://tfpdev.wehco.com/news/2026/sep/18/wright-family-requests-project-river-delay-to/",
+     "date": "2026-12-10T13:27:25",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 404",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://tfpdev.wehco.com/news/2026/sep/18/wright-family-requests-project-river-delay-to/",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "fail",
+     "detail": "Chrome load answered 404 with 883 characters",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://tfpdev.wehco.com/news/2026/sep/18/wright-family-requests-project-river-delay-to/",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "no variant opened: https://tfpdev.wehco.com/news/2026/sep/18/wright-family-requests-project-river-delay-to: 404; https://www.tfpdev.wehco.com/news/2026/sep/18/wright-family-requests-project-river-delay-to: 000; https://www.tfpdev.wehco.com/news/2026/sep/18/wright-family-requests-project-river-delay-to/: 000; http://tfpdev.wehco.com/news/2026/sep/18/wright-family-requests-project-river-delay-to: 404; http://tfpdev.wehco.com/news/2026/sep/18/wright-family-requests-project-river-delay-to/: 404; http://www.tfpdev.wehco.com/news/2026/sep/18/wright-family-requests-project-river-delay-to: 000; http://www.tfpdev.wehco.com/news/2026/sep/18/wright-family-requests-project-river-delay-to/: 000",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://tfpdev.wehco.com/news/2026/sep/18/wright-family-requests-project-river-delay-to/",
+     "date": "2026-12-10T13:27:25",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "no saved copy",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://tfpdev.wehco.com/news/2026/sep/18/wright-family-requests-project-river-delay-to/",
+     "date": "2026-12-10",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://tfpdev.wehco.com/news/2026/sep/18/wright-family-requests-project-river-delay-to/",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: dead: The development copy of the Times Free Press address no longer loads. A saved copy exists at https://web.archive.org/web/20260925144523/https://www.timesfreepress.com/news/2026/sep/18/wright-family-requests-project-river-delay-to/; the NewsChannel 9 story of the same request is cited instead.",
+     "origin": "shard",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "fail",
+     "date": "2026-12-10T13:27:25",
+     "detail": "no saved copy"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)"
+    }
+   },
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:27:25",
+   "missing_routes": [
+    "site_api",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on tn.gov",
+   "address": "https://www.tn.gov/environment/about-tdec/tdec-dataviewers.html",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.tn.gov/environment/about-tdec/tdec-dataviewers.html",
+     "date": "2026-12-10T08:36:57-05:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 404, 48453 chars, title '404 Broken Links Page'; notes []",
+     "origin": "attempt:stage-a us-tn",
+     "source_id": "tdec-dataviewers"
+    },
+    {
+     "url": "https://www.tn.gov/environment/about-tdec/tdec-dataviewers.html",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "fail",
+     "detail": "Chrome load answered 404 with 73529 characters",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.tn.gov/environment/about-tdec/tdec-dataviewers.html",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "no variant opened: https://tn.gov/environment/about-tdec/tdec-dataviewers.html: 404; https://tn.gov/environment/about-tdec/tdec-dataviewers.html/: 404; https://www.tn.gov/environment/about-tdec/tdec-dataviewers.html/: 404; http://tn.gov/environment/about-tdec/tdec-dataviewers.html: 400; http://tn.gov/environment/about-tdec/tdec-dataviewers.html/: 400; http://www.tn.gov/environment/about-tdec/tdec-dataviewers.html: 400; http://www.tn.gov/environment/about-tdec/tdec-dataviewers.html/: 400",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.tn.gov/environment/about-tdec/tdec-dataviewers.html",
+     "date": "2026-12-10",
+     "route": "wayback",
+     "result": "ok",
+     "detail": "saved copy https://web.archive.org/web/20261015174718/https://www.tn.gov/environment/about-tdec/tdec-dataviewers.html",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.tn.gov/environment/about-tdec/tdec-dataviewers.html",
+     "date": "2026-12-10",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "ok",
+     "date": "2026-12-10",
+     "detail": "saved copy https://web.archive.org/web/20261015174718/https://www.tn.gov/environment/about-tdec/tdec-dataviewers.html"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)"
+    }
+   },
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T08:36:57-05:00",
+   "missing_routes": [
+    "site_api",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on tnbear.tn.gov",
+   "address": "https://tnbear.tn.gov/Ecommerce/FilingSearch.aspx",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://tnbear.tn.gov/Ecommerce/FilingSearch.aspx",
+     "date": "2026-12-10T09:03:56",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "status 000",
+     "origin": "fetch_failures",
+     "source_id": ""
+    },
+    {
+     "url": "https://tnbear.tn.gov/Ecommerce/FilingSearch.aspx",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "fail",
+     "detail": "retry next chase: the shared Chrome lock was held for over 2 minutes",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://tnbear.tn.gov/Ecommerce/FilingSearch.aspx",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "no variant opened: https://tnbear.tn.gov/Ecommerce/FilingSearch.aspx/: 000; https://www.tnbear.tn.gov/Ecommerce/FilingSearch.aspx: 000; https://www.tnbear.tn.gov/Ecommerce/FilingSearch.aspx/: 000; http://tnbear.tn.gov/Ecommerce/FilingSearch.aspx: 000; http://tnbear.tn.gov/Ecommerce/FilingSearch.aspx/: 000; http://www.tnbear.tn.gov/Ecommerce/FilingSearch.aspx: 000; http://www.tnbear.tn.gov/Ecommerce/FilingSearch.aspx/: 000",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://tnbear.tn.gov/Ecommerce/FilingSearch.aspx",
+     "date": "2026-12-10",
+     "route": "wayback",
+     "result": "ok",
+     "detail": "saved copy https://web.archive.org/web/20250210234646/https://tnbear.tn.gov/Ecommerce/FilingSearch.aspx",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://tnbear.tn.gov/Ecommerce/FilingSearch.aspx",
+     "date": "2026-12-10",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "ok",
+     "date": "2026-12-10",
+     "detail": "saved copy https://web.archive.org/web/20250210234646/https://tnbear.tn.gov/Ecommerce/FilingSearch.aspx"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)"
+    }
+   },
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T09:03:56",
+   "missing_routes": [
+    "site_api",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on tva.com",
+   "address": "https://www.tva.com/energy/transmission/generator-interconnection",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.tva.com/energy/transmission/generator-interconnection",
+     "date": "2026-12-10T08:42:05-05:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 404, 0 chars, title '-'; notes ['cf_impersonate']",
+     "origin": "attempt:stage-a us-tn",
+     "source_id": "tva-interconnection"
+    },
+    {
+     "url": "https://www.tva.com/energy/transmission/generator-interconnection",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "fail",
+     "detail": "retry next chase: the shared Chrome lock was held for over 2 minutes",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.tva.com/energy/transmission/generator-interconnection",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "no variant opened: https://tva.com/energy/transmission/generator-interconnection: 404; https://tva.com/energy/transmission/generator-interconnection/: 404; https://www.tva.com/energy/transmission/generator-interconnection/: 404; http://tva.com/energy/transmission/generator-interconnection: 404; http://tva.com/energy/transmission/generator-interconnection/: 404; http://www.tva.com/energy/transmission/generator-interconnection: 404; http://www.tva.com/energy/transmission/generator-interconnection/: 404",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.tva.com/energy/transmission/generator-interconnection",
+     "date": "2026-12-10",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "the Wayback index has no copy of the address or of its path",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.tva.com/energy/transmission/generator-interconnection",
+     "date": "2026-12-10",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "the Wayback index has no copy of the address or of its path"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)"
+    }
+   },
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T08:42:05-05:00",
+   "missing_routes": [
+    "site_api",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on tva.com",
+   "address": "https://www.tva.com/energy/transmission/interconnection",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.tva.com/energy/transmission/interconnection",
+     "date": "2026-12-10T08:42:05-05:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 404, 0 chars, title '-'; notes ['cf_impersonate']",
+     "origin": "attempt:stage-a us-tn",
+     "source_id": "tva-interconnection"
+    },
+    {
+     "url": "https://www.tva.com/energy/transmission/interconnection",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "fail",
+     "detail": "retry next chase: the shared Chrome lock was held for over 2 minutes",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.tva.com/energy/transmission/interconnection",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "no variant opened: https://tva.com/energy/transmission/interconnection: 404; https://tva.com/energy/transmission/interconnection/: 404; https://www.tva.com/energy/transmission/interconnection/: 404; http://tva.com/energy/transmission/interconnection: 404; http://tva.com/energy/transmission/interconnection/: 404; http://www.tva.com/energy/transmission/interconnection: 404; http://www.tva.com/energy/transmission/interconnection/: 404",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.tva.com/energy/transmission/interconnection",
+     "date": "2026-12-10",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "the Wayback index has no copy of the address or of its path",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.tva.com/energy/transmission/interconnection",
+     "date": "2026-12-10",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "the Wayback index has no copy of the address or of its path"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)"
+    }
+   },
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T08:42:05-05:00",
+   "missing_routes": [
+    "site_api",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on webapi.legistar.com",
+   "address": "https://webapi.legistar.com/v1/memphis/events?$top=3&$orderby=EventDate%20desc",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://webapi.legistar.com/v1/memphis/events?$top=3&$orderby=EventDate%20desc",
+     "date": "2026-12-10T08:42:50-05:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 403, 401 chars, title 'Access Denied'; notes []",
+     "origin": "attempt:stage-a us-tn",
+     "source_id": "memphis-council-api"
+    },
+    {
+     "url": "https://webapi.legistar.com/v1/memphis/events?$top=3&$orderby=EventDate%20desc",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "fail",
+     "detail": "Chrome load answered 403 with 315 characters",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://webapi.legistar.com/v1/memphis/events?$top=3&$orderby=EventDate%20desc",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "no variant opened: https://webapi.legistar.com/v1/memphis/events/?$top=3&$orderby=EventDate%20desc: 403; https://www.webapi.legistar.com/v1/memphis/events?$top=3&$orderby=EventDate%20desc: 000; https://www.webapi.legistar.com/v1/memphis/events/?$top=3&$orderby=EventDate%20desc: 000; http://webapi.legistar.com/v1/memphis/events?$top=3&$orderby=EventDate%20desc: 403; http://webapi.legistar.com/v1/memphis/events/?$top=3&$orderby=EventDate%20desc: 403; http://www.webapi.legistar.com/v1/memphis/events?$top=3&$orderby=EventDate%20desc: 301; http://www.webapi.legistar.com/v1/memphis/events/?$top=3&$orderby=EventDate%20desc: 301",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://webapi.legistar.com/v1/memphis/events?$top=3&$orderby=EventDate%20desc",
+     "date": "2026-12-10",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "the Wayback index has no copy of the address or of its path",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://webapi.legistar.com/v1/memphis/events?$top=3&$orderby=EventDate%20desc",
+     "date": "2026-12-10",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "the Wayback index has no copy of the address or of its path"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)"
+    }
+   },
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T08:42:50-05:00",
+   "missing_routes": [
+    "site_api",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on webapi.legistar.com",
+   "address": "https://webapi.legistar.com/v1/shelbycountytn/events?$top=3&$orderby=EventDate%20desc",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://webapi.legistar.com/v1/shelbycountytn/events?$top=3&$orderby=EventDate%20desc",
+     "date": "2026-12-10T08:43:19-05:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 403, 408 chars, title 'Access Denied'; notes ['browser_render']",
+     "origin": "attempt:stage-a us-tn",
+     "source_id": "shelby-commission-api"
+    },
+    {
+     "url": "https://webapi.legistar.com/v1/shelbycountytn/events?$top=3&$orderby=EventDate%20desc",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "fail",
+     "detail": "Chrome load answered 403 with 322 characters",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://webapi.legistar.com/v1/shelbycountytn/events?$top=3&$orderby=EventDate%20desc",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "no variant opened: https://webapi.legistar.com/v1/shelbycountytn/events/?$top=3&$orderby=EventDate%20desc: 403; https://www.webapi.legistar.com/v1/shelbycountytn/events?$top=3&$orderby=EventDate%20desc: 000; https://www.webapi.legistar.com/v1/shelbycountytn/events/?$top=3&$orderby=EventDate%20desc: 000; http://webapi.legistar.com/v1/shelbycountytn/events?$top=3&$orderby=EventDate%20desc: 403; http://webapi.legistar.com/v1/shelbycountytn/events/?$top=3&$orderby=EventDate%20desc: 403; http://www.webapi.legistar.com/v1/shelbycountytn/events?$top=3&$orderby=EventDate%20desc: 301; http://www.webapi.legistar.com/v1/shelbycountytn/events/?$top=3&$orderby=EventDate%20desc: 301",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://webapi.legistar.com/v1/shelbycountytn/events?$top=3&$orderby=EventDate%20desc",
+     "date": "2026-12-10",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "the Wayback index has no copy of the address or of its path",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://webapi.legistar.com/v1/shelbycountytn/events?$top=3&$orderby=EventDate%20desc",
+     "date": "2026-12-10",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "the Wayback index has no copy of the address or of its path"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)"
+    }
+   },
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T08:43:19-05:00",
+   "missing_routes": [
+    "site_api",
+    "other_copy"
+   ],
+   "complete": false
+  }
+ ],
+ "staging_newest": "2026-12-10T13:16:29"
+}

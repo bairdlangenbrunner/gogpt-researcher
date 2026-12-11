@@ -1,0 +1,147 @@
+{
+ "meta": {
+  "plant_id": "L100000401593",
+  "plant_name": "Smarr energy center",
+  "state": "Georgia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T23:49:50-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402318",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status check:\n- The EIA-860M table for October 2026, released November 24, 2026, at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists this unit as operating. Row: Plant 7829, generator 1, status (OP) Operating, nameplate 121.0 MW, operating year 1999.\n- No retirement, planned retirement, mothballing or sale appears for it in that table. The Planned, Retired and Canceled or Postponed sheets hold no row for plant 7829."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://air.gaepd.org/Permits/View/OP-41428"
+     ],
+     "verifications": [
+      {
+       "url": "https://air.gaepd.org/Permits/View/OP-41428",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup Power:\n- Open the Georgia air permit at https://air.gaepd.org/Permits/View/OP-41428 and go to page 1. The permit is issued for 'The operation of a peaking power generation facility that provides approximately 212 megawatts of electric power capacity.' A peaking plant sells power to the grid, so it is not a backup power plant. The value no stands."
+    }
+   },
+   "not_found": [],
+   "notes": "Still operating in the EIA-860M table for October 2026. Backup Power no is supported by the 2017 Georgia air permit, which calls the plant a peaking power generation facility."
+  },
+  {
+   "gem_unit_id": "G100000402319",
+   "unit_name": "2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status check:\n- The EIA-860M table for October 2026, released November 24, 2026, at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists this unit as operating. Row: Plant 7829, generator 2, status (OP) Operating, nameplate 121.0 MW, operating year 1999.\n- No retirement, planned retirement, mothballing or sale appears for it in that table. The Planned, Retired and Canceled or Postponed sheets hold no row for plant 7829."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://air.gaepd.org/Permits/View/OP-41428"
+     ],
+     "verifications": [
+      {
+       "url": "https://air.gaepd.org/Permits/View/OP-41428",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup Power:\n- Open the Georgia air permit at https://air.gaepd.org/Permits/View/OP-41428 and go to page 1. The permit is issued for 'The operation of a peaking power generation facility that provides approximately 212 megawatts of electric power capacity.' A peaking plant sells power to the grid, so it is not a backup power plant. The value no stands."
+    }
+   },
+   "not_found": [],
+   "notes": "Still operating in the EIA-860M table for October 2026. Backup Power no is supported by the 2017 Georgia air permit, which calls the plant a peaking power generation facility."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402318",
+   "concern_type": "Owner(s)",
+   "question": "Is Smarr EMC still the right owner, or is it Oglethorpe Power Corporation?",
+   "finding": "The EIA-860M table for October 2026 lists Oglethorpe Power Corporation as the entity for both units. The 2017 Georgia air permit names Smarr EMC as the parent company.",
+   "recommendation": "Ask the project manager whether Oglethorpe Power Corporation owns the units, with Smarr EMC as its member system. Leave Smarr EMC [100%] as is until a document states the owner.",
+   "note": "Owner:\n- The EIA-860M file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx reads: plant 7829, entity name 'Oglethorpe Power Corporation', generators 1 and 2.\n- The Georgia permit at https://air.gaepd.org/Permits/View/OP-41428 page 1 reads: 'Parent/Holding Company: Smarr EMC'.\n- I did not find a closed sale or a document that states the holder of the units, so I did not change the owner.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://air.gaepd.org/Permits/View/OP-41428"
+   ],
+   "proposed_value": {
+    "Owner(s)": "Oglethorpe Power Corporation [100%]"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read plant 7829 in the Operating sheet; none in other sheets."
+  },
+  {
+   "url": "https://air.gaepd.org/Permits/View/OP-41428",
+   "used_for": [
+    "Backup Power",
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Title V permit issued June 13, 2017; read with fetch.py."
+  },
+  {
+   "url": "https://air.gaepd.org/Permits/Search?Name=Smarr%20Energy%20Facility",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Permit list. The newest entry, issued 2026-10-28, returns 404 on the viewer; the 2017 permit and its narrative open fine."
+  }
+ ]
+}

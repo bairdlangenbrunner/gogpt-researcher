@@ -1,0 +1,107 @@
+{
+ "meta": {
+  "plant_id": "L100000409240",
+  "plant_name": "Fairgrounds power station",
+  "state": "Missouri",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T09:40:00-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000414084",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA monthly generator file for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx. On the Operating sheet, plant 2082, generator 1, status Operating, nameplate 68.3 MW, operating year 1974, energy source DFO, no planned retirement."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.ameren.com/reliability/generation/on-demand"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.ameren.com/reliability/generation/on-demand",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup power:\n- Open the Ameren Missouri page at https://www.ameren.com/reliability/generation/on-demand. It describes its natural gas and oil-fired combustion turbines as on-demand generation for reliable power during peak demand.\n- The Missouri air operating permit from September 2023 at https://dnr.mo.gov/sites/dnr/files/vfc/2023/09/main/ameren-missouri-jefferson-city-fairgrounds-op092023-010.pdf describes one remotely operated, unmanned simple-cycle combustion turbine for electric power generation.\n- Neither document names Fairgrounds as a peaker, so this supports no only in general terms."
+    }
+   },
+   "not_found": [
+    "Retired year",
+    "Planned retire"
+   ],
+   "notes": "The unit is still operating per the newest EIA file and no retirement or owner change was found. The Springfield data center ordinance in the brief concerns a different city and does not touch this plant. The 2023 permit gives 55 MW nominal while EIA gives 68.3 MW nameplate; GEM keeps the nameplate."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000414084",
+   "concern_type": "Planned retire",
+   "question": "Should Fairgrounds power station get a planned retirement year of 2032 from Ameren's 2026 plan?",
+   "finding": "Ameren's 2026 plan, chapter 4 table 4.4 on page 14, lists this unit at 55 MW, oil, with a retirement time frame of 12/31/2032. GEM shows no planned retirement.",
+   "recommendation": "Add a planned retirement of 2032 as a new scheduled event, citing chapter 4 page 14 of the 2026 plan.",
+   "note": "Open chapter 4 of Ameren Missouri's 2026 resource plan at https://www.ameren.com/-/media/files/our-company/irp/2026/ch4.ashx.\n\nWhere to find it:\n- Page 13 names Fairgrounds, Mexico, Moberly and Moreau as older oil units that retire.\n- Table 4.4 on page 14 is a picture table. It was rendered and read. The row for Fairgrounds gives a retirement time frame of '12/31/2032'.\n\nThe plan treats the date as a planning assumption that depends on a review of the unit's condition. GEM has no planned retirement for this unit. A planned retirement is added as a new scheduled event, Event Year 2032, Source Year 2026.",
+   "refs": [
+    "https://www.ameren.com/-/media/files/our-company/irp/2026/ch4.ashx"
+   ],
+   "proposed_value": {
+    "Planned retire": "2032"
+   },
+   "irp": true
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "October 2026 monthly EIA generator file, read from disk."
+  },
+  {
+   "url": "https://www.ameren.com/reliability/generation/on-demand",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Backup power:\n- Open the Ameren Missouri page at https://www.ameren.com/reliability/generation/on-demand. It describes its natural gas and oil-fired combustion turbines as on-demand generation for reliable power during peak demand.\n- The Missouri air operating permit from September 2023 at https://dnr.mo.gov/sites/dnr/files/vfc/2023/09/main/ameren-missouri-jefferson-city-fairgrounds-op092023-010.pdf describes one remotely operated, unmanned simple-cycle combustion turbine for electric power generation.\n- Neither document names Fairgrounds as a peaker, so this supports no only in general terms."
+  },
+  {
+   "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2023/09/main/ameren-missouri-jefferson-city-fairgrounds-op092023-010.pdf",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Permit describes a remotely operated simple-cycle turbine at Fairgrounds."
+  }
+ ]
+}

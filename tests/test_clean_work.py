@@ -59,3 +59,14 @@ def test_dry_run_deletes_nothing(tmp_path, monkeypatch):
     monkeypatch.setattr(clean_work, "REPO", tmp_path)
     clean_work.clean("us-zz", dry=True)
     assert (work / "a.pdf").exists() and not (tmp_path / "scopes" / "us-zz" / "cleanups").exists()
+
+
+def test_pdf_saved_without_an_ending_is_recognized(tmp_path):
+    import clean_work as cw
+    bare = tmp_path / "332462_Cover_Sheet"
+    bare.write_bytes(b"%PDF-1.7 rest")
+    html = tmp_path / "332462_Notice"
+    html.write_bytes(b"<html>")
+    assert cw.is_pdf(bare) and not cw.is_pdf(html)
+    assert cw.text_copy(bare).name == "332462_Cover_Sheet.txt"
+    assert cw.text_copy(tmp_path / "a.pdf").name == "a.txt"

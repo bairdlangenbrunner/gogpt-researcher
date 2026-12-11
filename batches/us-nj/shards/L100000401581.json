@@ -1,0 +1,57 @@
+{
+ "meta": {
+  "plant_id": "L100000401581",
+  "plant_name": "Elmwood Park power station",
+  "state": "New Jersey",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T15:59:17-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401723",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "retired",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The unit is still retired.\n\nSource:\n- EIA-860M October 2026, Retired sheet, plant 50852. GEN1 (66.6 MW) and GEN2 (22.9 MW) show retirement month 3 and retirement year 2021."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Retirement in March 2021 is confirmed. Backup Power: no document found that states it. The EIA table lists no backup role and the owner pages say nothing on it."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Plant 50852 rows read."
+  }
+ ]
+}

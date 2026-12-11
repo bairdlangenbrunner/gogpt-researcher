@@ -54,3 +54,49 @@ E. Assemble and gate. `assemble_state.py`, `qc_checks.py --staged` with zero err
 F. Deliverables. `build_review_package.py --irp` for the actions and evidence pair, then add Michigan to the shared review page for Amalia.
 
 G. Drafts for a person, never written to Drive by the repo: research status per unit (row 53), columns M and N time estimate (row 30), the United States research tab line for Michigan (row 35), possible-updates notes (rows 31, 55), the Q4 2026 country tips row, IRP Notes lines (row 37), the "used AI" tick (row 52).
+
+## Stage status
+
+Stage A rebuilt 2026-12-10 for the Amalia run (the October scripts and staging are kept; this brings the scope up to today's rules). Built or updated: `coverage.json` (25 sources, 25 proven by `access_check.py`, the proof is in `batches/us-mi/access_proof.json`), `queues.json` (checked against `scripts/pull_queues.py`, known patterns added for the four new plants, MEC and Dearborn), `irp_plans.json` (13 planners, 9 with documents, 6 owners in `not_planners`), `mi_lib.py` and `harvest_local.py` (new: CivicClerk, eScribe, Legistar and township index readers), `harvest_permits.py` (now saves each document's text under `work/permits/docs/` and logs it with `harvest_lib.log_download`), the existing `harvest_psc.py` (already logged downloads), `access_attempts.jsonl` (34 attempts) and tests (`tests/test_harvest_local_michigan.py`, and a new test in `tests/test_harvest_permits_michigan.py`). Not run in full: the three harvesters (see "What a full run fetches"). The October staging under `batches/us-mi/staging/` is untouched.
+
+## Access, probed 2026-12-10
+
+Every attempt is in `scopes/us-mi/access_attempts.jsonl`.
+
+- **EGLE MiEnviro**: the Map Explorer (`/nsite/ss/explorersites`, a POST that needs a `Referer` header) and the public notice list answer JSON with no login. The `ncore` site search, permit list and document list answer 401. `harvest_permits.py` reads the first two and every document by a plain GET of `/ncore/downloadpdf/<id>`.
+- **EGLE file server** (`www.egle.state.mi.us/aps/downloads/`): open. The Active PTI list (2.6 MB) and the three notice lists load by plain curl; Wayback holds the older copies.
+- **MPSC E-Dockets** (`mi-psc.my.site.com`): open to the site's own Aura calls and a plain GET of each filing. `harvest_psc.py` read 2,004 cases opened since 2019 in October; 109 were generation cases.
+- **Queues**: MISO's JSON and PJM's two XML files open. Queue settings carry over; new patterns are in `queues.json`.
+- **Local records**: CivicClerk answers an open JSON call for Washtenaw, St. Clair, Monroe, Calhoun, Eaton, Van Buren, Cass, Kalamazoo, Oakland, Macomb and Lenawee counties and the cities of Marquette, Jackson, Lansing, Marshall, Midland and Bay City. Livingston County is on eScribe (a calendar POST). Genesee County and Detroit are on Legistar (the Web API needs a browser User-Agent and an `Accept: application/json` header). Hampton, Thetford, Handy, Milan and Saline townships and Bay County post files on their own sites. Corrected addresses: `hamptontownshipmi.gov`, `thetfordtwpmi.gov`, `baycountymi.gov`, `chinatwp.net`, `milivcounty.gov`, `mpower.org` (the Michigan Public Power Agency).
+- **Resource plans**: the MPSC copies of the Consumers (U-22127) and DTE (U-22168) 2026 plans are open; Lansing BWL, Holland BPW and Zeeland BPW post theirs on their own sites. Wolverine, MPPA and Marquette BLP have no public plan document that was found.
+
+## Human walls
+
+Each is a `human_wall` or `gap` sentence in `coverage.json`. No script signs in with Baird's credentials.
+
+- **MiEnviro documents behind the portal sign-in**: a person asks the EGLE Air Quality Division for any permit document that exists only there.
+- **China Township**: minutes sit in a Documents-On-Demand tree with a Cloudflare Turnstile script. Tried: the fetch ladder (a page shell with no file list), a render (same shell), the page's script (no data address named), Wayback (empty). A person asks the clerk.
+- **Howell Township, Fowlerville, Wayne County, Allegan County, Holland BPW packets**: no site found, a timeout, a 403 and a CivicWeb file tree. A person emails the clerks.
+- **Press that blocks scripts** (mlive.com 403, freep.com 402): read through the full ladder and Wayback first.
+
+## What a full run fetches
+
+- `harvest_permits.py`: the MiEnviro site list (about 500 power and data center sites by code and name), each kept site's profile and key documents, the three AQD lists and their Wayback copies (about 15 copies each). Estimate 60 to 90 minutes.
+- `harvest_psc.py`: the case list since 2022, the generation cases and their filings (about 430 filings in October). Estimate 40 to 60 minutes.
+- `harvest_local.py`: 25 CivicClerk, eScribe and Legistar bodies and 7 township and county sites, up to 30 files each (`--max-files`). Estimate 30 to 45 minutes.
+
+## Baseline: units Amalia Llano edited this cycle
+
+From `batches/us-mi/baseline_rows.json` (13 unit rows on 12 plants, all last updated 2026-10-22 or 2026-10-23, per the Q4 baseline rule). A value she set changes only when a verified document disagrees, and the card says so: 491 E 48th Street unit 9, A.J. Mihm IC, Bay County 1, Belle River units 1 and 2 timepoint 2, Delta energy park RICE set, F.D. Kuester IC, Genesee County 1, Handy Township 1, MEC North MECN, MEC South MECS, Marquette Energy Center IC and Milan Township 1.
+
+## Leads found while probing (the research must settle each)
+
+1. **Consumers 2026 plan (U-22127, filed 2026-09-03)**: a 456 MW simple-cycle plant at the Karn site (Bay County power station, GEM 450 MW) and a 919 MW plant at Thetford (Genesee County power station, GEM 900 MW), both in service 2031. Hampton Township's supervisor spoke in support. Settle capacity, technology (simple cycle), owner and the township approvals.
+2. **DTE 2026 plan (U-22168, filed 2026-09-24)**: the Livingston County Project (1,400 MW combined cycle, Handy Township, end of 2031) and the Monroe County Project (700 MW, Milan Township, end of 2032), the 2030 purchase of the 138 MW Michigan Power plant in Ludington, Belle River's whole-plant gas peaker status and 2039 retirement.
+3. **MISO J3922**: 1,445 MW gas, Branch County, point of interconnection HIPLE, METC, pending revision approval, in service 2030. No GEM plant matches. Settle the sponsor and whether it is an add.
+4. **Data centers**: Saline Township (Oracle and Related Digital, about 1.4 GW DTE contract in U-21990, township litigation, EGLE dewatering review) and Van Buren Township (Google, about 1 GW, U-22058). The commission says neither names its own plant. Lima Township passed a 12-month moratorium on new power-generating facilities on June 12. Run `data_center_fleets.py` and read every township's records for backup generator fleets.
+5. **Lansing BWL**: the 2026 IRP and a 110 MW gas engine unit at Delta Energy Park (EGLE permit 2024). GEM holds a 260 MW plant there; settle whether the 110 MW unit is a new unit.
+6. **MEC North and South**: the Marshall project (Development Partners Group). Search the Marshall and Calhoun County records, the CivicClerk tenants and EGLE for an application.
+7. **Michigan Public Power Agency and Zeeland BPW**: Zeeland's June 2026 packet says it needs about 30 MW more capacity in 2030 and up to 125 MW by 2050 and started site assessments for on-system generation. Read the packet in full.
+8. **Wolverine**: no public plan found; read its 2025 annual report and news for a new gas plant.
+9. The October watch items (48th Street duplicate, Midland unit 2, Karn 3 and 4, Belle River coal side, nine EIA plants GEM lacks) stand in the sections above.

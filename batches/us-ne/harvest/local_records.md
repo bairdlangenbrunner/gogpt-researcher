@@ -1,0 +1,2587 @@
+# Nebraska local records, 2026-12-10
+
+Records filed since 2024-01-01. Every file address below is citable as it stands. A record is a lead: open it and cite it there.
+
+## Bodies read
+
+- City of Papillion council and planning commission (Meta and Google data center campuses): 106 files or meetings listed since the start date, 103 read
+- City of Fremont council and utilities (Lon Wright Power Plant): 200 files or meetings listed since the start date, 185 read
+- OPPD board meeting agendas and materials (resolutions, President's report): 12 files or meetings listed since the start date, 11 read
+- OPPD board meeting schedule and minutes: 272 files or meetings listed since the start date, 158 read
+- OPPD committee meeting packages (New Generation and Transmission Update, Integrated System Plan updates): 10 files or meetings listed since the start date, 8 read
+- OPPD committee meeting schedule and minutes: 256 files or meetings listed since the start date, 158 read
+- OPPD board workshops (Integrated System Plan): 8 files or meetings listed since the start date, 5 read
+- NPPD monthly board presentations (Princeton Road Station, Beatrice, new generation updates): 201 files or meetings listed since the start date, 159 read
+- NPPD board legal notice and agenda: 0 files or meetings listed since the start date, 0 read
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning): 27 files or meetings listed since the start date, 27 read
+- NMPP Energy and MEAN board and committee meetings (2027 integrated resource plan): 8 files or meetings listed since the start date, 8 read
+- City of Grand Island council agenda packets (Platte, C W Burdick, Whelan): 21 files or meetings listed since the start date, 21 read
+
+## Records that name a GEM plant
+
+### Beatrice power station (L100000402113)
+
+- NPPD monthly board presentations (Princeton Road Station, Beatrice, new generation updates), date not shown, record: august-2026: Video Transcript, https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/August2026Transcript.pdf
+  - Leads named: Beatrice Power, Princeton Road
+  - "In July, we gathered for a groundbreaking celebration at NPPD’s newest generating facility, Princeton Road Station — a legacy moment that reinforces our long-term commitment to meeting current and future energy demands."
+  - "The board reviewed Phase 2 of the project, including a strategic opportunity to place three Siemens combustion turbines, initially planned for Beatrice Power Station, at Princeton Road Station."
+  - "The updated combustion turbine delivery schedule allows all three units to be placed at Princeton Road Station."
+  - "This shift brings cost savings, streamlines operations and training, and creates flexibility for future expansion at Beatrice Power Station."
+  - "When both phases are complete, Princeton Road Station will provide more than 1,400 megawatts of new, reliable generation."
+- NPPD monthly board presentations (Princeton Road Station, Beatrice, new generation updates), date not shown, update: august-2026: PRS Update, https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/August4.pdf
+  - Leads named: Beatrice Power, Princeton Road
+  - "Rev 1 8/11/26 Three (3) Siemens SGT6-5000F Location Analysis NPPD Board of Directors Customer Committee August 2026 Art Wiese Vice President New Construction Scenario NPPD's plan was to install three Siemens SGT6-5000F combustion turbines (CTs) at Beatrice Power Station (BPS)."
+  - "A strategic opportunity was identified to relocate these units to Princeton Road Station (PRS), creating a unified generation campus with five CTs and twelve reciprocating internal combustion engines (RICE)."
+  - "Site Selection Beatrice Power Station Expansion Princeton Road Station Expansion Comparison Item Delta Natural Gas Supply PRS saves $21.6M Utilizing indicative pricing, known costs, Network Upgrades PRS saves $0 up to $263M and estimated costs, placing the three Siemens CTs at PRS represents a JTIQ*"
+- NPPD monthly board presentations (Princeton Road Station, Beatrice, new generation updates), date not shown, record: june-2026: 2027-2032 Rate Outlook Results - Retail, https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/June2.pdf
+  - Leads named: Beatrice Power, Princeton Road
+  - "So far, our EPU estimates for equipment replacement has been valid except for the steam dryer. 22 BPS = Beatrice Power Station CNS = Cooper Nuclear Station EPU = Extended Power Uprate PRS = Princeton Road Station SLR = Subsequent License Renewal Original Estimate for LE & EPU 23 What Key Transmissio"
+- NPPD monthly board presentations (Princeton Road Station, Beatrice, new generation updates), date not shown, record: april-2026: 2027 - 2032 Rate Outlook & Budget Kickoff, https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/April2.pdf
+  - Leads named: Beatrice Power, Gerald Gentleman, Hallam, Princeton Road, Sheldon Station
+  - "Revenues Expenses Expenses Expenses Expenses Notable Changes in Production Model Resource Assumptions • The Production Model is a Resource This Year’s Last Year’s software tool that simulates Assumption Assumption Southwest Power Pool (SPP) Princeton Road market operations."
+  - "Station June 2029 June 2029 • It projects when NPPD’s (694 MW) generating units will dispatch per BPS Expansion June – December June 2031, 2032 & SPP requests, and the associated (717 MW) 2032 2033 fuel expense."
+  - "CNS Extended After 2032 • The model also generates the Power Uprate* Not Included Outage amount of market sales and (80-100 MW) purchases based on unit Wind December dispatch. 2027 Wind & Solar New Renewables • The Load Forecast, resources, Solar December December 2027 SPP market prices, and fuel pr"
+  - "Agreements BPS – Beatrice Power Station CNS – Cooper Nuclear Station *Pending Board Approval 7 Firm Sales Market Sales Other Misc."
+  - "Revenues Expenses Expenses Expenses Expenses Update Study Results in Higher Non-Nuclear Decommissioning Costs • Periodic third-party studies are conducted to update decommissioning cost estimates for non-nuclear generating facilities; 2026 study was completed by Burns & McDonnell (B&M) • Overall Dec"
+- NPPD monthly board presentations (Princeton Road Station, Beatrice, new generation updates), date not shown, record: february-2026: Video Transcript, https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/February2026Transcript.pdf
+  - Leads named: Beatrice Power, Gerald Gentleman
+  - "This 345kV line will run from Gerald Gentleman Station near Sutherland to Holt County, improving grid reliability, reducing congestion, and providing opportunities for new generation, including renewables."
+  - "The Board approved a resolution to enter into reservation agreements for up to three combustion turbines at our existing Beatrice Power Station."
+- NPPD monthly board presentations (Princeton Road Station, Beatrice, new generation updates), date not shown, record: november-2025: Video Transcript, https://docs.nppd.com/FileDownload.aspx?Filename=Board/2025/November25Transcript.pdf
+  - Leads named: Beatrice Power, Princeton Road
+  - "To meet the need for more capacity, we’re developing Princeton Road Station, which will bring 694 megawatts on-line by 2029 in the form of 12 reciprocating internal combustion engines and two combustion turbines."
+  - "Meanwhile, three new combustion turbines proposed at Beatrice Power Station would add another 717 megawatts."
+- NPPD monthly board presentations (Princeton Road Station, Beatrice, new generation updates), date not shown, record: august-2025: Retirements, https://docs.nppd.com/FileDownload.aspx?Filename=Board/2025/August12.pdf
+  - Leads named: Beatrice Power, Gerald Gentleman
+  - "White, Mechanical Technician, Gerald Gentleman Station, Sutherland, was employed March 1, 1989, and is retiring as of September 30, 2025. 4."
+  - "Osborn, Mechanical Technician, Gerald Gentleman Station, Sutherland, was employed August 16, 1979, and is retiring as of October 31, 2025. 6."
+  - "Backer, Plant Operator, Beatrice Power Station, Beatrice, was employed April 3, 2000, and is retiring as of December 31, 2025. 7."
+  - "Fisher, Unit Operator, Gerald Gentleman Station, Sutherland, was employed May 1, 1995, and is retiring as of January 19, 2026."
+
+### Cass County power station (L100000402172)
+
+- City of Papillion council and planning commission (Meta and Google data center campuses), 2026-09-15, minutes: PDF, https://www.papillion.org/AgendaCenter/ViewFile/Minutes/_09152026-627
+  - "( 2) Mayor Black attended the Cass County EDC State of the County;"
+- OPPD board meeting schedule and minutes, date not shown, agenda: Board Agenda, https://www.oppd.com/media/321758/2026-10-oct-board-agenda.pdf
+  - "RFP 6252 - Cass County to Nebraska City Underground Fiber – Resolution No. 6783 11."
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6783, https://www.oppd.com/media/321763/2026-10-oct-resolution-6783-rfp-6252-cass-co-to-neb-city-ug-fiber.pdf
+  - Leads named: Cass County Station
+  - "Kathleen Brown RFP No. 6252 “Cass County To Nebraska City Fiber Requirement” Analysis of Proposals 1.00 GENERAL RFP No. 6252 was advertised for bid on June 18, 2026."
+  - "This contract will procure engineering design, materials and construction services for a new underground fiber route from Cass County to Nebraska City."
+  - "Docusign Envelope ID: 4DBC89EF-3BBB-839C-82C3-310DF54E347A Board Action BOARD OF DIRECTORS October 13, 2026 ITEM Award RFP No. 6252 – Cass County to Nebraska City Fiber Requirement PURPOSE Board of Directors authorization to award a contract for engineering design, procurement of materials and const"
+  - "Engineer, procure materials, and construct new buried fiber to provide a physically diverse telecommunications connection between generation sites at Cass County and Nebraska City in support of the Cass County Station Expansion project. b."
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6786, https://www.oppd.com/media/321766/2026-10-oct-resolution-6786-sd-7-environmental-stewardship-monitoring-report.pdf
+  - "Scenarios modeled for generating resource capacity expansion are defined by three variables: the pace of decarbonization, forecasted load growth, and available technology."
+  - "ENGAGEMENT & ACTIVITIES Permitting Actions | Policy Reviews | Speakers Bureau | Events & Open Houses | Community Resource Fairs | Weatherization Pop-Up | Omaha Earth Day | Involved in ISP planning and stakeholder engagement | Engaged with Dougals County Health Department for the DCPP MAJOR PROJECTS "
+- OPPD board meeting schedule and minutes, date not shown, minutes: October Minutes, https://www.oppd.com/media/321779/2026-10-oct-board-minutes.pdf
+  - "RFP 6252 - Cass County to Nebraska City Underground Fiber – Resolution No. 6783 11."
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6775, https://www.oppd.com/media/321725/2026-9-sept-resolution-6775-sd-9-integrated-system-planning-monitoring-report.pdf
+  - Leads named: Turtle Creek
+  - "This results in an increased reliance (1-LOLE) on the SPP market to support local resource adequacy Energy Basis 99.83% Pending new 99.99% until expansion of OPPD’s generation portfolio is number in 2026 (1-EUE) completed."
+  - "Equipment and EPC contracts executed and work Dual Fuel Combustion 2025 600MW underway at Turtle Creek Station (Unit 3) and Cass County Turbines Station (Units 3, 4 & 5)."
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6743, https://www.oppd.com/media/321264/2025-12-dec-resolution-6743-2026-final-corporate-operating-plan.pdf
+  - Leads named: Nebraska City Station, North Omaha, Standing Bear, Switch, Turtle Creek, aligned, switch
+  - "Turtle Creek Station, our new state-of-the-art natural gas plant, is now online to strengthen and diversify our energy portfolio."
+  - "We’ve added 500 megawatts to our portfolio recently, all while keeping rates about 30% below the national average, and we’re on track to double the size of our system in the coming years."
+  - "That means more poles, wires, substations and generation facilities to produce and distribute electricity."
+  - "These enterprise priorities are aligned under PF2050 and influence the current year’s budget."
+  - "Energy Sales and Revenue Forecast Load Forecast Retail energy sales are expected to increase by 0.5% (measured in megawatt-hours), accompanied by a 1.1% growth in the customer base in 2026 compared to the 2025 budget. 13 OMAHA PUBLIC POWER DISTRICT 2026 CORPORATE OPERATING PLAN Assumptions Generatio"
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6733, https://www.oppd.com/media/321110/2025-10-oct-resolution-6733-sd-13-stakeholder-outreach-and-engagement-monitoring-report.pdf
+  - Leads named: CASS COUNTY STATION
+  - "Local leader meeting, open house and online meeting in Q4 2024, more than a year before constructions starts • Improving upon previous communications timelines from past transmission line upgrades • Multiple communications with stakeholders including directly impacted landowners via letters, public "
+  - "First * Scaled back content on display director areas; new outage map & customer viral video of turbine this platform in 2024 platform. rebuild at NOS * Measurement period: 9/1/2024 through 9/26/2025 9 3 CONTINUOUSLY EVALUATE AND IMPROVE ITS OUTREACH AND ENGAGEMENT PROCESS."
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6730, https://www.oppd.com/media/321043/2025-9-sept-resolution-6730-sd-9-integrated-system-planning-monitoring-report.pdf
+  - Leads named: Cass County Station, Nebraska City Station, Standing Bear, Turtle Creek
+  - "Nebraska City Station (NCS) Standing Bear Lake Station (SBLS) component freeze mitigation, flood protection)  Four new combustion turbines at Turtle Creek Station (TCS) and Cass County Station (CCS) will be designed to operate between extreme high and low temperatures.  Adding dual fuel capability"
+  - "Equipment and EPC contracts executed and work Dual Fuel Combustion 2025 600MW underway at Turtle Creek Station (Unit 3) and Cass County Turbines Station (Units 3, 4 & 5)."
+  - "Equipment and EPC contracts executed and work On-Site Fuel Storage 2025 Approx. 320MW 12 underway at Cass County Station."
+  - "EDF Renewables > SIZE, TYPE: > SIZE, TYPE: > SIZE, TYPE: 600 MW Wind 420 MW Solar 300 MW Wind 680 MWhr BESS > AGREEMENT TYPE: > AGREEMENT TYPE: > AGREEMENT TYPE:"
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6724, https://www.oppd.com/media/320935/2025-8-aug-resolution-6724-rfp-6196-cass-to-sarpy-transmission-labor-contract.pdf
+  - Leads named: Cass County Station, Turtle Creek
+  - "Contract Scope of Work (SOW) includes construction of twenty-three (23) miles of new 345kV transmission line to connect our substation at Turtle Creek Station in Sarpy County to our substation at Cass County Station."
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6710, https://www.oppd.com/media/320840/2025-6-jun-resolution-6710-2025-labor-agreement-ratification-ibew-1483.pdf
+  - Leads named: Cass County Power, Nebraska City Station, North Omaha, Standing Bear, Turtle Creek
+  - "Energy Plaza, Elkhorn Center, Papillion Center, Omaha Center , Jones Street Power Station, North Omaha Power Station, Sarpy County Power Station, Standing Bear Lake Power Station, and Turtle Creek Power Station."
+  - "Regular Headquarters shall be the Fort Calhoun Power Station, North Omaha Power Station, Jones Street Power Station, Nebraska City Power Station or Energy Plaza, or Metropolitan Omaha."
+  - "Job Headquarters may be established at the Fort Calhoun Power Station, North Omaha Power Station, Jones Street Power Station, Nebraska City Power Station, or Metropolitan OmahaEnergy Plaza."
+  - "The Company will request for volunteers from North Omaha Station, Nebraska City Station, and Peaking Stations to qualify and participate for the Confined Space Rope Rescue Teams at North Omaha, Nebraska City, and Peaking Stations."
+  - "Regular Headquarters shall be Cass County Power Station, Fort Calhoun Power Station, Jones Street Power Station, Nebraska City Power Station, North Omaha Power Station, Sarpy County Power Station, Standing Bear Power Station and Turtle Creek Power Station."
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6705, https://www.oppd.com/media/320754/2025-5-may-resolution-6705-2025-labor-agreement-ratification-ibew-local-no-763-and-iam-aw-local-no-31.pdf
+  - Leads named: Nebraska City Station, North Omaha, Standing Bear
+  - "TRAVEL ALLOWANCE The parties agree to pay 1.3 hours of travel pay for travel between Nebraska City and Cass County or Cass County and the Metropolitan area."
+  - "The parties also agree to change “North Omaha” to “North Omaha Station”, “Nebraska City Power Station” to “Nebraska City Station”, and “Standing Bear” to “Standing Bear Lake”."
+  - "The Company will request for volunteers from North Omaha Station, Nebraska City Station, and Peaking Stations to qualify and participate for the Confined Space Rope Rescue Teams at North Omaha, Nebraska City, and Peaking Stations."
+  - "Energy Productionfossil generating unit outage, T&D storm-related emergency, or minimal staffing) Warehousingstoreroom personnel from Energy ProductionFossil and Energy DeliveryDistrict Operations warehousesstorerooms may volunteer to provide additional staffing to Energy ProductionFossil and Energy"
+  - "The purpose of travel pay under this provision is to provide payment to an employee who has incurred additional expenses due to the Company requiring the employee to move to or from the Nebraska City Stationrelocate permanent headquarters."
+- OPPD committee meeting packages (New Generation and Transmission Update, Integrated System Plan updates), date not shown, record: Committee Meeting Package, https://www.oppd.com/media/321802/2026-11-nov-committee-meeting-package.pdf
+  - Leads named: CASS COUNTY STATION, Cass County Station, NORTH OMAHA, Nebraska City Station, North Omaha, Standing Bear, Switch, Turtle Creek, switch
+  - "Compound OPPD: 4.81% Kilowatt hours (billions) annual growth rates (CAGR) Texas: 3.44% for electric Virginia: 3.32% retail sales by state and by Nebraska: 2.46% total Retail Sales of megawatts Iowa: 1.64% Electricity in All hours between Sectors 2020 and Florida: 1.02% 2024* Kansas: 0.88% SOURCE:"
+  - "Switchgear WEEKS: 0 50 100 150 200 250 Lead times pre-2021, showing range Lead times 2025, showing range 6 Source for national lead times:"
+  - "Up $138 million for construction of four $71 $526 combustion turbines at Turtle Creek and Cass County $1,000 and reliability investments $385 $800 Transmission & Distribution:"
+  - "Distributed Capacity Procurement 2026 2027 Plan – a part of the North Omaha Station Transmission & Distribution resolution to modernize the local grid Generation Customer 20 Admin and General *Excludes Energy Cost & Decommissioning Funding FUEL AND PURCHASED POWER ($ IN MILLIONS) $750 $219 Purchased"
+  - "Growth primarily driven by additional capacity; solar capacity (210 MW) and $150 battery storage (85 MW) $210 $230 Fuel:"
+- OPPD committee meeting packages (New Generation and Transmission Update, Integrated System Plan updates), date not shown, plan: 2027 Preliminary Corporate Operating Plan, https://www.oppd.com/media/321803/2026-11-nov-2027-preliminary-corporate-operating-plan.pdf
+  - Leads named: North Omaha, Switch, Turtle Creek
+  - "Compound OPPD: 4.81% annual growth Texas: 3.44% Kilowatt hours (billions) rates (CAGR) for electric Virginia: 3.32% retail sales by state and by Nebraska: 2.46% total Retail Sales of megawatts Iowa: 1.64% Electricity in All hours between Sectors 2020 and Florida: 1.02% 2024* Kansas: 0.88% SOURCE:"
+  - "Switchgear WEEKS: 0 50 100 150 200 250 Lead times pre-2021, showing range Lead times 2025, showing range 6 Source for national lead times:"
+  - "Up $138 million for construction of four $71 $526 combustion turbines at Turtle Creek and Cass County $1,000 and reliability investments $385 $800 Transmission & Distribution:"
+  - "Distributed Capacity Procurement 2026 2027 Plan – a part of the North Omaha Station Transmission & Distribution resolution to modernize the local grid Generation Customer 20 Admin and General *Excludes Energy Cost & Decommissioning Funding FUEL AND PURCHASED POWER ($ IN MILLIONS) $750 $219 Purchased"
+  - "Growth primarily driven by additional capacity; solar capacity (210 MW) and $150 battery storage (85 MW) $210 $230 Fuel:"
+- OPPD committee meeting packages (New Generation and Transmission Update, Integrated System Plan updates), date not shown, record: Cass to Nebraska City Transmission Project - Route Announcement, https://www.oppd.com/media/321798/2026-11-nov-transmission-project-route-announcemen.pdf
+  - Leads named: CASS COUNTY STATION, Cass County Station, Nebraska City Station
+  - "TRANSMISSION PROJECT NEED CASS TO NEBRASKA CITY TRANSMISSION PROJECT Building 33 miles of new transmission from Cass County Station to Nebraska City Station to improve power flows on our system."
+  - "IN SYSTEM RESILIENCY AND GENERATION GROWTH AT RELIABILITY CASS COUNTY STATION AND SUPPORTS INCREASED LOAD GROWTH More information: oppdcommunityconnect.com/cass-to-nebraska-city ROUTE SELECTION FINAL ROUTE:"
+  - "Twenty-five miles of 345kV double circuit rebuilt line Cass to Nebraska City Transmission Project between Cass County Station, near Plattsmouth, and Nebraska City Station and eight miles of new construction."
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://oppd.com/media/321802/2026-11-nov-committee-meeting-package.pdf
+  - Leads named: CASS COUNTY STATION, Cass County Station, NORTH OMAHA, Nebraska City Station, North Omaha, Standing Bear, Switch, Turtle Creek, switch
+  - "Compound OPPD: 4.81% Kilowatt hours (billions) annual growth rates (CAGR) Texas: 3.44% for electric Virginia: 3.32% retail sales by state and by Nebraska: 2.46% total Retail Sales of megawatts Iowa: 1.64% Electricity in All hours between Sectors 2020 and Florida: 1.02% 2024* Kansas: 0.88% SOURCE:"
+  - "Switchgear WEEKS: 0 50 100 150 200 250 Lead times pre-2021, showing range Lead times 2025, showing range 6 Source for national lead times:"
+  - "Up $138 million for construction of four $71 $526 combustion turbines at Turtle Creek and Cass County $1,000 and reliability investments $385 $800 Transmission & Distribution:"
+  - "Distributed Capacity Procurement 2026 2027 Plan – a part of the North Omaha Station Transmission & Distribution resolution to modernize the local grid Generation Customer 20 Admin and General *Excludes Energy Cost & Decommissioning Funding FUEL AND PURCHASED POWER ($ IN MILLIONS) $750 $219 Purchased"
+  - "Growth primarily driven by additional capacity; solar capacity (210 MW) and $150 battery storage (85 MW) $210 $230 Fuel:"
+- OPPD committee meeting schedule and minutes, date not shown, plan: 2027 Preliminary Corporate Operating Plan, https://oppd.com/media/321803/2026-11-nov-2027-preliminary-corporate-operating-plan.pdf
+  - Leads named: North Omaha, Switch, Turtle Creek
+  - "Compound OPPD: 4.81% annual growth Texas: 3.44% Kilowatt hours (billions) rates (CAGR) for electric Virginia: 3.32% retail sales by state and by Nebraska: 2.46% total Retail Sales of megawatts Iowa: 1.64% Electricity in All hours between Sectors 2020 and Florida: 1.02% 2024* Kansas: 0.88% SOURCE:"
+  - "Switchgear WEEKS: 0 50 100 150 200 250 Lead times pre-2021, showing range Lead times 2025, showing range 6 Source for national lead times:"
+  - "Up $138 million for construction of four $71 $526 combustion turbines at Turtle Creek and Cass County $1,000 and reliability investments $385 $800 Transmission & Distribution:"
+  - "Distributed Capacity Procurement 2026 2027 Plan – a part of the North Omaha Station Transmission & Distribution resolution to modernize the local grid Generation Customer 20 Admin and General *Excludes Energy Cost & Decommissioning Funding FUEL AND PURCHASED POWER ($ IN MILLIONS) $750 $219 Purchased"
+  - "Growth primarily driven by additional capacity; solar capacity (210 MW) and $150 battery storage (85 MW) $210 $230 Fuel:"
+- OPPD committee meeting schedule and minutes, date not shown, record: Cass to Nebraska City Transmission Project - Route Announcement, https://oppd.com/media/321798/2026-11-nov-transmission-project-route-announcemen.pdf
+  - Leads named: CASS COUNTY STATION, Cass County Station, Nebraska City Station
+  - "TRANSMISSION PROJECT NEED CASS TO NEBRASKA CITY TRANSMISSION PROJECT Building 33 miles of new transmission from Cass County Station to Nebraska City Station to improve power flows on our system."
+  - "IN SYSTEM RESILIENCY AND GENERATION GROWTH AT RELIABILITY CASS COUNTY STATION AND SUPPORTS INCREASED LOAD GROWTH More information: oppdcommunityconnect.com/cass-to-nebraska-city ROUTE SELECTION FINAL ROUTE:"
+  - "Twenty-five miles of 345kV double circuit rebuilt line Cass to Nebraska City Transmission Project between Cass County Station, near Plattsmouth, and Nebraska City Station and eight miles of new construction."
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/321756/2026-10-oct-committee-meeting-package.pdf
+  - Leads named: Cass County Station, Facebook, Switch, switch
+  - "Integrated System Plan Update Reporting Underwood 20 min Midtown Transmission Project Update - Route Reporting Via 10 min Announcement Acquisition of Land Rights for Utility Operations Action Fischer 5 min Infrastructure Projects - Midtown Transmission Project RFP 6252 - Cass County to Nebraska City"
+  - "This charge covers costs to maintain infrastructure, such as power plants and transmission lines, whose sizing must meet all of OPPD’s Customers’ maximum usage year-round."
+  - "Effective 01/01/2026 Resolution No. 6743 8 Return to Table of Contents DEFINITIONS Auxiliary Generating Unit A Customer operated generating unit that is used only to provide standby power to replace power normally supplied by a Primary Generating Unit."
+  - "Effective 01/01/2026 Resolution No. 6743 9 Return to Table of Contents Emergency Generating Unit A Customer-operated generating unit that is normally only used during an outage of the Electric Service from OPPD, for testing, or during curtailment by a Curtailable Customer."
+  - "Primary Generating Unit A Customer-operated generating unit used to supply electrical Load within the Customer’s facility, which operates in parallel to OPPD’s system, and is not an Emergency Generating Unit."
+- OPPD committee meeting schedule and minutes, date not shown, record: SD-7: Environmental Stewardship Monitoring Report, https://www.oppd.com/media/321747/2026-10-oct-sd-7-environmental-stewardship-monitoring-report.pdf
+  - "Scenarios modeled for generating resource capacity expansion are defined by three variables: the pace of decarbonization, forecasted load growth, and available technology."
+  - "ENGAGEMENT & ACTIVITIES Permitting Actions | Policy Reviews | Speakers Bureau | Events & Open Houses | Community Resource Fairs | Weatherization Pop-Up | Omaha Earth Day | Involved in ISP planning and stakeholder engagement | Engaged with Dougals County Health Department for the DCPP MAJOR PROJECTS "
+- OPPD committee meeting schedule and minutes, date not shown, minutes: October Minutes, https://www.oppd.com/media/321780/2026-10-oct-committee-minutes.pdf
+  - Leads named: Cass County Station
+  - "Cassgram (Cass County online news publication); and 32."
+  - "Supporting Documents Datasheet Route Maps Resolution RFP 6252 – Cass County to Nebraska City Underground Fiber K."
+  - "Engineer, procure materials, and construct new buried fiber to provide a physically diverse telecommunications connection between generation sites at Cass County and Nebraska City in support of the Cass County Station Expansion project."
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/321717/2026-9-sept-committe-meeting-package.pdf
+  - Leads named: Cass County Station, Turtle Creek
+  - "This results in an increased reliance (1-LOLE) on the SPP market to support local resource adequacy Energy Basis 99.83% Pending new 99.99% until expansion of OPPD’s generation portfolio is number in 2026 (1-EUE) completed."
+  - "Equipment and EPC contracts executed and work Dual Fuel Combustion 2025 600MW underway at Turtle Creek Station (Unit 3) and Cass County Turbines Station (Units 3, 4 & 5)."
+  - "Equipment and EPC contracts executed and work On-Site Fuel Storage 2025 Approx. 320MW underway at Cass County Station. 10 RECOMMENDATION • The System Management & Nuclear Oversight Committee has reviewed and accepted this Monitoring Report for SD-9 and recommends that the Board find OPPD to be suffi"
+  - "New or expanded commercial/industrial loads that are 10 MW or more if connected to ≤69kV line or 50MW or more if connected to >69kV • Qualifying as a HILL is automatic and not optional (originally packaged by SPP as optional) • A CHILL is a HILL that is conditional due to lack of generation to serve"
+- OPPD committee meeting schedule and minutes, date not shown, plan: SD-9: Integrated System Planning Monitoring Report, https://www.oppd.com/media/321720/2026-9-sept-sd-9-integrated-system-planning-monitoring-report.pdf
+  - Leads named: Cass County Station, Turtle Creek
+  - "This results in an increased reliance (1-LOLE) on the SPP market to support local resource adequacy Energy Basis 99.83% Pending new 99.99% until expansion of OPPD’s generation portfolio is number in 2026 (1-EUE) completed."
+  - "Equipment and EPC contracts executed and work Dual Fuel Combustion 2025 600MW underway at Turtle Creek Station (Unit 3) and Cass County Turbines Station (Units 3, 4 & 5)."
+  - "Equipment and EPC contracts executed and work On-Site Fuel Storage 2025 Approx. 320MW underway at Cass County Station. 10 RECOMMENDATION • The System Management & Nuclear Oversight Committee has reviewed and accepted this Monitoring Report for SD-9 and recommends that the Board find OPPD to be suffi"
+- OPPD committee meeting schedule and minutes, date not shown, minutes: September Minutes, https://www.oppd.com/media/321738/2026-9-sept-committee-minutes.pdf
+  - "Cassgram (Cass County online news publication); and 32."
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/321693/2026-8-aug-committee-meeting-package.pdf
+  - Leads named: Cass County Station, North Omaha, Turtle Creek
+  - "North Omaha Station Planning Update (Via – 20 min) a."
+  - "New Generation - Cass County Station fuel oil berm complete and filling of the first fuel oil tank in progress to support Units 1 and 2 dual fuel conversion."
+  - "Turtle Creek Station construction progressing on tanks, turbine exhaust stack, and air inlet steel. b."
+  - "Burt County Solar – OPPD entered into a Purchase Power Agreement with Sandhills Energy for a 250 MW solar facility in Burt County, Nebraska."
+  - "Pierce County Energy Center - Construction activities continue to progress on the 420 MW solar/170 MW battery storage facility with commercial operation anticipated in 2027."
+- OPPD committee meeting schedule and minutes, date not shown, update: New Generation and Transmission Update, https://www.oppd.com/media/321694/2026-8-aug-new-generation-and-transmission-update.pdf
+  - Leads named: Cass County Station, North Omaha, Turtle Creek
+  - "NEW GENERATION & 08.18.26 TRANSMISSION UPDATE All Committee Meeting August 18, 2026 • Generation Update Transmission and Substation Update AGENDA • • Renewables and Storage Update • North Omaha Station Update 2 PROGRESS:"
+  - "Schedule Combustion Turbine and gantry crane set up for final move into place. 43% Budget Complete Schedule Maintenance building roof 33% complete TRANSMISSION & SUBSTATION NDCTP – Segment One Cass-to-Sarpy T-Line • Construction ahead of schedule."
+  - "More than 93% of foundations and 65% structures complete. • Transmission line stringing near Turtle Creek Station is complete."
+  - "Q3 2026 Foundations complete at Cass County Station with poles and wires slated for this month."
+  - "Agreement adds solar project to OPPD portfolio • Purchase Power Agreement between OPPD and Sandhills energy finalized in May • Earliest stages of construction have already 2026 started, including road work and site prep. • Project represents one of the largest solar installations for the Nebraska-ba"
+- OPPD committee meeting schedule and minutes, date not shown, minutes: August Minutes, https://www.oppd.com/media/321714/2026-8-aug-committee-minutes.pdf
+  - Leads named: Cass County Station, North Omaha, Turtle Creek
+  - "Cassgram (Cass County online news publication); and 32."
+  - "(vi) North Omaha Station Planning;"
+  - "New Generation - Cass County Station fuel oil berm complete and filling of the first fuel oil tank in progress to support Units 1 and 2 dual fuel conversion."
+  - "Turtle Creek Station construction progressing on tanks, turbine exhaust stack, and air inlet steel. b."
+  - "Burt County Solar – OPPD entered into a Purchase Power Agreement with Sandhills Energy for a 250 MW solar facility in Burt County, Nebraska."
+- OPPD committee meeting schedule and minutes, date not shown, minutes: June Minutes, https://www.oppd.com/media/321660/2026-6-jun-committee-minutes.pdf
+  - "Cassgram (Cass County online news publication); and 32."
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/321572/2026-5-may-committee-meeting-package.pdf
+  - Leads named: Cass County Station, NORTH OMAHA, North Omaha, Switch, Turtle Creek, aligned, switch
+  - "This charge covers costs to maintain infrastructure, such as power plants and transmission lines, whose sizing must meet all of OPPD’s Customers’ maximum usage year-round."
+  - "Effective 01/01/2026 Resolution No. 6743 8 Return to Table of Contents DEFINITIONS Auxiliary Generating Unit A Customer operated generating unit that is used only to provide standby power to replace power normally supplied by a Primary Generating Unit."
+  - "Effective 01/01/2026 Resolution No. 6743 9 Return to Table of Contents Emergency Generating Unit A Customer-operated generating unit that is normally only used during an outage of the Electric Service from OPPD, for testing, or during curtailment by a Curtailable Customer."
+  - "Primary Generating Unit A Customer-operated generating unit used to supply electrical Load within the Customer’s facility, which operates in parallel to OPPD’s system, and is not an Emergency Generating Unit."
+  - "Standby Service Service to supply electrical energy to serve a Customer’s Load that is usually served by the Customer’s generating unit."
+- OPPD committee meeting schedule and minutes, date not shown, update: New Generation and Transmission Update, https://www.oppd.com/media/321574/2026-5-may-new-generation-and-transmission-update.pdf
+  - Leads named: Cass County Station, NORTH OMAHA, North Omaha, Turtle Creek
+  - "NEW GENERATION & 05.19.26 TRANSMISSION UPDATE All Committee Meeting May 19, 2026 • Generation Update Transmission and Substation Update AGENDA • • Renewables and Storage Update • North Omaha Station Update 2 PROGRESS:"
+  - "NEW GEN Turtle Creek Station • Expansion work is officially going vertical."
+  - "Q2 2026 • Turbine has been placed on the pedestal. • Concrete pours for the stack and the maintenance building occurred in early April."
+  - "Combustion Turbine and gantry crane set up for final move into place. • Equipment:"
+  - "NEW GEN Cass County Station • Water Treatment Building is fully Budget enclosed and interior work underway. • Fuel Oil Building steel erection Q2 2026 Schedule started. • Preparing for mud mat pour for 30% Unit 3 combustion turbine. complete • Night shift started for pipe work."
+- OPPD committee meeting schedule and minutes, date not shown, minutes: May Minutes, https://www.oppd.com/media/320806/2025-5-may-committees-minutes.pdf
+  - Leads named: North Omaha
+  - "Cassgram (Cass County online news publication); and 32."
+  - "Eidem, Director, Engineering Services, provided the following information to support full Board review and discussion of the request to Issue a contract or contracts for installation labor and minor materials to install buildings and equipment supporting modifications to the North Omaha Station bott"
+  - "Modifications to the North Omaha Station bottom ash dewatering system are required to comply with Environmental Protection Agency rules."
+  - "Requesting Board of Directors approval of the Engineer’s Certification and authorization for Management to negotiate and enter into a contract or contracts for labor and minor materials supporting installation of the North Omaha Station bottom ash dewatering modifications."
+- OPPD committee meeting schedule and minutes, date not shown, minutes: April Minutes, https://www.oppd.com/media/321562/2026-4-apr-committees-minutes.pdf
+  - Leads named: North Omaha, switch
+  - "Cassgram (Cass County online news publication); and 32."
+  - "David Corbin, 1002 N. 49th St, provided comments on a North Omaha health study and the legislative update."
+  - "On-site generation does not require T&D, which can help delay or defer infrastructure upgrade costs."
+  - "In most cases, much of the required switchgear is no longer necessary, thus lowering cost."
+- OPPD committee meeting schedule and minutes, date not shown, minutes: March Minutes, https://www.oppd.com/media/321522/2026-3-mar-committees-minutes.pdf
+  - "Cassgram (Cass County online news publication); and 32."
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/321381/2026-2-feb-committee-meeting-package.pdf
+  - Leads named: Cass County Station, North Omaha, Turtle Creek
+  - "Safety Monitoring Report Action Langel 15 min Advanced Metering Infrastructure (AMI) Program Update Reporting Underwood 20 min Integrated System Plan Timeline Reporting Underwood 20 min Nuclear Oversight Committee Quarterly Report Reporting Via 10 min New Generation and Transmission Update Reporting"
+  - "Rapid load growth, particularly from data centers, the retirement of baseload generation assets, and the backlog to bring on new generation are all intensifying the pressure on resource adequacy and reliable grid operation."
+  - "Discuss the status of required actions for the North Omaha Station. 6."
+  - "Two large pieces of equipment will be delivered in February to Cass County Station (CCS) and Turtle Creek Station (TCS) – one of five transformers planned for CCS and a generator for TCS. 2."
+  - "Construction activities at both Cass County Station and Turtle Creek Station are progressing on schedule. b."
+- OPPD committee meeting schedule and minutes, date not shown, minutes: February Minutes, https://www.oppd.com/media/321442/2026-2-feb-committees-minutes.pdf
+  - Leads named: Cass County Station, Nebraska City Station, Turtle Creek
+  - "Cassgram (Cass County online news publication); and 32."
+  - "The Nebraska City Station Unit No. 2 Participants will realize a debt service savings of Docusign Envelope ID:"
+  - "Two large pieces of equipment will be delivered in February to Cass County Station (CCS) and Turtle Creek Station (TCS) – one of five transformers planned for CCS and a generator for TCS. 2."
+  - "Construction activities at both Cass County Station and Turtle Creek Station are progressing on schedule. b."
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/321252/2025-12-dec-committee-meeting-package.pdf
+  - Leads named: NORTH OMAHA, Nebraska City Station, North Omaha, Standing Bear, Switch, Turtle Creek, aligned, switch
+  - "Ensure a transparent, inclusive, and policy-aligned process for developing the slate of Board officer candidates for the January 2026 Board elections, in accordance with GP-5:"
+  - "Modification of Resolution No. 6518 Regarding North Omaha Operations (105 min) a."
+  - "Resource Adequacy Discussion Fernandez 75 min (CLOSED) Modification of Resolution No. 6518 Action Focht 60 min Regarding North Omaha Operations SD-12:"
+  - "North Omaha Station Recommendation (Via – 30 min) a."
+  - "North Omaha Station Unit 4 (NO4) Low Pressure Turbine Refurbishment – Engineer's Certification iv."
+- OPPD committee meeting schedule and minutes, date not shown, minutes: December Minutes, https://www.oppd.com/media/321295/2025-12-dec-committees-minutes.pdf
+  - Leads named: Nebraska City Station, North Omaha
+  - "Cassgram (Cass County online news publication); and 32."
+  - "Security and Information Management Monitoring Report (iv) Modification of Resolution No. 6518 Regarding North Omaha Operations;"
+  - "North Omaha Station Recommendation;"
+  - "Wholesale revenues, excluding Nebraska City Station Unit 2 (NC2) participation sales, are budgeted to be 1,339 GWh which represents a 17.8% decrease from the budgeted 2025 amount. i."
+  - "The GPNNC will explore the feasibility and development of deploying between 1,000 and 2,000 megawatts of new nuclear technology within Nebraska."
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/321214/2025-11-nov-committee-meeting-package.pdf
+  - Leads named: Cass County Station, NORTH OMAHA, Nebraska City Station, North Omaha, STANDING BEAR, Standing Bear, Switch, Turtle Creek, aligned, switch
+  - "North Omaha Station Recommendation Discussion Fernandez 120 min North Omaha Station Unit 4 (NO4) Low Pressure Action Via 5 min Turbine Refurbishment - Engineer's Certification 9."
+  - "Ensure a transparent, inclusive, and policy-aligned process for developing the slate of Board officer candidates for the January 2026 Board elections, in accordance with GP-5:"
+  - "Discuss engineering certification for North Omaha Station Unit 4 (NO4) Low Pressure turbine refurbishment. 9."
+  - "The aligning methodologies with a new debt management software and lower depreciation expense due to a delay in commercial operations at Turtle Creek and Standling Bear Stations."
+  - "Energy Information Administration (EIA) 4 GROWTH IS REAL, OPPD Historic Winter and Summer Peak Loads AND IT’S 2019-2025 CHANGING HOW 3500 WE PLAN 3000 2789 2810 2980 170 21 2546 23,000 new residential 2436 2500 46 243 2500 64 meters since 2020—equal to 2217 2091 adding Grand Island. 126 2000 1824 26"
+- OPPD committee meeting schedule and minutes, date not shown, update: New Generation and Transmission Update, https://oppd.com/media/321185/2025-11-nov-new-generation-and-transmission-update.pdf
+  - Leads named: Cass County Station, STANDING BEAR, Turtle Creek
+  - "NEW GENERATION & 11.18.25 TRANSMISSION UPDATE All Committee Meeting Nov 18, 2025 • Generation Update • Transmission and Substation Update AGENDA • Engineer’s Certificate Update • Renewables and Storage 2 PROGRESS:"
+  - "NEW GEN Cass County Station (CCS) • Well and pump installs, rebar for fuel oil tanks • Permits:"
+  - "Driveway design approved; building permits Q4 2025 submitted for fuel oil, water treatment and security buildings Turtle Creek Station (TCS) • Foundation work for spare generation step-up unit, spare warehouse and fuel tanks Backfilling trenches at CCS for underground electrical ductbank and KEY WIN"
+  - "STANDING BEAR LAKE 9 ENGINES 162 MW -40˚ OPERATING TEMP 72 HRS OF FUEL STORAGE 4 PROGRESS:"
+- OPPD committee meeting schedule and minutes, date not shown, record: Strategic Risk: North Omaha Station Recommendation, https://www.oppd.com/media/321215/2025-11-nov-strategic-risk-north-omaha-station-recommendation.pdf
+  - Leads named: NORTH OMAHA, North Omaha, Standing Bear, Turtle Creek
+  - "NORTH OMAHA RECOMMENDATION NORTH OMAHA STATION (NOS) UPDATE Context & History Reliability & Grid Resilience AGENDA Affordability & Financial Impact Environment & Health Community & Economic Prosperity Resolution & Path Forward 2 CONTEXT & HISTORY 3 IMPORTANCE OF NORTH OMAHA STATION EVENT OVERVIEW 20"
+  - "Extended to support resource adequacy. 2019 Significant load growth forecasted and system reliability issues surface, to be solved by Standing Bear Lake (SBLS) and Turtle Creek (TCS) stations in the load pocket. 2021 Winter Storm Uri:"
+  - "Following the event, SPP initiates resource adequacy policy reform. 2022 SPP Generation Interconnection delays and project delays for TCS & SBLS."
+  - "Work begins on new units at TCS and Cass County, additional generation at Pierce County Energy Center, Milligan Wind and High Banks 2025 SPP sets new reserve margins, notably raising winter margins to 36% from 15%, effective in 2026."
+  - "SPP has identified Omaha as one of the 5 highest power flow constrained areas WITH North Omaha operational."
+- OPPD committee meeting schedule and minutes, date not shown, minutes: November Minutes, https://www.oppd.com/media/321237/2025-11-nov-committees-minutes.pdf
+  - Leads named: Cass County Station, Nebraska City Station, North Omaha, Standing Bear, Turtle Creek
+  - "Cassgram (Cass County online news publication); and 32."
+  - "The committee discussed the North Omaha Station proposed resolution."
+  - "Docusign Envelope ID: 349AC787-0ABF-4B20-986C-43958E3B0524 All Committee Minutes November 18, 2025 Page 7 • Wholesale revenues, excluding Nebraska City Station Unit 2 (NC2) participation sales, are budgeted to be 1,339 GWh which represents a 17.8% decrease from the budgeted 2025 amount. o NC2 partic"
+  - "Standing Bear Lake Station:"
+  - "For the approximate 150MW reciprocating internal combustion engine (RICE) facility in Douglas County, Nebraska, the District, its engine supplier (Wartsila), and its EPC Contractor (Zachry) have achieved substantial completion and commercial operations of the project. b."
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/321101/2025-10-oct-committee-meeting-package.pdf
+  - Leads named: CASS COUNTY STATION, North Omaha, Standing Bear, Turtle Creek, aligned
+  - "RFP 6208 - North Omaha Station Unit 5 Gas Burner Action Via 5 min & Flue Gas Recirculation (FGR) Fan Ductwork Installation 9."
+  - "Preview focus for October All Committees meeting; ensure Board practices remain aligned with established standards and reinforce governance accountability. 7."
+  - "Ensure the process remains transparent, efficient, and aligned with governance best practices. 8."
+  - "Discuss process for board Action Item for North Omaha Station Unit 5 Burner Installation – Labor Contract. 8."
+  - "Brandon Parmer, Kyle Hansen, Steve Jensen, Aaron Javier Fernandez (CEO), Director Williams and Cliff Fleener (VP of Environmental Linder, Bob McLaws, David Jorgensen (North Omaha Green Team), Jacob Flammang, Rickey and Sustainability) presenting Sustainability Award Flag to Brandon Parmer and Rick B"
+- OPPD committee meeting schedule and minutes, date not shown, record: SD-13: Stakeholder Outreach and Engagement Monitoring Report, https://www.oppd.com/media/321103/2025-10-oct-sd-13-stakeholder-outreach-and-engagement-monitoring-report.pdf
+  - Leads named: CASS COUNTY STATION
+  - "Local leader meeting, open house and online meeting in Q4 2024, more than a year before constructions starts • Improving upon previous communications timelines from past transmission line upgrades • Multiple communications with stakeholders including directly impacted landowners via letters, public "
+  - "First * Scaled back content on display director areas; new outage map & customer viral video of turbine this platform in 2024 platform. rebuild at NOS * Measurement period: 9/1/2024 through 9/26/2025 9 3 CONTINUOUSLY EVALUATE AND IMPROVE ITS OUTREACH AND ENGAGEMENT PROCESS."
+- OPPD committee meeting schedule and minutes, date not shown, minutes: October Minutes, https://www.oppd.com/media/321154/2025-10-oct-committees-minutes.pdf
+  - Leads named: North Omaha
+  - "Cassgram (Cass County online news publication); and 32."
+  - "Infrastructure Investment Vice-Chair Spurgeon offered comments on the lawsuit filed by the Nebraska Attorney General related to the conversion of North Omaha Station."
+  - "Director Williams asked for any questions about RFP No. 6208, for labor to install new burners at North Omaha Units 4 and 5."
+  - "MaryLee Moulton, 2035 S. 183rd Cir., representing the Women’s League of Voters, provided comments on rate pressures and data centers."
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/321030/2025-9-sept-committee-meeting-package.pdf
+  - Leads named: Cass County Station, Nebraska City Station, Standing Bear, Turtle Creek, aligned
+  - "Nebraska City Station (NCS) Standing Bear Lake Station (SBLS) component freeze mitigation, flood protection)  Four new combustion turbines at Turtle Creek Station (TCS) and Cass County Station (CCS) will be designed to operate between extreme high and low temperatures.  Adding dual fuel capability"
+  - "Equipment and EPC contracts executed and work Dual Fuel Combustion 2025 600MW underway at Turtle Creek Station (Unit 3) and Cass County Turbines Station (Units 3, 4 & 5)."
+  - "Equipment and EPC contracts executed and work On-Site Fuel Storage 2025 Approx. 320MW 12 underway at Cass County Station."
+  - "EDF Renewables > SIZE, TYPE: > SIZE, TYPE: > SIZE, TYPE: 600 MW Wind 420 MW Solar 300 MW Wind 680 MWhr BESS > AGREEMENT TYPE: > AGREEMENT TYPE: > AGREEMENT TYPE:"
+  - "Associated to building new generation facilities, substations, etc. • Copper and Copper Products:"
+- OPPD committee meeting schedule and minutes, date not shown, plan: SD-9: Integrated System Planning Monitoring Report, https://www.oppd.com/media/321032/2025-9-sept-sd-9-integrated-system-planning-monitoring-report.pdf
+  - Leads named: Cass County Station, Nebraska City Station, Standing Bear, Turtle Creek
+  - "Nebraska City Station (NCS) Standing Bear Lake Station (SBLS) component freeze mitigation, flood protection)  Four new combustion turbines at Turtle Creek Station (TCS) and Cass County Station (CCS) will be designed to operate between extreme high and low temperatures.  Adding dual fuel capability"
+  - "Equipment and EPC contracts executed and work Dual Fuel Combustion 2025 600MW underway at Turtle Creek Station (Unit 3) and Cass County Turbines Station (Units 3, 4 & 5)."
+  - "Equipment and EPC contracts executed and work On-Site Fuel Storage 2025 Approx. 320MW 12 underway at Cass County Station."
+  - "EDF Renewables > SIZE, TYPE: > SIZE, TYPE: > SIZE, TYPE: 600 MW Wind 420 MW Solar 300 MW Wind 680 MWhr BESS > AGREEMENT TYPE: > AGREEMENT TYPE: > AGREEMENT TYPE:"
+- OPPD committee meeting schedule and minutes, date not shown, minutes: September Minutes, https://www.oppd.com/media/321074/2025-9-sept-committees-minutes.pdf
+  - Leads named: North Omaha
+  - "Cassgram (Cass County online news publication); and 32."
+  - "Nancy Hemesath, member of Sacred Heart Church, provided comments about environmental justice in North Omaha and presented materials which are attached to the minutes."
+  - "David Corbin, 1002 N. 49th St, representing the Nebraska Sierra Club provided comments on the SD-9 and the North Omaha station."
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/320921/2025-8-aug-committee-meeting-package.pdf
+  - Leads named: Cass County Station, North Omaha, Standing Bear, TURTLE CREEK, Turtle Creek
+  - "Replace 18-5 Retaining Rings 3 Action Item BOARD OF DIRECTORS August 19, 2025 ITEM Sarpy County Station Units 1 and 2 (SC1&2) and Jones Street Units 1 and 2 (JS1&2) Generator Rewinds PURPOSE Issue a contract or contract(s) for the material and services to rewind the generators for SC1&2 and JS1&2."
+  - "Sarpy County Station Units 1 and 2 and Jones Street Units 1 and 2 Generator Rewinds 1.0 General The generators for Sarpy County Station Units 1 and 2 (SC1&2) and Jones Street Station Units 1 and 2 (JS1&2) are experiencing increased operation and require refurbishment due to the age and condition of "
+  - "Sarpy County Station Units 1 and 2 and Jones Street Units 1 and 2, Generator Rewind Projects - Engineer's Certification Ladies and Gentlemen:"
+  - "Mr.Kruse’s certification states that it is necessary for the District to refurbish the generators at OPPD’s Sarpy County Station Units 1 and 2 and Jones Street Stations 1 and 2."
+  - "Section 70-637 of the Nebraska Revised Statutes authorizes the District's Board of Directors, by a two-thirds vote, to approve an Engineer's Certification for replacement parts or services relating to any generating unit upon certification that the original equipment manufacturer is the only availab"
+- OPPD committee meeting schedule and minutes, date not shown, update: New Generation and Transmission Update, https://www.oppd.com/media/320920/2025-8-aug-new-generation-and-transmission-update.pdf
+  - Leads named: Cass County Station, North Omaha, TURTLE CREEK, Turtle Creek
+  - "NEW GENERATION & 08.19.25 TRANSMISSION UPDATE All Committee Meeting Aug 19, 2025 • Generation Update • Transmission and Substation Update AGENDA • Engineer’s Certificate Update • North Omaha Station Transition Project • Renewables and Storage 2 PROGRESS:"
+  - "NEW GEN New Gen Projects Cass County Station (CCS) • Well drilling, entry road, and tank area under construction Q3 2025 Turtle Creek Station (TCS) • Excavating began mid- July for Unit 3 KEY WINS • Fast pace: 3,600-plus engineering drawings, specs and documents submitted since projects launched Sit"
+  - "Monitoring risks. weeks ahead of schedule On track but continuing to identify Schedule • Spare CCS generation step-up ways to add float to schedule. transformer and TCS gas turbine on track for delivery by year-end."
+  - "Turbine for Turtle Creek Station Unit 3 is fully bladed and in final assembly."
+  - "TURTLE CREEK STATION 2 TURBINES 450MW 52 MW/MINUTE RAMP/UNIT 72 HRS OF FUEL STORAGE 4 PROGRESS:"
+- OPPD committee meeting schedule and minutes, date not shown, minutes: August Minutes, https://www.oppd.com/media/320953/2025-8-aug-committees-minutes.pdf
+  - Leads named: Meta Platforms, North Omaha
+  - "Cassgram (Cass County online news publication); and 32."
+  - "Large cap stocks led the U.S. market with Nvidia, Microsoft, Broadcom, Meta Platforms and Amazon contributing to over half of its return."
+  - "David Corbin, 1002 N. 49th St, representing the Nebraska Sierra Club provided comments on the North Omaha Station and EPA regulations."
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/320829/2025-6-jun-committee-meeting-package.pdf
+  - Leads named: Burdick, Cass County Power, Gerald Gentleman, Hallam, NEBRASKA CITY STATION, NORTH OMAHA, Nebraska City Station, North Omaha, Platte Generating, Sheldon Station, Standing Bear, Switch, Turtle Creek, Whelan, aligned, switch
+  - "SM & NO Chair Report (06/02/25) Reporting Williams 5 min SD: 6 - Safety - Policy Revision Reporting Langel 15 min NOS ELG Building and Equipment - Engineer's Certification Action Via 10 min RFP 6193 - North Omaha to Eppley Manhole Duct Line Construction Contract Award Action Via 5 min Integrated Dis"
+  - "Energy Plaza, Elkhorn Center, Papillion Center, Omaha Center , Jones Street Power Station, North Omaha Power Station, Sarpy County Power Station, Standing Bear Lake Power Station, and Turtle Creek Power Station."
+  - "Regular Headquarters shall be the Fort Calhoun Power Station, North Omaha Power Station, Jones Street Power Station, Nebraska City Power Station or Energy Plaza, or Metropolitan Omaha."
+  - "Job Headquarters may be established at the Fort Calhoun Power Station, North Omaha Power Station, Jones Street Power Station, Nebraska City Power Station, or Metropolitan OmahaEnergy Plaza."
+  - "The Company will request for volunteers from North Omaha Station, Nebraska City Station, and Peaking Stations to qualify and participate for the Confined Space Rope Rescue Teams at North Omaha, Nebraska City, and Peaking Stations."
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/320737/2025-5-may-committee-meeting-package.pdf
+  - Leads named: Nebraska City Station, North Omaha, Standing Bear, Switch, aligned, switch
+  - "TRAVEL ALLOWANCE The parties agree to pay 1.3 hours of travel pay for travel between Nebraska City and Cass County or Cass County and the Metropolitan area."
+  - "The parties also agree to change “North Omaha” to “North Omaha Station”, “Nebraska City Power Station” to “Nebraska City Station”, and “Standing Bear” to “Standing Bear Lake”."
+  - "The Company will request for volunteers from North Omaha Station, Nebraska City Station, and Peaking Stations to qualify and participate for the Confined Space Rope Rescue Teams at North Omaha, Nebraska City, and Peaking Stations."
+  - "Energy Productionfossil generating unit outage, T&D storm-related emergency, or minimal staffing) Warehousingstoreroom personnel from Energy ProductionFossil and Energy DeliveryDistrict Operations warehousesstorerooms may volunteer to provide additional staffing to Energy ProductionFossil and Energy"
+  - "The purpose of travel pay under this provision is to provide payment to an employee who has incurred additional expenses due to the Company requiring the employee to move to or from the Nebraska City Stationrelocate permanent headquarters."
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/320641/2025-4-apr-committee-meeting-package.pdf
+  - Leads named: Cass County Station, North Omaha, Standing Bear, Turtle Creek, aligned
+  - "New Generation and Transmission Update Discussion Via 30 min Transmission and Substation Contract Alliance - Engineering Certification Discussion Via 30 min Break – Open WebEx to Allow Public to Join 9:50 A.M. 3."
+  - "Provide project updates for Standing Bear Lake Station and Turtle Creek Station. 7."
+  - "Sarpy County Station Unit 3 Exhaust Stack Silencer Replacement Sarpy County Station Unit 3 Exhaust Stack View of Degraded Silencer Panel 1 Docusign Envelope ID:"
+  - "Request for Proposal No. 6180 – Sarpy County Station Unit 3 Exhaust Stack Silencer Replacement ("RFP No. 6180") Ladies and Gentlemen:"
+  - "Rates Policy Refinement Finance Underwood Medium Medium Medium On Hold 08/26/20 02/07/25 08/30/25 Committee (Most recent monitoring report approved 6/18/24) discussed 2/7/25 and will evaluate potential updates mid- year 2025 aligned with a declining block rate discussion."
+- OPPD committee meeting schedule and minutes, date not shown, minutes: April Minutes, https://www.oppd.com/media/320728/2025-4-apr-committees-minutes.pdf
+  - Leads named: Cass County Station, North Omaha, Standing Bear, Turtle Creek
+  - "(i) New Generation and Transmission Update; and (ii) Transmission and Substation Contract Alliance – Engineering Certification."
+  - "Cassgram (Cass County online news publication); and 32."
+  - "The Board then conducted its closed session discussion of New Generation and Transmission Update and Transmission and Substation Contract Alliance – Engineering Certification."
+  - "New 345kV transmission line from Cass County Station to Turtle Creek Station. d."
+  - "Requesting authorization by the Board to reject all proposals received for RFP No. 6180 and allow District Management to enter a negotiated contract for replacement of the exhaust stack silencer panels for Sarpy County Station Unit 3."
+- OPPD committee meeting schedule and minutes, date not shown, minutes: March Minutes, https://www.oppd.com/media/320623/2025-3-mar-committees-minutes.pdf
+  - "Cassgram (Cass County online news publication); and 32."
+  - "Requesting Board of Directors authorization to allow District Management to enter a negotiated contract with Mitsubishi Power Aero LLC for the procurement of fuel and water control valve assemblies on Sarpy County Station Units 4 and 5."
+- OPPD committee meeting schedule and minutes, date not shown, minutes: February Minutes, https://www.oppd.com/media/320562/2025-2-feb-committees-minutes.pdf
+  - "Cassgram (Cass County online news publication); and 32."
+  - "Requesting Board of Directors’ authorization to reject the proposal received for RFP No. 6179, and for the District to enter into a negotiated contract for the design, fabrication, site delivery requirements, and installation of two new exhaust stacks for Sarpy County Station Units 1 and 2."
+- OPPD board workshops (Integrated System Plan), date not shown, minutes: Workshop Minutes, https://www.oppd.com/media/321732/2026-8-aug-board-workshop-minutes.pdf
+  - "Cassgram (Cass County online news publication); and 32."
+
+### Jones Street Station (L100000408873)
+
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6723, https://www.oppd.com/media/320934/2025-8-aug-resolution-6723-scs-and-jss-generator-rewinds-engineers-certification.pdf
+  - "The Engineer’s Certification that General Electric Vernova International, the original equipment manufacturer, is the only qualified supplier to offer the technologically complex refurbishment needed for Sarpy County Units 1 and 2 and Jones Street Units 1 and 2 generators is hereby approved. 2."
+  - "Management is hereby authorized and directed to negotiate and enter into the necessary contract or contracts with General Electric Vernova International for the refurbishment of the generators at Sarpy County Units 1 and 2 and Jones Street Units 1 and 2, subject to review and approval of the final c"
+  - "Sarpy County Station Units 1 and 2 and Jones Street Units 1 and 2 Generator Rewinds 1.0 General The generators for Sarpy County Station Units 1 and 2 (SC1&2) and Jones Street Station Units 1 and 2 (JS1&2) are experiencing increased operation and require refurbishment due to the age and condition of "
+  - "Sarpy County Station Units 1 and 2 and Jones Street Units 1 and 2, Generator Rewind Projects - Engineer's Certification Ladies and Gentlemen:"
+  - "Mr.Kruse’s certification states that it is necessary for the District to refurbish the generators at OPPD’s Sarpy County Station Units 1 and 2 and Jones Street Stations 1 and 2."
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6710, https://www.oppd.com/media/320840/2025-6-jun-resolution-6710-2025-labor-agreement-ratification-ibew-1483.pdf
+  - Leads named: Cass County Power, Nebraska City Station, North Omaha, Standing Bear, Turtle Creek
+  - "Energy Plaza, Elkhorn Center, Papillion Center, Omaha Center , Jones Street Power Station, North Omaha Power Station, Sarpy County Power Station, Standing Bear Lake Power Station, and Turtle Creek Power Station."
+  - "Regular Headquarters shall be the Fort Calhoun Power Station, North Omaha Power Station, Jones Street Power Station, Nebraska City Power Station or Energy Plaza, or Metropolitan Omaha."
+  - "Job Headquarters may be established at the Fort Calhoun Power Station, North Omaha Power Station, Jones Street Power Station, Nebraska City Power Station, or Metropolitan OmahaEnergy Plaza."
+  - "The Company will request for volunteers from North Omaha Station, Nebraska City Station, and Peaking Stations to qualify and participate for the Confined Space Rope Rescue Teams at North Omaha, Nebraska City, and Peaking Stations."
+  - "Regular Headquarters shall be Cass County Power Station, Fort Calhoun Power Station, Jones Street Power Station, Nebraska City Power Station, North Omaha Power Station, Sarpy County Power Station, Standing Bear Power Station and Turtle Creek Power Station."
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/320921/2025-8-aug-committee-meeting-package.pdf
+  - Leads named: Cass County Station, North Omaha, Standing Bear, TURTLE CREEK, Turtle Creek
+  - "Replace 18-5 Retaining Rings 3 Action Item BOARD OF DIRECTORS August 19, 2025 ITEM Sarpy County Station Units 1 and 2 (SC1&2) and Jones Street Units 1 and 2 (JS1&2) Generator Rewinds PURPOSE Issue a contract or contract(s) for the material and services to rewind the generators for SC1&2 and JS1&2."
+  - "Sarpy County Station Units 1 and 2 and Jones Street Units 1 and 2 Generator Rewinds 1.0 General The generators for Sarpy County Station Units 1 and 2 (SC1&2) and Jones Street Station Units 1 and 2 (JS1&2) are experiencing increased operation and require refurbishment due to the age and condition of "
+  - "Sarpy County Station Units 1 and 2 and Jones Street Units 1 and 2, Generator Rewind Projects - Engineer's Certification Ladies and Gentlemen:"
+  - "Mr.Kruse’s certification states that it is necessary for the District to refurbish the generators at OPPD’s Sarpy County Station Units 1 and 2 and Jones Street Stations 1 and 2."
+  - "Section 70-637 of the Nebraska Revised Statutes authorizes the District's Board of Directors, by a two-thirds vote, to approve an Engineer's Certification for replacement parts or services relating to any generating unit upon certification that the original equipment manufacturer is the only availab"
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/320829/2025-6-jun-committee-meeting-package.pdf
+  - Leads named: Burdick, Cass County Power, Gerald Gentleman, Hallam, NEBRASKA CITY STATION, NORTH OMAHA, Nebraska City Station, North Omaha, Platte Generating, Sheldon Station, Standing Bear, Switch, Turtle Creek, Whelan, aligned, switch
+  - "SM & NO Chair Report (06/02/25) Reporting Williams 5 min SD: 6 - Safety - Policy Revision Reporting Langel 15 min NOS ELG Building and Equipment - Engineer's Certification Action Via 10 min RFP 6193 - North Omaha to Eppley Manhole Duct Line Construction Contract Award Action Via 5 min Integrated Dis"
+  - "Energy Plaza, Elkhorn Center, Papillion Center, Omaha Center , Jones Street Power Station, North Omaha Power Station, Sarpy County Power Station, Standing Bear Lake Power Station, and Turtle Creek Power Station."
+  - "Regular Headquarters shall be the Fort Calhoun Power Station, North Omaha Power Station, Jones Street Power Station, Nebraska City Power Station or Energy Plaza, or Metropolitan Omaha."
+  - "Job Headquarters may be established at the Fort Calhoun Power Station, North Omaha Power Station, Jones Street Power Station, Nebraska City Power Station, or Metropolitan OmahaEnergy Plaza."
+  - "The Company will request for volunteers from North Omaha Station, Nebraska City Station, and Peaking Stations to qualify and participate for the Confined Space Rope Rescue Teams at North Omaha, Nebraska City, and Peaking Stations."
+
+### North Omaha Station (L100000104041)
+
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6768, https://www.oppd.com/media/321641/2026-6-jun-resolution-6768-sd-15-enterprise-risk-management-monitoring-report.pdf
+  - Leads named: North Omaha
+  - "Some examples include: • Resolution No. 6743 – 2026 Final Corporate Operating Plan (December 18, 2025) • Resolution No. 6744 – Modification of Resolution No. 6518 Regarding North Omaha Station Operations (December 18, 2025) 7 SD-15 Performance RECOMMENDATION:"
+- OPPD board meeting schedule and minutes, date not shown, minutes: June Minutes, https://www.oppd.com/media/321659/2026-6-jun-board-minutes.pdf
+  - Leads named: North Omaha
+  - "David Begley, 4611 S. 96th St, provided comments on data centers and rate classes and shared materials which are attached to these minutes."
+  - "Anthony Wright provided comments on data centers in Illinois and Iowa."
+  - "Ken Winston, Nebraska Sierra Club, provided comments on compensation adjustments, North Omaha, and solar power solutions."
+  - "Anthony Wright provided comments on the North Omaha station health assessment and compensation adjustments."
+  - "Josh Monico provided comments on retiring North Omaha station."
+- OPPD board meeting schedule and minutes, date not shown, minutes: March Minutes, https://www.oppd.com/media/321521/2026-3-mar-board-minutes.pdf
+  - Leads named: North Omaha
+  - "President’s Report CEO Fernandez next presented the following information: • February 2026 Baseload Generation • February 2026 Balancing Generation • February 2026 Renewables • Assisting Customers • Heat the Streets Run and Walk for Warmth • Integrated System Plan • In Memoriam – Larry McGrew Board "
+  - "Anthony Rogers Wright, 3010 Lincoln Boulevard, representing Black Alliance for Peace, provided comments on the health risk assessment for North Omaha, data centers, and environmental justice."
+  - "Joshua Monaco, representing Socialism and Liberation party, provided comments on data centers and coal plants in Nebraska."
+  - "Melanie Williams, 16022 Orchard Circle, provided comments on data centers and the North Omaha Station."
+  - "Calvin Gravy, 7114 Jones Circle, representing Omaha Cares Coalition, provided comments on climate change and data centers."
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6745, https://www.oppd.com/media/321323/2026-1-jan-resolution-6745-standing-committee-annual-reports-for-2025.pdf
+  - Leads named: North Omaha, Turtle Creek
+  - "Systems Committee members visited the following facilities in 2025: • Milligan Wind Farm • North Omaha Station • Cass Peaking station • Sarpy Peaking Station • Turtle Creek Station 4."
+- OPPD board meeting schedule and minutes, date not shown, record: President's Report, https://www.oppd.com/media/321326/2026-1-jan-presidents-report.pdf
+  - Leads named: North Omaha
+  - "This study will inform the transmission investments required to enable the retirement and refueling of North Omaha Station."
+- OPPD board meeting schedule and minutes, date not shown, agenda: Board Agenda, https://www.oppd.com/media/321239/2025-12-dec-board-agenda.pdf
+  - Leads named: Nebraska City Station, North Omaha
+  - "RFP 6225 - Nebraska City Station Unit 1 Flue Gas Expansion Joint Material & Labor Contract Award – Resolution No. 6738 11."
+  - "Nebraska City Station Unit 2 Distributed Control System Upgrade - Engineer's Certification – Request to Negotiate – Resolution No. 6739 12."
+  - "North Omaha Station Unit 4 (NO4) Low Pressure Turbine Refurbishment - Engineer's Certification – Request to Negotiate – Resolution No. 6740 13."
+  - "Nebraska City Station Unit 2 Turbine and Generator Repair Labor and Technical Services - Engineer's Certification – Request to Negotiate – Resolution No. 6741 14."
+  - "Modification of Resolution No. 6518 Regarding North Omaha Station Operations – Resolution No. 6744 Other Items 17."
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6740, https://www.oppd.com/media/321261/2025-12-dec-resolution-6740-north-omaha-station-unit-4-no4-low-pressure-turbine-refurbishment-engineers-certification-request-to-negotiate.pdf
+  - Leads named: North Omaha
+  - "The Engineer’s Certification that General Electric Vernova International, the original equipment manufacturer, is the only qualified supplier to provide the technologically complex refurbishment needed for North Omaha Station Unit 4 is hereby approved. 2."
+  - "Management is authorized and directed to negotiate and enter into the necessary contract or contracts with General Electric Vernova International to supply the refurbishment of the North Omaha Station Unit 4 low pressure turbine, subject to review and approval of the final contract(s) by the Distric"
+  - "North Omaha Station Unit 4 - Engineer's Certification Ladies and Gentlemen:"
+  - "McDonough’s certification states that it is necessary for the District to refurbish the LP rotor for the steam turbine at North Omaha Station Unit 4."
+  - "Section 70-637 of the Nebraska Revised Statutes authorizes the District's Board of Directors, by a two-thirds vote, to approve an Engineer's Certification for replacement parts or services relating to any generating unit upon certification that the original equipment manufacturer is the only availab"
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6743, https://www.oppd.com/media/321264/2025-12-dec-resolution-6743-2026-final-corporate-operating-plan.pdf
+  - Leads named: Nebraska City Station, North Omaha, Standing Bear, Switch, Turtle Creek, aligned, switch
+  - "Turtle Creek Station, our new state-of-the-art natural gas plant, is now online to strengthen and diversify our energy portfolio."
+  - "We’ve added 500 megawatts to our portfolio recently, all while keeping rates about 30% below the national average, and we’re on track to double the size of our system in the coming years."
+  - "That means more poles, wires, substations and generation facilities to produce and distribute electricity."
+  - "These enterprise priorities are aligned under PF2050 and influence the current year’s budget."
+  - "Energy Sales and Revenue Forecast Load Forecast Retail energy sales are expected to increase by 0.5% (measured in megawatt-hours), accompanied by a 1.1% growth in the customer base in 2026 compared to the 2025 budget. 13 OMAHA PUBLIC POWER DISTRICT 2026 CORPORATE OPERATING PLAN Assumptions Generatio"
+- OPPD board meeting schedule and minutes, date not shown, minutes: December Minutes, https://www.oppd.com/media/321296/2025-12-dec-board-minutes.pdf
+  - Leads named: Nebraska City Station, North Omaha
+  - "RFP 6225 - Nebraska City Station Unit 1 Flue Gas Expansion Joint Material & Labor Contract Award – Resolution No. 6738 11."
+  - "Nebraska City Station Unit 2 Distributed Control System Upgrade - Engineer's Certification – Request to Negotiate – Resolution No. 6739 12."
+  - "North Omaha Station Unit 4 (NO4) Low Pressure Turbine Refurbishment - Engineer's Certification – Request to Negotiate – Resolution No. 6740 13."
+  - "Nebraska City Station Unit 2 Turbine and Generator Repair Labor and Technical Services - Engineer's Certification – Request to Negotiate – Resolution No. 6741 14."
+  - "Modification of Resolution No. 6518 Regarding North Omaha Station Operations – Resolution No. 6744 Director Bogner moved to approve the discussion action item, and it was seconded by Director Cavanaugh."
+- OPPD board meeting schedule and minutes, date not shown, minutes: November Minutes, https://www.oppd.com/media/321238/2025-11-nov-board-minutes.pdf
+  - Leads named: North Omaha
+  - "April Thompson, 5863 S. 104th Ave, provided comments on concerns regarding potential health effects of burning coal and asthma rates in North Omaha."
+  - "Joe Giitter, 1146 Mayberry Plaza, provided comments on the recommendation for the North Omaha Station and “brain drain” and presented materials which are attached to the minutes."
+  - "John Pollack, 1412 N. 35th Street, Omaha, provided comments on the winter SPP requirements, reliability of power plants and provided a weather update."
+  - "Docusign Envelope ID: 349AC787-0ABF-4B20-986C-43958E3B0524 Board Minutes November 20, 2025 Page 3 Vern Carlson, 800 Buckboard Blvd, Papillion, provided comments on concerns as to heavy use of water by data centers and renewable energy."
+  - "Jennifer Glazer, 105 S. 93rd Ave, Omaha, provided comments urging the board to refuel/retire the North Omaha Station."
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6734, https://www.oppd.com/media/321111/2025-10-oct-resolution-6734-sd-7-environmental-stewardship-monitoring-report.pdf
+  - Leads named: North Omaha
+  - "Brandon Parmer, Kyle Hansen, Steve Jensen, Aaron Javier Fernandez (CEO), Director Williams and Cliff Fleener (VP of Environmental Linder, Bob McLaws, David Jorgensen (North Omaha Green Team), Jacob Flammang, Rickey and Sustainability) presenting Sustainability Award Flag to Brandon Parmer and Rick B"
+  - "Mgr of Advocacy Solutions, Britton Gabel, at North Omaha Community Resource Fair. 12 RECOMMENDATION The System Management & Nuclear Oversight Committee has reviewed and accepted this Monitoring Report for SD-7 and recommends that the Board find OPPD to be sufficiently in compliance with Board Policy"
+- OPPD board meeting schedule and minutes, date not shown, minutes: October Minutes, https://www.oppd.com/media/321156/2025-10-oct-board-minutes.pdf
+  - Leads named: North Omaha
+  - "David Corbin, 1002 N. 49th St, representing the Nebraska Sierra Club, provided comments on data center energy usage and Blue Energy."
+  - "Mele Mason, 9632 N. 34th St, member of the North Omaha ad hoc committee, representing Florence, provided comments on retiring the North Omaha coal plant."
+  - "Terrell McKinney, 5319 N. 30th St, representing BOLD Alliance, provided comments on community support for closure of the North Omaha Station and the removal of RFP 6208 from the Board meeting agenda."
+  - "Terry Crawford, 2nd Vice President, NAACP Omaha, 2221 N. 24th St, provided comments on asthma and COPD cases in North Omaha and environmental justice."
+  - "Bill Bevins, 5200 N. 148th St, Waverly, NE provided comments of support for the North Omaha community and environmental justice."
+- OPPD board meeting schedule and minutes, date not shown, minutes: September Minutes, https://www.oppd.com/media/321075/2025-9-sept-board-minutes.pdf
+  - Leads named: North Omaha
+  - "Cheryl Weston, 1502 Fahey Dr, provided comments on renewable energy and supporting the retirement of North Omaha Station coal generation."
+  - "Thomas Neneman, 7212 N. 76th St., provided comments on North Omaha coal generation and health issues."
+  - "Board Minutes September 18, 2025 Page 3 Ben Stallings, 2811 N. 49th Ave, provided comments on data center energy usage and cost of service."
+  - "Underwood provided comments on cost allocation) Dan Jackson, Omaha, provided comments on data center energy usage."
+  - "Connor Nichols, representing Conservation Nebraska, provided comments on the transition of North Omaha Station away from using coal."
+- OPPD board meeting schedule and minutes, date not shown, minutes: August Minutes, https://www.oppd.com/media/320952/2025-8-aug-board-minutes.pdf
+  - Leads named: North Omaha, Turtle Creek
+  - "Anthony Rogers Wright, 3010 Lincoln Blvd, Omaha, provided comments on the compensation adjustments and North Omaha Station."
+  - "President’s Report CEO Fernandez next presented the following information: • July 2025 Baseload Generation • July 2025 Balancing Generation • July 2025 Renewables • Turtle Creek Station • July 2025 New All-Time Peak • Naval Employer Recognition 2025 • Community Resource Fair • Shine Bright • In Memo"
+  - "William Bevins, 7900 N. 148th St, Waverly, NE, associated with BOLD Nebraska, provided comments of support for the North Omaha community."
+  - "Terrell McKinney, Omaha, representing BOLD Alliance, provided comments of support for the North Omaha community and environmental concerns in the area."
+  - "Cheryl Weston, 1502 Fahey Dr, Omaha, provided comments on the North Omaha community and closure of the North Omaha Station and presented materials which are attached to the minutes."
+- OPPD board meeting schedule and minutes, date not shown, agenda: Board Agenda, https://www.oppd.com/media/320818/2025-6-jun-board-agenda.pdf
+  - Leads named: North Omaha
+  - "RFP 6193 - North Omaha to Eppley Manhole Duct Line Construction Contract Award – Resolution No. 6716 15."
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6710, https://www.oppd.com/media/320840/2025-6-jun-resolution-6710-2025-labor-agreement-ratification-ibew-1483.pdf
+  - Leads named: Cass County Power, Nebraska City Station, North Omaha, Standing Bear, Turtle Creek
+  - "Energy Plaza, Elkhorn Center, Papillion Center, Omaha Center , Jones Street Power Station, North Omaha Power Station, Sarpy County Power Station, Standing Bear Lake Power Station, and Turtle Creek Power Station."
+  - "Regular Headquarters shall be the Fort Calhoun Power Station, North Omaha Power Station, Jones Street Power Station, Nebraska City Power Station or Energy Plaza, or Metropolitan Omaha."
+  - "Job Headquarters may be established at the Fort Calhoun Power Station, North Omaha Power Station, Jones Street Power Station, Nebraska City Power Station, or Metropolitan OmahaEnergy Plaza."
+  - "The Company will request for volunteers from North Omaha Station, Nebraska City Station, and Peaking Stations to qualify and participate for the Confined Space Rope Rescue Teams at North Omaha, Nebraska City, and Peaking Stations."
+  - "Regular Headquarters shall be Cass County Power Station, Fort Calhoun Power Station, Jones Street Power Station, Nebraska City Power Station, North Omaha Power Station, Sarpy County Power Station, Standing Bear Power Station and Turtle Creek Power Station."
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6713, https://www.oppd.com/media/320843/2025-6-jun-resolution-6713-2025-2026-nc2-unit-no-2-separate-electric-system-revenue-bonds-series.pdf
+  - Leads named: Burdick, Gerald Gentleman, Hallam, NEBRASKA CITY STATION, Nebraska City Station, North Omaha, Platte Generating, Sheldon Station, Switch, Whelan
+  - "NEBRASKA CITY STATION Nebraska City Station Unit No. 2 (“NC2”) is a fossil fuel electric UNIT NO. 2 power generation facility with current capability of 664.2 megawatts located adjacent to the District’s Nebraska City Station Unit No. 1, south of Nebraska City, Nebraska."
+  - "See “SEPARATE SYSTEM.” * Preliminary; subject to change. 4938-4373-8422.4 Background The District has constructed a fossil fuel electric power generation facility referred to herein as Nebraska City Station Unit No. 2 (“NC2”), which is located adjacent to the District’s Nebraska City Station Unit No"
+  - "The current capability of the facility is [687.2] megawatts."
+  - "See “NEBRASKA CITY STATION AND NC2.” The District uses 50% of the output from NC2 to meet its own customer load requirements."
+  - "Powers of the District The District is specifically authorized by the Enabling Act to borrow money and incur indebtedness for any corporate use or purpose, provided the moneys so borrowed shall be payable solely from the revenues, income, receipts and profits derived by the District from its ownersh"
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6714, https://www.oppd.com/media/320844/2025-6-jun-resolution-6714-2025-2026-nc2-unit-no-2-separate-electric-system-revenue-bonds-sales.pdf
+  - Leads named: Burdick, Gerald Gentleman, Hallam, NEBRASKA CITY STATION, Nebraska City Station, North Omaha, Platte Generating, Sheldon Station, Switch, Whelan
+  - "NEBRASKA CITY STATION Nebraska City Station Unit No. 2 (“NC2”) is a fossil fuel electric UNIT NO. 2 power generation facility with current capability of 664.2 megawatts located adjacent to the District’s Nebraska City Station Unit No. 1, south of Nebraska City, Nebraska."
+  - "See “SEPARATE SYSTEM.” * Preliminary; subject to change. 4938-4373-8422.4 Background The District has constructed a fossil fuel electric power generation facility referred to herein as Nebraska City Station Unit No. 2 (“NC2”), which is located adjacent to the District’s Nebraska City Station Unit No"
+  - "The current capability of the facility is [687.2] megawatts."
+  - "See “NEBRASKA CITY STATION AND NC2.” The District uses 50% of the output from NC2 to meet its own customer load requirements."
+  - "Powers of the District The District is specifically authorized by the Enabling Act to borrow money and incur indebtedness for any corporate use or purpose, provided the moneys so borrowed shall be payable solely from the revenues, income, receipts and profits derived by the District from its ownersh"
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6716, https://www.oppd.com/media/320846/2025-6-jun-resolution-6716-rfp-6193-north-omaha-to-eppley-manhole-duct-line-construction-contract-award.pdf
+  - Leads named: NORTH OMAHA, North Omaha
+  - "REQUEST FOR PROPOSAL (RFP) NO. 6193 NORTH OMAHA TO EPPLEY MANHOLE DUCT LINE CONSTRUCTION WHEREAS, bids were received and opened at the time and place mentioned in the published notices and the Director – Supply Chain Management supervised the tabulations, which have been submitted to this Board; and"
+  - "NOW, THEREFORE, BE IT RESOLVED by the Board of Directors of the Omaha Public Power District that the proposal of Valley Corporation in the amount of $2,362,702.23 for the procurement of construction services for the installation of manholes and duct line between OPPD’s North Omaha Station and Eppley"
+  - "Via RFP No. 6193 “North Omaha to Eppley Manhole Duct Line Construction” Analysis of Proposals 1.00 GENERAL RFP No. 6193 was advertised for bid on April 14, 2025."
+  - "Contract scope of work includes installation of approximately two and three tenths (2.3) miles of concrete encased duct line and the associated thirty-five (35) precast manholes for new distribution circuit between OPPD’s North Omaha Station to Eppley Airfield in Omaha, NE."
+  - "Request for Proposal No. 6193 – North Omaha to Eppley Manhole Duct line Construction ("RFP No. 6193") Ladies and Gentlemen:"
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6717, https://www.oppd.com/media/320847/2025-6-jun-resolution-6717-nos-elg-building-and-equipment-engineer-s-certificate-to-negotiate.pdf
+  - Leads named: North Omaha
+  - "The Engineer’s Certification requesting that the Board authorize Management to negotiate and enter into one or more contracts for the scope of work supporting the installation of the North Omaha Station bottom ash transport water modifications, without compliance with the sealed bidding provisions o"
+  - "Management is hereby authorized and directed to negotiate and enter into one or more contracts with a qualified contractor for all installation and construction services associated with the North Omaha existing bottom ash transport water system, as described herein and in the Engineer’s Certificatio"
+  - "North Omaha Station Effluent Limitation Guidelines (ELG) Building and Equipment Installation 1.0 GENERAL The Omaha Public Power District (OPPD) is currently modifying the existing North Omaha Station bottom ash dewatering system to comply with the Environmental Protection Agency’s Steam Electric Pow"
+  - "Via Page 2 of 2 May 30, 2025 We request the Board of Directors approve the Engineer's Certification and authorize management to negotiate and enter into a contract or contracts for the scope of work supporting installation of the North Omaha Station bottom ash dewatering modifications."
+  - "North Omaha Station - Engineer's Certification related to bottom ash transport system project Ladies and Gentlemen:"
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6705, https://www.oppd.com/media/320754/2025-5-may-resolution-6705-2025-labor-agreement-ratification-ibew-local-no-763-and-iam-aw-local-no-31.pdf
+  - Leads named: Nebraska City Station, North Omaha, Standing Bear
+  - "TRAVEL ALLOWANCE The parties agree to pay 1.3 hours of travel pay for travel between Nebraska City and Cass County or Cass County and the Metropolitan area."
+  - "The parties also agree to change “North Omaha” to “North Omaha Station”, “Nebraska City Power Station” to “Nebraska City Station”, and “Standing Bear” to “Standing Bear Lake”."
+  - "The Company will request for volunteers from North Omaha Station, Nebraska City Station, and Peaking Stations to qualify and participate for the Confined Space Rope Rescue Teams at North Omaha, Nebraska City, and Peaking Stations."
+  - "Energy Productionfossil generating unit outage, T&D storm-related emergency, or minimal staffing) Warehousingstoreroom personnel from Energy ProductionFossil and Energy DeliveryDistrict Operations warehousesstorerooms may volunteer to provide additional staffing to Energy ProductionFossil and Energy"
+  - "The purpose of travel pay under this provision is to provide payment to an employee who has incurred additional expenses due to the Company requiring the employee to move to or from the Nebraska City Stationrelocate permanent headquarters."
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6695, https://www.oppd.com/media/320591/2025-3-mar-resolution-6695-sd-1-strategic-foundation-monitoring-report.pdf
+  - Leads named: North Omaha
+  - "All comparative years have been retrospectively revised to reflect the new regional comparison. ** Metric should be used (at least) through 2024 *** By year end 2027, achieve an approximate 3,500,000 ton annual reduction in CO2 emissions at the North Omaha Station site relative to OPPD’s 2013 benchm"
+- OPPD committee meeting packages (New Generation and Transmission Update, Integrated System Plan updates), date not shown, record: Committee Meeting Package, https://www.oppd.com/media/321802/2026-11-nov-committee-meeting-package.pdf
+  - Leads named: CASS COUNTY STATION, Cass County Station, NORTH OMAHA, Nebraska City Station, North Omaha, Standing Bear, Switch, Turtle Creek, switch
+  - "Compound OPPD: 4.81% Kilowatt hours (billions) annual growth rates (CAGR) Texas: 3.44% for electric Virginia: 3.32% retail sales by state and by Nebraska: 2.46% total Retail Sales of megawatts Iowa: 1.64% Electricity in All hours between Sectors 2020 and Florida: 1.02% 2024* Kansas: 0.88% SOURCE:"
+  - "Switchgear WEEKS: 0 50 100 150 200 250 Lead times pre-2021, showing range Lead times 2025, showing range 6 Source for national lead times:"
+  - "Up $138 million for construction of four $71 $526 combustion turbines at Turtle Creek and Cass County $1,000 and reliability investments $385 $800 Transmission & Distribution:"
+  - "Distributed Capacity Procurement 2026 2027 Plan – a part of the North Omaha Station Transmission & Distribution resolution to modernize the local grid Generation Customer 20 Admin and General *Excludes Energy Cost & Decommissioning Funding FUEL AND PURCHASED POWER ($ IN MILLIONS) $750 $219 Purchased"
+  - "Growth primarily driven by additional capacity; solar capacity (210 MW) and $150 battery storage (85 MW) $210 $230 Fuel:"
+- OPPD committee meeting packages (New Generation and Transmission Update, Integrated System Plan updates), date not shown, plan: 2027 Preliminary Corporate Operating Plan, https://www.oppd.com/media/321803/2026-11-nov-2027-preliminary-corporate-operating-plan.pdf
+  - Leads named: North Omaha, Switch, Turtle Creek
+  - "Compound OPPD: 4.81% annual growth Texas: 3.44% Kilowatt hours (billions) rates (CAGR) for electric Virginia: 3.32% retail sales by state and by Nebraska: 2.46% total Retail Sales of megawatts Iowa: 1.64% Electricity in All hours between Sectors 2020 and Florida: 1.02% 2024* Kansas: 0.88% SOURCE:"
+  - "Switchgear WEEKS: 0 50 100 150 200 250 Lead times pre-2021, showing range Lead times 2025, showing range 6 Source for national lead times:"
+  - "Up $138 million for construction of four $71 $526 combustion turbines at Turtle Creek and Cass County $1,000 and reliability investments $385 $800 Transmission & Distribution:"
+  - "Distributed Capacity Procurement 2026 2027 Plan – a part of the North Omaha Station Transmission & Distribution resolution to modernize the local grid Generation Customer 20 Admin and General *Excludes Energy Cost & Decommissioning Funding FUEL AND PURCHASED POWER ($ IN MILLIONS) $750 $219 Purchased"
+  - "Growth primarily driven by additional capacity; solar capacity (210 MW) and $150 battery storage (85 MW) $210 $230 Fuel:"
+- OPPD committee meeting packages (New Generation and Transmission Update, Integrated System Plan updates), date not shown, update: New Generation and Transmission Update, https://www.oppd.com/media/321799/2026-11-nov-new-generation-and-transmission-update.pdf
+  - Leads named: NORTH OMAHA, North Omaha, Standing Bear, Turtle Creek
+  - "NEW GENERATION & 11.17.26 TRANSMISSION UPDATE All Committee Meeting November 17, 2026 • Generation Update Transmission and Substation Update AGENDA • • Renewables and Storage Update • North Omaha Station Update 2 PROGRESS:"
+  - "Sandhills Energy Estimated Commercial Online Date: 2029 7 PIERCE COUNTY ENERGY CENTER PROJECT OVERVIEW & STATUS Project Nameplate Capacity • Solar: 420 MW • Energy Storage: 170 MW Location:"
+  - "In progress Pierce County Energy Center 8 NORTH OMAHA STATION UPDATE 9 NORTH OMAHA STATION Q4 2026 UPDATE ROAD TO NORTH OMAHA STATION TRANSITION ✓ ✓ DEC 2025 · ✓ DONE JAN 2026 · ✓ DONE WE ARE HERE · NOV 2026 END OF 2026 ~SPRING 2027 (EST.) Grid connections ISP & SPP studies Studies underway Results "
+  - "Turtle Creek Station ⋅ SBLS:"
+  - "Standing Bear Lake Station ⋅ ISP:"
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://oppd.com/media/321802/2026-11-nov-committee-meeting-package.pdf
+  - Leads named: CASS COUNTY STATION, Cass County Station, NORTH OMAHA, Nebraska City Station, North Omaha, Standing Bear, Switch, Turtle Creek, switch
+  - "Compound OPPD: 4.81% Kilowatt hours (billions) annual growth rates (CAGR) Texas: 3.44% for electric Virginia: 3.32% retail sales by state and by Nebraska: 2.46% total Retail Sales of megawatts Iowa: 1.64% Electricity in All hours between Sectors 2020 and Florida: 1.02% 2024* Kansas: 0.88% SOURCE:"
+  - "Switchgear WEEKS: 0 50 100 150 200 250 Lead times pre-2021, showing range Lead times 2025, showing range 6 Source for national lead times:"
+  - "Up $138 million for construction of four $71 $526 combustion turbines at Turtle Creek and Cass County $1,000 and reliability investments $385 $800 Transmission & Distribution:"
+  - "Distributed Capacity Procurement 2026 2027 Plan – a part of the North Omaha Station Transmission & Distribution resolution to modernize the local grid Generation Customer 20 Admin and General *Excludes Energy Cost & Decommissioning Funding FUEL AND PURCHASED POWER ($ IN MILLIONS) $750 $219 Purchased"
+  - "Growth primarily driven by additional capacity; solar capacity (210 MW) and $150 battery storage (85 MW) $210 $230 Fuel:"
+- OPPD committee meeting schedule and minutes, date not shown, plan: 2027 Preliminary Corporate Operating Plan, https://oppd.com/media/321803/2026-11-nov-2027-preliminary-corporate-operating-plan.pdf
+  - Leads named: North Omaha, Switch, Turtle Creek
+  - "Compound OPPD: 4.81% annual growth Texas: 3.44% Kilowatt hours (billions) rates (CAGR) for electric Virginia: 3.32% retail sales by state and by Nebraska: 2.46% total Retail Sales of megawatts Iowa: 1.64% Electricity in All hours between Sectors 2020 and Florida: 1.02% 2024* Kansas: 0.88% SOURCE:"
+  - "Switchgear WEEKS: 0 50 100 150 200 250 Lead times pre-2021, showing range Lead times 2025, showing range 6 Source for national lead times:"
+  - "Up $138 million for construction of four $71 $526 combustion turbines at Turtle Creek and Cass County $1,000 and reliability investments $385 $800 Transmission & Distribution:"
+  - "Distributed Capacity Procurement 2026 2027 Plan – a part of the North Omaha Station Transmission & Distribution resolution to modernize the local grid Generation Customer 20 Admin and General *Excludes Energy Cost & Decommissioning Funding FUEL AND PURCHASED POWER ($ IN MILLIONS) $750 $219 Purchased"
+  - "Growth primarily driven by additional capacity; solar capacity (210 MW) and $150 battery storage (85 MW) $210 $230 Fuel:"
+- OPPD committee meeting schedule and minutes, date not shown, update: New Generation and Transmission Update, https://oppd.com/media/321799/2026-11-nov-new-generation-and-transmission-update.pdf
+  - Leads named: NORTH OMAHA, North Omaha, Standing Bear, Turtle Creek
+  - "NEW GENERATION & 11.17.26 TRANSMISSION UPDATE All Committee Meeting November 17, 2026 • Generation Update Transmission and Substation Update AGENDA • • Renewables and Storage Update • North Omaha Station Update 2 PROGRESS:"
+  - "Sandhills Energy Estimated Commercial Online Date: 2029 7 PIERCE COUNTY ENERGY CENTER PROJECT OVERVIEW & STATUS Project Nameplate Capacity • Solar: 420 MW • Energy Storage: 170 MW Location:"
+  - "In progress Pierce County Energy Center 8 NORTH OMAHA STATION UPDATE 9 NORTH OMAHA STATION Q4 2026 UPDATE ROAD TO NORTH OMAHA STATION TRANSITION ✓ ✓ DEC 2025 · ✓ DONE JAN 2026 · ✓ DONE WE ARE HERE · NOV 2026 END OF 2026 ~SPRING 2027 (EST.) Grid connections ISP & SPP studies Studies underway Results "
+  - "Turtle Creek Station ⋅ SBLS:"
+  - "Standing Bear Lake Station ⋅ ISP:"
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/321693/2026-8-aug-committee-meeting-package.pdf
+  - Leads named: Cass County Station, North Omaha, Turtle Creek
+  - "North Omaha Station Planning Update (Via – 20 min) a."
+  - "New Generation - Cass County Station fuel oil berm complete and filling of the first fuel oil tank in progress to support Units 1 and 2 dual fuel conversion."
+  - "Turtle Creek Station construction progressing on tanks, turbine exhaust stack, and air inlet steel. b."
+  - "Burt County Solar – OPPD entered into a Purchase Power Agreement with Sandhills Energy for a 250 MW solar facility in Burt County, Nebraska."
+  - "Pierce County Energy Center - Construction activities continue to progress on the 420 MW solar/170 MW battery storage facility with commercial operation anticipated in 2027."
+- OPPD committee meeting schedule and minutes, date not shown, update: New Generation and Transmission Update, https://www.oppd.com/media/321694/2026-8-aug-new-generation-and-transmission-update.pdf
+  - Leads named: Cass County Station, North Omaha, Turtle Creek
+  - "NEW GENERATION & 08.18.26 TRANSMISSION UPDATE All Committee Meeting August 18, 2026 • Generation Update Transmission and Substation Update AGENDA • • Renewables and Storage Update • North Omaha Station Update 2 PROGRESS:"
+  - "Schedule Combustion Turbine and gantry crane set up for final move into place. 43% Budget Complete Schedule Maintenance building roof 33% complete TRANSMISSION & SUBSTATION NDCTP – Segment One Cass-to-Sarpy T-Line • Construction ahead of schedule."
+  - "More than 93% of foundations and 65% structures complete. • Transmission line stringing near Turtle Creek Station is complete."
+  - "Q3 2026 Foundations complete at Cass County Station with poles and wires slated for this month."
+  - "Agreement adds solar project to OPPD portfolio • Purchase Power Agreement between OPPD and Sandhills energy finalized in May • Earliest stages of construction have already 2026 started, including road work and site prep. • Project represents one of the largest solar installations for the Nebraska-ba"
+- OPPD committee meeting schedule and minutes, date not shown, minutes: August Minutes, https://www.oppd.com/media/321714/2026-8-aug-committee-minutes.pdf
+  - Leads named: Cass County Station, North Omaha, Turtle Creek
+  - "Cassgram (Cass County online news publication); and 32."
+  - "(vi) North Omaha Station Planning;"
+  - "New Generation - Cass County Station fuel oil berm complete and filling of the first fuel oil tank in progress to support Units 1 and 2 dual fuel conversion."
+  - "Turtle Creek Station construction progressing on tanks, turbine exhaust stack, and air inlet steel. b."
+  - "Burt County Solar – OPPD entered into a Purchase Power Agreement with Sandhills Energy for a 250 MW solar facility in Burt County, Nebraska."
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/321633/2026-6-jun-committee-meeting-package.pdf
+  - Leads named: North Omaha
+  - "Illinois, Indiana, Iowa, Kansas, Missouri, Nebraska, and South Dakota **In 2023, EIA shifted Data Centers and Crypto (261M) from Industrial to Commercial ¹ OPPD Cents/kWh ² OPPD Percentage below Regional Average 8 SD–2:"
+  - "Illinois, Indiana, Iowa, Kansas, Missouri, Nebraska, and South Dakota **In 2023, EIA shifted Data Centers and Crypto (261M) from Industrial to Commercial ¹ OPPD Cents/kWh ² OPPD Percentage below Regional Average 9 SD–2:"
+  - "Some examples include: • Resolution No. 6743 – 2026 Final Corporate Operating Plan (December 18, 2025) • Resolution No. 6744 – Modification of Resolution No. 6518 Regarding North Omaha Station Operations (December 18, 2025) 7 SD-15 Performance RECOMMENDATION:"
+- OPPD committee meeting schedule and minutes, date not shown, record: SD-15: Enterprise Risk Management Monitoring Report, https://www.oppd.com/media/321636/2026-6-jun-sd-15-enterprise-risk-management-monitoring-report.pdf
+  - Leads named: North Omaha
+  - "Some examples include: • Resolution No. 6743 – 2026 Final Corporate Operating Plan (December 18, 2025) • Resolution No. 6744 – Modification of Resolution No. 6518 Regarding North Omaha Station Operations (December 18, 2025) 7 SD-15 Performance RECOMMENDATION:"
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/321572/2026-5-may-committee-meeting-package.pdf
+  - Leads named: Cass County Station, NORTH OMAHA, North Omaha, Switch, Turtle Creek, aligned, switch
+  - "This charge covers costs to maintain infrastructure, such as power plants and transmission lines, whose sizing must meet all of OPPD’s Customers’ maximum usage year-round."
+  - "Effective 01/01/2026 Resolution No. 6743 8 Return to Table of Contents DEFINITIONS Auxiliary Generating Unit A Customer operated generating unit that is used only to provide standby power to replace power normally supplied by a Primary Generating Unit."
+  - "Effective 01/01/2026 Resolution No. 6743 9 Return to Table of Contents Emergency Generating Unit A Customer-operated generating unit that is normally only used during an outage of the Electric Service from OPPD, for testing, or during curtailment by a Curtailable Customer."
+  - "Primary Generating Unit A Customer-operated generating unit used to supply electrical Load within the Customer’s facility, which operates in parallel to OPPD’s system, and is not an Emergency Generating Unit."
+  - "Standby Service Service to supply electrical energy to serve a Customer’s Load that is usually served by the Customer’s generating unit."
+- OPPD committee meeting schedule and minutes, date not shown, update: New Generation and Transmission Update, https://www.oppd.com/media/321574/2026-5-may-new-generation-and-transmission-update.pdf
+  - Leads named: Cass County Station, NORTH OMAHA, North Omaha, Turtle Creek
+  - "NEW GENERATION & 05.19.26 TRANSMISSION UPDATE All Committee Meeting May 19, 2026 • Generation Update Transmission and Substation Update AGENDA • • Renewables and Storage Update • North Omaha Station Update 2 PROGRESS:"
+  - "NEW GEN Turtle Creek Station • Expansion work is officially going vertical."
+  - "Q2 2026 • Turbine has been placed on the pedestal. • Concrete pours for the stack and the maintenance building occurred in early April."
+  - "Combustion Turbine and gantry crane set up for final move into place. • Equipment:"
+  - "NEW GEN Cass County Station • Water Treatment Building is fully Budget enclosed and interior work underway. • Fuel Oil Building steel erection Q2 2026 Schedule started. • Preparing for mud mat pour for 30% Unit 3 combustion turbine. complete • Night shift started for pipe work."
+- OPPD committee meeting schedule and minutes, date not shown, minutes: May Minutes, https://www.oppd.com/media/320806/2025-5-may-committees-minutes.pdf
+  - Leads named: North Omaha
+  - "Cassgram (Cass County online news publication); and 32."
+  - "Eidem, Director, Engineering Services, provided the following information to support full Board review and discussion of the request to Issue a contract or contracts for installation labor and minor materials to install buildings and equipment supporting modifications to the North Omaha Station bott"
+  - "Modifications to the North Omaha Station bottom ash dewatering system are required to comply with Environmental Protection Agency rules."
+  - "Requesting Board of Directors approval of the Engineer’s Certification and authorization for Management to negotiate and enter into a contract or contracts for labor and minor materials supporting installation of the North Omaha Station bottom ash dewatering modifications."
+- OPPD committee meeting schedule and minutes, date not shown, minutes: April Minutes, https://www.oppd.com/media/321562/2026-4-apr-committees-minutes.pdf
+  - Leads named: North Omaha, switch
+  - "Cassgram (Cass County online news publication); and 32."
+  - "David Corbin, 1002 N. 49th St, provided comments on a North Omaha health study and the legislative update."
+  - "On-site generation does not require T&D, which can help delay or defer infrastructure upgrade costs."
+  - "In most cases, much of the required switchgear is no longer necessary, thus lowering cost."
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/321381/2026-2-feb-committee-meeting-package.pdf
+  - Leads named: Cass County Station, North Omaha, Turtle Creek
+  - "Safety Monitoring Report Action Langel 15 min Advanced Metering Infrastructure (AMI) Program Update Reporting Underwood 20 min Integrated System Plan Timeline Reporting Underwood 20 min Nuclear Oversight Committee Quarterly Report Reporting Via 10 min New Generation and Transmission Update Reporting"
+  - "Rapid load growth, particularly from data centers, the retirement of baseload generation assets, and the backlog to bring on new generation are all intensifying the pressure on resource adequacy and reliable grid operation."
+  - "Discuss the status of required actions for the North Omaha Station. 6."
+  - "Two large pieces of equipment will be delivered in February to Cass County Station (CCS) and Turtle Creek Station (TCS) – one of five transformers planned for CCS and a generator for TCS. 2."
+  - "Construction activities at both Cass County Station and Turtle Creek Station are progressing on schedule. b."
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/321316/2026-1-jan-committee-meeting-package.pdf
+  - Leads named: North Omaha, Turtle Creek
+  - "Provide awareness of ongoing air permitting efforts for district generating assets. 6."
+  - "North Omaha Station Timeline (Underwood – 5 min) a."
+  - "Discuss and collect applicable feedback on the status of required actions for the North Omaha Station facility planning. 10."
+  - "FROM COORDINATION TO INTEGRATION • OPPD has historically performed an Integrated Resource Plan (IRP) every 5 years to outline generation changes to meet customer demands over time and last developed an IRP in Resource 2021."
+  - "Systems Committee members visited the following facilities in 2025: • Milligan Wind Farm • North Omaha Station • Cass Peaking station • Sarpy Peaking Station • Turtle Creek Station 4."
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/321252/2025-12-dec-committee-meeting-package.pdf
+  - Leads named: NORTH OMAHA, Nebraska City Station, North Omaha, Standing Bear, Switch, Turtle Creek, aligned, switch
+  - "Ensure a transparent, inclusive, and policy-aligned process for developing the slate of Board officer candidates for the January 2026 Board elections, in accordance with GP-5:"
+  - "Modification of Resolution No. 6518 Regarding North Omaha Operations (105 min) a."
+  - "Resource Adequacy Discussion Fernandez 75 min (CLOSED) Modification of Resolution No. 6518 Action Focht 60 min Regarding North Omaha Operations SD-12:"
+  - "North Omaha Station Recommendation (Via – 30 min) a."
+  - "North Omaha Station Unit 4 (NO4) Low Pressure Turbine Refurbishment – Engineer's Certification iv."
+- OPPD committee meeting schedule and minutes, date not shown, record: North Omaha Station Unit 4 (NO4) Low Pressure Turbine Refurbishment - Engineer's Certification, https://oppd.com/media/321251/2025-12-dec-north-omaha-station-unit-4-no4-low-pressure-turbine-refurbishment-engineers-certification.pdf
+  - Leads named: NORTH OMAHA
+  - "NORTH OMAHA 12.16.25 STATION UNIT 4 LOW PRESSURE TURBINE REFURBISHMENT L-0 row NORTH L-1 row OMAHA STATION UNIT 4 LOW PRESSURE ROTOR 2"
+- OPPD committee meeting schedule and minutes, date not shown, minutes: December Minutes, https://www.oppd.com/media/321295/2025-12-dec-committees-minutes.pdf
+  - Leads named: Nebraska City Station, North Omaha
+  - "Cassgram (Cass County online news publication); and 32."
+  - "Security and Information Management Monitoring Report (iv) Modification of Resolution No. 6518 Regarding North Omaha Operations;"
+  - "North Omaha Station Recommendation;"
+  - "Wholesale revenues, excluding Nebraska City Station Unit 2 (NC2) participation sales, are budgeted to be 1,339 GWh which represents a 17.8% decrease from the budgeted 2025 amount. i."
+  - "The GPNNC will explore the feasibility and development of deploying between 1,000 and 2,000 megawatts of new nuclear technology within Nebraska."
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/321214/2025-11-nov-committee-meeting-package.pdf
+  - Leads named: Cass County Station, NORTH OMAHA, Nebraska City Station, North Omaha, STANDING BEAR, Standing Bear, Switch, Turtle Creek, aligned, switch
+  - "North Omaha Station Recommendation Discussion Fernandez 120 min North Omaha Station Unit 4 (NO4) Low Pressure Action Via 5 min Turbine Refurbishment - Engineer's Certification 9."
+  - "Ensure a transparent, inclusive, and policy-aligned process for developing the slate of Board officer candidates for the January 2026 Board elections, in accordance with GP-5:"
+  - "Discuss engineering certification for North Omaha Station Unit 4 (NO4) Low Pressure turbine refurbishment. 9."
+  - "The aligning methodologies with a new debt management software and lower depreciation expense due to a delay in commercial operations at Turtle Creek and Standling Bear Stations."
+  - "Energy Information Administration (EIA) 4 GROWTH IS REAL, OPPD Historic Winter and Summer Peak Loads AND IT’S 2019-2025 CHANGING HOW 3500 WE PLAN 3000 2789 2810 2980 170 21 2546 23,000 new residential 2436 2500 46 243 2500 64 meters since 2020—equal to 2217 2091 adding Grand Island. 126 2000 1824 26"
+- OPPD committee meeting schedule and minutes, date not shown, record: Strategic Risk: North Omaha Station Recommendation, https://www.oppd.com/media/321215/2025-11-nov-strategic-risk-north-omaha-station-recommendation.pdf
+  - Leads named: NORTH OMAHA, North Omaha, Standing Bear, Turtle Creek
+  - "NORTH OMAHA RECOMMENDATION NORTH OMAHA STATION (NOS) UPDATE Context & History Reliability & Grid Resilience AGENDA Affordability & Financial Impact Environment & Health Community & Economic Prosperity Resolution & Path Forward 2 CONTEXT & HISTORY 3 IMPORTANCE OF NORTH OMAHA STATION EVENT OVERVIEW 20"
+  - "Extended to support resource adequacy. 2019 Significant load growth forecasted and system reliability issues surface, to be solved by Standing Bear Lake (SBLS) and Turtle Creek (TCS) stations in the load pocket. 2021 Winter Storm Uri:"
+  - "Following the event, SPP initiates resource adequacy policy reform. 2022 SPP Generation Interconnection delays and project delays for TCS & SBLS."
+  - "Work begins on new units at TCS and Cass County, additional generation at Pierce County Energy Center, Milligan Wind and High Banks 2025 SPP sets new reserve margins, notably raising winter margins to 36% from 15%, effective in 2026."
+  - "SPP has identified Omaha as one of the 5 highest power flow constrained areas WITH North Omaha operational."
+- OPPD committee meeting schedule and minutes, date not shown, record: North Omaha Station Unit 4 (NO4) Low Pressure Turbine Refurbishment - Engineer's Certification, https://oppd.com/media/321186/2025-11-nov-north-omaha-station-unit-4-no4-low-pressure-turbine-refurbishment-engineers-certification.pdf
+  - Leads named: NORTH OMAHA
+  - "NORTH OMAHA 11.18.25 STATION UNIT 4 LOW PRESSURE TURBINE REFURBISHMENT L-0 row NORTH L-1 row OMAHA STATION UNIT 4 LOW PRESSURE ROTOR 2"
+- OPPD committee meeting schedule and minutes, date not shown, minutes: November Minutes, https://www.oppd.com/media/321237/2025-11-nov-committees-minutes.pdf
+  - Leads named: Cass County Station, Nebraska City Station, North Omaha, Standing Bear, Turtle Creek
+  - "Cassgram (Cass County online news publication); and 32."
+  - "The committee discussed the North Omaha Station proposed resolution."
+  - "Docusign Envelope ID: 349AC787-0ABF-4B20-986C-43958E3B0524 All Committee Minutes November 18, 2025 Page 7 • Wholesale revenues, excluding Nebraska City Station Unit 2 (NC2) participation sales, are budgeted to be 1,339 GWh which represents a 17.8% decrease from the budgeted 2025 amount. o NC2 partic"
+  - "Standing Bear Lake Station:"
+  - "For the approximate 150MW reciprocating internal combustion engine (RICE) facility in Douglas County, Nebraska, the District, its engine supplier (Wartsila), and its EPC Contractor (Zachry) have achieved substantial completion and commercial operations of the project. b."
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/321101/2025-10-oct-committee-meeting-package.pdf
+  - Leads named: CASS COUNTY STATION, North Omaha, Standing Bear, Turtle Creek, aligned
+  - "RFP 6208 - North Omaha Station Unit 5 Gas Burner Action Via 5 min & Flue Gas Recirculation (FGR) Fan Ductwork Installation 9."
+  - "Preview focus for October All Committees meeting; ensure Board practices remain aligned with established standards and reinforce governance accountability. 7."
+  - "Ensure the process remains transparent, efficient, and aligned with governance best practices. 8."
+  - "Discuss process for board Action Item for North Omaha Station Unit 5 Burner Installation – Labor Contract. 8."
+  - "Brandon Parmer, Kyle Hansen, Steve Jensen, Aaron Javier Fernandez (CEO), Director Williams and Cliff Fleener (VP of Environmental Linder, Bob McLaws, David Jorgensen (North Omaha Green Team), Jacob Flammang, Rickey and Sustainability) presenting Sustainability Award Flag to Brandon Parmer and Rick B"
+- OPPD committee meeting schedule and minutes, date not shown, record: SD-7: Environmental Stewardship Monitoring Report, https://www.oppd.com/media/321102/2025-10-oct-sd-7-environmental-stewardship-monitoring-report.pdf
+  - Leads named: North Omaha
+  - "Brandon Parmer, Kyle Hansen, Steve Jensen, Aaron Javier Fernandez (CEO), Director Williams and Cliff Fleener (VP of Environmental Linder, Bob McLaws, David Jorgensen (North Omaha Green Team), Jacob Flammang, Rickey and Sustainability) presenting Sustainability Award Flag to Brandon Parmer and Rick B"
+  - "Mgr of Advocacy Solutions, Britton Gabel, at North Omaha Community Resource Fair. 12 RECOMMENDATION The System Management & Nuclear Oversight Committee has reviewed and accepted this Monitoring Report for SD-7 and recommends that the Board find OPPD to be sufficiently in compliance with Board Policy"
+- OPPD committee meeting schedule and minutes, date not shown, minutes: October Minutes, https://www.oppd.com/media/321154/2025-10-oct-committees-minutes.pdf
+  - Leads named: North Omaha
+  - "Cassgram (Cass County online news publication); and 32."
+  - "Infrastructure Investment Vice-Chair Spurgeon offered comments on the lawsuit filed by the Nebraska Attorney General related to the conversion of North Omaha Station."
+  - "Director Williams asked for any questions about RFP No. 6208, for labor to install new burners at North Omaha Units 4 and 5."
+  - "MaryLee Moulton, 2035 S. 183rd Cir., representing the Women’s League of Voters, provided comments on rate pressures and data centers."
+- OPPD committee meeting schedule and minutes, date not shown, minutes: September Minutes, https://www.oppd.com/media/321074/2025-9-sept-committees-minutes.pdf
+  - Leads named: North Omaha
+  - "Cassgram (Cass County online news publication); and 32."
+  - "Nancy Hemesath, member of Sacred Heart Church, provided comments about environmental justice in North Omaha and presented materials which are attached to the minutes."
+  - "David Corbin, 1002 N. 49th St, representing the Nebraska Sierra Club provided comments on the SD-9 and the North Omaha station."
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/320921/2025-8-aug-committee-meeting-package.pdf
+  - Leads named: Cass County Station, North Omaha, Standing Bear, TURTLE CREEK, Turtle Creek
+  - "Replace 18-5 Retaining Rings 3 Action Item BOARD OF DIRECTORS August 19, 2025 ITEM Sarpy County Station Units 1 and 2 (SC1&2) and Jones Street Units 1 and 2 (JS1&2) Generator Rewinds PURPOSE Issue a contract or contract(s) for the material and services to rewind the generators for SC1&2 and JS1&2."
+  - "Sarpy County Station Units 1 and 2 and Jones Street Units 1 and 2 Generator Rewinds 1.0 General The generators for Sarpy County Station Units 1 and 2 (SC1&2) and Jones Street Station Units 1 and 2 (JS1&2) are experiencing increased operation and require refurbishment due to the age and condition of "
+  - "Sarpy County Station Units 1 and 2 and Jones Street Units 1 and 2, Generator Rewind Projects - Engineer's Certification Ladies and Gentlemen:"
+  - "Mr.Kruse’s certification states that it is necessary for the District to refurbish the generators at OPPD’s Sarpy County Station Units 1 and 2 and Jones Street Stations 1 and 2."
+  - "Section 70-637 of the Nebraska Revised Statutes authorizes the District's Board of Directors, by a two-thirds vote, to approve an Engineer's Certification for replacement parts or services relating to any generating unit upon certification that the original equipment manufacturer is the only availab"
+- OPPD committee meeting schedule and minutes, date not shown, update: New Generation and Transmission Update, https://www.oppd.com/media/320920/2025-8-aug-new-generation-and-transmission-update.pdf
+  - Leads named: Cass County Station, North Omaha, TURTLE CREEK, Turtle Creek
+  - "NEW GENERATION & 08.19.25 TRANSMISSION UPDATE All Committee Meeting Aug 19, 2025 • Generation Update • Transmission and Substation Update AGENDA • Engineer’s Certificate Update • North Omaha Station Transition Project • Renewables and Storage 2 PROGRESS:"
+  - "NEW GEN New Gen Projects Cass County Station (CCS) • Well drilling, entry road, and tank area under construction Q3 2025 Turtle Creek Station (TCS) • Excavating began mid- July for Unit 3 KEY WINS • Fast pace: 3,600-plus engineering drawings, specs and documents submitted since projects launched Sit"
+  - "Monitoring risks. weeks ahead of schedule On track but continuing to identify Schedule • Spare CCS generation step-up ways to add float to schedule. transformer and TCS gas turbine on track for delivery by year-end."
+  - "Turbine for Turtle Creek Station Unit 3 is fully bladed and in final assembly."
+  - "TURTLE CREEK STATION 2 TURBINES 450MW 52 MW/MINUTE RAMP/UNIT 72 HRS OF FUEL STORAGE 4 PROGRESS:"
+- OPPD committee meeting schedule and minutes, date not shown, minutes: August Minutes, https://www.oppd.com/media/320953/2025-8-aug-committees-minutes.pdf
+  - Leads named: Meta Platforms, North Omaha
+  - "Cassgram (Cass County online news publication); and 32."
+  - "Large cap stocks led the U.S. market with Nvidia, Microsoft, Broadcom, Meta Platforms and Amazon contributing to over half of its return."
+  - "David Corbin, 1002 N. 49th St, representing the Nebraska Sierra Club provided comments on the North Omaha Station and EPA regulations."
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/320829/2025-6-jun-committee-meeting-package.pdf
+  - Leads named: Burdick, Cass County Power, Gerald Gentleman, Hallam, NEBRASKA CITY STATION, NORTH OMAHA, Nebraska City Station, North Omaha, Platte Generating, Sheldon Station, Standing Bear, Switch, Turtle Creek, Whelan, aligned, switch
+  - "SM & NO Chair Report (06/02/25) Reporting Williams 5 min SD: 6 - Safety - Policy Revision Reporting Langel 15 min NOS ELG Building and Equipment - Engineer's Certification Action Via 10 min RFP 6193 - North Omaha to Eppley Manhole Duct Line Construction Contract Award Action Via 5 min Integrated Dis"
+  - "Energy Plaza, Elkhorn Center, Papillion Center, Omaha Center , Jones Street Power Station, North Omaha Power Station, Sarpy County Power Station, Standing Bear Lake Power Station, and Turtle Creek Power Station."
+  - "Regular Headquarters shall be the Fort Calhoun Power Station, North Omaha Power Station, Jones Street Power Station, Nebraska City Power Station or Energy Plaza, or Metropolitan Omaha."
+  - "Job Headquarters may be established at the Fort Calhoun Power Station, North Omaha Power Station, Jones Street Power Station, Nebraska City Power Station, or Metropolitan OmahaEnergy Plaza."
+  - "The Company will request for volunteers from North Omaha Station, Nebraska City Station, and Peaking Stations to qualify and participate for the Confined Space Rope Rescue Teams at North Omaha, Nebraska City, and Peaking Stations."
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/320737/2025-5-may-committee-meeting-package.pdf
+  - Leads named: Nebraska City Station, North Omaha, Standing Bear, Switch, aligned, switch
+  - "TRAVEL ALLOWANCE The parties agree to pay 1.3 hours of travel pay for travel between Nebraska City and Cass County or Cass County and the Metropolitan area."
+  - "The parties also agree to change “North Omaha” to “North Omaha Station”, “Nebraska City Power Station” to “Nebraska City Station”, and “Standing Bear” to “Standing Bear Lake”."
+  - "The Company will request for volunteers from North Omaha Station, Nebraska City Station, and Peaking Stations to qualify and participate for the Confined Space Rope Rescue Teams at North Omaha, Nebraska City, and Peaking Stations."
+  - "Energy Productionfossil generating unit outage, T&D storm-related emergency, or minimal staffing) Warehousingstoreroom personnel from Energy ProductionFossil and Energy DeliveryDistrict Operations warehousesstorerooms may volunteer to provide additional staffing to Energy ProductionFossil and Energy"
+  - "The purpose of travel pay under this provision is to provide payment to an employee who has incurred additional expenses due to the Company requiring the employee to move to or from the Nebraska City Stationrelocate permanent headquarters."
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/320641/2025-4-apr-committee-meeting-package.pdf
+  - Leads named: Cass County Station, North Omaha, Standing Bear, Turtle Creek, aligned
+  - "New Generation and Transmission Update Discussion Via 30 min Transmission and Substation Contract Alliance - Engineering Certification Discussion Via 30 min Break – Open WebEx to Allow Public to Join 9:50 A.M. 3."
+  - "Provide project updates for Standing Bear Lake Station and Turtle Creek Station. 7."
+  - "Sarpy County Station Unit 3 Exhaust Stack Silencer Replacement Sarpy County Station Unit 3 Exhaust Stack View of Degraded Silencer Panel 1 Docusign Envelope ID:"
+  - "Request for Proposal No. 6180 – Sarpy County Station Unit 3 Exhaust Stack Silencer Replacement ("RFP No. 6180") Ladies and Gentlemen:"
+  - "Rates Policy Refinement Finance Underwood Medium Medium Medium On Hold 08/26/20 02/07/25 08/30/25 Committee (Most recent monitoring report approved 6/18/24) discussed 2/7/25 and will evaluate potential updates mid- year 2025 aligned with a declining block rate discussion."
+- OPPD committee meeting schedule and minutes, date not shown, minutes: April Minutes, https://www.oppd.com/media/320728/2025-4-apr-committees-minutes.pdf
+  - Leads named: Cass County Station, North Omaha, Standing Bear, Turtle Creek
+  - "(i) New Generation and Transmission Update; and (ii) Transmission and Substation Contract Alliance – Engineering Certification."
+  - "Cassgram (Cass County online news publication); and 32."
+  - "The Board then conducted its closed session discussion of New Generation and Transmission Update and Transmission and Substation Contract Alliance – Engineering Certification."
+  - "New 345kV transmission line from Cass County Station to Turtle Creek Station. d."
+  - "Requesting authorization by the Board to reject all proposals received for RFP No. 6180 and allow District Management to enter a negotiated contract for replacement of the exhaust stack silencer panels for Sarpy County Station Unit 3."
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/320576/2025-3-mar-committee-meeting-package.pdf
+  - Leads named: North Omaha
+  - "All comparative years have been retrospectively revised to reflect the new regional comparison. ** Metric should be used (at least) through 2024 *** By year end 2027, achieve an approximate 3,500,000 ton annual reduction in CO2 emissions at the North Omaha Station site relative to OPPD’s 2013 benchm"
+  - "OPPD's days of cash on hand was 254 days as of December 31, * Capital expenditures were over budget by 2.6%, or $18.8 million, due to additional capital spending on new generation assets including the 2024. purchase of additional combustion turbines."
+  - "Containment Interior 1 Support Building #1 Demolition 2 Support Building #2 Demolition 3 Restoration to Grade Following Demolition Activities 4 Sarpy County Station Units 4 & 5 Engine Control Valve Upgrade Natural Gas Valve Liquid Fuel Valve Water Valve 1 Docusign Envelope ID: 08988B87-B227-44B4-956"
+  - "Sarpy County Station Units 4 and 5 Engine Control Valve Upgrade 1.00 GENERAL Request for Proposal (RFP) No. 6188 is for the design, material, fabrication, and site delivery requirements of the Engine Control Valve Upgrade at Sarpy County Station Units 4 and 5 (SC 4 & 5)."
+  - "We request the Board of Directors to approve the Engineer’s Certificate and authorize District Management to enter a negotiated contract with Mitsubishi Power Aero LLC for the design and procurement of upgraded fuel and water control valve assemblies in support of Sarpy County Station Units 4 & 5 re"
+- OPPD committee meeting schedule and minutes, date not shown, record: SD-1: Strategic Foundation Monitoring Report, https://www.oppd.com/media/320577/2025-3-mar-sd-1-strategic-foundation-monitoring-report.pdf
+  - Leads named: North Omaha
+  - "All comparative years have been retrospectively revised to reflect the new regional comparison. ** Metric should be used (at least) through 2024 *** By year end 2027, achieve an approximate 3,500,000 ton annual reduction in CO2 emissions at the North Omaha Station site relative to OPPD’s 2013 benchm"
+
+### Princeton Road Station (L100001048166)
+
+- NPPD monthly board presentations (Princeton Road Station, Beatrice, new generation updates), date not shown, record: Video Transcript, https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/November2026Transcript.pdf
+  - Leads named: Princeton Road
+  - "The budget reﬂects a period of major investment across our system, including the Cooper Nuclear Station Extended Power Uprate, Princeton Road Station, the R-Project and several regional transmission projects."
+  - "As part of the rate package, the board also approved a new large load service rate for new or expanding customers with electric loads greater than 20 megawatts."
+- NPPD monthly board presentations (Princeton Road Station, Beatrice, new generation updates), date not shown, record: september-2026: Video Transcript, https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/September2026Transcript.pdf
+  - Leads named: Princeton Road
+  - "We are also advancing major generation projects, including Phase 1 work at Princeton Road Station, where crews have moved more than three million yards of material, installed piling to support stack foundations and continued underground utility and foundation work."
+- NPPD monthly board presentations (Princeton Road Station, Beatrice, new generation updates), date not shown, record: september-2026: PRS Phase 2 Generator Step-Up Transformer Contract, https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/September4.pdf
+  - Leads named: Princeton Road
+  - "emPOWERING Nebraska’s Tomorrow PRS Phase 2 Generator Step-Up (GSU) Transformer Contract No. 26-009 NPPD Board of Directors Meeting Operations Committee September 2026 Presented By:"
+  - "Art Wiese – Vice President New Construction Background • Three (3) Power Transformers needed for the Princeton Road Station Phase 2 Project. • Resolution No. 25-9 authorized management to enter into competitive negotiations for three 345 kV/19.5 kV 350 MVA generator step-up transformers. • District "
+- NPPD monthly board presentations (Princeton Road Station, Beatrice, new generation updates), date not shown, update: september-2026: New Generation & Transmission Construction Update, https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/September5.pdf
+  - Leads named: Princeton Road
+  - "New Generation & Transmission Construction Update NPPD Board of Directors Meeting Operations Committee September 2026 Art Wiese Vice President New Construction Generation – Princeton Road Station –Phase 1 Scope:"
+  - "Construct and commission twelve (12) Reciprocating Internal Combustion Engines (RICE) and two (2) Combustion Turbines (CTs), and associated infrastructure, with a target in-service date of June 1, 2029 (At Risk) Capacity: 216 MW (RICE) and 478 MW (CT) for a total of 694 MW of summer capacity Budget*"
+  - "Princeton Road, to the east of PRS Look Ahead:  Continue site grading into Fall 2026 – initiate demobilization of some site grading equipment *Budget includes ~ $89 million for transmission upgrades 2 PRS Site Layout – updated rendering 3 PRS Site/EPC Activity RICE Stack Piling 4 PRS Site/EPC Activ"
+  - "Construct and commission three (3) Combustion Turbines (CTs) and associated infrastructure, with 1 CT in service by June 1, 2032, and the other 2 CTs in service by June 1, 2033 Capacity: 717 MW Budget*: $1,052.2 million but using $1,800 million in 2026 Rate Outlook."
+- NPPD monthly board presentations (Princeton Road Station, Beatrice, new generation updates), date not shown, record: august-2026: Video Transcript, https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/August2026Transcript.pdf
+  - Leads named: Beatrice Power, Princeton Road
+  - "In July, we gathered for a groundbreaking celebration at NPPD’s newest generating facility, Princeton Road Station — a legacy moment that reinforces our long-term commitment to meeting current and future energy demands."
+  - "The board reviewed Phase 2 of the project, including a strategic opportunity to place three Siemens combustion turbines, initially planned for Beatrice Power Station, at Princeton Road Station."
+  - "The updated combustion turbine delivery schedule allows all three units to be placed at Princeton Road Station."
+  - "This shift brings cost savings, streamlines operations and training, and creates flexibility for future expansion at Beatrice Power Station."
+  - "When both phases are complete, Princeton Road Station will provide more than 1,400 megawatts of new, reliable generation."
+- NPPD monthly board presentations (Princeton Road Station, Beatrice, new generation updates), date not shown, update: august-2026: PRS Update, https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/August4.pdf
+  - Leads named: Beatrice Power, Princeton Road
+  - "Rev 1 8/11/26 Three (3) Siemens SGT6-5000F Location Analysis NPPD Board of Directors Customer Committee August 2026 Art Wiese Vice President New Construction Scenario NPPD's plan was to install three Siemens SGT6-5000F combustion turbines (CTs) at Beatrice Power Station (BPS)."
+  - "A strategic opportunity was identified to relocate these units to Princeton Road Station (PRS), creating a unified generation campus with five CTs and twelve reciprocating internal combustion engines (RICE)."
+  - "Site Selection Beatrice Power Station Expansion Princeton Road Station Expansion Comparison Item Delta Natural Gas Supply PRS saves $21.6M Utilizing indicative pricing, known costs, Network Upgrades PRS saves $0 up to $263M and estimated costs, placing the three Siemens CTs at PRS represents a JTIQ*"
+- NPPD monthly board presentations (Princeton Road Station, Beatrice, new generation updates), date not shown, record: june-2026: 2027-2032 Rate Outlook Results - Retail, https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/June2.pdf
+  - Leads named: Beatrice Power, Princeton Road
+  - "So far, our EPU estimates for equipment replacement has been valid except for the steam dryer. 22 BPS = Beatrice Power Station CNS = Cooper Nuclear Station EPU = Extended Power Uprate PRS = Princeton Road Station SLR = Subsequent License Renewal Original Estimate for LE & EPU 23 What Key Transmissio"
+- NPPD monthly board presentations (Princeton Road Station, Beatrice, new generation updates), date not shown, record: april-2026: 2027 - 2032 Rate Outlook & Budget Kickoff, https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/April2.pdf
+  - Leads named: Beatrice Power, Gerald Gentleman, Hallam, Princeton Road, Sheldon Station
+  - "Revenues Expenses Expenses Expenses Expenses Notable Changes in Production Model Resource Assumptions • The Production Model is a Resource This Year’s Last Year’s software tool that simulates Assumption Assumption Southwest Power Pool (SPP) Princeton Road market operations."
+  - "Station June 2029 June 2029 • It projects when NPPD’s (694 MW) generating units will dispatch per BPS Expansion June – December June 2031, 2032 & SPP requests, and the associated (717 MW) 2032 2033 fuel expense."
+  - "CNS Extended After 2032 • The model also generates the Power Uprate* Not Included Outage amount of market sales and (80-100 MW) purchases based on unit Wind December dispatch. 2027 Wind & Solar New Renewables • The Load Forecast, resources, Solar December December 2027 SPP market prices, and fuel pr"
+  - "Agreements BPS – Beatrice Power Station CNS – Cooper Nuclear Station *Pending Board Approval 7 Firm Sales Market Sales Other Misc."
+  - "Revenues Expenses Expenses Expenses Expenses Update Study Results in Higher Non-Nuclear Decommissioning Costs • Periodic third-party studies are conducted to update decommissioning cost estimates for non-nuclear generating facilities; 2026 study was completed by Burns & McDonnell (B&M) • Overall Dec"
+- NPPD monthly board presentations (Princeton Road Station, Beatrice, new generation updates), date not shown, update: december-2025: New Generation Update, https://docs.nppd.com/FileDownload.aspx?Filename=Board/2025/December2.pdf
+  - Leads named: Princeton Road, Sheldon Station
+  - "PRS Twelve (12) Reciprocating 216 MW Princeton Road Internal Combustion Engines (RICE) Station (PRS) $1,420.9 Million June 1, 2029 (RICE) and two (2) North of Combustion Turbines (CT) 478 MW (CT) Sheldon Station C/11065:"
+  - "Received 10 responses 2) Continue process of selecting an EPC contractor Actual Costs for PRS is approximately $200.06 million through November LNTP = Limited Notice to Proceed, EPC = Engineer Procure and Construct, BOP = Balance of Plant, 4 EPCa = Engineer Procure and Construction Administration, R"
+- NPPD monthly board presentations (Princeton Road Station, Beatrice, new generation updates), date not shown, record: november-2025: Video Transcript, https://docs.nppd.com/FileDownload.aspx?Filename=Board/2025/November25Transcript.pdf
+  - Leads named: Beatrice Power, Princeton Road
+  - "To meet the need for more capacity, we’re developing Princeton Road Station, which will bring 694 megawatts on-line by 2029 in the form of 12 reciprocating internal combustion engines and two combustion turbines."
+  - "Meanwhile, three new combustion turbines proposed at Beatrice Power Station would add another 717 megawatts."
+- NPPD monthly board presentations (Princeton Road Station, Beatrice, new generation updates), date not shown, update: november-2025: New Generation Update, https://docs.nppd.com/FileDownload.aspx?Filename=Board/2025/November12.pdf
+  - "2 3 Actual Costs for PRS is approximately $111.6 million through October. 4 LNTP = Limited Notice to Proceed , EPC = Engineer Procure and Construct Stay connected with us."
+- NPPD monthly board presentations (Princeton Road Station, Beatrice, new generation updates), date not shown, record: september-2025: Video Transcript, https://docs.nppd.com/FileDownload.aspx?Filename=Board/2025/September25Transcript.pdf
+  - Leads named: Gerald Gentleman, Princeton Road, aligned
+  - "We’re aligned with statewide efforts like the Revitalize and Thrive Partnership program, which is bringing new energy to Nebraska towns and focusing on youth retention and attraction."
+  - "From ag processing to food manufacturing to data centers, we’re supporting industries that drive local jobs, income, opportunity and overall quality of life."
+  - "They include progress at our new Princeton Road Station, a high-pressure turbine replacement at Gerald Gentleman Station, and decommissioning steps at Spencer Hydro."
+
+### Rokeby power station (L100000402047)
+
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, record: Jan. 16, https://www.les.com/sites/default/files/bd.min.January.2026.pdf
+  - Leads named: Rokeby, Terry Bundy, aligned
+  - "MINUTES OF LINCOLN ELECTRIC SYSTEM ADMINISTRATIVE BOARD Minutes of the regular meeting held at 9:30 a.m., Friday, January 16, 2026, at the Kevin Wailes Operations Center, 9445 Rokeby Road, Lincoln, Nebraska."
+  - "Efficiency Projects • $2.2 million in energy-efficiency obligations, with more than $1.5 million dedicated to heat pump and air-conditioner installations. • Completion of 2,268 energy-efficiency projects. • Peak Rewards enrollment grew to 4,600 devices, reducing peak net demand by 5.5 MW."
+  - "Total peak net demand reduction reached 6.3 MW, up from 5.8 MWh in 2024. • Net energy savings totaled 1,614 MWh in 2025, compared with 1,867 MWh in 2024. • LES investment of $467,000 in programs serving income- qualifying and vulnerable households in 2025, of which $300,000 was funded by Google."
+  - "Your hard work and perseverance are 15 yrs appreciated no lost time $3.17 the average 2,200 injuries reported at 362 Thank you for your hard work and dedication cost of electricity for energy-efficiency Terry Bundy throughout this process!"
+  - "In 2025, LES added new generation to our resource portfolio, including wind and hydropower, and started plans for two combined-cycle natural gas turbines, which will add an additional 100 MW."
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, record: Jan. 17, https://www.les.com/sites/default/files/January2025MeetingMin.pdf
+  - Leads named: Rokeby
+  - "MINUTES OF LINCOLN ELECTRIC SYSTEM ADMINISTRATIVE BOARD Minutes of the regular meeting held at 9:30 a.m., Friday, January 17, 2025, at the Kevin Wailes Operations Center, 9445 Rokeby Road, Lincoln, Nebraska."
+  - "She also commented on the Peak Rewards program, which surpassed its peak net demand reduction in 2024 when compared to the previous 5-year average with a total reduction of 5.7 MW."
+  - "This has achieved a peak demand reduction of over 4 MW."
+  - "The net peak demand has decreased by 36 MW, and the net annual energy reduction is 147,000 MWH."
+  - "LES.com 2 Sustainable Energy Program 2024 Recap LES.com 3 Peak Net Demand Reduction 6.00 5.7 5.00 4.6 4.00 4.6 3.0 MW 3.00 2.00 0.2 1.00 1.0 0.2 0.3 0.01 0.01 0.4 0.6 0.00 Previous 5-Year Average 2024 Insulation Heat Pump/AC Commercial Lighting Commercial and Industrial Energy Efficiency Peak Reward"
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, record: Feb. 20, https://www.les.com/sites/default/files/bd.min.February.2026.pdf
+  - Leads named: Gerald Gentleman, Rokeby, Terry Bundy
+  - "MINUTES OF LINCOLN ELECTRIC SYSTEM ADMINISTRATIVE BOARD Minutes of the regular meeting held at 9:30 a.m., Friday, February 20, 2026, at the Kevin Wailes Operations Center, 9445 Rokeby Road, Lincoln, Nebraska."
+  - "Provides new tools for utilities interconnecting large loads (greater than 20 MW), including study fees, upfront infrastructure commitments, emergency curtailment and rate-tariff clarity."
+  - "Imposes additional requirements on large loads and on interconnecting public electric suppliers, and would allow a customer to choose service from a private generator."
+  - "Aims to address short-term challenges by allowing a public electric utility to contract with privately owned generation solely to serve a large load exceeding 1,000 MW."
+  - "Capital expenditures were $6.8 million below expected cash flows due to lower Technology Services, Substation and Service Center Remodel project costs offset by increased costs at Terry Bundy Generating Station. e."
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, record: Feb. 21, https://www.les.com/sites/default/files/bd.min.February.2025.pdf
+  - Leads named: Google data, Rokeby, Terry Bundy
+  - "MINUTES OF LINCOLN ELECTRIC SYSTEM ADMINISTRATIVE BOARD Minutes of the regular meeting held at 9:30 a.m., Friday, February 21, 2025, at the Kevin Wailes Operations Center, 9445 Rokeby Road, Lincoln, Nebraska."
+  - "(Exhibit II) Lucas Sabalka, Chair of the Operations & Power Supply Committee, Operations & Power Supply reported on Committee discussions held on February 10, Committee Report 2025, including: 1) Generation Resource Adequacy Overview."
+  - "LB 503 authorized the designation of American energy friendly county and adds to the definition of privately developed renewable energy generation facility to include energy storage, which is inconsistent with other statutes."
+  - "LB 526 establishes and excise tax on crypto mining operations to discourage them from operating in the state."
+  - "Andersen explained that LES may not be able to identify smaller crypto mining operations, as they could be operating in an unused storefront or a basement."
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, record: March 21, https://www.les.com/sites/default/files/bd.min.March.2025.pdf
+  - Leads named: Rokeby, Terry Bundy
+  - "MINUTES OF LINCOLN ELECTRIC SYSTEM ADMINISTRATIVE BOARD Minutes of the regular meeting held at 9:30 a.m., Friday, March 21, 2025, at the Kevin Wailes Operations Center, 9445 Rokeby Road, Lincoln, Nebraska."
+  - "Chelsea Johnson, Chair of the Operations & Power Supply Operations & Power Supply Committee, reported on Committee discussions held on Committee Report March 10, 2025, including: 1) Local Generation Update, 2) 2024 Q4 Generation Revenue and Cost Report, 3) Ten-Year Transmission & Substation Plan and"
+  - "Jacobson's priority bill, targets crypto mining operations."
+  - "A draft amendment proposes removing the excise tax and requires: 1) crypto mining operations above 1 megawatt to identify themselves to the electric utility; 2) the utility to post a list of such operations and their annual energy usage; and 3) crypto mining operations to allow service interruptions"
+  - "LES is unaware of any crypto mining operations in its service territory and is not comfortable publishing specific customer usages, which contradicts current policies."
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, record: April 17, https://www.les.com/sites/default/files/bd.min.April.2026.pdf
+  - Leads named: Gerald Gentleman, Rokeby, Terry Bundy, aligned
+  - "MINUTES OF LINCOLN ELECTRIC SYSTEM ADMINISTRATIVE BOARD Minutes of the regular meeting held at 9:30 a.m., Friday, April 17, 2026, at the Kevin Wailes Operations Center, 9445 Rokeby Road, Lincoln, Nebraska."
+  - "Koenig indicated the bonds would be issued to fund the TBGS turbine additions, pay down outstanding Commercial Paper, and potentially refund exiting bonds for savings, depending on market conditions."
+  - "The measure also incorporates provisions from LB 1064 on large-load interconnection standards and LB 1111 on reporting requirements for data centers exceeding 10 megawatts. • LB 1096, introduced at the governor’s request and prioritized by Sen."
+  - "The bill allows public electric utilities a limited, five-year option to serve loads of 1,000 megawatts or more by contracting with privately owned generation, while preserving the public power model through governing body approval, retail territory protections and other guardrails."
+  - "The analysis examined how 25 megawatts of additional distributed solar would affect LES’s system over the next 20 years."
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, record: April 18, https://www.les.com/sites/default/files/bd.min.April.2025.pdf
+  - Leads named: Gerald Gentleman, Rokeby, Terry Bundy
+  - "MINUTES OF LINCOLN ELECTRIC SYSTEM ADMINISTRATIVE BOARD Minutes of the regular meeting held at 9:30 a.m., Friday, April 18, 2025, at the Kevin Wailes Operations Center, 9445 Rokeby Road, Lincoln, Nebraska."
+  - "He expressed concern around the investment into non-renewable generation and how that would take away progress from 2040 decarbonization goal, as well as the unfavorable change in generation mix if natural gas generation is added."
+  - "Hanlon then described his concern regarding the costs of adding turbines at Terry Bundy Generation Station."
+  - "Chelsea Johnson, Chair of the Operations & Power Supply Operations & Power Committee, reported on Committee discussions held on April Supply Committee Report 7, 2025, including: 1) Generation Resource Adequacy Update 2) Capacity Sales Update."
+  - "The amendment also removes the other tax increases, including the proposed increase to the nameplate capacity tax. • LB 526, Senator Jacobson’s priority bill targeting crypto mining operations, advanced to Select File with a draft amendment."
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, record: May 15, https://www.les.com/sites/default/files/bd.min.May.2026.pdf
+  - Leads named: Rokeby, Terry Bundy
+  - "MINUTES OF LINCOLN ELECTRIC SYSTEM ADMINISTRATIVE BOARD Minutes of the regular meeting held at 9:30 a.m., Friday, May 15, 2026, at the Kevin Wailes Operations Center, 9445 Rokeby Road, Lincoln, Nebraska."
+  - "Sahling-Zart 2026 Q1 Generation Revenue and Cost Report (Lee Anderson): • Staff presented an analysis of the financial performance of LES’s generating resources in the SPP Integrated Marketplace for Q1 2026. • Average natural gas prices were above Budget in Q1 due largely to the effects of Winter St"
+  - "The Lincoln area’s market electricity prices were also above budget in January due to the winter storm. • LES’s generating fleet posted overall net positive results for Q1, driven primarily by positive returns in January."
+  - "LES is selling the Renewable Energy Certificates (RECs) associated with its applicable resources and the renewable attributes are transferred to the REC recipient. 7 LES.com Peak Load Day – April 21, 2026 700 Actual = 632 MW 600 500 400 MW 300 200 100 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 1"
+  - "Total percentage may not add up to 100% due to rounding 9 LES.com Energy Utilized by the SPP Integrated Marketplace Terry Bundy (4 GWh) Rokeby (1 GWh) 2% 1% Walter Scott (36 GWh) 19% Wind PSA's (6 GWh) 3% Wind PPA's (55 GWh) 30% Laramie Station (39 GWh) 21% Gentleman Station (25 GWh) WAPA & Jeffrey "
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, record: May 16, https://www.les.com/sites/default/files/bd.min.May.2025.pdf
+  - Leads named: Rokeby, Switch, Terry Bundy, switch
+  - "MINUTES OF LINCOLN ELECTRIC SYSTEM ADMINISTRATIVE BOARD Minutes of the regular meeting held at 9:30 a.m., Friday, May 16, 2025, at the Kevin Wailes Operations Center, 9445 Rokeby Road, Lincoln, Nebraska."
+  - "He explained his understanding that this change is not in response to one business or type of business (specifically data centers)."
+  - "Chelsea Johnson, Chair of the Operations & Power Supply Operations & Power Committee, reported on Committee discussions held on May Supply Committee Report 5, 2025, including: 1) Generation Resource Adequacy Update."
+  - "LB 526 requires cryptocurrency mining operators to notify the local public power supplier if they plan to install a cryptocurrency mining operation in the public power supplier’s service area."
+  - "LB 526 authorizes public power suppliers to require the cryptocurrency mining operator to pay for the costs of any infrastructure upgrades -3- necessitated by the operations subject to the public power supplier conducting a load study to determine such costs. • LB 660 was also passed by the Legislat"
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, record: June 19, https://www.les.com/sites/default/files/bd.min.june.2026.pdf
+  - Leads named: Rokeby, Terry Bundy
+  - "MINUTES OF LINCOLN ELECTRIC SYSTEM ADMINISTRATIVE BOARD Minutes of the regular meeting held at 9:30 a.m., Friday, June 19, 2026, at the Kevin Wailes Operations Center, 9445 Rokeby Road, Lincoln, Nebraska."
+  - "Chelsea Johnson David Spinar, Member of the Operations & Power Supply Operations and Power Committee reported on committee discussions held on June Supply Committee Report 8, 2026, including: 1) Solar Hosting Capacity Study, 2) Great Plains New Nuclear Consortium Update, 3) Terry Bundy Generating St"
+  - "As part of the transaction, LES purchased select outstanding bonds through a tender offer, generating an estimated $4.69 million in savings for ratepayers."
+  - "Great Plains New Nuclear Consortium Update (Jason Fortik): • LES Resolution 2025-13 was adopted by the Board in November 2025 and authorized the LES CEO to execute a Memorandum of Understanding (MoU) to form a Consortium to investigate the feasibility of deploying a new nuclear generating facility i"
+  - "The committee received a status update and overview of the projected budget for the turbine additions at the Terry Bundy Generating Station d."
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, record: June 20, https://www.les.com/sites/default/files/bd.min.june.2025.pdf
+  - Leads named: Rokeby, Switch, switch
+  - "MINUTES OF LINCOLN ELECTRIC SYSTEM ADMINISTRATIVE BOARD Minutes of the regular meeting held at 9:30 a.m., Friday, June 20, 2025, at the Kevin Wailes Operations Center, 9445 Rokeby Road, Lincoln, Nebraska."
+  - "Those locations were able to continue operating on DEC’s backup generators.  Fuel costs for the period were greater than budgeted, due largely to the Black Hills transmission fee increases that were not known when the budget was set."
+  - "The Service Entrance includes the necessary equipment, usually consisting of a circuit breaker(s) or switch(es), fuse(s) and Meter socket(s) and accessories, connected to the load end of service conductors to a building or other structure, or otherwise designated area, and intended to constitute the"
+  - "LES will not operate Customer-owned circuit breakers or electrical main switches for this purpose."
+  - "Where there are multiple loads past the Meter, Meter pedestal, or CT cabinet, the Customer will continue to own and maintain the Meter socket, CT cabinet, pedestal, disconnect switch and Meter loop, along with all conductors to residences, yard lights, outbuildings and other structures."
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, record: July 17, https://www.les.com/sites/default/files/bd.min.July.2026.pdf
+  - Leads named: Gerald Gentleman, Rokeby, Terry Bundy
+  - "The next regular meeting of the LES Administrative Board will be Next Meeting held Friday, August 21, 2026, at 9:30 a.m. at the Kevin Wailes Operations Center, 9445 Rokeby Road."
+  - "LES.com Peak Net Demand Reduction​ (MW) 7.0 6.0 5.1 5.2 5.0 4.0 MW 3.0 4.7 4.9 2.0 1.0 0.1 0.1 0.0 0.3 2025 YTD 0.2 2026 YTD Heat Pump/AC Commercial and Industrial Energy Efficiency Peak Rewards Insulation and heat pump water heaters are not included on this chart as their peak demand reduction is m"
+  - "Technology Lithium-Ion Non-Lithium Size 1 – 3 MW / 2 – 4 hours At least 250 kW / 2 hours LES.com 2 LES Battery Storage Project Original Request for Proposals Specification Base Proposal Alternate Proposal Site .………….……….……….……….Existing 2nd & N substation…………….…………...……..….."
+  - "Technology Lithium-Ion Non-Lithium Size 1 – 3 MW / 2 – 4 hours At least 250 kW / 2 hours Proposals 46 5 LES.com 3 LES Battery Storage Project Original Request for Proposals Alternate proposal selected as lowest per-unit cost option (net $/MWh): 3-MW / 4-hour zinc battery."
+  - "LES is selling the Renewable Energy Certificates (RECs) associated with its applicable resources and the renewable attributes are transferred to the REC recipient. 7 LES.com Peak Load Day – June 29, 2026 1000 900 Actual = 836 MW 800 700 600 500 MW 400 300 200 100 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 1"
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, record: July 18, https://www.les.com/sites/default/files/bd.min.July.2025.pdf
+  - Leads named: Gerald Gentleman, Rokeby, Terry Bundy, aligned
+  - "MINUTES OF LINCOLN ELECTRIC SYSTEM ADMINISTRATIVE BOARD Minutes of the regular meeting held at 9:30 a.m., Friday, July 18, 2025, at the Kevin Wailes Operations Center, 9445 Rokeby Road, Lincoln, Nebraska."
+  - "David Spinar, Member of the Operations & Power Supply Operations & Power Committee, reported on Committee discussions held on July Supply Committee Report 7, 2025, including: 1) Cyber Security Update, 2) Generation Resource Adequacy Update, 3) Virtual Tour Software Demonstration, 4) Energy Resource "
+  - "These objectives ensure we stay focused and aligned work alongside Lincoln Electric better and create an exceptional energy future together — one that maintains and enhances Lincoln’s reputation as a great place to live, with what matters most — delivering exceptional value to the System to advance "
+  - "Are load forecasts aligned with distributed energy Decentralization the expanding grid, addressing growth and power demand and restoring power after resource growth?"
+  - "Strategic expected to come from renewable sources.1 The electric grid of planning and advanced technologies will be essential to manage the future must account for significant expansion of clean energy these dynamic load patterns, mitigate these surges and maintain generation across all levels — bul"
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, record: August 21, https://www.les.com/sites/default/files/bd.min.August.2026.pdf
+  - Leads named: Google data, Rokeby, Terry Bundy
+  - "MINUTES OF LINCOLN ELECTRIC SYSTEM ADMINISTRATIVE BOARD Minutes of the regular meeting held at 9:30 a.m., Friday, August 21, 2026, at the Kevin Wailes Operations Center, 9445 Rokeby Rd., Lincoln, Nebraska."
+  - "The agreement will help support electric demand from Google’s new data center and meet Southwest Power Pool resource adequacy requirements."
+  - "LES will receive capacity from the 202- megawatt Lancaster County solar facility, while Google retains other contracted products, which may include energy and renewable attributes."
+  - "(Exhibit VI) The next regular meeting of the LES Administrative Board will be Next Meeting held Friday, September 18, 2026, at 9:30 a.m. at the Kevin Wailes Operations Center, 9445 Rokeby Road."
+  - "Exhibit IV Summary of DEC Board of Directors Meeting held on July 21, 2026 Management Report – presented by Aaron Evans, Manager, District Energy  Aaron gave a recap of the District Energy annual conference that he attended in June, Highlights included a workshop on market development and planning "
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, record: Aug. 15, https://www.les.com/sites/default/files/bd.min.August.2025.pdf
+  - Leads named: Rokeby, Terry Bundy, aligned
+  - "MINUTES OF LINCOLN ELECTRIC SYSTEM ADMINISTRATIVE BOARD Minutes of the regular meeting held at 9:30 a.m., Friday, August 15, 2025, at the Kevin Wailes Operations Center, 9445 Rokeby Road, Lincoln, Nebraska."
+  - "The higher natural gas prices contributed to higher market electricity prices in the Lincoln area.  LES’s generating fleet posted overall net negative results through Q2, driven primarily by negative returns at the wind generating plants."
+  - "These objectives work alongside Lincoln Electric It reflects countless hours of thoughtful dialogue, ensure we stay focused and aligned with what System to advance a reliable, collaboration and engagement."
+  - "Are load forecasts aligned with Decentralization maintaining the expanding grid, addressing growth and power distributed energy resource growth?"
+  - "We will foster a culture of belonging, collaboration and growth by investing in people, offering career efficient hiring process, career fulfillment fulfillment opportunities and aligning with strategic opportunities and competitive total Modernize talent acquisition strategies priorities. compensat"
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, record: Sept. 18, https://www.les.com/sites/default/files/bd.min.September.2026.pdf
+  - Leads named: Rokeby, Terry Bundy
+  - "MINUTES OF LINCOLN ELECTRIC SYSTEM ADMINISTRATIVE BOARD Minutes of the regular meeting held at 9:30 a.m., Friday, September 18, 2026, at the Kevin Wailes Operations Center, 9445 Rokeby Rd., Lincoln, Nebraska."
+  - "(Exhibit V) The next regular meeting of the LES Administrative Board will be Next Meeting held Friday, October 16, 2026, at 9:30 a.m. at the Kevin Wailes Operations Center, 9445 Rokeby Road."
+  - "Wischhof TBGS South Power Block Expansion Project Update (Nick Wischhof, Tim Rajewski):  Staff provided a status update on the project to add two aeroderivative based combustion turbines at the existing Terry Bundy Generating Station.  Contracts have been signed for owner furnished equipment packa"
+  - "LES is selling the Renewable Energy Certificates (RECs) associated with its applicable resources and the renewable attributes are transferred to the REC recipient. 7 LES.com Peak Load Day – August 11, 2026 1000 Actual = 873 MW 900 800 700 600 500 MW 400 300 200 100 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14"
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, record: Sept. 19, https://www.les.com/sites/default/files/Board%20Meeting%20Items/2025/September/bd.min.September.2025.pdf
+  - Leads named: Rokeby, Terry Bundy
+  - "MINUTES OF LINCOLN ELECTRIC SYSTEM ADMINISTRATIVE BOARD Minutes of the regular meeting held at 9:30 a.m., Friday, September 19, 2025, at the Kevin Wailes Operations Center, 9445 Rokeby Road, Lincoln, Nebraska."
+  - "A combination of increasing fixed expenses at the generating resources for maintenance related equipment renewals and replacements, increasing fuel expenses, and the purchase of additional energy in the SPP market to serve local customer load additions are the primary drivers of the Power Cost incre"
+  - "Other revenue was over budget by 32% ($1.7M) 1) Total Revenue $265,182 $247,963 $17,219 7% mainly due to reimbursement of repairs for Rokeby Unit 1, REC sales, and higher than budgeted customer fees & natural gas capacity releases."
+  - "Produced power was 5% ($2.3M) over budget due primarily to higher than budgeted energy costs for LRS; higher maintenance expenses for WS4, Rokeby & TBGS; and higher operations expenses for WS4 & TBGS."
+  - "LES.com 7 Peak Load Day – August 15, 2025 1000 900 Actual = 762 MW 800 700 600 500 MW 400 300 200 100 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 Hour GGS_1 GGS_2 LRS WSEC 3 WSEC 4 TB_1 TB_2 TB_3 TB_4 LFGTE ROK 1 ROK 2 ROK 3 J_St."
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, record: Oct. 16, https://www.les.com/sites/default/files/bd.min.October.2026.pdf
+  - Leads named: Gerald Gentleman, Rokeby, aligned, switch
+  - "Lincoln Electric System (LES) LES Administrative Board Meeting | October 2026 Fri Oct 16, 2026 9:30 AM - 1:00 PM CDT Meeting held at the Kevin Wailes Operations Center | 9445 Rokeby Rd. | Lincoln, NE 68528 Attendance Members Present:"
+  - "Operations & Power Supply Committee Alyssa Martin, Member of the Operations & Power Supply Committee, reported on committee discussions held on October 5, 2026 including: 1) Rokeby Unit 3 "C" Inspection Update, 2) Solar Hosting Capacity Study, 3) Renewable Resource Evaluation. b."
+  - "Next Meeting The next regular meeting of the LES Administrative Board will be held Friday, November 20, 2026, at 9:30 a.m. at the Kevin Wailes Operations Center, 9445 Rokeby Road."
+  - "Sahling-Zart Rokeby Unit 3 “C” Inspection Update (Todd Bowman):  One of the three combustion turbines at the Rokeby Generating Station is due for a scheduled replacement and refurbishment of its major components."
+  - "The unit will also be reassembled, aligned, and have a full commissioning process performed to place it back in service.  Preparations for the project began nearly three years ago due to the extended lead time to procure several of the major components."
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, record: Oct. 17, https://www.les.com/sites/default/files/Board%20Meeting%20Items/2025/October/bd.min.October.2025.pdf
+  - Leads named: Gerald Gentleman, Rokeby, Terry Bundy, switch
+  - "MINUTES OF LINCOLN ELECTRIC SYSTEM ADMINISTRATIVE BOARD Minutes of the regular meeting held at 9:30 a.m., Friday, October 17, 2025, at the Kevin Wailes Operations Center, 9445 Rokeby Road, Lincoln, Nebraska."
+  - "Pollinator Projects Update (Melissa Landis):  Staff from LES’s Environmental Department continued their partnerships with research institutions and conservation and advocacy groups to provide educational opportunities and customer outreach on pollinator issues.  LES’s service area has a mix of urb"
+  - "Capital expenditures were $8.3 million below expected year-to-date cash flows due to timing of substation, generation, and technology projects."
+  - "It is expected that costs will be over the original 2025 budget due to spending related to the capital budget amendment for the Terry Bundy Generating Station additions. c."
+  - "LES switched property carriers from FM Global to AEGIS due to lower and more broad deductible options. 5."
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, record: Nov. 20, https://www.les.com/sites/default/files/bd.min.November.2026.pdf
+  - Leads named: Rokeby, Switch
+  - "Lincoln Electric System (LES) LES Administrative Board Meeting | November 2026 Fri Nov 20, 2026 9:30 AM - 1:00 PM CST Meeting held at the Kevin Wailes Operations Center | 9445 Rokeby Rd. | Lincoln, NE 68528 Attendance Members Present:"
+  - "Operations & Power Supply Committee Chelsea Johnson, Chair of the Operations & Power Supply Committee, reported on committee discussions held on November 9, 2026 including: 1) Distribution Resiliency, 2) Annual Integrated Resource Plan Updates, 3) 2026 Q3 Generation Revenue & Cost Reports, and 4) Ca"
+  - "Although low natural gas helped keep the Lincoln area’s market electricity prices below Budget in August and September, a high temperature event in July pushed electricity prices for that month above Budget.  LES’s generating fleet posted overall net positive results through September, driven large"
+  - "Generation Hosting Capacity Analysis System Limiters Thermal Protection Voltage/Power Quarlity Reliability • Substation • Pst / Flicker • Reduced relay • Unintentional • Primary • Steady reach Island Conductor State • Sympathetic • Operational • Service Voltage tripping Flexibility Transformer • Sub"
+  - "LES is selling the Renewable Energy Certificates (RECs) associated with its applicable resources and the renewable attributes are transferred to the REC recipient. 754 LES.com Peak Load Day – October 12, 2026 900 Actual = 748 MW 800 700 600 500 MW 400 300 200 100 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 1"
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, record: Dec. 19, https://www.les.com/sites/default/files/Board%20Meeting%20Items/2025/December/bd.min.December.2025.pdf
+  - Leads named: Rokeby, Terry Bundy
+  - "MINUTES OF LINCOLN ELECTRIC SYSTEM ADMINISTRATIVE BOARD Minutes of the regular meeting held at 9:30 a.m., Friday, December 19, 2025, at the Kevin Wailes Operations Center, 9445 Rokeby Road, Lincoln, Nebraska."
+  - "Environment and Climate Change • LES acknowledges that the emissions of greenhouse gases from fossil fuel-fired power- generating plants contribute to increased concentration levels of atmospheric carbon dioxide, which in turn contribute to climate change."
+  - "Other revenue was over budget by 19% ($1.4M) 1) Total Revenue $358,693 $330,974 $27,719 8% mainly due to reimbursement of repairs for Rokeby Unit 1 and higher than budgeted customer fees & natural gas capacity releases."
+  - "Produced power was 6% ($3.5M) over budget due primarily to higher than budgeted energy costs for LRS; higher maintenance expenses for TBGS, LFG, J Street, & Rokeby; and higher operations expenses for WS4 & TBGS."
+  - "LES is selling the Renewable Energy Certificates (RECs) associated with its applicable resources and the renewable attributes are transferred to the REC recipient. 7 LES.com Peak Load Day – November 30, 2025 600 Actual = 520 MW 500 400 300 MW 200 100 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19"
+
+### Sarpy County power station (L100000402174)
+
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6723, https://www.oppd.com/media/320934/2025-8-aug-resolution-6723-scs-and-jss-generator-rewinds-engineers-certification.pdf
+  - "The Engineer’s Certification that General Electric Vernova International, the original equipment manufacturer, is the only qualified supplier to offer the technologically complex refurbishment needed for Sarpy County Units 1 and 2 and Jones Street Units 1 and 2 generators is hereby approved. 2."
+  - "Management is hereby authorized and directed to negotiate and enter into the necessary contract or contracts with General Electric Vernova International for the refurbishment of the generators at Sarpy County Units 1 and 2 and Jones Street Units 1 and 2, subject to review and approval of the final c"
+  - "Sarpy County Station Units 1 and 2 and Jones Street Units 1 and 2 Generator Rewinds 1.0 General The generators for Sarpy County Station Units 1 and 2 (SC1&2) and Jones Street Station Units 1 and 2 (JS1&2) are experiencing increased operation and require refurbishment due to the age and condition of "
+  - "Sarpy County Station Units 1 and 2 and Jones Street Units 1 and 2, Generator Rewind Projects - Engineer's Certification Ladies and Gentlemen:"
+  - "Mr.Kruse’s certification states that it is necessary for the District to refurbish the generators at OPPD’s Sarpy County Station Units 1 and 2 and Jones Street Stations 1 and 2."
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6710, https://www.oppd.com/media/320840/2025-6-jun-resolution-6710-2025-labor-agreement-ratification-ibew-1483.pdf
+  - Leads named: Cass County Power, Nebraska City Station, North Omaha, Standing Bear, Turtle Creek
+  - "Energy Plaza, Elkhorn Center, Papillion Center, Omaha Center , Jones Street Power Station, North Omaha Power Station, Sarpy County Power Station, Standing Bear Lake Power Station, and Turtle Creek Power Station."
+  - "Regular Headquarters shall be the Fort Calhoun Power Station, North Omaha Power Station, Jones Street Power Station, Nebraska City Power Station or Energy Plaza, or Metropolitan Omaha."
+  - "Job Headquarters may be established at the Fort Calhoun Power Station, North Omaha Power Station, Jones Street Power Station, Nebraska City Power Station, or Metropolitan OmahaEnergy Plaza."
+  - "The Company will request for volunteers from North Omaha Station, Nebraska City Station, and Peaking Stations to qualify and participate for the Confined Space Rope Rescue Teams at North Omaha, Nebraska City, and Peaking Stations."
+  - "Regular Headquarters shall be Cass County Power Station, Fort Calhoun Power Station, Jones Street Power Station, Nebraska City Power Station, North Omaha Power Station, Sarpy County Power Station, Standing Bear Power Station and Turtle Creek Power Station."
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6703, https://www.oppd.com/media/320645/2025-4-apr-resolution-6703-rfp-6180-sc3-exhaust-stack-silencer-replacement-resolution.pdf
+  - "Request for Proposal No. 6180 – Sarpy County Station Unit 3 Exhaust Stack Silencer Replacement ("RFP No. 6180") Ladies and Gentlemen:"
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6694, https://www.oppd.com/media/320590/2025-3-mar-resolution-6694-rfp-6188-sarpy-county-units-4-5-control-valve-replacements.pdf
+  - "The Engineer’s Certification that Mitsubishi, the original equipment manufacturer, is the only qualified supplier to offer the technologically complex upgrade package specifically designed for the fuel and water control valve assemblies needed for Sarpy County Station Units 4 and 5 is hereby approve"
+  - "Management is hereby authorized and directed to negotiate and enter into the necessary contract or contracts with Mitsubishi to supply the upgrade package specifically designed for the fuel and water control valve assemblies for Sarpy County Station Units 4 and 5, subject to review and approval of t"
+  - "Sarpy County Station Units 4 and 5 Engine Control Valve Upgrade 1.00 GENERAL Request for Proposal (RFP) No. 6188 is for the design, material, fabrication, and site delivery requirements of the Engine Control Valve Upgrade at Sarpy County Station Units 4 and 5 (SC 4 & 5)."
+  - "We request the Board of Directors to approve the Engineer’s Certificate and authorize District Management to enter a negotiated contract with Mitsubishi Power Aero LLC for the design and procurement of upgraded fuel and water control valve assemblies in support of Sarpy County Station Units 4 & 5 re"
+  - "Sarpy County Station Units 4 & 5 Woodward Control Valve Upgrade Ladies and Gentlemen:"
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/320921/2025-8-aug-committee-meeting-package.pdf
+  - Leads named: Cass County Station, North Omaha, Standing Bear, TURTLE CREEK, Turtle Creek
+  - "Replace 18-5 Retaining Rings 3 Action Item BOARD OF DIRECTORS August 19, 2025 ITEM Sarpy County Station Units 1 and 2 (SC1&2) and Jones Street Units 1 and 2 (JS1&2) Generator Rewinds PURPOSE Issue a contract or contract(s) for the material and services to rewind the generators for SC1&2 and JS1&2."
+  - "Sarpy County Station Units 1 and 2 and Jones Street Units 1 and 2 Generator Rewinds 1.0 General The generators for Sarpy County Station Units 1 and 2 (SC1&2) and Jones Street Station Units 1 and 2 (JS1&2) are experiencing increased operation and require refurbishment due to the age and condition of "
+  - "Sarpy County Station Units 1 and 2 and Jones Street Units 1 and 2, Generator Rewind Projects - Engineer's Certification Ladies and Gentlemen:"
+  - "Mr.Kruse’s certification states that it is necessary for the District to refurbish the generators at OPPD’s Sarpy County Station Units 1 and 2 and Jones Street Stations 1 and 2."
+  - "Section 70-637 of the Nebraska Revised Statutes authorizes the District's Board of Directors, by a two-thirds vote, to approve an Engineer's Certification for replacement parts or services relating to any generating unit upon certification that the original equipment manufacturer is the only availab"
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/320829/2025-6-jun-committee-meeting-package.pdf
+  - Leads named: Burdick, Cass County Power, Gerald Gentleman, Hallam, NEBRASKA CITY STATION, NORTH OMAHA, Nebraska City Station, North Omaha, Platte Generating, Sheldon Station, Standing Bear, Switch, Turtle Creek, Whelan, aligned, switch
+  - "SM & NO Chair Report (06/02/25) Reporting Williams 5 min SD: 6 - Safety - Policy Revision Reporting Langel 15 min NOS ELG Building and Equipment - Engineer's Certification Action Via 10 min RFP 6193 - North Omaha to Eppley Manhole Duct Line Construction Contract Award Action Via 5 min Integrated Dis"
+  - "Energy Plaza, Elkhorn Center, Papillion Center, Omaha Center , Jones Street Power Station, North Omaha Power Station, Sarpy County Power Station, Standing Bear Lake Power Station, and Turtle Creek Power Station."
+  - "Regular Headquarters shall be the Fort Calhoun Power Station, North Omaha Power Station, Jones Street Power Station, Nebraska City Power Station or Energy Plaza, or Metropolitan Omaha."
+  - "Job Headquarters may be established at the Fort Calhoun Power Station, North Omaha Power Station, Jones Street Power Station, Nebraska City Power Station, or Metropolitan OmahaEnergy Plaza."
+  - "The Company will request for volunteers from North Omaha Station, Nebraska City Station, and Peaking Stations to qualify and participate for the Confined Space Rope Rescue Teams at North Omaha, Nebraska City, and Peaking Stations."
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/320641/2025-4-apr-committee-meeting-package.pdf
+  - Leads named: Cass County Station, North Omaha, Standing Bear, Turtle Creek, aligned
+  - "New Generation and Transmission Update Discussion Via 30 min Transmission and Substation Contract Alliance - Engineering Certification Discussion Via 30 min Break – Open WebEx to Allow Public to Join 9:50 A.M. 3."
+  - "Provide project updates for Standing Bear Lake Station and Turtle Creek Station. 7."
+  - "Sarpy County Station Unit 3 Exhaust Stack Silencer Replacement Sarpy County Station Unit 3 Exhaust Stack View of Degraded Silencer Panel 1 Docusign Envelope ID:"
+  - "Request for Proposal No. 6180 – Sarpy County Station Unit 3 Exhaust Stack Silencer Replacement ("RFP No. 6180") Ladies and Gentlemen:"
+  - "Rates Policy Refinement Finance Underwood Medium Medium Medium On Hold 08/26/20 02/07/25 08/30/25 Committee (Most recent monitoring report approved 6/18/24) discussed 2/7/25 and will evaluate potential updates mid- year 2025 aligned with a declining block rate discussion."
+- OPPD committee meeting schedule and minutes, date not shown, minutes: April Minutes, https://www.oppd.com/media/320728/2025-4-apr-committees-minutes.pdf
+  - Leads named: Cass County Station, North Omaha, Standing Bear, Turtle Creek
+  - "(i) New Generation and Transmission Update; and (ii) Transmission and Substation Contract Alliance – Engineering Certification."
+  - "Cassgram (Cass County online news publication); and 32."
+  - "The Board then conducted its closed session discussion of New Generation and Transmission Update and Transmission and Substation Contract Alliance – Engineering Certification."
+  - "New 345kV transmission line from Cass County Station to Turtle Creek Station. d."
+  - "Requesting authorization by the Board to reject all proposals received for RFP No. 6180 and allow District Management to enter a negotiated contract for replacement of the exhaust stack silencer panels for Sarpy County Station Unit 3."
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/320576/2025-3-mar-committee-meeting-package.pdf
+  - Leads named: North Omaha
+  - "All comparative years have been retrospectively revised to reflect the new regional comparison. ** Metric should be used (at least) through 2024 *** By year end 2027, achieve an approximate 3,500,000 ton annual reduction in CO2 emissions at the North Omaha Station site relative to OPPD’s 2013 benchm"
+  - "OPPD's days of cash on hand was 254 days as of December 31, * Capital expenditures were over budget by 2.6%, or $18.8 million, due to additional capital spending on new generation assets including the 2024. purchase of additional combustion turbines."
+  - "Containment Interior 1 Support Building #1 Demolition 2 Support Building #2 Demolition 3 Restoration to Grade Following Demolition Activities 4 Sarpy County Station Units 4 & 5 Engine Control Valve Upgrade Natural Gas Valve Liquid Fuel Valve Water Valve 1 Docusign Envelope ID: 08988B87-B227-44B4-956"
+  - "Sarpy County Station Units 4 and 5 Engine Control Valve Upgrade 1.00 GENERAL Request for Proposal (RFP) No. 6188 is for the design, material, fabrication, and site delivery requirements of the Engine Control Valve Upgrade at Sarpy County Station Units 4 and 5 (SC 4 & 5)."
+  - "We request the Board of Directors to approve the Engineer’s Certificate and authorize District Management to enter a negotiated contract with Mitsubishi Power Aero LLC for the design and procurement of upgraded fuel and water control valve assemblies in support of Sarpy County Station Units 4 & 5 re"
+- OPPD committee meeting schedule and minutes, date not shown, record: RFP 6188 Sarpy County 4 & 5 Woodward Control Valve Replacements, https://www.oppd.com/media/320582/2025-3-mar-rfp-6188-sarpy-county-4-5-woodward-control-valve-replacements.pdf
+  - "Sarpy County Station Units 4 & 5 Engine Control Valve Upgrade Natural Gas Valve Liquid Fuel Valve Water Valve 1"
+- OPPD committee meeting schedule and minutes, date not shown, minutes: March Minutes, https://www.oppd.com/media/320623/2025-3-mar-committees-minutes.pdf
+  - "Cassgram (Cass County online news publication); and 32."
+  - "Requesting Board of Directors authorization to allow District Management to enter a negotiated contract with Mitsubishi Power Aero LLC for the procurement of fuel and water control valve assemblies on Sarpy County Station Units 4 and 5."
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/320527/2025-2-feb-committee-meeting-package.pdf
+  - Leads named: Standing Bear, Turtle Creek, aligned
+  - "Provide status updates on Standing Bear Lake Station and Turtle Creek Station projects. 9."
+  - "Sarpy County Station Units 1&2 Exhaust Stack Replacement 1 Docusign Envelope ID: 43463AD0-F68D-4F02-991A-796B0F4DC756 T."
+  - "Sarpy County Station Units 1 and 2 Exhaust Stack Replacement 1.00 GENERAL Request for Proposal (RFP) No. 6179 is for the design, fabrication, site delivery requirements, and installation contract for replacement exhaust stacks at Sarpy County Station Units 1 and 2."
+  - "The current exhaust stacks for Sarpy County Station Units 1 and 2 were replaced in 2000 and had a 20-year life expectancy."
+  - "Request for Proposal No. 6179 – Sarpy County Station Units 1 & 2 Exhaust Stack Replacement Ladies and Gentlemen:"
+- OPPD committee meeting schedule and minutes, date not shown, minutes: February Minutes, https://www.oppd.com/media/320562/2025-2-feb-committees-minutes.pdf
+  - "Cassgram (Cass County online news publication); and 32."
+  - "Requesting Board of Directors’ authorization to reject the proposal received for RFP No. 6179, and for the District to enter into a negotiated contract for the design, fabrication, site delivery requirements, and installation of two new exhaust stacks for Sarpy County Station Units 1 and 2."
+
+### Standing Bear Lake Station (L100000408880)
+
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6743, https://www.oppd.com/media/321264/2025-12-dec-resolution-6743-2026-final-corporate-operating-plan.pdf
+  - Leads named: Nebraska City Station, North Omaha, Standing Bear, Switch, Turtle Creek, aligned, switch
+  - "Turtle Creek Station, our new state-of-the-art natural gas plant, is now online to strengthen and diversify our energy portfolio."
+  - "We’ve added 500 megawatts to our portfolio recently, all while keeping rates about 30% below the national average, and we’re on track to double the size of our system in the coming years."
+  - "That means more poles, wires, substations and generation facilities to produce and distribute electricity."
+  - "These enterprise priorities are aligned under PF2050 and influence the current year’s budget."
+  - "Energy Sales and Revenue Forecast Load Forecast Retail energy sales are expected to increase by 0.5% (measured in megawatt-hours), accompanied by a 1.1% growth in the customer base in 2026 compared to the 2025 budget. 13 OMAHA PUBLIC POWER DISTRICT 2026 CORPORATE OPERATING PLAN Assumptions Generatio"
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6730, https://www.oppd.com/media/321043/2025-9-sept-resolution-6730-sd-9-integrated-system-planning-monitoring-report.pdf
+  - Leads named: Cass County Station, Nebraska City Station, Standing Bear, Turtle Creek
+  - "Nebraska City Station (NCS) Standing Bear Lake Station (SBLS) component freeze mitigation, flood protection)  Four new combustion turbines at Turtle Creek Station (TCS) and Cass County Station (CCS) will be designed to operate between extreme high and low temperatures.  Adding dual fuel capability"
+  - "Equipment and EPC contracts executed and work Dual Fuel Combustion 2025 600MW underway at Turtle Creek Station (Unit 3) and Cass County Turbines Station (Units 3, 4 & 5)."
+  - "Equipment and EPC contracts executed and work On-Site Fuel Storage 2025 Approx. 320MW 12 underway at Cass County Station."
+  - "EDF Renewables > SIZE, TYPE: > SIZE, TYPE: > SIZE, TYPE: 600 MW Wind 420 MW Solar 300 MW Wind 680 MWhr BESS > AGREEMENT TYPE: > AGREEMENT TYPE: > AGREEMENT TYPE:"
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6710, https://www.oppd.com/media/320840/2025-6-jun-resolution-6710-2025-labor-agreement-ratification-ibew-1483.pdf
+  - Leads named: Cass County Power, Nebraska City Station, North Omaha, Standing Bear, Turtle Creek
+  - "Energy Plaza, Elkhorn Center, Papillion Center, Omaha Center , Jones Street Power Station, North Omaha Power Station, Sarpy County Power Station, Standing Bear Lake Power Station, and Turtle Creek Power Station."
+  - "Regular Headquarters shall be the Fort Calhoun Power Station, North Omaha Power Station, Jones Street Power Station, Nebraska City Power Station or Energy Plaza, or Metropolitan Omaha."
+  - "Job Headquarters may be established at the Fort Calhoun Power Station, North Omaha Power Station, Jones Street Power Station, Nebraska City Power Station, or Metropolitan OmahaEnergy Plaza."
+  - "The Company will request for volunteers from North Omaha Station, Nebraska City Station, and Peaking Stations to qualify and participate for the Confined Space Rope Rescue Teams at North Omaha, Nebraska City, and Peaking Stations."
+  - "Regular Headquarters shall be Cass County Power Station, Fort Calhoun Power Station, Jones Street Power Station, Nebraska City Power Station, North Omaha Power Station, Sarpy County Power Station, Standing Bear Power Station and Turtle Creek Power Station."
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6705, https://www.oppd.com/media/320754/2025-5-may-resolution-6705-2025-labor-agreement-ratification-ibew-local-no-763-and-iam-aw-local-no-31.pdf
+  - Leads named: Nebraska City Station, North Omaha, Standing Bear
+  - "TRAVEL ALLOWANCE The parties agree to pay 1.3 hours of travel pay for travel between Nebraska City and Cass County or Cass County and the Metropolitan area."
+  - "The parties also agree to change “North Omaha” to “North Omaha Station”, “Nebraska City Power Station” to “Nebraska City Station”, and “Standing Bear” to “Standing Bear Lake”."
+  - "The Company will request for volunteers from North Omaha Station, Nebraska City Station, and Peaking Stations to qualify and participate for the Confined Space Rope Rescue Teams at North Omaha, Nebraska City, and Peaking Stations."
+  - "Energy Productionfossil generating unit outage, T&D storm-related emergency, or minimal staffing) Warehousingstoreroom personnel from Energy ProductionFossil and Energy DeliveryDistrict Operations warehousesstorerooms may volunteer to provide additional staffing to Energy ProductionFossil and Energy"
+  - "The purpose of travel pay under this provision is to provide payment to an employee who has incurred additional expenses due to the Company requiring the employee to move to or from the Nebraska City Stationrelocate permanent headquarters."
+- OPPD committee meeting packages (New Generation and Transmission Update, Integrated System Plan updates), date not shown, record: Committee Meeting Package, https://www.oppd.com/media/321802/2026-11-nov-committee-meeting-package.pdf
+  - Leads named: CASS COUNTY STATION, Cass County Station, NORTH OMAHA, Nebraska City Station, North Omaha, Standing Bear, Switch, Turtle Creek, switch
+  - "Compound OPPD: 4.81% Kilowatt hours (billions) annual growth rates (CAGR) Texas: 3.44% for electric Virginia: 3.32% retail sales by state and by Nebraska: 2.46% total Retail Sales of megawatts Iowa: 1.64% Electricity in All hours between Sectors 2020 and Florida: 1.02% 2024* Kansas: 0.88% SOURCE:"
+  - "Switchgear WEEKS: 0 50 100 150 200 250 Lead times pre-2021, showing range Lead times 2025, showing range 6 Source for national lead times:"
+  - "Up $138 million for construction of four $71 $526 combustion turbines at Turtle Creek and Cass County $1,000 and reliability investments $385 $800 Transmission & Distribution:"
+  - "Distributed Capacity Procurement 2026 2027 Plan – a part of the North Omaha Station Transmission & Distribution resolution to modernize the local grid Generation Customer 20 Admin and General *Excludes Energy Cost & Decommissioning Funding FUEL AND PURCHASED POWER ($ IN MILLIONS) $750 $219 Purchased"
+  - "Growth primarily driven by additional capacity; solar capacity (210 MW) and $150 battery storage (85 MW) $210 $230 Fuel:"
+- OPPD committee meeting packages (New Generation and Transmission Update, Integrated System Plan updates), date not shown, update: New Generation and Transmission Update, https://www.oppd.com/media/321799/2026-11-nov-new-generation-and-transmission-update.pdf
+  - Leads named: NORTH OMAHA, North Omaha, Standing Bear, Turtle Creek
+  - "NEW GENERATION & 11.17.26 TRANSMISSION UPDATE All Committee Meeting November 17, 2026 • Generation Update Transmission and Substation Update AGENDA • • Renewables and Storage Update • North Omaha Station Update 2 PROGRESS:"
+  - "Sandhills Energy Estimated Commercial Online Date: 2029 7 PIERCE COUNTY ENERGY CENTER PROJECT OVERVIEW & STATUS Project Nameplate Capacity • Solar: 420 MW • Energy Storage: 170 MW Location:"
+  - "In progress Pierce County Energy Center 8 NORTH OMAHA STATION UPDATE 9 NORTH OMAHA STATION Q4 2026 UPDATE ROAD TO NORTH OMAHA STATION TRANSITION ✓ ✓ DEC 2025 · ✓ DONE JAN 2026 · ✓ DONE WE ARE HERE · NOV 2026 END OF 2026 ~SPRING 2027 (EST.) Grid connections ISP & SPP studies Studies underway Results "
+  - "Turtle Creek Station ⋅ SBLS:"
+  - "Standing Bear Lake Station ⋅ ISP:"
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://oppd.com/media/321802/2026-11-nov-committee-meeting-package.pdf
+  - Leads named: CASS COUNTY STATION, Cass County Station, NORTH OMAHA, Nebraska City Station, North Omaha, Standing Bear, Switch, Turtle Creek, switch
+  - "Compound OPPD: 4.81% Kilowatt hours (billions) annual growth rates (CAGR) Texas: 3.44% for electric Virginia: 3.32% retail sales by state and by Nebraska: 2.46% total Retail Sales of megawatts Iowa: 1.64% Electricity in All hours between Sectors 2020 and Florida: 1.02% 2024* Kansas: 0.88% SOURCE:"
+  - "Switchgear WEEKS: 0 50 100 150 200 250 Lead times pre-2021, showing range Lead times 2025, showing range 6 Source for national lead times:"
+  - "Up $138 million for construction of four $71 $526 combustion turbines at Turtle Creek and Cass County $1,000 and reliability investments $385 $800 Transmission & Distribution:"
+  - "Distributed Capacity Procurement 2026 2027 Plan – a part of the North Omaha Station Transmission & Distribution resolution to modernize the local grid Generation Customer 20 Admin and General *Excludes Energy Cost & Decommissioning Funding FUEL AND PURCHASED POWER ($ IN MILLIONS) $750 $219 Purchased"
+  - "Growth primarily driven by additional capacity; solar capacity (210 MW) and $150 battery storage (85 MW) $210 $230 Fuel:"
+- OPPD committee meeting schedule and minutes, date not shown, update: New Generation and Transmission Update, https://oppd.com/media/321799/2026-11-nov-new-generation-and-transmission-update.pdf
+  - Leads named: NORTH OMAHA, North Omaha, Standing Bear, Turtle Creek
+  - "NEW GENERATION & 11.17.26 TRANSMISSION UPDATE All Committee Meeting November 17, 2026 • Generation Update Transmission and Substation Update AGENDA • • Renewables and Storage Update • North Omaha Station Update 2 PROGRESS:"
+  - "Sandhills Energy Estimated Commercial Online Date: 2029 7 PIERCE COUNTY ENERGY CENTER PROJECT OVERVIEW & STATUS Project Nameplate Capacity • Solar: 420 MW • Energy Storage: 170 MW Location:"
+  - "In progress Pierce County Energy Center 8 NORTH OMAHA STATION UPDATE 9 NORTH OMAHA STATION Q4 2026 UPDATE ROAD TO NORTH OMAHA STATION TRANSITION ✓ ✓ DEC 2025 · ✓ DONE JAN 2026 · ✓ DONE WE ARE HERE · NOV 2026 END OF 2026 ~SPRING 2027 (EST.) Grid connections ISP & SPP studies Studies underway Results "
+  - "Turtle Creek Station ⋅ SBLS:"
+  - "Standing Bear Lake Station ⋅ ISP:"
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/321252/2025-12-dec-committee-meeting-package.pdf
+  - Leads named: NORTH OMAHA, Nebraska City Station, North Omaha, Standing Bear, Switch, Turtle Creek, aligned, switch
+  - "Ensure a transparent, inclusive, and policy-aligned process for developing the slate of Board officer candidates for the January 2026 Board elections, in accordance with GP-5:"
+  - "Modification of Resolution No. 6518 Regarding North Omaha Operations (105 min) a."
+  - "Resource Adequacy Discussion Fernandez 75 min (CLOSED) Modification of Resolution No. 6518 Action Focht 60 min Regarding North Omaha Operations SD-12:"
+  - "North Omaha Station Recommendation (Via – 30 min) a."
+  - "North Omaha Station Unit 4 (NO4) Low Pressure Turbine Refurbishment – Engineer's Certification iv."
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/321214/2025-11-nov-committee-meeting-package.pdf
+  - Leads named: Cass County Station, NORTH OMAHA, Nebraska City Station, North Omaha, STANDING BEAR, Standing Bear, Switch, Turtle Creek, aligned, switch
+  - "North Omaha Station Recommendation Discussion Fernandez 120 min North Omaha Station Unit 4 (NO4) Low Pressure Action Via 5 min Turbine Refurbishment - Engineer's Certification 9."
+  - "Ensure a transparent, inclusive, and policy-aligned process for developing the slate of Board officer candidates for the January 2026 Board elections, in accordance with GP-5:"
+  - "Discuss engineering certification for North Omaha Station Unit 4 (NO4) Low Pressure turbine refurbishment. 9."
+  - "The aligning methodologies with a new debt management software and lower depreciation expense due to a delay in commercial operations at Turtle Creek and Standling Bear Stations."
+  - "Energy Information Administration (EIA) 4 GROWTH IS REAL, OPPD Historic Winter and Summer Peak Loads AND IT’S 2019-2025 CHANGING HOW 3500 WE PLAN 3000 2789 2810 2980 170 21 2546 23,000 new residential 2436 2500 46 243 2500 64 meters since 2020—equal to 2217 2091 adding Grand Island. 126 2000 1824 26"
+- OPPD committee meeting schedule and minutes, date not shown, update: New Generation and Transmission Update, https://oppd.com/media/321185/2025-11-nov-new-generation-and-transmission-update.pdf
+  - Leads named: Cass County Station, STANDING BEAR, Turtle Creek
+  - "NEW GENERATION & 11.18.25 TRANSMISSION UPDATE All Committee Meeting Nov 18, 2025 • Generation Update • Transmission and Substation Update AGENDA • Engineer’s Certificate Update • Renewables and Storage 2 PROGRESS:"
+  - "NEW GEN Cass County Station (CCS) • Well and pump installs, rebar for fuel oil tanks • Permits:"
+  - "Driveway design approved; building permits Q4 2025 submitted for fuel oil, water treatment and security buildings Turtle Creek Station (TCS) • Foundation work for spare generation step-up unit, spare warehouse and fuel tanks Backfilling trenches at CCS for underground electrical ductbank and KEY WIN"
+  - "STANDING BEAR LAKE 9 ENGINES 162 MW -40˚ OPERATING TEMP 72 HRS OF FUEL STORAGE 4 PROGRESS:"
+- OPPD committee meeting schedule and minutes, date not shown, record: Strategic Risk: North Omaha Station Recommendation, https://www.oppd.com/media/321215/2025-11-nov-strategic-risk-north-omaha-station-recommendation.pdf
+  - Leads named: NORTH OMAHA, North Omaha, Standing Bear, Turtle Creek
+  - "NORTH OMAHA RECOMMENDATION NORTH OMAHA STATION (NOS) UPDATE Context & History Reliability & Grid Resilience AGENDA Affordability & Financial Impact Environment & Health Community & Economic Prosperity Resolution & Path Forward 2 CONTEXT & HISTORY 3 IMPORTANCE OF NORTH OMAHA STATION EVENT OVERVIEW 20"
+  - "Extended to support resource adequacy. 2019 Significant load growth forecasted and system reliability issues surface, to be solved by Standing Bear Lake (SBLS) and Turtle Creek (TCS) stations in the load pocket. 2021 Winter Storm Uri:"
+  - "Following the event, SPP initiates resource adequacy policy reform. 2022 SPP Generation Interconnection delays and project delays for TCS & SBLS."
+  - "Work begins on new units at TCS and Cass County, additional generation at Pierce County Energy Center, Milligan Wind and High Banks 2025 SPP sets new reserve margins, notably raising winter margins to 36% from 15%, effective in 2026."
+  - "SPP has identified Omaha as one of the 5 highest power flow constrained areas WITH North Omaha operational."
+- OPPD committee meeting schedule and minutes, date not shown, minutes: November Minutes, https://www.oppd.com/media/321237/2025-11-nov-committees-minutes.pdf
+  - Leads named: Cass County Station, Nebraska City Station, North Omaha, Standing Bear, Turtle Creek
+  - "Cassgram (Cass County online news publication); and 32."
+  - "The committee discussed the North Omaha Station proposed resolution."
+  - "Docusign Envelope ID: 349AC787-0ABF-4B20-986C-43958E3B0524 All Committee Minutes November 18, 2025 Page 7 • Wholesale revenues, excluding Nebraska City Station Unit 2 (NC2) participation sales, are budgeted to be 1,339 GWh which represents a 17.8% decrease from the budgeted 2025 amount. o NC2 partic"
+  - "Standing Bear Lake Station:"
+  - "For the approximate 150MW reciprocating internal combustion engine (RICE) facility in Douglas County, Nebraska, the District, its engine supplier (Wartsila), and its EPC Contractor (Zachry) have achieved substantial completion and commercial operations of the project. b."
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/321101/2025-10-oct-committee-meeting-package.pdf
+  - Leads named: CASS COUNTY STATION, North Omaha, Standing Bear, Turtle Creek, aligned
+  - "RFP 6208 - North Omaha Station Unit 5 Gas Burner Action Via 5 min & Flue Gas Recirculation (FGR) Fan Ductwork Installation 9."
+  - "Preview focus for October All Committees meeting; ensure Board practices remain aligned with established standards and reinforce governance accountability. 7."
+  - "Ensure the process remains transparent, efficient, and aligned with governance best practices. 8."
+  - "Discuss process for board Action Item for North Omaha Station Unit 5 Burner Installation – Labor Contract. 8."
+  - "Brandon Parmer, Kyle Hansen, Steve Jensen, Aaron Javier Fernandez (CEO), Director Williams and Cliff Fleener (VP of Environmental Linder, Bob McLaws, David Jorgensen (North Omaha Green Team), Jacob Flammang, Rickey and Sustainability) presenting Sustainability Award Flag to Brandon Parmer and Rick B"
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/321030/2025-9-sept-committee-meeting-package.pdf
+  - Leads named: Cass County Station, Nebraska City Station, Standing Bear, Turtle Creek, aligned
+  - "Nebraska City Station (NCS) Standing Bear Lake Station (SBLS) component freeze mitigation, flood protection)  Four new combustion turbines at Turtle Creek Station (TCS) and Cass County Station (CCS) will be designed to operate between extreme high and low temperatures.  Adding dual fuel capability"
+  - "Equipment and EPC contracts executed and work Dual Fuel Combustion 2025 600MW underway at Turtle Creek Station (Unit 3) and Cass County Turbines Station (Units 3, 4 & 5)."
+  - "Equipment and EPC contracts executed and work On-Site Fuel Storage 2025 Approx. 320MW 12 underway at Cass County Station."
+  - "EDF Renewables > SIZE, TYPE: > SIZE, TYPE: > SIZE, TYPE: 600 MW Wind 420 MW Solar 300 MW Wind 680 MWhr BESS > AGREEMENT TYPE: > AGREEMENT TYPE: > AGREEMENT TYPE:"
+  - "Associated to building new generation facilities, substations, etc. • Copper and Copper Products:"
+- OPPD committee meeting schedule and minutes, date not shown, plan: SD-9: Integrated System Planning Monitoring Report, https://www.oppd.com/media/321032/2025-9-sept-sd-9-integrated-system-planning-monitoring-report.pdf
+  - Leads named: Cass County Station, Nebraska City Station, Standing Bear, Turtle Creek
+  - "Nebraska City Station (NCS) Standing Bear Lake Station (SBLS) component freeze mitigation, flood protection)  Four new combustion turbines at Turtle Creek Station (TCS) and Cass County Station (CCS) will be designed to operate between extreme high and low temperatures.  Adding dual fuel capability"
+  - "Equipment and EPC contracts executed and work Dual Fuel Combustion 2025 600MW underway at Turtle Creek Station (Unit 3) and Cass County Turbines Station (Units 3, 4 & 5)."
+  - "Equipment and EPC contracts executed and work On-Site Fuel Storage 2025 Approx. 320MW 12 underway at Cass County Station."
+  - "EDF Renewables > SIZE, TYPE: > SIZE, TYPE: > SIZE, TYPE: 600 MW Wind 420 MW Solar 300 MW Wind 680 MWhr BESS > AGREEMENT TYPE: > AGREEMENT TYPE: > AGREEMENT TYPE:"
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/320921/2025-8-aug-committee-meeting-package.pdf
+  - Leads named: Cass County Station, North Omaha, Standing Bear, TURTLE CREEK, Turtle Creek
+  - "Replace 18-5 Retaining Rings 3 Action Item BOARD OF DIRECTORS August 19, 2025 ITEM Sarpy County Station Units 1 and 2 (SC1&2) and Jones Street Units 1 and 2 (JS1&2) Generator Rewinds PURPOSE Issue a contract or contract(s) for the material and services to rewind the generators for SC1&2 and JS1&2."
+  - "Sarpy County Station Units 1 and 2 and Jones Street Units 1 and 2 Generator Rewinds 1.0 General The generators for Sarpy County Station Units 1 and 2 (SC1&2) and Jones Street Station Units 1 and 2 (JS1&2) are experiencing increased operation and require refurbishment due to the age and condition of "
+  - "Sarpy County Station Units 1 and 2 and Jones Street Units 1 and 2, Generator Rewind Projects - Engineer's Certification Ladies and Gentlemen:"
+  - "Mr.Kruse’s certification states that it is necessary for the District to refurbish the generators at OPPD’s Sarpy County Station Units 1 and 2 and Jones Street Stations 1 and 2."
+  - "Section 70-637 of the Nebraska Revised Statutes authorizes the District's Board of Directors, by a two-thirds vote, to approve an Engineer's Certification for replacement parts or services relating to any generating unit upon certification that the original equipment manufacturer is the only availab"
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/320829/2025-6-jun-committee-meeting-package.pdf
+  - Leads named: Burdick, Cass County Power, Gerald Gentleman, Hallam, NEBRASKA CITY STATION, NORTH OMAHA, Nebraska City Station, North Omaha, Platte Generating, Sheldon Station, Standing Bear, Switch, Turtle Creek, Whelan, aligned, switch
+  - "SM & NO Chair Report (06/02/25) Reporting Williams 5 min SD: 6 - Safety - Policy Revision Reporting Langel 15 min NOS ELG Building and Equipment - Engineer's Certification Action Via 10 min RFP 6193 - North Omaha to Eppley Manhole Duct Line Construction Contract Award Action Via 5 min Integrated Dis"
+  - "Energy Plaza, Elkhorn Center, Papillion Center, Omaha Center , Jones Street Power Station, North Omaha Power Station, Sarpy County Power Station, Standing Bear Lake Power Station, and Turtle Creek Power Station."
+  - "Regular Headquarters shall be the Fort Calhoun Power Station, North Omaha Power Station, Jones Street Power Station, Nebraska City Power Station or Energy Plaza, or Metropolitan Omaha."
+  - "Job Headquarters may be established at the Fort Calhoun Power Station, North Omaha Power Station, Jones Street Power Station, Nebraska City Power Station, or Metropolitan OmahaEnergy Plaza."
+  - "The Company will request for volunteers from North Omaha Station, Nebraska City Station, and Peaking Stations to qualify and participate for the Confined Space Rope Rescue Teams at North Omaha, Nebraska City, and Peaking Stations."
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/320737/2025-5-may-committee-meeting-package.pdf
+  - Leads named: Nebraska City Station, North Omaha, Standing Bear, Switch, aligned, switch
+  - "TRAVEL ALLOWANCE The parties agree to pay 1.3 hours of travel pay for travel between Nebraska City and Cass County or Cass County and the Metropolitan area."
+  - "The parties also agree to change “North Omaha” to “North Omaha Station”, “Nebraska City Power Station” to “Nebraska City Station”, and “Standing Bear” to “Standing Bear Lake”."
+  - "The Company will request for volunteers from North Omaha Station, Nebraska City Station, and Peaking Stations to qualify and participate for the Confined Space Rope Rescue Teams at North Omaha, Nebraska City, and Peaking Stations."
+  - "Energy Productionfossil generating unit outage, T&D storm-related emergency, or minimal staffing) Warehousingstoreroom personnel from Energy ProductionFossil and Energy DeliveryDistrict Operations warehousesstorerooms may volunteer to provide additional staffing to Energy ProductionFossil and Energy"
+  - "The purpose of travel pay under this provision is to provide payment to an employee who has incurred additional expenses due to the Company requiring the employee to move to or from the Nebraska City Stationrelocate permanent headquarters."
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/320641/2025-4-apr-committee-meeting-package.pdf
+  - Leads named: Cass County Station, North Omaha, Standing Bear, Turtle Creek, aligned
+  - "New Generation and Transmission Update Discussion Via 30 min Transmission and Substation Contract Alliance - Engineering Certification Discussion Via 30 min Break – Open WebEx to Allow Public to Join 9:50 A.M. 3."
+  - "Provide project updates for Standing Bear Lake Station and Turtle Creek Station. 7."
+  - "Sarpy County Station Unit 3 Exhaust Stack Silencer Replacement Sarpy County Station Unit 3 Exhaust Stack View of Degraded Silencer Panel 1 Docusign Envelope ID:"
+  - "Request for Proposal No. 6180 – Sarpy County Station Unit 3 Exhaust Stack Silencer Replacement ("RFP No. 6180") Ladies and Gentlemen:"
+  - "Rates Policy Refinement Finance Underwood Medium Medium Medium On Hold 08/26/20 02/07/25 08/30/25 Committee (Most recent monitoring report approved 6/18/24) discussed 2/7/25 and will evaluate potential updates mid- year 2025 aligned with a declining block rate discussion."
+- OPPD committee meeting schedule and minutes, date not shown, minutes: April Minutes, https://www.oppd.com/media/320728/2025-4-apr-committees-minutes.pdf
+  - Leads named: Cass County Station, North Omaha, Standing Bear, Turtle Creek
+  - "(i) New Generation and Transmission Update; and (ii) Transmission and Substation Contract Alliance – Engineering Certification."
+  - "Cassgram (Cass County online news publication); and 32."
+  - "The Board then conducted its closed session discussion of New Generation and Transmission Update and Transmission and Substation Contract Alliance – Engineering Certification."
+  - "New 345kV transmission line from Cass County Station to Turtle Creek Station. d."
+  - "Requesting authorization by the Board to reject all proposals received for RFP No. 6180 and allow District Management to enter a negotiated contract for replacement of the exhaust stack silencer panels for Sarpy County Station Unit 3."
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/320527/2025-2-feb-committee-meeting-package.pdf
+  - Leads named: Standing Bear, Turtle Creek, aligned
+  - "Provide status updates on Standing Bear Lake Station and Turtle Creek Station projects. 9."
+  - "Sarpy County Station Units 1&2 Exhaust Stack Replacement 1 Docusign Envelope ID: 43463AD0-F68D-4F02-991A-796B0F4DC756 T."
+  - "Sarpy County Station Units 1 and 2 Exhaust Stack Replacement 1.00 GENERAL Request for Proposal (RFP) No. 6179 is for the design, fabrication, site delivery requirements, and installation contract for replacement exhaust stacks at Sarpy County Station Units 1 and 2."
+  - "The current exhaust stacks for Sarpy County Station Units 1 and 2 were replaced in 2000 and had a 20-year life expectancy."
+  - "Request for Proposal No. 6179 – Sarpy County Station Units 1 & 2 Exhaust Stack Replacement Ladies and Gentlemen:"
+
+### Terry Bundy generating station (L100000402048)
+
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, update: B. Monthly Power Supply Report & TBGS Update, https://www.les.com/sites/default/files/Board%20Meeting%20Items/2026/November/6B-PS-Board-Report-October-2026.pdf
+  - Leads named: Terry Bundy
+  - "LES is selling the Renewable Energy Certificates (RECs) associated with its applicable resources and the renewable attributes are transferred to the REC recipient. 7 LES.com Peak Load Day – October 12, 2026 900 Actual = 748 MW 800 700 600 500 MW 400 300 200 100 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 "
+  - "Total percentage may not add up to 100% due to rounding 9 LES.com TBGS South Power Block Expansion Project (SPBE) November 20, 2026 LES.com Project Driver: proposed and implemented changes by the Southwest Power Pool (SPP) that effectively changes the planning reserve margins and resource adequacy r"
+  - "Project Purpose: develop all engineering, permitting, procurement, and construction necessary to place two additional General Electric Vernova (GEV) LM6000PC aeroderivative combustion turbines into service at the Terry Bundy Generating Station (TBGS) to complete the South Power Block."
+  - "General construction contract bid result LES.com GSU = Generator Step-up Transformer CTG = Combustion Turbine Generator COD = Commercial Operation Date Project Schedule GEV = General Electric Vernova LES.com LES.com"
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, record: Jan. 16, https://www.les.com/sites/default/files/bd.min.January.2026.pdf
+  - Leads named: Rokeby, Terry Bundy, aligned
+  - "MINUTES OF LINCOLN ELECTRIC SYSTEM ADMINISTRATIVE BOARD Minutes of the regular meeting held at 9:30 a.m., Friday, January 16, 2026, at the Kevin Wailes Operations Center, 9445 Rokeby Road, Lincoln, Nebraska."
+  - "Efficiency Projects • $2.2 million in energy-efficiency obligations, with more than $1.5 million dedicated to heat pump and air-conditioner installations. • Completion of 2,268 energy-efficiency projects. • Peak Rewards enrollment grew to 4,600 devices, reducing peak net demand by 5.5 MW."
+  - "Total peak net demand reduction reached 6.3 MW, up from 5.8 MWh in 2024. • Net energy savings totaled 1,614 MWh in 2025, compared with 1,867 MWh in 2024. • LES investment of $467,000 in programs serving income- qualifying and vulnerable households in 2025, of which $300,000 was funded by Google."
+  - "Your hard work and perseverance are 15 yrs appreciated no lost time $3.17 the average 2,200 injuries reported at 362 Thank you for your hard work and dedication cost of electricity for energy-efficiency Terry Bundy throughout this process!"
+  - "In 2025, LES added new generation to our resource portfolio, including wind and hydropower, and started plans for two combined-cycle natural gas turbines, which will add an additional 100 MW."
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, record: Feb. 20, https://www.les.com/sites/default/files/bd.min.February.2026.pdf
+  - Leads named: Gerald Gentleman, Rokeby, Terry Bundy
+  - "MINUTES OF LINCOLN ELECTRIC SYSTEM ADMINISTRATIVE BOARD Minutes of the regular meeting held at 9:30 a.m., Friday, February 20, 2026, at the Kevin Wailes Operations Center, 9445 Rokeby Road, Lincoln, Nebraska."
+  - "Provides new tools for utilities interconnecting large loads (greater than 20 MW), including study fees, upfront infrastructure commitments, emergency curtailment and rate-tariff clarity."
+  - "Imposes additional requirements on large loads and on interconnecting public electric suppliers, and would allow a customer to choose service from a private generator."
+  - "Aims to address short-term challenges by allowing a public electric utility to contract with privately owned generation solely to serve a large load exceeding 1,000 MW."
+  - "Capital expenditures were $6.8 million below expected cash flows due to lower Technology Services, Substation and Service Center Remodel project costs offset by increased costs at Terry Bundy Generating Station. e."
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, record: Feb. 21, https://www.les.com/sites/default/files/bd.min.February.2025.pdf
+  - Leads named: Google data, Rokeby, Terry Bundy
+  - "MINUTES OF LINCOLN ELECTRIC SYSTEM ADMINISTRATIVE BOARD Minutes of the regular meeting held at 9:30 a.m., Friday, February 21, 2025, at the Kevin Wailes Operations Center, 9445 Rokeby Road, Lincoln, Nebraska."
+  - "(Exhibit II) Lucas Sabalka, Chair of the Operations & Power Supply Committee, Operations & Power Supply reported on Committee discussions held on February 10, Committee Report 2025, including: 1) Generation Resource Adequacy Overview."
+  - "LB 503 authorized the designation of American energy friendly county and adds to the definition of privately developed renewable energy generation facility to include energy storage, which is inconsistent with other statutes."
+  - "LB 526 establishes and excise tax on crypto mining operations to discourage them from operating in the state."
+  - "Andersen explained that LES may not be able to identify smaller crypto mining operations, as they could be operating in an unused storefront or a basement."
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, record: March 21, https://www.les.com/sites/default/files/bd.min.March.2025.pdf
+  - Leads named: Rokeby, Terry Bundy
+  - "MINUTES OF LINCOLN ELECTRIC SYSTEM ADMINISTRATIVE BOARD Minutes of the regular meeting held at 9:30 a.m., Friday, March 21, 2025, at the Kevin Wailes Operations Center, 9445 Rokeby Road, Lincoln, Nebraska."
+  - "Chelsea Johnson, Chair of the Operations & Power Supply Operations & Power Supply Committee, reported on Committee discussions held on Committee Report March 10, 2025, including: 1) Local Generation Update, 2) 2024 Q4 Generation Revenue and Cost Report, 3) Ten-Year Transmission & Substation Plan and"
+  - "Jacobson's priority bill, targets crypto mining operations."
+  - "A draft amendment proposes removing the excise tax and requires: 1) crypto mining operations above 1 megawatt to identify themselves to the electric utility; 2) the utility to post a list of such operations and their annual energy usage; and 3) crypto mining operations to allow service interruptions"
+  - "LES is unaware of any crypto mining operations in its service territory and is not comfortable publishing specific customer usages, which contradicts current policies."
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, record: April 17, https://www.les.com/sites/default/files/bd.min.April.2026.pdf
+  - Leads named: Gerald Gentleman, Rokeby, Terry Bundy, aligned
+  - "MINUTES OF LINCOLN ELECTRIC SYSTEM ADMINISTRATIVE BOARD Minutes of the regular meeting held at 9:30 a.m., Friday, April 17, 2026, at the Kevin Wailes Operations Center, 9445 Rokeby Road, Lincoln, Nebraska."
+  - "Koenig indicated the bonds would be issued to fund the TBGS turbine additions, pay down outstanding Commercial Paper, and potentially refund exiting bonds for savings, depending on market conditions."
+  - "The measure also incorporates provisions from LB 1064 on large-load interconnection standards and LB 1111 on reporting requirements for data centers exceeding 10 megawatts. • LB 1096, introduced at the governor’s request and prioritized by Sen."
+  - "The bill allows public electric utilities a limited, five-year option to serve loads of 1,000 megawatts or more by contracting with privately owned generation, while preserving the public power model through governing body approval, retail territory protections and other guardrails."
+  - "The analysis examined how 25 megawatts of additional distributed solar would affect LES’s system over the next 20 years."
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, record: April 18, https://www.les.com/sites/default/files/bd.min.April.2025.pdf
+  - Leads named: Gerald Gentleman, Rokeby, Terry Bundy
+  - "MINUTES OF LINCOLN ELECTRIC SYSTEM ADMINISTRATIVE BOARD Minutes of the regular meeting held at 9:30 a.m., Friday, April 18, 2025, at the Kevin Wailes Operations Center, 9445 Rokeby Road, Lincoln, Nebraska."
+  - "He expressed concern around the investment into non-renewable generation and how that would take away progress from 2040 decarbonization goal, as well as the unfavorable change in generation mix if natural gas generation is added."
+  - "Hanlon then described his concern regarding the costs of adding turbines at Terry Bundy Generation Station."
+  - "Chelsea Johnson, Chair of the Operations & Power Supply Operations & Power Committee, reported on Committee discussions held on April Supply Committee Report 7, 2025, including: 1) Generation Resource Adequacy Update 2) Capacity Sales Update."
+  - "The amendment also removes the other tax increases, including the proposed increase to the nameplate capacity tax. • LB 526, Senator Jacobson’s priority bill targeting crypto mining operations, advanced to Select File with a draft amendment."
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, record: May 15, https://www.les.com/sites/default/files/bd.min.May.2026.pdf
+  - Leads named: Rokeby, Terry Bundy
+  - "MINUTES OF LINCOLN ELECTRIC SYSTEM ADMINISTRATIVE BOARD Minutes of the regular meeting held at 9:30 a.m., Friday, May 15, 2026, at the Kevin Wailes Operations Center, 9445 Rokeby Road, Lincoln, Nebraska."
+  - "Sahling-Zart 2026 Q1 Generation Revenue and Cost Report (Lee Anderson): • Staff presented an analysis of the financial performance of LES’s generating resources in the SPP Integrated Marketplace for Q1 2026. • Average natural gas prices were above Budget in Q1 due largely to the effects of Winter St"
+  - "The Lincoln area’s market electricity prices were also above budget in January due to the winter storm. • LES’s generating fleet posted overall net positive results for Q1, driven primarily by positive returns in January."
+  - "LES is selling the Renewable Energy Certificates (RECs) associated with its applicable resources and the renewable attributes are transferred to the REC recipient. 7 LES.com Peak Load Day – April 21, 2026 700 Actual = 632 MW 600 500 400 MW 300 200 100 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 1"
+  - "Total percentage may not add up to 100% due to rounding 9 LES.com Energy Utilized by the SPP Integrated Marketplace Terry Bundy (4 GWh) Rokeby (1 GWh) 2% 1% Walter Scott (36 GWh) 19% Wind PSA's (6 GWh) 3% Wind PPA's (55 GWh) 30% Laramie Station (39 GWh) 21% Gentleman Station (25 GWh) WAPA & Jeffrey "
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, record: May 16, https://www.les.com/sites/default/files/bd.min.May.2025.pdf
+  - Leads named: Rokeby, Switch, Terry Bundy, switch
+  - "MINUTES OF LINCOLN ELECTRIC SYSTEM ADMINISTRATIVE BOARD Minutes of the regular meeting held at 9:30 a.m., Friday, May 16, 2025, at the Kevin Wailes Operations Center, 9445 Rokeby Road, Lincoln, Nebraska."
+  - "He explained his understanding that this change is not in response to one business or type of business (specifically data centers)."
+  - "Chelsea Johnson, Chair of the Operations & Power Supply Operations & Power Committee, reported on Committee discussions held on May Supply Committee Report 5, 2025, including: 1) Generation Resource Adequacy Update."
+  - "LB 526 requires cryptocurrency mining operators to notify the local public power supplier if they plan to install a cryptocurrency mining operation in the public power supplier’s service area."
+  - "LB 526 authorizes public power suppliers to require the cryptocurrency mining operator to pay for the costs of any infrastructure upgrades -3- necessitated by the operations subject to the public power supplier conducting a load study to determine such costs. • LB 660 was also passed by the Legislat"
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, record: June 19, https://www.les.com/sites/default/files/bd.min.june.2026.pdf
+  - Leads named: Rokeby, Terry Bundy
+  - "MINUTES OF LINCOLN ELECTRIC SYSTEM ADMINISTRATIVE BOARD Minutes of the regular meeting held at 9:30 a.m., Friday, June 19, 2026, at the Kevin Wailes Operations Center, 9445 Rokeby Road, Lincoln, Nebraska."
+  - "Chelsea Johnson David Spinar, Member of the Operations & Power Supply Operations and Power Committee reported on committee discussions held on June Supply Committee Report 8, 2026, including: 1) Solar Hosting Capacity Study, 2) Great Plains New Nuclear Consortium Update, 3) Terry Bundy Generating St"
+  - "As part of the transaction, LES purchased select outstanding bonds through a tender offer, generating an estimated $4.69 million in savings for ratepayers."
+  - "Great Plains New Nuclear Consortium Update (Jason Fortik): • LES Resolution 2025-13 was adopted by the Board in November 2025 and authorized the LES CEO to execute a Memorandum of Understanding (MoU) to form a Consortium to investigate the feasibility of deploying a new nuclear generating facility i"
+  - "The committee received a status update and overview of the projected budget for the turbine additions at the Terry Bundy Generating Station d."
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, record: July 17, https://www.les.com/sites/default/files/bd.min.July.2026.pdf
+  - Leads named: Gerald Gentleman, Rokeby, Terry Bundy
+  - "The next regular meeting of the LES Administrative Board will be Next Meeting held Friday, August 21, 2026, at 9:30 a.m. at the Kevin Wailes Operations Center, 9445 Rokeby Road."
+  - "LES.com Peak Net Demand Reduction​ (MW) 7.0 6.0 5.1 5.2 5.0 4.0 MW 3.0 4.7 4.9 2.0 1.0 0.1 0.1 0.0 0.3 2025 YTD 0.2 2026 YTD Heat Pump/AC Commercial and Industrial Energy Efficiency Peak Rewards Insulation and heat pump water heaters are not included on this chart as their peak demand reduction is m"
+  - "Technology Lithium-Ion Non-Lithium Size 1 – 3 MW / 2 – 4 hours At least 250 kW / 2 hours LES.com 2 LES Battery Storage Project Original Request for Proposals Specification Base Proposal Alternate Proposal Site .………….……….……….……….Existing 2nd & N substation…………….…………...……..….."
+  - "Technology Lithium-Ion Non-Lithium Size 1 – 3 MW / 2 – 4 hours At least 250 kW / 2 hours Proposals 46 5 LES.com 3 LES Battery Storage Project Original Request for Proposals Alternate proposal selected as lowest per-unit cost option (net $/MWh): 3-MW / 4-hour zinc battery."
+  - "LES is selling the Renewable Energy Certificates (RECs) associated with its applicable resources and the renewable attributes are transferred to the REC recipient. 7 LES.com Peak Load Day – June 29, 2026 1000 900 Actual = 836 MW 800 700 600 500 MW 400 300 200 100 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 1"
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, record: July 18, https://www.les.com/sites/default/files/bd.min.July.2025.pdf
+  - Leads named: Gerald Gentleman, Rokeby, Terry Bundy, aligned
+  - "MINUTES OF LINCOLN ELECTRIC SYSTEM ADMINISTRATIVE BOARD Minutes of the regular meeting held at 9:30 a.m., Friday, July 18, 2025, at the Kevin Wailes Operations Center, 9445 Rokeby Road, Lincoln, Nebraska."
+  - "David Spinar, Member of the Operations & Power Supply Operations & Power Committee, reported on Committee discussions held on July Supply Committee Report 7, 2025, including: 1) Cyber Security Update, 2) Generation Resource Adequacy Update, 3) Virtual Tour Software Demonstration, 4) Energy Resource "
+  - "These objectives ensure we stay focused and aligned work alongside Lincoln Electric better and create an exceptional energy future together — one that maintains and enhances Lincoln’s reputation as a great place to live, with what matters most — delivering exceptional value to the System to advance "
+  - "Are load forecasts aligned with distributed energy Decentralization the expanding grid, addressing growth and power demand and restoring power after resource growth?"
+  - "Strategic expected to come from renewable sources.1 The electric grid of planning and advanced technologies will be essential to manage the future must account for significant expansion of clean energy these dynamic load patterns, mitigate these surges and maintain generation across all levels — bul"
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, record: August 21, https://www.les.com/sites/default/files/bd.min.August.2026.pdf
+  - Leads named: Google data, Rokeby, Terry Bundy
+  - "MINUTES OF LINCOLN ELECTRIC SYSTEM ADMINISTRATIVE BOARD Minutes of the regular meeting held at 9:30 a.m., Friday, August 21, 2026, at the Kevin Wailes Operations Center, 9445 Rokeby Rd., Lincoln, Nebraska."
+  - "The agreement will help support electric demand from Google’s new data center and meet Southwest Power Pool resource adequacy requirements."
+  - "LES will receive capacity from the 202- megawatt Lancaster County solar facility, while Google retains other contracted products, which may include energy and renewable attributes."
+  - "(Exhibit VI) The next regular meeting of the LES Administrative Board will be Next Meeting held Friday, September 18, 2026, at 9:30 a.m. at the Kevin Wailes Operations Center, 9445 Rokeby Road."
+  - "Exhibit IV Summary of DEC Board of Directors Meeting held on July 21, 2026 Management Report – presented by Aaron Evans, Manager, District Energy  Aaron gave a recap of the District Energy annual conference that he attended in June, Highlights included a workshop on market development and planning "
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, record: Aug. 15, https://www.les.com/sites/default/files/bd.min.August.2025.pdf
+  - Leads named: Rokeby, Terry Bundy, aligned
+  - "MINUTES OF LINCOLN ELECTRIC SYSTEM ADMINISTRATIVE BOARD Minutes of the regular meeting held at 9:30 a.m., Friday, August 15, 2025, at the Kevin Wailes Operations Center, 9445 Rokeby Road, Lincoln, Nebraska."
+  - "The higher natural gas prices contributed to higher market electricity prices in the Lincoln area.  LES’s generating fleet posted overall net negative results through Q2, driven primarily by negative returns at the wind generating plants."
+  - "These objectives work alongside Lincoln Electric It reflects countless hours of thoughtful dialogue, ensure we stay focused and aligned with what System to advance a reliable, collaboration and engagement."
+  - "Are load forecasts aligned with Decentralization maintaining the expanding grid, addressing growth and power distributed energy resource growth?"
+  - "We will foster a culture of belonging, collaboration and growth by investing in people, offering career efficient hiring process, career fulfillment fulfillment opportunities and aligning with strategic opportunities and competitive total Modernize talent acquisition strategies priorities. compensat"
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, record: Sept. 18, https://www.les.com/sites/default/files/bd.min.September.2026.pdf
+  - Leads named: Rokeby, Terry Bundy
+  - "MINUTES OF LINCOLN ELECTRIC SYSTEM ADMINISTRATIVE BOARD Minutes of the regular meeting held at 9:30 a.m., Friday, September 18, 2026, at the Kevin Wailes Operations Center, 9445 Rokeby Rd., Lincoln, Nebraska."
+  - "(Exhibit V) The next regular meeting of the LES Administrative Board will be Next Meeting held Friday, October 16, 2026, at 9:30 a.m. at the Kevin Wailes Operations Center, 9445 Rokeby Road."
+  - "Wischhof TBGS South Power Block Expansion Project Update (Nick Wischhof, Tim Rajewski):  Staff provided a status update on the project to add two aeroderivative based combustion turbines at the existing Terry Bundy Generating Station.  Contracts have been signed for owner furnished equipment packa"
+  - "LES is selling the Renewable Energy Certificates (RECs) associated with its applicable resources and the renewable attributes are transferred to the REC recipient. 7 LES.com Peak Load Day – August 11, 2026 1000 Actual = 873 MW 900 800 700 600 500 MW 400 300 200 100 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14"
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, record: Sept. 19, https://www.les.com/sites/default/files/Board%20Meeting%20Items/2025/September/bd.min.September.2025.pdf
+  - Leads named: Rokeby, Terry Bundy
+  - "MINUTES OF LINCOLN ELECTRIC SYSTEM ADMINISTRATIVE BOARD Minutes of the regular meeting held at 9:30 a.m., Friday, September 19, 2025, at the Kevin Wailes Operations Center, 9445 Rokeby Road, Lincoln, Nebraska."
+  - "A combination of increasing fixed expenses at the generating resources for maintenance related equipment renewals and replacements, increasing fuel expenses, and the purchase of additional energy in the SPP market to serve local customer load additions are the primary drivers of the Power Cost incre"
+  - "Other revenue was over budget by 32% ($1.7M) 1) Total Revenue $265,182 $247,963 $17,219 7% mainly due to reimbursement of repairs for Rokeby Unit 1, REC sales, and higher than budgeted customer fees & natural gas capacity releases."
+  - "Produced power was 5% ($2.3M) over budget due primarily to higher than budgeted energy costs for LRS; higher maintenance expenses for WS4, Rokeby & TBGS; and higher operations expenses for WS4 & TBGS."
+  - "LES.com 7 Peak Load Day – August 15, 2025 1000 900 Actual = 762 MW 800 700 600 500 MW 400 300 200 100 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 Hour GGS_1 GGS_2 LRS WSEC 3 WSEC 4 TB_1 TB_2 TB_3 TB_4 LFGTE ROK 1 ROK 2 ROK 3 J_St."
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, record: Oct. 17, https://www.les.com/sites/default/files/Board%20Meeting%20Items/2025/October/bd.min.October.2025.pdf
+  - Leads named: Gerald Gentleman, Rokeby, Terry Bundy, switch
+  - "MINUTES OF LINCOLN ELECTRIC SYSTEM ADMINISTRATIVE BOARD Minutes of the regular meeting held at 9:30 a.m., Friday, October 17, 2025, at the Kevin Wailes Operations Center, 9445 Rokeby Road, Lincoln, Nebraska."
+  - "Pollinator Projects Update (Melissa Landis):  Staff from LES’s Environmental Department continued their partnerships with research institutions and conservation and advocacy groups to provide educational opportunities and customer outreach on pollinator issues.  LES’s service area has a mix of urb"
+  - "Capital expenditures were $8.3 million below expected year-to-date cash flows due to timing of substation, generation, and technology projects."
+  - "It is expected that costs will be over the original 2025 budget due to spending related to the capital budget amendment for the Terry Bundy Generating Station additions. c."
+  - "LES switched property carriers from FM Global to AEGIS due to lower and more broad deductible options. 5."
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, record: Dec. 19, https://www.les.com/sites/default/files/Board%20Meeting%20Items/2025/December/bd.min.December.2025.pdf
+  - Leads named: Rokeby, Terry Bundy
+  - "MINUTES OF LINCOLN ELECTRIC SYSTEM ADMINISTRATIVE BOARD Minutes of the regular meeting held at 9:30 a.m., Friday, December 19, 2025, at the Kevin Wailes Operations Center, 9445 Rokeby Road, Lincoln, Nebraska."
+  - "Environment and Climate Change • LES acknowledges that the emissions of greenhouse gases from fossil fuel-fired power- generating plants contribute to increased concentration levels of atmospheric carbon dioxide, which in turn contribute to climate change."
+  - "Other revenue was over budget by 19% ($1.4M) 1) Total Revenue $358,693 $330,974 $27,719 8% mainly due to reimbursement of repairs for Rokeby Unit 1 and higher than budgeted customer fees & natural gas capacity releases."
+  - "Produced power was 6% ($3.5M) over budget due primarily to higher than budgeted energy costs for LRS; higher maintenance expenses for TBGS, LFG, J Street, & Rokeby; and higher operations expenses for WS4 & TBGS."
+  - "LES is selling the Renewable Energy Certificates (RECs) associated with its applicable resources and the renewable attributes are transferred to the REC recipient. 7 LES.com Peak Load Day – November 30, 2025 600 Actual = 520 MW 500 400 300 MW 200 100 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19"
+
+### Turtle Creek power station (L100000407374)
+
+- City of Papillion council and planning commission (Meta and Google data center campuses), 2025-09-16, minutes: PDF, https://www.papillion.org/AgendaCenter/ViewFile/Minutes/_09162025-579
+  - Leads named: Turtle Creek
+  - "( 2) Mayor Black and staff attended the ribbon cutting for OPPD Turtle Creek Station;"
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6775, https://www.oppd.com/media/321725/2026-9-sept-resolution-6775-sd-9-integrated-system-planning-monitoring-report.pdf
+  - Leads named: Turtle Creek
+  - "This results in an increased reliance (1-LOLE) on the SPP market to support local resource adequacy Energy Basis 99.83% Pending new 99.99% until expansion of OPPD’s generation portfolio is number in 2026 (1-EUE) completed."
+  - "Equipment and EPC contracts executed and work Dual Fuel Combustion 2025 600MW underway at Turtle Creek Station (Unit 3) and Cass County Turbines Station (Units 3, 4 & 5)."
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6745, https://www.oppd.com/media/321323/2026-1-jan-resolution-6745-standing-committee-annual-reports-for-2025.pdf
+  - Leads named: North Omaha, Turtle Creek
+  - "Systems Committee members visited the following facilities in 2025: • Milligan Wind Farm • North Omaha Station • Cass Peaking station • Sarpy Peaking Station • Turtle Creek Station 4."
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6743, https://www.oppd.com/media/321264/2025-12-dec-resolution-6743-2026-final-corporate-operating-plan.pdf
+  - Leads named: Nebraska City Station, North Omaha, Standing Bear, Switch, Turtle Creek, aligned, switch
+  - "Turtle Creek Station, our new state-of-the-art natural gas plant, is now online to strengthen and diversify our energy portfolio."
+  - "We’ve added 500 megawatts to our portfolio recently, all while keeping rates about 30% below the national average, and we’re on track to double the size of our system in the coming years."
+  - "That means more poles, wires, substations and generation facilities to produce and distribute electricity."
+  - "These enterprise priorities are aligned under PF2050 and influence the current year’s budget."
+  - "Energy Sales and Revenue Forecast Load Forecast Retail energy sales are expected to increase by 0.5% (measured in megawatt-hours), accompanied by a 1.1% growth in the customer base in 2026 compared to the 2025 budget. 13 OMAHA PUBLIC POWER DISTRICT 2026 CORPORATE OPERATING PLAN Assumptions Generatio"
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6730, https://www.oppd.com/media/321043/2025-9-sept-resolution-6730-sd-9-integrated-system-planning-monitoring-report.pdf
+  - Leads named: Cass County Station, Nebraska City Station, Standing Bear, Turtle Creek
+  - "Nebraska City Station (NCS) Standing Bear Lake Station (SBLS) component freeze mitigation, flood protection)  Four new combustion turbines at Turtle Creek Station (TCS) and Cass County Station (CCS) will be designed to operate between extreme high and low temperatures.  Adding dual fuel capability"
+  - "Equipment and EPC contracts executed and work Dual Fuel Combustion 2025 600MW underway at Turtle Creek Station (Unit 3) and Cass County Turbines Station (Units 3, 4 & 5)."
+  - "Equipment and EPC contracts executed and work On-Site Fuel Storage 2025 Approx. 320MW 12 underway at Cass County Station."
+  - "EDF Renewables > SIZE, TYPE: > SIZE, TYPE: > SIZE, TYPE: 600 MW Wind 420 MW Solar 300 MW Wind 680 MWhr BESS > AGREEMENT TYPE: > AGREEMENT TYPE: > AGREEMENT TYPE:"
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6724, https://www.oppd.com/media/320935/2025-8-aug-resolution-6724-rfp-6196-cass-to-sarpy-transmission-labor-contract.pdf
+  - Leads named: Cass County Station, Turtle Creek
+  - "Contract Scope of Work (SOW) includes construction of twenty-three (23) miles of new 345kV transmission line to connect our substation at Turtle Creek Station in Sarpy County to our substation at Cass County Station."
+- OPPD board meeting schedule and minutes, date not shown, minutes: August Minutes, https://www.oppd.com/media/320952/2025-8-aug-board-minutes.pdf
+  - Leads named: North Omaha, Turtle Creek
+  - "Anthony Rogers Wright, 3010 Lincoln Blvd, Omaha, provided comments on the compensation adjustments and North Omaha Station."
+  - "President’s Report CEO Fernandez next presented the following information: • July 2025 Baseload Generation • July 2025 Balancing Generation • July 2025 Renewables • Turtle Creek Station • July 2025 New All-Time Peak • Naval Employer Recognition 2025 • Community Resource Fair • Shine Bright • In Memo"
+  - "William Bevins, 7900 N. 148th St, Waverly, NE, associated with BOLD Nebraska, provided comments of support for the North Omaha community."
+  - "Terrell McKinney, Omaha, representing BOLD Alliance, provided comments of support for the North Omaha community and environmental concerns in the area."
+  - "Cheryl Weston, 1502 Fahey Dr, Omaha, provided comments on the North Omaha community and closure of the North Omaha Station and presented materials which are attached to the minutes."
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6710, https://www.oppd.com/media/320840/2025-6-jun-resolution-6710-2025-labor-agreement-ratification-ibew-1483.pdf
+  - Leads named: Cass County Power, Nebraska City Station, North Omaha, Standing Bear, Turtle Creek
+  - "Energy Plaza, Elkhorn Center, Papillion Center, Omaha Center , Jones Street Power Station, North Omaha Power Station, Sarpy County Power Station, Standing Bear Lake Power Station, and Turtle Creek Power Station."
+  - "Regular Headquarters shall be the Fort Calhoun Power Station, North Omaha Power Station, Jones Street Power Station, Nebraska City Power Station or Energy Plaza, or Metropolitan Omaha."
+  - "Job Headquarters may be established at the Fort Calhoun Power Station, North Omaha Power Station, Jones Street Power Station, Nebraska City Power Station, or Metropolitan OmahaEnergy Plaza."
+  - "The Company will request for volunteers from North Omaha Station, Nebraska City Station, and Peaking Stations to qualify and participate for the Confined Space Rope Rescue Teams at North Omaha, Nebraska City, and Peaking Stations."
+  - "Regular Headquarters shall be Cass County Power Station, Fort Calhoun Power Station, Jones Street Power Station, Nebraska City Power Station, North Omaha Power Station, Sarpy County Power Station, Standing Bear Power Station and Turtle Creek Power Station."
+- OPPD committee meeting packages (New Generation and Transmission Update, Integrated System Plan updates), date not shown, record: Committee Meeting Package, https://www.oppd.com/media/321802/2026-11-nov-committee-meeting-package.pdf
+  - Leads named: CASS COUNTY STATION, Cass County Station, NORTH OMAHA, Nebraska City Station, North Omaha, Standing Bear, Switch, Turtle Creek, switch
+  - "Compound OPPD: 4.81% Kilowatt hours (billions) annual growth rates (CAGR) Texas: 3.44% for electric Virginia: 3.32% retail sales by state and by Nebraska: 2.46% total Retail Sales of megawatts Iowa: 1.64% Electricity in All hours between Sectors 2020 and Florida: 1.02% 2024* Kansas: 0.88% SOURCE:"
+  - "Switchgear WEEKS: 0 50 100 150 200 250 Lead times pre-2021, showing range Lead times 2025, showing range 6 Source for national lead times:"
+  - "Up $138 million for construction of four $71 $526 combustion turbines at Turtle Creek and Cass County $1,000 and reliability investments $385 $800 Transmission & Distribution:"
+  - "Distributed Capacity Procurement 2026 2027 Plan – a part of the North Omaha Station Transmission & Distribution resolution to modernize the local grid Generation Customer 20 Admin and General *Excludes Energy Cost & Decommissioning Funding FUEL AND PURCHASED POWER ($ IN MILLIONS) $750 $219 Purchased"
+  - "Growth primarily driven by additional capacity; solar capacity (210 MW) and $150 battery storage (85 MW) $210 $230 Fuel:"
+- OPPD committee meeting packages (New Generation and Transmission Update, Integrated System Plan updates), date not shown, plan: 2027 Preliminary Corporate Operating Plan, https://www.oppd.com/media/321803/2026-11-nov-2027-preliminary-corporate-operating-plan.pdf
+  - Leads named: North Omaha, Switch, Turtle Creek
+  - "Compound OPPD: 4.81% annual growth Texas: 3.44% Kilowatt hours (billions) rates (CAGR) for electric Virginia: 3.32% retail sales by state and by Nebraska: 2.46% total Retail Sales of megawatts Iowa: 1.64% Electricity in All hours between Sectors 2020 and Florida: 1.02% 2024* Kansas: 0.88% SOURCE:"
+  - "Switchgear WEEKS: 0 50 100 150 200 250 Lead times pre-2021, showing range Lead times 2025, showing range 6 Source for national lead times:"
+  - "Up $138 million for construction of four $71 $526 combustion turbines at Turtle Creek and Cass County $1,000 and reliability investments $385 $800 Transmission & Distribution:"
+  - "Distributed Capacity Procurement 2026 2027 Plan – a part of the North Omaha Station Transmission & Distribution resolution to modernize the local grid Generation Customer 20 Admin and General *Excludes Energy Cost & Decommissioning Funding FUEL AND PURCHASED POWER ($ IN MILLIONS) $750 $219 Purchased"
+  - "Growth primarily driven by additional capacity; solar capacity (210 MW) and $150 battery storage (85 MW) $210 $230 Fuel:"
+- OPPD committee meeting packages (New Generation and Transmission Update, Integrated System Plan updates), date not shown, update: New Generation and Transmission Update, https://www.oppd.com/media/321799/2026-11-nov-new-generation-and-transmission-update.pdf
+  - Leads named: NORTH OMAHA, North Omaha, Standing Bear, Turtle Creek
+  - "NEW GENERATION & 11.17.26 TRANSMISSION UPDATE All Committee Meeting November 17, 2026 • Generation Update Transmission and Substation Update AGENDA • • Renewables and Storage Update • North Omaha Station Update 2 PROGRESS:"
+  - "Sandhills Energy Estimated Commercial Online Date: 2029 7 PIERCE COUNTY ENERGY CENTER PROJECT OVERVIEW & STATUS Project Nameplate Capacity • Solar: 420 MW • Energy Storage: 170 MW Location:"
+  - "In progress Pierce County Energy Center 8 NORTH OMAHA STATION UPDATE 9 NORTH OMAHA STATION Q4 2026 UPDATE ROAD TO NORTH OMAHA STATION TRANSITION ✓ ✓ DEC 2025 · ✓ DONE JAN 2026 · ✓ DONE WE ARE HERE · NOV 2026 END OF 2026 ~SPRING 2027 (EST.) Grid connections ISP & SPP studies Studies underway Results "
+  - "Turtle Creek Station ⋅ SBLS:"
+  - "Standing Bear Lake Station ⋅ ISP:"
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://oppd.com/media/321802/2026-11-nov-committee-meeting-package.pdf
+  - Leads named: CASS COUNTY STATION, Cass County Station, NORTH OMAHA, Nebraska City Station, North Omaha, Standing Bear, Switch, Turtle Creek, switch
+  - "Compound OPPD: 4.81% Kilowatt hours (billions) annual growth rates (CAGR) Texas: 3.44% for electric Virginia: 3.32% retail sales by state and by Nebraska: 2.46% total Retail Sales of megawatts Iowa: 1.64% Electricity in All hours between Sectors 2020 and Florida: 1.02% 2024* Kansas: 0.88% SOURCE:"
+  - "Switchgear WEEKS: 0 50 100 150 200 250 Lead times pre-2021, showing range Lead times 2025, showing range 6 Source for national lead times:"
+  - "Up $138 million for construction of four $71 $526 combustion turbines at Turtle Creek and Cass County $1,000 and reliability investments $385 $800 Transmission & Distribution:"
+  - "Distributed Capacity Procurement 2026 2027 Plan – a part of the North Omaha Station Transmission & Distribution resolution to modernize the local grid Generation Customer 20 Admin and General *Excludes Energy Cost & Decommissioning Funding FUEL AND PURCHASED POWER ($ IN MILLIONS) $750 $219 Purchased"
+  - "Growth primarily driven by additional capacity; solar capacity (210 MW) and $150 battery storage (85 MW) $210 $230 Fuel:"
+- OPPD committee meeting schedule and minutes, date not shown, plan: 2027 Preliminary Corporate Operating Plan, https://oppd.com/media/321803/2026-11-nov-2027-preliminary-corporate-operating-plan.pdf
+  - Leads named: North Omaha, Switch, Turtle Creek
+  - "Compound OPPD: 4.81% annual growth Texas: 3.44% Kilowatt hours (billions) rates (CAGR) for electric Virginia: 3.32% retail sales by state and by Nebraska: 2.46% total Retail Sales of megawatts Iowa: 1.64% Electricity in All hours between Sectors 2020 and Florida: 1.02% 2024* Kansas: 0.88% SOURCE:"
+  - "Switchgear WEEKS: 0 50 100 150 200 250 Lead times pre-2021, showing range Lead times 2025, showing range 6 Source for national lead times:"
+  - "Up $138 million for construction of four $71 $526 combustion turbines at Turtle Creek and Cass County $1,000 and reliability investments $385 $800 Transmission & Distribution:"
+  - "Distributed Capacity Procurement 2026 2027 Plan – a part of the North Omaha Station Transmission & Distribution resolution to modernize the local grid Generation Customer 20 Admin and General *Excludes Energy Cost & Decommissioning Funding FUEL AND PURCHASED POWER ($ IN MILLIONS) $750 $219 Purchased"
+  - "Growth primarily driven by additional capacity; solar capacity (210 MW) and $150 battery storage (85 MW) $210 $230 Fuel:"
+- OPPD committee meeting schedule and minutes, date not shown, update: New Generation and Transmission Update, https://oppd.com/media/321799/2026-11-nov-new-generation-and-transmission-update.pdf
+  - Leads named: NORTH OMAHA, North Omaha, Standing Bear, Turtle Creek
+  - "NEW GENERATION & 11.17.26 TRANSMISSION UPDATE All Committee Meeting November 17, 2026 • Generation Update Transmission and Substation Update AGENDA • • Renewables and Storage Update • North Omaha Station Update 2 PROGRESS:"
+  - "Sandhills Energy Estimated Commercial Online Date: 2029 7 PIERCE COUNTY ENERGY CENTER PROJECT OVERVIEW & STATUS Project Nameplate Capacity • Solar: 420 MW • Energy Storage: 170 MW Location:"
+  - "In progress Pierce County Energy Center 8 NORTH OMAHA STATION UPDATE 9 NORTH OMAHA STATION Q4 2026 UPDATE ROAD TO NORTH OMAHA STATION TRANSITION ✓ ✓ DEC 2025 · ✓ DONE JAN 2026 · ✓ DONE WE ARE HERE · NOV 2026 END OF 2026 ~SPRING 2027 (EST.) Grid connections ISP & SPP studies Studies underway Results "
+  - "Turtle Creek Station ⋅ SBLS:"
+  - "Standing Bear Lake Station ⋅ ISP:"
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/321717/2026-9-sept-committe-meeting-package.pdf
+  - Leads named: Cass County Station, Turtle Creek
+  - "This results in an increased reliance (1-LOLE) on the SPP market to support local resource adequacy Energy Basis 99.83% Pending new 99.99% until expansion of OPPD’s generation portfolio is number in 2026 (1-EUE) completed."
+  - "Equipment and EPC contracts executed and work Dual Fuel Combustion 2025 600MW underway at Turtle Creek Station (Unit 3) and Cass County Turbines Station (Units 3, 4 & 5)."
+  - "Equipment and EPC contracts executed and work On-Site Fuel Storage 2025 Approx. 320MW underway at Cass County Station. 10 RECOMMENDATION • The System Management & Nuclear Oversight Committee has reviewed and accepted this Monitoring Report for SD-9 and recommends that the Board find OPPD to be suffi"
+  - "New or expanded commercial/industrial loads that are 10 MW or more if connected to ≤69kV line or 50MW or more if connected to >69kV • Qualifying as a HILL is automatic and not optional (originally packaged by SPP as optional) • A CHILL is a HILL that is conditional due to lack of generation to serve"
+- OPPD committee meeting schedule and minutes, date not shown, plan: SD-9: Integrated System Planning Monitoring Report, https://www.oppd.com/media/321720/2026-9-sept-sd-9-integrated-system-planning-monitoring-report.pdf
+  - Leads named: Cass County Station, Turtle Creek
+  - "This results in an increased reliance (1-LOLE) on the SPP market to support local resource adequacy Energy Basis 99.83% Pending new 99.99% until expansion of OPPD’s generation portfolio is number in 2026 (1-EUE) completed."
+  - "Equipment and EPC contracts executed and work Dual Fuel Combustion 2025 600MW underway at Turtle Creek Station (Unit 3) and Cass County Turbines Station (Units 3, 4 & 5)."
+  - "Equipment and EPC contracts executed and work On-Site Fuel Storage 2025 Approx. 320MW underway at Cass County Station. 10 RECOMMENDATION • The System Management & Nuclear Oversight Committee has reviewed and accepted this Monitoring Report for SD-9 and recommends that the Board find OPPD to be suffi"
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/321693/2026-8-aug-committee-meeting-package.pdf
+  - Leads named: Cass County Station, North Omaha, Turtle Creek
+  - "North Omaha Station Planning Update (Via – 20 min) a."
+  - "New Generation - Cass County Station fuel oil berm complete and filling of the first fuel oil tank in progress to support Units 1 and 2 dual fuel conversion."
+  - "Turtle Creek Station construction progressing on tanks, turbine exhaust stack, and air inlet steel. b."
+  - "Burt County Solar – OPPD entered into a Purchase Power Agreement with Sandhills Energy for a 250 MW solar facility in Burt County, Nebraska."
+  - "Pierce County Energy Center - Construction activities continue to progress on the 420 MW solar/170 MW battery storage facility with commercial operation anticipated in 2027."
+- OPPD committee meeting schedule and minutes, date not shown, update: New Generation and Transmission Update, https://www.oppd.com/media/321694/2026-8-aug-new-generation-and-transmission-update.pdf
+  - Leads named: Cass County Station, North Omaha, Turtle Creek
+  - "NEW GENERATION & 08.18.26 TRANSMISSION UPDATE All Committee Meeting August 18, 2026 • Generation Update Transmission and Substation Update AGENDA • • Renewables and Storage Update • North Omaha Station Update 2 PROGRESS:"
+  - "Schedule Combustion Turbine and gantry crane set up for final move into place. 43% Budget Complete Schedule Maintenance building roof 33% complete TRANSMISSION & SUBSTATION NDCTP – Segment One Cass-to-Sarpy T-Line • Construction ahead of schedule."
+  - "More than 93% of foundations and 65% structures complete. • Transmission line stringing near Turtle Creek Station is complete."
+  - "Q3 2026 Foundations complete at Cass County Station with poles and wires slated for this month."
+  - "Agreement adds solar project to OPPD portfolio • Purchase Power Agreement between OPPD and Sandhills energy finalized in May • Earliest stages of construction have already 2026 started, including road work and site prep. • Project represents one of the largest solar installations for the Nebraska-ba"
+- OPPD committee meeting schedule and minutes, date not shown, minutes: August Minutes, https://www.oppd.com/media/321714/2026-8-aug-committee-minutes.pdf
+  - Leads named: Cass County Station, North Omaha, Turtle Creek
+  - "Cassgram (Cass County online news publication); and 32."
+  - "(vi) North Omaha Station Planning;"
+  - "New Generation - Cass County Station fuel oil berm complete and filling of the first fuel oil tank in progress to support Units 1 and 2 dual fuel conversion."
+  - "Turtle Creek Station construction progressing on tanks, turbine exhaust stack, and air inlet steel. b."
+  - "Burt County Solar – OPPD entered into a Purchase Power Agreement with Sandhills Energy for a 250 MW solar facility in Burt County, Nebraska."
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/321572/2026-5-may-committee-meeting-package.pdf
+  - Leads named: Cass County Station, NORTH OMAHA, North Omaha, Switch, Turtle Creek, aligned, switch
+  - "This charge covers costs to maintain infrastructure, such as power plants and transmission lines, whose sizing must meet all of OPPD’s Customers’ maximum usage year-round."
+  - "Effective 01/01/2026 Resolution No. 6743 8 Return to Table of Contents DEFINITIONS Auxiliary Generating Unit A Customer operated generating unit that is used only to provide standby power to replace power normally supplied by a Primary Generating Unit."
+  - "Effective 01/01/2026 Resolution No. 6743 9 Return to Table of Contents Emergency Generating Unit A Customer-operated generating unit that is normally only used during an outage of the Electric Service from OPPD, for testing, or during curtailment by a Curtailable Customer."
+  - "Primary Generating Unit A Customer-operated generating unit used to supply electrical Load within the Customer’s facility, which operates in parallel to OPPD’s system, and is not an Emergency Generating Unit."
+  - "Standby Service Service to supply electrical energy to serve a Customer’s Load that is usually served by the Customer’s generating unit."
+- OPPD committee meeting schedule and minutes, date not shown, update: New Generation and Transmission Update, https://www.oppd.com/media/321574/2026-5-may-new-generation-and-transmission-update.pdf
+  - Leads named: Cass County Station, NORTH OMAHA, North Omaha, Turtle Creek
+  - "NEW GENERATION & 05.19.26 TRANSMISSION UPDATE All Committee Meeting May 19, 2026 • Generation Update Transmission and Substation Update AGENDA • • Renewables and Storage Update • North Omaha Station Update 2 PROGRESS:"
+  - "NEW GEN Turtle Creek Station • Expansion work is officially going vertical."
+  - "Q2 2026 • Turbine has been placed on the pedestal. • Concrete pours for the stack and the maintenance building occurred in early April."
+  - "Combustion Turbine and gantry crane set up for final move into place. • Equipment:"
+  - "NEW GEN Cass County Station • Water Treatment Building is fully Budget enclosed and interior work underway. • Fuel Oil Building steel erection Q2 2026 Schedule started. • Preparing for mud mat pour for 30% Unit 3 combustion turbine. complete • Night shift started for pipe work."
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/321381/2026-2-feb-committee-meeting-package.pdf
+  - Leads named: Cass County Station, North Omaha, Turtle Creek
+  - "Safety Monitoring Report Action Langel 15 min Advanced Metering Infrastructure (AMI) Program Update Reporting Underwood 20 min Integrated System Plan Timeline Reporting Underwood 20 min Nuclear Oversight Committee Quarterly Report Reporting Via 10 min New Generation and Transmission Update Reporting"
+  - "Rapid load growth, particularly from data centers, the retirement of baseload generation assets, and the backlog to bring on new generation are all intensifying the pressure on resource adequacy and reliable grid operation."
+  - "Discuss the status of required actions for the North Omaha Station. 6."
+  - "Two large pieces of equipment will be delivered in February to Cass County Station (CCS) and Turtle Creek Station (TCS) – one of five transformers planned for CCS and a generator for TCS. 2."
+  - "Construction activities at both Cass County Station and Turtle Creek Station are progressing on schedule. b."
+- OPPD committee meeting schedule and minutes, date not shown, update: New Generation and Transmission Update, https://www.oppd.com/media/321387/2026-2-feb-new-generation-and-transmission-update.pdf
+  - Leads named: Turtle Creek
+  - "NEW GENERATION & 02.17.26 TRANSMISSION UPDATE • Generation Update Transmission and Substation Update AGENDA • • Renewables and Storage 2 PROGRESS:"
+  - "NEW GEN • Turtle Creek Station Foundation work for demineralized water and fuel oil tank complete. • Mud mat set for generator, a Q1 2026 key step so Kiewit can pour the foundation for the turbine in the next month and a half • Trenching and installation of underground piping and electrical conduit "
+  - "Schedule Working through timing for heavy hauls, equipment arrivals Turbine foundation transforms from duct, pipe, risers, grounding and piles to a mud mat base."
+  - "RENEWABLES AND STORAGE 8 PIERCE COUNTY PROJECT OVERVIEW & STATUS ENERGY CENTER Project Nameplate Capacity • Solar: 420 MW • Energy Storage: 170 MW Location:"
+- OPPD committee meeting schedule and minutes, date not shown, minutes: February Minutes, https://www.oppd.com/media/321442/2026-2-feb-committees-minutes.pdf
+  - Leads named: Cass County Station, Nebraska City Station, Turtle Creek
+  - "Cassgram (Cass County online news publication); and 32."
+  - "The Nebraska City Station Unit No. 2 Participants will realize a debt service savings of Docusign Envelope ID:"
+  - "Two large pieces of equipment will be delivered in February to Cass County Station (CCS) and Turtle Creek Station (TCS) – one of five transformers planned for CCS and a generator for TCS. 2."
+  - "Construction activities at both Cass County Station and Turtle Creek Station are progressing on schedule. b."
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/321316/2026-1-jan-committee-meeting-package.pdf
+  - Leads named: North Omaha, Turtle Creek
+  - "Provide awareness of ongoing air permitting efforts for district generating assets. 6."
+  - "North Omaha Station Timeline (Underwood – 5 min) a."
+  - "Discuss and collect applicable feedback on the status of required actions for the North Omaha Station facility planning. 10."
+  - "FROM COORDINATION TO INTEGRATION • OPPD has historically performed an Integrated Resource Plan (IRP) every 5 years to outline generation changes to meet customer demands over time and last developed an IRP in Resource 2021."
+  - "Systems Committee members visited the following facilities in 2025: • Milligan Wind Farm • North Omaha Station • Cass Peaking station • Sarpy Peaking Station • Turtle Creek Station 4."
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/321252/2025-12-dec-committee-meeting-package.pdf
+  - Leads named: NORTH OMAHA, Nebraska City Station, North Omaha, Standing Bear, Switch, Turtle Creek, aligned, switch
+  - "Ensure a transparent, inclusive, and policy-aligned process for developing the slate of Board officer candidates for the January 2026 Board elections, in accordance with GP-5:"
+  - "Modification of Resolution No. 6518 Regarding North Omaha Operations (105 min) a."
+  - "Resource Adequacy Discussion Fernandez 75 min (CLOSED) Modification of Resolution No. 6518 Action Focht 60 min Regarding North Omaha Operations SD-12:"
+  - "North Omaha Station Recommendation (Via – 30 min) a."
+  - "North Omaha Station Unit 4 (NO4) Low Pressure Turbine Refurbishment – Engineer's Certification iv."
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/321214/2025-11-nov-committee-meeting-package.pdf
+  - Leads named: Cass County Station, NORTH OMAHA, Nebraska City Station, North Omaha, STANDING BEAR, Standing Bear, Switch, Turtle Creek, aligned, switch
+  - "North Omaha Station Recommendation Discussion Fernandez 120 min North Omaha Station Unit 4 (NO4) Low Pressure Action Via 5 min Turbine Refurbishment - Engineer's Certification 9."
+  - "Ensure a transparent, inclusive, and policy-aligned process for developing the slate of Board officer candidates for the January 2026 Board elections, in accordance with GP-5:"
+  - "Discuss engineering certification for North Omaha Station Unit 4 (NO4) Low Pressure turbine refurbishment. 9."
+  - "The aligning methodologies with a new debt management software and lower depreciation expense due to a delay in commercial operations at Turtle Creek and Standling Bear Stations."
+  - "Energy Information Administration (EIA) 4 GROWTH IS REAL, OPPD Historic Winter and Summer Peak Loads AND IT’S 2019-2025 CHANGING HOW 3500 WE PLAN 3000 2789 2810 2980 170 21 2546 23,000 new residential 2436 2500 46 243 2500 64 meters since 2020—equal to 2217 2091 adding Grand Island. 126 2000 1824 26"
+- OPPD committee meeting schedule and minutes, date not shown, record: Third Quarter Financial Report, https://oppd.com/media/321181/2025-11-nov-third-quarter-financial-report.pdf
+  - Leads named: Turtle Creek
+  - "The aligning methodologies with a new debt management software and lower depreciation expense due to a delay in commercial operations at Turtle Creek and Standling Bear Stations."
+- OPPD committee meeting schedule and minutes, date not shown, plan: 2026 Preliminary Corporate Operating Plan, https://oppd.com/media/321182/2025-11-nov-2026-preliminary-corporate-operating-plan.pdf
+  - Leads named: Facebook, Turtle Creek
+  - "Energy Information Administration (EIA) 4 GROWTH IS REAL, OPPD Historic Winter and Summer Peak Loads AND IT’S 2019-2025 CHANGING HOW 3500 WE PLAN 3000 2789 2810 2980 170 21 2546 23,000 new residential 2436 2500 46 243 2500 64 meters since 2020—equal to 2217 2091 adding Grand Island. 126 2000 1824 26"
+  - "New winter peak 1000 2,217 MW in Jan. 2025 — + 473 MW since 2019 500 New summer peak 0 2,980 MW in July 2025— Jan-19 Jul-19 Feb-21 Jul-21 Aug-22 Dec-22 Aug-23 Aug-24 Jan-25 Jul-25 + 544 MW since 2019 Historic Peak Load = Blue for Winter, Green for Summer Increase over Previous Historic Peak = Light "
+  - "Comprised of $1,400 new generation projects such as the four additional $1,190 $1,200 combustion turbines at $70 $1,009 Turtle Creek and Cass $1,000 $107 County $406 $788 $800 $746 $254 Transmission & $118 Distribution:"
+  - "Tailored by customer type ENGAGEMENT • OPPD Community • Customer care and CHANNELS • Connect Board Contact Form account executive interactions • Monthly board • Monthly meetings communications • Social media (e.g., tracking study Facebook, X, Instagram) 43 DISCUSSION 44"
+- OPPD committee meeting schedule and minutes, date not shown, update: New Generation and Transmission Update, https://oppd.com/media/321185/2025-11-nov-new-generation-and-transmission-update.pdf
+  - Leads named: Cass County Station, STANDING BEAR, Turtle Creek
+  - "NEW GENERATION & 11.18.25 TRANSMISSION UPDATE All Committee Meeting Nov 18, 2025 • Generation Update • Transmission and Substation Update AGENDA • Engineer’s Certificate Update • Renewables and Storage 2 PROGRESS:"
+  - "NEW GEN Cass County Station (CCS) • Well and pump installs, rebar for fuel oil tanks • Permits:"
+  - "Driveway design approved; building permits Q4 2025 submitted for fuel oil, water treatment and security buildings Turtle Creek Station (TCS) • Foundation work for spare generation step-up unit, spare warehouse and fuel tanks Backfilling trenches at CCS for underground electrical ductbank and KEY WIN"
+  - "STANDING BEAR LAKE 9 ENGINES 162 MW -40˚ OPERATING TEMP 72 HRS OF FUEL STORAGE 4 PROGRESS:"
+- OPPD committee meeting schedule and minutes, date not shown, record: Strategic Risk: North Omaha Station Recommendation, https://www.oppd.com/media/321215/2025-11-nov-strategic-risk-north-omaha-station-recommendation.pdf
+  - Leads named: NORTH OMAHA, North Omaha, Standing Bear, Turtle Creek
+  - "NORTH OMAHA RECOMMENDATION NORTH OMAHA STATION (NOS) UPDATE Context & History Reliability & Grid Resilience AGENDA Affordability & Financial Impact Environment & Health Community & Economic Prosperity Resolution & Path Forward 2 CONTEXT & HISTORY 3 IMPORTANCE OF NORTH OMAHA STATION EVENT OVERVIEW 20"
+  - "Extended to support resource adequacy. 2019 Significant load growth forecasted and system reliability issues surface, to be solved by Standing Bear Lake (SBLS) and Turtle Creek (TCS) stations in the load pocket. 2021 Winter Storm Uri:"
+  - "Following the event, SPP initiates resource adequacy policy reform. 2022 SPP Generation Interconnection delays and project delays for TCS & SBLS."
+  - "Work begins on new units at TCS and Cass County, additional generation at Pierce County Energy Center, Milligan Wind and High Banks 2025 SPP sets new reserve margins, notably raising winter margins to 36% from 15%, effective in 2026."
+  - "SPP has identified Omaha as one of the 5 highest power flow constrained areas WITH North Omaha operational."
+- OPPD committee meeting schedule and minutes, date not shown, minutes: November Minutes, https://www.oppd.com/media/321237/2025-11-nov-committees-minutes.pdf
+  - Leads named: Cass County Station, Nebraska City Station, North Omaha, Standing Bear, Turtle Creek
+  - "Cassgram (Cass County online news publication); and 32."
+  - "The committee discussed the North Omaha Station proposed resolution."
+  - "Docusign Envelope ID: 349AC787-0ABF-4B20-986C-43958E3B0524 All Committee Minutes November 18, 2025 Page 7 • Wholesale revenues, excluding Nebraska City Station Unit 2 (NC2) participation sales, are budgeted to be 1,339 GWh which represents a 17.8% decrease from the budgeted 2025 amount. o NC2 partic"
+  - "Standing Bear Lake Station:"
+  - "For the approximate 150MW reciprocating internal combustion engine (RICE) facility in Douglas County, Nebraska, the District, its engine supplier (Wartsila), and its EPC Contractor (Zachry) have achieved substantial completion and commercial operations of the project. b."
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/321101/2025-10-oct-committee-meeting-package.pdf
+  - Leads named: CASS COUNTY STATION, North Omaha, Standing Bear, Turtle Creek, aligned
+  - "RFP 6208 - North Omaha Station Unit 5 Gas Burner Action Via 5 min & Flue Gas Recirculation (FGR) Fan Ductwork Installation 9."
+  - "Preview focus for October All Committees meeting; ensure Board practices remain aligned with established standards and reinforce governance accountability. 7."
+  - "Ensure the process remains transparent, efficient, and aligned with governance best practices. 8."
+  - "Discuss process for board Action Item for North Omaha Station Unit 5 Burner Installation – Labor Contract. 8."
+  - "Brandon Parmer, Kyle Hansen, Steve Jensen, Aaron Javier Fernandez (CEO), Director Williams and Cliff Fleener (VP of Environmental Linder, Bob McLaws, David Jorgensen (North Omaha Green Team), Jacob Flammang, Rickey and Sustainability) presenting Sustainability Award Flag to Brandon Parmer and Rick B"
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/321030/2025-9-sept-committee-meeting-package.pdf
+  - Leads named: Cass County Station, Nebraska City Station, Standing Bear, Turtle Creek, aligned
+  - "Nebraska City Station (NCS) Standing Bear Lake Station (SBLS) component freeze mitigation, flood protection)  Four new combustion turbines at Turtle Creek Station (TCS) and Cass County Station (CCS) will be designed to operate between extreme high and low temperatures.  Adding dual fuel capability"
+  - "Equipment and EPC contracts executed and work Dual Fuel Combustion 2025 600MW underway at Turtle Creek Station (Unit 3) and Cass County Turbines Station (Units 3, 4 & 5)."
+  - "Equipment and EPC contracts executed and work On-Site Fuel Storage 2025 Approx. 320MW 12 underway at Cass County Station."
+  - "EDF Renewables > SIZE, TYPE: > SIZE, TYPE: > SIZE, TYPE: 600 MW Wind 420 MW Solar 300 MW Wind 680 MWhr BESS > AGREEMENT TYPE: > AGREEMENT TYPE: > AGREEMENT TYPE:"
+  - "Associated to building new generation facilities, substations, etc. • Copper and Copper Products:"
+- OPPD committee meeting schedule and minutes, date not shown, plan: SD-9: Integrated System Planning Monitoring Report, https://www.oppd.com/media/321032/2025-9-sept-sd-9-integrated-system-planning-monitoring-report.pdf
+  - Leads named: Cass County Station, Nebraska City Station, Standing Bear, Turtle Creek
+  - "Nebraska City Station (NCS) Standing Bear Lake Station (SBLS) component freeze mitigation, flood protection)  Four new combustion turbines at Turtle Creek Station (TCS) and Cass County Station (CCS) will be designed to operate between extreme high and low temperatures.  Adding dual fuel capability"
+  - "Equipment and EPC contracts executed and work Dual Fuel Combustion 2025 600MW underway at Turtle Creek Station (Unit 3) and Cass County Turbines Station (Units 3, 4 & 5)."
+  - "Equipment and EPC contracts executed and work On-Site Fuel Storage 2025 Approx. 320MW 12 underway at Cass County Station."
+  - "EDF Renewables > SIZE, TYPE: > SIZE, TYPE: > SIZE, TYPE: 600 MW Wind 420 MW Solar 300 MW Wind 680 MWhr BESS > AGREEMENT TYPE: > AGREEMENT TYPE: > AGREEMENT TYPE:"
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/320921/2025-8-aug-committee-meeting-package.pdf
+  - Leads named: Cass County Station, North Omaha, Standing Bear, TURTLE CREEK, Turtle Creek
+  - "Replace 18-5 Retaining Rings 3 Action Item BOARD OF DIRECTORS August 19, 2025 ITEM Sarpy County Station Units 1 and 2 (SC1&2) and Jones Street Units 1 and 2 (JS1&2) Generator Rewinds PURPOSE Issue a contract or contract(s) for the material and services to rewind the generators for SC1&2 and JS1&2."
+  - "Sarpy County Station Units 1 and 2 and Jones Street Units 1 and 2 Generator Rewinds 1.0 General The generators for Sarpy County Station Units 1 and 2 (SC1&2) and Jones Street Station Units 1 and 2 (JS1&2) are experiencing increased operation and require refurbishment due to the age and condition of "
+  - "Sarpy County Station Units 1 and 2 and Jones Street Units 1 and 2, Generator Rewind Projects - Engineer's Certification Ladies and Gentlemen:"
+  - "Mr.Kruse’s certification states that it is necessary for the District to refurbish the generators at OPPD’s Sarpy County Station Units 1 and 2 and Jones Street Stations 1 and 2."
+  - "Section 70-637 of the Nebraska Revised Statutes authorizes the District's Board of Directors, by a two-thirds vote, to approve an Engineer's Certification for replacement parts or services relating to any generating unit upon certification that the original equipment manufacturer is the only availab"
+- OPPD committee meeting schedule and minutes, date not shown, update: New Generation and Transmission Update, https://www.oppd.com/media/320920/2025-8-aug-new-generation-and-transmission-update.pdf
+  - Leads named: Cass County Station, North Omaha, TURTLE CREEK, Turtle Creek
+  - "NEW GENERATION & 08.19.25 TRANSMISSION UPDATE All Committee Meeting Aug 19, 2025 • Generation Update • Transmission and Substation Update AGENDA • Engineer’s Certificate Update • North Omaha Station Transition Project • Renewables and Storage 2 PROGRESS:"
+  - "NEW GEN New Gen Projects Cass County Station (CCS) • Well drilling, entry road, and tank area under construction Q3 2025 Turtle Creek Station (TCS) • Excavating began mid- July for Unit 3 KEY WINS • Fast pace: 3,600-plus engineering drawings, specs and documents submitted since projects launched Sit"
+  - "Monitoring risks. weeks ahead of schedule On track but continuing to identify Schedule • Spare CCS generation step-up ways to add float to schedule. transformer and TCS gas turbine on track for delivery by year-end."
+  - "Turbine for Turtle Creek Station Unit 3 is fully bladed and in final assembly."
+  - "TURTLE CREEK STATION 2 TURBINES 450MW 52 MW/MINUTE RAMP/UNIT 72 HRS OF FUEL STORAGE 4 PROGRESS:"
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/320829/2025-6-jun-committee-meeting-package.pdf
+  - Leads named: Burdick, Cass County Power, Gerald Gentleman, Hallam, NEBRASKA CITY STATION, NORTH OMAHA, Nebraska City Station, North Omaha, Platte Generating, Sheldon Station, Standing Bear, Switch, Turtle Creek, Whelan, aligned, switch
+  - "SM & NO Chair Report (06/02/25) Reporting Williams 5 min SD: 6 - Safety - Policy Revision Reporting Langel 15 min NOS ELG Building and Equipment - Engineer's Certification Action Via 10 min RFP 6193 - North Omaha to Eppley Manhole Duct Line Construction Contract Award Action Via 5 min Integrated Dis"
+  - "Energy Plaza, Elkhorn Center, Papillion Center, Omaha Center , Jones Street Power Station, North Omaha Power Station, Sarpy County Power Station, Standing Bear Lake Power Station, and Turtle Creek Power Station."
+  - "Regular Headquarters shall be the Fort Calhoun Power Station, North Omaha Power Station, Jones Street Power Station, Nebraska City Power Station or Energy Plaza, or Metropolitan Omaha."
+  - "Job Headquarters may be established at the Fort Calhoun Power Station, North Omaha Power Station, Jones Street Power Station, Nebraska City Power Station, or Metropolitan OmahaEnergy Plaza."
+  - "The Company will request for volunteers from North Omaha Station, Nebraska City Station, and Peaking Stations to qualify and participate for the Confined Space Rope Rescue Teams at North Omaha, Nebraska City, and Peaking Stations."
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/320641/2025-4-apr-committee-meeting-package.pdf
+  - Leads named: Cass County Station, North Omaha, Standing Bear, Turtle Creek, aligned
+  - "New Generation and Transmission Update Discussion Via 30 min Transmission and Substation Contract Alliance - Engineering Certification Discussion Via 30 min Break – Open WebEx to Allow Public to Join 9:50 A.M. 3."
+  - "Provide project updates for Standing Bear Lake Station and Turtle Creek Station. 7."
+  - "Sarpy County Station Unit 3 Exhaust Stack Silencer Replacement Sarpy County Station Unit 3 Exhaust Stack View of Degraded Silencer Panel 1 Docusign Envelope ID:"
+  - "Request for Proposal No. 6180 – Sarpy County Station Unit 3 Exhaust Stack Silencer Replacement ("RFP No. 6180") Ladies and Gentlemen:"
+  - "Rates Policy Refinement Finance Underwood Medium Medium Medium On Hold 08/26/20 02/07/25 08/30/25 Committee (Most recent monitoring report approved 6/18/24) discussed 2/7/25 and will evaluate potential updates mid- year 2025 aligned with a declining block rate discussion."
+- OPPD committee meeting schedule and minutes, date not shown, minutes: April Minutes, https://www.oppd.com/media/320728/2025-4-apr-committees-minutes.pdf
+  - Leads named: Cass County Station, North Omaha, Standing Bear, Turtle Creek
+  - "(i) New Generation and Transmission Update; and (ii) Transmission and Substation Contract Alliance – Engineering Certification."
+  - "Cassgram (Cass County online news publication); and 32."
+  - "The Board then conducted its closed session discussion of New Generation and Transmission Update and Transmission and Substation Contract Alliance – Engineering Certification."
+  - "New 345kV transmission line from Cass County Station to Turtle Creek Station. d."
+  - "Requesting authorization by the Board to reject all proposals received for RFP No. 6180 and allow District Management to enter a negotiated contract for replacement of the exhaust stack silencer panels for Sarpy County Station Unit 3."
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/320527/2025-2-feb-committee-meeting-package.pdf
+  - Leads named: Standing Bear, Turtle Creek, aligned
+  - "Provide status updates on Standing Bear Lake Station and Turtle Creek Station projects. 9."
+  - "Sarpy County Station Units 1&2 Exhaust Stack Replacement 1 Docusign Envelope ID: 43463AD0-F68D-4F02-991A-796B0F4DC756 T."
+  - "Sarpy County Station Units 1 and 2 Exhaust Stack Replacement 1.00 GENERAL Request for Proposal (RFP) No. 6179 is for the design, fabrication, site delivery requirements, and installation contract for replacement exhaust stacks at Sarpy County Station Units 1 and 2."
+  - "The current exhaust stacks for Sarpy County Station Units 1 and 2 were replaced in 2000 and had a 20-year life expectancy."
+  - "Request for Proposal No. 6179 – Sarpy County Station Units 1 & 2 Exhaust Stack Replacement Ladies and Gentlemen:"
+
+### L100000104040 (L100000104040)
+
+- OPPD board meeting agendas and materials (resolutions, President's report), date not shown, resolution: Resolution No. 6793, https://www.oppd.com/media/321814/2026-11-nov-resolution-6793-rfp-6263-nebraska-city-1-house-service-transformer.pdf
+  - Leads named: Nebraska City Station
+  - "OPPD will initially procure one (1) House Service Transformer, which will serve as a spare for two (2) existing House Service Transformers at Nebraska City Station Unit 1 with a desired delivery date of May 2030."
+  - "This contract will initially procure one (1) House Service Transformer to serve as a spare for the existing House Service Transformers at Nebraska City Station Unit 1 and enhance plant reliability. b."
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6793, https://www.oppd.com/media/321814/2026-11-nov-resolution-6793-rfp-6263-nebraska-city-1-house-service-transformer.pdf
+  - Leads named: Nebraska City Station
+  - "OPPD will initially procure one (1) House Service Transformer, which will serve as a spare for two (2) existing House Service Transformers at Nebraska City Station Unit 1 with a desired delivery date of May 2030."
+  - "This contract will initially procure one (1) House Service Transformer to serve as a spare for the existing House Service Transformers at Nebraska City Station Unit 1 and enhance plant reliability. b."
+- OPPD board meeting schedule and minutes, date not shown, record: President's Report, https://www.oppd.com/media/321759/2026-10-oct-presidents-report.pdf
+  - Leads named: Nebraska City Station
+  - "County • Transmission line from Nebraska City Station to Omaha • OPPD-NPPD Connection at Humboldt • Key drivers:"
+- OPPD board meeting schedule and minutes, date not shown, agenda: Board Agenda, https://www.oppd.com/media/321239/2025-12-dec-board-agenda.pdf
+  - Leads named: Nebraska City Station, North Omaha
+  - "RFP 6225 - Nebraska City Station Unit 1 Flue Gas Expansion Joint Material & Labor Contract Award – Resolution No. 6738 11."
+  - "Nebraska City Station Unit 2 Distributed Control System Upgrade - Engineer's Certification – Request to Negotiate – Resolution No. 6739 12."
+  - "North Omaha Station Unit 4 (NO4) Low Pressure Turbine Refurbishment - Engineer's Certification – Request to Negotiate – Resolution No. 6740 13."
+  - "Nebraska City Station Unit 2 Turbine and Generator Repair Labor and Technical Services - Engineer's Certification – Request to Negotiate – Resolution No. 6741 14."
+  - "Modification of Resolution No. 6518 Regarding North Omaha Station Operations – Resolution No. 6744 Other Items 17."
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6738, https://www.oppd.com/media/321259/2025-12-dec-resolution-6738-rfp-6225-nebraska-city-station-unit-1-flue-gas-expansion-joint-material-labor-contract-award.pdf
+  - Leads named: Nebraska City Station
+  - "NOW, THEREFORE, BE IT RESOLVED by the Board of Directors of the Omaha Public Power District that the proposal of Extreme Precision Industrial Contractors LLC for RFP No. 6225, Nebraska City Station Unit 1 Expansion Joint Replacement, in the amount of $1,836,510, is hereby approved and the bond of su"
+  - "TABULATION OF BIDS Opened at 2:00 p.m., C.S.T., Thursday, ________________________________ November 20, 2025, in Omaha, Nebraska Director REQUEST FOR PROPOSAL NO. 6225 Supply Chain Management Anticipated Award Date ________________________________ December 18, 2025 Nebraska City Station Unit 1 Expan"
+  - "April 7, 2026 (17:00 Hrs) April 7, 2026 ( 17:00 Hrs) April 7, 2026 ( 17:00 Hrs) Action Item BOARD OF DIRECTORS December 18, 2025 ITEM Nebraska City Station Unit 1 Flue Gas Duct Expansion Joint Replacement from the Economizer to the Air Preheaters."
+  - "Installation of the twelve (12) fabric expansion joints at Nebraska City Station Unit 1 is scheduled for a Spring 2026 planned outage. c."
+  - "ACTION Authorization by the Board to award a contract to Extreme Precision Industrial Contractors LLC for material and labor services to install fabric expansion joints at Nebraska City Station Unit 1 in the amount of $1,836,510."
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6739, https://www.oppd.com/media/321260/2025-12-dec-resolution-6739-nebraska-city-station-unit-2-distributed-control-system-upgrade-engineers-certification-request-to-negotiate.pdf
+  - Leads named: Nebraska City Station
+  - "Management is hereby authorized and directed to negotiate and enter into the necessary contract with Emerson Process Management Power & Water Solutions, Inc. for technical services, software, and replacement equipment for the Nebraska City Station Unit 2 Distributed Control System Human Machine Inte"
+  - "Engineer's Certification Relating to Procurement of Software and Hardware for Distributed Control System (“DCS”) at Nebraska City Station Unit 2 ("NC2") Ladies and Gentlemen:"
+  - "Prickett FOR THE FIRM AVP 3490635 Action Item BOARD OF DIRECTORS December 16, 2025 ITEM Nebraska City Station Unit 2 Ovation Distributed Control System Evergreen Upgrade PURPOSE Authorize management to negotiate and enter into a contract with Emerson Process Management Power & Water Solutions, Inc."
+  - "(Emerson) to upgrade the existing Nebraska City Station Unit 2 (NC2) Ovation Distributed Control System (DCS)."
+  - "ACTION Approval of the Engineer’s Certification and authorization for Management to negotiate and enter a contract with Emerson to upgrade the Nebraska City Station Unit 2 DCS."
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6741, https://www.oppd.com/media/321262/2025-12-dec-resolution-6741-nebraska-city-station-unit-2-turbine-and-generator-repair-labor-and-technical-services-engineers-certification-request-to-negotiate.pdf
+  - Leads named: Nebraska City Station
+  - "Management is hereby authorized and directed to negotiate and enter into the necessary contract or contracts for Nebraska City Station Unit 2 turbine and generator repair labor and technical services subject to review and approval of the final contract(s) by the District’s General Counsel. 2."
+  - "Action Item BOARD OF DIRECTORS December 16, 2025 ITEM Nebraska City Station Unit 2 Turbine and Generator Labor and Technical Services PURPOSE Provide labor and services required to execute a 2026 outage work scope for the Nebraska City Station Unit 2 (NC2) turbine and generator."
+  - "The NC2 turbine and generator require maintenance and repairs, including major re-alignment, following accelerated turbine bearing pedestal settlement observed in 2025."
+  - "The needed work scope is complex and requires experienced technical oversight specialized in conducting a full turbine and generator outage. d."
+  - "ACTION Approval of the Engineer’s Certification and authorization for Management to negotiate and enter a contract or contracts for Nebraska City Station Unit 2 turbine and generator repair labor and technical services."
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6743, https://www.oppd.com/media/321264/2025-12-dec-resolution-6743-2026-final-corporate-operating-plan.pdf
+  - Leads named: Nebraska City Station, North Omaha, Standing Bear, Switch, Turtle Creek, aligned, switch
+  - "Turtle Creek Station, our new state-of-the-art natural gas plant, is now online to strengthen and diversify our energy portfolio."
+  - "We’ve added 500 megawatts to our portfolio recently, all while keeping rates about 30% below the national average, and we’re on track to double the size of our system in the coming years."
+  - "That means more poles, wires, substations and generation facilities to produce and distribute electricity."
+  - "These enterprise priorities are aligned under PF2050 and influence the current year’s budget."
+  - "Energy Sales and Revenue Forecast Load Forecast Retail energy sales are expected to increase by 0.5% (measured in megawatt-hours), accompanied by a 1.1% growth in the customer base in 2026 compared to the 2025 budget. 13 OMAHA PUBLIC POWER DISTRICT 2026 CORPORATE OPERATING PLAN Assumptions Generatio"
+- OPPD board meeting schedule and minutes, date not shown, minutes: December Minutes, https://www.oppd.com/media/321296/2025-12-dec-board-minutes.pdf
+  - Leads named: Nebraska City Station, North Omaha
+  - "RFP 6225 - Nebraska City Station Unit 1 Flue Gas Expansion Joint Material & Labor Contract Award – Resolution No. 6738 11."
+  - "Nebraska City Station Unit 2 Distributed Control System Upgrade - Engineer's Certification – Request to Negotiate – Resolution No. 6739 12."
+  - "North Omaha Station Unit 4 (NO4) Low Pressure Turbine Refurbishment - Engineer's Certification – Request to Negotiate – Resolution No. 6740 13."
+  - "Nebraska City Station Unit 2 Turbine and Generator Repair Labor and Technical Services - Engineer's Certification – Request to Negotiate – Resolution No. 6741 14."
+  - "Modification of Resolution No. 6518 Regarding North Omaha Station Operations – Resolution No. 6744 Director Bogner moved to approve the discussion action item, and it was seconded by Director Cavanaugh."
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6730, https://www.oppd.com/media/321043/2025-9-sept-resolution-6730-sd-9-integrated-system-planning-monitoring-report.pdf
+  - Leads named: Cass County Station, Nebraska City Station, Standing Bear, Turtle Creek
+  - "Nebraska City Station (NCS) Standing Bear Lake Station (SBLS) component freeze mitigation, flood protection)  Four new combustion turbines at Turtle Creek Station (TCS) and Cass County Station (CCS) will be designed to operate between extreme high and low temperatures.  Adding dual fuel capability"
+  - "Equipment and EPC contracts executed and work Dual Fuel Combustion 2025 600MW underway at Turtle Creek Station (Unit 3) and Cass County Turbines Station (Units 3, 4 & 5)."
+  - "Equipment and EPC contracts executed and work On-Site Fuel Storage 2025 Approx. 320MW 12 underway at Cass County Station."
+  - "EDF Renewables > SIZE, TYPE: > SIZE, TYPE: > SIZE, TYPE: 600 MW Wind 420 MW Solar 300 MW Wind 680 MWhr BESS > AGREEMENT TYPE: > AGREEMENT TYPE: > AGREEMENT TYPE:"
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6710, https://www.oppd.com/media/320840/2025-6-jun-resolution-6710-2025-labor-agreement-ratification-ibew-1483.pdf
+  - Leads named: Cass County Power, Nebraska City Station, North Omaha, Standing Bear, Turtle Creek
+  - "Energy Plaza, Elkhorn Center, Papillion Center, Omaha Center , Jones Street Power Station, North Omaha Power Station, Sarpy County Power Station, Standing Bear Lake Power Station, and Turtle Creek Power Station."
+  - "Regular Headquarters shall be the Fort Calhoun Power Station, North Omaha Power Station, Jones Street Power Station, Nebraska City Power Station or Energy Plaza, or Metropolitan Omaha."
+  - "Job Headquarters may be established at the Fort Calhoun Power Station, North Omaha Power Station, Jones Street Power Station, Nebraska City Power Station, or Metropolitan OmahaEnergy Plaza."
+  - "The Company will request for volunteers from North Omaha Station, Nebraska City Station, and Peaking Stations to qualify and participate for the Confined Space Rope Rescue Teams at North Omaha, Nebraska City, and Peaking Stations."
+  - "Regular Headquarters shall be Cass County Power Station, Fort Calhoun Power Station, Jones Street Power Station, Nebraska City Power Station, North Omaha Power Station, Sarpy County Power Station, Standing Bear Power Station and Turtle Creek Power Station."
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6713, https://www.oppd.com/media/320843/2025-6-jun-resolution-6713-2025-2026-nc2-unit-no-2-separate-electric-system-revenue-bonds-series.pdf
+  - Leads named: Burdick, Gerald Gentleman, Hallam, NEBRASKA CITY STATION, Nebraska City Station, North Omaha, Platte Generating, Sheldon Station, Switch, Whelan
+  - "NEBRASKA CITY STATION Nebraska City Station Unit No. 2 (“NC2”) is a fossil fuel electric UNIT NO. 2 power generation facility with current capability of 664.2 megawatts located adjacent to the District’s Nebraska City Station Unit No. 1, south of Nebraska City, Nebraska."
+  - "See “SEPARATE SYSTEM.” * Preliminary; subject to change. 4938-4373-8422.4 Background The District has constructed a fossil fuel electric power generation facility referred to herein as Nebraska City Station Unit No. 2 (“NC2”), which is located adjacent to the District’s Nebraska City Station Unit No"
+  - "The current capability of the facility is [687.2] megawatts."
+  - "See “NEBRASKA CITY STATION AND NC2.” The District uses 50% of the output from NC2 to meet its own customer load requirements."
+  - "Powers of the District The District is specifically authorized by the Enabling Act to borrow money and incur indebtedness for any corporate use or purpose, provided the moneys so borrowed shall be payable solely from the revenues, income, receipts and profits derived by the District from its ownersh"
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6714, https://www.oppd.com/media/320844/2025-6-jun-resolution-6714-2025-2026-nc2-unit-no-2-separate-electric-system-revenue-bonds-sales.pdf
+  - Leads named: Burdick, Gerald Gentleman, Hallam, NEBRASKA CITY STATION, Nebraska City Station, North Omaha, Platte Generating, Sheldon Station, Switch, Whelan
+  - "NEBRASKA CITY STATION Nebraska City Station Unit No. 2 (“NC2”) is a fossil fuel electric UNIT NO. 2 power generation facility with current capability of 664.2 megawatts located adjacent to the District’s Nebraska City Station Unit No. 1, south of Nebraska City, Nebraska."
+  - "See “SEPARATE SYSTEM.” * Preliminary; subject to change. 4938-4373-8422.4 Background The District has constructed a fossil fuel electric power generation facility referred to herein as Nebraska City Station Unit No. 2 (“NC2”), which is located adjacent to the District’s Nebraska City Station Unit No"
+  - "The current capability of the facility is [687.2] megawatts."
+  - "See “NEBRASKA CITY STATION AND NC2.” The District uses 50% of the output from NC2 to meet its own customer load requirements."
+  - "Powers of the District The District is specifically authorized by the Enabling Act to borrow money and incur indebtedness for any corporate use or purpose, provided the moneys so borrowed shall be payable solely from the revenues, income, receipts and profits derived by the District from its ownersh"
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6705, https://www.oppd.com/media/320754/2025-5-may-resolution-6705-2025-labor-agreement-ratification-ibew-local-no-763-and-iam-aw-local-no-31.pdf
+  - Leads named: Nebraska City Station, North Omaha, Standing Bear
+  - "TRAVEL ALLOWANCE The parties agree to pay 1.3 hours of travel pay for travel between Nebraska City and Cass County or Cass County and the Metropolitan area."
+  - "The parties also agree to change “North Omaha” to “North Omaha Station”, “Nebraska City Power Station” to “Nebraska City Station”, and “Standing Bear” to “Standing Bear Lake”."
+  - "The Company will request for volunteers from North Omaha Station, Nebraska City Station, and Peaking Stations to qualify and participate for the Confined Space Rope Rescue Teams at North Omaha, Nebraska City, and Peaking Stations."
+  - "Energy Productionfossil generating unit outage, T&D storm-related emergency, or minimal staffing) Warehousingstoreroom personnel from Energy ProductionFossil and Energy DeliveryDistrict Operations warehousesstorerooms may volunteer to provide additional staffing to Energy ProductionFossil and Energy"
+  - "The purpose of travel pay under this provision is to provide payment to an employee who has incurred additional expenses due to the Company requiring the employee to move to or from the Nebraska City Stationrelocate permanent headquarters."
+- OPPD committee meeting packages (New Generation and Transmission Update, Integrated System Plan updates), date not shown, record: Committee Meeting Package, https://www.oppd.com/media/321802/2026-11-nov-committee-meeting-package.pdf
+  - Leads named: CASS COUNTY STATION, Cass County Station, NORTH OMAHA, Nebraska City Station, North Omaha, Standing Bear, Switch, Turtle Creek, switch
+  - "Compound OPPD: 4.81% Kilowatt hours (billions) annual growth rates (CAGR) Texas: 3.44% for electric Virginia: 3.32% retail sales by state and by Nebraska: 2.46% total Retail Sales of megawatts Iowa: 1.64% Electricity in All hours between Sectors 2020 and Florida: 1.02% 2024* Kansas: 0.88% SOURCE:"
+  - "Switchgear WEEKS: 0 50 100 150 200 250 Lead times pre-2021, showing range Lead times 2025, showing range 6 Source for national lead times:"
+  - "Up $138 million for construction of four $71 $526 combustion turbines at Turtle Creek and Cass County $1,000 and reliability investments $385 $800 Transmission & Distribution:"
+  - "Distributed Capacity Procurement 2026 2027 Plan – a part of the North Omaha Station Transmission & Distribution resolution to modernize the local grid Generation Customer 20 Admin and General *Excludes Energy Cost & Decommissioning Funding FUEL AND PURCHASED POWER ($ IN MILLIONS) $750 $219 Purchased"
+  - "Growth primarily driven by additional capacity; solar capacity (210 MW) and $150 battery storage (85 MW) $210 $230 Fuel:"
+- OPPD committee meeting packages (New Generation and Transmission Update, Integrated System Plan updates), date not shown, record: Cass to Nebraska City Transmission Project - Route Announcement, https://www.oppd.com/media/321798/2026-11-nov-transmission-project-route-announcemen.pdf
+  - Leads named: CASS COUNTY STATION, Cass County Station, Nebraska City Station
+  - "TRANSMISSION PROJECT NEED CASS TO NEBRASKA CITY TRANSMISSION PROJECT Building 33 miles of new transmission from Cass County Station to Nebraska City Station to improve power flows on our system."
+  - "IN SYSTEM RESILIENCY AND GENERATION GROWTH AT RELIABILITY CASS COUNTY STATION AND SUPPORTS INCREASED LOAD GROWTH More information: oppdcommunityconnect.com/cass-to-nebraska-city ROUTE SELECTION FINAL ROUTE:"
+  - "Twenty-five miles of 345kV double circuit rebuilt line Cass to Nebraska City Transmission Project between Cass County Station, near Plattsmouth, and Nebraska City Station and eight miles of new construction."
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://oppd.com/media/321802/2026-11-nov-committee-meeting-package.pdf
+  - Leads named: CASS COUNTY STATION, Cass County Station, NORTH OMAHA, Nebraska City Station, North Omaha, Standing Bear, Switch, Turtle Creek, switch
+  - "Compound OPPD: 4.81% Kilowatt hours (billions) annual growth rates (CAGR) Texas: 3.44% for electric Virginia: 3.32% retail sales by state and by Nebraska: 2.46% total Retail Sales of megawatts Iowa: 1.64% Electricity in All hours between Sectors 2020 and Florida: 1.02% 2024* Kansas: 0.88% SOURCE:"
+  - "Switchgear WEEKS: 0 50 100 150 200 250 Lead times pre-2021, showing range Lead times 2025, showing range 6 Source for national lead times:"
+  - "Up $138 million for construction of four $71 $526 combustion turbines at Turtle Creek and Cass County $1,000 and reliability investments $385 $800 Transmission & Distribution:"
+  - "Distributed Capacity Procurement 2026 2027 Plan – a part of the North Omaha Station Transmission & Distribution resolution to modernize the local grid Generation Customer 20 Admin and General *Excludes Energy Cost & Decommissioning Funding FUEL AND PURCHASED POWER ($ IN MILLIONS) $750 $219 Purchased"
+  - "Growth primarily driven by additional capacity; solar capacity (210 MW) and $150 battery storage (85 MW) $210 $230 Fuel:"
+- OPPD committee meeting schedule and minutes, date not shown, record: Cass to Nebraska City Transmission Project - Route Announcement, https://oppd.com/media/321798/2026-11-nov-transmission-project-route-announcemen.pdf
+  - Leads named: CASS COUNTY STATION, Cass County Station, Nebraska City Station
+  - "TRANSMISSION PROJECT NEED CASS TO NEBRASKA CITY TRANSMISSION PROJECT Building 33 miles of new transmission from Cass County Station to Nebraska City Station to improve power flows on our system."
+  - "IN SYSTEM RESILIENCY AND GENERATION GROWTH AT RELIABILITY CASS COUNTY STATION AND SUPPORTS INCREASED LOAD GROWTH More information: oppdcommunityconnect.com/cass-to-nebraska-city ROUTE SELECTION FINAL ROUTE:"
+  - "Twenty-five miles of 345kV double circuit rebuilt line Cass to Nebraska City Transmission Project between Cass County Station, near Plattsmouth, and Nebraska City Station and eight miles of new construction."
+- OPPD committee meeting schedule and minutes, date not shown, minutes: February Minutes, https://www.oppd.com/media/321442/2026-2-feb-committees-minutes.pdf
+  - Leads named: Cass County Station, Nebraska City Station, Turtle Creek
+  - "Cassgram (Cass County online news publication); and 32."
+  - "The Nebraska City Station Unit No. 2 Participants will realize a debt service savings of Docusign Envelope ID:"
+  - "Two large pieces of equipment will be delivered in February to Cass County Station (CCS) and Turtle Creek Station (TCS) – one of five transformers planned for CCS and a generator for TCS. 2."
+  - "Construction activities at both Cass County Station and Turtle Creek Station are progressing on schedule. b."
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/321252/2025-12-dec-committee-meeting-package.pdf
+  - Leads named: NORTH OMAHA, Nebraska City Station, North Omaha, Standing Bear, Switch, Turtle Creek, aligned, switch
+  - "Ensure a transparent, inclusive, and policy-aligned process for developing the slate of Board officer candidates for the January 2026 Board elections, in accordance with GP-5:"
+  - "Modification of Resolution No. 6518 Regarding North Omaha Operations (105 min) a."
+  - "Resource Adequacy Discussion Fernandez 75 min (CLOSED) Modification of Resolution No. 6518 Action Focht 60 min Regarding North Omaha Operations SD-12:"
+  - "North Omaha Station Recommendation (Via – 30 min) a."
+  - "North Omaha Station Unit 4 (NO4) Low Pressure Turbine Refurbishment – Engineer's Certification iv."
+- OPPD committee meeting schedule and minutes, date not shown, record: Nebraska City Station Unit 1 Flue Gas Expansion Joint Material & Labor Contract Award, https://oppd.com/media/321250/2025-12-dec-nebraska-city-station-unit-1-flue-gas-expansion-joint-material-labor-contract-award.pdf
+  - Leads named: NEBRASKA CITY STATION
+  - "NEBRASKA CITY STATION UNIT 1 ECONOMIZER TO AIR PREHEATER EXPANSION JOINT REPLACEMENT Expansion Joint Layout Liner Detaching 1"
+- OPPD committee meeting schedule and minutes, date not shown, minutes: December Minutes, https://www.oppd.com/media/321295/2025-12-dec-committees-minutes.pdf
+  - Leads named: Nebraska City Station, North Omaha
+  - "Cassgram (Cass County online news publication); and 32."
+  - "Security and Information Management Monitoring Report (iv) Modification of Resolution No. 6518 Regarding North Omaha Operations;"
+  - "North Omaha Station Recommendation;"
+  - "Wholesale revenues, excluding Nebraska City Station Unit 2 (NC2) participation sales, are budgeted to be 1,339 GWh which represents a 17.8% decrease from the budgeted 2025 amount. i."
+  - "The GPNNC will explore the feasibility and development of deploying between 1,000 and 2,000 megawatts of new nuclear technology within Nebraska."
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/321214/2025-11-nov-committee-meeting-package.pdf
+  - Leads named: Cass County Station, NORTH OMAHA, Nebraska City Station, North Omaha, STANDING BEAR, Standing Bear, Switch, Turtle Creek, aligned, switch
+  - "North Omaha Station Recommendation Discussion Fernandez 120 min North Omaha Station Unit 4 (NO4) Low Pressure Action Via 5 min Turbine Refurbishment - Engineer's Certification 9."
+  - "Ensure a transparent, inclusive, and policy-aligned process for developing the slate of Board officer candidates for the January 2026 Board elections, in accordance with GP-5:"
+  - "Discuss engineering certification for North Omaha Station Unit 4 (NO4) Low Pressure turbine refurbishment. 9."
+  - "The aligning methodologies with a new debt management software and lower depreciation expense due to a delay in commercial operations at Turtle Creek and Standling Bear Stations."
+  - "Energy Information Administration (EIA) 4 GROWTH IS REAL, OPPD Historic Winter and Summer Peak Loads AND IT’S 2019-2025 CHANGING HOW 3500 WE PLAN 3000 2789 2810 2980 170 21 2546 23,000 new residential 2436 2500 46 243 2500 64 meters since 2020—equal to 2217 2091 adding Grand Island. 126 2000 1824 26"
+- OPPD committee meeting schedule and minutes, date not shown, minutes: November Minutes, https://www.oppd.com/media/321237/2025-11-nov-committees-minutes.pdf
+  - Leads named: Cass County Station, Nebraska City Station, North Omaha, Standing Bear, Turtle Creek
+  - "Cassgram (Cass County online news publication); and 32."
+  - "The committee discussed the North Omaha Station proposed resolution."
+  - "Docusign Envelope ID: 349AC787-0ABF-4B20-986C-43958E3B0524 All Committee Minutes November 18, 2025 Page 7 • Wholesale revenues, excluding Nebraska City Station Unit 2 (NC2) participation sales, are budgeted to be 1,339 GWh which represents a 17.8% decrease from the budgeted 2025 amount. o NC2 partic"
+  - "Standing Bear Lake Station:"
+  - "For the approximate 150MW reciprocating internal combustion engine (RICE) facility in Douglas County, Nebraska, the District, its engine supplier (Wartsila), and its EPC Contractor (Zachry) have achieved substantial completion and commercial operations of the project. b."
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/321030/2025-9-sept-committee-meeting-package.pdf
+  - Leads named: Cass County Station, Nebraska City Station, Standing Bear, Turtle Creek, aligned
+  - "Nebraska City Station (NCS) Standing Bear Lake Station (SBLS) component freeze mitigation, flood protection)  Four new combustion turbines at Turtle Creek Station (TCS) and Cass County Station (CCS) will be designed to operate between extreme high and low temperatures.  Adding dual fuel capability"
+  - "Equipment and EPC contracts executed and work Dual Fuel Combustion 2025 600MW underway at Turtle Creek Station (Unit 3) and Cass County Turbines Station (Units 3, 4 & 5)."
+  - "Equipment and EPC contracts executed and work On-Site Fuel Storage 2025 Approx. 320MW 12 underway at Cass County Station."
+  - "EDF Renewables > SIZE, TYPE: > SIZE, TYPE: > SIZE, TYPE: 600 MW Wind 420 MW Solar 300 MW Wind 680 MWhr BESS > AGREEMENT TYPE: > AGREEMENT TYPE: > AGREEMENT TYPE:"
+  - "Associated to building new generation facilities, substations, etc. • Copper and Copper Products:"
+- OPPD committee meeting schedule and minutes, date not shown, plan: SD-9: Integrated System Planning Monitoring Report, https://www.oppd.com/media/321032/2025-9-sept-sd-9-integrated-system-planning-monitoring-report.pdf
+  - Leads named: Cass County Station, Nebraska City Station, Standing Bear, Turtle Creek
+  - "Nebraska City Station (NCS) Standing Bear Lake Station (SBLS) component freeze mitigation, flood protection)  Four new combustion turbines at Turtle Creek Station (TCS) and Cass County Station (CCS) will be designed to operate between extreme high and low temperatures.  Adding dual fuel capability"
+  - "Equipment and EPC contracts executed and work Dual Fuel Combustion 2025 600MW underway at Turtle Creek Station (Unit 3) and Cass County Turbines Station (Units 3, 4 & 5)."
+  - "Equipment and EPC contracts executed and work On-Site Fuel Storage 2025 Approx. 320MW 12 underway at Cass County Station."
+  - "EDF Renewables > SIZE, TYPE: > SIZE, TYPE: > SIZE, TYPE: 600 MW Wind 420 MW Solar 300 MW Wind 680 MWhr BESS > AGREEMENT TYPE: > AGREEMENT TYPE: > AGREEMENT TYPE:"
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/320829/2025-6-jun-committee-meeting-package.pdf
+  - Leads named: Burdick, Cass County Power, Gerald Gentleman, Hallam, NEBRASKA CITY STATION, NORTH OMAHA, Nebraska City Station, North Omaha, Platte Generating, Sheldon Station, Standing Bear, Switch, Turtle Creek, Whelan, aligned, switch
+  - "SM & NO Chair Report (06/02/25) Reporting Williams 5 min SD: 6 - Safety - Policy Revision Reporting Langel 15 min NOS ELG Building and Equipment - Engineer's Certification Action Via 10 min RFP 6193 - North Omaha to Eppley Manhole Duct Line Construction Contract Award Action Via 5 min Integrated Dis"
+  - "Energy Plaza, Elkhorn Center, Papillion Center, Omaha Center , Jones Street Power Station, North Omaha Power Station, Sarpy County Power Station, Standing Bear Lake Power Station, and Turtle Creek Power Station."
+  - "Regular Headquarters shall be the Fort Calhoun Power Station, North Omaha Power Station, Jones Street Power Station, Nebraska City Power Station or Energy Plaza, or Metropolitan Omaha."
+  - "Job Headquarters may be established at the Fort Calhoun Power Station, North Omaha Power Station, Jones Street Power Station, Nebraska City Power Station, or Metropolitan OmahaEnergy Plaza."
+  - "The Company will request for volunteers from North Omaha Station, Nebraska City Station, and Peaking Stations to qualify and participate for the Confined Space Rope Rescue Teams at North Omaha, Nebraska City, and Peaking Stations."
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/320737/2025-5-may-committee-meeting-package.pdf
+  - Leads named: Nebraska City Station, North Omaha, Standing Bear, Switch, aligned, switch
+  - "TRAVEL ALLOWANCE The parties agree to pay 1.3 hours of travel pay for travel between Nebraska City and Cass County or Cass County and the Metropolitan area."
+  - "The parties also agree to change “North Omaha” to “North Omaha Station”, “Nebraska City Power Station” to “Nebraska City Station”, and “Standing Bear” to “Standing Bear Lake”."
+  - "The Company will request for volunteers from North Omaha Station, Nebraska City Station, and Peaking Stations to qualify and participate for the Confined Space Rope Rescue Teams at North Omaha, Nebraska City, and Peaking Stations."
+  - "Energy Productionfossil generating unit outage, T&D storm-related emergency, or minimal staffing) Warehousingstoreroom personnel from Energy ProductionFossil and Energy DeliveryDistrict Operations warehousesstorerooms may volunteer to provide additional staffing to Energy ProductionFossil and Energy"
+  - "The purpose of travel pay under this provision is to provide payment to an employee who has incurred additional expenses due to the Company requiring the employee to move to or from the Nebraska City Stationrelocate permanent headquarters."
+
+### L100000104038 (L100000104038)
+
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6713, https://www.oppd.com/media/320843/2025-6-jun-resolution-6713-2025-2026-nc2-unit-no-2-separate-electric-system-revenue-bonds-series.pdf
+  - Leads named: Burdick, Gerald Gentleman, Hallam, NEBRASKA CITY STATION, Nebraska City Station, North Omaha, Platte Generating, Sheldon Station, Switch, Whelan
+  - "NEBRASKA CITY STATION Nebraska City Station Unit No. 2 (“NC2”) is a fossil fuel electric UNIT NO. 2 power generation facility with current capability of 664.2 megawatts located adjacent to the District’s Nebraska City Station Unit No. 1, south of Nebraska City, Nebraska."
+  - "See “SEPARATE SYSTEM.” * Preliminary; subject to change. 4938-4373-8422.4 Background The District has constructed a fossil fuel electric power generation facility referred to herein as Nebraska City Station Unit No. 2 (“NC2”), which is located adjacent to the District’s Nebraska City Station Unit No"
+  - "The current capability of the facility is [687.2] megawatts."
+  - "See “NEBRASKA CITY STATION AND NC2.” The District uses 50% of the output from NC2 to meet its own customer load requirements."
+  - "Powers of the District The District is specifically authorized by the Enabling Act to borrow money and incur indebtedness for any corporate use or purpose, provided the moneys so borrowed shall be payable solely from the revenues, income, receipts and profits derived by the District from its ownersh"
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6714, https://www.oppd.com/media/320844/2025-6-jun-resolution-6714-2025-2026-nc2-unit-no-2-separate-electric-system-revenue-bonds-sales.pdf
+  - Leads named: Burdick, Gerald Gentleman, Hallam, NEBRASKA CITY STATION, Nebraska City Station, North Omaha, Platte Generating, Sheldon Station, Switch, Whelan
+  - "NEBRASKA CITY STATION Nebraska City Station Unit No. 2 (“NC2”) is a fossil fuel electric UNIT NO. 2 power generation facility with current capability of 664.2 megawatts located adjacent to the District’s Nebraska City Station Unit No. 1, south of Nebraska City, Nebraska."
+  - "See “SEPARATE SYSTEM.” * Preliminary; subject to change. 4938-4373-8422.4 Background The District has constructed a fossil fuel electric power generation facility referred to herein as Nebraska City Station Unit No. 2 (“NC2”), which is located adjacent to the District’s Nebraska City Station Unit No"
+  - "The current capability of the facility is [687.2] megawatts."
+  - "See “NEBRASKA CITY STATION AND NC2.” The District uses 50% of the output from NC2 to meet its own customer load requirements."
+  - "Powers of the District The District is specifically authorized by the Enabling Act to borrow money and incur indebtedness for any corporate use or purpose, provided the moneys so borrowed shall be payable solely from the revenues, income, receipts and profits derived by the District from its ownersh"
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/320829/2025-6-jun-committee-meeting-package.pdf
+  - Leads named: Burdick, Cass County Power, Gerald Gentleman, Hallam, NEBRASKA CITY STATION, NORTH OMAHA, Nebraska City Station, North Omaha, Platte Generating, Sheldon Station, Standing Bear, Switch, Turtle Creek, Whelan, aligned, switch
+  - "SM & NO Chair Report (06/02/25) Reporting Williams 5 min SD: 6 - Safety - Policy Revision Reporting Langel 15 min NOS ELG Building and Equipment - Engineer's Certification Action Via 10 min RFP 6193 - North Omaha to Eppley Manhole Duct Line Construction Contract Award Action Via 5 min Integrated Dis"
+  - "Energy Plaza, Elkhorn Center, Papillion Center, Omaha Center , Jones Street Power Station, North Omaha Power Station, Sarpy County Power Station, Standing Bear Lake Power Station, and Turtle Creek Power Station."
+  - "Regular Headquarters shall be the Fort Calhoun Power Station, North Omaha Power Station, Jones Street Power Station, Nebraska City Power Station or Energy Plaza, or Metropolitan Omaha."
+  - "Job Headquarters may be established at the Fort Calhoun Power Station, North Omaha Power Station, Jones Street Power Station, Nebraska City Power Station, or Metropolitan OmahaEnergy Plaza."
+  - "The Company will request for volunteers from North Omaha Station, Nebraska City Station, and Peaking Stations to qualify and participate for the Confined Space Rope Rescue Teams at North Omaha, Nebraska City, and Peaking Stations."
+- NPPD monthly board presentations (Princeton Road Station, Beatrice, new generation updates), date not shown, record: june-2026: 345 kV Transmission Line Project - Amendment No. 14 to Contract No. 18-001, https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/June5.pdf
+  - Leads named: Gerald Gentleman
+  - "Amendment No. 14 to Contract No. 18 - 001: 345 kV Transmission Line Project Gerald Gentleman Station to Thedford and Thedford to Holt County (R -Project) NPPD Board of Directors Meeting & Operations Committee June 2026 Art Wiese, Vice President New Construction Paul Brune, Senior Project Manager Con"
+- NPPD monthly board presentations (Princeton Road Station, Beatrice, new generation updates), date not shown, record: april-2026: 2027 - 2032 Rate Outlook & Budget Kickoff, https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/April2.pdf
+  - Leads named: Beatrice Power, Gerald Gentleman, Hallam, Princeton Road, Sheldon Station
+  - "Revenues Expenses Expenses Expenses Expenses Notable Changes in Production Model Resource Assumptions • The Production Model is a Resource This Year’s Last Year’s software tool that simulates Assumption Assumption Southwest Power Pool (SPP) Princeton Road market operations."
+  - "Station June 2029 June 2029 • It projects when NPPD’s (694 MW) generating units will dispatch per BPS Expansion June – December June 2031, 2032 & SPP requests, and the associated (717 MW) 2032 2033 fuel expense."
+  - "CNS Extended After 2032 • The model also generates the Power Uprate* Not Included Outage amount of market sales and (80-100 MW) purchases based on unit Wind December dispatch. 2027 Wind & Solar New Renewables • The Load Forecast, resources, Solar December December 2027 SPP market prices, and fuel pr"
+  - "Agreements BPS – Beatrice Power Station CNS – Cooper Nuclear Station *Pending Board Approval 7 Firm Sales Market Sales Other Misc."
+  - "Revenues Expenses Expenses Expenses Expenses Update Study Results in Higher Non-Nuclear Decommissioning Costs • Periodic third-party studies are conducted to update decommissioning cost estimates for non-nuclear generating facilities; 2026 study was completed by Burns & McDonnell (B&M) • Overall Dec"
+- NPPD monthly board presentations (Princeton Road Station, Beatrice, new generation updates), date not shown, record: february-2026: Video Transcript, https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/February2026Transcript.pdf
+  - Leads named: Beatrice Power, Gerald Gentleman
+  - "This 345kV line will run from Gerald Gentleman Station near Sutherland to Holt County, improving grid reliability, reducing congestion, and providing opportunities for new generation, including renewables."
+  - "The Board approved a resolution to enter into reservation agreements for up to three combustion turbines at our existing Beatrice Power Station."
+- NPPD monthly board presentations (Princeton Road Station, Beatrice, new generation updates), date not shown, record: december-2025: Retirements, https://docs.nppd.com/FileDownload.aspx?Filename=Board/2025/December5.pdf
+  - Leads named: Gerald Gentleman
+  - "Phelps Gerry Phelps Station Manager Gerald Gentleman Station Employed :"
+  - "Cheloha Dave Cheloha Production Consultant Gerald Gentleman Station Employed :"
+- NPPD monthly board presentations (Princeton Road Station, Beatrice, new generation updates), date not shown, record: september-2025: Video Transcript, https://docs.nppd.com/FileDownload.aspx?Filename=Board/2025/September25Transcript.pdf
+  - Leads named: Gerald Gentleman, Princeton Road, aligned
+  - "We’re aligned with statewide efforts like the Revitalize and Thrive Partnership program, which is bringing new energy to Nebraska towns and focusing on youth retention and attraction."
+  - "From ag processing to food manufacturing to data centers, we’re supporting industries that drive local jobs, income, opportunity and overall quality of life."
+  - "They include progress at our new Princeton Road Station, a high-pressure turbine replacement at Gerald Gentleman Station, and decommissioning steps at Spencer Hydro."
+- NPPD monthly board presentations (Princeton Road Station, Beatrice, new generation updates), date not shown, record: august-2025: Retirements, https://docs.nppd.com/FileDownload.aspx?Filename=Board/2025/August12.pdf
+  - Leads named: Beatrice Power, Gerald Gentleman
+  - "White, Mechanical Technician, Gerald Gentleman Station, Sutherland, was employed March 1, 1989, and is retiring as of September 30, 2025. 4."
+  - "Osborn, Mechanical Technician, Gerald Gentleman Station, Sutherland, was employed August 16, 1979, and is retiring as of October 31, 2025. 6."
+  - "Backer, Plant Operator, Beatrice Power Station, Beatrice, was employed April 3, 2000, and is retiring as of December 31, 2025. 7."
+  - "Fisher, Unit Operator, Gerald Gentleman Station, Sutherland, was employed May 1, 1995, and is retiring as of January 19, 2026."
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, record: Feb. 20, https://www.les.com/sites/default/files/bd.min.February.2026.pdf
+  - Leads named: Gerald Gentleman, Rokeby, Terry Bundy
+  - "MINUTES OF LINCOLN ELECTRIC SYSTEM ADMINISTRATIVE BOARD Minutes of the regular meeting held at 9:30 a.m., Friday, February 20, 2026, at the Kevin Wailes Operations Center, 9445 Rokeby Road, Lincoln, Nebraska."
+  - "Provides new tools for utilities interconnecting large loads (greater than 20 MW), including study fees, upfront infrastructure commitments, emergency curtailment and rate-tariff clarity."
+  - "Imposes additional requirements on large loads and on interconnecting public electric suppliers, and would allow a customer to choose service from a private generator."
+  - "Aims to address short-term challenges by allowing a public electric utility to contract with privately owned generation solely to serve a large load exceeding 1,000 MW."
+  - "Capital expenditures were $6.8 million below expected cash flows due to lower Technology Services, Substation and Service Center Remodel project costs offset by increased costs at Terry Bundy Generating Station. e."
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, record: April 17, https://www.les.com/sites/default/files/bd.min.April.2026.pdf
+  - Leads named: Gerald Gentleman, Rokeby, Terry Bundy, aligned
+  - "MINUTES OF LINCOLN ELECTRIC SYSTEM ADMINISTRATIVE BOARD Minutes of the regular meeting held at 9:30 a.m., Friday, April 17, 2026, at the Kevin Wailes Operations Center, 9445 Rokeby Road, Lincoln, Nebraska."
+  - "Koenig indicated the bonds would be issued to fund the TBGS turbine additions, pay down outstanding Commercial Paper, and potentially refund exiting bonds for savings, depending on market conditions."
+  - "The measure also incorporates provisions from LB 1064 on large-load interconnection standards and LB 1111 on reporting requirements for data centers exceeding 10 megawatts. • LB 1096, introduced at the governor’s request and prioritized by Sen."
+  - "The bill allows public electric utilities a limited, five-year option to serve loads of 1,000 megawatts or more by contracting with privately owned generation, while preserving the public power model through governing body approval, retail territory protections and other guardrails."
+  - "The analysis examined how 25 megawatts of additional distributed solar would affect LES’s system over the next 20 years."
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, record: April 18, https://www.les.com/sites/default/files/bd.min.April.2025.pdf
+  - Leads named: Gerald Gentleman, Rokeby, Terry Bundy
+  - "MINUTES OF LINCOLN ELECTRIC SYSTEM ADMINISTRATIVE BOARD Minutes of the regular meeting held at 9:30 a.m., Friday, April 18, 2025, at the Kevin Wailes Operations Center, 9445 Rokeby Road, Lincoln, Nebraska."
+  - "He expressed concern around the investment into non-renewable generation and how that would take away progress from 2040 decarbonization goal, as well as the unfavorable change in generation mix if natural gas generation is added."
+  - "Hanlon then described his concern regarding the costs of adding turbines at Terry Bundy Generation Station."
+  - "Chelsea Johnson, Chair of the Operations & Power Supply Operations & Power Committee, reported on Committee discussions held on April Supply Committee Report 7, 2025, including: 1) Generation Resource Adequacy Update 2) Capacity Sales Update."
+  - "The amendment also removes the other tax increases, including the proposed increase to the nameplate capacity tax. • LB 526, Senator Jacobson’s priority bill targeting crypto mining operations, advanced to Select File with a draft amendment."
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, record: July 17, https://www.les.com/sites/default/files/bd.min.July.2026.pdf
+  - Leads named: Gerald Gentleman, Rokeby, Terry Bundy
+  - "The next regular meeting of the LES Administrative Board will be Next Meeting held Friday, August 21, 2026, at 9:30 a.m. at the Kevin Wailes Operations Center, 9445 Rokeby Road."
+  - "LES.com Peak Net Demand Reduction​ (MW) 7.0 6.0 5.1 5.2 5.0 4.0 MW 3.0 4.7 4.9 2.0 1.0 0.1 0.1 0.0 0.3 2025 YTD 0.2 2026 YTD Heat Pump/AC Commercial and Industrial Energy Efficiency Peak Rewards Insulation and heat pump water heaters are not included on this chart as their peak demand reduction is m"
+  - "Technology Lithium-Ion Non-Lithium Size 1 – 3 MW / 2 – 4 hours At least 250 kW / 2 hours LES.com 2 LES Battery Storage Project Original Request for Proposals Specification Base Proposal Alternate Proposal Site .………….……….……….……….Existing 2nd & N substation…………….…………...……..….."
+  - "Technology Lithium-Ion Non-Lithium Size 1 – 3 MW / 2 – 4 hours At least 250 kW / 2 hours Proposals 46 5 LES.com 3 LES Battery Storage Project Original Request for Proposals Alternate proposal selected as lowest per-unit cost option (net $/MWh): 3-MW / 4-hour zinc battery."
+  - "LES is selling the Renewable Energy Certificates (RECs) associated with its applicable resources and the renewable attributes are transferred to the REC recipient. 7 LES.com Peak Load Day – June 29, 2026 1000 900 Actual = 836 MW 800 700 600 500 MW 400 300 200 100 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 1"
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, record: July 18, https://www.les.com/sites/default/files/bd.min.July.2025.pdf
+  - Leads named: Gerald Gentleman, Rokeby, Terry Bundy, aligned
+  - "MINUTES OF LINCOLN ELECTRIC SYSTEM ADMINISTRATIVE BOARD Minutes of the regular meeting held at 9:30 a.m., Friday, July 18, 2025, at the Kevin Wailes Operations Center, 9445 Rokeby Road, Lincoln, Nebraska."
+  - "David Spinar, Member of the Operations & Power Supply Operations & Power Committee, reported on Committee discussions held on July Supply Committee Report 7, 2025, including: 1) Cyber Security Update, 2) Generation Resource Adequacy Update, 3) Virtual Tour Software Demonstration, 4) Energy Resource "
+  - "These objectives ensure we stay focused and aligned work alongside Lincoln Electric better and create an exceptional energy future together — one that maintains and enhances Lincoln’s reputation as a great place to live, with what matters most — delivering exceptional value to the System to advance "
+  - "Are load forecasts aligned with distributed energy Decentralization the expanding grid, addressing growth and power demand and restoring power after resource growth?"
+  - "Strategic expected to come from renewable sources.1 The electric grid of planning and advanced technologies will be essential to manage the future must account for significant expansion of clean energy these dynamic load patterns, mitigate these surges and maintain generation across all levels — bul"
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, record: Oct. 16, https://www.les.com/sites/default/files/bd.min.October.2026.pdf
+  - Leads named: Gerald Gentleman, Rokeby, aligned, switch
+  - "Lincoln Electric System (LES) LES Administrative Board Meeting | October 2026 Fri Oct 16, 2026 9:30 AM - 1:00 PM CDT Meeting held at the Kevin Wailes Operations Center | 9445 Rokeby Rd. | Lincoln, NE 68528 Attendance Members Present:"
+  - "Operations & Power Supply Committee Alyssa Martin, Member of the Operations & Power Supply Committee, reported on committee discussions held on October 5, 2026 including: 1) Rokeby Unit 3 "C" Inspection Update, 2) Solar Hosting Capacity Study, 3) Renewable Resource Evaluation. b."
+  - "Next Meeting The next regular meeting of the LES Administrative Board will be held Friday, November 20, 2026, at 9:30 a.m. at the Kevin Wailes Operations Center, 9445 Rokeby Road."
+  - "Sahling-Zart Rokeby Unit 3 “C” Inspection Update (Todd Bowman):  One of the three combustion turbines at the Rokeby Generating Station is due for a scheduled replacement and refurbishment of its major components."
+  - "The unit will also be reassembled, aligned, and have a full commissioning process performed to place it back in service.  Preparations for the project began nearly three years ago due to the extended lead time to procure several of the major components."
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, record: Oct. 17, https://www.les.com/sites/default/files/Board%20Meeting%20Items/2025/October/bd.min.October.2025.pdf
+  - Leads named: Gerald Gentleman, Rokeby, Terry Bundy, switch
+  - "MINUTES OF LINCOLN ELECTRIC SYSTEM ADMINISTRATIVE BOARD Minutes of the regular meeting held at 9:30 a.m., Friday, October 17, 2025, at the Kevin Wailes Operations Center, 9445 Rokeby Road, Lincoln, Nebraska."
+  - "Pollinator Projects Update (Melissa Landis):  Staff from LES’s Environmental Department continued their partnerships with research institutions and conservation and advocacy groups to provide educational opportunities and customer outreach on pollinator issues.  LES’s service area has a mix of urb"
+  - "Capital expenditures were $8.3 million below expected year-to-date cash flows due to timing of substation, generation, and technology projects."
+  - "It is expected that costs will be over the original 2025 budget due to spending related to the capital budget amendment for the Terry Bundy Generating Station additions. c."
+  - "LES switched property carriers from FM Global to AEGIS due to lower and more broad deductible options. 5."
+
+### L100000104042 (L100000104042)
+
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6713, https://www.oppd.com/media/320843/2025-6-jun-resolution-6713-2025-2026-nc2-unit-no-2-separate-electric-system-revenue-bonds-series.pdf
+  - Leads named: Burdick, Gerald Gentleman, Hallam, NEBRASKA CITY STATION, Nebraska City Station, North Omaha, Platte Generating, Sheldon Station, Switch, Whelan
+  - "NEBRASKA CITY STATION Nebraska City Station Unit No. 2 (“NC2”) is a fossil fuel electric UNIT NO. 2 power generation facility with current capability of 664.2 megawatts located adjacent to the District’s Nebraska City Station Unit No. 1, south of Nebraska City, Nebraska."
+  - "See “SEPARATE SYSTEM.” * Preliminary; subject to change. 4938-4373-8422.4 Background The District has constructed a fossil fuel electric power generation facility referred to herein as Nebraska City Station Unit No. 2 (“NC2”), which is located adjacent to the District’s Nebraska City Station Unit No"
+  - "The current capability of the facility is [687.2] megawatts."
+  - "See “NEBRASKA CITY STATION AND NC2.” The District uses 50% of the output from NC2 to meet its own customer load requirements."
+  - "Powers of the District The District is specifically authorized by the Enabling Act to borrow money and incur indebtedness for any corporate use or purpose, provided the moneys so borrowed shall be payable solely from the revenues, income, receipts and profits derived by the District from its ownersh"
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6714, https://www.oppd.com/media/320844/2025-6-jun-resolution-6714-2025-2026-nc2-unit-no-2-separate-electric-system-revenue-bonds-sales.pdf
+  - Leads named: Burdick, Gerald Gentleman, Hallam, NEBRASKA CITY STATION, Nebraska City Station, North Omaha, Platte Generating, Sheldon Station, Switch, Whelan
+  - "NEBRASKA CITY STATION Nebraska City Station Unit No. 2 (“NC2”) is a fossil fuel electric UNIT NO. 2 power generation facility with current capability of 664.2 megawatts located adjacent to the District’s Nebraska City Station Unit No. 1, south of Nebraska City, Nebraska."
+  - "See “SEPARATE SYSTEM.” * Preliminary; subject to change. 4938-4373-8422.4 Background The District has constructed a fossil fuel electric power generation facility referred to herein as Nebraska City Station Unit No. 2 (“NC2”), which is located adjacent to the District’s Nebraska City Station Unit No"
+  - "The current capability of the facility is [687.2] megawatts."
+  - "See “NEBRASKA CITY STATION AND NC2.” The District uses 50% of the output from NC2 to meet its own customer load requirements."
+  - "Powers of the District The District is specifically authorized by the Enabling Act to borrow money and incur indebtedness for any corporate use or purpose, provided the moneys so borrowed shall be payable solely from the revenues, income, receipts and profits derived by the District from its ownersh"
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/320829/2025-6-jun-committee-meeting-package.pdf
+  - Leads named: Burdick, Cass County Power, Gerald Gentleman, Hallam, NEBRASKA CITY STATION, NORTH OMAHA, Nebraska City Station, North Omaha, Platte Generating, Sheldon Station, Standing Bear, Switch, Turtle Creek, Whelan, aligned, switch
+  - "SM & NO Chair Report (06/02/25) Reporting Williams 5 min SD: 6 - Safety - Policy Revision Reporting Langel 15 min NOS ELG Building and Equipment - Engineer's Certification Action Via 10 min RFP 6193 - North Omaha to Eppley Manhole Duct Line Construction Contract Award Action Via 5 min Integrated Dis"
+  - "Energy Plaza, Elkhorn Center, Papillion Center, Omaha Center , Jones Street Power Station, North Omaha Power Station, Sarpy County Power Station, Standing Bear Lake Power Station, and Turtle Creek Power Station."
+  - "Regular Headquarters shall be the Fort Calhoun Power Station, North Omaha Power Station, Jones Street Power Station, Nebraska City Power Station or Energy Plaza, or Metropolitan Omaha."
+  - "Job Headquarters may be established at the Fort Calhoun Power Station, North Omaha Power Station, Jones Street Power Station, Nebraska City Power Station, or Metropolitan OmahaEnergy Plaza."
+  - "The Company will request for volunteers from North Omaha Station, Nebraska City Station, and Peaking Stations to qualify and participate for the Confined Space Rope Rescue Teams at North Omaha, Nebraska City, and Peaking Stations."
+
+### L100000104043 (L100000104043)
+
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6713, https://www.oppd.com/media/320843/2025-6-jun-resolution-6713-2025-2026-nc2-unit-no-2-separate-electric-system-revenue-bonds-series.pdf
+  - Leads named: Burdick, Gerald Gentleman, Hallam, NEBRASKA CITY STATION, Nebraska City Station, North Omaha, Platte Generating, Sheldon Station, Switch, Whelan
+  - "NEBRASKA CITY STATION Nebraska City Station Unit No. 2 (“NC2”) is a fossil fuel electric UNIT NO. 2 power generation facility with current capability of 664.2 megawatts located adjacent to the District’s Nebraska City Station Unit No. 1, south of Nebraska City, Nebraska."
+  - "See “SEPARATE SYSTEM.” * Preliminary; subject to change. 4938-4373-8422.4 Background The District has constructed a fossil fuel electric power generation facility referred to herein as Nebraska City Station Unit No. 2 (“NC2”), which is located adjacent to the District’s Nebraska City Station Unit No"
+  - "The current capability of the facility is [687.2] megawatts."
+  - "See “NEBRASKA CITY STATION AND NC2.” The District uses 50% of the output from NC2 to meet its own customer load requirements."
+  - "Powers of the District The District is specifically authorized by the Enabling Act to borrow money and incur indebtedness for any corporate use or purpose, provided the moneys so borrowed shall be payable solely from the revenues, income, receipts and profits derived by the District from its ownersh"
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6714, https://www.oppd.com/media/320844/2025-6-jun-resolution-6714-2025-2026-nc2-unit-no-2-separate-electric-system-revenue-bonds-sales.pdf
+  - Leads named: Burdick, Gerald Gentleman, Hallam, NEBRASKA CITY STATION, Nebraska City Station, North Omaha, Platte Generating, Sheldon Station, Switch, Whelan
+  - "NEBRASKA CITY STATION Nebraska City Station Unit No. 2 (“NC2”) is a fossil fuel electric UNIT NO. 2 power generation facility with current capability of 664.2 megawatts located adjacent to the District’s Nebraska City Station Unit No. 1, south of Nebraska City, Nebraska."
+  - "See “SEPARATE SYSTEM.” * Preliminary; subject to change. 4938-4373-8422.4 Background The District has constructed a fossil fuel electric power generation facility referred to herein as Nebraska City Station Unit No. 2 (“NC2”), which is located adjacent to the District’s Nebraska City Station Unit No"
+  - "The current capability of the facility is [687.2] megawatts."
+  - "See “NEBRASKA CITY STATION AND NC2.” The District uses 50% of the output from NC2 to meet its own customer load requirements."
+  - "Powers of the District The District is specifically authorized by the Enabling Act to borrow money and incur indebtedness for any corporate use or purpose, provided the moneys so borrowed shall be payable solely from the revenues, income, receipts and profits derived by the District from its ownersh"
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/320829/2025-6-jun-committee-meeting-package.pdf
+  - Leads named: Burdick, Cass County Power, Gerald Gentleman, Hallam, NEBRASKA CITY STATION, NORTH OMAHA, Nebraska City Station, North Omaha, Platte Generating, Sheldon Station, Standing Bear, Switch, Turtle Creek, Whelan, aligned, switch
+  - "SM & NO Chair Report (06/02/25) Reporting Williams 5 min SD: 6 - Safety - Policy Revision Reporting Langel 15 min NOS ELG Building and Equipment - Engineer's Certification Action Via 10 min RFP 6193 - North Omaha to Eppley Manhole Duct Line Construction Contract Award Action Via 5 min Integrated Dis"
+  - "Energy Plaza, Elkhorn Center, Papillion Center, Omaha Center , Jones Street Power Station, North Omaha Power Station, Sarpy County Power Station, Standing Bear Lake Power Station, and Turtle Creek Power Station."
+  - "Regular Headquarters shall be the Fort Calhoun Power Station, North Omaha Power Station, Jones Street Power Station, Nebraska City Power Station or Energy Plaza, or Metropolitan Omaha."
+  - "Job Headquarters may be established at the Fort Calhoun Power Station, North Omaha Power Station, Jones Street Power Station, Nebraska City Power Station, or Metropolitan OmahaEnergy Plaza."
+  - "The Company will request for volunteers from North Omaha Station, Nebraska City Station, and Peaking Stations to qualify and participate for the Confined Space Rope Rescue Teams at North Omaha, Nebraska City, and Peaking Stations."
+- NPPD monthly board presentations (Princeton Road Station, Beatrice, new generation updates), date not shown, record: april-2026: 2027 - 2032 Rate Outlook & Budget Kickoff, https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/April2.pdf
+  - Leads named: Beatrice Power, Gerald Gentleman, Hallam, Princeton Road, Sheldon Station
+  - "Revenues Expenses Expenses Expenses Expenses Notable Changes in Production Model Resource Assumptions • The Production Model is a Resource This Year’s Last Year’s software tool that simulates Assumption Assumption Southwest Power Pool (SPP) Princeton Road market operations."
+  - "Station June 2029 June 2029 • It projects when NPPD’s (694 MW) generating units will dispatch per BPS Expansion June – December June 2031, 2032 & SPP requests, and the associated (717 MW) 2032 2033 fuel expense."
+  - "CNS Extended After 2032 • The model also generates the Power Uprate* Not Included Outage amount of market sales and (80-100 MW) purchases based on unit Wind December dispatch. 2027 Wind & Solar New Renewables • The Load Forecast, resources, Solar December December 2027 SPP market prices, and fuel pr"
+  - "Agreements BPS – Beatrice Power Station CNS – Cooper Nuclear Station *Pending Board Approval 7 Firm Sales Market Sales Other Misc."
+  - "Revenues Expenses Expenses Expenses Expenses Update Study Results in Higher Non-Nuclear Decommissioning Costs • Periodic third-party studies are conducted to update decommissioning cost estimates for non-nuclear generating facilities; 2026 study was completed by Burns & McDonnell (B&M) • Overall Dec"
+- NPPD monthly board presentations (Princeton Road Station, Beatrice, new generation updates), date not shown, update: december-2025: New Generation Update, https://docs.nppd.com/FileDownload.aspx?Filename=Board/2025/December2.pdf
+  - Leads named: Princeton Road, Sheldon Station
+  - "PRS Twelve (12) Reciprocating 216 MW Princeton Road Internal Combustion Engines (RICE) Station (PRS) $1,420.9 Million June 1, 2029 (RICE) and two (2) North of Combustion Turbines (CT) 478 MW (CT) Sheldon Station C/11065:"
+  - "Received 10 responses 2) Continue process of selecting an EPC contractor Actual Costs for PRS is approximately $200.06 million through November LNTP = Limited Notice to Proceed, EPC = Engineer Procure and Construct, BOP = Balance of Plant, 4 EPCa = Engineer Procure and Construction Administration, R"
+
+### L100000104044 (L100000104044)
+
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6713, https://www.oppd.com/media/320843/2025-6-jun-resolution-6713-2025-2026-nc2-unit-no-2-separate-electric-system-revenue-bonds-series.pdf
+  - Leads named: Burdick, Gerald Gentleman, Hallam, NEBRASKA CITY STATION, Nebraska City Station, North Omaha, Platte Generating, Sheldon Station, Switch, Whelan
+  - "NEBRASKA CITY STATION Nebraska City Station Unit No. 2 (“NC2”) is a fossil fuel electric UNIT NO. 2 power generation facility with current capability of 664.2 megawatts located adjacent to the District’s Nebraska City Station Unit No. 1, south of Nebraska City, Nebraska."
+  - "See “SEPARATE SYSTEM.” * Preliminary; subject to change. 4938-4373-8422.4 Background The District has constructed a fossil fuel electric power generation facility referred to herein as Nebraska City Station Unit No. 2 (“NC2”), which is located adjacent to the District’s Nebraska City Station Unit No"
+  - "The current capability of the facility is [687.2] megawatts."
+  - "See “NEBRASKA CITY STATION AND NC2.” The District uses 50% of the output from NC2 to meet its own customer load requirements."
+  - "Powers of the District The District is specifically authorized by the Enabling Act to borrow money and incur indebtedness for any corporate use or purpose, provided the moneys so borrowed shall be payable solely from the revenues, income, receipts and profits derived by the District from its ownersh"
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6714, https://www.oppd.com/media/320844/2025-6-jun-resolution-6714-2025-2026-nc2-unit-no-2-separate-electric-system-revenue-bonds-sales.pdf
+  - Leads named: Burdick, Gerald Gentleman, Hallam, NEBRASKA CITY STATION, Nebraska City Station, North Omaha, Platte Generating, Sheldon Station, Switch, Whelan
+  - "NEBRASKA CITY STATION Nebraska City Station Unit No. 2 (“NC2”) is a fossil fuel electric UNIT NO. 2 power generation facility with current capability of 664.2 megawatts located adjacent to the District’s Nebraska City Station Unit No. 1, south of Nebraska City, Nebraska."
+  - "See “SEPARATE SYSTEM.” * Preliminary; subject to change. 4938-4373-8422.4 Background The District has constructed a fossil fuel electric power generation facility referred to herein as Nebraska City Station Unit No. 2 (“NC2”), which is located adjacent to the District’s Nebraska City Station Unit No"
+  - "The current capability of the facility is [687.2] megawatts."
+  - "See “NEBRASKA CITY STATION AND NC2.” The District uses 50% of the output from NC2 to meet its own customer load requirements."
+  - "Powers of the District The District is specifically authorized by the Enabling Act to borrow money and incur indebtedness for any corporate use or purpose, provided the moneys so borrowed shall be payable solely from the revenues, income, receipts and profits derived by the District from its ownersh"
+- OPPD committee meeting schedule and minutes, date not shown, record: Committee Meeting Package, https://www.oppd.com/media/320829/2025-6-jun-committee-meeting-package.pdf
+  - Leads named: Burdick, Cass County Power, Gerald Gentleman, Hallam, NEBRASKA CITY STATION, NORTH OMAHA, Nebraska City Station, North Omaha, Platte Generating, Sheldon Station, Standing Bear, Switch, Turtle Creek, Whelan, aligned, switch
+  - "SM & NO Chair Report (06/02/25) Reporting Williams 5 min SD: 6 - Safety - Policy Revision Reporting Langel 15 min NOS ELG Building and Equipment - Engineer's Certification Action Via 10 min RFP 6193 - North Omaha to Eppley Manhole Duct Line Construction Contract Award Action Via 5 min Integrated Dis"
+  - "Energy Plaza, Elkhorn Center, Papillion Center, Omaha Center , Jones Street Power Station, North Omaha Power Station, Sarpy County Power Station, Standing Bear Lake Power Station, and Turtle Creek Power Station."
+  - "Regular Headquarters shall be the Fort Calhoun Power Station, North Omaha Power Station, Jones Street Power Station, Nebraska City Power Station or Energy Plaza, or Metropolitan Omaha."
+  - "Job Headquarters may be established at the Fort Calhoun Power Station, North Omaha Power Station, Jones Street Power Station, Nebraska City Power Station, or Metropolitan OmahaEnergy Plaza."
+  - "The Company will request for volunteers from North Omaha Station, Nebraska City Station, and Peaking Stations to qualify and participate for the Confined Space Rope Rescue Teams at North Omaha, Nebraska City, and Peaking Stations."
+
+## Records that name a lead
+
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-11-10, agenda: November 10, 2026 Regular City Council Meeting Agenda (Location: Council Chambers, 2nd Floor, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_11102026-2091
+  - Leads named: SWITCH, switch
+  - "Wash Bay 301 1) Reconnect one Type K2 light from the emergency circuit to the normal circuit. 2) Add two three-way switches in a weatherproof box to control lights in Vehicle Storage 302."
+  - "Vehicle Storage 302 1) Relocate the two Type K1 lights connected to the emergency circuit. 2) Delete one single-pole switch and associated wiring. 3) Add one four-way switch and associated wiring."
+  - "Relocate the two remaining lights connected to the emergency circuit. 2) Delete one single-pole switch and associated wiring on the west wall. 3) Add one three-way switch and associated wiring on the west wall. 4) Add Flag Note 1 to Circuits LVS-23 and LVS-24."
+  - "Relocate the two remaining lights connected to the emergency circuit. 2) Delete Flag Note 1 from Circuits LVSA-28 and CPEVSA-3. 3) Delete Circuit LVSA-27. 4) Delete one three-way switch and associated wiring on the west wall. 5) Delete one three-way and one four-way switch and associated wiring on t"
+  - "COORDINATION PANEL CPEVS 120/208V 3 PHASE 4 WIRE WITH GROUND BAR SURFACE MOUNTED 100 AMP FUSED MAIN SWITCH W/ 30 AMP FUSES INTEGRAL SPD 18 POLES ONE SECTION SOURCE CPE 1,577 AMPS AVAIL FAULT LOCATION VEHICLE STORAGE 303 Electrical Schedules DESCRIPTION REMARKS AMPS POLES CKT # A 5 B C CKT # POLES AM"
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-11-10, agenda: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_11102026-2092
+  - Leads named: SWITCH, switch
+  - "Dan Reznicek, Power Plant Supt;"
+  - "Wash Bay 301 1) Reconnect one Type K2 light from the emergency circuit to the normal circuit. 2) Add two three-way switches in a weatherproof box to control lights in Vehicle Storage 302."
+  - "Vehicle Storage 302 1) Relocate the two Type K1 lights connected to the emergency circuit. 2) Delete one single-pole switch and associated wiring. 3) Add one four-way switch and associated wiring."
+  - "Relocate the two remaining lights connected to the emergency circuit. 2) Delete one single-pole switch and associated wiring on the west wall. 3) Add one three-way switch and associated wiring on the west wall. 4) Add Flag Note 1 to Circuits LVS-23 and LVS-24."
+  - "Relocate the two remaining lights connected to the emergency circuit. 2) Delete Flag Note 1 from Circuits LVSA-28 and CPEVSA-3. 3) Delete Circuit LVSA-27. 4) Delete one three-way switch and associated wiring on the west wall. 5) Delete one three-way and one four-way switch and associated wiring on t"
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-10-27, agenda: October 27, 2026 Regular City Council Meeting Agenda (Location: Council Chambers, 2nd Floor, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_10272026-2088
+  - Leads named: Facebook, Switch, aligned
+  - "Lon D Wright (LDW) Power Plant Staff have determined that the three (3) natural gas meters, associated equipment, monitoring hardware and software at the plant are beyond useful life and not operating as designed."
+  - "Electronic Means does not include the use of text messaging, or of Facebook, Twitter, Instagram, or similar social media services for transmission of Electronic Documents. 22."
+  - "Switching to an alternative valve may require staff to be trained on the new equipment and additional spare parts would need to be purchased and stocked, existing valves may need to be unnecessarily replaced, and portions of the system may need to be redesigned."
+  - "In the event of a misaligned keyhole with the underground facility, a second overlapping core may be drilled provided there is at least 1/3 overlap and BOTH cores are drilled consecutively."
+  - "This media should not be considered a certified document. the second keyhole is also misaligned, then a conventional full depth patch will be required for restoration."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-10-27, agenda: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_10272026-2089
+  - Leads named: Facebook, Switch, aligned
+  - "Lon D Wright (LDW) Power Plant Staff have determined that the three (3) natural gas meters, associated equipment, monitoring hardware and software at the plant are beyond useful life and not operating as designed."
+  - "Electronic Means does not include the use of text messaging, or of Facebook, Twitter, Instagram, or similar social media services for transmission of Electronic Documents. 22."
+  - "Switching to an alternative valve may require staff to be trained on the new equipment and additional spare parts would need to be purchased and stocked, existing valves may need to be unnecessarily replaced, and portions of the system may need to be redesigned."
+  - "In the event of a misaligned keyhole with the underground facility, a second overlapping core may be drilled provided there is at least 1/3 overlap and BOTH cores are drilled consecutively."
+  - "This media should not be considered a certified document. the second keyhole is also misaligned, then a conventional full depth patch will be required for restoration."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-08-25, agenda: August 25, 2026 Regular City Council Meeting (Location: Council Chambers, 2nd Floor, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_08252026-2067
+  - Leads named: aligned, switch
+  - "The purpose of the district is to accommodate heavy industrial production and processing; concentrate high intensity industrial uses in key locations as identified by the Comprehensive Plan with access to transportation; attract potential employment generating development; and encourage separation f"
+  - "The following types of associated ancillary equipment are not included in the calculation of equipment volume: electric meter, concealment elements, telecommunications demarcation box, ground-based enclosures, grounding equipment, power transfer switch, cut-off switch, and vertical cable runs for th"
+  - "A sign or portion thereof on which the copy or symbols change, either manually by means of placement of letters or symbols on a panel mounted in or on a track system, or electrically activated by means of remote electrically energized on-off switching combinations of alphabetic or pictographic compo"
+  - "As it relates to local street specifications, a street is characterized as a roadway aligned in either a north-south direction, or an east-west direction, conforming to the appropriate address gridline."
+  - "A group of devices, such as a wind charger or wind turbine, which converts wind to a form of usable energy."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-08-17, packet: Planinng Commission Packet for August 17th, 2026, https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_08172026-2058
+  - Leads named: aligned, switch
+  - "The purpose of the district is to accommodate heavy industrial production and processing; concentrate high intensity industrial uses in key locations as identified by the Comprehensive Plan with access to transportation; attract potential employment generating development; and encourage separation f"
+  - "The following types of associated ancillary equipment are not included in the calculation of equipment volume: electric meter, concealment elements, telecommunications demarcation box, ground-based enclosures, grounding equipment, power transfer switch, cut-off switch, and vertical cable runs for th"
+  - "A sign or portion thereof on which the copy or symbols change, either manually by means of placement of letters or symbols on a panel mounted in or on a track system, or electrically activated by means of remote electrically energized on-off switching combinations of alphabetic or pictographic compo"
+  - "As it relates to local street specifications, a street is characterized as a roadway aligned in either a north-south direction, or an east-west direction, conforming to the appropriate address gridline."
+  - "A group of devices, such as a wind charger or wind turbine, which converts wind to a form of usable energy."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-07-28, agenda: July 28, 2026 Community Development Agency and Regular City Council Meeting (Location: Council Chambers, 2nd Floor, 400 , https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_07282026-2048
+  - Leads named: ALIGNED, SWITCH, Switch, aligned, switch
+  - "Custom. drawers fit openings and are accurately aligned."
+  - "Grade VGS. cavity heights exceed 96 inches (2438 lintels, posts, and similar items unless FREMONT NEBRASKA with no evidence of significant progressive combustion 4."
+  - "Solid colors with core same color as surface, combustion characteristics. maximum volume equaling a density of D 2.3 MORTAR AND GROUT MATERIALS A."
+  - "On-off/hold-open switch to control power off. transparent finish."
+  - "Provide capability for switching between E."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-07-28, agenda: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_07282026-2049
+  - Leads named: SWITCH, Switch
+  - "Dan Reznicek, Power Plant Supt.;"
+  - "BUILDING 1 41 OUTLETS 47 X $35.00 $1,645.00 6 SWITCHES VEHICLE STORAGE 1 40 OUTLETS $1,645.00 7 SWITCHES VEHICLE STORAGE 2 50 OUTLETS $2,030.00 8 SWITCHES $5,320.00 We hereby furnish material and labor complete in accordance with the above specifications for the sum of:"
+  - "Nate Royuk Fremont Department of Utilities Customer ID Good Thru Payment Terms OATI Project # 4502 08/10/2026 Net 30 Days 7156 QTY Description Unit Price Amount 4000 2S, 240 Volt, Class 200, 3 Wire, Disconnect Switch, Dual Radio $166.75 $667,000.00 Ship To:"
+  - "Any formal written contract for supplies, equipment, commodities, or services (excluding equipment and parts for Electrical Generating Units) that exceeds one hundred thousand ($100,000) unless otherwise restricted by State of Nebraska statute must be approved by the City Council after having been a"
+  - "Contracts for equipment and parts for Electrical Generating units that exceed one hundred twenty thousand dollars ($120,000) shall have the same requirements as above."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-07-20, packet: Planning Commission Packet for July 20, 2026 Planning Commission Meeting, https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_07202026-2045
+  - Leads named: SWITCH
+  - "Varies A PLACE PAVEMENT MARKING, 4" PAINTED, WHITE, 90° TO H FUEL DISPENSER EMERGENCY SHUT-OFF SWITCH."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-06-30, agenda: June 30, 2026 Regular City Council Meeting (Location: Council Chambers, 2nd Floor, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_06302026-2037
+  - Leads named: aligned, switch
+  - "When a power plant shift supervisor is called in early for regular work or an emergency and continues to work into their regular shift, the employee may request (at the end of twelve hours of total work) to take the rest of the day off with the supervisor’s approval."
+  - "Substation G recently underwent a major upgrade project in 2025, extending the 69kV bus, and adding substation transformers, 15kV switchgear and 69kV circuit breakers."
+  - "Had the recent substation upgrade project and transmission relocation project aligned more closely from a schedule standpoint, this additional work would have likely been accomplished via change order."
+  - "One 69kV disconnect switch 6."
+  - "Foundation design for circuit breaker 69G7, one switch stand, one PT stand, and one surge arrester stand."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-06-30, agenda: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_06302026-2038
+  - Leads named: aligned, switch
+  - "Dan Reznicek, Power Plant Supt.; and Mark Jensen, City Council Liaison."
+  - "Substation G recently underwent a major upgrade project in 2025, extending the 69kV bus, and adding substation transformers, 15kV switchgear and 69kV circuit breakers."
+  - "Had the recent substation upgrade project and transmission relocation project aligned more closely from a schedule standpoint, this additional work would have likely been accomplished via change order."
+  - "One 69kV disconnect switch 6."
+  - "Foundation design for circuit breaker 69G7, one switch stand, one PT stand, and one surge arrester stand."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-06-09, agenda: June 9, 2026 Regular City Council Meeting (Location: Council Chambers, 2nd Floor, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_06092026-2006
+  - Leads named: switch
+  - "We currently in the process of switching insurance companies, i was told we will have no issue with coverage."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-05-12, agenda: May 12, 2026 Regular City Council Meeting (Location: Council Chambers, 2nd Floor, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_05122026-1997
+  - Leads named: aligned
+  - "Wright Power Plant water transport lines in the amount of $15,139 13."
+  - "Dan Reznicek, Power Plant Superintendent DATE:"
+  - "Additional HDR Engineering services in connection with LDW Power Plant water line replacement Recommendation:"
+  - "Wright Power Plant water transport lines in the amount of $15,139 Background:"
+  - "Additional work has been identified that was not covered in the original agreement for modification to the instrument and controls and electrical design including the addition of a back pressure sustaining valve on the Wastewater pump discharge header within the Blower House at the Power Plant."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-05-12, agenda: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_05122026-1998
+  - Leads named: aligned
+  - "Consider Amendment with HDR Engineering services in connection with LDW Power Plant 8."
+  - "Dan Reznicek, Power Plant Superintendent DATE:"
+  - "Additional HDR Engineering services in connection with LDW Power Plant water line replacement."
+  - "Additional work has been identified that was not covered in the original agreement for modification to the instrument and controls and electrical design including the addition of a back pressure sustaining valve on the Wastewater pump discharge header within the Blower House at the Power Plant."
+  - "Wright Power Plant Ash Water Lagoon Pipeline Replacement Project ("PROJECT");"
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-04-28, agenda: April 28, 2026 Regular City Council Meeting (Location: Council Chambers, 2nd Floor, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_04282026-1992
+  - Leads named: aligned
+  - "Resolution 2026-094 authorizing the Mayor to sign the contract with HPI for Turbine and Generator Inspection for Unit 7 at the Lon D."
+  - "Wright Generating Station in the amount of $591,604.64."
+  - "Motion made by Vaughan, seconded by Horner to authorize the Mayor to sign the contract with HPI for Turbine and Generator Inspection for Unit 7 at the Lon D."
+  - "Dan Reznicek, Power Plant Superintendent DATE:"
+  - "Lon D Wright Power Plant Unit 8 Boiler Chemical Clean Recommendation:"
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-04-14, agenda: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_04142026-1986
+  - Leads named: aligned
+  - "Dan Reznicek, Power Plant Supt.;"
+  - "Motion carried 5-0. 1 2 of 222 Agenda Item 3 Consider Award of Contract to HPI for the Turbine and Generator Inspection for Unit 7 at the Lon D Wright Generating Station Reznicek gave overview and answered questions."
+  - "Moved by Member Wilson and Seconded by Member Bolton to recommend to City Council to Award Contractor to perform a Turbine and Generator Inspection for Unit 7 at the Lon D."
+  - "Wright Generating Station in the amount of $591,604.64."
+  - "Fuel expenditures declined due to lower coal purchases and operational adjustments related to generating unit maintenance, although purchased power and other operating costs increased due to inflationary pressures, scheduled maintenance activities, and unscheduled repair activities."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-03-31, agenda: March 31, 2026 Regular City Council Meeting (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_03312026-1982
+  - Leads named: Facebook, switch
+  - "Resolution 2026-064 authorizing the Mayor to sign the contract with Fremont Electric for the supply and installation of two emergency backup generators in the 12. amount of $300,518.75 for City wells Motion made by Horner, seconded by Ganem authorizing the Mayor to sign the contract with Fremont Ele"
+  - "Electronic Means does not include the use of text messaging, or of Facebook, Twitter, Instagram, or similar social media services for transmission of Electronic Documents. 22."
+  - "Pickup from FDU Warehouse, transfer, delivery and storage during construction will be the responsibility of the Contractor. 1.3 If required, fiberglass transformer pads, steel ground sleeves for switching cabinets and concrete or composite pull-boxes will be provided by the Owner to be installed by "
+  - "Pickup from FDU Warehouse, transfer, delivery and storage during construction will be the responsibility of the Contractor. 1.4 Owner shall provide and install all distribution transformers and switching cabinet tops. 1.5 Owner shall provide and install all primary and secondary electrical cabling. "
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-03-10, agenda: March 10, 2026 Formal City Council Study Session and Regular City Council Meeting (Location: Municipal Bldg, 2nd Fl, 400, https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_03102026-1974
+  - Leads named: Switch, aligned, switch
+  - "Resolution 2026-064 authorizing the Mayor to sign the contract with Fremont Electric for the supply and installation of two emergency backup generators in the amount of $300,518.75 for City wells 21."
+  - "The Contractor and the authorized employees, agents, and subcontractors of the Contractor shall comply with all applicable safety laws and building and construction codes, including the provisions of Chapter 1 of the Power System Operations Manual, entitled Power System Switching Procedure, and the "
+  - "One megawatt hour of renewable energy is equal to one REC. 3.5 Retirement:"
+  - "Army Corps of Engineers (CORPS) hydropower facilities during the preceding calendar year will be allocated in the ratio of one (1) REC to one (1) megawatt hour (MWh) generated."
+  - "The City of Fremont Department of Utilities has conducted multiple studies to evaluate the electrical generation, water and natural gas needs of Fremont both short term and long term."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-03-10, agenda: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_03102026-1975
+  - Leads named: Switch, switch
+  - "Consider Contract with Fremont Electric for the Supply and Installation of Two Emergency Backup Generators 11."
+  - "Consider Affirming the Emergency Declaration for Repairs to Combustion Turbine (50T) and Associated Equipment. 12."
+  - "Dan Reznicek, Power Plant Supt.;"
+  - "The Contractor and the authorized employees, agents, and subcontractors of the Contractor shall comply with all applicable safety laws and building and construction codes, including the provisions of Chapter 1 of the Power System Operations Manual, entitled Power System Switching Procedure, and the "
+  - "One megawatt hour of renewable energy is equal to one REC. 3.5 Retirement:"
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-01-27, agenda: January 27, 2026 City Council Regular Meeting (Location: 400 E Military Ave, Fremont, NE 68025), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_01272026-1960
+  - Leads named: Facebook, SWITCH, Switch, aligned, switch
+  - "Resolution 2026-022 authorizing a 3-year Technical Support Service Agreement with IDS for LDW Power Plant Control Systems in the amount of $100,000 per year 14."
+  - "Social Media Stats 2023 2024 2025 Visits Reach New Follows 0 1000000 2000000 3000000 4000000 5000000 6000000 7000000 City staff primarily use Facebook and Instagram for social media outreach."
+  - "The reach of these DRAFT platforms continues to grow each year (Facebook statistics are provided here)."
+  - "These stats reflect the City of Fremont Facebook page (not other departments like the Keene Memorial Library or Police Department)."
+  - "Major Upgrades DRAFT Rolled out Windows 11 and completed lifecycle replacement of computers, mobile devices, and network switches."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-01-27, agenda: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_01272026-1961
+  - Leads named: switch
+  - "Wright Power Plant Control Systems 8."
+  - "Dan Reznicek, Power Plant Supt.; and Patty Hernandez, Grant Asst."
+  - "Wright (LDW) Power Plant Chemical Supply Reznicek gave overview."
+  - "Dan Reznicek, Power Plant Superintendent DATE:"
+  - "IDS (Industrial Design Solutions) Technical Service Agreement for LDW Power Plant Control System Recommendation:"
+- City of Fremont council and utilities (Lon Wright Power Plant), 2025-11-25, agenda: November 25, 2025 Regular City Council Meeting (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_11252025-1939
+  - Leads named: aligned, switch
+  - "Resolution 2025-292 awarding contract to HPI to perform a Combustion Inspection and #2 Bearing Inspection at the Derril G."
+  - "Marshall Generating Station in the amount of $556,324.62 Motion made by Jensen, seconded by Lathrop authorizing Staff to sign the Northern Natural Gas, Right of First Refusal Notice, extending contract 111012 (100,000 Dth Storage) for 5-years with rollover rights at NNG tariff rate."
+  - "(a) A thorough assessment of the Contracting Agency’s health priorities and a tailored health proﬁle aligned with the Contracting Agency’s mission."
+  - "May not be disclosed to any third party without written consent Supplement HELM WILL PROVIDE THE FOLLOWING FOR THE BUILDING MECHANICAL SYSTEM(S) • Perform (2) Biannual Operational Inspections - Spring/Fall o all Equipment (Please refer to asset List) • Perform (1) - Annual Boiler Combustion testing "
+  - "Adjust and lubricate linkages as necessary • Inspect and clean combustion air passages • Test operation of gas pressure regulator and adjust setting if necessary • Clean, test and inspect sight glasses, valves, fittings, drains and controls • Inspect ignition and pilot assembly."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2025-11-12, agenda: November 12, 2025 Regular City Council Meeting (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_11122025-1933
+  - Leads named: Switch, aligned, switch
+  - "Resolution 2025-292 awarding contract to HPI to perform a Combustion Inspection and #2 Bearing Inspection at the Derril G."
+  - "Marshall Generating Station in the amount of $556,324.62 ADJOURNMENT Agenda posted at the Municipal Building on November 5, 2025 and online at www.fremontne.gov."
+  - "Dan Reznicek, Power Plant Superintendent Ryon Palmer, Fleet Manager DATE:"
+  - "The Lon D Wright (LDW) Power Plant has budgeted funds to lease a Skid Steer for use by our staff."
+  - "WHEREAS, the Lon D Wright (LDW) Power Plant has budgeted funds to lease a Cat 265 Skid Steer for use by Staff."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2025-10-28, agenda: October 28, 2025 Regular City Council Meeting (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_10282025-1929
+  - Leads named: Facebook, SWITCH, Switch, aligned, switch
+  - "The purpose of the district is to accommodate heavy industrial production and processing; concentrate high intensity industrial uses in key locations as identified by the Comprehensive Plan with access to transportation; attract potential employment generating development; and encourage separation f"
+  - "The following types of associated ancillary equipment are not included in the calculation of equipment volume: electric meter, concealment elements, telecommunications demarcation box, ground-based enclosures, grounding equipment, power transfer switch, cut-off switch, and vertical cable runs for th"
+  - "A sign or portion thereof on which the copy or symbols change, either manually by means of placement of letters or symbols on a panel mounted in or on a track system, or electrically activated by means of remote electrically energized on-off switching combinations of alphabetic or pictographic compo"
+  - "As it relates to local street specifications, a street is characterized as a roadway aligned in either a north-south direction, or an east-west direction, conforming to the appropriate address gridline."
+  - "A group of devices, such as a wind charger or wind turbine, which converts wind to a form of usable energy."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2025-10-28, agenda: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_10282025-1930
+  - Leads named: SWITCH, Switch, switch
+  - "Consider Affirming the Emergency Declaration for Repairs to the U8 Generator, Turbine, Boiler, and Associated Equipment Shanahan gave overview and answered questions."
+  - "This is a change order to quote 13557 for the changing of parts on network switches, crediting back Grandstream devices, adding video decoders and cabling and changing out fiber connectors."
+  - "Prime will:  Returning (2) Altronix Netway4 Network enclosures.  Replacing the Netway4 enclosures with a locking NEMA rated enclosure that will house a new switches and power supplies.  Returning the PBX and (2) Grandstream phones.  Replacing them with (2) Axis Video decoders."
+  - "Minimum requirements: - 2 ports per Server (1 for iDrac, 1 for Security Network) - 1 port per Workstation - 1 port per Camera - 1 port per Network Master Controller - 1 port per Network Door Controller - 1 port per Intercom Device - 1 port per PBX - 1 port per Network IO Device - 1 port per Alarm De"
+  - "This includes but is not limited to cabling and cabling termination, network switch and router configurations, network architecture, network backbone, servers, workstations, and any other components of the network infrastructure."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2025-10-14, agenda: October 14, 2025 Regular City Council Meeting (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_10142025-1922
+  - Leads named: aligned
+  - "Resolution 2025-262 affirming the Emergency Declaration by the Mayor and Utility General Manager for expenses exceeding the spending limit for Power Plant Unit 8 18."
+  - "If DHS/FEMA, in its sole discretion, determines that the grant program is not aligned to either the DHS Strategic Plan, the FEMA Strategic Plan, or successor policies or documents; v."
+  - "Affirming Emergency Declaration for Repairs to U8 Generator, Turbine and Boiler and associated equipment."
+  - "Wright (LDW) Staff shut down Unit 8 (U8) for the scheduled generator rewind, turbine valve inspection and boiler inspection."
+  - "Wright Unit 8 Generator, Turbine, Boiler and Associated Equipment WHEREAS, on September 16, 2025 Lon D."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2025-09-30, agenda: September 30, 2025 Board of Equalization and Regular City Council Meeting (Location: Municipal Bldg, 2nd Fl, 400 E Milit, https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_09302025-1910
+  - Leads named: aligned
+  - "The developer has aligned the project to assist in addressing the shortage of affordable workforce housing lots in Fremont."
+  - "The First Street storm sewers drain into the stream/creek flowing past the power plant and, notably the storm drainage along the railroad will flow as it has to the southeast."
+  - "Resolution 2025-236 authorizing HDR to perform engineering services for the ash water line replacement at the Lon D Wright Power Plant in the amount of $140,900 20."
+  - "Regular full-time employee (excluding power plant shift workers whose work week may vary) is one who is scheduled to work a minimum of 40 hours per week (except for approved leaves) for 12 months per year."
+  - "If a shift power plant supervisor requests to take vacation or sick leave after working the first eight hours of a scheduled holiday, the leave shall be at straight time unless it occurs on a holiday that is the fourth day of a scheduled 48 hour week."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2025-09-09, agenda: September 9, 2025 City Council Meeting (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_09092025-1907
+  - Leads named: aligned, switch
+  - "Resolution 2025-236 authorizing HDR to perform engineering services for the ash water line replacement at the Lon D Wright Power Plant in the amount of $140,900 20."
+  - "The developer has aligned the project to assist in addressing the shortage of affordable workforce housing lots in Fremont."
+  - "The First Street storm sewers drain into the stream/creek flowing past the power plant and, notably the storm drainage along the railroad will flow as it has to the southeast."
+  - "Resolution 2025-211 authorizing the purchase of three pad mounted switchgears in the amount of $77,802.12 14."
+  - "Dan Reznicek, Power Plant Superintendent DATE:"
+- City of Fremont council and utilities (Lon Wright Power Plant), 2025-08-26, agenda: August 26, 2025 Regular City Council Meeting (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_08262025-1903
+  - Leads named: Switch, switch
+  - "Resolution 2025-211 authorizing the purchase of three pad mounted switchgears in the amount of $77,802.12 14."
+  - "Three Pad Mounted Switchgears Recommendation:"
+  - "Approve Resolution 2025-211 authorizing the purchase of three pad mounted switchgears in the amount of $77,802.12 Background:"
+  - "This is a request to purchase three pad mounted switchgears to restock inventory and ensure availability."
+  - "Below is the pricing for Three Pad Mounted Switchgear from bidders:"
+- City of Fremont council and utilities (Lon Wright Power Plant), 2025-08-26, agenda: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_08262025-1904
+  - Leads named: Switch, switch
+  - "Wright (LDW) Power Plant 10."
+  - "Dan Reznicek, Power Plant Supt.;"
+  - "Consider Purchase of Three Pad Mounted Switchgears from Border States Kavan gave overview and answered questions."
+  - "Moved by Member Wilson and Seconded by Member Bolton to recommend to City Council to authorize the purchase of three pad mounted switchgears from Boder States."
+  - "It was determined the best option was a pressure increase from Town Border Station 1A (TBS1A) to Derril Marshall Power Generation facility."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2025-08-12, agenda: August 12, 2025 Community Development Agency and Regular City Council Meeting (Location: Municipal Bldg, 2nd Fl, 400 E M, https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_08122025-1891
+  - Leads named: switch
+  - "All applications for approval of a CMRS facility, meaning any use of property for towers, antennas, equipment and equipment shelter(s) or cabinets employed in reception, switching, or transmission of wireless telecommunication services, including but not limited to, paging, enhanced specialized mobi"
+- City of Fremont council and utilities (Lon Wright Power Plant), 2025-08-12, agenda: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_08122025-1893
+  - Leads named: Switch, switch
+  - "Consider Purchase of Three Pad Mounted Switchgears from Border States 8."
+  - "Dan Reznicek, Power Plant Supt.;"
+  - "Three Pad Mounted Switchgears Recommendation:"
+  - "Recommend to City Council to approve purchase of three pad mounted switchgears."
+  - "This is a request to purchase three pad mounted switchgears to restock inventory and ensure availability."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2025-08-12, minutes: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Minutes/_08122025-1893
+  - Leads named: Switch, switch
+  - "Dan Reznicek, Power Plant Supt.;"
+  - "Consider Purchase of Three Pad Mounted Switchgears from Border States Kavan gave overview and answered questions."
+  - "Moved by Member Wilson and Seconded by Member Bolton to recommend to City Council to authorize the purchase of three pad mounted switchgears from Boder States."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2025-07-21, packet: July 21, 2025 Planning Commission Agenda Packet, https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_07212025-1882
+  - Leads named: Aligned, aligned, switch
+  - "All applications for approval of a CMRS facility, meaning any use of property for towers, antennas, equipment and equipment shelter(s) or cabinets employed in reception, switching, or transmission of wireless telecommunication services, including but not limited to, paging, enhanced specialized mobi"
+  - "Left + Aligned at: components. 0.25" + Indent at: 0.5" 5.3."
+  - "Left + Aligned at: 0.86" + Indent at: 1.11" 3."
+  - "Left + Aligned at: 1.06" + Indent at: 1.31" [1] No sign shall be placed in a manner which blocks points of ingress or egress, within any pedestrian circulation system, or within a clear sight triangle as detailed in Section 11-606:"
+  - "A sign or portion thereof on which the copy or symbols change, either manually by means of placement of letters or symbols on a panel mounted in or on a track system, or electrically activated by means of remote electrically energized on-off switching combinations of alphabetic or pictographic compo"
+- City of Fremont council and utilities (Lon Wright Power Plant), 2025-06-24, agenda: June 24, 2025 Board of Equalization and Regular City Council Meeting (Location: Municipal Bldg, 2nd Fl, 400 E Military A, https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_06242025-1872
+  - Leads named: aligned, switch
+  - "The purpose of the district is to accommodate heavy industrial production and processing; concentrate high intensity industrial uses in key locations as identified by the Comprehensive Plan with access to transportation; attract potential employment generating development; and encourage separation f"
+  - "The following types of associated ancillary equipment are not included in the calculation of equipment volume: electric meter, concealment elements, telecommunications demarcation box, ground-based enclosures, grounding equipment, power transfer switch, cut-off switch, and vertical cable runs for th"
+  - "A sign or portion thereof on which the copy or symbols change, either manually by means of placement of letters or symbols on a panel mounted in or on a track system, or electrically activated by means of remote electrically energized on-off switching combinations of alphabetic or pictographic compo"
+  - "Large-scale facilities serving the entire city or region, such as microwave substations, radio/television antennas, 230-kv power transmission lines, natural gas transmission lines, water storage tanks and reservoirs, major water transmission lines or sewer collectors and interceptors over 30 inches "
+  - "Moderate scale facilities serving a subarea of the city, including power lines, water transmission lines, wireless base stations, sewer collectors and pump stations, sub-regional switching stations (115 kv), and similar structures."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2025-06-10, agenda: June 10, 2025 Formal City Council Study Session and Regular City Council Meeting (Location: Municipal Bldg, 2nd Fl, 400 , https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_06102025-1862
+  - Leads named: Facebook
+  - "Active presence on Instagram, Facebook, and TikTok to showcase live events, food trucks, and special promotions.  Influencer Collaborations:"
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6782, https://www.oppd.com/media/321762/2026-10-oct-resolution-6782-tou-residential-rate-pilot.pdf
+  - Leads named: Switch, switch
+  - "This charge covers costs to maintain infrastructure, such as power plants and transmission lines, whose sizing must meet all of OPPD’s Customers’ maximum usage year-round."
+  - "Effective 01/01/2026 Resolution No. 6743 8 Return to Table of Contents DEFINITIONS Auxiliary Generating Unit A Customer operated generating unit that is used only to provide standby power to replace power normally supplied by a Primary Generating Unit."
+  - "Effective 01/01/2026 Resolution No. 6743 9 Return to Table of Contents Emergency Generating Unit A Customer-operated generating unit that is normally only used during an outage of the Electric Service from OPPD, for testing, or during curtailment by a Curtailable Customer."
+  - "Primary Generating Unit A Customer-operated generating unit used to supply electrical Load within the Customer’s facility, which operates in parallel to OPPD’s system, and is not an Emergency Generating Unit."
+  - "Standby Service Service to supply electrical energy to serve a Customer’s Load that is usually served by the Customer’s generating unit."
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6785, https://www.oppd.com/media/321765/2026-10-oct-resolution-6785-sd-13-stakeholder-outreach-and-engagement.pdf
+  - Leads named: Facebook
+  - "Total: 109,119 (+6%) operational transparency. • Facebook: 41,683 (+13.1%) • Major milestones reliably • LinkedIn: 38,049 (+3.4%) activate our audience, • Instagram: 1,429 (+9.7%) driving top impressions and • X (Twitter): 27,958 (-0.2%) strong video performance."
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6767, https://www.oppd.com/media/321584/2026-5-may-resolution-6767-update-to-service-regulations.pdf
+  - Leads named: Switch, switch
+  - "This charge covers costs to maintain infrastructure, such as power plants and transmission lines, whose sizing must meet all of OPPD’s Customers’ maximum usage year-round."
+  - "Effective 01/01/2026 Resolution No. 6743 8 Return to Table of Contents DEFINITIONS Auxiliary Generating Unit A Customer operated generating unit that is used only to provide standby power to replace power normally supplied by a Primary Generating Unit."
+  - "Effective 01/01/2026 Resolution No. 6743 9 Return to Table of Contents Emergency Generating Unit A Customer-operated generating unit that is normally only used during an outage of the Electric Service from OPPD, for testing, or during curtailment by a Curtailable Customer."
+  - "Primary Generating Unit A Customer-operated generating unit used to supply electrical Load within the Customer’s facility, which operates in parallel to OPPD’s system, and is not an Emergency Generating Unit."
+  - "Standby Service Service to supply electrical energy to serve a Customer’s Load that is usually served by the Customer’s generating unit."
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6755, https://www.oppd.com/media/321543/2026-4-apr-resolution-6755-standing-committee-annual-charter-review-revisions-and-non-substantive-board-policy-updates.pdf
+  - Leads named: aligned
+  - "Registration fees for events or meetings aligned with utility governance, industry education, or strategic planning. • Director Development:"
+  - "Facilities and control systems necessary for operating an interconnected electric energy transmission network (or any portion thereof) and electric energy from generating facilities needed to maintain transmission system reliability. 31 OMAHA PUBLIC POWER DISTRICT Category:"
+  - "Registration fees for events or meetings aligned with utility governance, industry education, or strategic planning.  Director Development:"
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6729, https://www.oppd.com/media/321042/2025-9-sept-resolution-6729-gp-14-board-expense-reimbursement-refinement.pdf
+  - Leads named: aligned
+  - "Registration fees for events or meetings aligned with utility governance, industry education, or strategic planning. • Director Development:"
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6712, https://www.oppd.com/media/320842/2025-6-jun-resolution-6712-sd2-rates-monitoring-report.pdf
+  - Leads named: aligned
+  - "Illinois, Indiana, Iowa, Kansas, Missouri, Nebraska, and South Dakota **In 2023, EIA shifted Data Centers and Crypto (261M) from Industrial to Commercial ¹ OPPD Cents/kWh ² OPPD Percentage below Regional Average 7 SD–2:"
+  - "Illinois, Indiana, Iowa, Kansas, Missouri, Nebraska, and South Dakota **In 2023, EIA shifted Data Centers and Crypto (261M) from Industrial to Commercial ***From 2018 – 2022, OPPD included Data Centers and Crypto (261M) in Industrial ¹ OPPD Cents/kWh 8 ² OPPD Percentage below Regional Average SD–2:"
+  - "RATES Cost Assignment Across & Within Classes Equitably assign costs across and within all customer classes. • Equitable assignment of costs within rate classes is dependent on rate structure, metering technology, and customer homogeneity. • 2023 Rate Action aligned cost recovery to the COSS in supp"
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6715, https://www.oppd.com/media/320845/2025-6-jun-resolution-6715-declining-block-rates-and-energy-management-credit-removal.pdf
+  - Leads named: Switch, switch
+  - "This charge covers costs to maintain infrastructure, such as power plants and transmission lines, whose sizing must meet all of OPPD’s Customers’ maximum usage year-round."
+  - "Effective 01/01/2025 Resolution No. 6683 7 Return to Table of Contents DEFINITIONS Auxiliary Generating Unit A Customer operated generating unit that is used only to provide standby power to replace power normally supplied by a Primary Generating Unit."
+  - "Effective 01/01/2025 Resolution No. 6683 8 Return to Table of Contents Emergency Generating Unit A Customer-operated generating unit that is normally only used during an outage of the Electric Service from OPPD, for testing, or during curtailment by a Curtailable Customer."
+  - "Primary Generating Unit A Customer-operated generating unit used to supply electrical Load within the Customer’s facility, which operates in parallel to OPPD’s system, and is not an Emergency Generating Unit."
+  - "Standby Service Service to supply electrical energy to serve a Customer’s Load that is usually served by the Customer’s generating unit."
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6718, https://www.oppd.com/media/320848/2025-6-jun-resolution-6718-ami-opt-out-service-charge.pdf
+  - Leads named: Switch, switch
+  - "This charge covers costs to maintain infrastructure, such as power plants and transmission lines, whose sizing must meet all of OPPD’s Customers’ maximum usage year-round."
+  - "Effective 01/01/2025 Resolution No. 6683 7 Return to Table of Contents DEFINITIONS Auxiliary Generating Unit A Customer operated generating unit that is used only to provide standby power to replace power normally supplied by a Primary Generating Unit."
+  - "Effective 01/01/2025 Resolution No. 6683 8 Return to Table of Contents Emergency Generating Unit A Customer-operated generating unit that is normally only used during an outage of the Electric Service from OPPD, for testing, or during curtailment by a Curtailable Customer."
+  - "Primary Generating Unit A Customer-operated generating unit used to supply electrical Load within the Customer’s facility, which operates in parallel to OPPD’s system, and is not an Emergency Generating Unit."
+  - "Standby Service Service to supply electrical energy to serve a Customer’s Load that is usually served by the Customer’s generating unit."
+- OPPD committee meeting schedule and minutes, date not shown, record: SD-13: Stakeholder Outreach and Engagement Monitoring Report, https://www.oppd.com/media/321755/2026-10-oct-sd-13-stakeholder-outreach-and-engagement-monitoring-report.pdf
+  - Leads named: Facebook
+  - "Total: 109,119 (+6%) operational transparency. • Facebook: 41,683 (+13.1%) • Major milestones reliably • LinkedIn: 38,049 (+3.4%) activate our audience, • Instagram: 1,429 (+9.7%) driving top impressions and • X (Twitter): 27,958 (-0.2%) strong video performance."
+- OPPD board workshops (Integrated System Plan), date not shown, record: Board Policy Binder, https://www.oppd.com/media/317195/oppd-board-policy-binder.pdf
+  - Leads named: aligned
+  - "Registration fees for events or meetings aligned with utility governance, industry education, or strategic planning. • Director Development:"
+  - "Facilities and control systems necessary for operating an interconnected electric energy transmission network (or any portion thereof) and electric energy from generating facilities needed to maintain transmission system reliability. 31 OMAHA PUBLIC POWER DISTRICT Category:"
+- NPPD monthly board presentations (Princeton Road Station, Beatrice, new generation updates), date not shown, record: may-2026: 2026 Bond Financing, https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/May1.pdf
+  - Leads named: aligned
+  - "As the 3/10/2026 pricing date $18.8 - neared, we 3/23/2026 decided to move $14.9 - ahead with the 4/1/2026 refunding, and $16.9 - actual refunding 4/9/2026 savings aligned $20.8 - closely with the 4/21/2026 estimate from early March! 8 The Team: 2026 Bonds Senior Manager • BofA Securities NPPD Team:"
+- NPPD monthly board presentations (Princeton Road Station, Beatrice, new generation updates), date not shown, record: august-2025: Video Transcript, https://docs.nppd.com/FileDownload.aspx?Filename=Board/2025/August25Transcript.pdf
+  - Leads named: aligned
+  - "This is directly aligned with areas measured within the MSR survey, as we want to be our customers’ partner of choice for years to come."
+- NPPD monthly board presentations (Princeton Road Station, Beatrice, new generation updates), date not shown, record: july-2025-special-board-meeting: Video Transcript, https://docs.nppd.com/FileDownload.aspx?Filename=Board/2025/July25SpecialTranscript.pdf
+  - Leads named: aligned
+  - "It is how we serve and deliver on accountability and show Nebraska that we are aligned."
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, record: A. Solar Hosting Capacity Maps, https://www.les.com/sites/default/files/Board%20Meeting%20Items/2026/November/5A-Generation-Hosting-Capacity-Full-Board.pdf
+  - Leads named: Switch
+  - "Generation Hosting Capacity Analysis System Limiters Thermal Protection Voltage/Power Quarlity Reliability • Substation • Pst / Flicker • Reduced relay • Unintentional • Primary • Steady reach Island Conductor State • Sympathetic • Operational • Service Voltage tripping Flexibility Transformer • Sub"
+- NMPP Energy and MEAN board and committee meetings (2027 integrated resource plan), date not shown, record: Benefits of Public Power, https://www.publicpower.org/system/files/documents/Get%20To%20Know%20Public%20Power_ebook_final.pdf
+  - Leads named: Facebook
+  - "SHARE PUBLIC POWER BENEFITS ON YOUR SOCIAL MEDIA You can start by liking and sharing Facebook, Twitter, Instagram, or LinkedIn posts from our utility and from the American Public Power Association at least once a week."
+- City of Grand Island council agenda packets (Platte, C W Burdick, Whelan), date not shown, packet: Packet, https://d3n9y02raazwpg.cloudfront.net/grand-island/2e8b5f28-b9bb-11f0-a7da-005056a89546-a05e12d0-f284-4d60-ae86-9e24f5240981-1770754087.pdf
+  - Leads named: Facebook, Tallgrass, aligned, facebook
+  - "Social media posts via Grand Island Public Works Department’s Facebook and X (formerly Twitter) were placed on November 19, December 10, December 12, and December 22, 2025 and January 8, 2026."
+  - "(308) 385-5432 ∙ www.grand-island.com Page A-4 14 Page A-5 15 Page A-6 16 Social Media (Facebook) - English Social Media (Facebook) - English Launch Content Graphic Date 11/19/2025 Mark your calendar for Thursday, December 11!"
+  - "For more information, visit the project website: www.GI2050.com 1 Page A-7 17 Social Media (Facebook) - English 12/12/2025 Last night’s Public Meeting was a success!"
+  - "Comments will be accepted through January 12, 2026. 2 Page A-8 18 Social Media (Facebook) - English 1/8/2026 NEXT MONDAY, January 12 is the last day to provide comments on the draft 2050 LRTP!"
+  - "Your voice matters! 3 Page A-9 19 Social Media (Facebook) - Spanish Social Media (Facebook) - Spanish Launch Content Graphic Date 11/19/2025 ¡Anota la fecha: jueves 11 de diciembre!"
+- City of Grand Island council agenda packets (Platte, C W Burdick, Whelan), date not shown, packet: Packet, https://d3n9y02raazwpg.cloudfront.net/grand-island/1488b476-b9bb-11f0-a7da-005056a89546-a05e12d0-f284-4d60-ae86-9e24f5240981-1769619210.pdf
+  - Leads named: Facebook, Tallgrass, aligned, facebook
+  - "Social media posts via Grand Island Public Works Department’s Facebook and X (formerly Twitter) were placed on November 19, December 10, December 12, and December 22, 2025 and January 8, 2026."
+  - "(308) 385-5432 ∙ www.grand-island.com Page A-4 14 Page A-5 15 Page A-6 16 Social Media (Facebook) - English Social Media (Facebook) - English Launch Content Graphic Date 11/19/2025 Mark your calendar for Thursday, December 11!"
+  - "For more information, visit the project website: www.GI2050.com 1 Page A-7 17 Social Media (Facebook) - English 12/12/2025 Last night’s Public Meeting was a success!"
+  - "Comments will be accepted through January 12, 2026. 2 Page A-8 18 Social Media (Facebook) - English 1/8/2026 NEXT MONDAY, January 12 is the last day to provide comments on the draft 2050 LRTP!"
+  - "Your voice matters! 3 Page A-9 19 Social Media (Facebook) - Spanish Social Media (Facebook) - Spanish Launch Content Graphic Date 11/19/2025 ¡Anota la fecha: jueves 11 de diciembre!"
+- City of Grand Island council agenda packets (Platte, C W Burdick, Whelan), date not shown, packet: Packet, https://d3n9y02raazwpg.cloudfront.net/grand-island/1249b01c-7f6c-11ef-ab4b-005056a89546-a05e12d0-f284-4d60-ae86-9e24f5240981-1764013307.pdf
+  - Leads named: Tallgrass, aligned
+  - "Tallgrass Interstate Gas Transmission 165 trains passing through daily, served primarily by the following operators:"
+  - "Within Hall County, there are Means to Work Hall County Island Nebraska roughly 93 miles of natural gas pipeline, all operated by the Tallgrass Interstate Gas Transmission."
+  - "Alternative Fuels Data Center:"
+  - "The U.S. electric bus fleet increased by 12% from the year 2022 can help reduce the occurrence of vehicular crashes while improving to 2023 as shown in Table 19.However, most transit bus fleets today are system operations through the sharing and analysis of data in real time, still powered by intern"
+  - "Toolbox of Strategies ꞏ CRANE’s 2023 Transit Development Plan ꞏ City of Grand Island’s 2025 Parks and Recreation Master Plan Once the list of multi-modal alternatives was developed, these projects were evaluated against the 2050 LRTP’s goal areas and objectives to assess how well each alternative al"
+- City of Grand Island council agenda packets (Platte, C W Burdick, Whelan), date not shown, packet: Packet, https://d3n9y02raazwpg.cloudfront.net/grand-island/ce53bd3f-8fc1-11ee-a93d-0050569183fa-a05e12d0-f284-4d60-ae86-9e24f5240981-1708366974.pdf
+  - Leads named: Facebook, Switch, facebook
+  - "As of this update of the Public Participation Plan, Facebook is being used to elicit public comments on documents during public comment opportunities."
+  - "This social networking site can be accessed by clicking the Facebook icon on the GIAMPO’s homepage or by visiting, www.facebook.com/GI.PublicWorks."
+  - "St Plum Rd n rth Swan Ln Pier Dr Carey Ra venwood rs c hn 11/22/2011 Pl Mo Linden Ave Lin Meves cA Ave dy Prairie Ridge ie h Cla sh Switchgrass Cir Ma St Shady Clar ence St Lake ck D hn Ord."
+- City of Grand Island council agenda packets (Platte, C W Burdick, Whelan), date not shown, packet: Packet, https://d3n9y02raazwpg.cloudfront.net/grand-island/c0381af5-c1d2-11ee-8fe8-0050569183fa-a05e12d0-f284-4d60-ae86-9e24f5240981-1707142948.pdf
+  - Leads named: Switch
+  - "St eh Plum Rd n r th Swan Ln Pier Dr Carey Ra venwood rs c 11/22/2011 Pl Mo Linden Ave Lin Meves c A Ave dy Prairie Ridge ie nck C la h sh Switchgrass Cir Ma St Shady D Clar ence St hn Lake Ord."
+
+## Other power or data center mentions
+
+- City of Papillion council and planning commission (Meta and Google data center campuses), 2026-09-01, minutes: PDF, https://www.papillion.org/AgendaCenter/ViewFile/Minutes/_09012026-626
+  - "OTHER FUNDS As with previous years, the Recreation Department includes the Papillion Landing and Fieldhouse complex, along with nonrevenue generating recreation programs, such as the Farmers Market, community activities, kid day camps, the race series, Wage community events and movies at SumTur Amph"
+  - "The non- revenue generating programs of the Recreation Department are budgeted through the General Fund at approximately$ 1, 223, 590."
+- City of Papillion council and planning commission (Meta and Google data center campuses), 2026-04-29, minutes: PDF, https://www.papillion.org/AgendaCenter/ViewFile/Minutes/_04292026-608
+  - "This approach is gaining popularity across the country and is a new development for the local area, generating excitement."
+  - "Jobeun stated that they amended the permitted uses for a specific lot to allow a fire station and updated the list to include administration, college and university facilities, postal facilities, safety services, business or trade schools, data centers, and garden centers."
+- City of Papillion council and planning commission (Meta and Google data center campuses), 2025-09-02, minutes: PDF, https://www.papillion.org/AgendaCenter/ViewFile/Minutes/_09022025-578
+  - "OTHER FUNDS As with previous years, the Recreation Fund includes the Papillion Landing and Fieldhouse complex, along with non- revenue generating recreation programs, such as the Farmers Market, community activities, kid day camps, the race series, community events and movies at SumTur Amphitheatre,"
+  - "The non- revenue generating programs of the Recreation Department are budgeted through the General Fund at approximately$ 964, 230."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-10-27, minutes: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Minutes/_10272026-2089
+  - "Dan Reznicek, Power Plant Supt;"
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-10-13, agenda: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_10132026-2084
+  - "Dan Reznicek, Power Plant Supt.;"
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-09-29, agenda: September 29, 2026 Regular City Council Meeting Agenda (Location: Council Chambers, 2nd Floor, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_09292026-2079
+  - "Primary airports with scheduled, non-subsidized, commercial service are eligible to receive up to $250,000 allocation in state aid per year in recognition of the substantial economic impact these facilities have in generating the funds used to provide state grants."
+  - "Dan Reznicek, LDW Power Plant Superintendent DATE:"
+  - "Wright Power Plant Recommendation:"
+  - "Mobilization in and out, install new cables, and cable terminations from Generator breaker to substation uprights."
+  - "RESOLUTION NO. 2026-259 A Resolution of the City Council of the City of Fremont, Nebraska, authorizing the Mayor to sign the contract with IES for Unit 6 & 7 Generator Power Cables at Lon D Wright Power Plant in the amount of approximately $193,902.70."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-09-29, agenda: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_09292026-2080
+  - "Dan Reznicek, Power Plant Supt.;"
+  - "Dan Reznicek, LDW Power Plant Superintendent DATE:"
+  - "Wright Power Plant Recommendation:"
+  - "Mobilization in and out, install new cables, and cable terminations from Generator breaker to substation uprights."
+  - "Wright Power Plant had previously experienced failure in U6 Generator power cables to the substation; and, WHEREAS LDW issued RFQ’s to replace the cables for Unit 6 & 7 to prevent future failure; and, WHEREAS, RFQ’s were evaluated and IES was determined to be the lowest cost qualified contractor; an"
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-09-29, minutes: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Minutes/_09292026-2080
+  - "Dan Reznicek, Power Plant Supt.;"
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-09-08, agenda: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_09082026-2069
+  - "Dan Reznicek, Power Plant Supt.;"
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-09-08, minutes: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Minutes/_09082026-2069
+  - "Dan Reznicek, Power Plant Supt.;"
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-08-25, agenda: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_08252026-2063
+  - "Dan Reznicek, Power Plant Supt.;"
+  - "Based on the IRP, Fremont City Council authorized an additional study to determine the size of units needed, evaluate types of generating unit technology, evaluate condition of existing generation fleet, and evaluate current and future load growth estimates."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-08-25, minutes: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Minutes/_08252026-2063
+  - "Dan Reznicek, Power Plant Supt.;"
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-08-11, agenda: August 11, 2026 Regular City Council Meeting (Location: Council Chambers, 2nd Floor, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_08112026-2054
+  - "Further, people who patronize a business for food and drinking places purposes within the City and the areas within the corporate limits of the same are exercising a privilege and generating revenue subject to taxation."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-08-11, agenda: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_08112026-2055
+  - "Dan Reznicek, Power Plant Supt.;"
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-08-11, minutes: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Minutes/_08112026-2055
+  - "Dan Reznicek, Power Plant Supt.;"
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-07-28, minutes: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Minutes/_07282026-2049
+  - "Dan Reznicek, Power Plant Supt.;"
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-07-14, agenda: July 14, 2026 Regular City Council Meeting (Location: Council Chambers, 2nd Floor, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_07142026-2040
+  - "Wright Power Plant (Units 6, 7, 8) Derril G."
+  - "Marshall Combustion Gas Turbine, Solar Array 1 and 2, Cottonwood Wind Facility and Western Area Power Authority purchase power agreement."
+  - "Below are examples of projects in the CIP and separately approved by City Council.  OPPD/NPPD/FDU Transformer Replacement $6,000,000 anticipated in-service fall of 2027  Future Generation Project  Replacement Transformers at Substations  Advanced Meter Infrastructure In addition to CIP projects,"
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-07-14, agenda: Utility and Infrastructure Board Agenda and Backup (PDF), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_07142026-2041
+  - "Dan Reznicek, Power Plant Supt.;"
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-07-14, minutes: Utility and Infrastructure Board Agenda and Backup (PDF), https://www.fremontne.gov/AgendaCenter/ViewFile/Minutes/_07142026-2041
+  - "Dan Reznicek, Power Plant Supt.;"
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-06-30, minutes: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Minutes/_06302026-2038
+  - "Dan Reznicek, Power Plant Supt.;"
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-06-09, agenda: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_06092026-2007
+  - "Dan Reznicek, Power Plant Supt.; and Cari Hoffart, Street Supt."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-06-09, minutes: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Minutes/_06092026-2007
+  - "Dan Reznicek, Power Plant Supt.; and Mark Jensen, City Council Liaison."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-05-26, agenda: May 26, 2026 Community Development Agency and Regular City Council Meeting (Location: Council Chambers, 2nd Floor, 400 E, https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_05262026-2004
+  - "Wright Power Plant water transport lines in the amount of $15,139 13."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-05-26, agenda: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_05262026-2005
+  - "Dan Reznicek, Power Plant Supt.; and Gary Ogden, Gas System Supt."
+  - "Consider Amendment with HDR Engineering services in connection with LDW Power Plant Allen gave overview and answered questions."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-05-26, minutes: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Minutes/_05262026-2005
+  - "Dan Reznicek, Power Plant Supt.; and Cari Hoffart, Street Supt."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-05-12, minutes: May 12, 2026 Regular City Council Meeting (Location: Council Chambers, 2nd Floor, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Minutes/_05122026-1997
+  - "Wright Power Plant water transport lines in the amount of $15,139 13."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-05-12, minutes: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Minutes/_05122026-1998
+  - "Dan Reznicek, Power Plant Supt.; and Gary Ogden, Gas System Supt."
+  - "Consider Amendment with HDR Engineering services in connection with LDW Power Plant Allen gave overview and answered questions."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-04-28, agenda: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_04282026-1995
+  - "Dan Reznicek, Power Plant Supt.;"
+  - "Dan Reznicek, Power Plant Superintendent DATE:"
+  - "Lon D Wright Power Plant Unit 8 Boiler Chemical Clean Recommendation:"
+  - "Unit 8 (U8) is the largest steam generating unit at the Lon D Wright (LDW) facility."
+  - "Wright Power Plant Department of Utilities City of Fremont, NE 2026 110 of 326 Agenda Item 12 Contract Specifications For Unit #8 Boiler Chemical Cleaning At the Lon D."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-04-14, agenda: April 14, 2026 Regular City Council Meeting (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_04142026-1985
+  - "Resolution 2026-094 authorizing the Mayor to sign the contract with HPI for Turbine and Generator Inspection for Unit 7 at the Lon D."
+  - "Wright Generating Station in the amount of $591,604.64 21."
+  - "Fuel expenditures declined due to lower coal purchases and operational adjustments related to generating unit maintenance, although purchased power and other operating costs increased due to inflationary pressures, scheduled maintenance activities, and unscheduled repair activities."
+  - "In 2016, the Electric Department entered into a power purchase agreement with Cottonwood Wind Project, LLC for power from a single wind energy facility of approximately 40 MW effective December 5, 2016 through December 5, 2041."
+  - "Wright Unit 8 generator, turbine, boiler and associated equipment for a total cost of $2,192,901."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-04-14, minutes: April 14, 2026 Regular City Council Meeting (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Minutes/_04142026-1985
+  - "Resolution 2026-094 authorizing the Mayor to sign the contract with HPI for Turbine and Generator Inspection for Unit 7 at the Lon D."
+  - "Wright Generating Station in the amount of $591,604.64."
+  - "Motion made by Vaughan, seconded by Horner to authorize the Mayor to sign the contract with HPI for Turbine and Generator Inspection for Unit 7 at the Lon D."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-04-14, minutes: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Minutes/_04142026-1986
+  - "Dan Reznicek, Power Plant Supt.;"
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-03-31, agenda: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_03312026-1983
+  - "Consider Award of Contract to HPI for the Turbine and Generator Inspection for Unit 7 at the Lon D Wright Generating Station 11."
+  - "Dan Reznicek, Power Plant Supt.;"
+  - "Consider Contract with Fremont Electric for the Supply and Installation of Two Emergency Backup Generators Fuhrmeister gave overview and answered questions."
+  - "Moved by Member Wilson and Seconded by Member Fryklind to recommend to City Council to approve Resolution 2026-064 authorizing the Mayor to 1 3 of 122 Agenda Item 3 sign the contract with Fremont Electric for the supply and installation of two emergency backup generators in the amount of $300,518.75"
+  - "Consider Affirming the Emergency Declaration for Repairs to Combustion Turbine (50T) and Associated Equipment."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-03-31, minutes: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Minutes/_03312026-1983
+  - "Dan Reznicek, Power Plant Supt.;"
+  - "Motion carried 5-0. 1 Consider Award of Contract to HPI for the Turbine and Generator Inspection for Unit 7 at the Lon D Wright Generating Station Reznicek gave overview and answered questions."
+  - "Moved by Member Wilson and Seconded by Member Bolton to recommend to City Council to Award Contractor to perform a Turbine and Generator Inspection for Unit 7 at the Lon D."
+  - "Wright Generating Station in the amount of $591,604.64."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-03-10, minutes: March 10, 2026 Formal City Council Study Session and Regular City Council Meeting (Location: Municipal Bldg, 2nd Fl, 400, https://www.fremontne.gov/AgendaCenter/ViewFile/Minutes/_03102026-1974
+  - "Resolution 2026-064 authorizing the Mayor to sign the contract with Fremont Electric for the supply and installation of two emergency backup generators in the amount of $300,518.75 for City wells Motion made by Horner, seconded by Ganem authorizing the Mayor to sign the contract with Fremont Electri"
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-03-10, minutes: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Minutes/_03102026-1975
+  - "Dan Reznicek, Power Plant Supt.;"
+  - "Consider Contract with Fremont Electric for the Supply and Installation of Two Emergency Backup Generators Fuhrmeister gave overview and answered questions."
+  - "Moved by Member Wilson and Seconded by Member Fryklind to recommend to City Council to approve Resolution 2026-064 authorizing the Mayor to 1 sign the contract with Fremont Electric for the supply and installation of two emergency backup generators in the amount of $300,518.75."
+  - "Consider Affirming the Emergency Declaration for Repairs to Combustion Turbine (50T) and Associated Equipment."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-02-24, agenda: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_02242026-1969
+  - "Dan Reznicek, Power Plant Supt.;"
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-02-24, minutes: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Minutes/_02242026-1969
+  - "Dan Reznicek, Power Plant Supt.;"
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-02-10, agenda: February 10, 2026 City Council Regular Meeting (Location: 400 E Military Ave, Fremont, NE 68025), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_02102026-1963
+  - "Resolution 2026-022 authorizing a 3-year Technical Support Service Agreement with IDS for LDW Power Plant Control Systems in the amount of $100,000 per year 14."
+  - "The Utility total account balances decreased by $563,143 due largely to $568K Ethos Energy Power Plant Service."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-02-10, agenda: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_02102026-1964
+  - "Wright Power Plant Control Systems Shanahan gave overview and answered questions."
+  - "Moved by Member Wilson and Seconded by Member Lipsys to recommend to City Council to approve a 3-year technical support service agreement with IDS for the LDW Power Plant control systems in the amount of $100,000.00 annual expense per contract year for a 3-year support agreement for a total of $300,"
+  - "Because of the repairs to the generating units resulting in less coal consumed (but higher gas consumed) we forecast we need to purchase less coal in FY26. • Fuel Expenditures decreased ~8.8% YOY to $10.9m (this includes a 6.3% decrease related to the coal density adjustment above for $766k), and be"
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-02-10, minutes: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Minutes/_02102026-1964
+  - "Dan Reznicek, Power Plant Supt.;"
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-01-27, minutes: January 27, 2026 City Council Regular Meeting (Location: 400 E Military Ave, Fremont, NE 68025), https://www.fremontne.gov/AgendaCenter/ViewFile/Minutes/_01272026-1960
+  - "Resolution 2026-022 authorizing a 3-year Technical Support Service Agreement with IDS for LDW Power Plant Control Systems in the amount of $100,000 per year 14."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-01-27, minutes: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Minutes/_01272026-1961
+  - "Wright Power Plant Control Systems Shanahan gave overview and answered questions."
+  - "Moved by Member Wilson and Seconded by Member Lipsys to recommend to City Council to approve a 3-year technical support service agreement with IDS for the LDW Power Plant control systems in the amount of $100,000.00 annual expense per contract year for a 3-year support agreement for a total of $300,"
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-01-13, agenda: January 13, 2026 Regular City Council Meeting (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_01132026-1950
+  - "Wright Power Plant in the amount of $44,920 NEW BUSINESS:"
+  - "Wright Power Plant to Navajo Transitional Energy Company Motion made by Vaughan, seconded by Lathrop authorizing the contract for coal supply for 2026 and 2027 at Lon D."
+  - "Wright Power Plant to Navajo Transitional Energy Company."
+  - "Dan Reznicek, Power Plant Superintendent DATE:"
+  - "The City of Fremont Department of Utilities developed a request for proposal to provide chemicals and technical assistance for the Lon D Wright (LDW) power plant."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-01-13, agenda: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_01132026-1952
+  - "Wright (LDW) Power Plant Chemical Supply 10."
+  - "Dan Reznicek, Power Plant Superintendent DATE:"
+  - "Wright Power Plant constructed 1958 utilizes a series of condensate and feedwater heaters that preheat feedwater or condensate and return condensate for reuse in the system."
+  - "The City of Fremont Department of Utilities developed a request for proposal to provide chemicals and technical assistance for LDW power plant."
+  - "LDW staff recommend ChemTreat for the 3-year Power Plant water treatment program."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2026-01-13, minutes: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Minutes/_01132026-1952
+  - "Dan Reznicek, Power Plant Supt.; and Patty Hernandez, Grant Asst."
+  - "Wright (LDW) Power Plant Chemical Supply Reznicek gave overview."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2025-12-09, agenda: December 9, 2025 Board of Equalization and Regular City Council Meeting (Location: Municipal Bldg, 2nd Fl, 400 E Militar, https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_12092025-1944
+  - "Wright Power Plant in the amount of $44,920 – Mayors Item NEW BUSINESS:"
+  - "Wright Power Plant to Navajo Transitional Energy Company ADJOURNMENT Agenda posted at the Municipal Building on December 3, 2025 and online at www.fremontne.gov."
+  - "KARL J FRYKLIND GENERAL INFO CONTACT INFO Retired mechanical 402 659 -2657 engineer and PM with [email removed] experience in power plant 414 N Garden City Rd, development, solid waste Fremont, NE and other mechanical engineering projects EXPERIENCE MECH ENGINEER & PROJECT MANAGER HDR Engineering De"
+  - "Assisted OPPD develop several units including gas turbines and coal-fired units."
+  - "Dan Reznicek, Power Plant Superintendent DATE:"
+- City of Fremont council and utilities (Lon Wright Power Plant), 2025-12-09, minutes: December 9, 2025 Board of Equalization and Regular City Council Meeting (Location: Municipal Bldg, 2nd Fl, 400 E Militar, https://www.fremontne.gov/AgendaCenter/ViewFile/Minutes/_12092025-1944
+  - "Wright Power Plant in the amount of $44,920 NEW BUSINESS:"
+  - "Wright Power Plant to Navajo Transitional Energy Company Motion made by Vaughan, seconded by Lathrop authorizing the contract for coal supply for 2026 and 2027 at Lon D."
+  - "Wright Power Plant to Navajo Transitional Energy Company."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2025-12-09, agenda: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_12092025-1945
+  - "Dan Reznicek, Power Plant Supt.;"
+  - "Wright Power Plant Coal Supply Contract Reznicek gave overview."
+  - "Dan Reznicek, Power Plant Superintendent DATE:"
+  - "Wright Power Plant BACKGROUND:"
+  - "Wright Power Plant Unit 8 is required to comply with the Environmental Protection Agency (EPA) Effluent Limitations Guideline (ELG) Rule no later than December 31, 2025."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2025-11-25, agenda: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_11252025-1940
+  - "Wright Power Plant Coal Supply Contract 7."
+  - "Dan Reznicek, Power Plant Supt.;"
+  - "Marshall Generating Station 50T Combustion Inspection and #2 Bearing Inspection Reznicek gave overview."
+  - "Moved by Member Lipsys and Seconded by Member Hansen to recommend to City Council to an agreement and authorize LDW Staff to issue a purchase order for the Combustion inspection and #2 Bearing Inspection for the 50T Derril G."
+  - "Marshall Generating Station to HPI in the amount of $556,324.62 including taxes, a capital budgeted expense for the budget year 2025-2026."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2025-11-25, minutes: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Minutes/_11252025-1940
+  - "Dan Reznicek, Power Plant Supt.;"
+  - "Wright Power Plant Coal Supply Contract Reznicek gave overview."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2025-11-12, minutes: November 12, 2025 Regular City Council Meeting (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Minutes/_11122025-1933
+  - "Resolution 2025-292 awarding contract to HPI to perform a Combustion Inspection and #2 Bearing Inspection at the Derril G."
+  - "Marshall Generating Station in the amount of $556,324.62 Motion made by Jensen, seconded by Lathrop authorizing Staff to sign the Northern Natural Gas, Right of First Refusal Notice, extending contract 111012 (100,000 Dth Storage) for 5-years with rollover rights at NNG tariff rate."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2025-11-12, agenda: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_11122025-1934
+  - "Marshall Generating Station 50T Combustion Inspection and #2 Bearing Inspection 9."
+  - "Dan Reznicek, Power Plant Superintendent DATE:"
+  - "Marshall Generating Station 50T Combustion Inspection and #2 Bearing Inspection."
+  - "Award Contractor to perform a Combustion Inspection and #2 Bearing Inspection at the Derril G."
+  - "Marshall Generating Station."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2025-11-12, minutes: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Minutes/_11122025-1934
+  - "Dan Reznicek, Power Plant Supt.;"
+  - "Marshall Generating Station 50T Combustion Inspection and #2 Bearing Inspection Reznicek gave overview."
+  - "Moved by Member Lipsys and Seconded by Member Hansen to recommend to City Council to an agreement and authorize LDW Staff to issue a purchase order for the Combustion inspection and #2 Bearing Inspection for the 50T Derril G."
+  - "Marshall Generating Station to HPI in the amount of $556,324.62 including taxes, a capital budgeted expense for the budget year 2025-2026."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2025-10-14, minutes: October 14, 2025 Regular City Council Meeting (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Minutes/_10142025-1922
+  - "Resolution 2025-262 affirming the Emergency Declaration by the Mayor and Utility General Manager for expenses exceeding the spending limit for Power Plant Unit 8 Motion made by Sookram, seconded by Horner affirming the Emergency Declaration by the Mayor and Utility General Manager for expenses excee"
+  - "Resolution 2025-258 declaring the Official Intent of the City of Fremont to reimburse certain expenses of the Fremont Police Headquarters and Fremont/Dodge County 911 Center from Bond proceeds Motion made by Sookram, seconded by Horner affirming the Emergency Declaration by the Mayor and Utility Gen"
+- City of Fremont council and utilities (Lon Wright Power Plant), 2025-10-14, agenda: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_10142025-1923
+  - "Consider Affirming the Emergency Declaration for Repairs to the U8 Generator, Turbine, Boiler, and Associated Equipment 8."
+  - "Affirming Emergency Declaration for Repairs to U8 Generator, Turbine and Boiler and associated equipment."
+  - "On September 16, 2025 LDW Staff shut down Unit 8 (U8) for the scheduled generator rewind, turbine valve inspection and boiler inspection."
+  - "Wright Unit 8 Generator, Turbine, Boiler and Associated Equipment WHEREAS, On September 16, 2025 LDW Staff shut down Unit 8 (U8) for the scheduled generator rewind, turbine valve inspection and boiler inspection."
+  - "The purchase of additional natural gas pipeline capacity allows for growth and utilization of natural gas for generation during the winter and summer months."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2025-10-14, minutes: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Minutes/_10142025-1923
+  - "Consider Affirming the Emergency Declaration for Repairs to the U8 Generator, Turbine, Boiler, and Associated Equipment Shanahan gave overview and answered questions."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2025-09-30, agenda: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_09302025-1920
+  - "Dan Reznicek, Power Plant Supt.;"
+- City of Fremont council and utilities (Lon Wright Power Plant), 2025-09-09, agenda: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_09092025-1908
+  - "Dan Reznicek, Power Plant Supt.;"
+  - "Wright (LDW) Power Plant Reznicek gave overview."
+  - "Moved by Member Hansen and Seconded by Member Bolton to recommend to City Council to approve HDR Engineering for engineering services in connection with the LDW Power Plant ash water line replacement."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2025-09-09, minutes: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Minutes/_09092025-1908
+  - "Dan Reznicek, Power Plant Supt.;"
+- City of Fremont council and utilities (Lon Wright Power Plant), 2025-08-26, minutes: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Minutes/_08262025-1904
+  - "Dan Reznicek, Power Plant Supt.;"
+  - "Wright (LDW) Power Plant Reznicek gave overview."
+  - "Moved by Member Hansen and Seconded by Member Bolton to recommend to City Council to approve HDR Engineering for engineering services in connection with the LDW Power Plant ash water line replacement."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2025-08-18, packet: Planning Commission August 18, 2025 Agenda Packet, https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_08182025-1898
+  - "The First Street storm sewers drain into the stream/creek flowing past the power plant."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2025-07-29, agenda: July 29, 2025 Regular City Council Meeting (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_07292025-1883
+  - "Resolution 2025-172 authorizing the U6 SH tube replacement at Lon D Wright Power Plant in the amount of $141,454.09 Motion made by Sookram, seconded by Horner to approve Resolution 2025-172 authorizing the U6 SH tube replacement at Lon D Wright Power Plant in the amount of $141,454.09."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2025-07-29, agenda: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_07292025-1884
+  - "Dan Reznicek, Power Plant Supt.;"
+- City of Fremont council and utilities (Lon Wright Power Plant), 2025-07-29, minutes: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Minutes/_07292025-1884
+  - "Dan Reznicek, Power Plant Supt.;"
+- City of Fremont council and utilities (Lon Wright Power Plant), 2025-07-08, agenda: July 8, 2025 Formal City Council Study Session and Regular City Council Meeting (Location: Municipal Bldg, 2nd Fl, 400 E, https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_07082025-1877
+  - "Mayor’s Item - Resolution 2025-172 authorizing the U6 SH tube replacement at Lon D Wright Power Plant in the amount of $141,454.09 27."
+  - "Dan Reznicek Power Plant Superintendent DATE:"
+  - "Lon D Wright Generating Unit 8 is a 91.5 mw hydrogen cooled turbo generating unit."
+  - "Vendor Total Expedited Price Inc Est Delivery Expense MDA $381,000 Industrial Heat Transfer Inc $144,828 Lon D Wright Power Plant staff request that the City Council authorize the Department of Utility Staff to issue a purchase order for $144,828, including estimated freight plus applicable taxes, t"
+  - "WHEREAS, Lon D Wright Generating Unit 8 is a 91.5 mw hydrogen cooled turbo generating unit."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2025-07-08, minutes: July 8, 2025 Formal City Council Study Session and Regular City Council Meeting (Location: Municipal Bldg, 2nd Fl, 400 E, https://www.fremontne.gov/AgendaCenter/ViewFile/Minutes/_07082025-1877
+  - "Resolution 2025-172 authorizing the U6 SH tube replacement at Lon D Wright Power - Plant in the amount of $141,454.09 Motion made by Sookram, seconded by Horner to approve Resolution 2025-172 authorizing the U6 SH tube replacement at Lon D Wright Power Plant in the amount of $141,454.09."
+- City of Fremont council and utilities (Lon Wright Power Plant), 2025-07-08, agenda: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_07082025-1878
+  - "Dan Reznicek, Power Plant Supt.;"
+  - "Dan Reznicek Power Plant Superintendent DATE:"
+  - "Lon D Wright Generating Unit 8 is a 91.5 mw hydrogen cooled turbo generating unit."
+  - "Dan Reznicek, Power Plant Superintendent DATE:"
+- City of Fremont council and utilities (Lon Wright Power Plant), 2025-07-08, minutes: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Minutes/_07082025-1878
+  - "Dan Reznicek, Power Plant Supt.;"
+- City of Fremont council and utilities (Lon Wright Power Plant), 2025-06-24, agenda: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_06242025-1875
+  - "Dan Reznicek, Power Plant Supt.;"
+- City of Fremont council and utilities (Lon Wright Power Plant), 2025-06-24, minutes: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Minutes/_06242025-1875
+  - "Dan Reznicek, Power Plant Supt.;"
+- City of Fremont council and utilities (Lon Wright Power Plant), 2025-06-10, agenda: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Agenda/_06102025-1863
+  - "Dan Reznicek, Power Plant Supt.;"
+- City of Fremont council and utilities (Lon Wright Power Plant), 2025-06-10, minutes: Utility and Infrastructure Board Agenda and Backup (PDF) (Location: Municipal Bldg, 2nd Fl, 400 E Military Ave), https://www.fremontne.gov/AgendaCenter/ViewFile/Minutes/_06102025-1863
+  - "Dan Reznicek, Power Plant Supt.;"
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6770, https://www.oppd.com/media/321643/2026-6-jun-resolution-6770-sd-2-rates-monitoring-report.pdf
+  - "Illinois, Indiana, Iowa, Kansas, Missouri, Nebraska, and South Dakota **In 2023, EIA shifted Data Centers and Crypto (261M) from Industrial to Commercial ¹ OPPD Cents/kWh ² OPPD Percentage below Regional Average 8 SD–2:"
+  - "Illinois, Indiana, Iowa, Kansas, Missouri, Nebraska, and South Dakota **In 2023, EIA shifted Data Centers and Crypto (261M) from Industrial to Commercial ¹ OPPD Cents/kWh ² OPPD Percentage below Regional Average 9 SD–2:"
+- OPPD board meeting schedule and minutes, date not shown, resolution: Resolution 6706, https://www.oppd.com/media/320755/2025-5-may-resolution-6706-board-policy-revisions-bl-8-delegation-to-the-president-and-chief-executive-officer-procurement-gp15-nuclear-oversight-and-gp-5-election-of-board-officers.pdf
+  - "April 21, 2022 No.: 6494 May 15, 20256 [insert number] OPPD’s Board of Directors understands and appreciates the unique responsibility of the company’s nuclear electric generating asset and commits to nuclear safety, oversight, and governance."
+- OPPD committee meeting schedule and minutes, date not shown, record: BL-12: Delegation to the President and CEO - Transmission, Wholesale Electricity, Fuel and Other Energy Transactions - P, https://www.oppd.com/media/321723/2026-9-sept-bl-12-delegation-to-the-president-and-ceo-transmission-wholesale-electricity-fuel-and-other-energy-transactions-policy-revision.pdf
+  - "New or expanded commercial/industrial loads that are 10 MW or more if connected to ≤69kV line or 50MW or more if connected to >69kV • Qualifying as a HILL is automatic and not optional (originally packaged by SPP as optional) • A CHILL is a HILL that is conditional due to lack of generation to serve"
+- OPPD committee meeting schedule and minutes, date not shown, record: SD-2: Rates Monitoring Report, https://www.oppd.com/media/321634/2026-6-jun-sd-2-rates-monitoring-report.pdf
+  - "Illinois, Indiana, Iowa, Kansas, Missouri, Nebraska, and South Dakota **In 2023, EIA shifted Data Centers and Crypto (261M) from Industrial to Commercial ¹ OPPD Cents/kWh ² OPPD Percentage below Regional Average 8 SD–2:"
+  - "Illinois, Indiana, Iowa, Kansas, Missouri, Nebraska, and South Dakota **In 2023, EIA shifted Data Centers and Crypto (261M) from Industrial to Commercial ¹ OPPD Cents/kWh ² OPPD Percentage below Regional Average 9 SD–2:"
+- OPPD committee meeting schedule and minutes, date not shown, update: Integrated System Plan Update, https://www.oppd.com/media/321638/2026-6-jun-integrated-system-plan-update.pdf
+  - "Internal Combustion Engine Supply Side Hydrogen/Renewable Fuel Solar Wind Battery Storage Long Duration Energy Storage Small Modular Reactor Advanced Nuclear Distributed Solar Demand Side Distributed Battery Storage Behind-the-Meter Gas Generation Demand Side Management (EE/DR) * List of resources i"
+- OPPD committee meeting schedule and minutes, date not shown, plan: Integrated System Plan Timeline, https://oppd.com/media/321319/2026-1-jan-integrated-system-plan-timeline.pdf
+  - "FROM COORDINATION TO INTEGRATION • OPPD has historically performed an Integrated Resource Plan (IRP) every 5 years to outline generation changes to meet customer demands over time and last developed an IRP in Resource 2021."
+- OPPD committee meeting schedule and minutes, date not shown, record: Electric Utility Industry Inflationary Cost Pressures, https://www.oppd.com/media/321034/2025-9-sept-electric-utility-industry-inflationary-cost-pressures.pdf
+  - "Associated to building new generation facilities, substations, etc. • Copper and Copper Products:"
+- OPPD committee meeting schedule and minutes, date not shown, record: NOS ELG Building and Equipment - Engineer's Certification, https://www.oppd.com/media/320828/2025-6-jun-nos-elg-building-and-equipment-engineers-certification.pdf
+  - "(oversight by • To purposefully not comply with these USEPA.) regulatory requirements is considered a • The 2022 decision to extend coal willful violation which would lead to civil combustion at NOS was immediately and criminal liabilities for the District and reviewed for permitting implications. r"
+- OPPD committee meeting schedule and minutes, date not shown, update: Legislative and Regulatory Update, https://www.oppd.com/media/320739/2025-5-may-legislative-and-regulatory-update.pdf
+  - "OPPD monitor; 5/6 Advanced to Select File • LB 526 – Jacobson – Crypto mining;"
+- OPPD committee meeting schedule and minutes, date not shown, update: New Generation and Transmission Update, https://www.oppd.com/media/320643/2025-4-new-generation-and-transmission-update.pdf
+  - "Pierce County, Nebraska Renewables, 180 MW Developer:"
+- NPPD monthly board presentations (Princeton Road Station, Beatrice, new generation updates), date not shown, record: september-2026: New Load Process Policy, https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/September3.pdf
+  - "Sec. 70- 2203(1)(a)). • A requirement for each interconnected large load customer to disclose to the interconnecting public power supplier information about the customer’s onsite backup generating facilities."
+  - "Sec. 70-2203(1)(d)) Memorandum of Understanding Optional Yes Yes Yes Yes Long-Term Service Agreement No No No Yes Yes Generation Security Deposit Agreement* No Yes Potentially Yes Yes Large Load Study Fee No No Potentially Yes Yes (LB 1010, Neb."
+  - "Sec. 70-2203 (1)(c))* NPPD System Impact Study* Potentially Yes Potentially Yes Yes SPP Study* No Potentially Potentially Yes Yes Transmission Facilities Construction Agreement* Potentially Potentially Potentially Likely Likely Energy Supply Agreement Potentially Yes Yes Yes Yes Large Load Rate*/ Sp"
+- NPPD monthly board presentations (Princeton Road Station, Beatrice, new generation updates), date not shown, record: may-2026: BP-SD-11, Research & Development, https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/May2.pdf
+  - "SAF**, methanol, renewable diesel, hydrogen, etc. • Linear Generators utilizing renewable fuels • Small Modular Reactor (SMR) Siting studies • Gas turbines use of clean fuels (ethanol, hydrogen) • Long Duration Energy Storage pilots – non-battery > 10-hour duration **Sustainable Aviation Fuel 7 NPPD"
+- NPPD monthly board presentations (Princeton Road Station, Beatrice, new generation updates), date not shown, record: may-2026: BP-SD-05, Carbon Emissions Reductions, https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/May3.pdf
+  - "Native Load Share NPPD Share has a higher carbon footprint as it assumes all the carbon generated from the facilities we operate Native Load has a lower carbon footprint as our net sales to the market are excluded from the carbon footprint • Entities purchasing market energy would assume the carbon "
+- NPPD monthly board presentations (Princeton Road Station, Beatrice, new generation updates), date not shown, record: february-2026: Action on Greeley Wind NE and Burt County Solar PPAs, https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/February4.pdf
+  - "Action on Resolutions for Renewable Power Purchase Agreement Projects Greeley Wind Nebraska, PPA 115 kV Burt County Solar PPA, 350 MW NPPD Board of Directors Meeting & Operations Committee February 2026 Jon Sunneberg Utility Scale Alternative Energy Manager Agenda • Greeley Wind Nebraska Overview • "
+  - "December 2027 • 2017 SPP queue position • Fully permitted by Greeley County • Generator interconnection agreement already executed • Not contingent on R - Project completion • Potential for battery energy storage system • MWh would be eligible for NPPD Green Energy Product auction 3 Greeley Wind Neb"
+- NPPD monthly board presentations (Princeton Road Station, Beatrice, new generation updates), date not shown, record: january-2026: Loup Hydroelectric Power Purchase Contract, https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/January1.pdf
+  - "Loup Hydroelectric Power Purchase Contract NPPD Board of Directors Meeting & OPERATIONS COMMITTEE January 2026 Mick Spencer Executive VP & Chief Operating Officer Loup Hydroelectric Power Purchase Contract • Loup owns and operates a hydro system that includes Columbus and Monroe generating facilitie"
+- NPPD monthly board presentations (Princeton Road Station, Beatrice, new generation updates), date not shown, resolution: january-2026: 2026 Legislative Policy Resolution, https://docs.nppd.com/FileDownload.aspx?Filename=Board/2026/January5.pdf
+  - "Supports federal legislative and regulatory actions which advance the development of a high-level nuclear waste management/disposal facility, supports the continued safe utilization of existing nuclear power plants and supports new nuclear power plant development, utilizing both existing and new des"
+- NPPD monthly board presentations (Princeton Road Station, Beatrice, new generation updates), date not shown, update: december-2025: Annual Asset Health Update, https://docs.nppd.com/FileDownload.aspx?Filename=Board/2025/December3.pdf
+  - "LP Turbine Repair, Reheater Replacement, Waterwall Tube Replacements – BPS:"
+- NPPD monthly board presentations (Princeton Road Station, Beatrice, new generation updates), date not shown, record: june-2025: Video Transcript, https://docs.nppd.com/FileDownload.aspx?Filename=Board/2025/June25Transcript.pdf
+  - "Other approved legisla on:  Altered how public power board members are elected,  Updated requirements for public power budget and audit filings,  Added new powers for public power districts around cryptocurrency mining, and  Addressed drone and UAV purchasing guidelines."
+- NPPD monthly board presentations (Princeton Road Station, Beatrice, new generation updates), date not shown, record: june-2025: 2025 Legislative Session Summary, https://docs.nppd.com/FileDownload.aspx?Filename=Board/2025/June11.pdf
+  - "LB 526 (Jacobson) Provides powers and duties for public power districts related to cryptocurrency mining operations;"
+  - "Specifically, public power suppliers may impose requirements for infrastructure upgrades; requires that new cryptocurrency operators one megawatt or larger notify their power supplier; requires that power providers publish on their website the number of cryptocurrency operations and annual energy us"
+  - "LB 468 (Clements) Change provisions relating to inheritance taxes, change certain fee and tax provisions, and eliminate a sales tax exemption relating to data centers; also doubles nameplate capacity tax;"
+- NPPD monthly board presentations (Princeton Road Station, Beatrice, new generation updates), date not shown, record: april-2025: Video Transcript, https://docs.nppd.com/FileDownload.aspx?Filename=Board/2025/April25Transcript.pdf
+  - "For example, data centers are coming to Nebraska because of our competitive electricity prices."
+- LES Administrative Board minutes and board items (Terry Bundy, resource planning), date not shown, record: C. Annual Nebraska Power Association Load & Capability Report, https://www.les.com/sites/default/files/Board%20Meeting%20Items/2026/November/6C-2026_NPA_Load_and_Capability_Report.pdf
+  - "Average Days on Site Fuel by Type Dual Fuel Resources (Winter Accredited Capacity) (Winter Accredited Capacity) 3500 22% 2986 Dual Fuel: 3000 1,602 MW 2500 138 Units MW Accredited Dual Fuel 2000 Days of fuel 1500 Single Fuel: 1254 5,645 MW 1000 797 193 Units 500 166 0 78% Coal Natural Gas/Diesel Die"
+  - "LES.com 6 The Nebraska utilities manage a diverse generating fleet with ramp rates to full output ranging from 0-10 minutes to 12+ hours, along with intermittent resources whose output and ramp rates can depend on a variety of factors."
+  - "Generation Ramp Rate Time to Max Capacity (Summer Nameplate Capacity) 0-10 Mins 870 MW Intermittent 8% 2765 MW 10-60 Mins 25% 1896 MW 17% Ramp Rates 1hr - 12Hrs 12+ Hrs 2697 MW 2992 MW 24% 27% LES.com 7 Nebraska’s existing generating fleet varies in age but can generally be categorized into generati"
+  - "Obligation Existing, Committed, and Planned Resources (Includes Purchases and Sales) Total Resources (Including Purchases) 13,000 30.0% Resource Adequacy Requirement 12,000 25.0% 11,000 20.0% MW 10,000 15.0% Summer ECP *Regulatory approvals (e.g. planning, zoning, 9,000 10.0% environmental, etc.) al"
+  - "Nebraska’s generating fleet performance data has been published and can be compared to the SPP footprint generator data for the Performance Based Accreditation process."
+- NMPP Energy and MEAN board and committee meetings (2027 integrated resource plan), date not shown, packet: Meeting Packet, https://www.nmppenergy.org/system/files/private-files/Meeting%20Packet_18.pdf
+  - "This change is driven by federal priorities regarding energy independence and interconnection of large loads such as data centers."
+
+## Not read by a script
+
+- Sarpy County board and planning commission (Turtle Creek, Sarpy County power station, Meta, Google Papillion): the Agenda Center at https://www.sarpy.gov/AgendaCenter lists no council, board or planning category (county board agendas are posted elsewhere)
+- City of Hastings council and utilities (Whelan Energy Center, Hastings Utilities): the Agenda Center at https://www.cityofhastings.org/AgendaCenter lists no council, board or planning category (county board agendas are posted elsewhere)
+- Omaha City Council and Planning Board (omaha.legistar.com): the Legistar web API answered Access Denied to curl and to the Chrome step on 2026-12-10, and the Chrome load of Calendar.aspx returned a stub page ('Invalid parameters')
+- Lincoln City Council and Planning Commission (lincoln.legistar.com): same Legistar answers as Omaha on 2026-12-10; the city's own site lincoln.ne.gov lists no agenda archive a script could walk
+- Douglas County board, Cass County board, Lancaster County board, Gage County board and Nebraska City council: douglascounty-ne.gov answered a 2.7 KB stub, cassne.gov and cityofnebraskacity.com did not connect, and lancaster.ne.gov and gagecountyne.gov open but no agenda list was found in the time allowed
+- Bellevue, La Vista and Gretna councils and planning commissions: bellevue.net, cityoflavista.org and gretnane.org open but no agenda archive was found in the time allowed

@@ -1,0 +1,339 @@
+{
+ "meta": {
+  "plant_id": "L100000401805",
+  "plant_name": "Leon Creek power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T10:57:21-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402595",
+   "unit_name": "CGT1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. On the row for Plant ID 3609 Leon Creek, Generator ID CGT1, the status sheet shows nameplate 57.4 MW, technology Natural Gas Fired Combustion Turbine, operating year 2004 and month 6. Nothing in the retirement columns is filled in, and the unit is not on the Retired sheet. So the unit is still operating with no planned retirement.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2004,
+       "period": "June",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "the Operating sheet lists June 2004 as the operating month and year"
+      }
+     ]
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.sachamber.org/clientuploads/Position_Statements/2010/PS_CPS-Energy-Proposed-Rate-Adjustment_2-25-10.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.sachamber.org/clientuploads/Position_Statements/2010/PS_CPS-Energy-Proposed-Rate-Adjustment_2-25-10.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "A 2010 position statement from the San Antonio Chamber of Commerce at https://www.sachamber.org/clientuploads/Position_Statements/2010/PS_CPS-Energy-Proposed-Rate-Adjustment_2-25-10.pdf says, on its page about CPS Energy's plants, that 'One set of peaking units is located at Leon Creek near Port San Antonio' and that the units 'run on natural gas and can ramp from a complete shutdown to full load'. These are grid peaking units. The document does not describe them as backup power for a single customer, so Backup Power stays no."
+    },
+    "Notes": {
+     "value": "RN100217439",
+     "refs": [
+      "https://data.texas.gov/resource/msah-s2rv.json?$q=leon%20creek&$limit=50"
+     ],
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/msah-s2rv.json?$q=leon%20creek&$limit=50",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the Texas Central Registry open data at https://data.texas.gov/resource/msah-s2rv.json?$q=leon%20creek&$limit=50 and find the row with reg_ent_name 'CITY PUBLIC SERVICE LEON CREEK PLANT'. It gives regulated entity number RN100217439, the address 7718 Quintana Rd in San Antonio, Bexar County, and the company City Public Service Board. Add the line RN100217439 above the existing Notes text, which is blank. TCEQ's own pages were down on December 10, 2026, so the open data was used instead."
+    }
+   },
+   "not_found": [
+    "Planned retire",
+    "Retired year"
+   ],
+   "notes": "All four units are still listed as operating in the EIA-860M table for October 2026, with no planned retirement. The two ERCOT queue entries from the harvest connect at Braunig 345 kV, which is the Braunig station and not Leon Creek, so they were not used."
+  },
+  {
+   "gem_unit_id": "G100000402596",
+   "unit_name": "CGT2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. On the row for Plant ID 3609 Leon Creek, Generator ID CGT2, the status sheet shows nameplate 57.4 MW, technology Natural Gas Fired Combustion Turbine, operating year 2004 and month 6. Nothing in the retirement columns is filled in, and the unit is not on the Retired sheet. So the unit is still operating with no planned retirement.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2004,
+       "period": "June",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "the Operating sheet lists June 2004 as the operating month and year"
+      }
+     ]
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.sachamber.org/clientuploads/Position_Statements/2010/PS_CPS-Energy-Proposed-Rate-Adjustment_2-25-10.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.sachamber.org/clientuploads/Position_Statements/2010/PS_CPS-Energy-Proposed-Rate-Adjustment_2-25-10.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "A 2010 position statement from the San Antonio Chamber of Commerce at https://www.sachamber.org/clientuploads/Position_Statements/2010/PS_CPS-Energy-Proposed-Rate-Adjustment_2-25-10.pdf says, on its page about CPS Energy's plants, that 'One set of peaking units is located at Leon Creek near Port San Antonio' and that the units 'run on natural gas and can ramp from a complete shutdown to full load'. These are grid peaking units. The document does not describe them as backup power for a single customer, so Backup Power stays no."
+    },
+    "Notes": {
+     "value": "RN100217439",
+     "refs": [
+      "https://data.texas.gov/resource/msah-s2rv.json?$q=leon%20creek&$limit=50"
+     ],
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/msah-s2rv.json?$q=leon%20creek&$limit=50",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the Texas Central Registry open data at https://data.texas.gov/resource/msah-s2rv.json?$q=leon%20creek&$limit=50 and find the row with reg_ent_name 'CITY PUBLIC SERVICE LEON CREEK PLANT'. It gives regulated entity number RN100217439, the address 7718 Quintana Rd in San Antonio, Bexar County, and the company City Public Service Board. Add the line RN100217439 above the existing Notes text, which is blank. TCEQ's own pages were down on December 10, 2026, so the open data was used instead."
+    }
+   },
+   "not_found": [
+    "Planned retire",
+    "Retired year"
+   ],
+   "notes": "All four units are still listed as operating in the EIA-860M table for October 2026, with no planned retirement. The two ERCOT queue entries from the harvest connect at Braunig 345 kV, which is the Braunig station and not Leon Creek, so they were not used."
+  },
+  {
+   "gem_unit_id": "G100000402597",
+   "unit_name": "CGT3",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. On the row for Plant ID 3609 Leon Creek, Generator ID CGT3, the status sheet shows nameplate 57.4 MW, technology Natural Gas Fired Combustion Turbine, operating year 2004 and month 6. Nothing in the retirement columns is filled in, and the unit is not on the Retired sheet. So the unit is still operating with no planned retirement.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2004,
+       "period": "June",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "the Operating sheet lists June 2004 as the operating month and year"
+      }
+     ]
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.sachamber.org/clientuploads/Position_Statements/2010/PS_CPS-Energy-Proposed-Rate-Adjustment_2-25-10.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.sachamber.org/clientuploads/Position_Statements/2010/PS_CPS-Energy-Proposed-Rate-Adjustment_2-25-10.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "A 2010 position statement from the San Antonio Chamber of Commerce at https://www.sachamber.org/clientuploads/Position_Statements/2010/PS_CPS-Energy-Proposed-Rate-Adjustment_2-25-10.pdf says, on its page about CPS Energy's plants, that 'One set of peaking units is located at Leon Creek near Port San Antonio' and that the units 'run on natural gas and can ramp from a complete shutdown to full load'. These are grid peaking units. The document does not describe them as backup power for a single customer, so Backup Power stays no."
+    },
+    "Notes": {
+     "value": "RN100217439",
+     "refs": [
+      "https://data.texas.gov/resource/msah-s2rv.json?$q=leon%20creek&$limit=50"
+     ],
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/msah-s2rv.json?$q=leon%20creek&$limit=50",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the Texas Central Registry open data at https://data.texas.gov/resource/msah-s2rv.json?$q=leon%20creek&$limit=50 and find the row with reg_ent_name 'CITY PUBLIC SERVICE LEON CREEK PLANT'. It gives regulated entity number RN100217439, the address 7718 Quintana Rd in San Antonio, Bexar County, and the company City Public Service Board. Add the line RN100217439 above the existing Notes text, which is blank. TCEQ's own pages were down on December 10, 2026, so the open data was used instead."
+    }
+   },
+   "not_found": [
+    "Planned retire",
+    "Retired year"
+   ],
+   "notes": "All four units are still listed as operating in the EIA-860M table for October 2026, with no planned retirement. The two ERCOT queue entries from the harvest connect at Braunig 345 kV, which is the Braunig station and not Leon Creek, so they were not used."
+  },
+  {
+   "gem_unit_id": "G100000402598",
+   "unit_name": "CGT4",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. On the row for Plant ID 3609 Leon Creek, Generator ID CGT4, the status sheet shows nameplate 57.4 MW, technology Natural Gas Fired Combustion Turbine, operating year 2004 and month 6. Nothing in the retirement columns is filled in, and the unit is not on the Retired sheet. So the unit is still operating with no planned retirement.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2004,
+       "period": "June",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "the Operating sheet lists June 2004 as the operating month and year"
+      }
+     ]
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.sachamber.org/clientuploads/Position_Statements/2010/PS_CPS-Energy-Proposed-Rate-Adjustment_2-25-10.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.sachamber.org/clientuploads/Position_Statements/2010/PS_CPS-Energy-Proposed-Rate-Adjustment_2-25-10.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "A 2010 position statement from the San Antonio Chamber of Commerce at https://www.sachamber.org/clientuploads/Position_Statements/2010/PS_CPS-Energy-Proposed-Rate-Adjustment_2-25-10.pdf says, on its page about CPS Energy's plants, that 'One set of peaking units is located at Leon Creek near Port San Antonio' and that the units 'run on natural gas and can ramp from a complete shutdown to full load'. These are grid peaking units. The document does not describe them as backup power for a single customer, so Backup Power stays no."
+    },
+    "Notes": {
+     "value": "RN100217439",
+     "refs": [
+      "https://data.texas.gov/resource/msah-s2rv.json?$q=leon%20creek&$limit=50"
+     ],
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/msah-s2rv.json?$q=leon%20creek&$limit=50",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the Texas Central Registry open data at https://data.texas.gov/resource/msah-s2rv.json?$q=leon%20creek&$limit=50 and find the row with reg_ent_name 'CITY PUBLIC SERVICE LEON CREEK PLANT'. It gives regulated entity number RN100217439, the address 7718 Quintana Rd in San Antonio, Bexar County, and the company City Public Service Board. Add the line RN100217439 above the existing Notes text, which is blank. TCEQ's own pages were down on December 10, 2026, so the open data was used instead."
+    }
+   },
+   "not_found": [
+    "Planned retire",
+    "Retired year"
+   ],
+   "notes": "All four units are still listed as operating in the EIA-860M table for October 2026, with no planned retirement. The two ERCOT queue entries from the harvest connect at Braunig 345 kV, which is the Braunig station and not Leon Creek, so they were not used."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "The EIA-860M workbook for October 2026 lists the four Leon Creek units as operating. It shows 57.4 MW each, while GEM shows 57.0 MW. The difference is rounding."
+  },
+  {
+   "url": "https://www.sachamber.org/clientuploads/Position_Statements/2010/PS_CPS-Energy-Proposed-Rate-Adjustment_2-25-10.pdf",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Read through the fetch ladder with browser impersonation."
+  },
+  {
+   "url": "https://data.texas.gov/resource/msah-s2rv.json?$q=leon%20creek&$limit=50",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "verified",
+   "note": "Texas Central Registry open data, Central Texas dataset."
+  }
+ ]
+}

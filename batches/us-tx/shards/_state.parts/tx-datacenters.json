@@ -1,0 +1,1116 @@
+{
+ "meta": {
+  "task": "tx-datacenters",
+  "model": "claude-sonnet-5-5",
+  "generated": "2026-12-11T11:37:10-05:00",
+  "done": true,
+  "urls_attempted": 11,
+  "urls_verified": 8,
+  "searched": [
+   "Read the 61 data center sites in the Texas harvest and matched each to the Texas plants in the 2026-12-10 export; 51 are already in GEM and each plant's own record from this run was read for what it says about the fleet.",
+   "Read a saved copy of TCEQ federal operating permit applications O4791 and O4790 for the two Vantage San Antonio campuses and counted the diesel generators.",
+   "Read the Environmental Integrity Project notice of intent of July 22, 2026, which lists the Vantage diesel fleets and the VoltaGrid gas engines at both San Antonio campuses with kilowatt ratings.",
+   "Read a third-party San Antonio permit report for the Microsoft SAT 8990 generator count.",
+   "Searched news and trackers for the Stargate and Crusoe Abilene campus, Vantage Frontier, Powerhouse Irving, DataBank Plano, QTS San Antonio, Enchanted Rock fleets and the Caprock Ranch plant.",
+   "Tried TCEQ Records Online, the TCEQ program page and Air Permits Online; all timed out or returned 404, and Wayback has no copy of the Records Online packets."
+  ]
+ },
+ "newplants": [
+  {
+   "plant_name": "Vantage Omicron Drive Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Bexar",
+    "City": "San Antonio",
+    "Other Name(s)": "Vantage TX11; Vantage TX 11",
+    "Latitude": "29.40962",
+    "Longitude": "-98.78797",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Vantage Data Centers TX11 LLC [100%]",
+    "Notes": "RN111852240\npermit 175523"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=29.40962,-98.78797"
+    ],
+    "Owners Data Source": [
+     "https://environmentalintegrity.org/wp-content/uploads/2026/07/2026-07-22-Vantage-Voltagrid-NOI_final.pdf"
+    ],
+    "links": [
+     "https://environmentalintegrity.org/wp-content/uploads/2026/07/2026-07-22-Vantage-Voltagrid-NOI_final.pdf",
+     "https://web.archive.org/web/20261130081620/https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/38602-tc.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://environmentalintegrity.org/wp-content/uploads/2026/07/2026-07-22-Vantage-Voltagrid-NOI_final.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A July 22, 2026 notice of intent to sue from the Environmental Integrity Project. The table headed Omicron Drive campus on page 11 lists (86) MTU diesel generators of 3,010 kWe each under permit by rule registration 175523. The text on page 10 says construction began December 15, 2023 and the campus is partially constructed and operational."
+    },
+    {
+     "url": "https://web.archive.org/web/20261130081620/https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/38602-tc.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A saved copy of TCEQ's federal operating permit application O4791 for Vantage TX11. I read the file myself because it is 119 MB and the verifier could not extract its text. The process description says that at full build-out the facility will feature eighty-six diesel emergency generators at 14720 Omicron Drive, San Antonio."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=29.40962,-98.78797",
+     "ok": true,
+     "contains_value": true,
+     "name_found": false,
+     "note": "Google Maps pin at 29.40962, -98.78797, the census address match for 14270 Omicron Drive, San Antonio. The pin is an address point, not seen in imagery."
+    },
+    {
+     "url": "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN111852240",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "TCEQ Central Registry open data row for RN111852240, named VANTAGE TX 11 at 14720 OMICRON DR, San Antonio, with air operating permit 4791 pending."
+    }
+   ],
+   "tier": "high",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "construction",
+     "year": "2023",
+     "period": "December",
+     "sources": [
+      "https://environmentalintegrity.org/wp-content/uploads/2026/07/2026-07-22-Vantage-Voltagrid-NOI_final.pdf"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the notice of intent, the federal operating permit application and the Central Registry row; none gives a date when the generators began running, only that construction began in December 2023 and the campus is partly operating.",
+    "Equipment Manufacturer/Model detail": "The permit application names the generator model as MTU 20V4000G74S DS2800. The 3,010 kWe rating comes from the notice of intent."
+   },
+   "researcher_notes": "This is the backup diesel generator fleet at the Vantage TX11 data center at 14720 Omicron Drive in San Antonio, Bexar County. A notice of intent from the Environmental Integrity Project of July 22, 2026 says the permit by rule registration 175523 covers 86 MTU diesel generators of 3,010 kWe each, after 64 were added on May 9, 2025. TCEQ's federal operating permit application O4791, read from a saved copy, says the facility will have eighty-six diesel emergency generators and lists them by unit ID. The two sources agree on 86. 86 times 3.010 MW is 258.86 MW. The ownership line names Vantage Data Centers TX11, LLC; no entity of that name exists in the entity system, so the merge step should decide whether to create it or use Vantage Data Centers. The gas plant that powers this campus is already in GEM as VoltaGrid power plant, L100001047862, so it is not counted here. The site's RN comes from the Central Registry open data, matched by the address and by permit 4791. TCEQ Records Online is down, so the registration packet itself was not opened.",
+   "action": "Create the Vantage Omicron Drive Data Center power station with the unit row below.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "86",
+      "Capacity Per Engine": "3.01",
+      "Capacity (MW)": "258.9",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://environmentalintegrity.org/wp-content/uploads/2026/07/2026-07-22-Vantage-Voltagrid-NOI_final.pdf",
+       "https://web.archive.org/web/20261130081620/https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/38602-tc.pdf"
+      ],
+      "Status Data Source": [
+       "https://environmentalintegrity.org/wp-content/uploads/2026/07/2026-07-22-Vantage-Voltagrid-NOI_final.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://environmentalintegrity.org/wp-content/uploads/2026/07/2026-07-22-Vantage-Voltagrid-NOI_final.pdf",
+       "https://web.archive.org/web/20261130081620/https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/38602-tc.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://environmentalintegrity.org/wp-content/uploads/2026/07/2026-07-22-Vantage-Voltagrid-NOI_final.pdf",
+       "https://web.archive.org/web/20261130081620/https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/38602-tc.pdf"
+      ],
+      "Captive Data Source": [
+       "https://environmentalintegrity.org/wp-content/uploads/2026/07/2026-07-22-Vantage-Voltagrid-NOI_final.pdf"
+      ],
+      "Backup Power Data Source": [
+       "https://environmentalintegrity.org/wp-content/uploads/2026/07/2026-07-22-Vantage-Voltagrid-NOI_final.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://environmentalintegrity.org/wp-content/uploads/2026/07/2026-07-22-Vantage-Voltagrid-NOI_final.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "A July 22, 2026 notice of intent to sue from the Environmental Integrity Project. The table headed Omicron Drive campus on page 11 lists (86) MTU diesel generators of 3,010 kWe each under permit by rule registration 175523. The text on page 10 says construction began December 15, 2023 and the campus is partially constructed and operational."
+      },
+      {
+       "url": "https://web.archive.org/web/20261130081620/https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/38602-tc.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "A saved copy of TCEQ's federal operating permit application O4791 for Vantage TX11. I read the file myself because it is 119 MB and the verifier could not extract its text. The process description says that at full build-out the facility will feature eighty-six diesel emergency generators at 14720 Omicron Drive, San Antonio."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "construction",
+       "year": "2023",
+       "period": "December",
+       "sources": [
+        "https://environmentalintegrity.org/wp-content/uploads/2026/07/2026-07-22-Vantage-Voltagrid-NOI_final.pdf"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit 1 is the group of 86 diesel generators the permit by rule registration describes. The count is in the table headed Omicron Drive campus on page 11 of the notice of intent and in the process description of the operating permit application. Status is construction because construction began December 15, 2023 and the notice calls the campus partly operating, with no date for when the generators started. Backup Power is yes because the application calls them emergency generators that supply backup power if the utility fails."
+    }
+   ],
+   "record_id": "us-tx:new:vantage-omicron-drive-data-center-power-station"
+  },
+  {
+   "plant_name": "Vantage Rogers Road Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Bexar",
+    "City": "San Antonio",
+    "Other Name(s)": "Vantage Data Center TX2; Vantage TX2",
+    "Latitude": "29.48302",
+    "Longitude": "-98.70044",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Vantage Data Centers TX21 LLC [100%]",
+    "Notes": "RN111926465\npermit 175524"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=29.48302,-98.70044"
+    ],
+    "Owners Data Source": [
+     "https://environmentalintegrity.org/wp-content/uploads/2026/07/2026-07-22-Vantage-Voltagrid-NOI_final.pdf"
+    ],
+    "links": [
+     "https://environmentalintegrity.org/wp-content/uploads/2026/07/2026-07-22-Vantage-Voltagrid-NOI_final.pdf",
+     "http://web.archive.org/web/20261130082018/https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/38600-tc.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://environmentalintegrity.org/wp-content/uploads/2026/07/2026-07-22-Vantage-Voltagrid-NOI_final.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The same July 22, 2026 notice of intent. The table headed Rogers Road campus on page 11 lists (65) MTU diesel generators of 3,014 kWe each under registration 175524. Page 18 says Vantage's representative testified at the public hearing that the data center was operational, and that Vantage reported about 22 tons of nitrogen oxides from the site for 2025."
+    },
+    {
+     "url": "http://web.archive.org/web/20261130082018/https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/38600-tc.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A saved copy of TCEQ's federal operating permit application O4790 for Vantage Data Center TX2. The process description says that at full build-out the facility at 5207 Rogers Road will include sixty-five stationary reciprocating engines that serve as diesel emergency generators, and Table 1 lists them as MTU 20V4000G74S DS2800."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=29.48302,-98.70044",
+     "ok": true,
+     "contains_value": true,
+     "name_found": false,
+     "note": "Google Maps pin at 29.48302, -98.70044, the census address match for 5207 Rogers Road, San Antonio. The pin is an address point, not seen in imagery."
+    },
+    {
+     "url": "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN111926465",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "TCEQ Central Registry open data row for RN111926465, named VANTAGE DATA CENTER TX2 at 5207 ROGERS RD, San Antonio, with registration 175524 active."
+    }
+   ],
+   "tier": "high",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "2025",
+     "period_note": "Vantage's representative testified at the public hearing on the draft operating permit that the data center was operational, and Vantage reported 2025 emissions for the site. The month it began running was not found in the notice of intent, the application or the registry row.",
+     "sources": [
+      "https://environmentalintegrity.org/wp-content/uploads/2026/07/2026-07-22-Vantage-Voltagrid-NOI_final.pdf"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the notice of intent, the federal operating permit application and the Central Registry row; none gives the month the generators began running. The notice says the data center was operating in 2025."
+   },
+   "researcher_notes": "This is the backup diesel generator fleet at the Vantage Data Center TX2 at 5207 Rogers Road in San Antonio, Bexar County. A notice of intent from the Environmental Integrity Project of July 22, 2026 says registration 175524 covers 65 MTU diesel generators of 3,014 kWe each, after 32 were added on July 22, 2025. TCEQ's federal operating permit application O4790, read from a saved copy, says sixty-five diesel emergency generators and lists them by unit ID. The two sources agree on 65. 65 times 3.014 MW is 195.91 MW. The owner on the minor source permit is Vantage Data Centers TX21, LLC; no entity of that name exists in the entity system, so the merge step should decide whether to create it or use Vantage Data Centers. The campus gas plant is already in GEM as VoltaGrid SAT-2 Power Plant, L100001080800, so it is not counted here. Two harvest sites, the TX2 registry row and the Title V row for Tx21, are this one campus. TCEQ Records Online is down, so the registration packet itself was not opened.",
+   "action": "Create the Vantage Rogers Road Data Center power station with the unit row below.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "65",
+      "Capacity Per Engine": "3.014",
+      "Capacity (MW)": "195.9",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://environmentalintegrity.org/wp-content/uploads/2026/07/2026-07-22-Vantage-Voltagrid-NOI_final.pdf",
+       "http://web.archive.org/web/20261130082018/https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/38600-tc.pdf"
+      ],
+      "Status Data Source": [
+       "https://environmentalintegrity.org/wp-content/uploads/2026/07/2026-07-22-Vantage-Voltagrid-NOI_final.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://environmentalintegrity.org/wp-content/uploads/2026/07/2026-07-22-Vantage-Voltagrid-NOI_final.pdf",
+       "http://web.archive.org/web/20261130082018/https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/38600-tc.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://environmentalintegrity.org/wp-content/uploads/2026/07/2026-07-22-Vantage-Voltagrid-NOI_final.pdf",
+       "http://web.archive.org/web/20261130082018/https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/38600-tc.pdf"
+      ],
+      "Captive Data Source": [
+       "https://environmentalintegrity.org/wp-content/uploads/2026/07/2026-07-22-Vantage-Voltagrid-NOI_final.pdf"
+      ],
+      "Backup Power Data Source": [
+       "https://environmentalintegrity.org/wp-content/uploads/2026/07/2026-07-22-Vantage-Voltagrid-NOI_final.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://environmentalintegrity.org/wp-content/uploads/2026/07/2026-07-22-Vantage-Voltagrid-NOI_final.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The same July 22, 2026 notice of intent. The table headed Rogers Road campus on page 11 lists (65) MTU diesel generators of 3,014 kWe each under registration 175524. Page 18 says Vantage's representative testified at the public hearing that the data center was operational, and that Vantage reported about 22 tons of nitrogen oxides from the site for 2025."
+      },
+      {
+       "url": "http://web.archive.org/web/20261130082018/https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/38600-tc.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "A saved copy of TCEQ's federal operating permit application O4790 for Vantage Data Center TX2. The process description says that at full build-out the facility at 5207 Rogers Road will include sixty-five stationary reciprocating engines that serve as diesel emergency generators, and Table 1 lists them as MTU 20V4000G74S DS2800."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2025",
+       "period_note": "Vantage's representative testified at the public hearing on the draft operating permit that the data center was operational, and Vantage reported 2025 emissions for the site. The month it began running was not found in the notice of intent, the application or the registry row.",
+       "sources": [
+        "https://environmentalintegrity.org/wp-content/uploads/2026/07/2026-07-22-Vantage-Voltagrid-NOI_final.pdf"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit 1 is the group of 65 diesel generators the registration describes. The count and rating sit in the table headed Rogers Road campus on page 11 of the notice of intent, and the count is in the process description of the operating permit application. Status is operating because page 18 of the notice says the data center was operational in 2025 and the generators were partially operational at the May 28, 2026 hearing. The notice also says the generators are authorized only as backup while the VoltaGrid gas plant is built, which is why Backup Power is yes."
+    }
+   ],
+   "record_id": "us-tx:new:vantage-rogers-road-data-center-power-station"
+  },
+  {
+   "plant_name": "Microsoft SAT 8990 Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Medina",
+    "Other Name(s)": "Microsoft SAT 8990 Data Center Project Site",
+    "Latitude": "29.37039",
+    "Longitude": "-98.96444",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Microsoft Corp [100%]",
+    "Notes": "permit 182686"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=29.37039,-98.96444"
+    ],
+    "Owners Data Source": [
+     "https://colocationscout.com/reports/san-antonio-data-center-permits-q3-2026.html"
+    ],
+    "links": [
+     "https://colocationscout.com/reports/san-antonio-data-center-permits-q3-2026.html"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://colocationscout.com/reports/san-antonio-data-center-permits-q3-2026.html",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A third-party permit report for San Antonio, third quarter 2026. The row dated February 9, 2026 reads Microsoft SAT 8990 Data Center Project Site, Registration acknowledged, 62 emergency generators, registration 182686. The report links to TCEQ Records Online packets, which are down and were not opened."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=29.37039,-98.96444",
+     "ok": true,
+     "contains_value": true,
+     "name_found": false,
+     "note": "Google Maps pin at 29.37039, -98.96444 on County Road 4516 near Quihi in Medina County. The TCEQ site description says north of Highway 90 and south of County Road 4516. The pin is a county-scale guess, not a parcel."
+    }
+   ],
+   "tier": "low",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "February",
+     "sources": [
+      "https://colocationscout.com/reports/san-antonio-data-center-permits-q3-2026.html"
+     ]
+    }
+   ],
+   "not_found": {
+    "Capacity (MW)": "Searched the permit report, web news and the harvest; none gives a generator rating, so capacity stays blank and the count is the only figure.",
+    "Fuel": "The only source says emergency generators and does not name the fuel. TCEQ Records Online, which holds the registration, is down.",
+    "Turbine/Engine Technology": "The source says emergency generators and does not name the engine type.",
+    "Start year": "No source gives a start year."
+   },
+   "researcher_notes": "A third-party San Antonio permit report lists TCEQ registration 182686 for the Microsoft SAT 8990 Data Center Project Site, acknowledged February 9, 2026, with 62 emergency generators. The TCEQ site description in the Central Registry open data places it north of Highway 90 and south of County Road 4516, which is in Medina County. The report is a lead source, so this record stays low confidence until the TCEQ packet can be opened. Microsoft's other San Antonio area campuses use permit by rule 106.511 for emergency engines. The owner is Microsoft by the site name. The registration's customer in the open data is a contractor.",
+   "action": "Create the Microsoft SAT 8990 Data Center power station with the unit row below, capacity blank. Open TCEQ record 9517989 or 9520383 on Records Online when it returns to read the generator rating and fuel.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "unknown",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "unknown",
+      "Number Of Engines": "62",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Capacity Data Source": [
+       "https://colocationscout.com/reports/san-antonio-data-center-permits-q3-2026.html"
+      ],
+      "Status Data Source": [
+       "https://colocationscout.com/reports/san-antonio-data-center-permits-q3-2026.html"
+      ],
+      "Captive Data Source": [
+       "https://colocationscout.com/reports/san-antonio-data-center-permits-q3-2026.html"
+      ],
+      "Backup Power Data Source": [
+       "https://colocationscout.com/reports/san-antonio-data-center-permits-q3-2026.html"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://colocationscout.com/reports/san-antonio-data-center-permits-q3-2026.html",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "A third-party permit report for San Antonio, third quarter 2026. The row dated February 9, 2026 reads Microsoft SAT 8990 Data Center Project Site, Registration acknowledged, 62 emergency generators, registration 182686. The report links to TCEQ Records Online packets, which are down and were not opened."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "February",
+       "sources": [
+        "https://colocationscout.com/reports/san-antonio-data-center-permits-q3-2026.html"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit 1 is the group of 62 emergency generators in the February 9, 2026 row of the report. Status is pre-construction because a registration was acknowledged and no construction was found. Fuel and engine type are blank because no source names them."
+    }
+   ],
+   "record_id": "us-tx:new:microsoft-sat-8990-data-center-power-station"
+  },
+  {
+   "plant_name": "Caprock Ranch Energy Facility",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Midland",
+    "Other Name(s)": "Caprock Ranch",
+    "Latitude": "31.80",
+    "Longitude": "-102.12",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Enchanted Rock LLC [100%]",
+    "Notes": "RN112485859\npermit 184626"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=31.80,-102.12",
+     "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112485859"
+    ],
+    "Owners Data Source": [
+     "https://news.oilandgaswatch.org/template/brief/west-texas-ranch-could-host-over-3-400-gas-fired-engines-for-power-project"
+    ],
+    "links": [
+     "https://news.oilandgaswatch.org/template/brief/west-texas-ranch-could-host-over-3-400-gas-fired-engines-for-power-project",
+     "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112485859"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://news.oilandgaswatch.org/template/brief/west-texas-ranch-could-host-over-3-400-gas-fired-engines-for-power-project",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "An Oil and Gas Watch brief. It says Enchanted Rock LLC applied to TCEQ for an air construction permit for the Caprock Ranch Energy Facility in Midland County, 3,428 internal combustion engines capable of up to 1,543 megawatts, to provide bridge power to an undisclosed third party, possibly a data center, and later backup and peaking power. Public comment was open."
+    },
+    {
+     "url": "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112485859",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "TCEQ Central Registry open data row for RN112485859, CAPROCK RANCH ENERGY FACILITY, principal NAGA JV LLC, electric power generation, 14 miles south of Interstate 20 on the east side of State Highway 349 in Midland County, GHG PSD permit GHGPSDTX277 pending."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=31.80,-102.12",
+     "ok": true,
+     "contains_value": true,
+     "name_found": false,
+     "note": "Google Maps pin at 31.80, -102.12, a rough point from the registry description of 14 miles south of Interstate 20 on the east side of State Highway 349. It is not a measured location."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period_note": "The brief says the application was pending with public comment open. The Central Registry open data lists the permit numbers affiliated with the site since July 8, 2026. The cited brief gives no filing date.",
+     "sources": [
+      "https://news.oilandgaswatch.org/template/brief/west-texas-ranch-could-host-over-3-400-gas-fired-engines-for-power-project",
+      "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112485859"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the Oil and Gas Watch brief and the Central Registry row; neither gives a start year.",
+    "Backup Power": "The brief says the engines start as bridge power and later become backup and peaking power, so the box is left blank until a permit document says which."
+   },
+   "researcher_notes": "Enchanted Rock LLC, which now calls itself ERock, applied to TCEQ for an air construction permit for the Caprock Ranch Energy Facility in Midland County. The Oil and Gas Watch brief says 3,428 internal combustion engines capable of up to 1,543 megawatts of electricity, for bridge power to an undisclosed third party, possibly a data center. 1,543 divided by 3,428 is about 0.45 MW per engine. The Central Registry open data names the principal as Naga JV LLC and places the site 14 miles south of Interstate 20 on the east side of State Highway 349. GEM has no plant of this name or owner in Midland County, and the Westbrook plants in GEM are in Mitchell County and are cancelled. This is also an Enchanted Rock lead from the Texas plan. The point is a rough guess from the road description. Fuel is natural gas by the brief's own words, gas-fired power plant.",
+   "action": "Create the Caprock Ranch Energy Facility with the unit row below. Refine the point once the TCEQ application is readable.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "3428",
+      "Capacity Per Engine": "0.45",
+      "Capacity (MW)": "1543.0",
+      "Captive industry use": "power"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://news.oilandgaswatch.org/template/brief/west-texas-ranch-could-host-over-3-400-gas-fired-engines-for-power-project"
+      ],
+      "Status Data Source": [
+       "https://news.oilandgaswatch.org/template/brief/west-texas-ranch-could-host-over-3-400-gas-fired-engines-for-power-project",
+       "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112485859"
+      ],
+      "Capacity Data Source": [
+       "https://news.oilandgaswatch.org/template/brief/west-texas-ranch-could-host-over-3-400-gas-fired-engines-for-power-project"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://news.oilandgaswatch.org/template/brief/west-texas-ranch-could-host-over-3-400-gas-fired-engines-for-power-project"
+      ],
+      "Captive Data Source": [
+       "https://news.oilandgaswatch.org/template/brief/west-texas-ranch-could-host-over-3-400-gas-fired-engines-for-power-project"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://news.oilandgaswatch.org/template/brief/west-texas-ranch-could-host-over-3-400-gas-fired-engines-for-power-project",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "An Oil and Gas Watch brief. It says Enchanted Rock LLC applied to TCEQ for an air construction permit for the Caprock Ranch Energy Facility in Midland County, 3,428 internal combustion engines capable of up to 1,543 megawatts, to provide bridge power to an undisclosed third party, possibly a data center, and later backup and peaking power. Public comment was open."
+      },
+      {
+       "url": "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112485859",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "TCEQ Central Registry open data row for RN112485859, CAPROCK RANCH ENERGY FACILITY, principal NAGA JV LLC, electric power generation, 14 miles south of Interstate 20 on the east side of State Highway 349 in Midland County, GHG PSD permit GHGPSDTX277 pending."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period_note": "The brief says the application was pending with public comment open. The Central Registry open data lists the permit numbers affiliated with the site since July 8, 2026. The cited brief gives no filing date.",
+       "sources": [
+        "https://news.oilandgaswatch.org/template/brief/west-texas-ranch-could-host-over-3-400-gas-fired-engines-for-power-project",
+        "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112485859"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit 1 is the whole plant as the application describes it. The engine count and megawatts sit in the second paragraph of the Oil and Gas Watch brief. Captive industry use is power because the plant serves one undisclosed customer; the industry type is left blank because the customer is not named."
+    }
+   ],
+   "record_id": "us-tx:new:caprock-ranch-energy-facility"
+  }
+ ],
+ "newunits": [],
+ "monitor": [],
+ "qa": [],
+ "coverage": {
+  "sources": {
+   "tceq-egu-standard-permit": {
+    "status": "searched",
+    "how": "Tried the TCEQ program page for the natural gas electric generating unit standard permit: the live address returned 404. Read the Wayback copy of the page dated 2026-11-29, which verifies. Searched the Central Registry open data on data.texas.gov for the RNs of every data center lead, and read saved copies of two TCEQ federal operating permit applications. The registration packets themselves are on Records Online, which timed out.",
+    "found": "The standard permit page confirms the registration route used by data center engine fleets. Central Registry rows gave RNs and permit numbers for the Vantage, Crusoe, Microsoft and Caprock Ranch sites. The generator counts came from a notice of intent, two saved applications and a permit report, not from the standard permit packets.",
+    "read": [
+     "https://web.archive.org/web/20261129010734/https://www.tceq.texas.gov/permitting/air/newsourcereview/combustion/ng-egu-sp",
+     "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN111852240",
+     "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN111926465",
+     "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112485859",
+     "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/38602-tc.pdf",
+     "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/38600-tc.pdf"
+    ],
+    "date": "2026-12-11"
+   }
+  },
+  "queues": {},
+  "ids_followup": {},
+  "data_centers": {
+   "liberty-power-innovation-alpha-digital-c": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001084869",
+    "note": "GEM holds this as Alpha Digital Campus Power Plant, two unit rows and 2,000 MW of gas. The plant's own record from this run has open questions on location, construction start and queue entries. No air permit for this site was on record in the harvest, and TCEQ Records Online and Air Permits Online are down, so the fleet was not recounted against a permit.",
+    "checked": "2026-12-11"
+   },
+   "electrigen-100-electrigen-power-plant": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001084861",
+    "note": "GEM holds this as ElectriGen Power Plant, two 900 MW gas units announced for 2028. The plant record has a location question because the source says the site is undisclosed. No air permit for this site was on record in the harvest, and TCEQ Records Online and Air Permits Online are down, so the fleet was not recounted against a permit.",
+    "checked": "2026-12-11"
+   },
+   "fo-permian-partners-llc-fo-permian-partn": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001080965",
+    "note": "GEM holds this as FO Permian Partners data center power station, 150 MW announced in August 2025. The plant record asks what technology it will use. No air permit for this site was on record in the harvest, and TCEQ Records Online and Air Permits Online are down, so the fleet was not recounted against a permit.",
+    "checked": "2026-12-11"
+   },
+   "crusoe-energy-systems-ll-goodnight-data-": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001083409",
+    "note": "GEM holds this as Goodnight Data Center power station: unit 1 is 20 gas turbines at 933 MW and unit 2 is 180 diesel engines at 540 MW with Backup Power yes. The plant record from this run already compares them with the permit and asks about seven black-start units and the turbine model. No change from the data center step.",
+    "checked": "2026-12-11"
+   },
+   "pace-100-lone-star-data-center-power-pla": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001084864",
+    "note": "GEM holds this as Lone Star Data Center Power Plant, 100 MW of gas. The plant record asks whether it is the project the Environmental Integrity Project calls Lone Star Power Plant and whether the point is in the wrong county. No air permit for this site was on record in the harvest, and TCEQ Records Online and Air Permits Online are down, so the fleet was not recounted against a permit.",
+    "checked": "2026-12-11"
+   },
+   "one-nuclear-energy-one-nuclear-power-sta": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001082618",
+    "note": "GEM holds this as ONE Nuclear power station 2, a 1,000 MW gas unit for an East Texas site. The plant record asks about the location and the size. No air permit for this site was on record in the harvest, and TCEQ Records Online and Air Permits Online are down, so the fleet was not recounted against a permit.",
+    "checked": "2026-12-11"
+   },
+   "powerforward-energy-solu-texas-critical-": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001047866",
+    "note": "GEM holds this as Texas Critical Data Center, now carried at 450 MW. The plant record from this run asks whether phase 2 is 550 MW after the owner's August 2026 statement. No air permit for this site was on record in the harvest, and TCEQ Records Online and Air Permits Online are down, so the fleet was not recounted against a permit.",
+    "checked": "2026-12-11"
+   },
+   "frontier-carbon-solution-texas-s-data-ce": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001047643",
+    "note": "GEM holds this as Texas's Data Center power station, 135 MW of gas. The plant record asks whether the site can be found at all. No air permit for this site was on record in the harvest, and TCEQ Records Online and Air Permits Online are down, so the fleet was not recounted against a permit.",
+    "checked": "2026-12-11"
+   },
+   "titus-low-carbon-venture-titus-data-cent": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001080967",
+    "note": "GEM holds this as Titus data center power park, two phases of Jenbacher J620 engines at 673 MW. The plant record asks for a dated pre-construction step and the site. No air permit for this site was on record in the harvest, and TCEQ Records Online and Air Permits Online are down, so the fleet was not recounted against a permit.",
+    "checked": "2026-12-11"
+   },
+   "voltagrid-llc-100-abilene": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001048429",
+    "note": "GEM holds this as ABI-1 Electric Generating Unit power plant, 714 MW and 1,868 MW, 2,582 MW in all, matching the 2,582 MW permit expansion to 620 engines reported in November 2026 for Vantage's Frontier campus in Shackelford County. GEM carries 210 engines on unit 1, the count from the earlier 709 MW registration, and the plant record from this run asks whether unit 2 should carry 410 engines. Permit 182467 is already in Notes. No change from the data center step.",
+    "checked": "2026-12-11"
+   },
+   "longhorn-data-center-abilene": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001047091",
+    "note": "GEM holds this campus as Longhorn Data Center power station, with Stargate as its other name: unit 1 operating at 360.5 MW from 10 gas turbines, unit 2 at 1,330 MW, and unit 3 diesel engines with Backup Power yes. Press reports 62 backup diesel generators and 10 turbines built, and 41 more turbines and 18 more generators planned. The plant record from this run already has questions on the turbine count, backup power and identity, and the permit numbers 177263 and 177262 are in the harvest. No new plant is needed.",
+    "checked": "2026-12-11"
+   },
+   "galaxy-helios-i-afton": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001048155",
+    "note": "GEM holds this as Galaxy Helios 1 power plant, one diesel unit of 252 MW with Backup Power yes and Caterpillar 3516E engines. Registration 179090 is the permit the harvest lists. The plant record from this run asks whether the 120 engines are built and running. No change from the data center step.",
+    "checked": "2026-12-11"
+   },
+   "fermi-america-llc-100-amarillo": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001048045",
+    "note": "GEM holds this as Fermi America Project Matador power station, 11 unit rows and 10,640 MW, pre-construction. The plant record from this run has five questions on dates, owner, EIA identity and RN. No change from the data center step.",
+    "checked": "2026-12-11"
+   },
+   "rpower-llc-100-auburn": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001047870",
+    "note": "GEM holds this as Maypearl Generation Plant, 70 engines and 655.9 MW. The plant record from this run asks whether the engine count is 24 or 70 and whether the backup box is right. No air permit for this site was on record in the harvest, and TCEQ Records Online and Air Permits Online are down, so the fleet was not recounted against a permit.",
+    "checked": "2026-12-11"
+   },
+   "nextera-energy-bethel": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001080951",
+    "note": "GEM holds this as Nextera-Comstock power station, 5,200 MW announced for 2028. The plant record asks about the owners. No air permit for this site was on record in the harvest, and TCEQ Records Online and Air Permits Online are down, so the fleet was not recounted against a permit.",
+    "checked": "2026-12-11"
+   },
+   "burr-computer-environmen-cedar-creek": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001083713",
+    "note": "GEM holds this as Burr Computer Environments Energy Center, 400 MW of gas. The plant record asks whether the queue entries belong to it. No air permit for this site was on record in the harvest, and TCEQ Records Online and Air Permits Online are down, so the fleet was not recounted against a permit.",
+    "checked": "2026-12-11"
+   },
+   "pacifico-spunky-llc-100-cleburne": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001048197",
+    "note": "GEM holds this as Pacifico Spunky power station, 16 engines and 472 MW. The plant record from this run asks whether the project is still alive after Hood County revoked its concept plan. No air permit for this site was on record in the harvest, and TCEQ Records Online and Air Permits Online are down, so the fleet was not recounted against a permit.",
+    "checked": "2026-12-11"
+   },
+   "enchanted-rock-llc-100-el-paso": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001080805",
+    "note": "GEM holds this as Enchanted Rock El Paso Data Center power plant, 366 MW. The press and a permit listing give 813 engines of 450 kW each, 365.85 MW, under standard permit registration 181733 as a prime power plant, so 366 MW fits. The plant record from this run asks whether the engine fleet in GEM matches the permit. Other Enchanted Rock sites searched: Caprock Ranch in Midland County is a new add in this part file, and a Brookshire plant for a grocery chain is not a data center.",
+    "checked": "2026-12-11"
+   },
+   "calpine-corp-75-rayburn-fairfield": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000401560",
+    "note": "GEM holds this as Freestone energy center. Units 5 and 6 are 222 MW gas turbines operating since April 2026 and the plant record asks about the owner and queue entries. No change from the data center step.",
+    "checked": "2026-12-11"
+   },
+   "pacifico-gw-llc-100-fort-stockton": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001080448",
+    "note": "GEM holds this as GW Ranch Energy Center, 1,312.5 MW and 6,342 MW, 7,654.5 MW in all, pre-construction. The plant record asks about the start year and replacement links for the dead permit documents. No change from the data center step.",
+    "checked": "2026-12-11"
+   },
+   "mmex-resources-corp-100-fort-stockton": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001047819",
+    "note": "GEM holds this as MMEX Pecos Power Plant, 640 MW in two combined cycle phases, announced. The plant record asks whether the project is still active. No air permit for this site was on record in the harvest, and TCEQ Records Online and Air Permits Online are down, so the fleet was not recounted against a permit.",
+    "checked": "2026-12-11"
+   },
+   "pecos-power-generation-c-fort-stockton": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001083413",
+    "note": "GEM holds this as Poolside Generating Station, 332 MW. The plant record from this run asks whether it belongs to the Poolside campus and whether the ERCOT requests 30INR0105 and 30INR0113 are a Poolside plant. Poolside's 2 GW Project Horizon is separate, in GEM as Project Horizon power station.",
+    "checked": "2026-12-11"
+   },
+   "coreweave-inc-100-fort-stockton": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001080969",
+    "note": "GEM holds this as Project Horizon power station, 250 MW plus 1,750 MW of gas turbines, announced by Poolside as a 2 GW project. The plant record from this run asks about owner, location and queue entries. No air permit for this site was on record in the harvest, and TCEQ Records Online and Air Permits Online are down, so the fleet was not recounted against a permit.",
+    "checked": "2026-12-11"
+   },
+   "longfellow-power-llc-100-fort-stockton": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001080787",
+    "note": "GEM holds this as Rock House Draw Generating Station, 16 engines and 576 MW. The plant record asks for a live permit document and whether it is backup or routine power. No air permit for this site was on record in the harvest, and TCEQ Records Online and Air Permits Online are down, so the fleet was not recounted against a permit.",
+    "checked": "2026-12-11"
+   },
+   "ip-roman-iii-gas-llc-100-hereord": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001084760",
+    "note": "GEM holds this as Roman Energy Center: unit 1 is 563 engines at 1,474.5 MW and unit 2 is 77 engines at 201.7 MW with Backup Power yes. The plant record asks about status while the air permit is pending. No air permit for this site was on record in the harvest, and TCEQ Records Online and Air Permits Online are down, so the fleet was not recounted against a permit.",
+    "checked": "2026-12-11"
+   },
+   "nexus-data-center-hubbar-hubbard": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001048014",
+    "note": "GEM holds this campus as Nexus Hubbard power plant, with a 612 MW unit 1 and an older set of Hubbard units. The harvest lists permits 180320, 180353, 183046, GHGPSDTX269, PSDTX1700 and HAP91 for the site. The plant record from this run asks whether unit 1 is really cancelled and whether two commission dockets filed December 7, 2026 describe new units. No new plant is needed.",
+    "checked": "2026-12-11"
+   },
+   "power-infrastructure-par-jarrell": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001080968",
+    "note": "GEM holds this as Power Infrastructure Partners power station, 200 MW announced. The plant record asks about the site, the technology and whether the 200 MW is all gas. No air permit for this site was on record in the harvest, and TCEQ Records Online and Air Permits Online are down, so the fleet was not recounted against a permit.",
+    "checked": "2026-12-11"
+   },
+   "energy-abundance-develop-laredo": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001048059",
+    "note": "GEM holds this as Data City Energy Center, 300 MW of gas turbines announced for 2027. The plant record asks whether it is still live. No air permit for this site was on record in the harvest, and TCEQ Records Online and Air Permits Online are down, so the fleet was not recounted against a permit.",
+    "checked": "2026-12-11"
+   },
+   "tract-100-lockhart": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001084848",
+    "note": "GEM holds this as Tract Austin Power Plant, 1,600 MW in two phases. The plant record asks about the technology and the queue entries. No air permit for this site was on record in the harvest, and TCEQ Records Online and Air Permits Online are down, so the fleet was not recounted against a permit.",
+    "checked": "2026-12-11"
+   },
+   "verdant-industries-llc-1-lufkin": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001048156",
+    "note": "GEM holds this as Verdant Power Plant, 12 engines and 600 MW at a data center. The plant record from this run asks whether the capacity should become 743 MW and whether the owner is Amp Z. No air permit for this site was on record in the harvest, and TCEQ Records Online and Air Permits Online are down, so the fleet was not recounted against a permit.",
+    "checked": "2026-12-11"
+   },
+   "xenergy-monahans-1-monahans": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001083414",
+    "note": "This registry site, with permit 174494, matches the GEM plant Circe Energy Data Centers E. Monahans Campus, L100001083414, which has Cummins HSK78G engines. GEM also has a plant named Xenergy Monahans 1 power station, L100001080950, and the plant record asks whether they are one campus. No new plant is needed.",
+    "checked": "2026-12-11"
+   },
+   "xenergy-plus-inc-100-monahans": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001080950",
+    "note": "GEM holds this as Xenergy Monahans 1 power station, 119 MW. It may be the same campus as the Circe Energy Data Centers E. Monahans Campus plant, and the plant record from this run asks that. No air permit for this site was on record in the harvest, and TCEQ Records Online and Air Permits Online are down, so the fleet was not recounted against a permit.",
+    "checked": "2026-12-11"
+   },
+   "ip-meitner-gas-pampa": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001083724",
+    "note": "GEM holds this as Meitner Energy Center, 126 engines and 327.6 MW, with a backup unit. The plant record asks to correct the permit by rule number in Notes to 183910.",
+    "checked": "2026-12-11"
+   },
+   "new-apr-energy-llc-100-pampa": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001048049",
+    "note": "GEM holds this as Pampa Data Center power station, 400 MW. The plant record asks about status and the RN line in Notes. No air permit for this site was on record in the harvest, and TCEQ Records Online and Air Permits Online are down, so the fleet was not recounted against a permit.",
+    "checked": "2026-12-11"
+   },
+   "featherwood-capital-llc-pecos": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001080949",
+    "note": "GEM holds this as Featherwood Energies Pecos Plant, 15 units and 930 MW. The plant record asks for the dated pre-construction step. No air permit for this site was on record in the harvest, and TCEQ Records Online and Air Permits Online are down, so the fleet was not recounted against a permit.",
+    "checked": "2026-12-11"
+   },
+   "energy-forge-one-llc-100-pecos": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001080704",
+    "note": "GEM holds this as Kilby power plant, 44 units and 5,367.6 MW for Energy Forge One. The plant record from this run compares the unit groups with the permit and asks about the expansion row and the combined cycle capacity. No change from the data center step.",
+    "checked": "2026-12-11"
+   },
+   "nrg-wolf-bone-energy-cen-pecos": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001080706",
+    "note": "GEM holds this as NRG Wolf Bone Energy Center, 1,974 MW in two combined cycle units. The plant record asks whether the start year moves to 2031 and whether a data center backup fleet exists. No air permit for this site was on record in the harvest, and TCEQ Records Online and Air Permits Online are down, so the fleet was not recounted against a permit.",
+    "checked": "2026-12-11"
+   },
+   "pecos-power-generation-c-pecos": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001047756",
+    "note": "GEM holds this as Pecos power plant, two 478 MW phases. The plant record asks about status, dates and whether it is a separate project from Pecos Power Plant LLC. No air permit for this site was on record in the harvest, and TCEQ Records Online and Air Permits Online are down, so the fleet was not recounted against a permit.",
+    "checked": "2026-12-11"
+   },
+   "blue-energy-ltd-100-port-of-victoria": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001080966",
+    "note": "GEM holds this as Crusoe-Blue Energy data center power station, 1,100 MW combined cycle. The plant record asks about the owner and the queue entries. No air permit for this site was on record in the harvest, and TCEQ Records Online and Air Permits Online are down, so the fleet was not recounted against a permit.",
+    "checked": "2026-12-11"
+   },
+   "westline-tx-holding-llc-san-angelo": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001083722",
+    "note": "GEM holds this as Dove Creek Technology Campus power station, 240 Bergen engines at 12 MW, 2,400 MW in GEM. The plant record from this run asks whether capacity should be 2,890.8 MW for all 240 engines. No air permit for this site was on record in the harvest, and TCEQ Records Online and Air Permits Online are down, so the fleet was not recounted against a permit.",
+    "checked": "2026-12-11"
+   },
+   "voltagrid-llc-100-san-antonio": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001080800",
+    "note": "GEM holds this as VoltaGrid SAT-2 Power Plant, 149.2 MW. The notice of intent of July 22, 2026 lists 16 Jenbacher J620 engines of 3,310 kWe and 20 Jenbacher J624 engines of 4,810 kWe at Rogers Road, which sums to 149.2 MW, so GEM matches. The diesel backup fleet at the same campus is a new plant in this part file.",
+    "checked": "2026-12-11"
+   },
+   "voltagrid-llc-100-san-antonio-2": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001047862",
+    "note": "GEM holds this as VoltaGrid power plant at Omicron Drive, 80 engines of 3.31 MW and 264.8 MW. The notice of intent of July 22, 2026 lists 80 Jenbacher J620 engines of 3,310 kWe at Omicron Drive, so GEM matches. VoltaGrid applied on June 24, 2026 to swap in larger engines, which the plant record asks about. The diesel backup fleet at the same campus is a new plant in this part file.",
+    "checked": "2026-12-11"
+   },
+   "cloudburst-data-centers-san-marcos": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001047045",
+    "note": "GEM holds this as CloudBurst Data Center power plant, 1,200 MW of gas turbines. The plant record from this run asks whether the size is 1,200, 1,605 or 975 MW and whether the site is San Marcos or New Braunfels. No air permit for this site was on record in the harvest, and TCEQ Records Online and Air Permits Online are down, so the fleet was not recounted against a permit.",
+    "checked": "2026-12-11"
+   },
+   "dunamis-energy-holdings-stockdale": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001083708",
+    "note": "GEM holds this as Misae Dunamis power station, 206 Rolls-Royce engines and 515 MW. A report lists 206 gas engines for standard permit 182518 at Stockdale, 518.7 MW, and the plant record asks whether it duplicates Misae Wilson Power Plant.",
+    "checked": "2026-12-11"
+   },
+   "misae-gas-power-llc-100-stockdale": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001081821",
+    "note": "GEM holds this as Misae Wilson Power Plant, 206 Rolls-Royce engines and 515 MW. A permit report lists 206 gas engines for standard permit 182518 at Stockdale, 518.7 MW. The plant record asks whether it is the same project as Misae Dunamis power station.",
+    "checked": "2026-12-11"
+   },
+   "bulldog-power-llc-100-sweeny": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001045979",
+    "note": "GEM holds this as Bulldog Power Plant, 622 MW in two units. The plant record asks about start years and dates. No air permit for this site was on record in the harvest, and TCEQ Records Online and Air Permits Online are down, so the fleet was not recounted against a permit.",
+    "checked": "2026-12-11"
+   },
+   "nolan-ranch-dc-owner-llc-sweetwater": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001083711",
+    "note": "GEM holds this as Woodrow Data Center power station, 44 Bergen engines and 369.4 MW. The plant record asks about the Pecan Creek project and the site point.",
+    "checked": "2026-12-11"
+   },
+   "nrg-tolar-power-llc-100-tolar": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001048065",
+    "note": "GEM holds this as NRG Tolar Power Center, 2,014 MW in two combined cycle units. The plant record from this run asks about status after NRG withdrew the air permit and whether a data center backup fleet exists.",
+    "checked": "2026-12-11"
+   },
+   "limitless-energy-hub-llc-vernon": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001084656",
+    "note": "GEM holds this as Limitless Energy Hub Power Station, 13 units and 2,366 MW. The plant record asks whether the figure matches the queue entries. No air permit for this site was on record in the harvest, and TCEQ Records Online and Air Permits Online are down, so the fleet was not recounted against a permit.",
+    "checked": "2026-12-11"
+   },
+   "fort-worth-power-core-ll-weatherford": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001048154",
+    "note": "GEM holds this as Parker power plant, 5 engines and 75 MW at Weatherford. The plant record asks about backup versus continuous use and a source for 75 MW. No air permit for this site was on record in the harvest, and TCEQ Records Online and Air Permits Online are down, so the fleet was not recounted against a permit.",
+    "checked": "2026-12-11"
+   },
+   "schlachter-realty-ltd-10-wilmer": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001084759",
+    "note": "GEM holds this as Schlachter Realty Data Center Power Station, 891 Caterpillar 3516E engines of 3 MW, 2,673 MW, Backup Power yes. The plant record asks whether the engines are diesel, the point and the start year.",
+    "checked": "2026-12-11"
+   },
+   "vantage-data-centers-tx1-vantage-data-ce": {
+    "decision": "add",
+    "record_id": "us-tx:new:vantage-omicron-drive-data-center-power-station",
+    "plant_id": "",
+    "note": "The Title V row for Vantage Data Centers TX11, LLC, permit 4791, is the campus at 14720 Omicron Drive, San Antonio. A saved copy of TCEQ's application O4790 and a notice of intent of July 22, 2026 give 86 diesel generators of 3,010 kWe each, 258.9 MW. Added as a new plant with Backup Power yes.",
+    "checked": "2026-12-11"
+   },
+   "vantage-data-centers-tx2-vantage-data-ce": {
+    "decision": "add",
+    "record_id": "us-tx:new:vantage-rogers-road-data-center-power-station",
+    "plant_id": "",
+    "note": "The Title V row for Vantage Data Centers Tx21, LLC, permit 4790, is the campus at 5207 Rogers Road, San Antonio, the same campus as the site named Vantage Data Center TX2. A saved copy of TCEQ's application O4790 and the July 22, 2026 notice of intent give 65 diesel generators of 3,014 kWe each, 195.9 MW. Added as a new plant with Backup Power yes.",
+    "checked": "2026-12-11"
+   },
+   "vantage-data-center-tx2-san-antonio": {
+    "decision": "add",
+    "record_id": "us-tx:new:vantage-rogers-road-data-center-power-station",
+    "plant_id": "",
+    "note": "This registry site, RN111926465 at 5207 Rogers Road with registration 175524, is the same campus as the Tx21 Title V row, so one record covers both. 65 diesel generators of 3,014 kWe each, 195.9 MW.",
+    "checked": "2026-12-11"
+   },
+   "microsoft-microsoft-sat-8990-data-center": {
+    "decision": "add",
+    "record_id": "us-tx:new:microsoft-sat-8990-data-center-power-station",
+    "plant_id": "",
+    "note": "A third-party San Antonio permit report lists registration 182686 acknowledged February 9, 2026 with 62 emergency generators. No rating or fuel was found because TCEQ Records Online is down, so the record is added with capacity blank at low confidence.",
+    "checked": "2026-12-11"
+   },
+   "crusoe-booster-station-crusoe-booster-st": {
+    "decision": "not_data_center",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The Central Registry row, RN112087945 in Howard County, belongs to SM Energy Company and the only permit, 178322, is cancelled. It is an oil and gas field compressor station that carries the name Crusoe, not a data center. Searched the registry open data, the Central Registry row and web news for a Crusoe data center in Howard County and found none.",
+    "checked": "2026-12-11"
+   },
+   "crusoe-energy-ms-crusoe-energy-ms": {
+    "decision": "not_data_center",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The Central Registry row, RN112424866 in Taylor County, belongs to Atmos Energy Corporation and the permit OG008203 is an oil and gas registration, 2.15 miles north of Old Anson Road and Highway 20 near Abilene. It looks like a gas utility facility that serves the Crusoe Abilene campus, not a generator fleet. The campus itself is in GEM as Longhorn Data Center power station, L100001047091.",
+    "checked": "2026-12-11"
+   },
+   "qts-qts-sat2-dc1": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Permits 181738 and 167163 for QTS SAT2 DC1 at Potranco Road and Ingram Road, San Antonio. Searched web news, permit trackers and the 2026 San Antonio permit report. Trackers list the permits as permit by rule but none gives a generator count or rating, and TCEQ Records Online is down. No GEM plant matches. Recheck when TCEQ returns.",
+    "checked": "2026-12-11"
+   },
+   "vantage-data-centers-tx3-abilene": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Registration 182627 for Vantage Data Centers TX301 LLC at the Frontier campus in Shackelford County, active since January 6, 2026. The campus's power is the VoltaGrid ABI-1 plant, already in GEM as L100001048429. Searched news, DCD and permit trackers for building-level backup generators and found only that generators are being installed in three buildings, with no count or rating. TCEQ Records Online is down. Recheck when it returns.",
+    "checked": "2026-12-11"
+   },
+   "powerhouse-data-lcx-2-irving": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Registration 185965 for Powerhouse Data LCX-2 at 112 Customer Way, Irving; press gives the address as 111 Customer Way. Searched news and trackers; the Irving air permit for engines and turbines that 404 Media reported in October 2026 was linked by FracTracker to Edged Dallas, not Powerhouse. No generator count or rating was found. TCEQ Records Online is down. Recheck when it returns.",
+    "checked": "2026-12-11"
+   },
+   "databank-dfw3-plano": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Registration 178645 for DataBank DFW3 at 8375 Dominion Parkway, Plano, a data center built around 2017. Searched web pages, the DataBank fact sheet and trackers. They describe standby generators with redundancy but give no count, rating or permit text. TCEQ Records Online is down. Recheck when it returns.",
+    "checked": "2026-12-11"
+   }
+  },
+  "irp_plans": {},
+  "dedup": {
+   "us-tx:new:vantage-omicron-drive-data-center-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Checked the GEM export for Bexar County and San Antonio. The nearby plants are VoltaGrid power plant, L100001047862, the 80 gas engines at the same campus, and VoltaGrid SAT-2 Power Plant, L100001080800, at Rogers Road. They are the gas plant, this record is the diesel backup fleet. No other Vantage plant exists in Texas, and no other record in this part file is in Bexar County."
+   },
+   "us-tx:new:vantage-rogers-road-data-center-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Checked the GEM export for Bexar County and San Antonio. VoltaGrid SAT-2 Power Plant, L100001080800, is the 36 gas engines at the same campus, a different fleet. This record is the 65 diesel backup generators. The Omicron Drive record in this part file is a different campus 8 miles away."
+   },
+   "us-tx:new:microsoft-sat-8990-data-center-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Checked the GEM export for Medina County and for Microsoft owners; GEM has no Microsoft plant in Texas. The Microsoft SAT 9394 site in Medina County is a separate registration seen in a news item and is not in this part file."
+   },
+   "us-tx:new:caprock-ranch-energy-facility": {
+    "decision": "not_a_duplicate",
+    "evidence": "Checked the GEM export for Midland and Mitchell counties and the owners Enchanted Rock and Naga. GEM has Enchanted Rock El Paso Data Center power plant, L100001080805, in El Paso County and FGE Texas I and II, both cancelled, at Westbrook in Mitchell County. None is in Midland County."
+   }
+  }
+ },
+ "source_log": [
+  {
+   "url": "https://environmentalintegrity.org/wp-content/uploads/2026/07/2026-07-22-Vantage-Voltagrid-NOI_final.pdf",
+   "used_for": [
+    "Vantage Omicron and Rogers Road diesel fleets",
+    "VoltaGrid gas engine check"
+   ],
+   "outcome": "verified",
+   "note": "Verified for 3,010 kWe with 86, and 3,014 kWe with Rogers Road."
+  },
+  {
+   "url": "https://web.archive.org/web/20261130081620/https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/38602-tc.pdf",
+   "used_for": [
+    "Omicron generator count"
+   ],
+   "outcome": "verified",
+   "note": "The 119 MB saved copy loads and I read the text myself; the verifier cannot extract text from a file that size."
+  },
+  {
+   "url": "http://web.archive.org/web/20261130082018/https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/38600-tc.pdf",
+   "used_for": [
+    "Rogers Road generator count"
+   ],
+   "outcome": "verified",
+   "note": "Verified for sixty-five and Rogers."
+  },
+  {
+   "url": "https://colocationscout.com/reports/san-antonio-data-center-permits-q3-2026.html",
+   "used_for": [
+    "Microsoft SAT 8990 count"
+   ],
+   "outcome": "verified",
+   "note": "Verified for the row with 62 emergency generators and 182686."
+  },
+  {
+   "url": "https://news.oilandgaswatch.org/template/brief/west-texas-ranch-could-host-over-3-400-gas-fired-engines-for-power-project",
+   "used_for": [
+    "Caprock Ranch"
+   ],
+   "outcome": "verified",
+   "note": "Verified for 3,428, 1,543 and Midland County."
+  },
+  {
+   "url": "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112485859",
+   "used_for": [
+    "Caprock RN"
+   ],
+   "outcome": "verified",
+   "note": "Central Registry row."
+  },
+  {
+   "url": "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN111852240",
+   "used_for": [
+    "Omicron RN"
+   ],
+   "outcome": "verified",
+   "note": "Central Registry row."
+  },
+  {
+   "url": "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN111926465",
+   "used_for": [
+    "Rogers Road RN"
+   ],
+   "outcome": "verified",
+   "note": "Central Registry row."
+  },
+  {
+   "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=9517989&Rendition=Web",
+   "used_for": [
+    "Microsoft SAT 8990 technical review"
+   ],
+   "outcome": "blocked",
+   "note": "Tried fetch.py, which returned HTTP 000, and a Wayback lookup, which has no snapshot. TCEQ Records Online is down in the cyber incident. A person opens it when it returns."
+  },
+  {
+   "url": "https://www.tceq.texas.gov/permitting/air/newsourcereview/combustion/ng-egu-sp",
+   "used_for": [
+    "standard permit program page"
+   ],
+   "outcome": "failed",
+   "note": "Live address returns 404; the Wayback copy of 2026-11-29 verifies."
+  }
+ ]
+}

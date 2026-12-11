@@ -1,0 +1,104 @@
+{
+ "meta": {
+  "plant_id": "L100001062401",
+  "plant_name": "IMPA 2023 IRP power station 2",
+  "state": "Indiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T22:47:57-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001071669",
+   "unit_name": "1 IRP",
+   "findings": {
+    "Status Detail": {
+     "value": "February 2024: Indiana Municipal Power Agency's 2023 integrated resource plan lists a planned 100 MW combined cycle plant in June 2034 in its preferred plan. This is where the unit first appears.",
+     "refs": [
+      "https://web.archive.org/web/20240802075026/https://www.impa.com/MediaLibraries/IMPA2017/IMPA/Indiana-Municipal-Power-Agency-2023-Integrated-Resource-Plan.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://web.archive.org/web/20240802075026/https://www.impa.com/MediaLibraries/IMPA2017/IMPA/Indiana-Municipal-Power-Agency-2023-Integrated-Resource-Plan.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "irp": true,
+     "milestones": [
+      {
+       "status": "announced",
+       "year": 2024,
+       "period": "February",
+       "sources": [
+        "https://web.archive.org/web/20240802075026/https://www.impa.com/MediaLibraries/IMPA2017/IMPA/Indiana-Municipal-Power-Agency-2023-Integrated-Resource-Plan.pdf"
+       ],
+       "note": "The plan cover is dated February 1, 2024."
+      }
+     ],
+     "note": "This is the Indiana Municipal Power Agency 2023 integrated resource plan, dated February 1, 2024. The live address is gone, so this is a saved copy from the Internet Archive at https://web.archive.org/web/20240802075026/https://www.impa.com/MediaLibraries/IMPA2017/IMPA/Indiana-Municipal-Power-Agency-2023-Integrated-Resource-Plan.pdf. Go to PDF page 15 (printed page 2-15), Table 1, 2023 IRP Expansion Plan - Preferred Plan. The row 'Jun 2034, Planned Combined Cycle, PJM, 100' is the first appearance of this unit. No day is given for the plan beyond the cover date."
+    }
+   },
+   "not_found": [
+    "Latitude",
+    "Longitude",
+    "Location accuracy",
+    "City",
+    "Backup Power",
+    "Equipment Manufacturer/Model"
+   ],
+   "notes": "This is a resource plan placeholder, not a sited project. Neither plan names a site, a turbine maker or backup power, so location and backup power items could not be filled."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001071669",
+   "concern_type": "Status",
+   "question": "Does this plan placeholder still match the newest IMPA resource plan?",
+   "finding": "The 2026 plan, Table 16 on printed page 12-95, has no 100 MW combined cycle in 2034. Its only new gas resources are the Anderson ACT4 turbine of 253 MW in 2030 and a planned 380 MW combined cycle in 2046.",
+   "recommendation": "Ask the project manager whether to change this placeholder to the 380 MW combined cycle in 2046, or leave it as it is. Until then leave it as it is.",
+   "note": "Open https://www.impa.com/wp-content/uploads/2026-IMPA-IRP.pdf, Section 12, Table 16, Resource Expansion by Market and Year. The row '2046 MISO Planned CC 380.0' is the last line. The 2026 plan also shows a 200 MW AEP cost based contract renewal in PJM in 2034, which is a purchase and not a plant. The placeholder in GEM (100 MW, 2034) matches the 2023 plan at https://web.archive.org/web/20240802075026/https://www.impa.com/MediaLibraries/IMPA2017/IMPA/Indiana-Municipal-Power-Agency-2023-Integrated-Resource-Plan.pdf. The 2026 plan places the new combined cycle in the MISO market, not PJM. No site is named in either plan.",
+   "refs": [
+    "https://www.impa.com/wp-content/uploads/2026-IMPA-IRP.pdf",
+    "https://web.archive.org/web/20240802075026/https://www.impa.com/MediaLibraries/IMPA2017/IMPA/Indiana-Municipal-Power-Agency-2023-Integrated-Resource-Plan.pdf"
+   ],
+   "irp": true
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://web.archive.org/web/20240802075026/https://www.impa.com/MediaLibraries/IMPA2017/IMPA/Indiana-Municipal-Power-Agency-2023-Integrated-Resource-Plan.pdf",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy of the 2023 plan, Table 1 read."
+  },
+  {
+   "url": "https://www.impa.com/MediaLibraries/IMPA2017/IMPA/Indiana-Municipal-Power-Agency-2023-Integrated-Resource-Plan.pdf",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "dead",
+   "note": "The live address now returns an HTML page and a 404 to the checker. Fetch ladder and an Internet Archive lookup found the saved copy cited above."
+  },
+  {
+   "url": "https://www.impa.com/wp-content/uploads/2026-IMPA-IRP.pdf",
+   "used_for": [
+    "qa"
+   ],
+   "outcome": "verified",
+   "note": "2026 plan Table 16 read."
+  }
+ ]
+}

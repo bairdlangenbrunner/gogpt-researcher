@@ -1,0 +1,111 @@
+{
+ "meta": {
+  "plant_id": "L100000402403",
+  "plant_name": "ESC Tioga County power station",
+  "state": "Pennsylvania",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T11:09:04-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 5
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402087",
+   "unit_name": "CC_set",
+   "findings": {
+    "Cancellation year": {
+     "value": "2020",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2019.xlsx",
+      "https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2020.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2019.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2020.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Cancellation year:\n- Open the EIA-860M file for December 2019 at https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2019.xlsx. On the Planned sheet, plant 60205 ESC Tioga County Power has three generators as a planned combined cycle plant.\n- Open the file for December 2020 at https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2020.xlsx. On the Canceled or Postponed sheet, the same plant 60205 now has all three generators.\n- So EIA moved the project to cancelled during 2020. The newest file, October 2026, still lists it as cancelled.\n- I found no press release or permit document that gives the exact month. The year is inferred from the EIA tables."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/archive/xls/may_generator2023.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/may_generator2023.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup power:\n- The EIA-860M table for May 2023 at https://www.eia.gov/electricity/data/eia860m/archive/xls/may_generator2023.xlsx lists plant 60205 on the Canceled or Postponed sheet as a sector IPP Non-CHP, a grid-selling producer. It does not say backup power in words.\n- No document was found that calls this a backup power project, so the value stays no."
+    }
+   },
+   "not_found": [
+    "Cancellation year exact month: no news or permit document found"
+   ],
+   "notes": "The project is a cancelled 893 MW combined cycle plant. The Pennsylvania Department of Environmental Protection eFACTS record shows a plan approval issued 31 October 2017 (https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleAuth.aspx?AuthID=1204946), but I did not find a document that says why or when the project was dropped."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2019.xlsx",
+   "used_for": [
+    "Cancellation year"
+   ],
+   "outcome": "verified",
+   "note": "Planned sheet holds plant 60205."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2020.xlsx",
+   "used_for": [
+    "Cancellation year"
+   ],
+   "outcome": "verified",
+   "note": "Canceled or Postponed sheet holds plant 60205."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/may_generator2023.xlsx",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Canceled or Postponed sheet still lists the plant."
+  },
+  {
+   "url": "https://www.power-technology.com/marketdata/tioga-county-combined-cycle-power-project-us/",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "Search result only. It calls the project dormant and places it in New York, so I did not use it."
+  }
+ ]
+}

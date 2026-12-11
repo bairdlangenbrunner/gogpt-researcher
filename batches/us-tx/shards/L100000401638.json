@@ -1,0 +1,112 @@
+{
+ "meta": {
+  "plant_id": "L100000401638",
+  "plant_name": "FGE Texas II power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T12:00:00-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402068",
+   "unit_name": "CC_set",
+   "findings": {
+    "Cancellation year": {
+     "value": "2025",
+     "refs": [
+      "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1108440374"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1108440374",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The May 2025 ERCOT report at https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1108440374 lists request 17INR0010, FGE Texas 2 Gas, Mitchell, 742.9 MW on the Cancellation Update tab with the date 2025-05-13. So the cancellation year is 2025."
+    },
+    "Status": {
+     "value": "cancelled",
+     "refs": [
+      "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1108440374"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1108440374",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The same cancellation row confirms the status.",
+     "milestones": [
+      {
+       "status": "cancelled",
+       "year": 2025,
+       "period": "May",
+       "sources": [
+        "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1108440374"
+       ],
+       "note": "ERCOT Cancellation Update tab, 2025-05-13"
+      }
+     ]
+    },
+    "Notes": {
+     "value": "17INR0010",
+     "refs": [
+      "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1108440374"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1108440374",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The ERCOT request number 17INR0010 is on the Cancellation Update tab of the May 2025 report named above. No RN was found for this plant."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Owner(s) source"
+   ],
+   "notes": "The ERCOT request had been inactive since August 2019 and was reactivated in February 2025 before it was cancelled in May 2025."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1108440374",
+   "used_for": [
+    "Cancellation year",
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "ERCOT May 2025 report"
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "EIA lists plant 58930 on its Canceled or Postponed tab"
+  }
+ ]
+}

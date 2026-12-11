@@ -1,0 +1,168 @@
+{
+ "meta": {
+  "plant_id": "L100000104685",
+  "plant_name": "High Bridge power station",
+  "state": "Minnesota",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T12:00:00-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401633",
+   "unit_name": "HBR0",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating.\n- Plant 1912, generators 7 and 8 at 197.0 MW each and 9 at 250.0 MW, status OP, combined cycle, operating May 2008. Together 644 MW. Owner Northern States Power Co - Minnesota.\n- The unit is listed as operating, with no retirement date. No retirement, mothballing or sale was found in this table.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2008,
+       "period": "May",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "All three rows show operating month May 2008."
+      }
+     ]
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, and find the rows for this plant.\n- The unit is listed as an operating generator, not as standby or backup. The table has no backup power column, so this only implies the value and no document states it outright.\n- No sign of a standby role was found."
+    }
+   },
+   "not_found": [
+    "Backup Power document that states it outright"
+   ],
+   "notes": "Operating and unchanged. The EIA table sums to 644 MW, matching the database. The location now has the EIA table as its source. The replaced unit is raised as a question. The county is also blank in the database, and the table gives Ramsey, which a reviewer can fill. The statewide leads in the plan were not researched in this plant's pass beyond the points below. They belong to the scope-wide pass."
+  }
+ ],
+ "plant_findings": {
+  "Latitude": {
+   "value": "44.9314570",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "Location:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 1912, High Bridge.\n- It gives latitude 44.9314 and longitude -93.1117, about 20 meters from the database point 44.93146, -93.11139.\n- The EIA values match the database, so this adds the missing source only."
+  },
+  "Longitude": {
+   "value": "-93.1113890",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "Location:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 1912, High Bridge.\n- It gives latitude 44.9314 and longitude -93.1117, about 20 meters from the database point 44.93146, -93.11139.\n- The EIA values match the database, so this adds the missing source only."
+  },
+  "Location accuracy": {
+   "value": "exact",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "Location:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 1912, High Bridge.\n- It gives latitude 44.9314 and longitude -93.1117, about 20 meters from the database point 44.93146, -93.11139.\n- The EIA values match the database, so this adds the missing source only."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100000401633",
+   "concern_type": "conversion-link",
+   "question": "Which retired High Bridge coal units did unit HBR0 replace?",
+   "finding": "HBR0 is the 2008 combined cycle plant that replaced the old High Bridge coal plant. The database has two retired coal units at this plant, Unit 5 with ID G100000114564 and Unit 6 with ID G100000114565.",
+   "recommendation": "Set the replaced unit link on HBR0 to G100000114564 and G100000114565, or ask the project manager which of the two the database should name, since it holds one link.",
+   "note": "Open the MPR News story from February 2008 at https://www.mprnews.org/story/2008/02/18/xcel. Its headline reads 'Xcel Energy fires up new High Bridge plant' and it describes the new gas plant replacing the old coal plant. It does not name unit numbers. The unit IDs come from the database export, where both coal units are retired in 2007. The replacement link is a question, not a value, as the task asked.",
+   "refs": [
+    "https://www.mprnews.org/story/2008/02/18/xcel"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Loaded from work/eia and read with python. Plant 1912, generators 7 and 8 at 197.0 MW each and 9 at 250.0 MW, status OP, combined cycle, operating May 2008. Together 644 MW. Owner Northern States Power Co - Minnesota."
+  },
+  {
+   "url": "https://www.mprnews.org/story/2008/02/18/xcel",
+   "used_for": [
+    "Conversion/replacement?"
+   ],
+   "outcome": "verified",
+   "note": "Story about the new High Bridge plant, already cited in the database."
+  }
+ ],
+ "location": {
+  "method": "published",
+  "location_route": "The EIA plant table publishes coordinates for this plant, 20 meters from the existing point.",
+  "moved_m": 20,
+  "control_points": [],
+  "fit_m": null,
+  "image": "",
+  "needs_review": false,
+  "review_note": ""
+ }
+}

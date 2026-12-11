@@ -1,41 +1,42 @@
-# Illinois interconnection queues, gas and oil (2026-11-24)
+# Illinois interconnection queues, gas and oil (2026-12-10)
 
 A queue entry is a lead, not proof that a plant exists or will be built. The queue file or page below is the citation.
 
 ## Sources
 
-- MISO generator interconnection queue (includes ERAS rows): open JSON https://www.misoenergy.org/api/giqueue/getprojects, plain GET; 4104 projects, 475 in Illinois, 58 state-hidden leads of the state's own owners, 0 ERAS rows, 52 state-hidden entries of owners shared with other states not kept, 67 entries with neither state nor owner shown (https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/)
+- MISO generator interconnection queue (includes ERAS rows): open JSON https://www.misoenergy.org/api/giqueue/getprojects, plain GET; 4124 projects, 441 in Illinois, 92 state-hidden leads of the state's own owners, 0 ERAS rows, 75 state-hidden entries of owners shared with other states not kept, 68 entries with neither state nor owner shown (https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/)
 - PJM serial queue (A01 through AJ1): open XML https://www.pjm.com/pjmfiles/media/planning/queues-data/PlanningQueues.xml, plain GET; 67 Illinois gas, oil or thermal-unknown entries (https://www.pjm.com/planning/service-requests/serial-service-request-status)
 - PJM cycle queue (Transition Cycle 1 and 2, Cycle 1): open XML posted to https://www.pjm.com/m/ProjectTransition/GenerateXMLTransitionProjectsAll with an empty grid filter; 11 Illinois gas, oil or thermal-unknown entries (https://www.pjm.com/planning/m/cycle-service-request-status)
 
 ## Completeness
 
-- MISO generator interconnection queue (includes ERAS rows): 4104 rows read, 533 for the state, 3 gas or oil, 52 fuel not shown
+- MISO generator interconnection queue (includes ERAS rows): 4124 rows read, 533 for the state, 3 gas or oil, 53 fuel not shown
 - PJM serial queue (A01 through AJ1): 9263 rows read, 706 for the state, 67 gas or oil, 0 fuel not shown
 - PJM cycle queue (Transition Cycle 1 and 2, Cycle 1): 1792 rows read, 239 for the state, 11 gas or oil, 0 fuel not shown
 
-Requests to answer in coverage.json under `queues`: 53.
+Requests to answer in coverage.json under `queues`: 54.
 
 - MISO J4415
+- MISO J4443
 - MISO J4282
 - MISO J4283
-- MISO J4443
 - MISO J4402
 - MISO J4419
 - MISO J4344
-- MISO J4401
 - MISO J4412
 - MISO J4498
 - MISO J4438
-- MISO J4429
+- MISO J4401
 - MISO J4465
+- MISO J4429
 - MISO J4504
 - MISO J4439
+- MISO J4518
 - MISO J955
 - MISO J734
 - MISO J1839
-- MISO J4301
 - MISO J4262
+- MISO J4301
 - MISO J4267
 - MISO J4334
 - MISO J4363
@@ -45,25 +46,25 @@ Requests to answer in coverage.json under `queues`: 53.
 - MISO J2656
 - MISO S1168
 - MISO R5101
+- MISO S1040
 - MISO S1041
 - MISO R1025
-- MISO S1040
 - MISO S1149
 - MISO S1150
 - MISO J4238
-- MISO S1167
 - MISO J4254
+- MISO S1167
 - MISO J4247
 - MISO J4232
 - MISO J4257
 - MISO J4343
 - MISO J4321
 - MISO J4260
-- MISO J4510
 - MISO S1057
+- MISO J4510
 - MISO R1055
-- MISO S1052
 - MISO J2656
+- MISO S1052
 - PJM AD2-194
 - PJM C01-1569
 - PJM C01-1570
@@ -446,7 +447,7 @@ No queue entry matched.
 
 ### Tate & Lyle Decatur cogeneration power station (L100000407386), Decatur, Macon County
 
-- MISO J1839; Gas; 325 MW; Macon County; Done; queued 2020-06-25; in service 2027-01-01; point of interconnection: Decatur ADM North 138 kV; AMEREN ILLINOIS (same county, gas or oil, check it is this plant). Citation: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
+- MISO J1839; Gas; 340.3 MW; Macon County; Done; queued 2020-06-25; in service 2027-01-01; point of interconnection: Decatur ADM North 138 kV; AMEREN ILLINOIS (same county, gas or oil, check it is this plant). Citation: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/
 
 ### University Park North power station (L100000402061), University Park, Will County
 
@@ -535,6 +536,7 @@ No queue entry matched.
 
 MISO blanks state, fuel, county and point of interconnection on its newest entries. Sizes of 100 MW or more are worth a look when the sweep reaches the plant's utility.
 
+- MISO J4518; (not shown); 774.9 MW; Active; queued 2026-09-11; in service 2030-06-01; AMEREN TRANSMISSION COMPANY OF ILLINOIS
 - MISO J4343; (not shown); 500 MW; Redwood County; Active; queued 2026-09-09; in service 2031-09-30; point of interconnection: Cedar Mountain - Lyon County 345.0kV; AMEREN ILLINOIS
 - MISO R1055; (not shown); 322 MW; Peoria County; Done; queued 2024-07-12; in service 2025-09-30; point of interconnection: E.D. Edwards 138kV; AMEREN ILLINOIS
 - MISO J4443; (not shown); 300 MW; Active; queued 2026-09-07; in service 2031-09-30; AMEREN ILLINOIS
@@ -564,13 +566,13 @@ MISO blanks state, fuel, county and point of interconnection on its newest entri
 - MISO J2656; (not shown); 180 MW; Macon County; Active; queued 2022-09-15; in service 2026-05-01; point of interconnection: 4LATHAM-4N DEC E 138 kV; AMEREN ILLINOIS
 - MISO J4415; (not shown); 150 MW; Active; queued 2026-09-11; in service 2030-04-30; AMEREN TRANSMISSION COMPANY OF ILLINOIS
 - MISO J4419; (not shown); 150 MW; Active; queued 2026-09-12; in service 2031-06-30; AMEREN ILLINOIS
-- MISO J4429; (not shown); 150 MW; Active; queued 2026-09-10; in service 2031-01-01; AMEREN ILLINOIS
 - MISO J4465; (not shown); 150 MW; Active; queued 2026-09-14; in service 2031-08-31; AMEREN ILLINOIS
+- MISO J4429; (not shown); 150 MW; Active; queued 2026-09-10; in service 2031-01-01; AMEREN ILLINOIS
 - MISO S1052; (not shown); 150 MW; Cumberland County; Active; queued 2024-06-14; in service 2026-09-22; point of interconnection: Neoga South 138kV; AMEREN ILLINOIS
 - MISO J4439; (not shown); 140 MW; Active; queued 2026-09-11; in service 2028-11-01; AMEREN ILLINOIS
 - MISO S1143; (not shown); 135 MW; Active; queued 2026-01-20; in service 2027-12-31; AMEREN ILLINOIS
-- MISO S1041; (not shown); 135 MW; Ford County; Done; queued 2023-05-19; in service 2026-04-23; point of interconnection: Gibson City South (347114); AMEREN ILLINOIS
 - MISO S1040; (not shown); 135 MW; Mclean County; Done; queued 2022-12-16; in service 2026-04-23; point of interconnection: Gibson City South (347114); AMEREN ILLINOIS
+- MISO S1041; (not shown); 135 MW; Ford County; Done; queued 2023-05-19; in service 2026-04-23; point of interconnection: Gibson City South (347114); AMEREN ILLINOIS
 - MISO J4238; (not shown); 125 MW; Active; queued 2026-04-10; in service 2029-12-30; AMEREN ILLINOIS
 - MISO J4401; (not shown); 123 MW; Active; queued 2026-09-08; in service 2005-10-01; AMEREN ILLINOIS
 - MISO J4247; (not shown); 120 MW; Active; queued 2026-06-24; in service 2031-10-01; AMEREN ILLINOIS

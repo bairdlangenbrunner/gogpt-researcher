@@ -1,0 +1,117 @@
+{
+ "meta": {
+  "plant_id": "L100001047793",
+  "plant_name": "Inver Hills power station",
+  "state": "Minnesota",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T12:00:00-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001054511",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026, Operating sheet, plant 1913, generators 1 to 6 all read Status (OP) Operating. No retirement, mothballing or owner change appears.",
+     "milestones": []
+    },
+    "Planned retire": {
+     "value": "2030",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 lists plant 1913, Inver Hills.\n\nWhere to find it:\n- Open the file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet.\n- Plant 1913, generators 1 to 6 each read Status \"(OP) Operating\", nameplate 46.8 MW, Planned Retirement Month 12 and Planned Retirement Year 2030.\n- I read the rows myself in the file. I did not find a separate Xcel Energy plan or commission order that names this date.\n\nThe human adds a new scheduled retirement event for 2030 with source year 2026."
+    }
+   },
+   "not_found": [
+    "Backup Power (no document found that states it)",
+    "Equipment Manufacturer/Model"
+   ],
+   "notes": "EIA also lists generators 7 and 8 at this plant, two 1.8 MW diesel standby engines, which are below the threshold and are not added. The state air permit file lists small engines only and gives no backup-power statement for the gas turbines."
+  }
+ ],
+ "plant_findings": {
+  "City": {
+   "value": "Inver Grove Heights",
+   "refs": [
+    "https://www.google.com/maps/search/?api=1&query=44.78100,-93.04200"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=44.78100,-93.04200",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "The Minnesota Pollution Control Agency What's in My Neighborhood record for site 2343, https://webapp.pca.state.mn.us/wimn/site/2343, lists Xcel Energy - Inver Hills Generating Plant in Inver Grove Heights, Dakota County. That page needs a real browser, so I read it from the harvested permit index. The pin link is the location reference."
+  }
+ },
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Planned retire"
+   ],
+   "outcome": "verified",
+   "note": "Read plant 1913 rows in the Operating sheet."
+  },
+  {
+   "url": "https://www.google.com/maps/search/?api=1&query=44.78100,-93.04200",
+   "used_for": [
+    "City"
+   ],
+   "outcome": "verified",
+   "note": "Pin link for GEM's point."
+  },
+  {
+   "url": "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "Queue entry J863, 220 MW gas, withdrawn, interconnects at Rosemount-Nininger. It does not match this existing plant and is withdrawn, so no change."
+  },
+  {
+   "url": "https://webapp.pca.state.mn.us/wimn/site/2343",
+   "used_for": [
+    "City"
+   ],
+   "outcome": "blocked",
+   "note": "Bot check; read through the harvested permit index instead."
+  }
+ ]
+}

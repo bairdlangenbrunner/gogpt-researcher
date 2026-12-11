@@ -1,0 +1,144 @@
+{
+ "meta": {
+  "plant_id": "L100000402518",
+  "plant_name": "Corpus Christi energy center",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T10:52:13-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401841",
+   "unit_name": "CCEC",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true,
+       "note": "Plant 55206 Corpus Christi Energy Center, generators CT1, CT2 and ST1, unit code CCEC, status OP, operating October 2002, sector IPP CHP."
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup power:\n- Open the EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 55206, generators CT1, CT2 (198.9 MW each) and ST1 (195.5 MW), unit code CCEC, status OP, operating October 2002.\n- The sector column reads IPP CHP, an independent power producer that sells power and also supplies steam. Nothing in the file marks this unit as a backup or emergency unit.\n- The file does not state backup power in words. This is the best document found, so the value is medium confidence."
+    },
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true,
+       "note": "Plant 55206 Corpus Christi Energy Center, generators CT1, CT2 and ST1, unit code CCEC, status OP, operating October 2002, sector IPP CHP."
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status:\n- Open the EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet. Plant 55206 Corpus Christi Energy Center, unit code CCEC, generators CT1, CT2 and ST1, status (OP) Operating, planned retirement year blank.\n- No retirement, planned retirement year, mothball or sale was found."
+    },
+    "Notes": {
+     "value": "RN100224302",
+     "refs": [
+      "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100224302&$limit=5"
+     ],
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100224302&$limit=5",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Open the Texas Central Registry open data at https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100224302&$limit=5 and read the row with reg_ent_name CORPUS CHRISTI COGENERATION at 3952 Buddy Lawrence Dr, Corpus Christi, industry power generation, regulated entity number RN100224302, with the customer Calpine Central LP. The match is by name, city and the Calpine owner. Add the line RN100224302 above the existing Notes text, which stays word for word. The TCEQ site was down on December 10, 2026, so the open data was used."
+    }
+   },
+   "not_found": [],
+   "notes": "Still operating in the October 2026 EIA-860M file with no planned retirement year."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401841",
+   "concern_type": "Owner(s)",
+   "question": "Has Constellation taken over Corpus Christi Energy Center from Calpine?",
+   "finding": "GEM lists Corpus Christi Cogeneration LLC at 100 percent. A Constellation press release dated January 7, 2026 and a Power Magazine article both say Constellation completed its purchase of Calpine that day. The plant's owner company is not named in either, and the sale happened above that company.",
+   "recommendation": "Leave Owner(s) as Corpus Christi Cogeneration LLC at 100 percent. Update the parent of that company to Constellation in the entity record, not in this plant's owner box.",
+   "note": "Open https://www.constellationenergy.com/newsroom/2026/01/constellation-completes-calpine-transaction-powering-americas-clean-energy-future.html and read the first paragraph, which says Constellation completed its acquisition of Calpine Corporation on January 7, 2026. The Power Magazine article at https://www.powermag.com/constellation-completes-acquisition-of-calpine-groups-have-55-gw-of-generation-capacity-2/ says the same. I searched both for Corpus Christi and found no mention of the plant. A saved Calpine page from July 2024 lists it as a Calpine plant.",
+   "refs": [
+    "https://www.constellationenergy.com/newsroom/2026/01/constellation-completes-calpine-transaction-powering-americas-clean-energy-future.html",
+    "https://www.powermag.com/constellation-completes-acquisition-of-calpine-groups-have-55-gw-of-generation-capacity-2/",
+    "https://web.archive.org/web/20240726163432/https://www.calpine.com/operations/power-operations/plant-locations/CorpusChristi"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000401841",
+   "concern_type": "Notes",
+   "question": "Should RN100224302 go in Notes for Corpus Christi Energy Center?",
+   "finding": "The Texas Central Registry open data lists CORPUS CHRISTI COGENERATION at 3952 Buddy Lawrence Dr, Corpus Christi, as RN100224302, held by Calpine Central LP. The permit harvest lists the same number with air permits 47950, 47951, 41500, 159506 and 163027.",
+   "recommendation": "Add RN100224302 as a new top line in Notes. It is already staged as an edit.",
+   "note": "Opened the registry row at https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100224302&$limit=5. The match is by name, city and the Calpine holder. TCEQ's own record page could not be read because the agency was down on December 10, 2026. ERCOT queue entries 27INR0337 and 28INR0121 are the Jalisco Cogen and Jalisco Peaker projects of HEP Power Generation LLC at the Javelina 138 kV point, 167.8 MW and 183.6 MW. The ERCOT report of December 1, 2026 gives a different applicant and project name from this plant, so I did not add them to this plant. They are staged as a separate new plant.",
+   "refs": [
+    "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100224302&$limit=5"
+   ],
+   "proposed_value": {
+    "Notes": "RN100224302"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Excel file read directly."
+  },
+  {
+   "url": "https://www.calpine.com/operations/power-operations/plant-locations/CorpusChristi",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "dead",
+   "note": "Live page returns 404. Saved copy from July 2024 loads and names the plant."
+  },
+  {
+   "url": "https://web.archive.org/web/20240726163432/https://www.calpine.com/operations/power-operations/plant-locations/CorpusChristi",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy."
+  },
+  {
+   "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN100224302",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "failed",
+   "note": "Agency site down. Retry later."
+  }
+ ]
+}

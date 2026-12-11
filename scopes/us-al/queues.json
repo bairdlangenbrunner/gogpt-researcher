@@ -1,0 +1,33 @@
+{
+  "_about": "Queue settings for pull_queues.py --state AL and scopes/us-al/pull_queues_alabama.py. name is the State/Province value in the GEM export. Alabama has no regional market. Southern is the Southern Company Power BI report of active, inactive, in-service and surplus generator requests (Alabama Power, Georgia Power, Mississippi Power), read by pull_queues_alabama.py, which reuses the Mississippi reader; pull_queues.py has no reader for it and writes NO READER for Southern, so run pull_queues_alabama.py for this scope. TVA serves north Alabama and runs its own queue behind an OATI OASIS sign-in: pull_queues.py reads TVA requests from the Berkeley Lab Queued Up file through lbnl_entities (the file ends in 2025), as Tennessee does; answer requests filed after the cutoff by hand under queues, key market TVA, from the posted TVA queue list. PowerSouth Energy Cooperative posts its requests inside its own OASIS: no reader, read by hand (or pass a saved CSV to pull_queues_alabama.py --powersouth-file) and answer under queues, key market PowerSouth. owner and shared_owner are only used for MISO and are empty. pjm_states is empty. known is hand-checked patterns, GEM plant id to regexes that name that plant in a point of interconnection, project name or developer; every match still says check, and a county-only match is never a known match. Written 2026-12-10 from plant names, so correct them from the first run's points of interconnection.",
+  "state": "AL",
+  "name": "Alabama",
+  "markets": ["Southern", "TVA", "PowerSouth"],
+  "lbnl_entities": {"TVA": "TVA"},
+  "owner": "$^",
+  "shared_owner": "$^",
+  "pjm_states": [],
+  "known": {
+    "L100000103776": ["barry"],
+    "L100000401530": ["calhoun"],
+    "L100000103777": ["lowman", "leroy"],
+    "L100000103778": ["colbert"],
+    "L100000401843": ["decatur energy"],
+    "L100000402284": ["e\\.? ?b\\.? harris", "harris"],
+    "L100000103780": ["gaston"],
+    "L100000401697": ["ge plastic", "general electric plastic"],
+    "L100000103782": ["greene county"],
+    "L100000402286": ["franklin"],
+    "L100000401944": ["hillabee"],
+    "L100000402098": ["hog bayou"],
+    "L100001088870": ["longleaf"],
+    "L100000402210": ["mcintosh"],
+    "L100000402211": ["mcwilliams"],
+    "L100000402522": ["morgan energy"],
+    "L100000401620": ["central alabama"],
+    "L100000401621": ["lindsay hill"],
+    "L100000401698": ["theodore"],
+    "L100000402366": ["walton discover"],
+    "L100000401699": ["washington county"]
+  }
+}

@@ -1,0 +1,112 @@
+{
+ "meta": {
+  "plant_id": "L100000401937",
+  "plant_name": "Colorado Bend II power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T10:52:13-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402085",
+   "unit_name": "BLK3",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true,
+       "note": "Plant 60122 Colorado Bend II, generators CT7 and CT8 (360.9 MW each) and STG9 (508.5 MW), unit code BLK3, status OP, operating June 2017, sector IPP Non-CHP."
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup power:\n- Open the EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 60122, generators CT7, CT8 and STG9, unit code BLK3, status OP, operating June 2017.\n- The sector column reads IPP Non-CHP, which is an independent power producer selling to the grid. Nothing in the file marks this unit as a backup or emergency unit.\n- The file does not state backup power in words. This is the best document found, so the value is medium confidence."
+    },
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://www.constellationenergy.com/our-company/locations/location-sites/colorado-bend-ii.html"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true,
+       "note": "Plant 60122 Colorado Bend II, generators CT7 and CT8 (360.9 MW each) and STG9 (508.5 MW), unit code BLK3, status OP, operating June 2017, sector IPP Non-CHP."
+      },
+      {
+       "url": "https://www.constellationenergy.com/our-company/locations/location-sites/colorado-bend-ii.html",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Constellation page for Colorado Bend II in Wharton says combined cycle, owned and operated by Constellation, began commercial operations in June 2017."
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Status:\n- Open the EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet. Plant 60122 Colorado Bend II, unit code BLK3, generators CT7, CT8 and STG9, status (OP) Operating, planned retirement year blank.\n- No retirement, planned retirement year, mothball or sale was found.\n- A Constellation page at https://www.constellationenergy.com/our-company/locations/location-sites/colorado-bend-ii.html calls it a 1,143 MW combined cycle plant that began commercial operations in June 2017."
+    }
+   },
+   "not_found": [],
+   "notes": "Still operating in the October 2026 EIA-860M file with no planned retirement year."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402085",
+   "concern_type": "Notes",
+   "question": "Should RN110119419 go in Notes for Colorado Bend II?",
+   "finding": "The permit harvest lists RN110119419 for site COLORADO BEND II in Wharton County, held by COLORADO BEND II POWER LLC, with Title V permit WFA010J and air permit 119365. The Texas agency sites were down on December 10, 2026, so I could not open the record page.",
+   "recommendation": "Add RN110119419 as a new top line in Notes after someone opens https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN110119419 and sees the Colorado Bend II name.",
+   "note": "Where it came from:\n- The harvested permit index for this plant, match by name and county.\n- The record page failed through the fetcher and the saved copy lookup because the agency was down. This is not a dead link.\n- The ERCOT queue row 24INR0605 in the harvest is a 16.1 MW gas entry at the 43340 Gulftie 138 kV point. I could not tie it to this plant, so I did not add it.",
+   "refs": [],
+   "proposed_value": {
+    "Notes": "RN110119419"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Excel file read directly."
+  },
+  {
+   "url": "https://www.constellationenergy.com/our-company/locations/location-sites/colorado-bend-ii.html",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Constellation plant page."
+  },
+  {
+   "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN110119419",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "failed",
+   "note": "Agency site down. Tried fetcher and saved copy lookup. Retry later."
+  }
+ ]
+}

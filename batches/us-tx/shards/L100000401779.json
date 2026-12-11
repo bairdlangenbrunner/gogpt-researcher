@@ -1,0 +1,144 @@
+{
+ "meta": {
+  "plant_id": "L100000401779",
+  "plant_name": "Dansby power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T10:52:19-05:00",
+  "done": true,
+  "urls_attempted": 6,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402560",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The check found nothing that ends operation.\n\nStatus:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and the sheet Operating. Plant 6243 Dansby, generator 1, City of Bryan (TX), Natural Gas Steam Turbine, nameplate 105.0 MW, status operating.\n- The Retired and Planned sheets hold no row for plant 6243. A web search found no retirement notice.\n- A listing site shows a 2022 retirement date, but it is a modeled value and the EIA file contradicts it."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power:\n- The same EIA-860M sheet lists the unit under sector Electric Utility as a regular grid generator. The file has no backup power column, so this only implies the value no."
+    },
+    "Notes": {
+     "value": "RN101611556",
+     "refs": [
+      "https://data.texas.gov/resource/msah-s2rv.json?$q=ROLAND%20C%20DANSBY%20SES"
+     ],
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/msah-s2rv.json?$q=ROLAND%20C%20DANSBY%20SES",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Texas regulated entity number:\n- Open https://data.texas.gov/resource/msah-s2rv.json?$q=ROLAND%20C%20DANSBY%20SES and read the first record: reg_ent_name ROLAND C DANSBY SES, ref_num_txt RN101611556, county BRAZOS, address 8181 MUMFORD RD, Bryan.\n- Notes is empty today, so add the line RN101611556 on its own line. Air permit numbers in the harvested index include 4415, 54162 and BM0009Q.\n- The ERCOT queue entry 28INR0530 named in the brief is Wickson Creek Gas, a 1022 MW project of Wickson Creek Center LLC in Brazos County. Its owner and name differ from this plant, so its number is not added here."
+    }
+   },
+   "not_found": [
+    "Planned retire"
+   ],
+   "notes": "Unit 1 is still operating. The two other EIA turbines are raised as a question."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402560",
+   "concern_type": "existence",
+   "question": "Should Dansby generators 2 and 3 be added as gas turbine units?",
+   "finding": "The EIA-860M table for October 2026 lists two more operating units at Dansby plant 6243, each a Natural Gas Fired Combustion Turbine of 49.1 MW. GEM holds only unit 1.",
+   "recommendation": "Add two operating gas turbine units of 49.1 MW each to this plant, with start years from the EIA operating month and year columns, unless the project manager rules that units under 50 MW stay out.",
+   "note": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and the sheet Operating. Plant ID 6243, Generator ID 2 (operating month 2) and Generator ID 3 (operating month 3), nameplate 49.1 MW, prime mover GT, energy source NG, owner City of Bryan (TX). The plant total of 203.2 MW is above the 50 MW threshold, but each turbine alone is just under it. I did not stage the units because this batch only covered a last check on unit 1.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Read plant 6243 rows."
+  },
+  {
+   "url": "https://data.texas.gov/resource/msah-s2rv.json?$q=ROLAND%20C%20DANSBY%20SES",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "verified",
+   "note": "Central Registry open data."
+  },
+  {
+   "url": "https://www.btutilities.com/?p=2509",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "failed",
+   "note": "Page returned not found and did not hold Dansby text."
+  },
+  {
+   "url": "https://www.industrialinfo.com/news/article/bryan-texas-utilities-completes-construction-of-expansion-project-at-dansby-power-station--156034",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "not relevant",
+   "note": "Old expansion news, not used."
+  },
+  {
+   "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN101611556",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "blocked",
+   "note": "TCEQ down after the 2026-12-10 cyber incident, no Wayback copy. Open data used."
+  },
+  {
+   "url": "https://echo.epa.gov/detailed-facility-report?fid=110028051177",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "failed",
+   "note": "Page text did not show the RN to the verifier."
+  }
+ ]
+}

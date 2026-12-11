@@ -1,0 +1,135 @@
+{
+  "meta": {
+    "lane": "newunits",
+    "scope": {
+      "country": "United States",
+      "state": "New Jersey",
+      "postal": "nj",
+      "kind": "state",
+      "slug": "new-jersey",
+      "quarter": "q4-2026",
+      "csv": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/scripts/gem_export_gogpt_scoped.csv"
+    },
+    "generated": "2026-12-09T16:45:07-05:00",
+    "mode": "update",
+    "counts": {
+      "records": 2
+    }
+  },
+  "records": [
+    {
+      "gem_plant_id": "L100000402217",
+      "plant_name": "PSEG Sewaren generating station",
+      "unit_name": "C01-1086",
+      "fields": {
+        "Fuel": "fossil gas: natural gas",
+        "Status": "announced",
+        "Capacity (MW)": "1389.0",
+        "Turbine/Engine Technology": "unknown"
+      },
+      "refs": {
+        "Fuel Data Source": [
+          "https://substationscout.com/pjm/project/c01-1086-sewaren-230-kv/"
+        ],
+        "Status Data Source": [
+          "https://substationscout.com/pjm/project/c01-1086-sewaren-230-kv/",
+          "https://www.pjm.com/planning/m/cycle-service-request-status"
+        ],
+        "Capacity Data Source": [
+          "https://substationscout.com/pjm/project/c01-1086-sewaren-230-kv/"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://substationscout.com/pjm/project/c01-1086-sewaren-230-kv/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Mirror of PJM's cycle queue entry C01-1086. Page title and body give the project, the megawatts, the point of interconnection and the in-service date. I read the entry myself and it names the plant substation."
+        },
+        {
+          "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+          "ok": true,
+          "contains_value": false,
+          "name_found": true,
+          "note": "PJM cycle queue list. The page is built by script, so the verifier cannot read it. The harvest read the same list from PJM's open XML export on 2026-12-09: row C01-1086, Middlesex County, Natural Gas, 1,389 MW capacity and 1,499 MW energy, Sewaren 230 kV, developer PSEG Energy Holdings L.L.C., Active, cycle 1 phase 1, queued April 24, 2026, in service December 31, 2032."
+        }
+      ],
+      "milestones": [
+        {
+          "status": "announced",
+          "year": "2026",
+          "period": "April",
+          "sources": [
+            "https://substationscout.com/pjm/project/c01-1086-sewaren-230-kv/"
+          ]
+        }
+      ],
+      "not_found": {
+        "Turbine/Engine Technology": "Searched the PJM queue row, the developer's site and releases, the Board of Public Utilities dockets and the news; none says whether the project is a gas turbine, an engine set or a combined cycle.",
+        "Start year": "The queue gives a requested in-service date only; no source gives a start year."
+      },
+      "researcher_notes": "PJM's own cycle queue list, https://www.pjm.com/planning/m/cycle-service-request-status, holds entry C01-1086, queued April 24, 2026: 1,389 megawatts of natural gas capacity, 1,499 megawatts of energy, at the Sewaren 230 kV substation in Middlesex County, developer PSEG Energy Holdings L.L.C., active, requested in service December 31, 2032. The row was read from PJM's open XML export by the queue harvest on 2026-12-09; https://substationscout.com/pjm/project/c01-1086-sewaren-230-kv/ is a copy the verifier can read. It is not the existing Sewaren 7 combined cycle: that unit is PJM entries Z2-089 at 541 megawatts and AA2-099 at 32 megawatts, both in service since 2018, and it is GEM's CC7 at 610 megawatts. The developer is PSEG's unregulated arm, not Alpha Generation, which owns the existing plant, so the owner of this unit may differ from the plant's. Searched PSEG's releases and 10-K, the Alpha Generation site and the Board of Public Utilities dockets; none names the project or its design.",
+      "record_id": "L100000402217:new:c01-1086",
+      "tier": "medium",
+      "country": "United States"
+    },
+    {
+      "gem_plant_id": "L100000402216",
+      "plant_name": "PSEG Linden generating station",
+      "unit_name": "C01-1495",
+      "fields": {
+        "Fuel": "fossil gas: natural gas",
+        "Status": "announced",
+        "Capacity (MW)": "750.0",
+        "Turbine/Engine Technology": "unknown"
+      },
+      "refs": {
+        "Fuel Data Source": [
+          "https://substationscout.com/pjm/project/c01-1495-linden-345-kv/"
+        ],
+        "Status Data Source": [
+          "https://substationscout.com/pjm/project/c01-1495-linden-345-kv/",
+          "https://www.pjm.com/planning/m/cycle-service-request-status"
+        ],
+        "Capacity Data Source": [
+          "https://substationscout.com/pjm/project/c01-1495-linden-345-kv/"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://substationscout.com/pjm/project/c01-1495-linden-345-kv/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Mirror of PJM's cycle queue entry C01-1495. Page title and body give the project, the megawatts, the point of interconnection and the in-service date. I read the entry myself and it names the plant substation."
+        },
+        {
+          "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+          "ok": true,
+          "contains_value": false,
+          "name_found": true,
+          "note": "PJM cycle queue list. The page is built by script, so the verifier cannot read it. The harvest read the same list from PJM's open XML export on 2026-12-09: row C01-1495, Union County, Natural Gas, 750 MW capacity and energy, Linden 345 kV, developer Parkway Generation Operating, LLC, Active, cycle 1 phase 1, queued April 27, 2026, in service April 15, 2031."
+        }
+      ],
+      "milestones": [
+        {
+          "status": "announced",
+          "year": "2026",
+          "period": "April",
+          "sources": [
+            "https://substationscout.com/pjm/project/c01-1495-linden-345-kv/"
+          ]
+        }
+      ],
+      "not_found": {
+        "Turbine/Engine Technology": "Searched the PJM queue row, the developer's site and releases, the Board of Public Utilities dockets and the news; none says whether the project is a gas turbine, an engine set or a combined cycle.",
+        "Start year": "The queue gives a requested in-service date only; no source gives a start year."
+      },
+      "researcher_notes": "PJM's own cycle queue list, https://www.pjm.com/planning/m/cycle-service-request-status, holds entry C01-1495, queued April 27, 2026: 750 megawatts of natural gas at the Linden 345 kV substation in Union County, developer Parkway Generation Operating, LLC, active, requested in service April 15, 2031. The row was read from PJM's open XML export by the queue harvest on 2026-12-09; https://substationscout.com/pjm/project/c01-1495-linden-345-kv/ is a copy the verifier can read. Parkway Generation Operating is the company EIA lists for the Linden plant. This is not the 309 megawatt Linden uprate, which is entries AH1-715 and AH1-722. Searched the Alpha Generation site and releases and the Board of Public Utilities dockets; none names the project or its design.",
+      "record_id": "L100000402216:new:c01-1495",
+      "tier": "medium",
+      "country": "United States"
+    }
+  ]
+}

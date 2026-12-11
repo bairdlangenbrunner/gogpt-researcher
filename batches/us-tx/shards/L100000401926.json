@@ -1,0 +1,161 @@
+{
+ "meta": {
+  "plant_id": "L100000401926",
+  "plant_name": "Lewis Creek power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T10:44:52-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402853",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (sheet Operating, plant 3457, generator 1) shows status (OP) Operating, nameplate 271.4 MW, operating December 1970, planned retirement June 2034. The unit is still operating. This matches the current value, so there is no status change. I found no retirement notice, mothballing or owner change."
+    },
+    "Planned retire": {
+     "value": "2034",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The same EIA-860M row (generator 1) shows Planned Retirement Year 2034 and month 6. The plan still holds in the federal inventory. The Entergy news pages I opened do not mention a retirement date, so there is no newer date."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Unit 1 is still listed as operating with a 2034 planned retirement in the October 2026 EIA inventory. No document stating the Backup Power value was found. EIA lists 271.4 MW against GEM's 271.0 MW, which is rounding, so I left capacity alone."
+  },
+  {
+   "gem_unit_id": "G100000402854",
+   "unit_name": "2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (sheet Operating, plant 3457, generator 2) shows status (OP) Operating, nameplate 271.4 MW, operating May 1971, planned retirement June 2034. The unit is still operating. This matches the current value, so there is no status change. I found no retirement notice, mothballing or owner change."
+    },
+    "Planned retire": {
+     "value": "2034",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The same EIA-860M row (generator 2) shows Planned Retirement Year 2034 and month 6. The plan still holds in the federal inventory. The Entergy news pages I opened do not mention a retirement date, so there is no newer date."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Unit 2 is still listed as operating with a 2034 planned retirement in the October 2026 EIA inventory. No document stating the Backup Power value was found. EIA lists 271.4 MW against GEM's 271.0 MW, which is rounding, so I left capacity alone."
+  }
+ ],
+ "plant_findings": {
+  "Notes": {
+   "value": "RN100226877",
+   "refs": [
+    "https://data.texas.gov/resource/tzyg-j7q4.json?$q=RN100226877&$limit=3"
+   ],
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/tzyg-j7q4.json?$q=RN100226877&$limit=3",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "This is the TCEQ regulated entity number for the plant, to be added as a new line above the existing Notes text, which is blank.\n\nWhere to read it:\n- Open the Central Registry open data for Coastal and East Texas at https://data.texas.gov/resource/tzyg-j7q4.json?$q=RN100226877&$limit=3 . The record reads reg_ent_name 'ENTERGY TEXAS LEWIS CREEK PLANT', address '11191 LONGSTREET RD', city WILLIS, county MONTGOMERY, industry '221112 - Fossil Fuel Electric Power Generation', ref_num_txt RN100226877.\n- The name, county and industry match this plant. The affiliated company shown on some rows (McDermott LLC, Triple J Enterprises LLC) is a site neighbor or contractor record and does not change the match.\n- I did not search for an ERCOT request number, because Lewis Creek is in the MISO region and the rule says not to search for one."
+  }
+ },
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Planned retire"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026 Excel file read directly; plant 3457 rows for generators 1 and 2."
+  },
+  {
+   "url": "https://data.texas.gov/resource/tzyg-j7q4.json?$q=RN100226877&$limit=3",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "verified",
+   "note": "TCEQ Central Registry open data on data.texas.gov, used because TCEQ's own sites were down on 2026-12-10."
+  },
+  {
+   "url": "https://www.entergy.com/news/entergy-texas-proposes-new-power-plants-support-rapid-growth-in-southeast-texas",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "not relevant",
+   "note": "Page loads and names Lewis Creek but gives no retirement date."
+  },
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/53385_3477_1480214.PDF",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "not relevant",
+   "note": "Entergy Texas emergency operations plan; names Lewis Creek procedures but no backup power statement."
+  }
+ ]
+}

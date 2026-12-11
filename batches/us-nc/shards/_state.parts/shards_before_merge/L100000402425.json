@@ -1,0 +1,232 @@
+{
+ "meta": {
+  "plant_id": "L100000402425",
+  "plant_name": "Reidsville energy center",
+  "state": "North Carolina",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T09:48:15-05:00",
+  "done": true,
+  "urls_attempted": 7,
+  "urls_verified": 6
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402112",
+   "unit_name": "CC_set",
+   "findings": {
+    "Status": {
+     "value": "shelved",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://www.eia.gov/electricity/data/eia860m/archive/xls/may_generator2023.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/may_generator2023.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [
+      {
+       "status": "shelved",
+       "year": 2023,
+       "period": "May",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/archive/xls/may_generator2023.xlsx"
+       ],
+       "note": "The May 2023 EIA monthly file already lists both generators on the Canceled or Postponed sheet."
+      }
+     ],
+     "note": "Status stays shelved. This gives a live source to replace the dead reidsvilleenergy.com link.\n\nStatus:\n- Open the EIA monthly generator file for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the sheet 'Canceled or Postponed'. Plant ID 61240, Reidsville Energy Center, owner NTE Carolinas II LLC, generators REC at 310.2 MW and REC2 at 233.7 MW, both natural gas combined cycle.\n- The May 2023 file at https://www.eia.gov/electricity/data/eia860m/archive/xls/may_generator2023.xlsx has the same two rows on the same sheet.\n- The Sierra Club list says terminated, but I found no public document that says the project was cancelled, so shelved stays."
+    },
+    "Status Detail": {
+     "value": "The Reidsville project has been listed as 'Canceled or Postponed' by the U.S. Energy Information Administration since at least its May 2023 monthly generator file. The project stalled after the 2019 dispute between Duke Energy and NTE over the grid connection. The U.S. Supreme Court denied Duke's appeal on January 12, 2026. No construction or revival was found.\n\nhttps://www.eia.gov/electricity/data/eia860m/archive/xls/may_generator2023.xlsx\nhttps://www.supremecourt.gov/docket/docketfiles/html/public/24-917.html",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/archive/xls/may_generator2023.xlsx",
+      "https://www.supremecourt.gov/docket/docketfiles/html/public/24-917.html"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/may_generator2023.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/24-917.html",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "milestones": [
+      {
+       "status": "shelved",
+       "year": 2023,
+       "period": "May",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/archive/xls/may_generator2023.xlsx"
+       ],
+       "note": "First dated listing as Canceled or Postponed that I could open. Work on the grid connection was suspended in May 2019 per the court opinion, so the project may have stopped earlier."
+      }
+     ],
+     "note": "This dates the shelved step.\n\nDate:\n- The EIA file for May 2023 at https://www.eia.gov/electricity/data/eia860m/archive/xls/may_generator2023.xlsx lists REC and REC2 on the sheet 'Canceled or Postponed'.\n- The Fourth Circuit opinion at https://www.ca4.uscourts.gov/opinions/222168R1.U.pdf says on page 14 that in May 2019 NTE told Duke to suspend work on Duke's transmission lines. That was for the grid connection, not an announced shelving of the plant.\n- The Supreme Court docket at https://www.supremecourt.gov/docket/docketfiles/html/public/24-917.html shows Duke's petition denied on January 12, 2026."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.utilitydive.com/news/solicitor-general-supreme-court-to-reject-duke-antitrust-appeal/807025/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.utilitydive.com/news/solicitor-general-supreme-court-to-reject-duke-antitrust-appeal/807025/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The plant was planned as a grid power producer, so Backup Power stays no.\n\nWhere to find it:\n- Open the Utility Dive article at https://www.utilitydive.com/news/solicitor-general-supreme-court-to-reject-duke-antitrust-appeal/807025/. It says NTE Carolinas II 'planned to build a combined-cycle gas-fired power plant in Reidsville' and that its plans 'hinged on landing an offtake agreement with the city of Fayetteville'. A combined cycle plant selling to a city is baseload or intermediate power, not backup."
+    }
+   },
+   "not_found": [
+    "Start year",
+    "Equipment Manufacturer/Model",
+    "Operator(s)",
+    "Captive industry use"
+   ],
+   "notes": "Latest Activity already reads January 26, 2026, and the Supreme Court denied Duke's petition on January 12, 2026, so Latest Activity is left alone. No report of any new work at the Reidsville site was found. The database Status Detail says the Supreme Court declined the appeal on 5/26/26, but the docket shows January 12, 2026."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402112",
+   "concern_type": "Status Detail",
+   "question": "Should the Status Detail date for the Supreme Court denial be corrected to January 12, 2026?",
+   "finding": "The Supreme Court docket for case 24-917 shows Duke's petition denied on January 12, 2026. The database line is dated 5/26/26.",
+   "recommendation": "Add a note that the denial was January 12, 2026. Leave the old text in place and have a person clean up the date.",
+   "note": "Open the docket at https://www.supremecourt.gov/docket/docketfiles/html/public/24-917.html. The entry for the petition reads 'Petition DENIED'. A Carolina Journal story at https://www.carolinajournal.com/supreme-court-will-not-hear-duke-energys-appeal-in-anti-monopoly-case/ covers the same ruling.",
+   "refs": [
+    "https://www.supremecourt.gov/docket/docketfiles/html/public/24-917.html"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000402112",
+   "concern_type": "existence",
+   "question": "Do the five 33 MW Duke queue requests near Reidsville belong to this plant?",
+   "finding": "Five gas requests of 33 MW each, queued June 20, 2024 at the Ernest 230 kV station in Rockingham County, appear in the Berkeley Lab queue file. Nothing links them to the Reidsville energy center.",
+   "recommendation": "Leave as is. Ask the PM whether to look for the developer, since 165 MW in total would be a new project, not this one.",
+   "note": "The queue rows are 957437, 957447, 957509, 957510 and 957511 in the file at https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx. I did not open the workbook, only the harvested rows. The Reidsville plant was 544 MW with a 2017 interconnection agreement, so the sizes do not match.",
+   "refs": []
+  },
+  {
+   "gem_unit_id": "G100000402112",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a dated shelved step for Reidsville beyond the May 2023 EIA listing?",
+   "finding": "I found no document that announces the shelving. The earliest dated listing I could open is the May 2023 EIA file.",
+   "recommendation": "Use May 2023 for the shelved milestone unless a person finds an earlier source.",
+   "note": "I searched court opinions, EIA monthly files, Utility Dive and general news. The state commission docket system needs a real browser and was not searched here. The Fourth Circuit opinion at https://www.ca4.uscourts.gov/opinions/222168R1.U.pdf dates the transmission suspension to May 2019.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/archive/xls/may_generator2023.xlsx",
+    "https://www.ca4.uscourts.gov/opinions/222168R1.U.pdf"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000104072",
+   "concern_type": "other",
+   "question": "Should Belews Creek unit 1 get a timepoint 2 gas listing for co-firing or a 2035 gas conversion?",
+   "finding": "Duke's page says natural gas was added in 2020 and 2021 to allow up to 50 percent co-firing on both units.",
+   "recommendation": "Do not add a unit for the current co-firing. Add a timepoint 2 gas unit only when a Duke filing commits to a 100 percent gas conversion with a date.",
+   "note": "Duke's page is https://www.duke-energy.com/our-company/about-us/power-plants/belews-creek-steam-station. The 2035 claim is from https://journalnow.com/news/local/dukes-belews-creek-plant-will-be-one-of-last-to-burn-coal/article_34c8c8de-8b6e-11ec-a919-77077d0bb42d.html. The same question is answered in the Tarboro file.",
+   "refs": [
+    "https://www.duke-energy.com/our-company/about-us/power-plants/belews-creek-steam-station"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "Vitis Energy LLC",
+   "role": "owner",
+   "lookup_result": "Already the owner in GEM at 100 percent. No change proposed, so no lookup was needed."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read plant 61240 on the Canceled or Postponed sheet."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/may_generator2023.xlsx",
+   "used_for": [
+    "Status",
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Read the same sheet."
+  },
+  {
+   "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/24-917.html",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.utilitydive.com/news/solicitor-general-supreme-court-to-reject-duke-antitrust-appeal/807025/",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.ca4.uscourts.gov/opinions/222168R1.U.pdf",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.carolinajournal.com/supreme-court-will-not-hear-duke-energys-appeal-in-anti-monopoly-case/",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "failed",
+   "note": "Page loads but the word Reidsville is not on it. Not cited as a source."
+  },
+  {
+   "url": "https://www.reidsvilleenergy.com/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "dead",
+   "note": "Does not open through the fetch tool. Not searched in the Wayback Machine in this run, so it is not called dead for good."
+  }
+ ]
+}

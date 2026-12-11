@@ -1,0 +1,80 @@
+{
+ "meta": {
+  "plant_id": "L100000402226",
+  "plant_name": "Rocky Mountain energy center",
+  "state": "Colorado",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:53:54-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401981",
+   "unit_name": "RKM0",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Operating check:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx , sheet Operating, plant 55835, Rocky Mountain Energy Center. Generators CTG1 (175.1 MW), CTG2 (175.1 MW) and STG1 (334.9 MW) are each listed as '(OP) Operating', operating May 2004, with no planned retirement.\n- The sheets Planned, Retired and Canceled or Postponed hold no row for this plant."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.power-eng.com/gas/calpine-announces-600-mw-rocky-mountain-energy-center/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.power-eng.com/gas/calpine-announces-600-mw-rocky-mountain-energy-center/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup power:\n- Open the Power Engineering article at https://www.power-eng.com/gas/calpine-announces-600-mw-rocky-mountain-energy-center/ . It says Calpine's Rocky Mountain Energy Center would supply Xcel Energy with up to 600 MW under a ten year agreement, using two combustion turbines and one steam turbine in combined cycle.\n- Power sold to the utility grid is routine supply, not backup power. So Backup Power stays no."
+    }
+   },
+   "not_found": [],
+   "notes": "The EIA table for October 2026 still lists all three generators as operating. A draft air permit renewal for the plant is on public notice until December 30, 2026, which shows no sign of retirement."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read plant 55835 rows."
+  },
+  {
+   "url": "https://www.power-eng.com/gas/calpine-announces-600-mw-rocky-mountain-energy-center/",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Passes for Xcel, Rocky Mountain and combined-cycle."
+  }
+ ]
+}

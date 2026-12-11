@@ -1,0 +1,149 @@
+{
+ "meta": {
+  "plant_id": "L100000402020",
+  "plant_name": "Cannon Falls energy center",
+  "state": "Minnesota",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T13:44:01-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403019",
+   "unit_name": "UNT1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating. Plant 56241, generator UNT1, nameplate 173.4 MW, natural gas, prime mover GT, operating year 2008, month 4. The status column reads (OP) Operating, and no planned retirement year is shown, so the unit is still operating with no retirement announced.\n\nSearched for a retirement, mothballing or owner change and found none."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://invenergy.com/news/invenergy-commences-commercial-operation-at-350-mw-natural-gas-fueled-power-project-in-minnesota"
+     ],
+     "verifications": [
+      {
+       "url": "https://invenergy.com/news/invenergy-commences-commercial-operation-at-350-mw-natural-gas-fueled-power-project-in-minnesota",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power:\n- The current value is no. No document found uses the word backup for this plant. The Invenergy press release at https://invenergy.com/news/invenergy-commences-commercial-operation-at-350-mw-natural-gas-fueled-power-project-in-minnesota says the Cannon Falls Energy Center began commercial operation in May 2008 as a 350 MW natural gas peaking project that sells power to Xcel Energy under a long-term contract. That is grid power, not backup at a data center or factory, so no is kept. The page implies this and does not use the words backup power."
+    }
+   },
+   "not_found": [
+    "Latest Activity",
+    "Operator(s)"
+   ],
+   "notes": "Still operating in the EIA-860M table for October 2026."
+  },
+  {
+   "gem_unit_id": "G100000403020",
+   "unit_name": "UNT2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating. Plant 56241, generator UNT2, nameplate 173.4 MW, natural gas, prime mover GT, operating year 2008, month 4. The status column reads (OP) Operating, and no planned retirement year is shown, so the unit is still operating with no retirement announced.\n\nSearched for a retirement, mothballing or owner change and found none."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://invenergy.com/news/invenergy-commences-commercial-operation-at-350-mw-natural-gas-fueled-power-project-in-minnesota"
+     ],
+     "verifications": [
+      {
+       "url": "https://invenergy.com/news/invenergy-commences-commercial-operation-at-350-mw-natural-gas-fueled-power-project-in-minnesota",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power:\n- The current value is no. No document found uses the word backup for this plant. The Invenergy press release at https://invenergy.com/news/invenergy-commences-commercial-operation-at-350-mw-natural-gas-fueled-power-project-in-minnesota says the Cannon Falls Energy Center began commercial operation in May 2008 as a 350 MW natural gas peaking project that sells power to Xcel Energy under a long-term contract. That is grid power, not backup at a data center or factory, so no is kept. The page implies this and does not use the words backup power."
+    }
+   },
+   "not_found": [
+    "Latest Activity",
+    "Operator(s)"
+   ],
+   "notes": "Still operating in the EIA-860M table for October 2026."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000403019",
+   "concern_type": "existence",
+   "question": "Is the Sierra Club row for a terminated 209 MW Cannon Falls unit 3 a real project GEM should hold?",
+   "finding": "I found no record of a third unit at Cannon Falls. The EIA-860M table for October 2026 lists only UNT1 and UNT2, and the Invenergy release at https://invenergy.com/news/invenergy-commences-commercial-operation-at-350-mw-natural-gas-fueled-power-project-in-minnesota describes two turbines totaling 350 MW. The Minnesota Commerce Department docket page at https://mn.gov/commerce/energyfacilities/Docket.html?Id=7679 was not readable by the verifier, so I could not check it for a third unit.",
+   "recommendation": "Leave GEM as is with two units. If the project manager wants certainty, check the Commerce Department siting docket for a proposed third turbine.",
+   "note": "The Sierra Club data is reference only and is not cited. A terminated third unit would be cancelled before 2020 and so outside what GEM tracks.",
+   "refs": [
+    "https://invenergy.com/news/invenergy-commences-commercial-operation-at-350-mw-natural-gas-fueled-power-project-in-minnesota"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Plant 56241 UNT1 and UNT2 operating 173.4 MW each."
+  },
+  {
+   "url": "https://invenergy.com/news/invenergy-commences-commercial-operation-at-350-mw-natural-gas-fueled-power-project-in-minnesota",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Commercial operation May 2008."
+  },
+  {
+   "url": "https://mn.gov/commerce/energyfacilities/Docket.html?Id=7679",
+   "used_for": [
+    "qa"
+   ],
+   "outcome": "failed",
+   "note": "Verifier did not find expected text; not relied on."
+  }
+ ]
+}

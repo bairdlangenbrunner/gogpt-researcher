@@ -1,0 +1,91 @@
+{
+ "meta": {
+  "plant_id": "L100000401725",
+  "plant_name": "Essex power station",
+  "state": "Missouri",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T09:40:00-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402468",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA monthly generator file for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx. On the Operating sheet, plant 7749, generator 1, status Operating, nameplate 121.2 MW, operating year 1999, no planned retirement. The same file lists generator 2, 108 MW, on the Canceled or Postponed sheet, so no second unit exists."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.aeci.org/generation-fleet-and-resource-mix"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.aeci.org/generation-fleet-and-resource-mix",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup power:\n- Open the Associated Electric Cooperative page at https://www.aeci.org/generation-fleet-and-resource-mix and find the section titled 'Peaking generation: Serving peak demand'. It shows the Essex Power Plant card and says simple-cycle plants provide power during periods of high electricity demand.\n- The Missouri air operating permit from 2020 at https://dnr.mo.gov/sites/dnr/files/vfc/2020/10/main/aeci-essex2020op.pdf says the plant is a simple-cycle combustion turbine used for peak power generation.\n- That is grid peaking duty, so backup power stays no."
+    }
+   },
+   "not_found": [
+    "Retired year",
+    "Planned retire"
+   ],
+   "notes": "The unit is still operating per the newest EIA file and no retirement or owner change was found. The brief's capacity is 121.0 MW against 121.2 MW in the EIA file, a rounding gap that needs no change."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "October 2026 monthly EIA generator file, read from disk."
+  },
+  {
+   "url": "https://www.aeci.org/generation-fleet-and-resource-mix",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Backup power:\n- Open the Associated Electric Cooperative page at https://www.aeci.org/generation-fleet-and-resource-mix and find the section titled 'Peaking generation: Serving peak demand'. It shows the Essex Power Plant card and says simple-cycle plants provide power during periods of high electricity demand.\n- The Missouri air operating permit from 2020 at https://dnr.mo.gov/sites/dnr/files/vfc/2020/10/main/aeci-essex2020op.pdf says the plant is a simple-cycle combustion turbine used for peak power generation.\n- That is grid peaking duty, so backup power stays no."
+  },
+  {
+   "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2020/10/main/aeci-essex2020op.pdf",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Permit says 'used for peak power generation'."
+  }
+ ]
+}

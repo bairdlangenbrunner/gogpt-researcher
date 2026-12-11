@@ -1,0 +1,165 @@
+[
+  {
+    "id": "ndep-onbase-air",
+    "role": "permit_record",
+    "name": "NDEP Bureau of Air Pollution Control permit records (Public Document Search, OnBase Public Access JSON service)",
+    "url": "https://ndep-onbase.nv.gov/api/CustomQuery",
+    "what": "Use scopes/us-nv/harvest_permits.py: it searches query 113 (NDEP - APC AIR PERMITS) by facility name, company and facility number for every GEM plant and lead, and by permit number prefix for every data center (AP7374, AP7375) and electric services permit (AP49110 to AP49119). The four digits after AP are the industry code. It saves the permit and application documents of every matched facility and of the data center and power-like facilities that match no plant, and writes facilities.json for the data center step. Every document address is citable as it stands. NDEP covers every county except Clark and Washoe.",
+    "proof": {
+      "kind": "json",
+      "expect": "DisplayColumnValues",
+      "method": "POST",
+      "json": {
+        "QueryID": "113",
+        "Keywords": [
+          {
+            "ID": 198,
+            "Value": "TRACY GENERATING*"
+          },
+          {
+            "ID": 202,
+            "Value": "PERMIT"
+          }
+        ],
+        "QueryLimit": 3
+      }
+    }
+  },
+  {
+    "id": "ndep-notices",
+    "role": "permit_notices",
+    "name": "NDEP public notices of proposed action (Bureau of Air Pollution Control rows)",
+    "url": "https://web.archive.org/web/20261207214154id_/https://ndep.nv.gov/posts",
+    "what": "harvest_permits.py reads the notice list (rows start NOPA - BAPC) live when ndep.nv.gov answers and from the newest saved copy when it does not, and keeps the air rows. A notice list only shows permits that went to public notice, so the permit record entry above covers the rest.",
+    "proof": {
+      "kind": "html",
+      "expect": "NOPA"
+    },
+    "human_wall": "ndep.nv.gov did not answer on 2026-12-09 from this network on any route (plain request, browser fingerprint, real Chrome). A person opens https://ndep.nv.gov/posts in a browser and reads the newest Bureau of Air Pollution Control notices, since the saved copy can be days behind."
+  },
+  {
+    "id": "clark-air-title-v",
+    "role": "permit_record",
+    "name": "Clark County Division of Air Quality: Title V permits, authorities to construct and public participation notices",
+    "url": "https://www.clarkcountynv.gov/government/departments/environment_and_sustainability/division_of_air_quality/permitting/title-v-permits",
+    "what": "harvest_permits.py reads the Title V list (32 permits, each with the permit and its technical support document as PDFs), the Active ATOs list (about 900 sources, searched for data center and power names) and the public participation notices on esengage.clarkcountynv.gov/V7662 and publicinput.com/ccdaqnotices. Title V numbers for the GEM plants are in the PLANTS table of the harvester.",
+    "proof": {
+      "kind": "html",
+      "expect": "Title V"
+    },
+    "human_wall": "Minor source permit files and engineering evaluations for Clark County are not online. A person sends a records request through https://www.clarkcountynv.gov/records-requests naming the source number, or asks the Division of Air Quality permitting section."
+  },
+  {
+    "id": "clark-air-atos",
+    "role": "permit_record",
+    "name": "Clark County Division of Air Quality: Active ATOs (authority to construct list)",
+    "url": "https://www.clarkcountynv.gov/government/departments/environment_and_sustainability/division_of_air_quality/permitting/active-atos",
+    "what": "Source ID, name, issue date and category of every active authority to construct. A new engine fleet or data center in the Las Vegas area appears here before any permit. Searched by name for the GEM plants, the leads and the data center terms.",
+    "proof": {
+      "kind": "html",
+      "expect": "Source ID"
+    }
+  },
+  {
+    "id": "washoe-air-nnph",
+    "role": "permit_record",
+    "name": "Northern Nevada Public Health Air Quality Management Division (Washoe County, formerly the Washoe County Health District)",
+    "url": "https://www.nnph.org/programs-and-services/air-quality/public-outreach.php",
+    "what": "harvest_permits.py reads the public outreach page and keeps every notice of proposed action with its draft permit and technical support document (PDFs under /files/air-quality/public-notices/notice-of-proposed-action/<year>/). Covers Reno, Sparks and the rest of Washoe County, including the Peru Ridge area if it lies in Washoe County.",
+    "proof": {
+      "kind": "html",
+      "expect": "Notice"
+    },
+    "human_wall": "Permit records sit in the county's Accela portal (aca-prod.accela.com/ONE) behind a session that a script was not able to enter, and the permit files are not posted. A person searches the portal by facility name, or emails the permitting section at AQMDPermitting@nnph.org with the facility name for the permit and its engineering evaluation."
+  },
+  {
+    "id": "puc-onbase-dockets",
+    "name": "Public Utilities Commission of Nevada dockets (OnBase Public Access JSON service, query PUC - Public Search - Dockets)",
+    "url": "https://puc-onbase.nv.gov/api/CustomQuery/KeywordSearch",
+    "what": "Use batches/us-nv/harvest/psc_dockets.json from scopes/us-nv/harvest_psc.py: it lists every electric docket filed since --since by case code (EPA utility environmental protection act permits, PAO project permit applications, RPF resource plans, AAP plan amendments and the related acquisition and supply codes), reads each docket title from its first filing, matches the dockets to GEM plants and writes the generation dockets that match no plant. The docket's first filings are PDFs at puc-onbase.nv.gov/api/Document/<id>, citable as they stand. The old docket page pucweb1.state.nv.us covers only dockets before October 2023.",
+    "proof": {
+      "kind": "json",
+      "expect": "DisplayColumnValues",
+      "method": "POST",
+      "json": {
+        "QueryID": "125",
+        "Keywords": [
+          {
+            "ID": 369,
+            "Value": "26-06016"
+          }
+        ],
+        "QueryLimit": 5
+      }
+    }
+  },
+  {
+    "id": "puc-filed-pdf",
+    "name": "PUCN filed document (an original filing PDF, first pages are often scans)",
+    "url": "https://puc-onbase.nv.gov/api/Document/ASAnggGfyRRbBv99jEbhRFlRf8IUmtJRz4U%C3%89gPhR3KJnNpmpXWMbV70KmfTgmLUlOC3qZf%C3%89V46WD0hYlB6Kb6b0%3D/",
+    "what": "Sample of a filed PDF. harvest_psc.py reads the text and runs optical character recognition on the first pages when the file is a scan.",
+    "proof": {
+      "kind": "pdf"
+    }
+  },
+  {
+    "id": "epa-echo",
+    "name": "EPA ECHO air facility list for Nevada electric services (SIC 4911)",
+    "url": "https://echodata.epa.gov/echo/air_rest_services.get_facilities?output=JSON&p_st=NV&p_sic=4911&p_act=Y",
+    "what": "harvest_permits.py reads the 33 Nevada electric services facilities (Clean Air Act programs, source ID, registry id, county) as a cross-check on the permit lists. ECHO is never cited for a value the permit gives.",
+    "proof": {
+      "kind": "json",
+      "expect": "QueryID"
+    }
+  },
+  {
+    "id": "local-planning-records",
+    "role": "local_records",
+    "name": "City and county planning records (agendas, packets, minutes, use permits, rezonings, development agreements, tax abatements)",
+    "url": "https://www.storeycounty.org/AgendaCenter",
+    "what": "Use batches/us-nv/harvest/local_records.md from scopes/us-nv/harvest_local.py, which reads every agenda, packet and minutes file since 2024-01-01 from Legistar (Clark County, Washoe County), PrimeGov (Reno, Las Vegas, Boulder City), the Agenda Centers (Storey, Nye, Lyon, Fernley) and the index pages (Churchill, Humboldt, Elko, Eureka, Pershing, Mesquite, Henderson), and searches each for every GEM plant and lead name and the power and data center terms. Opened for every lead and every in-development plant.",
+    "proof": {
+      "kind": "html",
+      "expect": "Agenda"
+    },
+    "human_wall": "The City of Sparks, North Las Vegas, Esmeralda, Lander, Lincoln, Mineral and White Pine counties and the small city councils post nothing a script could list on 2026-12-09 (no answer, a viewer that needs a session, or no archive). They are named under not_scripted in local_records.json. A person asks each clerk for the agendas and packets that name the plant, and for Sparks and North Las Vegas opens the city's agenda site in a browser. No script signs in."
+  },
+  {
+    "id": "queues-lbnl",
+    "name": "LBNL Queued Up interconnection data for the Nevada entities (NVE, CAISO, LADWP, WAPA-DSW, N-C)",
+    "url": "https://emp.lbl.gov/queues",
+    "what": "Use batches/us-nv/harvest/queues.json from pull_queues.py --state NV, which reads the LBNL file (it ends in 2025) for NV Energy and the other entities with Nevada rows and lists every live gas, oil or fuel-blank request.",
+    "proof": {
+      "kind": "html"
+    }
+  },
+  {
+    "id": "queues-nvenergy",
+    "name": "NV Energy interconnection queue (OASIS and the interconnection page), read by hand for requests newer than the LBNL file",
+    "url": "https://www.nvenergy.com/about-us/doing-business/interconnection",
+    "what": "Answer under queues in the batch coverage as market NV Energy. The OASIS site (oasis.oati.com/NEVP) gave no reply and the NV Energy page is built by script on 2026-12-09, so no script reads either. The third-party list at interconnection.fyi is a lead only.",
+    "proof": {
+      "kind": "html"
+    },
+    "human_wall": "A person opens oasis.oati.com/NEVP in a browser, opens the Generator Interconnection queue (public, no sign-in) and exports the table, or downloads the queue spreadsheet linked from the NV Energy interconnection page, then names every gas or oil request newer than the LBNL file. No script reads the OASIS."
+  },
+  {
+    "id": "irp-plans",
+    "name": "Nevada utility resource plans",
+    "url": "https://www.puc.nv.gov/utility-information/electric-utilities/",
+    "what": "Use scopes/us-nv/irp_plans.json: NV Energy's 2026 joint plan (docket 26-05007, 41 volumes) and its 2024 plan with the first amendment, read in full by irp_plans.py with every alternative portfolio. The cooperatives and public power districts file no plan with the commission and none was found; they are listed as gaps.",
+    "proof": {
+      "kind": "html",
+      "expect": "Electric"
+    }
+  },
+  {
+    "id": "nve-2026-irp-volume",
+    "name": "NV Energy 2026 joint resource plan, volume 8 (supply plan, part 1), posted on nvenergy.com",
+    "url": "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf",
+    "what": "Sample of the plan volumes NV Energy posts itself. A web search says the 2026 plan includes about 1,223 MW of gas peakers. irp_plans.py reads the same volumes from the commission's docket (26-05007); this copy is the fallback.",
+    "proof": {
+      "kind": "pdf"
+    }
+  }
+]

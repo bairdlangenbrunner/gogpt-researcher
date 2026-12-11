@@ -1,0 +1,154 @@
+{
+ "meta": {
+  "plant_id": "L100001063162",
+  "plant_name": "Liberty 2025 IRP power station 2",
+  "state": "Missouri",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T09:38:26-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001072550",
+   "unit_name": "1 IRP",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://efis.psc.mo.gov/Document/Display/853822"
+     ],
+     "verifications": [
+      {
+       "url": "https://efis.psc.mo.gov/Document/Display/853822",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power:\n- Open the Liberty 2025 Integrated Resource Plan Preferred Plan Update, dated October 15, 2025, at https://efis.psc.mo.gov/Document/Display/853822. On PDF page 4 and again on page 9, the resource table lists a 'Gas Frame CT (240 MW)' in 2036.\n- The plan adds this turbine as a dispatchable resource to meet adequacy needs in the Southwest Power Pool grid. It is not described as emergency backup for any single customer. So the current value of no stands.\n- The plan does not use the words backup power, so this is implied by the plan's purpose and not stated outright.",
+     "irp": true
+    },
+    "Capacity (MW)": {
+     "value": "240.0",
+     "refs": [
+      "https://efis.psc.mo.gov/Document/Display/853822"
+     ],
+     "verifications": [
+      {
+       "url": "https://efis.psc.mo.gov/Document/Display/853822",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Capacity:\n- Open https://efis.psc.mo.gov/Document/Display/853822 and go to PDF page 9. Table 2 lists 'Gas Frame CT (240 MW)' in 2036 in both the April 2025 plan and the October 2025 update. This matches the 240.0 MW already in GEM.",
+     "irp": true
+    },
+    "Start year": {
+     "value": "2036",
+     "refs": [
+      "https://efis.psc.mo.gov/Document/Display/853822"
+     ],
+     "verifications": [
+      {
+       "url": "https://efis.psc.mo.gov/Document/Display/853822",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Start year:\n- The same Table 2 on PDF page 9 shows the second 240 MW gas frame combustion turbine in the 2036 row, in both the April 2025 plan and the October 2025 update. This matches the 2036 in GEM. This is a planning year, so the human adds a scheduled event with Event Year 2036 and Source Year 2025.",
+     "irp": true
+    },
+    "Status": {
+     "value": "announced",
+     "refs": [
+      "https://efis.psc.mo.gov/Document/Display/853822"
+     ],
+     "verifications": [
+      {
+       "url": "https://efis.psc.mo.gov/Document/Display/853822",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status:\n- The October 2025 update only lists the 2036 turbine as a planned resource. I found no permit, certificate request or queue entry for it. So announced stands.",
+     "irp": true,
+     "milestones": [
+      {
+       "status": "announced",
+       "year": 2025,
+       "period": "October",
+       "sources": [
+        "https://efis.psc.mo.gov/Document/Display/853822"
+       ],
+       "note": "The Preferred Plan Update filed October 15, 2025 keeps the 240 MW gas frame combustion turbine in 2036."
+      }
+     ]
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Owner(s)",
+    "Operator(s)",
+    "City",
+    "Latitude",
+    "Longitude",
+    "Location accuracy",
+    "Latest Activity"
+   ],
+   "notes": "The 2036 turbine is still in the plan. The site is not named anywhere I found. The plan's first 240 MW turbine, due 2029, is at State Line in Joplin. That one is not this unit."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001072550",
+   "concern_type": "location",
+   "question": "Where will Liberty's second 240 MW gas turbine, due 2036, be built?",
+   "finding": "No document I found names a site for the 2036 turbine. GEM's point at 36.83201, -93.80856 is approximate and no source places it.",
+   "recommendation": "Leave the point as it is and keep City blank. Check again when Liberty files a certificate request for the 2036 unit.",
+   "note": "Location:\n- The first 240 MW turbine, due 2029, has a Missouri Public Service Commission order dated June 17, 2026 at https://psc.mo.gov/Electric/PSC_Approves_Agreement_and_Grants_Permission_for_Liberty_to_Construct_New_Gas_Generation_Facility__--_pr-26-80. It approves about 250 MW at Liberty's State Line Power Station in Joplin. That is a different unit from this one.\n- The October 2025 plan update at https://efis.psc.mo.gov/Document/Display/853822 gives no site for the 2036 turbine.\n- I did not find an address, a parcel or an air permit for it, so I could not run the satellite check.",
+   "refs": [
+    "https://efis.psc.mo.gov/Document/Display/853822",
+    "https://psc.mo.gov/Electric/PSC_Approves_Agreement_and_Grants_Permission_for_Liberty_to_Construct_New_Gas_Generation_Facility__--_pr-26-80"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://efis.psc.mo.gov/Document/Display/853822",
+   "used_for": [
+    "Capacity (MW)",
+    "Start year",
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Read in full through fetch.py. Table 2 on page 9."
+  },
+  {
+   "url": "https://psc.mo.gov/Electric/PSC_Approves_Agreement_and_Grants_Permission_for_Liberty_to_Construct_New_Gas_Generation_Facility__--_pr-26-80",
+   "used_for": [
+    "location"
+   ],
+   "outcome": "verified",
+   "note": "Press release on the 2029 State Line unit."
+  }
+ ]
+}

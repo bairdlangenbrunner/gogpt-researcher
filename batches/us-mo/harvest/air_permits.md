@@ -1,0 +1,46 @@
+# Missouri air permit harvest, 2026-12-10
+
+List rows read: 2131. Notices: 2. ECHO rows: 83. Plants: 42. Unmatched power-like facilities: 75.
+
+- Amazon Data Services STL100 Data Center power station (L100001088998): 1 DNR sites, 0 notices
+- Ameren 2023 IRP power station 1 (L100001063085): 0 DNR sites, 0 notices
+- Ameren 2023 IRP power station 2 (L100001063086): 0 DNR sites, 0 notices
+- Ameren 2023 IRP power station 3 (L100001063087): 0 DNR sites, 0 notices
+- Audrain generating station (L100000402335): 1 DNR sites, 0 notices
+- Big Hollow Energy Center (L100001047875): 1 DNR sites, 0 notices
+- Blue Valley Power Plant (L100000104014): 1 DNR sites, 0 notices
+- Buchanan Bluffs Energy Center (L100001088986): 0 DNR sites, 0 notices
+- Castle Bluff Energy Center (L100001023661): 1 DNR sites, 0 notices
+- City Utilities 2025 IRP power station (L100001082558): 0 DNR sites, 0 notices
+- Dogwood energy facility (L100000401549): 1 DNR sites, 0 notices
+- Empire energy center (L100000401905): 1 DNR sites, 0 notices
+- Essex power station (L100000401725): 1 DNR sites, 0 notices
+- Evergy Metro 2025 IRP power station 3 (L100001063205): 0 DNR sites, 0 notices
+- Evergy Metro 2025 IRP power station 4 (L100001063207): 0 DNR sites, 0 notices
+- Evergy Metro 2025 IRP power station 5 (L100001063208): 0 DNR sites, 0 notices
+- Evergy Metro 2025 IRP power station 6 (L100001063210): 0 DNR sites, 0 notices
+- Evergy Missouri West 2025 IRP power station 1 (L100001063215): 0 DNR sites, 0 notices
+- Fairgrounds power station (L100000409240): 1 DNR sites, 0 notices
+- Greenwood (MO) power station (L100000402030): 1 DNR sites, 0 notices
+- Hawthorn Station (L100000104016): 1 DNR sites, 0 notices
+- Holden power station (L100000401726): 1 DNR sites, 0 notices
+- James River power station (L100000104019): 1 DNR sites, 0 notices
+- John Twitty Energy Center (L100000104029): 1 DNR sites, 0 notices
+- Lake Road (MO) power station (L100000104021): 1 DNR sites, 0 notices
+- Liberty 2025 IRP power station 2 (L100001063162): 0 DNR sites, 0 notices
+- McCartney power station (L100000401817): 1 DNR sites, 0 notices
+- Meramec Power Plant (L100000104022): 1 DNR sites, 0 notices
+- Mexico power station (L100000409232): 1 DNR sites, 0 notices
+- Moberly power station (L100000409231): 1 DNR sites, 0 notices
+- Moreau power station (L100000409230): 1 DNR sites, 0 notices
+- Mullin Creek Generating Station (L100001042998): 1 DNR sites, 1 notices
+- Nodaway power station (L100000401727): 1 DNR sites, 0 notices
+- Northeast (MO) power station (L100000409246): 1 DNR sites, 0 notices
+- Peno Creek power station (L100000402339): 1 DNR sites, 0 notices
+- Ralph Green power station (L100000402032): 1 DNR sites, 0 notices
+- South Harper power station (L100000402033): 1 DNR sites, 0 notices
+- St Francis energy facility (L100000401728): 1 DNR sites, 0 notices
+- State Line Combined Cycle power station (L100000401555): 1 DNR sites, 0 notices
+- Turney Energy Center power station (L100001023583): 1 DNR sites, 0 notices
+- West Alton Energy Center (L100001047876): 1 DNR sites, 0 notices
+- White Cloud Acres power station (L100001088958): 1 DNR sites, 0 notices

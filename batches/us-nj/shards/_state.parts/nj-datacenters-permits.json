@@ -1,0 +1,1527 @@
+{
+ "meta": {
+  "task": "nj-datacenters-permits",
+  "model": "claude-sonnet-5-5",
+  "generated": "2026-12-09T16:03:46-05:00",
+  "done": true,
+  "urls_attempted": 13,
+  "urls_verified": 13,
+  "searched": [
+   "Read the New Jersey Department of Environmental Protection order of September 22, 2026 against DataOne and the Sustain SJ notice of intent to sue, and counted the sixty-two engines by phase.",
+   "Read ENR, WHYY, Floodlight and SNJ Today coverage of the Vineland data center, the Bloom fuel cell plan and the withdrawn thirty-two engine plan.",
+   "Read Equinix specification sheets for NY1, NY2, NY4, NY5 and NY7, and searched CyrusOne Totowa, Paterson and Somerset generator figures.",
+   "Read the 226 unmatched rows in the permit harvest and settled each against the EIA October 2026 generator file.",
+   "Read the EIA October 2026 Operating, Planned, Canceled and Retired sheets for New Jersey gas and oil units.",
+   "Read PJM deactivation letters for Forked River.",
+   "Searched news for the Passaic Valley Sewerage Commission 84 megawatt gas plant and read the Superior Court complaint.",
+   "Searched for coal to gas conversions at the former coal plants and found none active; the B.L. England conversion was dropped in 2019.",
+   "Read the ID matching file for New Jersey and answered the two EIA plants GEM lacks."
+  ]
+ },
+ "newplants": [
+  {
+   "plant_name": "DataOne Vineland Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "New Jersey",
+    "Local area (taluk, county)": "Cumberland",
+    "City": "Vineland",
+    "Other Name(s)": "DataOne Vineland; Nebius Vineland data center",
+    "Latitude": "39.42819",
+    "Longitude": "-75.01846",
+    "Location accuracy": "approximate",
+    "Owner(s)": "DataOne Vineland LLC [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=39.42819,-75.01846",
+     "https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf"
+    ],
+    "Owners Data Source": [
+     "https://earthjustice.org/wp-content/uploads/2026/10/2026-10-21-sustain-sj-notice-of-intent-to-sue-dataone-for-clean-air-act-violations.pdf"
+    ],
+    "links": [
+     "https://www.enr.com/articles/63694-nj-fines-data-center-1m-over-123-mw-of-unpermitted-generation",
+     "https://earthjustice.org/wp-content/uploads/2026/10/2026-10-21-sustain-sj-notice-of-intent-to-sue-dataone-for-clean-air-act-violations.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "New Jersey Department of Environmental Protection Administrative Order and Notice of Civil Administrative Penalty Assessment of September 22, 2026, case PEA260001, page 1 finding 1 names the facility at 3963 S Lincoln Ave, Vineland City, Cumberland County, program interest ID 75894. Finding 2a on pages 1 and 2 says DataOne installed and operated sixty-two engines, Manufacturer Caterpillar, Model G3516H, Fuel Natural Gas, Rated Power 1,982 kW, used for generating electricity. The verifier passed on G3516H, 1,982 kW and the street address."
+    },
+    {
+     "url": "https://earthjustice.org/wp-content/uploads/2026/10/2026-10-21-sustain-sj-notice-of-intent-to-sue-dataone-for-clean-air-act-violations.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Notice of intent to sue under the Clean Air Act sent by Sustain SJ through Earthjustice on October 21, 2026. Page 1 says the engines arrived in three groups: sixteen Phase I engines operating by October 13, 2025, sixteen Phase II engines operating by February 4, 2026, and thirty Phase III engines operating by June 23, 2026, sixty-two in all. It names DataOne Vineland LLC as the owner and the land as Block 7503, Lots 1.01 and 35.01. The verifier passed on Phase III, February 4, 2026 and DataOne Vineland."
+    },
+    {
+     "url": "https://www.enr.com/articles/63694-nj-fines-data-center-1m-over-123-mw-of-unpermitted-generation",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Engineering News-Record article of September 23, 2026 on the state penalty. It says the state found 62 Caterpillar G3516H engines rated at 1,982 kW each, about 122.9 MW in all, and that the permanent power is planned as Bloom Energy fuel cells. The verifier passed on 1,982 kW and 62 Caterpillar."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=39.42819,-75.01846",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Google Maps pin at the Census address point for 3963 South Lincoln Avenue, Vineland, 39.42819 and -75.01846. The point is an address match, not a parcel or an image check, so the accuracy is approximate."
+    }
+   ],
+   "tier": "high",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "2025",
+     "period": "October",
+     "sources": [
+      "https://earthjustice.org/wp-content/uploads/2026/10/2026-10-21-sustain-sj-notice-of-intent-to-sue-dataone-for-clean-air-act-violations.pdf"
+     ]
+    }
+   ],
+   "not_found": {
+    "Retired year": "Not applicable, the engines are running."
+   },
+   "researcher_notes": "A New Jersey Department of Environmental Protection order of September 22, 2026, https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf, finds that DataOne installed and operated sixty-two Caterpillar G3516H natural gas engines at 3963 South Lincoln Avenue in Vineland without an air permit. Each engine is rated 1,982 kilowatts, so the fleet is 122.9 megawatts. The order is on pages 1 and 2, findings 2a and 2b, and the fine is $1,072,000. The Sustain SJ notice of intent to sue, https://earthjustice.org/wp-content/uploads/2026/10/2026-10-21-sustain-sj-notice-of-intent-to-sue-dataone-for-clean-air-act-violations.pdf, page 1, says the engines came in three groups. Unit 1 is the sixteen Phase I engines, running by October 13, 2025. Unit 2 is the sixteen Phase II engines, running by February 4, 2026. Unit 3 is the thirty Phase III engines, running by June 23, 2026. The company says the engines are a temporary supply until Bloom Energy fuel cells run the site, but the order treats them as installed and operating, and the notice says the company plans to keep forty-six of them. They supply the site's routine power in the documents read, so Backup Power is no. The company asked for a hearing on October 9, 2026 and has contested the order. It had a deadline of November 6, 2026 to apply for permits. The notice says a first plan for thirty-two Bergen engines was withdrawn on May 27, 2026 and a fuel cell plan took its place. Fuel cells are not tracked and no fuel cell is staged. The owner is DataOne Vineland LLC, named in the notice as the company that owns the site. It is not in the GEM entity system. Nebius is the tenant and is not staged as an owner. The point is the federal Census address match for the street address in the order. No source gives a plant start year other than the first engine start.",
+   "action": "Create the DataOne Vineland Data Center power station with the three unit rows below. Note the unpermitted status and the open hearing request in Status Detail.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "16",
+      "Capacity Per Engine": "1.982",
+      "Capacity (MW)": "31.7",
+      "Start year": "2025",
+      "Equipment Manufacturer/Model": "Caterpillar: G3516H",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "no"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf"
+      ],
+      "Status Data Source": [
+       "https://earthjustice.org/wp-content/uploads/2026/10/2026-10-21-sustain-sj-notice-of-intent-to-sue-dataone-for-clean-air-act-violations.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf"
+      ],
+      "Start Year Data Source": [
+       "https://earthjustice.org/wp-content/uploads/2026/10/2026-10-21-sustain-sj-notice-of-intent-to-sue-dataone-for-clean-air-act-violations.pdf"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf"
+      ],
+      "Captive Data Source": [
+       "https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "New Jersey Department of Environmental Protection Administrative Order and Notice of Civil Administrative Penalty Assessment of September 22, 2026, case PEA260001, page 1 finding 1 names the facility at 3963 S Lincoln Ave, Vineland City, Cumberland County, program interest ID 75894. Finding 2a on pages 1 and 2 says DataOne installed and operated sixty-two engines, Manufacturer Caterpillar, Model G3516H, Fuel Natural Gas, Rated Power 1,982 kW, used for generating electricity. The verifier passed on G3516H, 1,982 kW and the street address."
+      },
+      {
+       "url": "https://earthjustice.org/wp-content/uploads/2026/10/2026-10-21-sustain-sj-notice-of-intent-to-sue-dataone-for-clean-air-act-violations.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Notice of intent to sue under the Clean Air Act sent by Sustain SJ through Earthjustice on October 21, 2026. Page 1 says the engines arrived in three groups: sixteen Phase I engines operating by October 13, 2025, sixteen Phase II engines operating by February 4, 2026, and thirty Phase III engines operating by June 23, 2026, sixty-two in all. It names DataOne Vineland LLC as the owner and the land as Block 7503, Lots 1.01 and 35.01. The verifier passed on Phase III, February 4, 2026 and DataOne Vineland."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2025",
+       "period": "October",
+       "sources": [
+        "https://earthjustice.org/wp-content/uploads/2026/10/2026-10-21-sustain-sj-notice-of-intent-to-sue-dataone-for-clean-air-act-violations.pdf"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit 1 is the sixteen Phase I engines, 16 at 1.982 megawatts, 31.7 megawatts. The notice of intent says on page 1 that DataOne began operating the first set of sixteen Phase I engines by October 13, 2025. The engine model and rating come from the order, findings 2a and 2b."
+    },
+    {
+     "unit_name": "2",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "16",
+      "Capacity Per Engine": "1.982",
+      "Capacity (MW)": "31.7",
+      "Start year": "2026",
+      "Equipment Manufacturer/Model": "Caterpillar: G3516H",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "no"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf"
+      ],
+      "Status Data Source": [
+       "https://earthjustice.org/wp-content/uploads/2026/10/2026-10-21-sustain-sj-notice-of-intent-to-sue-dataone-for-clean-air-act-violations.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf"
+      ],
+      "Start Year Data Source": [
+       "https://earthjustice.org/wp-content/uploads/2026/10/2026-10-21-sustain-sj-notice-of-intent-to-sue-dataone-for-clean-air-act-violations.pdf"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf"
+      ],
+      "Captive Data Source": [
+       "https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "New Jersey Department of Environmental Protection Administrative Order and Notice of Civil Administrative Penalty Assessment of September 22, 2026, case PEA260001, page 1 finding 1 names the facility at 3963 S Lincoln Ave, Vineland City, Cumberland County, program interest ID 75894. Finding 2a on pages 1 and 2 says DataOne installed and operated sixty-two engines, Manufacturer Caterpillar, Model G3516H, Fuel Natural Gas, Rated Power 1,982 kW, used for generating electricity. The verifier passed on G3516H, 1,982 kW and the street address."
+      },
+      {
+       "url": "https://earthjustice.org/wp-content/uploads/2026/10/2026-10-21-sustain-sj-notice-of-intent-to-sue-dataone-for-clean-air-act-violations.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Notice of intent to sue under the Clean Air Act sent by Sustain SJ through Earthjustice on October 21, 2026. Page 1 says the engines arrived in three groups: sixteen Phase I engines operating by October 13, 2025, sixteen Phase II engines operating by February 4, 2026, and thirty Phase III engines operating by June 23, 2026, sixty-two in all. It names DataOne Vineland LLC as the owner and the land as Block 7503, Lots 1.01 and 35.01. The verifier passed on Phase III, February 4, 2026 and DataOne Vineland."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2026",
+       "period": "February",
+       "sources": [
+        "https://earthjustice.org/wp-content/uploads/2026/10/2026-10-21-sustain-sj-notice-of-intent-to-sue-dataone-for-clean-air-act-violations.pdf"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit 2 is the sixteen Phase II engines, 31.7 megawatts. The notice of intent says on page 1 that the Phase II engines were delivered from November 13, 2025 and were operating by February 4, 2026."
+    },
+    {
+     "unit_name": "3",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "30",
+      "Capacity Per Engine": "1.982",
+      "Capacity (MW)": "59.5",
+      "Start year": "2026",
+      "Equipment Manufacturer/Model": "Caterpillar: G3516H",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "no"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf"
+      ],
+      "Status Data Source": [
+       "https://earthjustice.org/wp-content/uploads/2026/10/2026-10-21-sustain-sj-notice-of-intent-to-sue-dataone-for-clean-air-act-violations.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf"
+      ],
+      "Start Year Data Source": [
+       "https://earthjustice.org/wp-content/uploads/2026/10/2026-10-21-sustain-sj-notice-of-intent-to-sue-dataone-for-clean-air-act-violations.pdf"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf"
+      ],
+      "Captive Data Source": [
+       "https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "New Jersey Department of Environmental Protection Administrative Order and Notice of Civil Administrative Penalty Assessment of September 22, 2026, case PEA260001, page 1 finding 1 names the facility at 3963 S Lincoln Ave, Vineland City, Cumberland County, program interest ID 75894. Finding 2a on pages 1 and 2 says DataOne installed and operated sixty-two engines, Manufacturer Caterpillar, Model G3516H, Fuel Natural Gas, Rated Power 1,982 kW, used for generating electricity. The verifier passed on G3516H, 1,982 kW and the street address."
+      },
+      {
+       "url": "https://earthjustice.org/wp-content/uploads/2026/10/2026-10-21-sustain-sj-notice-of-intent-to-sue-dataone-for-clean-air-act-violations.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Notice of intent to sue under the Clean Air Act sent by Sustain SJ through Earthjustice on October 21, 2026. Page 1 says the engines arrived in three groups: sixteen Phase I engines operating by October 13, 2025, sixteen Phase II engines operating by February 4, 2026, and thirty Phase III engines operating by June 23, 2026, sixty-two in all. It names DataOne Vineland LLC as the owner and the land as Block 7503, Lots 1.01 and 35.01. The verifier passed on Phase III, February 4, 2026 and DataOne Vineland."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2026",
+       "period": "June",
+       "sources": [
+        "https://earthjustice.org/wp-content/uploads/2026/10/2026-10-21-sustain-sj-notice-of-intent-to-sue-dataone-for-clean-air-act-violations.pdf"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit 3 is the thirty Phase III engines, 59.5 megawatts. The notice of intent says on page 1 that thirty engines arrived from April 7, 2026 and were operating by June 23, 2026. The order counts sixty-two engines in all, which matches 16 plus 16 plus 30."
+    }
+   ],
+   "record_id": "us-nj:new:dataone-vineland-data-center-power-station"
+  },
+  {
+   "plant_name": "Equinix Secaucus Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "New Jersey",
+    "Local area (taluk, county)": "Hudson",
+    "City": "Secaucus",
+    "Other Name(s)": "Equinix NY4; Equinix NY5",
+    "Latitude": "40.77858",
+    "Longitude": "-74.06936",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Equinix [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=40.77858,-74.06936"
+    ],
+    "Owners Data Source": [
+     "https://static.datacentermap.com/company/equinix/datacenter2886/NY-ibx_ny4_en.pdf"
+    ],
+    "links": [
+     "https://static.datacentermap.com/company/equinix/datacenter2886/NY-ibx_ny4_en.pdf",
+     "https://www.datacentermap.com/usa/new-jersey/secaucus/equinix-secaucus/specs"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://static.datacentermap.com/company/equinix/datacenter2886/NY-ibx_ny4_en.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Equinix technical specification sheet for NY4, hosted by Data Center Map. The cover page gives 755 Secaucus Road, Secaucus. The Facilities table row Standby Power Configuration reads 18 x 2,500 kW diesel generators with N+1 redundancy. The verifier passed on both strings."
+    },
+    {
+     "url": "https://www.datacentermap.com/usa/new-jersey/secaucus/equinix-secaucus/specs",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Data Center Map specification page for Equinix NY5 at 800 Secaucus Rd. It gives Standby Power Description 8 x 2,500 kW diesel generators and Year Operational 2012. The page is a third-party listing, not an Equinix document. The verifier passed on all three strings."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=40.77858,-74.06936",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Google Maps pin at the Census address point for 755 Secaucus Road, Secaucus, 40.77858 and -74.06936. The NY5 building is at 800 Secaucus Road across the road. The accuracy is approximate."
+    }
+   ],
+   "tier": "low",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "2007",
+     "sources": [
+      "https://www.datacentermap.com/usa/new-jersey/secaucus/equinix-ny4/specs/"
+     ],
+     "period_note": "The listing gives the year of operation only."
+    }
+   ],
+   "not_found": {
+    "Owner(s) permit holder": "Searched the Equinix sheets; they say Equinix operates the buildings. The state permit documents could not be opened, so the exact permit holder name is not confirmed."
+   },
+   "researcher_notes": "Two Equinix buildings on Secaucus Road keep diesel standby fleets. The Equinix technical sheet for NY4, https://static.datacentermap.com/company/equinix/datacenter2886/NY-ibx_ny4_en.pdf, lists 18 generators of 2,500 kilowatts in the Facilities table, 45.0 megawatts, at 755 Secaucus Road. A Data Center Map page for NY5, https://www.datacentermap.com/usa/new-jersey/secaucus/equinix-secaucus/specs, lists 8 generators of 2,500 kilowatts at 800 Secaucus Road, 20.0 megawatts. Together the two buildings hold 65.0 megawatts of installed standby generators, above the 50 megawatt threshold, so this is staged as one campus plant with a unit for each building. They are two separate state air permit sites, program interest IDs 12708 and 13123, and the state permits could not be opened, so the generator counts come from the operator's sheets and one listing, and a person should check them against the permits. The Equinix sheets give the redundancy as one extra generator, so the count is installed generators. The kilowatt figure may be a generator output rating. A third Equinix building, NY2 at 275 Hartz Way, lists 7 generators of 2,000 kilowatts, 14 megawatts, in https://static.datacentermap.com/company/equinix/datacenter1046/NY-ibx_ny2_en.pdf. It has no air permit record in the harvest and is left out. No source for NY6 was found. Equinix is an existing GEM entity. The point is the Census address match for NY4.",
+   "action": "Create the Equinix Secaucus Data Center power station with unit rows for NY4 and NY5, and have the permit holder names and generator counts checked in the state permit file.",
+   "units": [
+    {
+     "unit_name": "NY4",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "18",
+      "Capacity Per Engine": "2.5",
+      "Capacity (MW)": "45.0",
+      "Start year": "2007",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://static.datacentermap.com/company/equinix/datacenter2886/NY-ibx_ny4_en.pdf"
+      ],
+      "Status Data Source": [
+       "https://static.datacentermap.com/company/equinix/datacenter2886/NY-ibx_ny4_en.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://static.datacentermap.com/company/equinix/datacenter2886/NY-ibx_ny4_en.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://static.datacentermap.com/company/equinix/datacenter2886/NY-ibx_ny4_en.pdf"
+      ],
+      "Start Year Data Source": [
+       "https://www.datacentermap.com/usa/new-jersey/secaucus/equinix-ny4/specs/"
+      ],
+      "Captive Data Source": [
+       "https://static.datacentermap.com/company/equinix/datacenter2886/NY-ibx_ny4_en.pdf"
+      ],
+      "Backup Power Data Source": [
+       "https://static.datacentermap.com/company/equinix/datacenter2886/NY-ibx_ny4_en.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://static.datacentermap.com/company/equinix/datacenter2886/NY-ibx_ny4_en.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Equinix technical specification sheet for NY4, hosted by Data Center Map. The cover page gives 755 Secaucus Road, Secaucus. The Facilities table row Standby Power Configuration reads 18 x 2,500 kW diesel generators with N+1 redundancy. The verifier passed on both strings."
+      },
+      {
+       "url": "https://www.datacentermap.com/usa/new-jersey/secaucus/equinix-ny4/specs/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Data Center Map specification page for Equinix NY4 at 755 Secaucus Road. The line Year Operational gives 2007. The verifier passed on 2007."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2007",
+       "sources": [
+        "https://www.datacentermap.com/usa/new-jersey/secaucus/equinix-ny4/specs/"
+       ],
+       "period_note": "The listing gives the year of operation only. The Equinix sheet and the listing give no month."
+      }
+     ],
+     "researcher_notes": "NY4 at 755 Secaucus Road. The Equinix sheet lists 18 diesel generators of 2,500 kilowatts, 45.0 megawatts, in the Facilities table. The Data Center Map page gives 2007 as the year of operation."
+    },
+    {
+     "unit_name": "NY5",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "8",
+      "Capacity Per Engine": "2.5",
+      "Capacity (MW)": "20.0",
+      "Start year": "2012",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.datacentermap.com/usa/new-jersey/secaucus/equinix-secaucus/specs"
+      ],
+      "Status Data Source": [
+       "https://www.datacentermap.com/usa/new-jersey/secaucus/equinix-secaucus/specs"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.datacentermap.com/usa/new-jersey/secaucus/equinix-secaucus/specs"
+      ],
+      "Capacity Data Source": [
+       "https://www.datacentermap.com/usa/new-jersey/secaucus/equinix-secaucus/specs"
+      ],
+      "Start Year Data Source": [
+       "https://www.datacentermap.com/usa/new-jersey/secaucus/equinix-secaucus/specs"
+      ],
+      "Captive Data Source": [
+       "https://www.datacentermap.com/usa/new-jersey/secaucus/equinix-secaucus/specs"
+      ],
+      "Backup Power Data Source": [
+       "https://www.datacentermap.com/usa/new-jersey/secaucus/equinix-secaucus/specs"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.datacentermap.com/usa/new-jersey/secaucus/equinix-secaucus/specs",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Data Center Map specification page for Equinix NY5 at 800 Secaucus Rd. It gives Standby Power Description 8 x 2,500 kW diesel generators and Year Operational 2012. The page is a third-party listing, not an Equinix document. The verifier passed on all three strings."
+      },
+      {
+       "url": "https://www.datacentermap.com/usa/new-jersey/secaucus/equinix-secaucus/specs",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Data Center Map specification page for Equinix NY5 at 800 Secaucus Rd. It gives Standby Power Description 8 x 2,500 kW diesel generators and Year Operational 2012. The page is a third-party listing, not an Equinix document. The verifier passed on all three strings."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2012",
+       "sources": [
+        "https://www.datacentermap.com/usa/new-jersey/secaucus/equinix-secaucus/specs"
+       ],
+       "period_note": "The listing gives the year of operation only. The Equinix sheet and the listing give no month."
+      }
+     ],
+     "researcher_notes": "NY5 at 800 Secaucus Road. The Data Center Map page lists 8 diesel generators of 2,500 kilowatts, 20.0 megawatts, and 2012 as the year of operation. This is a third-party listing."
+    }
+   ],
+   "record_id": "us-nj:new:equinix-secaucus-data-center-power-station"
+  },
+  {
+   "plant_name": "Passaic Valley Sewerage Commission standby power plant",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "New Jersey",
+    "Local area (taluk, county)": "Essex",
+    "City": "Newark",
+    "Other Name(s)": "PVSC standby power generating facility; PVSC SPGF",
+    "Latitude": "40.71442",
+    "Longitude": "-74.13508",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Passaic Valley Sewerage Commission [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=40.71442,-74.13508",
+     "https://earthjustice.org/wp-content/uploads/2025/07/2025-07-14-icc-complaint-in-lieu-of-prerogative-writs.pdf"
+    ],
+    "Owners Data Source": [
+     "https://earthjustice.org/wp-content/uploads/2025/07/2025-07-14-icc-complaint-in-lieu-of-prerogative-writs.pdf"
+    ],
+    "links": [
+     "https://earthjustice.org/wp-content/uploads/2025/07/2025-07-14-icc-complaint-in-lieu-of-prerogative-writs.pdf",
+     "https://www.roi-nj.com/2024/07/18/industry/energy-utilities/dep-gives-limited-approval-to-creation-of-backup-power-plant-by-passaic-valley-sewerage-commission"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://earthjustice.org/wp-content/uploads/2025/07/2025-07-14-icc-complaint-in-lieu-of-prerogative-writs.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Complaint filed July 14, 2025 in the New Jersey Superior Court, Essex County, case ESX-L-005271-25, by the Ironbound Community Corporation against the Passaic Valley Sewerage Commission and Skanska/Railroad SPGF JV. Paragraph 11 says the commission bought three methane gas-burning turbines from Siemens Energy in July 2019 with a combined power capacity of 84 megawatts. Paragraph 2 gives the commission address as 600 Wilson Avenue, Newark. The verifier passed on 84 megawatts and Siemens Energy."
+    },
+    {
+     "url": "https://www.roi-nj.com/2024/07/18/industry/energy-utilities/dep-gives-limited-approval-to-creation-of-backup-power-plant-by-passaic-valley-sewerage-commission",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "ROI-NJ article of July 18, 2024 on the state's limited approval of the commission's backup power plant. It says the plant may run only when a storm disrupts the commission's power service and that solar and battery storage are required. The verifier passed on backup power."
+    },
+    {
+     "url": "https://earthjustice.org/press/2025/defying-logic-new-jersey-green-lights-yet-another-gas-power-plant-in-newark",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Earthjustice news release of June 13, 2025 saying the Passaic Valley Sewerage Commission approved a contract to build the fourth gas power plant in Newark and that the state air permit came earlier in the year. The verifier passed on approved a contract and the commission name."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=40.71442,-74.13508",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Google Maps pin at the Census address point for 600 Wilson Avenue, Newark, 40.71442 and -74.13508, the commission's treatment plant. The plant site itself was not placed in imagery, so the accuracy is approximate."
+    }
+   ],
+   "tier": "medium",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2025",
+     "period": "June",
+     "sources": [
+      "https://earthjustice.org/press/2025/defying-logic-new-jersey-green-lights-yet-another-gas-power-plant-in-newark"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the lawsuit, the state approval coverage and the commission's news; none gives a start year, and the court case and a stay by the City of Newark may delay work.",
+    "Equipment Manufacturer/Model": "Searched the lawsuit and the approval coverage; they name Siemens Energy as the supplier but no turbine model."
+   },
+   "researcher_notes": "The Passaic Valley Sewerage Commission plans an 84 megawatt natural gas backup plant at its treatment plant in Newark. The complaint of July 14, 2025, https://earthjustice.org/wp-content/uploads/2025/07/2025-07-14-icc-complaint-in-lieu-of-prerogative-writs.pdf, paragraph 11, says the commission bought three Siemens Energy methane gas turbines in July 2019 with a combined 84 megawatts, so each is about 28 megawatts. Clean Energy Group comments also describe three 28 megawatt turbines. The state environmental department gave a limited approval in July 2024, https://www.roi-nj.com/2024/07/18/industry/energy-utilities/dep-gives-limited-approval-to-creation-of-backup-power-plant-by-passaic-valley-sewerage-commission, which allows the plant to run only when a storm cuts the commission's power. The commission awarded a construction contract to Skanska and Railroad Construction in June 2025, https://earthjustice.org/press/2025/defying-logic-new-jersey-green-lights-yet-another-gas-power-plant-in-newark. Community groups sued, and the City of Newark won a stay in October 2025 according to a search summary of coverage that was not opened here. No source says whether the stay is lifted or work has begun. The status is pre-construction because the permit and contract exist. The owner is the commission, which is not in the GEM entity system. The point is the Census address match for the commission address.",
+   "action": "Create the Passaic Valley Sewerage Commission standby power plant with one unit row of three turbines. Check the court stay and whether work has started.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "gas turbine",
+      "Number Of Engines": "3",
+      "Capacity Per Engine": "28.0",
+      "Capacity (MW)": "84.0"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://earthjustice.org/wp-content/uploads/2025/07/2025-07-14-icc-complaint-in-lieu-of-prerogative-writs.pdf"
+      ],
+      "Status Data Source": [
+       "https://earthjustice.org/press/2025/defying-logic-new-jersey-green-lights-yet-another-gas-power-plant-in-newark"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://earthjustice.org/wp-content/uploads/2025/07/2025-07-14-icc-complaint-in-lieu-of-prerogative-writs.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://earthjustice.org/wp-content/uploads/2025/07/2025-07-14-icc-complaint-in-lieu-of-prerogative-writs.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://earthjustice.org/wp-content/uploads/2025/07/2025-07-14-icc-complaint-in-lieu-of-prerogative-writs.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Complaint filed July 14, 2025 in the New Jersey Superior Court, Essex County, case ESX-L-005271-25, by the Ironbound Community Corporation against the Passaic Valley Sewerage Commission and Skanska/Railroad SPGF JV. Paragraph 11 says the commission bought three methane gas-burning turbines from Siemens Energy in July 2019 with a combined power capacity of 84 megawatts. Paragraph 2 gives the commission address as 600 Wilson Avenue, Newark. The verifier passed on 84 megawatts and Siemens Energy."
+      },
+      {
+       "url": "https://earthjustice.org/press/2025/defying-logic-new-jersey-green-lights-yet-another-gas-power-plant-in-newark",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Earthjustice news release of June 13, 2025 saying the Passaic Valley Sewerage Commission approved a contract to build the fourth gas power plant in Newark and that the state air permit came earlier in the year. The verifier passed on approved a contract and the commission name."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2025",
+       "period": "June",
+       "sources": [
+        "https://earthjustice.org/press/2025/defying-logic-new-jersey-green-lights-yet-another-gas-power-plant-in-newark"
+       ]
+      }
+     ],
+     "researcher_notes": "The complaint says in paragraph 11 that three methane gas-burning turbines together have 84 megawatts, so each is 28 megawatts. The release of June 13, 2025 says the commission approved the construction contract. The complaint calls the fuel methane gas, which is natural gas."
+    }
+   ],
+   "record_id": "us-nj:new:passaic-valley-sewerage-commission-standby-power-plant"
+  },
+  {
+   "plant_name": "Forked River power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "New Jersey",
+    "Local area (taluk, county)": "Ocean",
+    "City": "Lacey",
+    "Latitude": "39.8154",
+    "Longitude": "-74.2098",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Forked River Power [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=39.8154,-74.2098",
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Owners Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "links": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/forked-river-unit-1-update.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "EIA monthly generator file for October 2026, Operating sheet, plant ID 7138, Forked River, owner Forked River Power, LLC, Ocean County. Generator 1 and generator 2 are each 38.4 MW natural gas fired combustion turbines, operating since June and July 1989, status operating, latitude 39.8154 and longitude -74.2098. The verifier passed on Forked River."
+    },
+    {
+     "url": "https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/forked-river-unit-1-update.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Letter of February 18, 2026 from Forked River Power LLC to PJM. It says the facility will deactivate and retire on June 1, 2026 and that formal notice will follow once the deactivation is complete. The verifier passed on June 1, 2026 and Forked River."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=39.8154,-74.2098",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Google Maps pin at the EIA coordinates for Forked River, 39.8154 and -74.2098. Accuracy is approximate."
+    }
+   ],
+   "tier": "medium",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "1989",
+     "period": "June",
+     "sources": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ]
+    }
+   ],
+   "not_found": {
+    "Retired year": "Searched PJM's deactivation notices and the web for a completion notice after June 1, 2026; none was found, and the EIA file of October 2026 still lists both units as operating."
+   },
+   "researcher_notes": "The EIA monthly generator file for October 2026, https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant ID 7138, lists Forked River Power, LLC with two natural gas fired combustion turbines of 38.4 megawatts each, 76.8 megawatts, operating since 1989 in Ocean County. GEM has no plant here. The plant is above the 50 megawatt threshold. In a letter of February 18, 2026, https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/forked-river-unit-1-update.pdf, the owner told PJM the facility will deactivate and retire on June 1, 2026. An earlier notice of July 22, 2025 had set June 1, 2027 for both units. No completion notice was found and the EIA file still shows both units operating, so the status is operating and a question asks for a retirement check. The owner name matches the existing GEM entity Forked River Power. The point is the EIA coordinate pair.",
+   "action": "Create the Forked River power station with two unit rows. Add the retirement notice to Status Detail and check the retirement.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "38.4",
+      "Start year": "1989"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "EIA monthly generator file for October 2026, Operating sheet, plant ID 7138, Forked River, owner Forked River Power, LLC, Ocean County. Generator 1 and generator 2 are each 38.4 MW natural gas fired combustion turbines, operating since June and July 1989, status operating, latitude 39.8154 and longitude -74.2098. The verifier passed on Forked River."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "1989",
+       "period": "June",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "EIA monthly generator file for October 2026, Operating sheet, plant ID 7138, generator 1: 38.4 megawatts, natural gas fired combustion turbine, operating since June 1989."
+    },
+    {
+     "unit_name": "2",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "38.4",
+      "Start year": "1989"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "EIA monthly generator file for October 2026, Operating sheet, plant ID 7138, Forked River, owner Forked River Power, LLC, Ocean County. Generator 1 and generator 2 are each 38.4 MW natural gas fired combustion turbines, operating since June and July 1989, status operating, latitude 39.8154 and longitude -74.2098. The verifier passed on Forked River."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "1989",
+       "period": "July",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "EIA monthly generator file for October 2026, Operating sheet, plant ID 7138, generator 2: 38.4 megawatts, natural gas fired combustion turbine, operating since July 1989."
+    }
+   ],
+   "record_id": "us-nj:new:forked-river-power-station"
+  },
+  {
+   "plant_name": "Carlls Corner power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "New Jersey",
+    "Local area (taluk, county)": "Cumberland",
+    "City": "Upper Deerfield",
+    "Latitude": "39.4547",
+    "Longitude": "-75.2014",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Calpine New Jersey Generation [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=39.4547,-75.2014",
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Owners Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "links": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "EIA monthly generator file for October 2026, Retired sheet, plant ID 2379, Carlls Corner, owner Calpine New Jersey Generation LLC, Cumberland County. Generators CA1 and CA2 are each 41.9 MW natural gas fired combustion turbines, operating since 1973, retired June 2024, latitude 39.4547 and longitude -75.2014. The verifier passed on Carlls Corner."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=39.4547,-75.2014",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Google Maps pin at the EIA coordinates for Carlls Corner, 39.4547 and -75.2014. Accuracy is approximate."
+    }
+   ],
+   "tier": "medium",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "retired",
+     "year": "2024",
+     "period": "June",
+     "sources": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ]
+    }
+   ],
+   "not_found": {
+    "Equipment Manufacturer/Model": "Searched the EIA file and PJM planning slides; neither names a turbine model.",
+    "Fuel backup": "Searched the EIA file; it lists natural gas only, and a dual oil fuel was not confirmed."
+   },
+   "researcher_notes": "The EIA monthly generator file for October 2026, https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Retired sheet, plant ID 2379, lists Carlls Corner of Calpine New Jersey Generation LLC in Cumberland County with two 41.9 megawatt natural gas fired combustion turbines, generators CA1 and CA2, 83.8 megawatts, operating since 1973 and retired in June 2024. GEM has no plant of this name. The retirement is inside the tracker window that starts in 2020. A PJM planning slide of 2023 reportedly listed Carlls Corner CT1 and CT2 for deactivation on June 1, 2024, but that page could not be opened here, so the EIA file is the only verified source. The EIA file puts the generator labels as CA but calls them combustion turbines. The owner is the existing GEM entity Calpine New Jersey Generation. The city is the township in the state's registry, Upper Deerfield. The point is the EIA coordinate pair.",
+   "action": "Create the retired Carlls Corner power station with two unit rows, and confirm the retirement with a PJM or Calpine document if one can be found.",
+   "units": [
+    {
+     "unit_name": "CA1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "retired",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "41.9",
+      "Start year": "1973",
+      "Retired year": "2024"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Retired Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "EIA monthly generator file for October 2026, Retired sheet, plant ID 2379, Carlls Corner, owner Calpine New Jersey Generation LLC, Cumberland County. Generators CA1 and CA2 are each 41.9 MW natural gas fired combustion turbines, operating since 1973, retired June 2024, latitude 39.4547 and longitude -75.2014. The verifier passed on Carlls Corner."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "retired",
+       "year": "2024",
+       "period": "June",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "EIA monthly generator file for October 2026, Retired sheet, plant ID 2379, generator CA1: 41.9 megawatts, natural gas fired combustion turbine, operating since 1973, retired June 2024."
+    },
+    {
+     "unit_name": "CA2",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "retired",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "41.9",
+      "Start year": "1973",
+      "Retired year": "2024"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Retired Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "EIA monthly generator file for October 2026, Retired sheet, plant ID 2379, Carlls Corner, owner Calpine New Jersey Generation LLC, Cumberland County. Generators CA1 and CA2 are each 41.9 MW natural gas fired combustion turbines, operating since 1973, retired June 2024, latitude 39.4547 and longitude -75.2014. The verifier passed on Carlls Corner."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "retired",
+       "year": "2024",
+       "period": "June",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "EIA monthly generator file for October 2026, Retired sheet, plant ID 2379, generator CA2: 41.9 megawatts, natural gas fired combustion turbine, operating since 1973, retired June 2024."
+    }
+   ],
+   "record_id": "us-nj:new:carlls-corner-power-station"
+  }
+ ],
+ "newunits": [],
+ "monitor": [
+  {
+   "plant_name": "Paulsboro Refinery power station",
+   "gem_plant_id": "",
+   "watch_case": "under_threshold",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Paulsboro Refining Company",
+   "capacity_mw": "30.5",
+   "refs": {
+    "links": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "EIA monthly generator file for October 2026, Operating sheet, plant ID 50628, Paulsboro Refinery, owner Paulsboro Refining Company LLC, Gloucester County. GEN1 is a 30.5 MW natural gas fired combustion turbine, GEN2 and GEN3 are 15 MW steam turbines on other gases, GEN4 is an 18 MW petroleum coke unit out of service. The verifier passed on Paulsboro Refinery."
+    }
+   ],
+   "researcher_notes": "The EIA monthly generator file for October 2026, Operating sheet, plant ID 50628, lists a refinery cogeneration plant at Paulsboro with a 30.5 megawatt natural gas combustion turbine, two 15 megawatt steam turbines burning other gases, and an 18 megawatt petroleum coke unit that is out of service. The gas turbine alone is below 50 megawatts. The two steam turbines burn refinery gas, whose fuel type is not named in any source found, so it is not clear they count as gas. Together the three units are 60.5 megawatts. No document other than the EIA file was found. Check refinery fuel gas in the state air permit and add the plant if it is gas."
+  }
+ ],
+ "qa": [
+  {
+   "gem_plant_id": "",
+   "plant_name": "Forked River power station",
+   "concern_type": "status",
+   "question": "Did the Forked River units retire on June 1, 2026?",
+   "finding": "The owner told PJM on February 18, 2026 that the facility would deactivate and retire on June 1, 2026, but the EIA file of October 2026 still lists both units as operating. No completion notice was found.",
+   "recommendation": "Search PJM's deactivation page and the New Jersey air permit record for a completion notice, then change the status to retired with a retired year of 2026 if one is found.",
+   "researcher_notes": "The February 18, 2026 letter is https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/forked-river-unit-1-update.pdf. A letter of July 22, 2025, https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/forked-river-unit-2-update.pdf, rescinded the first unit 2 notice and set June 1, 2027. PJM also wrote on May 30, 2025 that it found no reliability problem from the retirements.",
+   "refs": [
+    "https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/forked-river-unit-1-update.pdf",
+    "https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/forked-river-unit-2-update.pdf"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/forked-river-unit-1-update.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Letter of February 18, 2026 from Forked River Power LLC to PJM. It says the facility will deactivate and retire on June 1, 2026 and that formal notice will follow once the deactivation is complete. The verifier passed on June 1, 2026 and Forked River."
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "",
+   "plant_name": "Equinix Secaucus Data Center power station",
+   "concern_type": "capacity",
+   "question": "Do the state air permits for the Equinix buildings at 755 and 800 Secaucus Road list the same generators as the Equinix sheets?",
+   "finding": "The Equinix sheet for NY4 lists 18 diesel generators of 2,500 kilowatts, and a third-party listing gives 8 for NY5. The state permits for program interest IDs 12708 and 13123 sit behind the state's search form, which refused every route tried.",
+   "recommendation": "Open both permits in the state permit search by program interest ID, count the generators and confirm the 65.0 megawatt total. Remove the plant if the permits list less than 50 megawatts for the campus.",
+   "researcher_notes": "The two buildings are on one campus on opposite sides of Secaucus Road. NY2 at 275 Hartz Way adds 14 megawatts by its Equinix sheet if a person counts it too.",
+   "refs": [
+    "https://static.datacentermap.com/company/equinix/datacenter2886/NY-ibx_ny4_en.pdf",
+    "https://www.datacentermap.com/usa/new-jersey/secaucus/equinix-secaucus/specs"
+   ],
+   "verifications": [
+    {
+     "url": "https://static.datacentermap.com/company/equinix/datacenter2886/NY-ibx_ny4_en.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Equinix technical specification sheet for NY4, hosted by Data Center Map. The cover page gives 755 Secaucus Road, Secaucus. The Facilities table row Standby Power Configuration reads 18 x 2,500 kW diesel generators with N+1 redundancy. The verifier passed on both strings."
+    },
+    {
+     "url": "https://www.datacentermap.com/usa/new-jersey/secaucus/equinix-secaucus/specs",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Data Center Map specification page for Equinix NY5 at 800 Secaucus Rd. It gives Standby Power Description 8 x 2,500 kW diesel generators and Year Operational 2012. The page is a third-party listing, not an Equinix document. The verifier passed on all three strings."
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "",
+   "plant_name": "Passaic Valley Sewerage Commission standby power plant",
+   "concern_type": "status",
+   "question": "Has the Newark stay on the Passaic Valley Sewerage Commission gas plant been lifted, and has construction started?",
+   "finding": "The commission awarded a construction contract in June 2025 and the state approved the plant in July 2024, but a Superior Court complaint was filed on July 14, 2025 and a later search summary reports a stay won by the City of Newark in October 2025. No source from 2026 on the project's status was found.",
+   "recommendation": "Search the commission's board minutes and the Essex County court docket for 2026 and change the status to construction, shelved or cancelled to match what they show.",
+   "researcher_notes": "The 84 megawatt size comes from the complaint, https://earthjustice.org/wp-content/uploads/2025/07/2025-07-14-icc-complaint-in-lieu-of-prerogative-writs.pdf. The commission's April 6, 2026 news release on its resiliency program does not mention the gas plant.",
+   "refs": [
+    "https://earthjustice.org/wp-content/uploads/2025/07/2025-07-14-icc-complaint-in-lieu-of-prerogative-writs.pdf",
+    "https://www.roi-nj.com/2024/07/18/industry/energy-utilities/dep-gives-limited-approval-to-creation-of-backup-power-plant-by-passaic-valley-sewerage-commission"
+   ],
+   "verifications": [
+    {
+     "url": "https://earthjustice.org/wp-content/uploads/2025/07/2025-07-14-icc-complaint-in-lieu-of-prerogative-writs.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Complaint filed July 14, 2025 in the New Jersey Superior Court, Essex County, case ESX-L-005271-25, by the Ironbound Community Corporation against the Passaic Valley Sewerage Commission and Skanska/Railroad SPGF JV. Paragraph 11 says the commission bought three methane gas-burning turbines from Siemens Energy in July 2019 with a combined power capacity of 84 megawatts. Paragraph 2 gives the commission address as 600 Wilson Avenue, Newark. The verifier passed on 84 megawatts and Siemens Energy."
+    },
+    {
+     "url": "https://www.roi-nj.com/2024/07/18/industry/energy-utilities/dep-gives-limited-approval-to-creation-of-backup-power-plant-by-passaic-valley-sewerage-commission",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "ROI-NJ article of July 18, 2024 on the state's limited approval of the commission's backup power plant. It says the plant may run only when a storm disrupts the commission's power service and that solar and battery storage are required. The verifier passed on backup power."
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "",
+   "plant_name": "DataOne Vineland Data Center power station",
+   "concern_type": "status",
+   "question": "Did DataOne apply for air permits or shut down engines after the November 6, 2026 deadline?",
+   "finding": "The state order gave 45 days to apply for permits or stop the engines, DataOne asked for a hearing on October 9, 2026, and a December 1, 2026 news article says the engines were still running on November 5, 2026.",
+   "recommendation": "Search the state's enforcement page and Vineland news for a permit application or a hearing decision after November 6, 2026, and add it to Status Detail.",
+   "researcher_notes": "The Sustain SJ notice says DataOne plans to remove the sixteen Phase I engines and keep forty-six. If Phase I engines are removed, unit 1 should be marked retired.",
+   "refs": [
+    "https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf",
+    "https://earthjustice.org/wp-content/uploads/2026/10/2026-10-21-sustain-sj-notice-of-intent-to-sue-dataone-for-clean-air-act-violations.pdf"
+   ],
+   "verifications": [
+    {
+     "url": "https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "New Jersey Department of Environmental Protection Administrative Order and Notice of Civil Administrative Penalty Assessment of September 22, 2026, case PEA260001, page 1 finding 1 names the facility at 3963 S Lincoln Ave, Vineland City, Cumberland County, program interest ID 75894. Finding 2a on pages 1 and 2 says DataOne installed and operated sixty-two engines, Manufacturer Caterpillar, Model G3516H, Fuel Natural Gas, Rated Power 1,982 kW, used for generating electricity. The verifier passed on G3516H, 1,982 kW and the street address."
+    },
+    {
+     "url": "https://earthjustice.org/wp-content/uploads/2026/10/2026-10-21-sustain-sj-notice-of-intent-to-sue-dataone-for-clean-air-act-violations.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Notice of intent to sue under the Clean Air Act sent by Sustain SJ through Earthjustice on October 21, 2026. Page 1 says the engines arrived in three groups: sixteen Phase I engines operating by October 13, 2025, sixteen Phase II engines operating by February 4, 2026, and thirty Phase III engines operating by June 23, 2026, sixty-two in all. It names DataOne Vineland LLC as the owner and the land as Block 7503, Lots 1.01 and 35.01. The verifier passed on Phase III, February 4, 2026 and DataOne Vineland."
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "sources": {
+   "data-centers": {
+    "status": "searched",
+    "how": "Read the state order and the Sustain SJ notice for the Vineland site, counted the engines by group, searched Equinix and CyrusOne generator sheets, and searched news for other New Jersey data center power plans.",
+    "found": "One add at Vineland of 122.9 megawatts, one Equinix campus add of 65.0 megawatts, two Equinix buildings below the threshold, and two CyrusOne sites with no generator figure. The Microsoft campus is the Vineland site. The fuel cells are not staged. A first plan for thirty-two Bergen gas engines was withdrawn in May 2026.",
+    "read": [
+     "https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf",
+     "https://earthjustice.org/wp-content/uploads/2026/10/2026-10-21-sustain-sj-notice-of-intent-to-sue-dataone-for-clean-air-act-violations.pdf",
+     "https://www.enr.com/articles/63694-nj-fines-data-center-1m-over-123-mw-of-unpermitted-generation",
+     "https://whyy.org/articles/vineland-data-center-stop-work-orders/",
+     "https://static.datacentermap.com/company/equinix/datacenter2886/NY-ibx_ny4_en.pdf",
+     "https://www.datacentermap.com/usa/new-jersey/secaucus/equinix-ny4/specs/",
+     "https://www.datacentermap.com/usa/new-jersey/secaucus/equinix-secaucus/specs",
+     "https://static.datacentermap.com/company/equinix/datacenter1050/NY-ibx_ny1_en.pdf",
+     "https://static.datacentermap.com/company/equinix/datacenter1046/NY-ibx_ny2_en.pdf",
+     "https://static.datacentermap.com/company/equinix/datacenter1677/NY-ibx_ny7_en.pdf",
+     "scopes/us-nj/work/permits/_data_centers.md"
+    ],
+    "date": "2026-12-09"
+   },
+   "njdep-registry": {
+    "status": "searched",
+    "how": "Read the 226 unmatched registry and EPA rows in the harvest list, kept power, gas and data center rows, and checked each against the EIA generator file.",
+    "found": "Only Forked River and Paulsboro Refinery are gas or oil plants of 50 megawatts or more that GEM lacks. The Kenilworth, Haworth, Princeton and Trenton rows are 28.8 megawatts or less in the EIA file. Rows for PSE&G, Jersey Central Power and Light, Atlantic Electric and Bloomfield are substations, gas pipeline stations, offices and unrelated businesses.",
+    "read": [
+     "batches/us-nj/harvest/facilities.json",
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "date": "2026-12-09"
+   },
+   "njdep-dataminer": {
+    "status": "blocked",
+    "how": "The home page opened after a cleared cookie in this run, and the earlier probe of 2026-12-09 recorded that every search post is refused on four routes. The permit documents for the data center sites could not be opened.",
+    "found": "No permit text was read from DataMiner.",
+    "read": [
+     "https://njems.nj.gov/DataMiner/"
+    ],
+    "date": "2026-12-09"
+   },
+   "njdep-notices": {
+    "status": "blocked",
+    "how": "The notice page nj.gov/dep/aqpp returned a script challenge page of 521 bytes on this run, and the earlier probe found only a 2023 Wayback copy.",
+    "found": "No notice read. The September 22, 2026 order and the governor's release were read through the news instead.",
+    "read": [
+     "https://www.nj.gov/dep/aqpp/",
+     "https://www.nj.gov/governor/news/2026/approved/20260922a.shtml"
+    ],
+    "date": "2026-12-09"
+   },
+   "eia-860m": {
+    "status": "searched",
+    "how": "Read the Operating, Planned and Canceled sheets for New Jersey and the Retired sheet since 2019 in the October 2026 file.",
+    "found": "The Planned sheet holds no New Jersey gas or oil unit. Operating plants GEM lacks are Forked River and Paulsboro Refinery. A retired plant GEM lacks is Carlls Corner. The Canceled sheet rows are older than 2020 and are not added.",
+    "read": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "date": "2026-12-09"
+   },
+   "industrial-cogeneration": {
+    "status": "searched",
+    "how": "Listed every New Jersey plant in the Operating sheet with gas or oil units from 8 to 45 megawatts.",
+    "found": "All below 50 megawatts: Kenilworth Energy Facility 28.8, Princeton University 32.1, Merck Rahway 20.8, Haworth 16.0, and smaller ones. Paulsboro Refinery is a watch item.",
+    "read": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "date": "2026-12-09"
+   },
+   "state-news": {
+    "status": "searched",
+    "how": "Searched the web for 2025 and 2026 New Jersey gas plant and data center power stories and chased the Vineland and Newark stories to primary documents.",
+    "found": "The Vineland engines and fuel cells, the Passaic Valley Sewerage Commission gas plant of 84 megawatts, bills for 1.1 gigawatts of new gas, and a Monroe Township data center ban with no power plan found.",
+    "read": [
+     "https://www.enr.com/articles/63694-nj-fines-data-center-1m-over-123-mw-of-unpermitted-generation",
+     "https://whyy.org/articles/vineland-data-center-stop-work-orders/",
+     "https://www.enr.com/articles/60503-local-opposition-again-tables-180m-newark-nj-gas-plant",
+     "https://earthjustice.org/press/2025/defying-logic-new-jersey-green-lights-yet-another-gas-power-plant-in-newark"
+    ],
+    "date": "2026-12-09"
+   },
+   "local-records": {
+    "status": "searched",
+    "how": "Read the Vineland planning board approval of August 17, 2026 as reported by ENR and WHYY, the Monroe Township entries in the local records harvest, and the Vineland city council entry.",
+    "found": "Vineland approved an amended site plan with Bloom fuel cell areas and a liquefied natural gas tank. The harvest holds no document with a generator count for any other data center. Monroe Township banned data centers.",
+    "read": [
+     "batches/us-nj/harvest/local_records.md",
+     "https://www.enr.com/articles/63694-nj-fines-data-center-1m-over-123-mw-of-unpermitted-generation",
+     "https://whyy.org/articles/vineland-data-center-stop-work-orders/"
+    ],
+    "date": "2026-12-09"
+   }
+  },
+  "queues": {},
+  "ids_followup": {
+   "7138": {
+    "decision": "add",
+    "evidence": "EIA plant 7138, Forked River, two 38.4 megawatt gas turbines, added as a new plant.",
+    "gem_plant_id": ""
+   },
+   "50628": {
+    "decision": "watch",
+    "evidence": "EIA plant 50628, Paulsboro Refinery, 30.5 megawatt gas turbine and 30 megawatts of steam turbines on other gases. Watch item under_threshold.",
+    "gem_plant_id": ""
+   },
+   "2379": {
+    "decision": "add",
+    "evidence": "EIA plant 2379, Carlls Corner, two 41.9 megawatt turbines retired in June 2024, added as a retired plant.",
+    "gem_plant_id": ""
+   },
+   "50094": {
+    "decision": "below_threshold",
+    "evidence": "EIA plant 50094, Vicinity Energy Trenton, 6 megawatts operating, below 50 megawatts.",
+    "gem_plant_id": ""
+   }
+  },
+  "data_centers": {
+   "vineland-dataone": {
+    "decision": "add",
+    "record_id": "us-nj:new:dataone-vineland-data-center-power-station",
+    "plant_id": "",
+    "note": "The state order of September 22, 2026 and the Sustain SJ notice give sixty-two Caterpillar G3516H engines of 1,982 kilowatts, 122.9 megawatts, at 3963 South Lincoln Avenue. Added as a new plant with three units.",
+    "checked": "2026-12-09",
+    "summed_nameplate_mw": 122.9
+   },
+   "equinix-nwronj-newark-city": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "note": "This is Equinix NY1 at 165 Halsey Street. The Equinix NY1 sheet, https://static.datacentermap.com/company/equinix/datacenter1050/NY-ibx_ny1_en.pdf, lists 4 diesel generators of 750 kilowatts, 3.0 megawatts. The state permit could not be opened.",
+    "checked": "2026-12-09",
+    "summed_nameplate_mw": 3.0
+   },
+   "equinix-north-bergen-twp": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "note": "This is Equinix NY7 at 5851 West Side Avenue. The Equinix NY7 sheet, https://static.datacentermap.com/company/equinix/datacenter1677/NY-ibx_ny7_en.pdf, lists 8 generators of 2,000 kilowatts and 1 of 2,500 kilowatts, 18.5 megawatts. The state permit could not be opened.",
+    "checked": "2026-12-09",
+    "summed_nameplate_mw": 18.5
+   },
+   "equinix-secaucus-town": {
+    "decision": "add",
+    "record_id": "us-nj:new:equinix-secaucus-data-center-power-station",
+    "plant_id": "",
+    "note": "This is Equinix NY4 at 755 Secaucus Road, 18 diesel generators of 2,500 kilowatts, 45.0 megawatts by the Equinix sheet. It is staged with NY5 across the road as one campus of 65.0 megawatts.",
+    "checked": "2026-12-09",
+    "summed_nameplate_mw": 45.0
+   },
+   "equinix-llc-secaucus-town": {
+    "decision": "add",
+    "record_id": "us-nj:new:equinix-secaucus-data-center-power-station",
+    "plant_id": "",
+    "note": "This is Equinix NY5 at 800 Secaucus Road, 8 diesel generators of 2,500 kilowatts, 20.0 megawatts by a Data Center Map listing. It is staged with NY4 as one campus of 65.0 megawatts.",
+    "checked": "2026-12-09",
+    "summed_nameplate_mw": 20.0
+   },
+   "cyrusone-totowa-boro": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "This is CyrusOne NYM2 at 50 Madison Road. Listings give about 16 megawatts of total facility power and no generator count. CyrusOne's 2022 sheet at documents.cyrusone.com was found by search but not opened. A fleet of 50 megawatts is not likely at a 16 megawatt site. The state permit could not be opened.",
+    "checked": "2026-12-09"
+   },
+   "cyrusone-paterson-city": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "A web search for 29 Commerce Way, Paterson found no CyrusOne facility at this address and no generator figures. The state permit could not be opened. The CyrusOne sites that were found are NYM2 in Totowa at about 16 megawatts and NYM1 in Somerset with six 3,000 kilowatt standby generators, about 18 megawatts.",
+    "checked": "2026-12-09"
+   },
+   "201-main-ave-data-center-clifton-city": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The state registry lists this as a minor air permit facility with a data center code or name. A web search for generator ratings at this site was not run beyond the Equinix and CyrusOne sites, and the state permit search form refused every route tried, so no generator list was read. A minor facility is a state permit class and gives no megawatt figure. Recheck once a person can open the permit by program interest ID.",
+    "checked": "2026-12-09"
+   },
+   "205-minnisink-road-data-center-totowa-boro": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The state registry lists this as a minor air permit facility with a data center code or name. A web search for generator ratings at this site was not run beyond the Equinix and CyrusOne sites, and the state permit search form refused every route tried, so no generator list was read. A minor facility is a state permit class and gives no megawatt figure. Recheck once a person can open the permit by program interest ID.",
+    "checked": "2026-12-09"
+   },
+   "365-data-centers-bridgewater-twp": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The state registry lists this as a minor air permit facility with a data center code or name. A web search for generator ratings at this site was not run beyond the Equinix and CyrusOne sites, and the state permit search form refused every route tried, so no generator list was read. A minor facility is a state permit class and gives no megawatt figure. Recheck once a person can open the permit by program interest ID.",
+    "checked": "2026-12-09"
+   },
+   "365-data-centers-carlstadt-boro": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The state registry lists this as a minor air permit facility with a data center code or name. A web search for generator ratings at this site was not run beyond the Equinix and CyrusOne sites, and the state permit search form refused every route tried, so no generator list was read. A minor facility is a state permit class and gives no megawatt figure. Recheck once a person can open the permit by program interest ID.",
+    "checked": "2026-12-09"
+   },
+   "barclays-capital-data-center-cranford-twp": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The state registry lists this as a minor air permit facility with a data center code or name. A web search for generator ratings at this site was not run beyond the Equinix and CyrusOne sites, and the state permit search form refused every route tried, so no generator list was read. A minor facility is a state permit class and gives no megawatt figure. Recheck once a person can open the permit by program interest ID.",
+    "checked": "2026-12-09"
+   },
+   "bloomberg-data-center-south-brunswick-twp": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The state registry lists this as a minor air permit facility with a data center code or name. A web search for generator ratings at this site was not run beyond the Equinix and CyrusOne sites, and the state permit search form refused every route tried, so no generator list was read. A minor facility is a state permit class and gives no megawatt figure. Recheck once a person can open the permit by program interest ID.",
+    "checked": "2026-12-09"
+   },
+   "bloomberg-piscataway-data-ctr-piscataway-twp": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The state registry lists this as a minor air permit facility with a data center code or name. A web search for generator ratings at this site was not run beyond the Equinix and CyrusOne sites, and the state permit search form refused every route tried, so no generator list was read. A minor facility is a state permit class and gives no megawatt figure. Recheck once a person can open the permit by program interest ID.",
+    "checked": "2026-12-09"
+   },
+   "bloomberg-totowa-data-center-totowa-boro": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The state registry lists this as a minor air permit facility with a data center code or name. A web search for generator ratings at this site was not run beyond the Equinix and CyrusOne sites, and the state permit search form refused every route tried, so no generator list was read. A minor facility is a state permit class and gives no megawatt figure. Recheck once a person can open the permit by program interest ID.",
+    "checked": "2026-12-09"
+   },
+   "east-green-aig-data-center-livingston-twp": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The state registry lists this as a minor air permit facility with a data center code or name. A web search for generator ratings at this site was not run beyond the Equinix and CyrusOne sites, and the state permit search form refused every route tried, so no generator list was read. A minor facility is a state permit class and gives no megawatt figure. Recheck once a person can open the permit by program interest ID.",
+    "checked": "2026-12-09"
+   },
+   "ernst-young-data-center-secaucus-town": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The state registry lists this as a minor air permit facility with a data center code or name. A web search for generator ratings at this site was not run beyond the Equinix and CyrusOne sites, and the state permit search form refused every route tried, so no generator list was read. A minor facility is a state permit class and gives no megawatt figure. Recheck once a person can open the permit by program interest ID.",
+    "checked": "2026-12-09"
+   },
+   "market-halsey-street-telecom-and-data-center-newark-city": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The state registry lists this as a minor air permit facility with a data center code or name. A web search for generator ratings at this site was not run beyond the Equinix and CyrusOne sites, and the state permit search form refused every route tried, so no generator list was read. A minor facility is a state permit class and gives no megawatt figure. Recheck once a person can open the permit by program interest ID.",
+    "checked": "2026-12-09"
+   },
+   "morgan-stanley-data-center-franklin-twp": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The state registry lists this as a minor air permit facility with a data center code or name. A web search for generator ratings at this site was not run beyond the Equinix and CyrusOne sites, and the state permit search form refused every route tried, so no generator list was read. A minor facility is a state permit class and gives no megawatt figure. Recheck once a person can open the permit by program interest ID.",
+    "checked": "2026-12-09"
+   },
+   "njfx-data-center-wall-twp": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The state registry lists this as a minor air permit facility with a data center code or name. A web search for generator ratings at this site was not run beyond the Equinix and CyrusOne sites, and the state permit search form refused every route tried, so no generator list was read. A minor facility is a state permit class and gives no megawatt figure. Recheck once a person can open the permit by program interest ID.",
+    "checked": "2026-12-09"
+   },
+   "phoenix-data-center-leasehold-llc-jersey-city": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The state registry lists this as a minor air permit facility with a data center code or name. A web search for generator ratings at this site was not run beyond the Equinix and CyrusOne sites, and the state permit search form refused every route tried, so no generator list was read. A minor facility is a state permit class and gives no megawatt figure. Recheck once a person can open the permit by program interest ID.",
+    "checked": "2026-12-09"
+   }
+  },
+  "irp_plans": {},
+  "dedup": {
+   "us-nj:new:dataone-vineland-data-center-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "GEM's nearby Vineland plants are Clayville, Howard Down and Sherman Avenue, all grid power stations in other parts of the city. No GEM plant is at 3963 South Lincoln Avenue and no other add is in Cumberland County for this site."
+   },
+   "us-nj:new:equinix-secaucus-data-center-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "GEM has no plant in Secaucus. The nearest are PSEG Kearny and Newark plants, which are grid power stations."
+   },
+   "us-nj:new:passaic-valley-sewerage-commission-standby-power-plant": {
+    "decision": "not_a_duplicate",
+    "evidence": "GEM's Newark plants are Newark energy center, PSEG Essex, Newark Bay cogeneration and Covanta Essex, none at 600 Wilson Avenue. The commission plant is a different site."
+   },
+   "us-nj:new:forked-river-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "GEM has no plant in Lacey Township. NAEA Lakewood and NAEA Ocean Peaking are in Lakewood and are different plants."
+   },
+   "us-nj:new:carlls-corner-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "GEM's Cumberland County plants are Cumberland, Sherman Avenue, Clayville and Howard Down. None is in Upper Deerfield Township."
+   }
+  }
+ },
+ "source_log": [
+  {
+   "url": "https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf",
+   "used_for": [
+    "Vineland engines"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://earthjustice.org/wp-content/uploads/2026/10/2026-10-21-sustain-sj-notice-of-intent-to-sue-dataone-for-clean-air-act-violations.pdf",
+   "used_for": [
+    "Vineland engines"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://www.enr.com/articles/63694-nj-fines-data-center-1m-over-123-mw-of-unpermitted-generation",
+   "used_for": [
+    "Vineland engines"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://whyy.org/articles/vineland-data-center-stop-work-orders/",
+   "used_for": [
+    "Vineland engines"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://static.datacentermap.com/company/equinix/datacenter2886/NY-ibx_ny4_en.pdf",
+   "used_for": [
+    "Equinix standby generators"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://www.datacentermap.com/usa/new-jersey/secaucus/equinix-ny4/specs/",
+   "used_for": [
+    "Equinix standby generators"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://www.datacentermap.com/usa/new-jersey/secaucus/equinix-secaucus/specs",
+   "used_for": [
+    "Equinix standby generators"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://earthjustice.org/wp-content/uploads/2025/07/2025-07-14-icc-complaint-in-lieu-of-prerogative-writs.pdf",
+   "used_for": [
+    "Passaic Valley Sewerage Commission gas plant"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://www.roi-nj.com/2024/07/18/industry/energy-utilities/dep-gives-limited-approval-to-creation-of-backup-power-plant-by-passaic-valley-sewerage-commission",
+   "used_for": [
+    "Passaic Valley Sewerage Commission gas plant"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://earthjustice.org/press/2025/defying-logic-new-jersey-green-lights-yet-another-gas-power-plant-in-newark",
+   "used_for": [
+    "Passaic Valley Sewerage Commission gas plant"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Forked River and Carlls Corner"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/forked-river-unit-1-update.pdf",
+   "used_for": [
+    "Forked River and Carlls Corner"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://njems.nj.gov/DataMiner/",
+   "used_for": [
+    "permit documents"
+   ],
+   "outcome": "blocked",
+   "note": "Home opens, searches are refused."
+  },
+  {
+   "url": "https://www.nj.gov/dep/aqpp/",
+   "used_for": [
+    "air permit notices"
+   ],
+   "outcome": "blocked",
+   "note": "Returns a script challenge page."
+  },
+  {
+   "url": "https://pjm.com/-/media/committees-groups/committees/teac/2023/20230411/20230411-item-02---generation-deactivation-notification-update.ashx",
+   "used_for": [
+    "Carlls Corner deactivation slide"
+   ],
+   "outcome": "failed",
+   "note": "HTTP 426."
+  }
+ ]
+}

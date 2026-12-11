@@ -1,0 +1,886 @@
+{
+  "meta": {
+    "lane": "qa",
+    "scope": {
+      "country": "United States",
+      "state": "Nevada",
+      "postal": "nv",
+      "kind": "state",
+      "slug": "nevada",
+      "quarter": "q4-2026",
+      "csv": "scripts/gem_export_gogpt_scoped.csv"
+    },
+    "generated": "2026-12-10T13:55:57-05:00",
+    "mode": "update",
+    "counts": {
+      "records": 33
+    }
+  },
+  "records": [
+    {
+      "gem_unit_id": "G100000403503",
+      "concern_type": "Status",
+      "question": "Is the EIP Oil and Gas Watch listing of Fort Churchill as proposed about the new peakers?",
+      "finding": "The EIP page at https://oilandgaswatch.org/facility/30c5729d-df77-439c-a566-844882605a8e is drawn by scripts and shows no text to a fetch. The only proposed projects at Fort Churchill I found are the three Additions in the 2026 resource plan at https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf.",
+      "recommendation": "Leave Fort Churchill units 1 and 2 as operating. The EIP entry most likely reflects the proposed Additions, which GEM already tracks as separate announced units.",
+      "refs": {
+        "links": [
+          "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000402274",
+      "plant_name": "Fort Churchill power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The EIA table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists units 1 and 2 as operating.",
+      "record_id": "L100000402274:G100000403503:qa-status-1",
+      "checks": [
+        37,
+        38,
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000403503",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document that gives the Employment Notes value for Fort Churchill?",
+      "finding": "I searched the 2026 resource plan Volume 8 at https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf and the EIA monthly table and found no workforce figure for the station.",
+      "recommendation": "I looked in those two documents and found nothing, so the Employment Notes value of 26 workers per unit has no source I could add. Ask the project manager whether an earlier source exists.",
+      "refs": {
+        "links": [
+          "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000402274",
+      "plant_name": "Fort Churchill power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The two units show a workforce of 26 each.",
+      "record_id": "L100000402274:G100000403503:qa-validation-2"
+    },
+    {
+      "gem_unit_id": "G100000403503",
+      "concern_type": "other",
+      "question": "Should Backup Power on the Fort Churchill units get a source?",
+      "finding": "I found no document that states the backup power value for any of the five units. The air permit lists one 0.56 MW diesel emergency generator for the site, which serves the plant and is far below the threshold.",
+      "recommendation": "Leave Backup Power as it is and add no source.",
+      "refs": {},
+      "gem_plant_id": "L100000402274",
+      "plant_name": "Fort Churchill power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The permit index is at scopes/us-nv/work/permits/L100000402274.md.",
+      "record_id": "L100000402274:G100000403503:qa-other-3"
+    },
+    {
+      "gem_unit_id": "G100001091037",
+      "concern_type": "Turbine/Engine Technology",
+      "question": "Should the technology for Monarch unit 1 change from gas turbine to unknown?",
+      "finding": "The Lyon County staff report for August 6, 2026 says the 500 MW gas system will use combined-cycle turbines, single-cycle turbines or reciprocating engines. No design has been chosen.",
+      "recommendation": "Change Turbine/Engine Technology to unknown until a permit or filing names the design.",
+      "refs": {
+        "links": [
+          "https://www.lyon-county.org/AgendaCenter/ViewFile/Agenda/_08062026-2081"
+        ]
+      },
+      "proposed_value": {
+        "Turbine/Engine Technology": "unknown"
+      },
+      "gem_plant_id": "L100001080993",
+      "plant_name": "Monarch Data Center power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Open the staff report at https://www.lyon-county.org/AgendaCenter/ViewFile/Agenda/_08062026-2081 and read section 3.9 Natural Gas. The sentence that starts 'The proposed natural gas energy generation system will provide up to 500 MW' lists the three options.",
+      "record_id": "L100001080993:G100001091037:qa-turbine-engine-technology-1",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001091037",
+      "concern_type": "Owner(s)",
+      "question": "Is the planned sale of Copia Power a change of owner for Monarch?",
+      "finding": "At the August 6, 2026 hearing a Copia representative said a parent company is buying Copia, and that Copia keeps its name and commitments.",
+      "recommendation": "Leave the owner as Copia Power Devco LLC and add the pending purchase to the possible-updates sheet.",
+      "refs": {
+        "links": [
+          "https://www.lyon-county.org/AgendaCenter/ViewFile/Minutes/_08062026-2081"
+        ]
+      },
+      "gem_plant_id": "L100001080993",
+      "plant_name": "Monarch Data Center power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The statement is in the minutes at https://www.lyon-county.org/AgendaCenter/ViewFile/Minutes/_08062026-2081, item 6.b, in the paragraph that starts 'Mr. Page clarified a parent company is buying Copia'. The buyer is not named and the sale is not closed.",
+      "record_id": "L100001080993:G100001091037:qa-owner-s-2",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001091037",
+      "concern_type": "location",
+      "question": "Can the Monarch point be made exact from the county parcel numbers?",
+      "finding": "The county documents place the site on two parcels, APNs 014-201-07 and 014-201-30, about 505 acres east of US Highway 95A and reached by Penrose Lane in Mason Valley. Geocoding Penrose Lane returned nothing and no parcel map was read, so GEM's approximate point at 39.07175, -119.16004 is unchanged.",
+      "recommendation": "Leave the point as is. A person with the Lyon County parcel viewer can place the two parcels and make it exact.",
+      "refs": {
+        "links": [
+          "https://www.lyon-county.org/AgendaCenter/ViewFile/Agenda/_08062026-2081"
+        ]
+      },
+      "gem_plant_id": "L100001080993",
+      "plant_name": "Monarch Data Center power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "See the staff report at https://www.lyon-county.org/AgendaCenter/ViewFile/Agenda/_08062026-2081 under Project Location. GEM's point is at https://www.google.com/maps/search/?api=1&query=39.07175,-119.16004.",
+      "record_id": "L100001080993:G100001091037:qa-location-3"
+    },
+    {
+      "gem_unit_id": "G100001096414",
+      "concern_type": "Start year",
+      "question": "Is the Nexus Fulcrum start year 2029 or 2030?",
+      "finding": "The Environmental Integrity Project page for this facility reportedly expects operation in 2030. I could not read that page because it is drawn by scripts. The air permit application and the news story give no operating date.",
+      "recommendation": "Leave the start year at 2029 until a filing or the owner gives a date. Recheck when the state issues the air permit.",
+      "refs": {},
+      "gem_plant_id": "L100001084862",
+      "plant_name": "Nexus Fulcrum Power Plant",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Page: https://oilandgaswatch.org/facility/53248b01-e2bf-403d-86df-b3f74d468ead. Queue entries 25-00426, 25-00427 and 25-00430 in the Nevada utility queue file (https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx) show in-service dates of November 2028 and September 2030, but no document ties them to this plant, so they are leads only.",
+      "record_id": "L100001084862:G100001096414:qa-start-year-1",
+      "checks": [
+        10,
+        38
+      ]
+    },
+    {
+      "gem_unit_id": "G100001096414",
+      "concern_type": "Owner(s)",
+      "question": "Should Switch be recorded as an owner of Nexus Fulcrum?",
+      "finding": "A news story says Nexus Fulcrum LLC proposed the plant in June 2026 and Switch disclosed in September that it is the ultimate owner.",
+      "recommendation": "Leave the owner as Nexus Fulcrum LLC [100%]. Switch is the parent, which GEM computes.",
+      "refs": {
+        "links": [
+          "https://www.newsfromthestates.com/node/434640"
+        ]
+      },
+      "gem_plant_id": "L100001084862",
+      "plant_name": "Nexus Fulcrum Power Plant",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "See https://www.newsfromthestates.com/node/434640, the paragraph that starts 'The 20-acre project was proposed in June by Nexus Fulcrum LLC'.",
+      "record_id": "L100001084862:G100001096414:qa-owner-s-2",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001028205",
+      "concern_type": "Capacity (MW)",
+      "question": "Should the North Valmy peaker capacity be 220, 208 or 205.5 MW each?",
+      "finding": "The Nevada air permit review of February 20, 2026 gives 220 MW per unit at ISO conditions. The EIA table for October 2026 gives 208 MW for CT3 and CT4. GEM shows 205.5 MW.",
+      "recommendation": "Change both units to 208 MW if the team prefers the EIA nameplate, or leave 205.5 MW as set by the earlier researcher. Ask the project manager which to use.",
+      "refs": {
+        "links": [
+          "https://ndep.nv.gov/uploads/documents/ap4911-0457.03-directors-review-1_.pdf",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "208"
+      },
+      "gem_plant_id": "L100000104045",
+      "plant_name": "North Valmy Station",
+      "country": "United States",
+      "unit_name": "GT1",
+      "fields": {},
+      "researcher_notes": "Permit review: https://ndep.nv.gov/uploads/documents/ap4911-0457.03-directors-review-1_.pdf page 1, second paragraph. EIA file: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx sheet Planned, plant 8224, rows CT3 and CT4.",
+      "record_id": "L100000104045:G100001028205:qa-capacity-mw-1",
+      "checks": [
+        10,
+        37
+      ]
+    },
+    {
+      "gem_unit_id": "G100001028205",
+      "concern_type": "Status",
+      "question": "Has North Valmy GT1 and GT2 moved from pre-construction to construction?",
+      "finding": "The EIA table for October 2026 lists CT3 and CT4 at plant 8224 as under construction, 50 percent complete or less, planned for May 2028. No news or filing giving a construction start date was found.",
+      "recommendation": "Leave the status at pre-construction until a second source with a start of work date is found. Also decide that EIA generators CT3 and CT4 belong to GT1 and GT2 and add them as unit IDs.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://ndep.nv.gov/uploads/documents/ap4911-0457.03-directors-review-1_.pdf"
+        ]
+      },
+      "gem_plant_id": "L100000104045",
+      "plant_name": "North Valmy Station",
+      "country": "United States",
+      "unit_name": "GT1",
+      "fields": {},
+      "researcher_notes": "EIA file: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx sheet Planned, plant 8224. A search for a groundbreaking report found nothing. The state air permit review of February 2026 was still a preliminary decision.",
+      "record_id": "L100000104045:G100001028205:qa-status-2",
+      "checks": [
+        10,
+        37
+      ]
+    },
+    {
+      "gem_unit_id": "G100001028202",
+      "concern_type": "Status",
+      "question": "Is North Valmy unit 1 operating, as EIA says, rather than proposed as the EIP data says?",
+      "finding": "The EIA table for October 2026 lists generators 1 and 2 as operating on natural gas. The EIP page could not be read by the checker, so its source documents were not confirmed.",
+      "recommendation": "Leave the status as operating. The EIP record likely reflects the new peakers.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000104045",
+      "plant_name": "North Valmy Station",
+      "country": "United States",
+      "unit_name": "Unit 1, timepoint 2",
+      "fields": {},
+      "researcher_notes": "EIA file: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx sheet Operating, plant 8224. EIP page https://oilandgaswatch.org/facility/rec_d4f1u60q7easr8ra1fo0 did not show the plant name to the checker.",
+      "record_id": "L100000104045:G100001028202:qa-status-3",
+      "checks": [
+        37,
+        38,
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100001028203",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document dating North Valmy unit 2 reaching operating status?",
+      "finding": "The EIA table for October 2026 lists the unit as operating on gas but gives only the original 1985 coal start. The permit revision dated February 2026 describes gas firing as an alternate scenario.",
+      "recommendation": "Start year 2026 is proposed from these. A person should confirm the month with NV Energy's website note mentioned in Status Detail.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://ndep-onbase.nv.gov/api/Document/AdMt0AEEXQ7kXmzK2otCBFy2HgAPGHOr13DMIsYaOelkTVA3hnggCMukrqwR7pdGNXbimQpYrRIo0Rf6xbThHkc%3D/"
+        ]
+      },
+      "gem_plant_id": "L100000104045",
+      "plant_name": "North Valmy Station",
+      "country": "United States",
+      "unit_name": "Unit 2, timepoint 2",
+      "fields": {},
+      "researcher_notes": "Opened https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and https://ndep-onbase.nv.gov/api/Document/AdMt0AEEXQ7kXmzK2otCBFy2HgAPGHOr13DMIsYaOelkTVA3hnggCMukrqwR7pdGNXbimQpYrRIo0Rf6xbThHkc%3D/.",
+      "record_id": "L100000104045:G100001028203:qa-validation-4"
+    },
+    {
+      "gem_unit_id": "G100001103143",
+      "concern_type": "Owner(s)",
+      "question": "Should the owner be PR RNO Property Owner 1, LLC instead of Fleet Data Centers?",
+      "finding": "The commission order and the air permit name PR RNO Property Owner 1, LLC as the applicant and permit holder. Fleet Data Centers is the developer named in news. Warda Ajaz set Fleet Data Centers [100%].",
+      "recommendation": "Keep Fleet Data Centers [100%], the value Warda Ajaz set on December 7. Change it only if a document names PR RNO Property Owner 1, LLC as the owner rather than as the permit applicant.",
+      "refs": {
+        "links": [
+          "https://puc-onbase.nv.gov/api/Document/AWZfcONEhgHYnIiqjXaERbhNwgbi%C3%81dWxL4UBAYaBikUPHYogE9jjn70IRdMwV21TXlYZLOUdWpXmT499YgDpCcU%3D/",
+          "https://ndep-onbase.nv.gov/api/Document/AbB0n90Y6DMW4W7ZeiRJsaIXJV0eXQ0Dg9DLI5eBle1M%C3%81C9RZ29y4ir9SJQu0d1oCXa8LLCb1gwHBUiHjUW8yUI%3D/"
+        ]
+      },
+      "proposed_value": null,
+      "gem_plant_id": "L100001090338",
+      "plant_name": "Peru Ridge self-generation power statio",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The order is at https://puc-onbase.nv.gov/api/Document/AWZfcONEhgHYnIiqjXaERbhNwgbi%C3%81dWxL4UBAYaBikUPHYogE9jjn70IRdMwV21TXlYZLOUdWpXmT499YgDpCcU%3D/ (first page, caption of Docket 26-04027). The permit holder is on the application at https://ndep-onbase.nv.gov/api/Document/AbB0n90Y6DMW4W7ZeiRJsaIXJV0eXQ0Dg9DLI5eBle1M%C3%81C9RZ29y4ir9SJQu0d1oCXa8LLCb1gwHBUiHjUW8yUI%3D/ (PDF page 1). A search of the entity list found no PR RNO Property Owner 1 entry. I did not find a document that states the ownership link, so the owner was not changed.",
+      "record_id": "L100001090338:G100001103143:qa-owner-s-1",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001103139",
+      "concern_type": "Owner(s)",
+      "question": "Is Fleet Data Centers or Aggreko the owner of the South Valley prime engines?",
+      "finding": "GEM lists Fleet Data Centers at 100 percent. The permit application says Aggreko will own and operate the prime engines, and the permit applicant is SV RNO Property Owner 1, LLC.",
+      "recommendation": "Keep Fleet Data Centers [100%], the value Warda Ajaz set on December 7, and accept Aggreko as operator. Change the owner to Aggreko only if a document names it as owner of the whole plant rather than of the rented engines.",
+      "refs": {
+        "links": [
+          "https://ndep-onbase.nv.gov/api/Document/ASGAGWXoxP0exjDKcKqzRd9jqhiSS14ISDDPydqvYkBJ2JMi2DV1G9dddApKQH2sNClNLh9yXd3VduLi%C3%81fD%C3%8980M%3D/"
+        ]
+      },
+      "proposed_value": null,
+      "gem_plant_id": "L100001090335",
+      "plant_name": "South Valley power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Open the permit application at https://ndep-onbase.nv.gov/api/Document/ASGAGWXoxP0exjDKcKqzRd9jqhiSS14ISDDPydqvYkBJ2JMi2DV1G9dddApKQH2sNClNLh9yXd3VduLi%C3%81fD%C3%8980M%3D/. The cover letter says 'Aggreko will be the owner and operator of the prime engines and BSE gensets. Stabilis will be the owner and operator of the LNG vaporizers.' It is a rental arrangement, so the data center developer may still own the project. I changed only the operator.",
+      "record_id": "L100001090335:G100001103139:qa-owner-s-1",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001103139",
+      "concern_type": "location",
+      "question": "Should the South Valley point move about 30 kilometers east into the Tahoe Reno Industrial Center?",
+      "finding": "GEM places the plant at 39.44151, -119.76418, west of the industrial center. The application's equipment table, read from a page image, puts the tanks near 39.469, -119.40 to -119.43, and the sister surface disturbance permit gives about 39.4686, -119.4015. No text document gives the street address 8990 USA Parkway, so neither point is confirmed.",
+      "recommendation": "Do not move the point yet. Open the application at the link, find the equipment location table, and if it reads east 293,415 and north 4,371,532 in zone 11, set the point to 39.4686, -119.4015 with accuracy approximate.",
+      "refs": {
+        "links": [
+          "https://ndep-onbase.nv.gov/api/Document/ASGAGWXoxP0exjDKcKqzRd9jqhiSS14ISDDPydqvYkBJ2JMi2DV1G9dddApKQH2sNClNLh9yXd3VduLi%C3%81fD%C3%8980M%3D/"
+        ]
+      },
+      "proposed_value": {
+        "Latitude": "39.469",
+        "Longitude": "-119.425"
+      },
+      "gem_plant_id": "L100001090335",
+      "plant_name": "South Valley power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Open the permit application at https://ndep-onbase.nv.gov/api/Document/ASGAGWXoxP0exjDKcKqzRd9jqhiSS14ISDDPydqvYkBJ2JMi2DV1G9dddApKQH2sNClNLh9yXd3VduLi%C3%81fD%C3%8980M%3D/. The equipment location table lists the diesel storage tanks at UTM Zone 11 east 291,116 to 293,377 meters and north about 4,371,500 to 4,371,660 meters. These convert to roughly 39.469, -119.40 to -119.43. The picture of the page was read by character recognition, so a digit may be wrong and the point could be off by a few kilometers.\n\nThe cover letter puts the site 'within the Tahoe-Reno Industrial Center near McCarran, Nevada' on 'an approximately 1,519-acre parcel'. A satellite picture at 39.469, -119.425 shows undeveloped hills. Imagery date is unknown.\n\nGEM's point is next to the Reno area west of the industrial center. I did not propose new coordinates because of the reading uncertainty.\n\nThe scope-wide data center search read the South Valley surface disturbance permit and converted its point by hand to 39.4686, -119.4015. The cover letter text was checked for the address 8990 USA Parkway and does not contain it.",
+      "record_id": "L100001090335:G100001103139:qa-location-2"
+    },
+    {
+      "gem_unit_id": "G100001095050",
+      "concern_type": "Capacity (MW)",
+      "question": "Should Stella stay at 324.8 MW for the 29 turbines that may run at once, or change to 403.2 MW for all 36 installed turbines?",
+      "finding": "The air permit application of May 29, 2026 says 36 Solar Titan 130 turbines of 11.20 MW will be installed but only 29 will run at any one time. That is 403.2 MW installed and 324.66 MW running. Warda Ajaz set 324.8 MW and 29 engines on December 7, and the Fernley city approval and news give 324 MW for this phase.",
+      "recommendation": "Keep 324.8 MW and 29 engines. Add a Notes line that the application lists 36 installed turbines, 403.2 MW, with the permit limiting operation to 29 at once.",
+      "refs": {
+        "links": [
+          "https://ndep-onbase.nv.gov/api/Document/AQWbETji5YeQOOq9a9F6NmrIA0OgbZoTJ4qtIs9e1lj3ntR3IvvBEoCX7qAwLQA5LwtG9sHpBICxCUmUO%C3%81SC8x0%3D/"
+        ]
+      },
+      "proposed_value": null,
+      "gem_plant_id": "L100001083817",
+      "plant_name": "Stella power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Open the permit application at https://ndep-onbase.nv.gov/api/Document/AQWbETji5YeQOOq9a9F6NmrIA0OgbZoTJ4qtIs9e1lj3ntR3IvvBEoCX7qAwLQA5LwtG9sHpBICxCUmUO%C3%81SC8x0%3D/. The cover letter says 'thirty-six (36) natural gas fired turbines but only twenty-nine (29) turbines will run at any one time'. Each is rated 11.20 MW, so 36 turbines come to 403.2 MW. The manual says to record nameplate or installed capacity. I left the value alone because the application can be read both ways.\n\nWhat I could not find: a start year or an interconnection agreement. The Nevada Energy queue entry 25-00401 for 500 MW of solar, gas and battery in the Lawrence Berkeley Lab file at https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx does not name Stella and may not be this project.",
+      "record_id": "L100001083817:G100001095050:qa-capacity-mw-1",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100000401792",
+      "concern_type": "Planned retire",
+      "question": "Is the 2027 planned retirement of Desert Star still correct?",
+      "finding": "No source I found says Desert Star will retire in 2027. The October 2026 EIA table lists no planned retirement date. San Diego Gas and Electric testimony from June 2026 says its land lease has been extended to 2045.",
+      "recommendation": "Remove the 2027 planned retirement and keep the plant operating. Ask the project manager to check the timeline entry that holds the 2027 date.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.sdge.com/sites/default/files/regulatory/SDGE-10_Electric_Generation_Darren_Weim_Direct_6156_6157.pdf"
+        ]
+      },
+      "proposed_value": {
+        "Planned retire": ""
+      },
+      "gem_plant_id": "L100000402266",
+      "plant_name": "Desert Star energy center",
+      "country": "United States",
+      "unit_name": "CC1",
+      "fields": {},
+      "researcher_notes": "Planned retirement:\n- Open the EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 55077. The Planned Retirement Year column is blank for ED01, ED02 and ED03.\n\nLand lease:\n- Open the San Diego Gas and Electric 2028 general rate case testimony of Darren Weim, filed in June 2026, at https://www.sdge.com/sites/default/files/regulatory/SDGE-10_Electric_Generation_Darren_Weim_Direct_6156_6157.pdf. On page 7 of the file, footnote 1 reads 'DSEC is located on land leased from the City of Boulder City, NV, pursuant to a lease agreement that has been extended to 2045.' An older filing said the lease ended in 2027, which may be where the 2027 date came from.\n- The same testimony budgets capital work on the plant combustion turbines through 2029, which also points to continued operation.\n\nWhat I could not find: a Nevada or California commission order or a company announcement that retires the plant.",
+      "record_id": "L100000402266:G100000401792:qa-planned-retire-1",
+      "checks": [
+        21,
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000401882",
+      "concern_type": "other",
+      "question": "Should the Employment Notes for Chuck Lenzie show a shared workforce of 52?",
+      "finding": "The NV Energy fact sheet gives about 10 operational and 42 maintenance staff shared across three plants, not for Chuck Lenzie alone. GEM repeats 52 on each unit.",
+      "recommendation": "Keep the 52 and add the fact sheet as its source. Optionally add the words 'shared across the Chuck Lenzie, Harry Allen and Silverhawk plants' to the note.",
+      "refs": {
+        "links": [
+          "https://www.nvenergy.com/company/energytopics/images/Lenzie_Fact_Sheet.pdf"
+        ]
+      },
+      "gem_plant_id": "L100000402116",
+      "plant_name": "Chuck Lenzie generating station",
+      "country": "United States",
+      "unit_name": "PB1",
+      "fields": {},
+      "researcher_notes": "Open https://www.nvenergy.com/company/energytopics/images/Lenzie_Fact_Sheet.pdf, page 1, Employment line, for the exact words. The sheet is from May 2017.",
+      "record_id": "L100000402116:G100000401882:qa-employment-notes-1",
+      "concern_type_raw": "Employment Notes"
+    },
+    {
+      "gem_unit_id": "G100000403217",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a public document for Clark's Employment Notes and Backup Power sources?",
+      "finding": "I searched the EIA-860M table for October 2026, a general web search for the Clark Generating Station, and the Nevada environmental agency's public notice at https://ndep.nv.gov/uploads/documents/PublicNotice_NS0040035_Draft11.pdf. None states the workforce size of 30 per unit or whether any unit is backup power.",
+      "recommendation": "Leave both values as they are. Ask the project manager whether the workforce figure came from an NV Energy source that can be cited.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://ndep.nv.gov/uploads/documents/PublicNotice_NS0040035_Draft11.pdf"
+        ]
+      },
+      "gem_plant_id": "L100000402117",
+      "plant_name": "Clark (NVE) power station",
+      "country": "United States",
+      "unit_name": "11",
+      "fields": {},
+      "researcher_notes": "All 15 units are operating in the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx. The NDEP notice names NV Energy as the owner and operator of the station, but the Operator(s) value is blank and NV Energy has no local entity match, so I did not propose it. Clark County air permit files are by records request only.",
+      "record_id": "L100000402117:G100000403217:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100000403230",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document that states Backup Power for Harry Allen power station?",
+      "finding": "I searched the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, the NV Energy fact sheet at https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/our-company/power-supply/Harry_Allen_Fact_Sheet.pdf and a web search for the plant. None of them says anything about backup power.",
+      "recommendation": "Leave Backup Power as no and the data source empty. No document was found that states it, so no edit is possible now.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/our-company/power-supply/Harry_Allen_Fact_Sheet.pdf"
+        ]
+      },
+      "gem_plant_id": "L100000402118",
+      "plant_name": "Harry Allen power station",
+      "country": "United States",
+      "unit_name": "GT1",
+      "fields": {},
+      "researcher_notes": "The EIA table lists these units as Electric Utility sector generators with no backup flag. Nothing was found that contradicts no.",
+      "record_id": "L100000402118:G100000403230:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100000401966",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document that states Backup Power for Higgins generating station?",
+      "finding": "I searched the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, the NV Energy fact sheet at https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/our-company/power-supply/Higgins_Fact_Sheet.pdf and a web search for the plant. None of them says anything about backup power.",
+      "recommendation": "Leave Backup Power as no and the data source empty. No document was found that states it, so no edit is possible now.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/our-company/power-supply/Higgins_Fact_Sheet.pdf"
+        ]
+      },
+      "gem_plant_id": "L100000402119",
+      "plant_name": "Higgins generating station",
+      "country": "United States",
+      "unit_name": "PB1",
+      "fields": {},
+      "researcher_notes": "The EIA table lists these units as Electric Utility sector generators with no backup flag. Nothing was found that contradicts no.",
+      "record_id": "L100000402119:G100000401966:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100000413026",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a public source for the Employment Notes value at Silverhawk?",
+      "finding": "I looked for a document stating an operational workforce of 16 for Silverhawk and found none. The Clark County permit document and the EIA table do not report staffing.",
+      "recommendation": "Leave Employment Notes as it is. Ask the project manager whether a staffing source exists, such as an NV Energy filing.",
+      "refs": {
+        "links": [
+          "https://www.clarkcountynv.gov/assets/documents/government/departments/environment_and_sustainability/permitting/01584-20250612-tsd.pdf"
+        ]
+      },
+      "gem_plant_id": "L100000401584",
+      "plant_name": "Silverhawk power station",
+      "country": "United States",
+      "unit_name": "3",
+      "fields": {},
+      "researcher_notes": "I opened the Clark County Title V technical support document at https://www.clarkcountynv.gov/assets/documents/government/departments/environment_and_sustainability/permitting/01584-20250612-tsd.pdf and the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx. Neither gives staffing. I did not search NV Energy's resource plan docket 26-05007 for staffing, because the brief set the work to the listed unit checks.",
+      "record_id": "L100000401584:G100000413026:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100000403232",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Can the mothballed step for Sun Peak units 5657 to 5659 be dated?",
+      "finding": "I searched the EIA-860M table for October 2026, the NV Energy Sun Peak fact sheet and a general web search. None gives the date the three units moved to standby.",
+      "recommendation": "Leave the status step undated for now. Ask the NV Energy resource planning contact, or check the Nevada commission docket for the 2024 resource plan, for the standby date.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/our-company/power-supply/Sun_Peak_Fact_Sheet.pdf"
+        ]
+      },
+      "sibling_unit_ids": [
+        "G100000403233",
+        "G100000403234"
+      ],
+      "gem_plant_id": "L100000402121",
+      "plant_name": "Sun Peak generating station",
+      "country": "United States",
+      "unit_name": "5657",
+      "fields": {},
+      "researcher_notes": "Looked at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx (sheet Operating, plant 54854, status standby, no change date) and https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/our-company/power-supply/Sun_Peak_Fact_Sheet.pdf (describes three General Electric 7EA turbines, no standby date).",
+      "record_id": "L100000402121:G100000403232:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100000403232",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document that backs the Employment Notes workforce figure for Sun Peak?",
+      "finding": "The database says 5 operational workers per unit. I found no document that states a workforce size for this plant.",
+      "recommendation": "Leave the value as is. Ask Warda Ajaz or the previous researcher where the figure of 5 came from and add that link.",
+      "refs": {
+        "links": [
+          "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/our-company/power-supply/Sun_Peak_Fact_Sheet.pdf"
+        ]
+      },
+      "gem_plant_id": "L100000402121",
+      "plant_name": "Sun Peak generating station",
+      "country": "United States",
+      "unit_name": "5657",
+      "fields": {},
+      "researcher_notes": "Searched the NV Energy fact sheet https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/our-company/power-supply/Sun_Peak_Fact_Sheet.pdf and a general web search. Neither mentions staffing.",
+      "record_id": "L100000402121:G100000403232:qa-validation-2"
+    },
+    {
+      "gem_plant_id": "",
+      "plant_name": "TRI Peaking Generating Station",
+      "concern_type": "existence",
+      "question": "Was the 360 MW TRI Peaking Generating Station south of Tracy ever built or still planned?",
+      "finding": "A state Class I operating permit, AP4911-1062.01, lists six Westinghouse gas turbines of 60 MWe nominal each, 360 MW, for Naniwa Energy LLC at 225 Amsterdam Court, McCarran, about 1,000 feet south of Tracy. Its 2015 emissions report shows no fuel burned, and no source says the turbines were built or are planned now.",
+      "recommendation": "Look at satellite imagery 1,000 feet south of the Tracy station. If no turbines stand there, leave the plant out of GEM; if they do, add it at 360 MW with the permit as the source.",
+      "researcher_notes": "A state Class I operating permit lists six 60 MWe nominal Westinghouse gas turbines, 360 MW, for Naniwa Energy at the Tahoe Reno Industrial Center, 1,000 feet south of the Tracy station. The 2015 emissions report shows no fuel burned and no emissions, and the state holds yearly emissions reports from 2003 to 2015. No source says the turbines were built or are running. Searched the permit, the 2015 report and the web. This was proposed as a watch item for nothing verified, but the permit itself passes the verifier, so it is asked as a question instead.",
+      "refs": {
+        "links": [
+          "https://ndep-onbase.nv.gov/api/Document/AVGW7WrzAFW6CbnFIMrq3PHOE7vOmlPClotatRG6X4VE9iS272D24q4CnLuMJtlO7F8aD5%C3%89qIrSztF5kcR3I1x4%3D/"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://ndep-onbase.nv.gov/api/Document/AVGW7WrzAFW6CbnFIMrq3PHOE7vOmlPClotatRG6X4VE9iS272D24q4CnLuMJtlO7F8aD5%C3%89qIrSztF5kcR3I1x4%3D/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "State Class I operating permit AP4911-1062.01, facility A0014, Naniwa Energy LLC, TRI Peaking Generating Station, 225 Amsterdam Court, McCarran. System 01 lists six Westinghouse simple cycle combustion turbines at 60 MWe nominal each, natural gas. The 2015 annual emissions report for the same permit shows zero throughput and zero emissions."
+        }
+      ],
+      "source_task": "nv-dc",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-nv:plant:qa-existence-1"
+    },
+    {
+      "gem_plant_id": "L100000402274",
+      "plant_name": "Fort Churchill power station",
+      "concern_type": "Capacity (MW)",
+      "question": "Should the three Fort Churchill Additions units keep the 432, 432 and 400 MW that Warda Ajaz set, or change to the plan's 401, 401 and 421 MW?",
+      "finding": "The 2026 plan names the three projects with nominal ratings of 401, 401 and 421 MW on Volume 2 page 45. Its supply plan describes the first two as eight turbines of about 53.9 MW each, about 431 MW, and the third as two frame turbines of about 200 MW each, 400 MW, on Volume 8 pages 22 and 29. Volume 4 page 110, in the transmission testimony, gives eight at 50 MW, eight at 50 MW and two at 220 MW, 1,240 MW in all.",
+      "recommendation": "Keep 432, 432 and 400 MW because they match the unit counts and unit sizes in the supply plan. Add a line to each unit's Notes that the plan's nominal ratings are 401, 401 and 421 MW, with Volume 2 page 45 and Volume 8 page 22 as the places to find them.",
+      "researcher_notes": "Warda Ajaz set 432, 432 and 400 MW in early December 2026. Only the total of 1,223 MW matches the nominal ratings. The plan never states a nameplate figure for one turbine. Volume 8 page 22 says eight units of about 53.9 MW. Volume 8 page 29 says two frame units of about 200 MW. The three in service dates, June 2030, June 2031 and June 2032, match GEM start years 2030, 2031 and 2032.",
+      "refs": {
+        "links": [
+          "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-2.pdf",
+          "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf",
+          "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-4.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-2.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Volume 2 page 45, the list of requested approvals: Fort Churchill Additions 1 Project, 401 MW; Additions 2, 401 MW; Additions 3, 421 MW."
+        },
+        {
+          "url": "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Volume 8 page 22: eight ~53.9 MW aeroderivative simple-cycle generating units. Page 29: two ~200 MW simple-cycle frame generating units."
+        },
+        {
+          "url": "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-4.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Volume 4 page 110, answer 35: eight (8) 50 MW, eight (8) 50 MW and simple cycle turbine two (2) 220 MW generators totaling 1,240 MW."
+        }
+      ],
+      "source_task": "nv-plans",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-nv:plant:qa-capacity-mw-2"
+    },
+    {
+      "gem_plant_id": "L100000402274",
+      "plant_name": "Fort Churchill power station",
+      "concern_type": "Planned retire",
+      "question": "Should the planned retirement of Fort Churchill steam units 1 and 2 change from 2028 to 2038?",
+      "finding": "The generating unit summary of the 2026 plan, Table GEN-1 on Volume 8 page 12, gives a planning retirement date of 2038 for both Fort Churchill units. The loads and resources table on Volume 6 page 27 shows gas steam capacity of 506 MW through 2038 and 243 MW from 2039, which fits that date. GEM shows 2028, taken from a monthly federal generator file.",
+      "recommendation": "Change Planned retire to 2038 on units 1 and 2 and add the 2026 plan, Volume 8 page 12, to the Planned Retire Data Source. Keep the old federal file link in the source cell and say in the Notes that the utility plan is newer.",
+      "researcher_notes": "The plan table is a picture. Row Fort Churchill 1 reads 1968, 2038, Steam, Intermediate, and row Fort Churchill 2 reads 1971, 2038. The plan also says the Fort Churchill units are regulated as existing gas fired steam units (Volume 8 page 38) with no retirement named. The 2028 figure in the lead list for this run is not found in the plan. Planning retirement dates in the plan are modeling dates, not announced closures.",
+      "proposed_value": {
+        "Planned retire": "2038"
+      },
+      "refs": {
+        "links": [
+          "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf",
+          "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-6.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf",
+          "ok": true,
+          "contains_value": false,
+          "name_found": true,
+          "note": "Volume 8 page 12 is a table picture. Read by eye: Fort Churchill 1, commercial operation 1968, planning retirement 2038; Fort Churchill 2, 1971, 2038. The text of page 38 names Fort Churchill units 1 and 2 as existing gas fired steam units."
+        },
+        {
+          "url": "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-6.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Volume 6 page 27, Figure S-16 row NVE.Owned.Gas.Steamer: 506 MW each year through 2038, then 243 MW from 2039."
+        }
+      ],
+      "source_task": "nv-plans",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-nv:plant:qa-planned-retire-3"
+    },
+    {
+      "gem_plant_id": "L100000402275",
+      "plant_name": "Tracy power station",
+      "concern_type": "Planned retire",
+      "question": "Should Tracy steam unit 3 get a planned retirement of 2038 while unit G240 stays at 2049?",
+      "finding": "Table GEN-1 on Volume 8 page 12 of the 2026 plan gives Tracy 3 a planning retirement date of 2038. The same table gives Tracy 4 and 5, the Pinon Pine combined cycle unit, 2031, but the text of Volume 8 page 17 says the commission approved extending the operating life of Tracy 4 and 5 to 2049 in docket 23-08015. GEM Tracy 3 has no planned retirement and G240 has 2049.",
+      "recommendation": "Add 2038 as the Planned retire for Tracy unit 3 with Volume 8 page 12 as the source. Leave G240 at 2049 because the approved order and the loads and resources table agree on it, and ignore the 2031 in the table.",
+      "researcher_notes": "The Tracy 4 and 5 row in Table GEN-1 reads 1996, 2031, CC/Steam. Volume 6 page 27 shows combined cycle capacity unchanged at 3,477 MW from 2027 to 2048, so no combined cycle unit leaves in 2031. The 2031 looks like an old date left in the table. The earlier per plant check for G240 did not open the 2026 plan, so this closes that question.",
+      "proposed_value": {
+        "Planned retire": "2038"
+      },
+      "refs": {
+        "links": [
+          "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf",
+          "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-6.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Volume 8 page 17: the Commission approved extending the operating life of Tracy Units 4 and 5 to 2049 in Docket No. 23-08015. Page 12 is a table picture, read by eye: Tracy 3, 1974, 2038; Tracy 4/5 (Pinon Pine), 1996, 2031."
+        },
+        {
+          "url": "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-6.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Volume 6 page 27, Figure S-16 row NVE.Owned.Gas.CC: 3,442 to 3,477 MW from 2027 through 2046, no drop in 2031."
+        }
+      ],
+      "source_task": "nv-plans",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-nv:plant:qa-planned-retire-4"
+    },
+    {
+      "gem_plant_id": "L100000402121",
+      "plant_name": "Sun Peak generating station",
+      "concern_type": "Status",
+      "question": "Is Sun Peak still mothballed, given that the 2026 plan lists its three units as existing peaking plants?",
+      "finding": "The 2026 plan describes Sun Peak as an existing station of three dual fuel simple-cycle turbines with 216 MW of summer capacity on Volume 8 page 11. Table GEN-1 on Volume 8 page 12 lists Sun Peak 3, 4 and 5 with a planning retirement of 2041 and 180 hours of fuel oil storage on unit 5, and Volume 8 page 48 says the units get gas under a Southwest Gas contract. The plan never uses the words standby or mothballed, while GEM and the October federal file say standby.",
+      "recommendation": "Keep mothballed, which is the value Warda Ajaz set this month. Add a Notes line that the 2026 plan still counts Sun Peak as an operating peaker, with Volume 8 pages 11 and 12, and ask the NV Energy resource planning contact whether the three units are in standby.",
+      "researcher_notes": "A listing as existing capacity is not proof of operation, because a utility can carry standby units in its capacity tables. The plan emission table on Volume 10 page 21 also lists Sun Peak 3, 4 and 5. The existing per plant question about the standby date stays open. No document found says the units returned to service.",
+      "refs": {
+        "links": [
+          "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf",
+          "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-10.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Volume 8 page 11: Sun Peak consists of three dual fuel (natural gas and No. 2 fuel oil) simple-cycle combustion turbine units; page 48 names the Sun Peak gas contract."
+        },
+        {
+          "url": "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-10.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Volume 10 page 21, 2024 plant emission rates, rows Sun Peak 3, Sun Peak 4 and Sun Peak 5."
+        }
+      ],
+      "source_task": "nv-plans",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-nv:plant:qa-status-5"
+    },
+    {
+      "gem_plant_id": "L100000402050",
+      "plant_name": "Apex generating station",
+      "concern_type": "Capacity (MW)",
+      "question": "Should Apex stay at 601 MW when the LADWP plan lists generator nameplates of 203.15, 203.15 and 237.6 MW?",
+      "finding": "GEM shows 601 MW, which matches the federal monthly generator file (174.0, 174.0 and 252.6 MW, sum 600.6 MW). The LADWP LA100 Plan Table E-2 on PDF page 544 gives 203,150 kW, 203,150 kW and 237,600 kW generator nameplate, which sums to 643.9 MW, and a net dependable capacity of 482.6 MW.",
+      "recommendation": "Leave Apex at 601 MW, the federal file's electrical nameplate, since the LADWP figures are on a different basis. Add the LADWP plan only as a second source for the unit.",
+      "researcher_notes": "Open the LADWP LA100 Plan at the address in the links, go to Appendix E, PDF page 544, Table E-2 (natural gas generating resources as of February 25, 2025). Page 543 says the Southern California Public Power Authority bought the plant on March 26, 2014 and LADWP is the sole participant. The owner question was already raised for this plant in its own research file.",
+      "refs": {
+        "links": [
+          "https://www.ladwp.com/sites/default/files/2026-06/LA100%20Planr.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.ladwp.com/sites/default/files/2026-06/LA100%20Planr.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "LA100 Plan Appendix E, PDF page 544, Table E-2, row Apex 1A 20032 203,150 577,500 482,600; verifier passed on 203,150 and the sentence that SCPPA took ownership on March 26, 2014."
+        }
+      ],
+      "source_task": "nv-plans",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-nv:plant:qa-capacity-mw-6"
+    },
+    {
+      "gem_plant_id": "L100000104045",
+      "plant_name": "North Valmy Station",
+      "concern_type": "Capacity (MW)",
+      "question": "Should the queue figure of 218.3 MW per North Valmy peaker be added to the capacity evidence?",
+      "finding": "NV Energy's November 12, 2026 queue list shows Company QF and Company QG at Valmy 345 kV, each 218.3 MW of gas turbine, in service wanted November 18, 2026. The other plant record already lists 220 MW in the air permit review, 208 MW in the federal monthly table and 205.5 MW in GEM.",
+      "recommendation": "Keep 205.5 MW, which Warda Ajaz set, unless the team chooses one of the documents. Do not use the queue figure, which is a summer and winter maximum rather than a nameplate.",
+      "researcher_notes": "Queue list row text: Company QF, 9/20/2023, 218.3, Humboldt/NV, Valmy 345 kV, 11/18/2026, Gas Turbine, In Study. Company QG is the same row with the same values.",
+      "refs": {
+        "links": [
+          "https://www.oasis.oati.com/woa/docs/NEVP/NEVPdocs/3.5.1_Queue_Status_-_11-12-2026.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.oasis.oati.com/woa/docs/NEVP/NEVPdocs/3.5.1_Queue_Status_-_11-12-2026.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "NV Energy's interconnection request list as of November 12, 2026, the table in the PDF. The row for queue position Company QF reads: Company QF, requested 9/20/2023, 218.3 MW, Humboldt/NV, Valmy 345 kV, in service 11/18/2026, Gas Turbine, In Study; Company QG has the same values. The list gives no company name for the request, so the queue position is the name found."
+        }
+      ],
+      "source_task": "nv-plans",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-nv:plant:qa-capacity-mw-7"
+    },
+    {
+      "gem_plant_id": "L100000401584",
+      "plant_name": "Silverhawk power station",
+      "concern_type": "Capacity (MW)",
+      "question": "Do queue requests Company 230 and Company 231 at 222 MW each describe the Silverhawk peaker turbines already in GEM?",
+      "finding": "The list shows two 222 MW gas turbine requests at Harry Allen 500 kV with an executed agreement and in service date February 19, 2024. The Clark County air permit review lists two peaker turbines at 224 MW each, so these two requests match the Silverhawk peakers. GEM units 3 and 4 show 228 and 288 MW.",
+      "recommendation": "Treat both requests as the Silverhawk peakers and add nothing. Check the unit 4 figure of 288 MW against the 224 MW permit rating in the Silverhawk plant record.",
+      "researcher_notes": "Queue list rows: Company 230 and Company 231, each requested 9/29/2022, 222 MW, Clark/NV, Harry Allen 500 kV, in service 2/19/2024, Gas Turbine, Executed. The match to Silverhawk rests on the size, the date and the point of interconnection, not on a document that names the plant.",
+      "refs": {
+        "links": [
+          "https://www.oasis.oati.com/woa/docs/NEVP/NEVPdocs/3.5.1_Queue_Status_-_11-12-2026.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.oasis.oati.com/woa/docs/NEVP/NEVPdocs/3.5.1_Queue_Status_-_11-12-2026.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "NV Energy's interconnection request list as of November 12, 2026, the table in the PDF. The row for queue position Company 230 reads: Company 230, requested 9/29/2022, 222 MW, Clark/NV, Harry Allen 500 kV, in service 2/19/2024, Gas Turbine, Executed; Company 231 has the same values. The list gives no company name for the request, so the queue position is the name found."
+        }
+      ],
+      "source_task": "nv-plans",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-nv:plant:qa-capacity-mw-8"
+    },
+    {
+      "gem_plant_id": "L100001083817",
+      "plant_name": "Stella power station",
+      "concern_type": "Owner(s)",
+      "question": "Is the Stella power station the plant that Mark IV Capital and the Fernley Power District are building at the Victory Logistics District in Fernley?",
+      "finding": "Yes, on the evidence read: the Nevada Independent says Mark IV Capital sought city approval for a gas plant of up to 324 MW, approved by the Fernley council on October 7, 2026. The Fernley Reporter names Stella Power Company as Mark IV's partner with Solar Turbines units for a 324 MW first phase. The Stella air permit application describes a 324.8 MW Solar Turbines plant near Fernley on Duffy Road.",
+      "recommendation": "Keep 324.8 MW, 29 engines and Owner(s) Stella Power Assets LLC as Warda Ajaz set them, and add a Status Detail line that the Fernley council approved the conditional use permit on October 7, 2026, with the Nevada Independent link. Add Mark IV Capital to Other Name(s) or Notes as the land developer and partner, since it is not a GEM entity.",
+      "researcher_notes": "Sources: the Nevada Independent article of October 22, 2026 (paragraph beginning Mark IV Capital is seeking city approval and the later paragraph on the council approving the permit Oct. 7). The Fernley Reporter article of April 23, 2026 says the council approved rezoning of the 109-acre plant parcel on April 15, 2026. The article of June 11, 2026 names Stella Power Company as partner and gives a cost of $600 million. The article of August 20, 2026 gives about $630 million for the first 324-megawatt plant. The earlier per-plant file asks whether capacity should be 403.2 MW for 36 turbines. These documents describe the plant as 324 MW, which supports the value Warda Ajaz set, but both readings stay open for the reviewer. Mark IV's own statements in the Fernley Reporter of November 26, 2025 and January 22, 2026 describe later phases growing from 225 MW in 2028 to 1,800 MW. That growth is a separate watch item.",
+      "refs": {
+        "links": [
+          "https://thenevadaindependent.com/article/fernley-commissioners-step-down-over-power-plant-brouhaha-after-lawyers-lean-in",
+          "https://www.fernleyreporter.com/article/5593,council-approves-zone-change-master-plan-amendment-for-site-of-proposed-power-plant",
+          "https://www.fernleyreporter.com/article/5720,council-to-consider-ordinance-to-establish-utility-district-within-victory-logistics-district",
+          "https://www.fernleyreporter.com/article/5851,power-district-review-validates-key-pieces-of-fernley-proposal"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.fernleyreporter.com/article/5593,council-approves-zone-change-master-plan-amendment-for-site-of-proposed-power-plant",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Fernley Reporter article of April 23, 2026. Says the council unanimously approved the rezoning and master plan amendment for the 109-acre parcel planned for a large gas-fired power plant to serve the Victory Logistics District."
+        },
+        {
+          "url": "https://www.fernleyreporter.com/article/5720,council-to-consider-ordinance-to-establish-utility-district-within-victory-logistics-district",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Fernley Reporter article of June 11, 2026. Says the costs of forming the Fernley Power District would be paid by Mark IV Capital and its partner, Stella Power Company, and the plant is estimated at $600 million."
+        },
+        {
+          "url": "https://www.fernleyreporter.com/article/5851,power-district-review-validates-key-pieces-of-fernley-proposal",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Fernley Reporter article of August 20, 2026. Says a city review found about $630 million reasonable for the initial 324-megawatt plant and checked the first-phase Solar Turbines units."
+        },
+        {
+          "url": "https://thenevadaindependent.com/article/fernley-commissioners-step-down-over-power-plant-brouhaha-after-lawyers-lean-in",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Nevada Independent article of October 22, 2026. Says Mark IV seeks city approval for a modular gas plant and batteries of up to 324 MW, and the council approved the conditional use permit on Oct. 7."
+        }
+      ],
+      "source_task": "nv-plans",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-nv:plant:qa-owner-and-status-9",
+      "concern_type_raw": "owner_and_status"
+    }
+  ]
+}

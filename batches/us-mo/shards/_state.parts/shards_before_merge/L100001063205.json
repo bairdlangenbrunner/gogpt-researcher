@@ -1,0 +1,127 @@
+{
+ "meta": {
+  "plant_id": "L100001063205",
+  "plant_name": "Evergy Metro 2025 IRP power station 3",
+  "state": "Missouri",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T09:37:57-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001072598",
+   "unit_name": "1 IRP",
+   "findings": {
+    "Status Detail": {
+     "value": "The 2026 integrated resource plan update filed in May 2026 no longer selects a half combined cycle for 2033. It selects half combined cycles in 2032, 2040 and 2042.\n\nhttps://efis.psc.mo.gov/Document/Display/876123",
+     "refs": [
+      "https://efis.psc.mo.gov/Document/Display/876123"
+     ],
+     "verifications": [
+      {
+       "url": "https://efis.psc.mo.gov/Document/Display/876123",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "irp": true,
+     "note": "Open https://efis.psc.mo.gov/Document/Display/876123 and go to page 4, Executive Summary, which says 'SCGTs are selected in 2035 and 2038, ½ CCGTs are selected in 2040 and 2042'. Page 115 repeats this. Add this line at the top of the Status Detail box. The status is not changed here. See the question on this record."
+    },
+    "Capacity (MW)": {
+     "value": "355.0",
+     "refs": [
+      "https://www.efis.psc.mo.gov/Document/Display/822210?utm"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.efis.psc.mo.gov/Document/Display/822210?utm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "irp": true,
+     "note": "Re-verified. Open https://www.efis.psc.mo.gov/Document/Display/822210?utm and go to the Executive Summary and Section 12. The 2025 plan describes half combined cycle builds of 355 MW. This is the source already in GEM."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Equipment Manufacturer/Model",
+    "Number Of Engines",
+    "Capacity Per Engine",
+    "Operator(s)",
+    "CHP",
+    "Latest Activity",
+    "Retired year",
+    "Planned retire",
+    "Cancellation year",
+    "City",
+    "Conversion/replacement?"
+   ],
+   "notes": "This unit is a plan option in the Evergy Missouri Metro resource plan, not a built or permitted project. No turbine make, operator or site was named.\n\nLocation: - Neither the Evergy Missouri Metro 2026 plan nor the 2025 plan names a site for this unit. The plan only lists a generic half combined cycle plant.\n- GEM's point 39.01929, -93.67882 is an approximate placeholder. I found no address, parcel or permit that places the plant, so I did not move it and could not fill City."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001072598",
+   "concern_type": "Status",
+   "question": "Should the 2033 half combined cycle at this plant be cancelled, since the 2026 plan drops it?",
+   "finding": "The March 2025 plan at https://www.efis.psc.mo.gov/Document/Display/822210?utm had a 355 MW half combined cycle in 2033. The May 2026 plan at https://efis.psc.mo.gov/Document/Display/876123 has half combined cycles only in 2032, 2040 and 2042 for Evergy Missouri Metro.",
+   "recommendation": "Change Status to cancelled with Cancellation year 2026 if the project manager agrees that a plan option dropped from the newest plan is cancelled. Otherwise leave it announced and keep the Status Detail line.",
+   "note": "Where to find it:\n- Open https://efis.psc.mo.gov/Document/Display/876123 and go to page 4, Executive Summary. The paragraph that starts 'Additional firm-dispatchable resources are selected beginning in 2035' lists SCGTs in 2035 and 2038, half CCGTs in 2040 and 2042, and a RICE in 2044. Page 115, section 12.3, repeats it.\n- The 2032 half combined cycle, shared with Evergy Missouri West, and the 2042 half combined cycle have no record in GEM that I could find. A human may want to point one of the dropped records at them or add new ones.\n- I did not change the status myself because the plan is only a planning option and Amalia Llano set the current values.",
+   "refs": [
+    "https://efis.psc.mo.gov/Document/Display/876123",
+    "https://www.efis.psc.mo.gov/Document/Display/822210?utm"
+   ],
+   "proposed_value": {
+    "Status": "cancelled",
+    "Cancellation year": "2026"
+   }
+  },
+  {
+   "gem_unit_id": "G100001072598",
+   "concern_type": "location",
+   "question": "Can the point for this plan option be placed at a real site?",
+   "finding": "Neither the 2026 plan at https://efis.psc.mo.gov/Document/Display/876123 nor the 2025 plan at https://www.efis.psc.mo.gov/Document/Display/822210?utm names a site for this half combined cycle.",
+   "recommendation": "Leave the approximate point as it is until a certificate case, air permit or county record names a site. Re-check when Evergy files a certificate of convenience and necessity.",
+   "note": "Searched: both resource plan updates, the Missouri Public Service Commission case list in the harvest for this batch, the SPP queue rows, and the local records harvest. None names a site for this unit. GEM's point is 39.01929, -93.67882. City is blank for the same reason.",
+   "refs": [
+    "https://efis.psc.mo.gov/Document/Display/876123",
+    "https://www.efis.psc.mo.gov/Document/Display/822210?utm"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://efis.psc.mo.gov/Document/Display/876123",
+   "used_for": [
+    "Status",
+    "Start year",
+    "Status Detail",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Opened and read; the 2026 Annual Update plan, PDF."
+  },
+  {
+   "url": "https://www.efis.psc.mo.gov/Document/Display/822210?utm",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "The existing source in GEM; the 2025 Annual Update plan, PDF."
+  }
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "meta": {
+  "plant_id": "L100000402499",
+  "plant_name": "Texas City power plant",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T11:08:15-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401733",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://web.archive.org/web/20240913081809/https://www.calpine.com/Texas-City-Power-Plant"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://web.archive.org/web/20240913081809/https://www.calpine.com/Texas-City-Power-Plant",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Last check on this unit. Plant 52088 in the Operating sheet of the October 2026 EIA-860M file lists generators GEN1 at 141.0 MW and GEN2, GEN3 and GEN4 at 103.0 MW each, all status OP, operating month and year May 1987. The owner shown is Texas City Cogeneration LLC. Open the file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, and filter column Plant ID. No retirement, planned retirement, mothballing or sale is shown.  The status is unchanged, so this is a re-check of the current value with a newer source.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 1987,
+       "period": "May",
+       "sources": [
+        "https://web.archive.org/web/20240913081809/https://www.calpine.com/Texas-City-Power-Plant"
+       ],
+       "note": "A saved copy of the Calpine plant page from September 2024 lists Commercial Operation Date as May 1987 and Ownership as Calpine 100%."
+      }
+     ]
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://web.archive.org/web/20240913081809/https://www.calpine.com/Texas-City-Power-Plant"
+     ],
+     "verifications": [
+      {
+       "url": "https://web.archive.org/web/20240913081809/https://www.calpine.com/Texas-City-Power-Plant",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "A saved copy of the Calpine plant page from September 2024, at https://web.archive.org/web/20240913081809/https://www.calpine.com/Texas-City-Power-Plant, calls the plant a natural gas-fired combined-cycle cogeneration facility built in 1987 to provide steam to Dow Chemical, with a net interest of 400 MW baseload and 453 MW with peaking. It describes no standby or emergency role. So Backup Power stays no. The page does not use the words backup power, so this is an inference. The live Calpine page returned a not found error, so this is a saved copy."
+    },
+    "Captive industry use": {
+     "value": "heat",
+     "refs": [
+      "https://web.archive.org/web/20240913081809/https://www.calpine.com/Texas-City-Power-Plant"
+     ],
+     "verifications": [
+      {
+       "url": "https://web.archive.org/web/20240913081809/https://www.calpine.com/Texas-City-Power-Plant",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Open the saved copy of the Calpine Texas City Power Plant page at https://web.archive.org/web/20240913081809/https://www.calpine.com/Texas-City-Power-Plant and read the paragraph that starts 'In 1987, the Texas City Power Plant was built to provide steam to Dow Chemical, allowing Dow to shut down some of its older, less efficient boilers.' Steam is the product named for the industrial customer, so the use is heat. The page is a saved copy from September 2024."
+    },
+    "Captive industry type": {
+     "value": "chemicals",
+     "refs": [
+      "https://web.archive.org/web/20240913081809/https://www.calpine.com/Texas-City-Power-Plant"
+     ],
+     "verifications": [
+      {
+       "url": "https://web.archive.org/web/20240913081809/https://www.calpine.com/Texas-City-Power-Plant",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Open the saved copy of the Calpine Texas City Power Plant page at https://web.archive.org/web/20240913081809/https://www.calpine.com/Texas-City-Power-Plant and read the paragraph that starts 'In 1987, the Texas City Power Plant was built to provide steam to Dow Chemical, allowing Dow to shut down some of its older, less efficient boilers.' Dow Chemical is the customer, so the industry served is chemicals."
+    }
+   },
+   "not_found": [],
+   "notes": "The unit is still operating in the October 2026 EIA file. Backup Power stays no. The brief lists Electric Reliability Council of Texas queue request 21INR0012, 14 MW, at the Texas City 69 kV station. The harvest ties it only to Air Products in the same county, and the same request is listed for six other Texas City plants. It is not evidence about this plant, so nothing was added to Notes. The Chapter 313 tax agreement leads in the brief are for Blue Bayou Ammonia and Sandpiper Chemicals, which are not gas power plants, and the Cameron County agenda leads only mention travel to Texas City. None applies to this plant."
+  }
+ ],
+ "plant_findings": {
+  "Notes": {
+   "value": "RN100224245",
+   "refs": [
+    "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100224245"
+   ],
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100224245",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "This adds the Texas Commission on Environmental Quality regulated entity number to Notes as a new line on top of the existing text, which is blank. Open https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100224245 and read the record named TEXAS CITY COGENERATION at 3221 5TH AVE S, TEXAS CITY, GALVESTON county, with reference number RN100224245. The Commission's own site was down after a cyber incident on December 10, 2026, so this comes from the Central Registry open data on data.texas.gov. The match is by plant name and county, and the street address agrees with the plant."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100000401733",
+   "concern_type": "Captive non-industry use",
+   "question": "Does the Texas City power plant also sell power to the grid, so that Captive non-industry use should be filled?",
+   "finding": "A saved Calpine page from September 2024 says the plant was built in 1987 to provide steam to Dow Chemical. I staged Captive industry use as heat and Captive industry type as chemicals from it. No document I found says whether the plant sells its power to the grid today.",
+   "recommendation": "Ask the project manager whether to fill Captive non-industry use with power. Do it only if a Constellation or ERCOT document shows the plant's output is sold to the grid.",
+   "note": "Open https://web.archive.org/web/20240913081809/https://www.calpine.com/Texas-City-Power-Plant and read the paragraph that starts 'In 1987, the Texas City Power Plant was built to provide steam to Dow Chemical'. I searched the web for 2025 or 2026 documents on grid sales or on who buys the steam now, including Constellation after its purchase of Calpine, and found nothing. The air permit renewal notice for the cogeneration plant only describes the plant as a cogeneration plant.",
+   "refs": [
+    "https://web.archive.org/web/20240913081809/https://www.calpine.com/Texas-City-Power-Plant"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Plant 52088 in the Operating sheet of the October 2026 EIA-860M file lists generators GEN1 at 141.0 MW and GEN2, GEN3 and GEN4 at 103.0 MW each, all status OP, operating month and year May 1987. The owner shown is Texas City Cogeneration LLC."
+  },
+  {
+   "url": "https://web.archive.org/web/20240913081809/https://www.calpine.com/Texas-City-Power-Plant",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Plant fact sheet or page, checked for the words backup and standby."
+  },
+  {
+   "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100224245",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "verified",
+   "note": "Central Registry open data row for the RN."
+  }
+ ]
+}

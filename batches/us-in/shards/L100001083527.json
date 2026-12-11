@@ -1,0 +1,99 @@
+{
+ "meta": {
+  "plant_id": "L100001083527",
+  "plant_name": "Malden Project power station",
+  "state": "Indiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T22:55:00-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001094503",
+   "unit_name": "1",
+   "findings": {
+    "Status Detail": {
+     "value": "June 2026: the MISO expedited queue list shows the Malden combined cycle request E0035 as withdrawn, with a withdrawal date of June 4, 2026. The same list shows the battery request E0039 at the Malden 345 kV substation as withdrawn.",
+     "refs": [
+      "https://cdn.misoenergy.org/ERAS%20Interconnection%20Requests718481.pdf?v=20250925100448"
+     ],
+     "verifications": [
+      {
+       "url": "https://cdn.misoenergy.org/ERAS%20Interconnection%20Requests718481.pdf?v=20250925100448",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status history.\n- Open https://cdn.misoenergy.org/ERAS%20Interconnection%20Requests718481.pdf?v=20250925100448 and go to PDF page 2. The row for project number E0035 reads 'Northern Indiana Public Services Company LLC', status 'Withdrawn', withdrawn date '6/4/2026', in service date '8/1/2028', county 'Porter', point 'Malden 345kV Substation (new)', fuel 'Gas Combined Cycle', and requested 859 MW.\n- The existing Status Detail text was written June 5, 2026, one day after that withdrawal date.\n- Status is not changed here. A withdrawal from the expedited queue is not a cancellation, and I found no NIPSCO statement.",
+     "irp": true
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Backup Power",
+    "Latest Activity"
+   ],
+   "notes": "No permit, commission filing or news was found for Malden beyond the queue entry. Latest Activity is left alone because the newest report, the June 2026 withdrawal, is under a year old."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001094503",
+   "concern_type": "Status",
+   "question": "Is the Malden 859 MW combined cycle still alive after its MISO queue request was withdrawn?",
+   "finding": "MISO's expedited queue list shows request E0035 withdrawn on June 4, 2026. I found no NIPSCO, commission or air permit record for a Malden plant, and no news that explains the withdrawal.",
+   "recommendation": "Keep pre-construction for now and add a Notes line about the withdrawal. Ask the project manager to check MISO's regular queue and NIPSCO's next filing, and move the unit to shelved or cancelled if nothing appears.",
+   "note": "Where to check.\n- https://cdn.misoenergy.org/ERAS%20Interconnection%20Requests718481.pdf?v=20250925100448, PDF page 2, row E0035, columns 'Request Status' and 'Date Withdrawn'. The same row gives 1089.80 MW maximum and 859 MW requested.\n- No IDEM air permit was found for Malden. The permit harvest listed no facility match.\n- Web searches found a third-party queue site that lists the project at 1,089.8 MW and an unresolved status conflict. I did not cite it.\n- NIPSCO's 2024 resource plan at https://www.in.gov/iurc/files/NIPSCO-2024-Integrated-Resource-Plan-Document.pdf is the existing source. I did not re-read it end to end in this pass.",
+   "refs": [
+    "https://cdn.misoenergy.org/ERAS%20Interconnection%20Requests718481.pdf?v=20250925100448"
+   ],
+   "proposed_value": {}
+  },
+  {
+   "gem_unit_id": "G100001094503",
+   "concern_type": "location",
+   "question": "Is the Malden point good enough to leave as approximate?",
+   "finding": "The queue names a new Malden 345 kV substation in Porter County. A place search puts the Malden hamlet 0.2 km from GEM's point.",
+   "recommendation": "Leave the coordinates and the approximate accuracy alone. No parcel or address has been published.",
+   "note": "The queue row at https://cdn.misoenergy.org/ERAS%20Interconnection%20Requests718481.pdf?v=20250925100448 gives only the substation name. The place search returned Malden at 41.37615, -87.02697, which fits GEM's 41.37500, -87.02860. The move would be under 500 m. Backup Power and the equipment maker have no source because no permit or filing exists yet.",
+   "refs": [
+    "https://cdn.misoenergy.org/ERAS%20Interconnection%20Requests718481.pdf?v=20250925100448"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "Northern Indiana Public Service Company LLC",
+   "role": "owner",
+   "lookup_result": "Already the owner on this GEM record, so no new entity was needed."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://cdn.misoenergy.org/ERAS%20Interconnection%20Requests718481.pdf?v=20250925100448",
+   "used_for": [
+    "Status Detail",
+    "qa"
+   ],
+   "outcome": "verified",
+   "note": "Queue list read with pdftotext."
+  },
+  {
+   "url": "https://www.in.gov/iurc/files/NIPSCO-2024-Integrated-Resource-Plan-Document.pdf",
+   "used_for": [
+    "existing source"
+   ],
+   "outcome": "not relevant",
+   "note": "Not re-read in this pass."
+  }
+ ]
+}

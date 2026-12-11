@@ -1,0 +1,80 @@
+{
+ "meta": {
+  "plant_id": "L100000409232",
+  "plant_name": "Mexico power station",
+  "state": "Missouri",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T09:41:39-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000414076",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Is it still operating?\n\n- Source: the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating.\n- Row: Plant 6650, generator 1, status Operating, nameplate 60.7 MW, operating year 1978.\n- The Planned, Retired and Canceled or Postponed sheets hold no row for this plant, so no retirement, planned retirement or mothballing is on file.\n- No owner change was found. The table lists the utility as Union Electric Co - (MO)."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://dnr.mo.gov/sites/dnr/files/vfc/2024/01/main/ameren-missouri-mexico-turbine-op012024-003.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2024/01/main/ameren-missouri-mexico-turbine-op012024-003.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup Power for unit 1.\n\nWhere to find it:\n- the Missouri Department of Natural Resources Part 70 operating permit OP012024-003 issued January 22, 2024"
+    }
+   },
+   "not_found": [],
+   "notes": "Re-checked as operating. Backup Power is no, from the state air permit. No other field was researched, as the brief asked."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026, Operating sheet row read directly."
+  },
+  {
+   "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2024/01/main/ameren-missouri-mexico-turbine-op012024-003.pdf",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "State air permit read with pdftotext; verifier passed on 'peaking'."
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "meta": {
+  "plant_id": "L100000402266",
+  "plant_name": "Desert Star energy center",
+  "state": "Nevada",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T09:05:00-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401792",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This confirms that the unit is still operating.\n\nStatus:\n- Open the EIA monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet.\n- Plant 55077, Desert Star Energy Center, generators ED01 and ED03 read '(OP) Operating'. Generator ED02 reads '(OA) Out of service but expected to return to service in next calendar year'.\n- The three generators add up to 537.3 MW, which matches the 537 MW in GEM.\n- No retirement, mothballing or owner change is shown.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2000,
+       "period": "May",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "The EIA table gives operating month 5 and year 2000 for all three generators."
+      }
+     ]
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:7e36e5fb-0ff0-4e7f-a91f-209fa04ff9f8/original/as/00652-20210927-tsd.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:7e36e5fb-0ff0-4e7f-a91f-209fa04ff9f8/original/as/00652-20210927-tsd.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "This gives a source for the Backup Power value of no.\n\nBackup Power:\n- Open the Clark County technical support document for permit 00652 at https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:7e36e5fb-0ff0-4e7f-a91f-209fa04ff9f8/original/as/00652-20210927-tsd.pdf and go to page 2.\n- The sentence that starts 'The source is a 500 MW natural gas power generating plant' says the plant is a two-on-one combined cycle power plant.\n- The only emergency equipment it lists is one 140 horsepower diesel fire pump and one 44 horsepower emergency generator for the site itself.\n- The plant sells power and has no data center backup fleet, so no is correct. The document does not use the words backup power, so the match is implied."
+    }
+   },
+   "not_found": [
+    "Retired year",
+    "Planned retire"
+   ],
+   "notes": "The unit is still operating according to the October 2026 EIA table. The planned retirement in 2027 is not supported by any document I found, and a question about it is raised."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401792",
+   "concern_type": "Planned retire",
+   "question": "Is the 2027 planned retirement of Desert Star still correct?",
+   "finding": "No source I found says Desert Star will retire in 2027. The October 2026 EIA table lists no planned retirement date. San Diego Gas and Electric testimony from June 2026 says its land lease has been extended to 2045.",
+   "recommendation": "Remove the 2027 planned retirement and keep the plant operating. Ask the project manager to check the timeline entry that holds the 2027 date.",
+   "note": "Planned retirement:\n- Open the EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 55077. The Planned Retirement Year column is blank for ED01, ED02 and ED03.\n\nLand lease:\n- Open the San Diego Gas and Electric 2028 general rate case testimony of Darren Weim, filed in June 2026, at https://www.sdge.com/sites/default/files/regulatory/SDGE-10_Electric_Generation_Darren_Weim_Direct_6156_6157.pdf. On page 7 of the file, footnote 1 reads 'DSEC is located on land leased from the City of Boulder City, NV, pursuant to a lease agreement that has been extended to 2045.' An older filing said the lease ended in 2027, which may be where the 2027 date came from.\n- The same testimony budgets capital work on the plant combustion turbines through 2029, which also points to continued operation.\n\nWhat I could not find: a Nevada or California commission order or a company announcement that retires the plant.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.sdge.com/sites/default/files/regulatory/SDGE-10_Electric_Generation_Darren_Weim_Direct_6156_6157.pdf"
+   ],
+   "proposed_value": {
+    "Planned retire": ""
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read the Operating sheet rows for plant 55077."
+  },
+  {
+   "url": "https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:7e36e5fb-0ff0-4e7f-a91f-209fa04ff9f8/original/as/00652-20210927-tsd.pdf",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Clark County technical support document for permit 00652."
+  },
+  {
+   "url": "https://www.sdge.com/sites/default/files/regulatory/SDGE-10_Electric_Generation_Darren_Weim_Direct_6156_6157.pdf",
+   "used_for": [
+    "Planned retire"
+   ],
+   "outcome": "verified",
+   "note": "San Diego Gas and Electric June 2026 rate case testimony, page 7, footnote 1."
+  },
+  {
+   "url": "https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:b0493c57-2e0c-479f-a002-60e11979fdfe/original/as/00652-20210927-per.pdf",
+   "used_for": [],
+   "outcome": "verified",
+   "note": "Final Title V permit; opens but does not mention retirement."
+  }
+ ]
+}

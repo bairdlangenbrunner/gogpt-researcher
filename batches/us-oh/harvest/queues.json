@@ -1,0 +1,4797 @@
+{
+ "generated": "2026-12-10",
+ "sources": [
+  {
+   "name": "PJM serial queue (A01 through AJ1)",
+   "market": "PJM",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "how": "open XML https://www.pjm.com/pjmfiles/media/planning/queues-data/PlanningQueues.xml, plain GET; 95 Ohio gas, oil or thermal-unknown entries",
+   "reached": true,
+   "rows_read": 9263,
+   "min_rows": 4500,
+   "short": false,
+   "state_rows": 966,
+   "gas_oil": 95,
+   "fuel_unknown": 0
+  },
+  {
+   "name": "PJM cycle queue (Transition Cycle 1 and 2, Cycle 1)",
+   "market": "PJM",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "how": "open XML posted to https://www.pjm.com/m/ProjectTransition/GenerateXMLTransitionProjectsAll with an empty grid filter; 61 Ohio gas, oil or thermal-unknown entries",
+   "reached": true,
+   "rows_read": 1792,
+   "min_rows": 900,
+   "short": false,
+   "state_rows": 213,
+   "gas_oil": 61,
+   "fuel_unknown": 0
+  }
+ ],
+ "entries": [
+  {
+   "source": "PJM",
+   "queue_id": "I02",
+   "project_name": "",
+   "county": "Ashtabula",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 35.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2002-02-15",
+   "in_service": "2007-12-01",
+   "withdrawn": "2003-05-07",
+   "poi": "Erie West-Ashtabula 345kV",
+   "owner": "PENELEC",
+   "note": "Energy MW 35, capacity MW 35",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "P02",
+   "project_name": "",
+   "county": "Muskingum",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 550.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2005-08-25",
+   "in_service": "2007-06-01",
+   "withdrawn": "2006-08-14",
+   "poi": "Ohio Central 138kV",
+   "owner": "AEP",
+   "note": "Energy MW 550, capacity MW 550",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401708",
+     "plant": "Dresden energy facility",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "P44",
+   "project_name": "Columbus Floodwall",
+   "county": "Franklin",
+   "state": "OH",
+   "fuel": "Diesel",
+   "facility_type": "Generation Interconnection",
+   "mw": 7.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2006-01-16",
+   "in_service": "2006-12-31",
+   "withdrawn": "",
+   "poi": "City of Columbus",
+   "owner": "AEP",
+   "note": "Energy MW 7.47, capacity MW 7",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100001083797",
+     "plant": "Amazon Hilliard Data Center power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "P49",
+   "project_name": "Darby Generating Station",
+   "county": "Pickaway",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 9.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2006-01-27",
+   "in_service": "2006-06-01",
+   "withdrawn": "",
+   "poi": "Adkins 345kV",
+   "owner": "Dayton",
+   "note": "Energy MW 9, capacity MW 9",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401548",
+     "plant": "Darby Power power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "P50",
+   "project_name": "Greenville Electric Generating Station",
+   "county": "Darke",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 14.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2006-01-27",
+   "in_service": "2006-06-01",
+   "withdrawn": "",
+   "poi": "Greenville 69kV",
+   "owner": "Dayton",
+   "note": "Energy MW 14, capacity MW 14",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401755",
+     "plant": "Greenville Electric generating station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "Q35",
+   "project_name": "",
+   "county": "Coshocton",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 15.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2006-04-26",
+   "in_service": "2007-06-01",
+   "withdrawn": "2006-11-28",
+   "poi": "N. Coshocton 69kV",
+   "owner": "AEP",
+   "note": "Energy MW 15, capacity MW 15",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "R14",
+   "project_name": "Tait Generating Units 4-7",
+   "county": "Montgomery",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 15.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2006-09-29",
+   "in_service": "2007-05-01",
+   "withdrawn": "",
+   "poi": "Tait 69kV",
+   "owner": "Dayton",
+   "note": "Energy MW 15, capacity MW 15",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402035",
+     "plant": "Tait Electric generating station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "R15",
+   "project_name": "Darby Generation Station Units 1-6",
+   "county": "Pickaway",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 9.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2006-09-29",
+   "in_service": "2007-05-01",
+   "withdrawn": "",
+   "poi": "Adkins 345kV",
+   "owner": "Dayton",
+   "note": "Energy MW 9, capacity MW 9",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401548",
+     "plant": "Darby Power power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "S101",
+   "project_name": "Dresden",
+   "county": "Muskingum",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 580.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2007-07-31",
+   "in_service": "2011-10-22",
+   "withdrawn": "",
+   "poi": "Ohio Central 138kV",
+   "owner": "AEP",
+   "note": "Energy MW 580, capacity MW 580",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401708",
+     "plant": "Dresden energy facility",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "S63",
+   "project_name": "Tait Generating Station",
+   "county": "Montgomery",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 13.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2007-07-05",
+   "in_service": "2007-10-05",
+   "withdrawn": "",
+   "poi": "Tait 69kV",
+   "owner": "Dayton",
+   "note": "Energy MW 13, capacity MW 13",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402035",
+     "plant": "Tait Electric generating station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "T73",
+   "project_name": "Hanging Rock CC2",
+   "county": "Lawrence",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 20.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2007-09-25",
+   "in_service": "2008-06-01",
+   "withdrawn": "",
+   "poi": "Hanging Rock 765kV",
+   "owner": "AEP",
+   "note": "Energy MW 20, capacity MW 20",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401889",
+     "plant": "Hanging Rock energy facility",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "V4-039A_AT3",
+   "project_name": "",
+   "county": "Sandusky",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 22.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2009-12-21",
+   "in_service": "2010-05-01",
+   "withdrawn": "2012-07-27",
+   "poi": "MOABs A16, A17, A18",
+   "owner": "ATSI",
+   "note": "Energy MW 22, capacity MW 22",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401702",
+     "plant": "Fremont energy center",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "W1-058A_DK1",
+   "project_name": "",
+   "county": "Butler",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 134.5,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2010-03-23",
+   "in_service": "2012-09-30",
+   "withdrawn": "2012-07-02",
+   "poi": "AK Steel Middletown-AK Steel 1C 138kV",
+   "owner": "Duke",
+   "note": "Energy MW 134.5, capacity MW 134.5",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402362",
+     "plant": "Dicks Creek power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100000401877",
+     "plant": "Madison power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100000407413",
+     "plant": "Middletown Coke Company power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100000402151",
+     "plant": "Middletown energy center",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100000401880",
+     "plant": "Woodsdale power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "W1-072A_AT5",
+   "project_name": "Troy Energy",
+   "county": "Wood",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 40.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2010-04-26",
+   "in_service": "2014-04-11",
+   "withdrawn": "",
+   "poi": "Lemoyne",
+   "owner": "ATSI",
+   "note": "Energy MW 40, capacity MW 40",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401630",
+     "plant": "Troy Energy power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "W3-128",
+   "project_name": "",
+   "county": "Meigs",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 652.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2010-10-29",
+   "in_service": "2018-12-31",
+   "withdrawn": "2017-05-22",
+   "poi": "Sporn-Waterford 345kV",
+   "owner": "AEP",
+   "note": "Energy MW 652, capacity MW 652",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401633",
+     "plant": "Waterford power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "X1-064A_AT13",
+   "project_name": "",
+   "county": "Summit",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 268.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2011-04-11",
+   "in_service": "2014-01-10",
+   "withdrawn": "2013-01-16",
+   "poi": "Barberton-Star 138kV",
+   "owner": "ATSI",
+   "note": "Energy MW 268, capacity MW 268",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "X3-051",
+   "project_name": "",
+   "county": "Unknown",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 610.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2011-09-27",
+   "in_service": "2017-03-01",
+   "withdrawn": "2016-05-23",
+   "poi": "Flatlick 765kV",
+   "owner": "AEP",
+   "note": "Energy MW 610, capacity MW 610",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "X4-003",
+   "project_name": "",
+   "county": "Washington",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 56.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2011-11-02",
+   "in_service": "2015-03-31",
+   "withdrawn": "2012-11-26",
+   "poi": "Mill Creek-Riverview 138kV",
+   "owner": "AEP",
+   "note": "Energy MW 56, capacity MW 56",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401891",
+     "plant": "Washington energy facility (OH)",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100000401633",
+     "plant": "Waterford power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "Y1-035",
+   "project_name": "",
+   "county": "Lake",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 462.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2012-03-08",
+   "in_service": "2017-06-01",
+   "withdrawn": "2014-07-23",
+   "poi": "Eastlake 138kV",
+   "owner": "ATSI",
+   "note": "Energy MW 462, capacity MW 462",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "Y1-036",
+   "project_name": "",
+   "county": "Lake",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 462.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2012-03-08",
+   "in_service": "2017-06-01",
+   "withdrawn": "2014-07-23",
+   "poi": "Eastlake 345kV",
+   "owner": "ATSI",
+   "note": "Energy MW 462, capacity MW 462",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "Y1-054",
+   "project_name": "Rochelle Plant",
+   "county": "Hamilton",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 20.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2012-04-16",
+   "in_service": "2013-05-30",
+   "withdrawn": "",
+   "poi": "Rochelle 138kV",
+   "owner": "DEOK",
+   "note": "Energy MW 20, capacity MW 0",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000104113",
+     "plant": "Miami Fort Station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "Y1-069",
+   "project_name": "Oregon Energy Center",
+   "county": "Lucas",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 799.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2012-04-27",
+   "in_service": "2017-06-23",
+   "withdrawn": "",
+   "poi": "Bay Shore-Fostoria Central 345kV & Bayshore-Monroe 345kV",
+   "owner": "ATSI",
+   "note": "Energy MW 799, capacity MW 799",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000104100",
+     "plant": "Bay Shore Plant",
+     "how": "point of interconnection or name matches the plant"
+    },
+    {
+     "plant_id": "L100001048132",
+     "plant": "CPV Oregon Energy Center power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "Y2-050",
+   "project_name": "Carroll County Energy LLC",
+   "county": "Carroll",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 672.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2012-08-15",
+   "in_service": "2017-09-25",
+   "withdrawn": "",
+   "poi": "Tidd\u2013Canton Central",
+   "owner": "AEP",
+   "note": "Energy MW 742, capacity MW 672",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401773",
+     "plant": "Carroll County Energy power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "Y2-053",
+   "project_name": "",
+   "county": "Wood",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 35.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2012-08-15",
+   "in_service": "2016-06-01",
+   "withdrawn": "2015-01-06",
+   "poi": "Lemoyne 138kV",
+   "owner": "ATSI",
+   "note": "Energy MW 35, capacity MW 35",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100001080987",
+     "plant": "Apollo Power Generation Facility",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100000401630",
+     "plant": "Troy Energy power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "Y2-085",
+   "project_name": "",
+   "county": "Carroll",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 1050.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2012-10-30",
+   "in_service": "2017-01-01",
+   "withdrawn": "2013-07-03",
+   "poi": "Sammis\u2013Star 345kV",
+   "owner": "ATSI",
+   "note": "Energy MW 1050, capacity MW 1050",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401773",
+     "plant": "Carroll County Energy power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100001062752",
+     "plant": "Chestnut Run Energy power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "Z1-018",
+   "project_name": "",
+   "county": "Defiance",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 591.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2013-05-29",
+   "in_service": "2016-05-15",
+   "withdrawn": "2014-04-01",
+   "poi": "Richland III 138kV",
+   "owner": "ATSI",
+   "note": "Energy MW 591, capacity MW 591",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402249",
+     "plant": "Richland power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "Z1-020",
+   "project_name": "",
+   "county": "Defiance",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 15.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2013-06-04",
+   "in_service": "2014-04-30",
+   "withdrawn": "2014-04-22",
+   "poi": "Richland I 138kV",
+   "owner": "ATSI",
+   "note": "Energy MW 15, capacity MW 15",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402249",
+     "plant": "Richland power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "Z1-021",
+   "project_name": "",
+   "county": "Defiance",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 36.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2013-06-04",
+   "in_service": "2014-04-30",
+   "withdrawn": "2014-04-22",
+   "poi": "Richland II 138kV",
+   "owner": "ATSI",
+   "note": "Energy MW 36, capacity MW 36",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402249",
+     "plant": "Richland power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "Z1-022",
+   "project_name": "",
+   "county": "Defiance",
+   "state": "OH",
+   "fuel": "Oil",
+   "facility_type": "Generation Interconnection",
+   "mw": 5.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2013-06-04",
+   "in_service": "2014-04-30",
+   "withdrawn": "2014-04-01",
+   "poi": "Stryker 138kV",
+   "owner": "ATSI",
+   "note": "Energy MW 5, capacity MW 5",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402249",
+     "plant": "Richland power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "Z1-030",
+   "project_name": "",
+   "county": "Lucas",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 464.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2013-06-24",
+   "in_service": "2017-06-01",
+   "withdrawn": "2014-04-01",
+   "poi": "Bay Shore 138kV",
+   "owner": "ATSI",
+   "note": "Energy MW 464, capacity MW 464",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000104100",
+     "plant": "Bay Shore Plant",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "Z1-034",
+   "project_name": "",
+   "county": "Trumbull",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 217.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2013-07-03",
+   "in_service": "2017-06-01",
+   "withdrawn": "2013-07-31",
+   "poi": "Niles 138kV",
+   "owner": "ATSI",
+   "note": "Energy MW 217, capacity MW 217",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401820",
+     "plant": "Clean Energy Future-Lordstown power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100000408878",
+     "plant": "Trumbull Energy Center power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "Z1-079",
+   "project_name": "Middletown Energy Center",
+   "county": "Butler",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 513.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2013-10-30",
+   "in_service": "2018-02-06",
+   "withdrawn": "",
+   "poi": "Todhunter-Foster 345kV",
+   "owner": "DEOK",
+   "note": "Energy MW 513, capacity MW 513",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402151",
+     "plant": "Middletown energy center",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "Z1-097",
+   "project_name": "Darby Generating Station Unites, 1,2,3,4,5,6",
+   "county": "Madison",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 30.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2013-10-31",
+   "in_service": "2014-12-15",
+   "withdrawn": "",
+   "poi": "Adkins 345kV",
+   "owner": "AEP",
+   "note": "Energy MW 0, capacity MW 30",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401548",
+     "plant": "Darby Power power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "Z2-028",
+   "project_name": "Lordstown Energy Center",
+   "county": "Trumbull",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 800.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2014-02-21",
+   "in_service": "2018-08-15",
+   "withdrawn": "",
+   "poi": "Highland-Sammis 345kV & Highland-Mansfield 345kV",
+   "owner": "ATSI",
+   "note": "Energy MW 800, capacity MW 800",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401820",
+     "plant": "Clean Energy Future-Lordstown power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "Z2-091",
+   "project_name": "",
+   "county": "Butler",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 36.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2014-04-30",
+   "in_service": "2014-12-31",
+   "withdrawn": "2014-05-19",
+   "poi": "Woodsdale Road",
+   "owner": "DEOK",
+   "note": "Energy MW 36, capacity MW 36",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401880",
+     "plant": "Woodsdale power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "Z2-112",
+   "project_name": "",
+   "county": "Washington",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 64.5,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2014-04-30",
+   "in_service": "2015-06-15",
+   "withdrawn": "",
+   "poi": "Waterford 345kV",
+   "owner": "AEP",
+   "note": "Energy MW 97, capacity MW 64.5",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401633",
+     "plant": "Waterford power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AA1-013",
+   "project_name": "Cornu",
+   "county": "Lawrence",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 10.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2014-06-23",
+   "in_service": "2015-11-01",
+   "withdrawn": "",
+   "poi": "Hanging Rock 765kV",
+   "owner": "AEP",
+   "note": "Energy MW 10, capacity MW 10",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401889",
+     "plant": "Hanging Rock energy facility",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AA1-014",
+   "project_name": "Washington Energy Facility",
+   "county": "Washington",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 5.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2014-06-23",
+   "in_service": "2015-11-01",
+   "withdrawn": "",
+   "poi": "Washington 345kV",
+   "owner": "AEP",
+   "note": "Energy MW 5, capacity MW 5",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401891",
+     "plant": "Washington energy facility (OH)",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AA1-056",
+   "project_name": "Oregon Energy Center",
+   "county": "Lucas",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 46.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2014-09-10",
+   "in_service": "2017-06-23",
+   "withdrawn": "",
+   "poi": "Bay Shore-Fostoria 345kV & Bay Shore-Monroe 345kV",
+   "owner": "ATSI",
+   "note": "Energy MW 161, capacity MW 46",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000104100",
+     "plant": "Bay Shore Plant",
+     "how": "point of interconnection or name matches the plant"
+    },
+    {
+     "plant_id": "L100001048132",
+     "plant": "CPV Oregon Energy Center power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AA1-123",
+   "project_name": "South Field Energy Power Plant",
+   "county": "Columbiana",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 1105.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2014-10-31",
+   "in_service": "2021-06-14",
+   "withdrawn": "",
+   "poi": "Highland-Sammis 345kV",
+   "owner": "ATSI",
+   "note": "Energy MW 1152, capacity MW 1105",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402431",
+     "plant": "South Field Energy power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AA1-130",
+   "project_name": "",
+   "county": "Franklin",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 3.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2014-10-31",
+   "in_service": "2015-11-01",
+   "withdrawn": "2016-03-31",
+   "poi": "St. Claire 13kV",
+   "owner": "AEP",
+   "note": "Energy MW 5, capacity MW 3",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100001083797",
+     "plant": "Amazon Hilliard Data Center power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AA2-137",
+   "project_name": "Cornu",
+   "county": "Lawrence",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 45.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2015-04-30",
+   "in_service": "2016-12-02",
+   "withdrawn": "",
+   "poi": "Hanging Rock 765kV - Power Block 1",
+   "owner": "AEP",
+   "note": "Energy MW 45, capacity MW 45",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401889",
+     "plant": "Hanging Rock energy facility",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AA2-138",
+   "project_name": "Cornu",
+   "county": "Lawrence",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 45.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2015-04-30",
+   "in_service": "2016-12-02",
+   "withdrawn": "",
+   "poi": "Hanging Rock 765kV - Power Block 2",
+   "owner": "AEP",
+   "note": "Energy MW 45, capacity MW 45",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401889",
+     "plant": "Hanging Rock energy facility",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AA2-141",
+   "project_name": "Washington Energy Facility",
+   "county": "Washington",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 45.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2015-04-30",
+   "in_service": "2016-12-02",
+   "withdrawn": "",
+   "poi": "Washington 345kV",
+   "owner": "AEP",
+   "note": "Energy MW 45, capacity MW 45",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401891",
+     "plant": "Washington energy facility (OH)",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AB1-015",
+   "project_name": "Warren Natural Gas Generation Faciility",
+   "county": "Trumbull",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 16.5,
+   "status": "Deactivated",
+   "stage": "",
+   "queue_date": "2015-06-16",
+   "in_service": "2016-10-10",
+   "withdrawn": "",
+   "poi": "Evergreen 138kV",
+   "owner": "ATSI",
+   "note": "Energy MW 16.5, capacity MW 0",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401820",
+     "plant": "Clean Energy Future-Lordstown power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100000408878",
+     "plant": "Trumbull Energy Center power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AB1-017",
+   "project_name": "Lordstown Energy Center",
+   "county": "Trumbull",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 64.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2015-06-18",
+   "in_service": "2018-08-11",
+   "withdrawn": "",
+   "poi": "Highland-Sammis 345 kV & Highland-Mansfield 345 kV",
+   "owner": "ATSI",
+   "note": "Energy MW 140, capacity MW 64",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401820",
+     "plant": "Clean Energy Future-Lordstown power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AB1-105",
+   "project_name": "Trumbull Energy Center",
+   "county": "Trumbull",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 850.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2015-10-22",
+   "in_service": "2026-04-15",
+   "withdrawn": "",
+   "poi": "Highland-Hanna 345kV",
+   "owner": "ATSI",
+   "note": "Energy MW 940, capacity MW 850",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000408878",
+     "plant": "Trumbull Energy Center power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AB1-107",
+   "project_name": "Cedar Point Energy Center",
+   "county": "Lucas",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 860.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2015-10-22",
+   "in_service": "2024-11-30",
+   "withdrawn": "2023-09-12",
+   "poi": "Bayshore-GM Powertrain 138 kV & Lallendorf 345kV",
+   "owner": "ATSI",
+   "note": "Energy MW 955, capacity MW 860",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000104100",
+     "plant": "Bay Shore Plant",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AB1-178",
+   "project_name": "",
+   "county": "Columbiana",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 19.9,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2015-10-30",
+   "in_service": "2017-12-01",
+   "withdrawn": "2016-11-09",
+   "poi": "Pidgeon 69kV",
+   "owner": "ATSI",
+   "note": "Energy MW 19.9, capacity MW 19.9",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402431",
+     "plant": "South Field Energy power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AB2-067",
+   "project_name": "Guernsey Power Station",
+   "county": "Guernsey",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 1100.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2016-03-31",
+   "in_service": "2023-04-07",
+   "withdrawn": "",
+   "poi": "Kammer-Vassell 765kV",
+   "owner": "AEP",
+   "note": "Energy MW 1100, capacity MW 1100",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402406",
+     "plant": "Guernsey power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AB2-080",
+   "project_name": "",
+   "county": "Pickaway",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 1200.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2016-04-12",
+   "in_service": "2021-06-01",
+   "withdrawn": "2016-10-04",
+   "poi": "Marysville-Flatlick 765kV",
+   "owner": "AEP",
+   "note": "Energy MW 1200, capacity MW 1200",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401548",
+     "plant": "Darby Power power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100001080986",
+     "plant": "PowerConneX Ashville Energy Center",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AB2-093",
+   "project_name": "Hannibal Port Power Project",
+   "county": "Monroe",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 485.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2016-04-26",
+   "in_service": "2021-06-01",
+   "withdrawn": "",
+   "poi": "Ormet 138kV",
+   "owner": "AEP",
+   "note": "Energy MW 485, capacity MW 485",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402409",
+     "plant": "Long Ridge Energy Terminal Power Plant",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AB2-137",
+   "project_name": "",
+   "county": "Franklin",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 1.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2016-04-29",
+   "in_service": "2017-11-01",
+   "withdrawn": "2016-09-30",
+   "poi": "St. Clair 13.2kV",
+   "owner": "AEP",
+   "note": "Energy MW 4, capacity MW 1",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100001083797",
+     "plant": "Amazon Hilliard Data Center power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AB2-155",
+   "project_name": "",
+   "county": "Defiance",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 25.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2016-04-29",
+   "in_service": "2017-06-01",
+   "withdrawn": "2016-11-04",
+   "poi": "Richland-Stryker",
+   "owner": "ATSI",
+   "note": "Energy MW 25, capacity MW 25",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402249",
+     "plant": "Richland power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AC1-044",
+   "project_name": "Guernsey Power Station",
+   "county": "Guernsey",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 550.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2016-08-31",
+   "in_service": "2022-12-07",
+   "withdrawn": "",
+   "poi": "Kammer-Vassell 765kV",
+   "owner": "AEP",
+   "note": "Energy MW 550, capacity MW 550",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402406",
+     "plant": "Guernsey power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AC1-096",
+   "project_name": "",
+   "county": "Pickaway",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 1277.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2016-10-20",
+   "in_service": "2021-06-01",
+   "withdrawn": "2017-02-23",
+   "poi": "Marysville-Flatlick 765kV",
+   "owner": "AEP",
+   "note": "Energy MW 1277, capacity MW 1277",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401548",
+     "plant": "Darby Power power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100001080986",
+     "plant": "PowerConneX Ashville Energy Center",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AC1-100",
+   "project_name": "Dresden",
+   "county": "Muskingum",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 43.4,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2016-10-24",
+   "in_service": "2017-11-10",
+   "withdrawn": "",
+   "poi": "Ohio Central 138kV",
+   "owner": "AEP",
+   "note": "Energy MW 98, capacity MW 43.4",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401708",
+     "plant": "Dresden energy facility",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AC1-103",
+   "project_name": "Harrison Power Plant",
+   "county": "Harrison",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 1026.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2016-10-25",
+   "in_service": "2024-06-11",
+   "withdrawn": "2022-07-21",
+   "poi": "Nottingham 138kV",
+   "owner": "AEP",
+   "note": "Energy MW 1050, capacity MW 1026",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402395",
+     "plant": "Cadiz power plant",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AC1-181",
+   "project_name": "Richland Power Plant",
+   "county": "Defiance",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 5.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2016-10-31",
+   "in_service": "2018-08-08",
+   "withdrawn": "",
+   "poi": "Richland 138kV",
+   "owner": "ATSI",
+   "note": "Energy MW 5, capacity MW 5",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402249",
+     "plant": "Richland power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AC2-016",
+   "project_name": "Carroll County Energy LLC",
+   "county": "Carroll",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 20.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2017-01-03",
+   "in_service": "2020-02-14",
+   "withdrawn": "",
+   "poi": "Stemple 345kV",
+   "owner": "AEP",
+   "note": "Energy MW 6, capacity MW 20",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401773",
+     "plant": "Carroll County Energy power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AD1-052",
+   "project_name": "Freemont Energy Center",
+   "county": "Sandusky",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 26.3,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2017-08-10",
+   "in_service": "2021-02-24",
+   "withdrawn": "",
+   "poi": "Freemont Energy Center",
+   "owner": "ATSI",
+   "note": "Energy MW 38, capacity MW 26.3",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401702",
+     "plant": "Fremont energy center",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AD1-090",
+   "project_name": "",
+   "county": "Washington",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 1180.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2017-09-18",
+   "in_service": "2022-01-01",
+   "withdrawn": "2019-08-30",
+   "poi": "Muskingum River 345 kV Phase I",
+   "owner": "AEP",
+   "note": "Energy MW 1260, capacity MW 1180",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401891",
+     "plant": "Washington energy facility (OH)",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100000401633",
+     "plant": "Waterford power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AD1-091",
+   "project_name": "",
+   "county": "Washington",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 590.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2017-09-18",
+   "in_service": "2022-01-01",
+   "withdrawn": "2017-11-07",
+   "poi": "Muskingum River 345 kV Phase II",
+   "owner": "AEP",
+   "note": "Energy MW 630, capacity MW 590",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401891",
+     "plant": "Washington energy facility (OH)",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100000401633",
+     "plant": "Waterford power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AD1-118",
+   "project_name": "Troy Energy",
+   "county": "Wood",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 60.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2017-09-27",
+   "in_service": "2022-08-17",
+   "withdrawn": "",
+   "poi": "Lemoyne",
+   "owner": "ATSI",
+   "note": "Energy MW 60, capacity MW 60",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401630",
+     "plant": "Troy Energy power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AD2-005",
+   "project_name": "Harrison Power Plant",
+   "county": "Harrison",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 35.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2017-10-24",
+   "in_service": "2024-06-11",
+   "withdrawn": "2022-07-21",
+   "poi": "Nottingham 138kV",
+   "owner": "AEP",
+   "note": "Energy MW 35, capacity MW 35",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402395",
+     "plant": "Cadiz power plant",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AD2-057",
+   "project_name": "",
+   "county": "Trumbull",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 850.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2018-02-20",
+   "in_service": "2020-10-16",
+   "withdrawn": "2018-09-26",
+   "poi": "Highland-Hanna 345kV",
+   "owner": "ATSI",
+   "note": "Energy MW 940, capacity MW 850",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401820",
+     "plant": "Clean Energy Future-Lordstown power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100000408878",
+     "plant": "Trumbull Energy Center power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AD2-189",
+   "project_name": "Guernsey Power Station",
+   "county": "Guernsey",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 186.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2018-03-30",
+   "in_service": "2023-02-27",
+   "withdrawn": "",
+   "poi": "Kammer-Vassell 765kV",
+   "owner": "AEP",
+   "note": "Energy MW 225, capacity MW 186",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402406",
+     "plant": "Guernsey power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AE1-119",
+   "project_name": "",
+   "county": "Wood",
+   "state": "OH",
+   "fuel": "Natural Gas; Other",
+   "facility_type": "Generation Interconnection",
+   "mw": 550.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2018-09-17",
+   "in_service": "2022-06-01",
+   "withdrawn": "2021-10-27",
+   "poi": "Lemoyne 345 kV",
+   "owner": "ATSI",
+   "note": "Energy MW 550, capacity MW 550",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100001080987",
+     "plant": "Apollo Power Generation Facility",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100000401630",
+     "plant": "Troy Energy power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AE1-213",
+   "project_name": "",
+   "county": "Trumbull",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 1025.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2018-09-26",
+   "in_service": "2023-11-01",
+   "withdrawn": "2018-10-01",
+   "poi": "Highland-Lordstown 1 & 2 345 kV",
+   "owner": "ATSI",
+   "note": "Energy MW 1170, capacity MW 1025",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401820",
+     "plant": "Clean Energy Future-Lordstown power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AE2-013",
+   "project_name": "",
+   "county": "Trumbull",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 1025.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2018-11-12",
+   "in_service": "2023-11-01",
+   "withdrawn": "2019-08-27",
+   "poi": "Highland-Lordstown 345 kV",
+   "owner": "ATSI",
+   "note": "Energy MW 1170, capacity MW 1025",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401820",
+     "plant": "Clean Energy Future-Lordstown power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AE2-296",
+   "project_name": "",
+   "county": "Montgomery",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 104.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2019-03-29",
+   "in_service": "2020-05-01",
+   "withdrawn": "2019-08-20",
+   "poi": "Hutchings West 69 kV",
+   "owner": "Dayton",
+   "note": "Energy MW 104, capacity MW 104",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402035",
+     "plant": "Tait Electric generating station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AE2-315",
+   "project_name": "Yankee 1-7",
+   "county": "Montgomery",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 23.5,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2019-03-29",
+   "in_service": "2022-04-19",
+   "withdrawn": "",
+   "poi": "Yankee Tap 69 kV",
+   "owner": "Dayton",
+   "note": "Energy MW 23.5, capacity MW 23.5",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402035",
+     "plant": "Tait Electric generating station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AF1-189",
+   "project_name": "Niles A CT",
+   "county": "Trumbull",
+   "state": "OH",
+   "fuel": "Oil",
+   "facility_type": "Generation Interconnection",
+   "mw": 1.5,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2019-09-25",
+   "in_service": "2020-07-01",
+   "withdrawn": "",
+   "poi": "Niles CT A 23 kV",
+   "owner": "ATSI",
+   "note": "Energy MW 1.5, capacity MW 1.5",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401820",
+     "plant": "Clean Energy Future-Lordstown power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100000408878",
+     "plant": "Trumbull Energy Center power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AF1-199",
+   "project_name": "Avon Lake Plant",
+   "county": "Lorain",
+   "state": "OH",
+   "fuel": "Oil",
+   "facility_type": "Generation Interconnection",
+   "mw": 4.0,
+   "status": "Deactivated",
+   "stage": "",
+   "queue_date": "2019-09-25",
+   "in_service": "2020-07-01",
+   "withdrawn": "",
+   "poi": "Avon Lake 10 138 kV",
+   "owner": "ATSI",
+   "note": "Energy MW 4, capacity MW 4",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402305",
+     "plant": "FirstEnergy West Lorain power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AF2-004",
+   "project_name": "West Lorain Power Plant 345 kV",
+   "county": "Lorain",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 33.0,
+   "status": "Engineering and Procurement",
+   "stage": "",
+   "queue_date": "2019-10-01",
+   "in_service": "2031-06-01",
+   "withdrawn": "",
+   "poi": "Beaver 345 kV",
+   "owner": "ATSI",
+   "note": "Energy MW 33, capacity MW 33",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402305",
+     "plant": "FirstEnergy West Lorain power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AF2-005",
+   "project_name": "West Lorain 138 kV Power Plant",
+   "county": "Lorain",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 8.0,
+   "status": "Engineering and Procurement",
+   "stage": "",
+   "queue_date": "2019-10-01",
+   "in_service": "2028-12-31",
+   "withdrawn": "",
+   "poi": "Beaver 138 kV",
+   "owner": "ATSI",
+   "note": "Energy MW 8, capacity MW 8",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402305",
+     "plant": "FirstEnergy West Lorain power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AF2-011",
+   "project_name": "",
+   "county": "Montgomery",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 20.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2019-10-11",
+   "in_service": "2020-05-31",
+   "withdrawn": "2020-09-03",
+   "poi": "Tait 69 kV",
+   "owner": "Dayton",
+   "note": "Energy MW 0, capacity MW 20",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402035",
+     "plant": "Tait Electric generating station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AF2-012",
+   "project_name": "",
+   "county": "Montgomery",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 104.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2019-10-11",
+   "in_service": "2021-05-28",
+   "withdrawn": "2020-09-01",
+   "poi": "Tait 69 kV",
+   "owner": "Dayton",
+   "note": "Energy MW 104, capacity MW 104",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402035",
+     "plant": "Tait Electric generating station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AF2-044",
+   "project_name": "Lordstown Energy Center",
+   "county": "Trumbull",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 20.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2019-12-10",
+   "in_service": "2020-10-20",
+   "withdrawn": "",
+   "poi": "Highland-Sammis and Highland-Mansfield 345 kV",
+   "owner": "ATSI",
+   "note": "Energy MW 0, capacity MW 20",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401820",
+     "plant": "Clean Energy Future-Lordstown power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AF2-395",
+   "project_name": "Rolling Hills Generating",
+   "county": "Vinton",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 89.6,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2020-03-31",
+   "in_service": "2023-02-07",
+   "withdrawn": "",
+   "poi": "Flatlick 765 kV",
+   "owner": "AEP",
+   "note": "Energy MW 51.1, capacity MW 89.6",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402255",
+     "plant": "Rolling Hills Generating power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AG1-132",
+   "project_name": "",
+   "county": "Montgomery",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 20.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2020-09-02",
+   "in_service": "2021-06-01",
+   "withdrawn": "2023-10-18",
+   "poi": "Tait 69 kV",
+   "owner": "Dayton",
+   "note": "Energy MW 20, capacity MW 20",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402035",
+     "plant": "Tait Electric generating station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AG1-500",
+   "project_name": "West Lorain Power Plant 345 kV",
+   "county": "Lorain",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 385.5,
+   "status": "Engineering and Procurement",
+   "stage": "",
+   "queue_date": "2020-09-30",
+   "in_service": "2031-06-01",
+   "withdrawn": "",
+   "poi": "Beaver 345 kV",
+   "owner": "ATSI",
+   "note": "Energy MW 406.4, capacity MW 385.5",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402305",
+     "plant": "FirstEnergy West Lorain power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AG1-501",
+   "project_name": "West Lorain 138 kV Power Plant",
+   "county": "Lorain",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 10.0,
+   "status": "Engineering and Procurement",
+   "stage": "",
+   "queue_date": "2020-09-30",
+   "in_service": "2028-12-31",
+   "withdrawn": "",
+   "poi": "Beaver 138 kV",
+   "owner": "ATSI",
+   "note": "Energy MW 11.3, capacity MW 10",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402305",
+     "plant": "FirstEnergy West Lorain power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-680 - moved to TC2",
+   "project_name": "",
+   "county": "Carroll",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 1300.0,
+   "status": "Active",
+   "stage": "",
+   "queue_date": "2025-04-03",
+   "in_service": "2030-05-01",
+   "withdrawn": "",
+   "poi": "Sammis - South Canton 345 kV",
+   "owner": "ATSI",
+   "note": "Energy MW 1300, capacity MW 1300",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401773",
+     "plant": "Carroll County Energy power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100001062752",
+     "plant": "Chestnut Run Energy power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-686 - moved to TC2",
+   "project_name": "",
+   "county": "Lawrence",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 21.0,
+   "status": "Active",
+   "stage": "",
+   "queue_date": "2025-04-03",
+   "in_service": "2027-06-01",
+   "withdrawn": "",
+   "poi": "Hanging Rock 765 kV",
+   "owner": "AEP",
+   "note": "Energy MW 24, capacity MW 21",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401889",
+     "plant": "Hanging Rock energy facility",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-690 - moved to TC2",
+   "project_name": "",
+   "county": "Lucas",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 1440.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2025-04-03",
+   "in_service": "2031-03-01",
+   "withdrawn": "2025-11-18",
+   "poi": "Bay Shore - Lallendorf 345 kV",
+   "owner": "ATSI",
+   "note": "Energy MW 1475, capacity MW 1440",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000104100",
+     "plant": "Bay Shore Plant",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-699 - moved to TC2",
+   "project_name": "",
+   "county": "Columbiana",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 69.0,
+   "status": "Engineering and Procurement",
+   "stage": "",
+   "queue_date": "2025-04-04",
+   "in_service": "2028-06-01",
+   "withdrawn": "",
+   "poi": "Wellsville 345 kV",
+   "owner": "ATSI",
+   "note": "Energy MW 58, capacity MW 69",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402431",
+     "plant": "South Field Energy power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-704 - moved to TC2",
+   "project_name": "",
+   "county": "Monroe",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 20.0,
+   "status": "Active",
+   "stage": "",
+   "queue_date": "2025-04-03",
+   "in_service": "2026-01-31",
+   "withdrawn": "",
+   "poi": "Hannibal 138 kV",
+   "owner": "AEP",
+   "note": "Energy MW 24, capacity MW 20",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402409",
+     "plant": "Long Ridge Energy Terminal Power Plant",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-706 - moved to TC2",
+   "project_name": "",
+   "county": "Trumbull",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 23.823,
+   "status": "Engineering and Procurement",
+   "stage": "",
+   "queue_date": "2025-04-07",
+   "in_service": "2028-06-01",
+   "withdrawn": "",
+   "poi": "Lordstown 345 kV",
+   "owner": "ATSI",
+   "note": "Energy MW 30.453, capacity MW 23.823",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401820",
+     "plant": "Clean Energy Future-Lordstown power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-711 - moved to TC2",
+   "project_name": "",
+   "county": "Wood",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 292.5,
+   "status": "Active",
+   "stage": "",
+   "queue_date": "2025-04-09",
+   "in_service": "2030-05-31",
+   "withdrawn": "",
+   "poi": "Lemoyne 345 kV",
+   "owner": "ATSI",
+   "note": "Energy MW 408.2, capacity MW 292.5",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100001080987",
+     "plant": "Apollo Power Generation Facility",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100000401630",
+     "plant": "Troy Energy power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-719 - moved to TC2",
+   "project_name": "",
+   "county": "Washington",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 21.0,
+   "status": "Engineering and Procurement",
+   "stage": "",
+   "queue_date": "2025-04-03",
+   "in_service": "2028-06-01",
+   "withdrawn": "",
+   "poi": "Beverly 345 kV",
+   "owner": "AEP",
+   "note": "Energy MW 24, capacity MW 21",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401891",
+     "plant": "Washington energy facility (OH)",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100000401633",
+     "plant": "Waterford power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-735 - moved to TC2",
+   "project_name": "",
+   "county": "Defiance",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 55.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2025-04-09",
+   "in_service": "2026-05-01",
+   "withdrawn": "2026-01-13",
+   "poi": "Richland 138 kV",
+   "owner": "ATSI",
+   "note": "Energy MW 19, capacity MW 55",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402249",
+     "plant": "Richland power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH2-106",
+   "project_name": "",
+   "county": "Columbiana",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 69.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2022-02-04",
+   "in_service": "2022-02-28",
+   "withdrawn": "2026-03-23",
+   "poi": "Wellsville 345 kV",
+   "owner": "ATSI",
+   "note": "Energy MW 58, capacity MW 69",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402431",
+     "plant": "South Field Energy power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH2-111",
+   "project_name": "",
+   "county": "Monroe",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 20.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2022-02-19",
+   "in_service": "2022-06-30",
+   "withdrawn": "",
+   "poi": "Hannibal 138 kV",
+   "owner": "AEP",
+   "note": "Energy MW 20, capacity MW 20",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402409",
+     "plant": "Long Ridge Energy Terminal Power Plant",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AJ1-023",
+   "project_name": "",
+   "county": "Trumbull",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 70.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2023-06-30",
+   "in_service": "2024-12-01",
+   "withdrawn": "",
+   "poi": "Trumbull 345 kV",
+   "owner": "ATSI",
+   "note": "Energy MW 70, capacity MW 70",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401820",
+     "plant": "Clean Energy Future-Lordstown power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100000408878",
+     "plant": "Trumbull Energy Center power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-680",
+   "project_name": "",
+   "county": "Carroll",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 1300.0,
+   "status": "Active",
+   "stage": "TC2 / Phase 3",
+   "queue_date": "2025-04-03",
+   "in_service": "2030-05-01",
+   "withdrawn": "",
+   "poi": "Sammis - South Canton 345 kV",
+   "owner": "ATSI",
+   "note": "Developer: Chestnut Run Energy LLC; Energy MW 1300.0, capacity MW 1300.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100001062752",
+     "plant": "Chestnut Run Energy power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-699",
+   "project_name": "Hibbets Mills Road (Southfield)",
+   "county": "Columbiana",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 69.0,
+   "status": "EP",
+   "stage": "TC2 / Final Agreement",
+   "queue_date": "2025-04-04",
+   "in_service": "2027-06-01",
+   "withdrawn": "",
+   "poi": "Wellsville 345 kV",
+   "owner": "ATSI",
+   "note": "Developer: South Field Energy LLC; Energy MW 58.0, capacity MW 69.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402431",
+     "plant": "South Field Energy power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-735",
+   "project_name": "",
+   "county": "Defiance",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 55.0,
+   "status": "Withdrawn",
+   "stage": "TC2 / Decision Point 1",
+   "queue_date": "2025-04-09",
+   "in_service": "2026-05-01",
+   "withdrawn": "2026-01-13",
+   "poi": "Richland 138 kV",
+   "owner": "ATSI",
+   "note": "Developer: Richland-Stryker Generation, LLC; Energy MW 19.0, capacity MW 55.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402249",
+     "plant": "Richland power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-724",
+   "project_name": "",
+   "county": "Harrison",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 650.0,
+   "status": "Withdrawn",
+   "stage": "TC2 / RRI APPLICATION REVIEW",
+   "queue_date": "",
+   "in_service": "2030-05-01",
+   "withdrawn": "2025-05-02",
+   "poi": "Nottingham 138 kV",
+   "owner": "AEP",
+   "note": "Developer: Pogona Power LLC; Energy MW 650.0, capacity MW 650.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402395",
+     "plant": "Cadiz power plant",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-686",
+   "project_name": "",
+   "county": "Lawrence",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 21.0,
+   "status": "Active",
+   "stage": "TC2 / Phase 3",
+   "queue_date": "2025-04-03",
+   "in_service": "2027-06-01",
+   "withdrawn": "",
+   "poi": "Hanging Rock 765 kV",
+   "owner": "AEP",
+   "note": "Developer: Hanging Rock Power Company LLC; Energy MW 24.0, capacity MW 21.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401889",
+     "plant": "Hanging Rock energy facility",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-690",
+   "project_name": "",
+   "county": "Lucas",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 1440.0,
+   "status": "Withdrawn",
+   "stage": "TC2 / Decision Point 1",
+   "queue_date": "2025-04-03",
+   "in_service": "2031-03-01",
+   "withdrawn": "2025-11-18",
+   "poi": "Bay Shore - Lallendorf 345 kV",
+   "owner": "ATSI",
+   "note": "Developer: CPV Oregon, LLC; Energy MW 1475.0, capacity MW 1440.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000104100",
+     "plant": "Bay Shore Plant",
+     "how": "point of interconnection or name matches the plant"
+    },
+    {
+     "plant_id": "L100001048132",
+     "plant": "CPV Oregon Energy Center power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-704",
+   "project_name": "",
+   "county": "Monroe",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 20.0,
+   "status": "Active",
+   "stage": "TC2 / Phase 3",
+   "queue_date": "2025-04-03",
+   "in_service": "2026-01-31",
+   "withdrawn": "",
+   "poi": "Hannibal 138 kV",
+   "owner": "AEP",
+   "note": "Developer: Long Ridge Energy Generation LLC; Energy MW 24.0, capacity MW 20.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402409",
+     "plant": "Long Ridge Energy Terminal Power Plant",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-706",
+   "project_name": "Lordstown Energy Center 1 CC",
+   "county": "Trumbull",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 23.823,
+   "status": "EP",
+   "stage": "TC2 / Final Agreement",
+   "queue_date": "2025-04-07",
+   "in_service": "2027-11-22",
+   "withdrawn": "",
+   "poi": "Lordstown 345 kV",
+   "owner": "ATSI",
+   "note": "Developer: Clean Energy Future - Lordstown, LLC; Energy MW 30.453, capacity MW 23.823",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401820",
+     "plant": "Clean Energy Future-Lordstown power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-719",
+   "project_name": "Washington Energy Facility",
+   "county": "Washington",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 21.0,
+   "status": "EP",
+   "stage": "TC2 / Final Agreement",
+   "queue_date": "2025-04-03",
+   "in_service": "2027-06-01",
+   "withdrawn": "",
+   "poi": "Beverly 345 kV",
+   "owner": "AEP",
+   "note": "Developer: Washington Power Generation LLC; Energy MW 24.0, capacity MW 21.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401891",
+     "plant": "Washington energy facility (OH)",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-711",
+   "project_name": "",
+   "county": "Wood",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 292.5,
+   "status": "Active",
+   "stage": "TC2 / Phase 3",
+   "queue_date": "2025-04-09",
+   "in_service": "2030-05-31",
+   "withdrawn": "",
+   "poi": "Lemoyne 345 kV",
+   "owner": "ATSI",
+   "note": "Developer: Troy Energy, LLC; Energy MW 408.2, capacity MW 292.5",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401630",
+     "plant": "Troy Energy power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1042",
+   "project_name": "",
+   "county": "Trumbull",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 70.0,
+   "status": "Withdrawn",
+   "stage": "C01 / Application Review",
+   "queue_date": "2026-03-27",
+   "in_service": "2026-05-21",
+   "withdrawn": "2026-08-03",
+   "poi": "Trumbull 345 kV",
+   "owner": "ATSI",
+   "note": "Developer: Clean Energy Future-Trumbull, LLC; Energy MW 10.0, capacity MW 70.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401820",
+     "plant": "Clean Energy Future-Lordstown power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1092",
+   "project_name": "",
+   "county": "Fayette",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 1425.0,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-27",
+   "in_service": "2031-06-01",
+   "withdrawn": "",
+   "poi": "Fayette - Atlanta 345 kV",
+   "owner": "DAYTON",
+   "note": "Developer: CPV Walker, LLC; Energy MW 1465.0, capacity MW 1425.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100001083721",
+     "plant": "CPV Walker Energy Center",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1101",
+   "project_name": "",
+   "county": "Butler",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 12.4,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-24",
+   "in_service": "2029-06-01",
+   "withdrawn": "",
+   "poi": "Woodsdale 345 kV",
+   "owner": "DEOK",
+   "note": "Developer: Duke Energy Kentucky, Inc; Energy MW 5.7, capacity MW 12.4",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401880",
+     "plant": "Woodsdale power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1180",
+   "project_name": "",
+   "county": "Fayette",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 500.0,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-27",
+   "in_service": "2028-09-01",
+   "withdrawn": "",
+   "poi": "Fayette 345 kV",
+   "owner": "DAYTON",
+   "note": "Developer: Bluegrass Power Generation LLC; Energy MW 500.0, capacity MW 500.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100001046658",
+     "plant": "Bluegrass power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1217",
+   "project_name": "",
+   "county": "Butler",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 11.2,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-24",
+   "in_service": "2027-06-01",
+   "withdrawn": "",
+   "poi": "Woodsdale 345 kV",
+   "owner": "DEOK",
+   "note": "Developer: Duke Energy Kentucky, Inc; Energy MW 5.7, capacity MW 11.2",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401880",
+     "plant": "Woodsdale power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1218",
+   "project_name": "",
+   "county": "Butler",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 10.5,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-24",
+   "in_service": "2028-06-01",
+   "withdrawn": "",
+   "poi": "Woodsdale 345 kV",
+   "owner": "DEOK",
+   "note": "Developer: Duke Energy Kentucky, Inc; Energy MW 5.7, capacity MW 10.5",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401880",
+     "plant": "Woodsdale power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1220",
+   "project_name": "",
+   "county": "Butler",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 13.6,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-24",
+   "in_service": "2029-06-01",
+   "withdrawn": "",
+   "poi": "Woodsdale 345 kV",
+   "owner": "DEOK",
+   "note": "Developer: Duke Energy Kentucky, Inc; Energy MW 5.7, capacity MW 13.6",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401880",
+     "plant": "Woodsdale power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1221",
+   "project_name": "",
+   "county": "Butler",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 12.8,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-24",
+   "in_service": "2029-06-01",
+   "withdrawn": "",
+   "poi": "Woodsdale 345 kV",
+   "owner": "DEOK",
+   "note": "Developer: Duke Energy Kentucky, Inc; Energy MW 5.7, capacity MW 12.8",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401880",
+     "plant": "Woodsdale power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1222",
+   "project_name": "",
+   "county": "Butler",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 11.8,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-24",
+   "in_service": "2027-06-01",
+   "withdrawn": "",
+   "poi": "Woodsdale 345 kV",
+   "owner": "DEOK",
+   "note": "Developer: Duke Energy Kentucky, Inc; Energy MW 5.7, capacity MW 11.8",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401880",
+     "plant": "Woodsdale power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1308",
+   "project_name": "",
+   "county": "Licking",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 428.588,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-27",
+   "in_service": "2031-06-01",
+   "withdrawn": "",
+   "poi": "Ridgely 138 kV",
+   "owner": "AEP",
+   "note": "Developer: Seminary Ridge Energy Center, LLC; Energy MW 458.078, capacity MW 428.588",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100001083751",
+     "plant": "EdgeConneX New Albany North power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100001083753",
+     "plant": "Neo Power Generation Facility",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100001046579",
+     "plant": "PowerConneX I and II New Albany Energy Center",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100001083725",
+     "plant": "PowerConneX New Albany 3 Energy Center",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100001046650",
+     "plant": "Socrates North Power Generation Project",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100001046651",
+     "plant": "Socrates South Power Generation Project",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1474",
+   "project_name": "",
+   "county": "Columbiana",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 1300.0,
+   "status": "Withdrawn",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-27",
+   "in_service": "2030-08-30",
+   "withdrawn": "2026-09-17",
+   "poi": "Lordstown - Wellsville 345 kV",
+   "owner": "ATSI",
+   "note": "Developer: West Field Energy Center LLC; Energy MW 1300.0, capacity MW 1300.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401820",
+     "plant": "Clean Energy Future-Lordstown power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1487",
+   "project_name": "",
+   "county": "Carroll",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 650.0,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-27",
+   "in_service": "2030-08-30",
+   "withdrawn": "",
+   "poi": "Sammis - South Canton 345 kV",
+   "owner": "ATSI",
+   "note": "Developer: Rolling Hills Energy Center LLC; Energy MW 650.0, capacity MW 650.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402255",
+     "plant": "Rolling Hills Generating power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1491",
+   "project_name": "",
+   "county": "Trumbull",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 22.2,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-27",
+   "in_service": "2028-10-31",
+   "withdrawn": "",
+   "poi": "Lordstown 345 kV",
+   "owner": "ATSI",
+   "note": "Developer: Clean Energy Future - Lordstown, LLC; Energy MW 0.0, capacity MW 22.2",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401820",
+     "plant": "Clean Energy Future-Lordstown power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1492",
+   "project_name": "",
+   "county": "Trumbull",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 260.0,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-27",
+   "in_service": "2031-01-01",
+   "withdrawn": "",
+   "poi": "Lordstown 345 kV",
+   "owner": "ATSI",
+   "note": "Developer: Clean Energy Future - Lordstown, LLC; Energy MW 260.0, capacity MW 260.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401820",
+     "plant": "Clean Energy Future-Lordstown power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1624",
+   "project_name": "",
+   "county": "Erie",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 744.89,
+   "status": "Withdrawn",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-27",
+   "in_service": "2032-06-30",
+   "withdrawn": "2026-09-28",
+   "poi": "Bloomingville - Beaver 345 kV",
+   "owner": "ATSI",
+   "note": "Developer: Avery Point Energy Center LLC; Energy MW 744.89, capacity MW 744.89",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1673",
+   "project_name": "",
+   "county": "Madison",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 2040.0,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-27",
+   "in_service": "2031-04-30",
+   "withdrawn": "",
+   "poi": "Marysville - Flatlick 765 kV",
+   "owner": "AEP",
+   "note": "Developer: Oak Run II Solar Project, LLC; Energy MW 2040.0, capacity MW 2040.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1674",
+   "project_name": "",
+   "county": "Harrison",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 382.0,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-27",
+   "in_service": "2031-04-30",
+   "withdrawn": "",
+   "poi": "Nottingham (05NOTTINGH34) 138 kV",
+   "owner": "AEP",
+   "note": "Developer: Energy Pastures Solar Project, LLC; Energy MW 382.0, capacity MW 382.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402395",
+     "plant": "Cadiz power plant",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1675",
+   "project_name": "",
+   "county": "Harrison",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 382.0,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-27",
+   "in_service": "2031-04-30",
+   "withdrawn": "",
+   "poi": "Nottingham 138 kV",
+   "owner": "AEP",
+   "note": "Developer: Energy Pastures Solar Project, LLC; Energy MW 382.0, capacity MW 382.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402395",
+     "plant": "Cadiz power plant",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1676",
+   "project_name": "",
+   "county": "Harrison",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 382.0,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-27",
+   "in_service": "2031-04-30",
+   "withdrawn": "",
+   "poi": "Nottingham 138 kV",
+   "owner": "AEP",
+   "note": "Developer: Energy Pastures Solar Project, LLC; Energy MW 382.0, capacity MW 382.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402395",
+     "plant": "Cadiz power plant",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1677",
+   "project_name": "",
+   "county": "Harrison",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 382.0,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-27",
+   "in_service": "2031-04-30",
+   "withdrawn": "",
+   "poi": "Nottingham 138 kV",
+   "owner": "AEP",
+   "note": "Developer: Energy Pastures Solar Project, LLC; Energy MW 382.0, capacity MW 382.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402395",
+     "plant": "Cadiz power plant",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1691",
+   "project_name": "",
+   "county": "Seneca",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 150.0,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-25",
+   "in_service": "2030-12-31",
+   "withdrawn": "",
+   "poi": "South Berwick - Fostoria CTL 345 kV",
+   "owner": "AEP",
+   "note": "Developer: RWE Clean Energy Development, LLC; Energy MW 200.0, capacity MW 150.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1703",
+   "project_name": "",
+   "county": "Defiance",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 56.8,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-24",
+   "in_service": "2029-05-31",
+   "withdrawn": "",
+   "poi": "Richland 138 kV",
+   "owner": "ATSI",
+   "note": "Developer: Richland-Stryker Generation, LLC; Energy MW 19.0, capacity MW 56.8",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402249",
+     "plant": "Richland power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1720",
+   "project_name": "",
+   "county": "Harrison",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 382.0,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-27",
+   "in_service": "2031-04-30",
+   "withdrawn": "",
+   "poi": "Nottingham 138 kV",
+   "owner": "AEP",
+   "note": "Developer: Energy Pastures Solar Project, LLC; Energy MW 382.0, capacity MW 382.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402395",
+     "plant": "Cadiz power plant",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1759",
+   "project_name": "",
+   "county": "Wood",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 378.948,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-27",
+   "in_service": "2031-05-31",
+   "withdrawn": "",
+   "poi": "Lemoyne 345 kV",
+   "owner": "ATSI",
+   "note": "Developer: Troy Energy, LLC; Energy MW 300.18, capacity MW 378.948",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401630",
+     "plant": "Troy Energy power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1866",
+   "project_name": "",
+   "county": "Hamilton",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 37.0,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-22",
+   "in_service": "2028-06-10",
+   "withdrawn": "",
+   "poi": "Miami Fort 345 kV",
+   "owner": "DEOK",
+   "note": "Developer: Miami Fort Power Company LLC; Energy MW 37.0, capacity MW 37.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000104113",
+     "plant": "Miami Fort Station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1901",
+   "project_name": "",
+   "county": "Hancock",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 1200.0,
+   "status": "Withdrawn",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-24",
+   "in_service": "2032-06-01",
+   "withdrawn": "2026-09-25",
+   "poi": "Fostoria - S Berwick 345 kV",
+   "owner": "AEP",
+   "note": "Developer: Iron Triangle Energy, LLC; Energy MW 1200.0, capacity MW 1200.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1903",
+   "project_name": "",
+   "county": "Fulton",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 550.2095,
+   "status": "Withdrawn",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-24",
+   "in_service": "2032-06-01",
+   "withdrawn": "2026-09-28",
+   "poi": "Allen Jct - Midway 345 kV",
+   "owner": "ATSI",
+   "note": "Developer: Metamora Energy, LLC; Energy MW 605.0, capacity MW 550.2095",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1948",
+   "project_name": "",
+   "county": "Lucas",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 95.8,
+   "status": "Withdrawn",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-24",
+   "in_service": "2030-12-31",
+   "withdrawn": "2026-08-31",
+   "poi": "Bay Shore 138 kV",
+   "owner": "ATSI",
+   "note": "Developer: Walleye Power, LLC; Energy MW 109.3, capacity MW 95.8",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000104100",
+     "plant": "Bay Shore Plant",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1950",
+   "project_name": "",
+   "county": "Columbiana",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 931.1,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-24",
+   "in_service": "2031-05-31",
+   "withdrawn": "",
+   "poi": "Beaver Valley - Hanna 345 kV & Bruce Mansfield - Hanna 345 kV",
+   "owner": "ATSI",
+   "note": "Developer: Cortex Sycamore, LLC; Energy MW 976.1, capacity MW 931.1",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402431",
+     "plant": "South Field Energy power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1951",
+   "project_name": "",
+   "county": "Columbiana",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 931.1,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-24",
+   "in_service": "2031-05-31",
+   "withdrawn": "",
+   "poi": "Beaver Valley - Hanna 345 kV & Bruce Mansfield - Hanna 345 kV",
+   "owner": "ATSI",
+   "note": "Developer: Cortex Sycamore, LLC; Energy MW 976.1, capacity MW 931.1",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402431",
+     "plant": "South Field Energy power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1953",
+   "project_name": "",
+   "county": "Pickaway",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 931.1,
+   "status": "Withdrawn",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-24",
+   "in_service": "2031-05-31",
+   "withdrawn": "2026-09-28",
+   "poi": "Adkins - Atlanta 345 kV",
+   "owner": "AEP",
+   "note": "Developer: Cortex Sycamore, LLC; Energy MW 976.1, capacity MW 931.1",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401548",
+     "plant": "Darby Power power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100001080986",
+     "plant": "PowerConneX Ashville Energy Center",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1954",
+   "project_name": "",
+   "county": "Muskingum",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 770.0,
+   "status": "Withdrawn",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-25",
+   "in_service": "2031-05-31",
+   "withdrawn": "2026-09-28",
+   "poi": "Muskingum River - Ohio Central 345 kV",
+   "owner": "AEP",
+   "note": "Developer: Cortex Sycamore, LLC; Energy MW 770.0, capacity MW 770.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401708",
+     "plant": "Dresden energy facility",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1964",
+   "project_name": "",
+   "county": "Muskingum",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 931.1,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-26",
+   "in_service": "2031-05-31",
+   "withdrawn": "",
+   "poi": "Guernsey - Vassell 765 kV",
+   "owner": "AEP",
+   "note": "Developer: Cortex Sycamore, LLC; Energy MW 976.1, capacity MW 931.1",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402406",
+     "plant": "Guernsey power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1965",
+   "project_name": "",
+   "county": "Muskingum",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 931.1,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-26",
+   "in_service": "2031-05-31",
+   "withdrawn": "",
+   "poi": "Guernsey - Vassell 765 kV",
+   "owner": "AEP",
+   "note": "Developer: Cortex Sycamore, LLC; Energy MW 976.1, capacity MW 931.1",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402406",
+     "plant": "Guernsey power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1968",
+   "project_name": "",
+   "county": "Wood",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 931.1,
+   "status": "Withdrawn",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-24",
+   "in_service": "2031-05-31",
+   "withdrawn": "2026-09-28",
+   "poi": "Fostoria - Lemoyne 345 kV & Fostoria - Lallendorf 345 kV",
+   "owner": "AEP",
+   "note": "Developer: Cortex Sycamore, LLC; Energy MW 976.1, capacity MW 931.1",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100001080987",
+     "plant": "Apollo Power Generation Facility",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100000401630",
+     "plant": "Troy Energy power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1970",
+   "project_name": "",
+   "county": "Carroll",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 931.1,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-25",
+   "in_service": "2031-05-31",
+   "withdrawn": "",
+   "poi": "Sammis - South Canton 345 kV",
+   "owner": "ATSI",
+   "note": "Developer: Cortex Sycamore, LLC; Energy MW 976.1, capacity MW 931.1",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401773",
+     "plant": "Carroll County Energy power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100001062752",
+     "plant": "Chestnut Run Energy power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1971",
+   "project_name": "",
+   "county": "Carroll",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 875.0,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-26",
+   "in_service": "2031-05-31",
+   "withdrawn": "",
+   "poi": "Sammis - Star 345 kV",
+   "owner": "ATSI",
+   "note": "Developer: Cortex Sycamore, LLC; Energy MW 875.0, capacity MW 875.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401773",
+     "plant": "Carroll County Energy power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100001062752",
+     "plant": "Chestnut Run Energy power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1973",
+   "project_name": "",
+   "county": "Clark",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 931.1,
+   "status": "Withdrawn",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-26",
+   "in_service": "2031-05-31",
+   "withdrawn": "2026-09-28",
+   "poi": "Greene - Madison 345 kV",
+   "owner": "DAYTON",
+   "note": "Developer: Cortex Sycamore, LLC; Energy MW 976.1, capacity MW 931.1",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1974",
+   "project_name": "",
+   "county": "Clark",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 931.1,
+   "status": "Withdrawn",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-26",
+   "in_service": "2031-05-31",
+   "withdrawn": "2026-09-28",
+   "poi": "Greene - Madison 345 kV",
+   "owner": "DAYTON",
+   "note": "Developer: Cortex Sycamore, LLC; Energy MW 976.1, capacity MW 931.1",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1977",
+   "project_name": "",
+   "county": "Perry",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 931.1,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-25",
+   "in_service": "2031-05-31",
+   "withdrawn": "",
+   "poi": "Muskingum River - W. Millersport #1 & #2 345 kV",
+   "owner": "AEP",
+   "note": "Developer: Cortex Sycamore, LLC; Energy MW 976.1, capacity MW 931.1",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100001048117",
+     "plant": "Millersport Energy Center",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1978",
+   "project_name": "",
+   "county": "Perry",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 931.1,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-25",
+   "in_service": "2031-05-31",
+   "withdrawn": "",
+   "poi": "Muskingum River - W. Millersport #1 & #2 345 kV",
+   "owner": "AEP",
+   "note": "Developer: Cortex Sycamore, LLC; Energy MW 976.1, capacity MW 931.1",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100001048117",
+     "plant": "Millersport Energy Center",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-2024",
+   "project_name": "",
+   "county": "Perry",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 250.0,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-25",
+   "in_service": "2031-05-31",
+   "withdrawn": "",
+   "poi": "Junction City 138 kV",
+   "owner": "AEP",
+   "note": "Developer: Cortex Sycamore, LLC; Energy MW 250.0, capacity MW 250.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-2029",
+   "project_name": "",
+   "county": "Paulding",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 289.3,
+   "status": "Withdrawn",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-25",
+   "in_service": "2031-05-31",
+   "withdrawn": "2026-09-28",
+   "poi": "Haviland - Timber Switch 138 kV & Logtown - North Delphos 138 kV",
+   "owner": "AEP",
+   "note": "Developer: Cortex Sycamore, LLC; Energy MW 300.0, capacity MW 289.3",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-2045",
+   "project_name": "",
+   "county": "Vinton",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 624.5,
+   "status": "Withdrawn",
+   "stage": "C01 / Application Review",
+   "queue_date": "2026-04-27",
+   "in_service": "2031-06-06",
+   "withdrawn": "2026-08-03",
+   "poi": "Flatlick 765 kV",
+   "owner": "AEP",
+   "note": "Developer: Rolling Hills Generating, LLC; Energy MW 505.5, capacity MW 624.5",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402255",
+     "plant": "Rolling Hills Generating power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-2114",
+   "project_name": "",
+   "county": "Jefferson",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 850.0,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-27",
+   "in_service": "2033-03-31",
+   "withdrawn": "",
+   "poi": "Sammis - Star 345 kV",
+   "owner": "ATSI",
+   "note": "Developer: Tenaska Power Generation, LLC; Energy MW 850.0, capacity MW 850.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-2121",
+   "project_name": "",
+   "county": "Jefferson",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 850.0,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-27",
+   "in_service": "2033-03-31",
+   "withdrawn": "",
+   "poi": "Sammis - Star 345 kV",
+   "owner": "ATSI",
+   "note": "Developer: Tenaska Power Generation, LLC; Energy MW 850.0, capacity MW 850.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-2182",
+   "project_name": "",
+   "county": "lorain",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 173.5,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-27",
+   "in_service": "2032-05-01",
+   "withdrawn": "",
+   "poi": "Beaver 138 kV",
+   "owner": "ATSI",
+   "note": "Developer: Vermillion Power, L.L.C.; Energy MW 170.3, capacity MW 173.5",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402305",
+     "plant": "FirstEnergy West Lorain power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-2183",
+   "project_name": "",
+   "county": "Lorain",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 700.0,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-27",
+   "in_service": "2032-05-01",
+   "withdrawn": "",
+   "poi": "Beaver 138 kV",
+   "owner": "ATSI",
+   "note": "Developer: Vermillion Power, L.L.C.; Energy MW 700.0, capacity MW 700.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402305",
+     "plant": "FirstEnergy West Lorain power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-2185",
+   "project_name": "",
+   "county": "Clermont",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 692.3,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-27",
+   "in_service": "2031-06-01",
+   "withdrawn": "",
+   "poi": "Zimmer 345 kV",
+   "owner": "DEOK",
+   "note": "Developer: Zimmer BESS LLC; Energy MW 800.0, capacity MW 692.3",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-2186",
+   "project_name": "",
+   "county": "Butler",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 24.0,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-27",
+   "in_service": "2030-10-31",
+   "withdrawn": "",
+   "poi": "Garver 345 kV",
+   "owner": "DEOK",
+   "note": "Developer: Ohio Power Partners, LLC; Energy MW 4.0, capacity MW 24.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402362",
+     "plant": "Dicks Creek power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100000401877",
+     "plant": "Madison power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100000407413",
+     "plant": "Middletown Coke Company power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100000402151",
+     "plant": "Middletown energy center",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100000401880",
+     "plant": "Woodsdale power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-2246",
+   "project_name": "",
+   "county": "Fairfield",
+   "state": "OH",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 1300.0,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-27",
+   "in_service": "2029-04-01",
+   "withdrawn": "",
+   "poi": "W. Millersport 345 kV",
+   "owner": "AEP",
+   "note": "Developer: Anchor Power and Energy Solutions, LLC; Energy MW 1300.0, capacity MW 0.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100001048117",
+     "plant": "Millersport Energy Center",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  }
+ ],
+ "by_plant": {
+  "L100001083797": [
+   "P44",
+   "AA1-130",
+   "AB2-137"
+  ],
+  "L100001080987": [
+   "Y2-053",
+   "AE1-119",
+   "AH1-711 - moved to TC2",
+   "C01-1968"
+  ],
+  "L100000409224": [],
+  "L100000104100": [
+   "Y1-069",
+   "Z1-030",
+   "AA1-056",
+   "AB1-107",
+   "AH1-690 - moved to TC2",
+   "AH1-690",
+   "C01-1948"
+  ],
+  "L100001046658": [
+   "C01-1180"
+  ],
+  "L100001048132": [
+   "Y1-069",
+   "AA1-056",
+   "AH1-690"
+  ],
+  "L100001083721": [
+   "C01-1092"
+  ],
+  "L100000402395": [
+   "AC1-103",
+   "AD2-005",
+   "AH1-724",
+   "C01-1674",
+   "C01-1675",
+   "C01-1676",
+   "C01-1677",
+   "C01-1720"
+  ],
+  "L100000401773": [
+   "Y2-050",
+   "Y2-085",
+   "AC2-016",
+   "AH1-680 - moved to TC2",
+   "C01-1970",
+   "C01-1971"
+  ],
+  "L100001062752": [
+   "Y2-085",
+   "AH1-680 - moved to TC2",
+   "AH1-680",
+   "C01-1970",
+   "C01-1971"
+  ],
+  "L100000401820": [
+   "Z1-034",
+   "Z2-028",
+   "AB1-015",
+   "AB1-017",
+   "AD2-057",
+   "AE1-213",
+   "AE2-013",
+   "AF1-189",
+   "AF2-044",
+   "AH1-706 - moved to TC2",
+   "AJ1-023",
+   "AH1-706",
+   "C01-1042",
+   "C01-1474",
+   "C01-1491",
+   "C01-1492"
+  ],
+  "L100000401548": [
+   "P49",
+   "R15",
+   "Z1-097",
+   "AB2-080",
+   "AC1-096",
+   "C01-1953"
+  ],
+  "L100000402362": [
+   "W1-058A_DK1",
+   "C01-2186"
+  ],
+  "L100000401708": [
+   "P02",
+   "S101",
+   "AC1-100",
+   "C01-1954"
+  ],
+  "L100001083751": [
+   "C01-1308"
+  ],
+  "L100001083782": [],
+  "L100000402305": [
+   "AF1-199",
+   "AF2-004",
+   "AF2-005",
+   "AG1-500",
+   "AG1-501",
+   "C01-2182",
+   "C01-2183"
+  ],
+  "L100000401702": [
+   "V4-039A_AT3",
+   "AD1-052"
+  ],
+  "L100000401755": [
+   "P50"
+  ],
+  "L100000402406": [
+   "AB2-067",
+   "AC1-044",
+   "AD2-189",
+   "C01-1964",
+   "C01-1965"
+  ],
+  "L100000104108": [],
+  "L100000401889": [
+   "T73",
+   "AA1-013",
+   "AA2-137",
+   "AA2-138",
+   "AH1-686 - moved to TC2",
+   "AH1-686"
+  ],
+  "L100000409217": [],
+  "L100000402409": [
+   "AB2-093",
+   "AH1-704 - moved to TC2",
+   "AH2-111",
+   "AH1-704"
+  ],
+  "L100000401877": [
+   "W1-058A_DK1",
+   "C01-2186"
+  ],
+  "L100000104113": [
+   "Y1-054",
+   "C01-1866"
+  ],
+  "L100000407413": [
+   "W1-058A_DK1",
+   "C01-2186"
+  ],
+  "L100000402151": [
+   "W1-058A_DK1",
+   "Z1-079",
+   "C01-2186"
+  ],
+  "L100001048117": [
+   "C01-1977",
+   "C01-1978",
+   "C01-2246"
+  ],
+  "L100001083753": [
+   "C01-1308"
+  ],
+  "L100001023662": [],
+  "L100000402177": [],
+  "L100001083723": [],
+  "L100001083783": [],
+  "L100001080986": [
+   "AB2-080",
+   "AC1-096",
+   "C01-1953"
+  ],
+  "L100001046579": [
+   "C01-1308"
+  ],
+  "L100001083725": [
+   "C01-1308"
+  ],
+  "L100000402249": [
+   "Z1-018",
+   "Z1-020",
+   "Z1-021",
+   "Z1-022",
+   "AB2-155",
+   "AC1-181",
+   "AH1-735 - moved to TC2",
+   "AH1-735",
+   "C01-1703"
+  ],
+  "L100000401756": [],
+  "L100000402255": [
+   "AF2-395",
+   "C01-1487",
+   "C01-2045"
+  ],
+  "L100001046650": [
+   "C01-1308"
+  ],
+  "L100001046651": [
+   "C01-1308"
+  ],
+  "L100000402431": [
+   "AA1-123",
+   "AB1-178",
+   "AH1-699 - moved to TC2",
+   "AH2-106",
+   "AH1-699",
+   "C01-1950",
+   "C01-1951"
+  ],
+  "L100000402035": [
+   "R14",
+   "S63",
+   "AE2-296",
+   "AE2-315",
+   "AF2-011",
+   "AF2-012",
+   "AG1-132"
+  ],
+  "L100000401630": [
+   "W1-072A_AT5",
+   "Y2-053",
+   "AD1-118",
+   "AE1-119",
+   "AH1-711 - moved to TC2",
+   "AH1-711",
+   "C01-1759",
+   "C01-1968"
+  ],
+  "L100000408878": [
+   "Z1-034",
+   "AB1-015",
+   "AB1-105",
+   "AD2-057",
+   "AF1-189",
+   "AJ1-023"
+  ],
+  "L100000401891": [
+   "X4-003",
+   "AA1-014",
+   "AA2-141",
+   "AD1-090",
+   "AD1-091",
+   "AH1-719 - moved to TC2",
+   "AH1-719"
+  ],
+  "L100000401633": [
+   "W3-128",
+   "X4-003",
+   "Z2-112",
+   "AD1-090",
+   "AD1-091",
+   "AH1-719 - moved to TC2"
+  ],
+  "L100000401880": [
+   "W1-058A_DK1",
+   "Z2-091",
+   "C01-1101",
+   "C01-1217",
+   "C01-1218",
+   "C01-1220",
+   "C01-1221",
+   "C01-1222",
+   "C01-2186"
+  ]
+ },
+ "unmatched_gas_oil": [
+  "I02",
+  "Q35",
+  "X1-064A_AT13",
+  "X3-051",
+  "Y1-035",
+  "Y1-036",
+  "C01-1624",
+  "C01-1673",
+  "C01-1691",
+  "C01-1901",
+  "C01-1903",
+  "C01-1973",
+  "C01-1974",
+  "C01-2024",
+  "C01-2029",
+  "C01-2114",
+  "C01-2121",
+  "C01-2185"
+ ],
+ "hidden_fuel_leads": [],
+ "needs_answer": [
+  "PJM AG1-500",
+  "PJM AH1-680 - moved to TC2",
+  "PJM AH1-699 - moved to TC2",
+  "PJM AH1-711 - moved to TC2",
+  "PJM AH1-680",
+  "PJM AH1-699",
+  "PJM AH1-711",
+  "PJM C01-1092",
+  "PJM C01-1180",
+  "PJM C01-1308",
+  "PJM C01-1487",
+  "PJM C01-1492",
+  "PJM C01-1673",
+  "PJM C01-1674",
+  "PJM C01-1675",
+  "PJM C01-1676",
+  "PJM C01-1677",
+  "PJM C01-1691",
+  "PJM C01-1703",
+  "PJM C01-1720",
+  "PJM C01-1759",
+  "PJM C01-1950",
+  "PJM C01-1951",
+  "PJM C01-1964",
+  "PJM C01-1965",
+  "PJM C01-1970",
+  "PJM C01-1971",
+  "PJM C01-1977",
+  "PJM C01-1978",
+  "PJM C01-2024",
+  "PJM C01-2114",
+  "PJM C01-2121",
+  "PJM C01-2182",
+  "PJM C01-2183",
+  "PJM C01-2185",
+  "PJM C01-2246"
+ ]
+}

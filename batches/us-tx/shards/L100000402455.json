@@ -1,0 +1,87 @@
+{
+ "meta": {
+  "plant_id": "L100000402455",
+  "plant_name": "BASF Freeport Works power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T10:47:53-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403898",
+   "unit_name": "GEN1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 55311, generator GEN1, status OP, nameplate 81.0 MW, gas turbine, natural gas, operating May 1999. The status column reads '(OP) Operating' and no planned retirement year is given. This confirms the unit is still operating and that no retirement, mothballing or planned retirement is listed."
+    },
+    "Capacity (MW)": {
+     "value": "81.0",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "On the same sheet, plant 55311 generator GEN1 shows a nameplate of 81.0 MW. This matches the tracker value."
+    }
+   },
+   "not_found": [
+    "Backup Power: no document found that states a value; the EIA table has no backup field and no owner page or air permit was opened for this check"
+   ],
+   "notes": "The EIA table for October 2026 lists this unit as operating with no planned retirement."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000403898",
+   "concern_type": "scope",
+   "question": "Should BASF Freeport's 11.7 MW waste heat steam unit GEN2 be added?",
+   "finding": "The EIA table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet) lists plant 55311 generator GEN2 as a 11.7 MW steam turbine burning waste heat, operating since June 1999. The tracker has only GEN1.",
+   "recommendation": "Leave it out, because it burns waste heat rather than gas or oil and is far under the threshold.",
+   "note": "The brief's ERCOT queue entries 26INR0408, 27INR0095 and 30INR0073 (204.71 MW, 311.0 MW and 311.0 MW gas) are listed for this plant, but their interconnection points are at Nash, WA Parish and a TNMP substation, none confirmed near Freeport. I did not link them to this plant. The registry table at scopes/us-tx/work/permits/_rn_table.md found no regulated entity number for this plant, and the state agency sites were down on December 10, 2026.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Loaded and read with python; Operating sheet rows for plant 4939."
+  }
+ ]
+}

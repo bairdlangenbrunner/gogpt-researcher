@@ -1,0 +1,216 @@
+{
+ "meta": {
+  "plant_id": "L100001023583",
+  "plant_name": "Turney Energy Center power station",
+  "state": "Missouri",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:30:00-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001028192",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "construction",
+     "refs": [
+      "https://www.aeci.org/turneyenergycenter",
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.aeci.org/turneyenergycenter",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "This confirms the current status. The Associated Electric Cooperative project page at https://www.aeci.org/turneyenergycenter says in its first paragraph: 'The all-new Turney Energy Center, under construction by Associated Electric Cooperative'.\n\nEIA check:\n- Open the EIA-860M monthly generator file for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Planned sheet. Plant 67263, Turney Energy Center, generator TN1 has status 'Under construction, less than or equal to 50 percent complete', nameplate 419.0 MW, planned operation September 2027, Natural Gas Fired Combustion Turbine.\n\nEIP and Sierra Club:\n- The EIP Oil and Gas Watch page lists the plant as proposed and a Sierra Club list shows planned. Both are older than the owner's own statement and the EIA file, which both say under construction. I could not load the EIP page, so I did not cite it. The Sierra Club list is not cited.",
+     "milestones": [
+      {
+       "status": "construction",
+       "year": 2026,
+       "period": "",
+       "period_note": "The owner's page and the EIA file for October 2026 are the earliest reports I found of work under way. The EIA file says construction is at most half complete. No start-of-work date was found.",
+       "sources": [
+        "https://www.aeci.org/turneyenergycenter"
+       ],
+       "note": "The owner says the plant is under construction."
+      }
+     ]
+    },
+    "Capacity (MW)": {
+     "value": "419.0",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Capacity matches the nameplate.\n\nWhere to find it:\n- Open the EIA-860M monthly generator file for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Planned sheet. Plant 67263, Turney Energy Center, generator TN1 has status 'Under construction, less than or equal to 50 percent complete', nameplate 419.0 MW, planned operation September 2027, Natural Gas Fired Combustion Turbine.\n- The air permit at https://dnr.mo.gov/sites/dnr/files/vfc/2025/05/main/aeci-turney-052025-007.pdf (page 3, summary) says 'one 420-megawatt (3,870 MMBtu/hr) simple-cycle combustion turbine'. The owner's page gives net output of 420 to 445 MW. We keep the EIA nameplate of 419.0 MW, the figure already in GEM. This is the replacement source for the dead Associated Electric Cooperative resources link."
+    },
+    "Fuel": {
+     "value": "fossil gas: natural gas, fossil liquids: fuel oil, other: hydrogen (unknown) [30%]",
+     "refs": [
+      "https://www.aeci.org/turneyenergycenter",
+      "https://dnr.mo.gov/sites/dnr/files/vfc/2025/05/main/aeci-turney-052025-007.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.aeci.org/turneyenergycenter",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2025/05/main/aeci-turney-052025-007.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Fuel matches.\n\nWhere to find it:\n- The owner's page at https://www.aeci.org/turneyenergycenter says under Fast Facts: 'Unit can burn fuel oil and blend up to 30% hydrogen', and calls the plant 'a natural gas peaking unit'.\n- The air permit at https://dnr.mo.gov/sites/dnr/files/vfc/2025/05/main/aeci-turney-052025-007.pdf says the turbine fires 'either natural gas or fuel oil' (page 12, fuel condition). This is the replacement source for the dead resources link."
+    },
+    "Start year": {
+     "value": "2027",
+     "refs": [
+      "https://www.aeci.org/turneyenergycenter",
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.aeci.org/turneyenergycenter",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Start year matches.\n\nWhere to find it:\n- The owner's page at https://www.aeci.org/turneyenergycenter says under Fast Facts: 'Energy center online in 2027'.\n- Open the EIA-860M monthly generator file for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Planned sheet. Plant 67263, Turney Energy Center, generator TN1 has status 'Under construction, less than or equal to 50 percent complete', nameplate 419.0 MW, planned operation September 2027, Natural Gas Fired Combustion Turbine.\n- The year 2027 was reported in 2026, so a human adds a new scheduled event with Event Year 2027 and Source Year 2026 only if one is missing."
+    },
+    "Owner(s)": {
+     "value": "Associated Electric Cooperative Inc [100%]",
+     "refs": [
+      "https://www.aeci.org/turneyenergycenter"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.aeci.org/turneyenergycenter",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Owner matches. The owner's page at https://www.aeci.org/turneyenergycenter says in the FAQ: 'Who is developing this project? Associated Electric Cooperative, headquartered in Springfield, Missouri.' The EIA file for October 2026 lists the entity as Associated Electric Coop, Inc. This is the replacement source for the dead resources link."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.aeci.org/turneyenergycenter"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.aeci.org/turneyenergycenter",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup Power stays no. The owner's page at https://www.aeci.org/turneyenergycenter says in its FAQ: 'This project is a natural gas peaking unit, which will not run all the time and is available to quick-start and run on-demand during periods of peak energy use'. That is grid peaking duty, not backup for a single site. The air permit at https://dnr.mo.gov/sites/dnr/files/vfc/2025/05/main/aeci-turney-052025-007.pdf also lists a separate 2,346 horsepower diesel emergency generator for the plant's own use, which is not this unit."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Latest Activity"
+   ],
+   "notes": "Everything checks out against Amalia Llano's values. The 2025 air permit and the owner's page do not name the turbine maker, so the Siemens Energy 9000HL entry has no new source. Latest Activity is left alone because the EIA file for October 2026 shows the plant under construction."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.aeci.org/turneyenergycenter",
+   "used_for": [
+    "Status",
+    "Fuel",
+    "Start year",
+    "Owner(s)",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Owner project page, loaded and checked."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "EIA Excel file read directly."
+  },
+  {
+   "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2025/05/main/aeci-turney-052025-007.pdf",
+   "used_for": [
+    "Capacity (MW)",
+    "Fuel"
+   ],
+   "outcome": "verified",
+   "note": "Missouri air permit 052025-007."
+  },
+  {
+   "url": "https://www.aeci.org/resources/natural-gas/turney/",
+   "used_for": [
+    "Fuel",
+    "Capacity (MW)"
+   ],
+   "outcome": "dead",
+   "note": "Returns 404. The saved copy from January 2025 lacks the values. The owner's current project page replaces it."
+  },
+  {
+   "url": "https://oilandgaswatch.org/facility/rec_d4f1u68q7easr8ra1ga0",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "failed",
+   "note": "The verifier did not find the plant name. A real-browser load was still running when I finished, so this page is unread."
+  }
+ ]
+}

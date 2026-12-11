@@ -1,0 +1,307 @@
+[
+ {
+  "id": "doh-cab-notices",
+  "role": "permit_notices",
+  "name": "Hawaii DOH Clean Air Branch public notices (draft covered source permits in comment, with Administrative Records)",
+  "url": "https://health.hawaii.gov/cab/public-notices/",
+  "what": "The table of draft covered source permits now in a comment period with the permit number, applicant, equipment, site, closing date and the Administrative Record PDF (draft permit, permit review, public notice). Read by scopes/us-hi/harvest_permits.py. Open notices only; older records come from doh-admin-records.",
+  "proof": {
+   "kind": "html",
+   "expect": "Administrative Record"
+  }
+ },
+ {
+  "id": "doh-cab-permit-record",
+  "role": "permit_record",
+  "name": "Hawaii DOH Clean Air Branch covered source permit record (the permit system for every GEM plant and lead)",
+  "url": "https://health.hawaii.gov/cab/greenhouse-gas-ghg-permits/",
+  "what": "The Clean Air Branch issues every covered source (Title V) and noncovered source permit in Hawaii and posts no searchable permit list. The record is read as: the public notices page and every older Administrative Record (harvest_permits.py reads both and searches them by name for every GEM plant and every lead), the Greenhouse Gas permits page (the 2020 permit changes that cap emissions at Kahe, Waiau, Campbell Industrial Park, Kalaeloa, Maalaea, Keahole and Hamakua), the annual Campbell Industrial Park and Kahe Valley reports (doh-cip-reports) and the ePermit system (doh-epermit). A data center engine fleet at 50 MW summed needs a covered source or noncovered source permit and shows here first.",
+  "proof": {
+   "kind": "html",
+   "expect": "Greenhouse Gas"
+  },
+  "gap": "DOH posts no permit search, so a permit that never went to public comment (a noncovered source permit, a small engine fleet) is not online except in the ePermit system, which answered 503 on 2026-12-10; a person asks the Clean Air Branch records office for any plant whose permit is not in the Administrative Records."
+ },
+ {
+  "id": "doh-admin-records",
+  "role": "permit_record",
+  "name": "Hawaii DOH Administrative Record PDFs filed since 2020 (listed through the Wayback Machine CDX)",
+  "url": "https://web.archive.org/cdx/search/cdx?url=health.hawaii.gov/cab/files/&matchType=prefix&output=json&fl=timestamp,original&filter=original:.*Admin.*&collapse=urlkey&limit=50",
+  "what": "Every Administrative Record PDF the Clean Air Branch filed under health.hawaii.gov/cab/files/<year>/<month>/ and that the Wayback Machine saved, listed by the CDX interface. harvest_permits.py lists those from the --since year, reads the PDFs and searches each by name for every GEM plant and every lead. This is the only list of past notices because the DOH page shows open ones.",
+  "proof": {
+   "kind": "json"
+  },
+  "human_wall": "The Wayback CDX interface answered 200 at 2026-12-10 morning and 503 on the access check later the same day (rate limit or maintenance); harvest_permits.py retries it three times with growing waits. If it still fails at run time, a person opens https://web.archive.org/web/*/health.hawaii.gov/cab/files/* in a browser, filters for Admin-Record, and sends the list of files filed from 2024 on."
+ },
+ {
+  "id": "doh-epermit",
+  "role": "permit_record",
+  "name": "Hawaii DOH e-Permitting System (eHawaii ePermit, covered and noncovered source applications)",
+  "url": "https://eha-cloud.doh.hawaii.gov/epermit/",
+  "what": "The Environmental Health Administration's online permit system. Searched by name for every GEM plant and every lead when it answers; harvest_permits.py does not read it because the site was down.",
+  "proof": {
+   "kind": "html"
+  },
+  "human_wall": "eha-cloud.doh.hawaii.gov answered 503 Service Unavailable from this network on 2026-12-10 (curl, the fetch ladder and a Wayback lookup, which holds only the sign-in page). A person opens the ePermit site from a browser when it is up, searches the facility names Kahe, Waiau, Campbell, Kalaeloa, Maalaea, Keahole, Hamakua, Port Allen and any data center, and saves what turns up."
+ },
+ {
+  "id": "doh-cip-reports",
+  "name": "Hawaii DOH Annual Reports on Campbell Industrial Park and Kahe Valley air emissions",
+  "url": "https://health.hawaii.gov/cab/files/2026/05/2025-CIP-Report_5-2026.pdf",
+  "what": "The Clean Air Branch's yearly report on the major sources at Campbell Industrial Park and Kahe Valley (Kahe, Campbell Industrial Park, Kalaeloa, Par Hawaii and others) with each unit's permit and emissions. Read for unit lists and permit numbers.",
+  "proof": {
+   "kind": "pdf"
+  }
+ },
+ {
+  "id": "ten-bulletin",
+  "role": "permit_notices",
+  "name": "The Environmental Notice (HRS chapter 343 bulletin, semimonthly, Office of Planning and Sustainable Development)",
+  "url": "https://files.hawaii.gov/dbedt/erp/The_Environmental_Notice/2026-11-23-TEN.pdf",
+  "what": "Issues are PDFs at files.hawaii.gov/dbedt/erp/The_Environmental_Notice/<yyyy-mm-dd>-TEN.pdf dated the 8th and 23rd. A power plant, repowering, fuel terminal or data center that uses state or county land or funds, a shoreline area or conservation land files an environmental assessment announced there, months before the air permit. harvest_permits.py reads every issue since --since and keeps the entries that name generation, engines, fuel or a data center.",
+  "proof": {
+   "kind": "pdf"
+  }
+ },
+ {
+  "id": "epa-echo",
+  "name": "EPA ECHO air facilities, Hawaii electric power (SIC 4911)",
+  "url": "https://echodata.epa.gov/echo/air_rest_services.get_facilities?output=JSON&p_st=HI&p_sic=4911&p_act=Y",
+  "what": "Cross-check list of air facilities with IDs and coordinates, read by harvest_permits.py for facilities with no GEM match.",
+  "proof": {
+   "kind": "json"
+  }
+ },
+ {
+  "id": "puc-cdms",
+  "name": "Hawaii Public Utilities Commission CDMS docket system (case pages, filings, documents)",
+  "url": "https://hpuc.my.site.com/cdms/s/puc-case/a2G8z0000007fOUEAY/pc21771",
+  "what": "Every Hawaiian Electric, Maui Electric, Hawaii Electric Light and KIUC generation project has a docket here (competitive bidding, application to build, power purchase agreement, integrated grid planning). Case pages are Salesforce Lightning pages that only a real Chrome finishes; harvest_psc.py reads each case and its Documents tab and searches by name for every GEM plant and lead. The proof loads the shell page.",
+  "proof": {
+   "kind": "html",
+   "expect": "CDMS"
+  },
+  "human_wall": "CDMS shows only the first rows of a case's Documents tab (oldest first) and opens each PDF from a row menu, which a one-shot Chrome load cannot click. A person opens CDMS (https://hpuc.my.site.com/cdms/s/) for dockets 2025-0211 (Waiau Repower), 2024-0258 (IGP RFP), 2017-0352 (Stage 3 RFP), 2018-0165 (IGP), the docket opened for KIUC Port Allen firm generation and any docket that names JERA or Kalaeloa, sorts Documents by Filed Date descending and saves the newest application, order and testimony PDFs, or uses Download Filing Documents as CSV. The legacy DMS at dms.puc.hawaii.gov no longer answers (DNS resolves, the connection times out on curl, fetch.py and plain host variants; the Wayback copy of its home page opens but old documents do not)."
+ },
+ {
+  "id": "puc-procurement-page",
+  "name": "Hawaii PUC renewable energy procurement page (docket 2017-0352 status and case links)",
+  "url": "https://puc.hawaii.gov/energy/renewable-energy-procurement/",
+  "what": "The commission's own summary of Hawaiian Electric's competitive bidding and the Stage 3 award, with links to each CDMS case. harvest_psc.py reads it to find case addresses.",
+  "proof": {
+   "kind": "html",
+   "expect": "2017-0352"
+  }
+ },
+ {
+  "id": "puc-igp-page",
+  "name": "Hawaii PUC integrated grid planning docket page (2018-0165)",
+  "url": "https://puc.hawaii.gov/energy/integrated-grid-planning-docket-for-hawaiian-electric-2018-0165/",
+  "what": "The commission's page for the integrated grid planning docket with every Hawaiian Electric study, review point and key order. This is the resource plan source for irp_plans.json.",
+  "proof": {
+   "kind": "html",
+   "expect": "Integrated Grid Planning"
+  }
+ },
+ {
+  "id": "puc-news-firm",
+  "name": "Hawaii PUC news release approving the Waiau Repowering Project (2026-03-23)",
+  "url": "https://puc.hawaii.gov/?p=9891",
+  "what": "Names the project (six simple-cycle combustion turbines, 253 MW, replacing six oil steam units, docket 2025-0211, minimum renewable fuel shares, cost cap $847 million).",
+  "proof": {
+   "kind": "html",
+   "expect": "Waiau"
+  }
+ },
+ {
+  "id": "puc-legacy-dms",
+  "name": "Hawaii PUC legacy DMS (Wayback copy of the home page)",
+  "url": "https://web.archive.org/web/2026/https://dms.puc.hawaii.gov/dms/",
+  "what": "The old docket system, replaced by CDMS. Older filings than 2023 may be cited from Wayback copies when a document address is known.",
+  "proof": {
+   "kind": "html",
+   "expect": "Public Utilities Commission"
+  }
+ },
+ {
+  "id": "heco-procurement",
+  "name": "Hawaiian Electric competitive bidding for system resources (RFP pages, Stage 3 and IGP RFP, award groups)",
+  "url": "https://www.hawaiianelectric.com/clean-energy-hawaii/selling-power-to-the-utility/competitive-bidding-for-system-resources",
+  "what": "The utility's own posted procurements: the Stage 3 RFP, the IGP RFP (the August 2026 solicitation with firm generation) and interconnection process pages. Read by hand for projects, MW, sites and dates; there is no interconnection queue file in Hawaii.",
+  "proof": {
+   "kind": "html",
+   "expect": "Competitive Bidding"
+  }
+ },
+ {
+  "id": "heco-igp-rfp",
+  "name": "Hawaiian Electric IGP RFP page (2026 RFP documents)",
+  "url": "https://www.hawaiianelectric.com/clean-energy-hawaii/selling-power-to-the-utility/competitive-bidding-for-system-resources/igp-rfp",
+  "what": "The RFP body, exhibits and schedule of the 2026 solicitation for variable renewable energy, grid-forming resources and firm generation on Oahu and Hawaii Island.",
+  "proof": {
+   "kind": "html",
+   "expect": "IGP RFP"
+  }
+ },
+ {
+  "id": "heco-status-board",
+  "name": "Hawaiian Electric renewable project status board (every project in procurement and under contract)",
+  "url": "https://www.hawaiianelectric.com/documents/clean_energy_hawaii/clean_energy_facts/renewable_project_status_board.pdf",
+  "what": "The posted list of projects with developer, MW, island, status and in-service date. Read in full for firm or fuel-burning projects and for plants missing from GEM.",
+  "proof": {
+   "kind": "pdf"
+  }
+ },
+ {
+  "id": "heco-power-supply",
+  "name": "Hawaiian Electric power supply page (plant list by island)",
+  "url": "https://www.hawaiianelectric.com/about-us/power-facts/power-supply",
+  "what": "The utility's own list of generating stations on each island, for names and units.",
+  "proof": {
+   "kind": "html",
+   "expect": "Power Supply"
+  }
+ },
+ {
+  "id": "heco-igp",
+  "name": "Hawaiian Electric integrated grid planning page and the Integrated Grid Plan report",
+  "url": "https://hawaiipowered.com/igpreport/",
+  "what": "The utility's integrated grid planning site and report (the resource plan). Read in full by irp_plans.py through the landing pages in irp_plans.json.",
+  "proof": {
+   "kind": "html",
+   "expect": "Integrated Grid Plan"
+  }
+ },
+ {
+  "id": "kiuc-generation",
+  "name": "KIUC generation portfolio and strategic plan",
+  "url": "https://kiuc.coop/generation-portfolio",
+  "what": "KIUC's own fleet list (Port Allen 83 MW fossil, Kapaia 27.5 MW fossil, solar, hydro and battery plants) and the strategic plan to 100 percent renewable by 2033. KIUC posts no separate interconnection queue; open the board agendas and news releases for procurements.",
+  "proof": {
+   "kind": "html",
+   "expect": "Generation Portfolio"
+  }
+ },
+ {
+  "id": "kiuc-board",
+  "role": "local_records",
+  "name": "KIUC board meetings, agendas and minutes",
+  "url": "https://kiuc.coop/meetings-agendasminutes",
+  "what": "Board packets that name generation contracts and procurements. Read by harvest_local.py for every lead and every in-development plant on Kauai.",
+  "proof": {
+   "kind": "html",
+   "expect": "Agenda"
+  }
+ },
+ {
+  "id": "local-maui",
+  "role": "local_records",
+  "name": "Maui County Council, Planning Commission and boards: AgendaCenter and Legistar calendar",
+  "url": "https://www.mauicounty.gov/AgendaCenter",
+  "what": "Maui County agendas, packets and minutes: Maalaea site, firm renewable projects, special management area and special use permits, data center leads. Opened for every lead and every in-development plant by harvest_local.py (mauicounty.gov needs the browser fingerprint rung).",
+  "proof": {
+   "kind": "html",
+   "expect": "Agenda"
+  }
+ },
+ {
+  "id": "local-hawaii-county",
+  "role": "local_records",
+  "name": "Hawaii County Council meetings, council records and boards calendar",
+  "url": "https://www.hawaiicounty.gov/our-county/council-meetings",
+  "what": "Hawaii County council agendas and records (Keahole, Hamakua, Hawaii Island firm renewable sites, Waikoloa). Opened for every lead and every in-development plant by harvest_local.py.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "local-kauai",
+  "role": "local_records",
+  "name": "Kauai County Planning Commission and Council",
+  "url": "https://www.kauai.gov/Government/Boards-and-Commissions/Planning-Commission",
+  "what": "Kauai planning commission agendas and packets (Port Allen, KIUC projects). Opened for every lead and every in-development plant by harvest_local.py.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "local-honolulu",
+  "role": "local_records",
+  "name": "City and County of Honolulu: Department of Planning and Permitting, Planning Commission and City Council documents",
+  "url": "https://www.honolulu.gov/dpp/",
+  "what": "Honolulu agendas, hearings and council documents for Kahe, Waiau, Campbell Industrial Park, Kalaeloa and Kapolei and any lead (JERA, data centers). Opened for every lead and every in-development plant.",
+  "proof": {
+   "kind": "html"
+  },
+  "human_wall": "The Honolulu City Council document search (hnldoc.ehawaii.gov) and the Planning Commission hearing archive are forms or pages the scripts do not read. A person searches hnldoc.ehawaii.gov for Kahe, Waiau, Kalaeloa, Kapolei, JERA, generator and data center, and opens the Planning Commission agendas at honolulu.gov/dpp for the same words."
+ },
+ {
+  "id": "state-luc",
+  "name": "Hawaii State Land Use Commission meetings and dockets",
+  "url": "https://luc.hawaii.gov/meetings/",
+  "what": "Agendas and minutes for district boundary amendments and special use permits on conservation and agricultural land, where a power plant or data center on rural land first appears.",
+  "proof": {
+   "kind": "html",
+   "expect": "Meeting"
+  }
+ },
+ {
+  "id": "state-energy-office",
+  "name": "Hawaii State Energy Office (news, JERA proposal, CREDIT task force)",
+  "url": "https://energy.hawaii.gov/?p=36075",
+  "what": "The state's announcement of JERA's March 2026 proposal for a 500 MW LNG plant on Oahu and the task force schedule.",
+  "proof": {
+   "kind": "html",
+   "expect": "JERA"
+  }
+ },
+ {
+  "id": "jera-letter-of-intent",
+  "name": "JERA Americas letter of intent filed with the Hawaii PUC (July 17, 2026)",
+  "url": "https://npr.brightspotcdn.com/50/55/ca502f0f4cb28bd6a78b9232ab25/jera-cpcn-letter-of-intent.pdf",
+  "what": "JERA's notice of intent to apply for a certificate for a regulated wholesale generation company and a roughly 500 MW hybrid combined cycle and simple cycle LNG plant at Kalaeloa or Kapolei. This is the Oʻahu power station lead (GEM has it announced at 500 MW).",
+  "proof": {
+   "kind": "pdf"
+  }
+ },
+ {
+  "id": "data-centers",
+  "name": "Data center trackers for Hawaii (Cleanview and DOH permit search)",
+  "url": "https://cleanview.co/data-centers/hawaii",
+  "what": "A lead site: Cleanview listed no Hawaii data centers on 2026-11-11. A start for the data center step; a site is confirmed only by a Clean Air Branch permit, a county record or an environmental assessment.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "eia-860m",
+  "name": "EIA monthly electric generator inventory (EIA-860M)",
+  "url": "https://www.eia.gov/electricity/data/eia860m/",
+  "what": "The planned and operating generator list for Hawaii, read by eia860m.py and match_ids.py.",
+  "proof": {
+   "kind": "html",
+   "expect": "860"
+  }
+ },
+ {
+  "id": "queues-none",
+  "name": "Interconnection queues: none (Hawaii has no organized electricity market or public queue file)",
+  "url": "https://www.hawaiianelectric.com/clean-energy-hawaii/our-clean-energy-portfolio/renewable-project-status-board",
+  "what": "Each island grid is separate and there is no transmission organization or queue file. The utilities post projects they have under procurement or contract: Hawaiian Electric's renewable project status board and RFP pages (heco-status-board, heco-procurement) and KIUC's generation page (kiuc-generation). Read those for generation requests.",
+  "proof": {
+   "kind": "html",
+   "expect": "Status Board"
+  },
+  "human_wall": "No queue file exists. A person asks Hawaiian Electric (Oahu, Maui, Hawaii Island), KIUC and Maui Electric whether any gas, oil or firm generator interconnection request is pending that is not on the posted status board or in an RFP."
+ },
+ {
+  "id": "irp-plans",
+  "name": "Hawaii resource plans: Hawaiian Electric Integrated Grid Plan and KIUC strategic plan",
+  "url": "https://puc.hawaii.gov/energy/integrated-grid-planning-docket-for-hawaiian-electric-2018-0165/",
+  "what": "The plan list for the scope is scopes/us-hi/irp_plans.json (Hawaiian Electric's integrated grid planning docket 2018-0165 and its studies; KIUC's strategic plan to 2033). irp_plans.py reads each in full.",
+  "proof": {
+   "kind": "html",
+   "expect": "Integrated Grid Planning"
+  }
+ }
+]

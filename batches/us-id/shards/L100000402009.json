@@ -1,0 +1,107 @@
+{
+ "meta": {
+  "plant_id": "L100000402009",
+  "plant_name": "Langley Gulch power plant",
+  "state": "Idaho",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T17:40:00-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402039",
+   "unit_name": "LG1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://docs.idahopower.com/pdfs/AboutUs/PlanningForFuture/2025IRP/2025%20IRP%20Final.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://docs.idahopower.com/pdfs/AboutUs/PlanningForFuture/2025IRP/2025%20IRP%20Final.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Still operating.\n- The EIA-860M table for October 2026, sheet Operating, plant 57028, generators GTG and STG both read OP, 187.0 MW and 131.5 MW, operating June 2012, no planned retirement. Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx.\n- The 2025 resource plan at https://docs.idahopower.com/pdfs/AboutUs/PlanningForFuture/2025IRP/2025%20IRP%20Final.pdf says on PDF page 52, under Langley Gulch, that the plant 'became commercially operational in June 2012'.\n- I found no retirement, mothball or sale notice.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2012,
+       "period": "June",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+        "https://docs.idahopower.com/pdfs/AboutUs/PlanningForFuture/2025IRP/2025%20IRP%20Final.pdf"
+       ],
+       "note": "The 2025 resource plan says commercial operation began in June 2012."
+      }
+     ]
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www2.deq.idaho.gov/admin/LEIA/api/document/download/9250"
+     ],
+     "verifications": [
+      {
+       "url": "https://www2.deq.idaho.gov/admin/LEIA/api/document/download/9250",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The air permit P-2009.0092 at https://www2.deq.idaho.gov/admin/LEIA/api/document/download/9250 lists the combustion turbine and duct burner as the main equipment, with a separate emergency generator engine. The turbine is the grid power source, so the plant is not backup power. The permit does not say 'no' in words, so this is medium."
+    }
+   },
+   "not_found": [],
+   "notes": "No retirement, mothball or owner change found. Nothing else was researched on this unit."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Excel file read with python."
+  },
+  {
+   "url": "https://docs.idahopower.com/pdfs/AboutUs/PlanningForFuture/2025IRP/2025%20IRP%20Final.pdf",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "PDF page 52."
+  },
+  {
+   "url": "https://www2.deq.idaho.gov/admin/LEIA/api/document/download/9250",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Air permit."
+  }
+ ]
+}

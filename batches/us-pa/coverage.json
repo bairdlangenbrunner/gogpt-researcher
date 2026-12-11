@@ -1,0 +1,815 @@
+{
+ "sources": {
+  "irp-plans": {
+   "status": "searched",
+   "how": "Pennsylvania has no resource plan law and its electric distribution companies own no plants, so no utility plan exists. Read the three planning documents on the harvest list in full, found the newer 2025-2030 Electric Power Outlook of August 2026 and read it too, and searched for plans from Allegheny Electric Cooperative and the municipal systems (the harvest search found none).",
+   "found": "No plan names a planned gas or oil plant in Pennsylvania. The queue is given only as a fuel total (329 MW of active gas requests, no names). The August 2026 Outlook footnotes a Department of Energy hold on Eddystone 3 and 4 (question raised). West Point Facility (Merck, 66 MW gas) is in the Outlook's plant table and not in the GEM export.",
+   "read": [
+    "batches/us-pa/harvest/irp_plans.json",
+    "batches/us-pa/harvest/plan_reads/pjm-load-forecast.json",
+    "batches/us-pa/harvest/plan_reads/pjm-rtep.json",
+    "batches/us-pa/harvest/plan_reads/puc-electric-power-outlook.json",
+    "batches/us-pa/harvest/plan_reads/puc-electric-power-outlook-2026.json",
+    "https://www.pjm.com/-/media/DotCom/library/reports-notices/load-forecast/2026-load-report.pdf",
+    "https://www.pjm.com/-/media/DotCom/library/reports-notices/2025-rtep/2025-rtep-report.pdf",
+    "https://www.pjm.com/-/media/DotCom/library/reports-notices/state-specific-reports/2025/pennsylvania.pdf",
+    "https://www.puc.pa.gov/media/3124/2024-epo-2023-2028-7-2024_final.pdf",
+    "https://www.puc.pa.gov/media/4014/2026-epo-2025-2030_final_8-25-26.pdf"
+   ],
+   "date": "2026-12-10"
+  },
+  "pjm-rtep": {
+   "status": "searched",
+   "how": "Read the 2025 Regional Transmission Expansion Plan by full-text scan and closely read the Reliability Resource Initiative, deactivation and Pennsylvania summary pages, plus the 36-page Pennsylvania state report.",
+   "found": "The plan lists generation by fuel totals only. Pennsylvania active gas requests are 2 projects and 328.6 MW with no names. Two small Pennsylvania-area deactivations (Warren Evergreen CT1 at 5 MW and Morris Road 1 D oil at 2 MW) are below the threshold. No new gas or oil plant is named.",
+   "read": [
+    "https://www.pjm.com/-/media/DotCom/library/reports-notices/2025-rtep/2025-rtep-report.pdf",
+    "https://www.pjm.com/-/media/DotCom/library/reports-notices/state-specific-reports/2025/pennsylvania.pdf",
+    "batches/us-pa/harvest/plan_reads/pjm-rtep.json"
+   ],
+   "date": "2026-12-10"
+  },
+  "puc-large-load": {
+   "status": "searched",
+   "how": "Opened the docket page for M-2025-3054271 (about 330 documents), read the model tariff orders and tentative orders in full, read the four August 2026 large load adjustment letters, and searched the generator, data center and utility comments (Homer City Redevelopment, NRG, Vistra, Cogentrix, Constellation, Talen, Amazon, Google, Vantage, Data Center Coalition, Emerald AI, Mainspring) for named generation. The Homer City letter is an image and was read by character recognition.",
+   "found": "The orders set rules (a large load is 50 MW alone or 100 MW combined) and name no generating plant. Homer City Redevelopment mentions a 7-unit combined cycle project that GEM already has (L100000104145). NRG describes four new combined cycle projects of over 5 GW for ERCOT and PJM with no site named. No add comes from this docket.",
+   "read": [
+    "https://www.puc.pa.gov/docket/M-2025-3054271",
+    "https://www.puc.pa.gov/pcdocs/1901687.pdf",
+    "https://www.puc.pa.gov/pcdocs/1929842.pdf",
+    "https://www.puc.pa.gov/pcdocs/1889267.pdf",
+    "https://www.puc.pa.gov/pcdocs/1882177.pdf",
+    "https://www.puc.pa.gov/pcdocs/1882399.pdf",
+    "batches/us-pa/harvest/plan_reads/puc-large-load.json"
+   ],
+   "date": "2026-12-10"
+  },
+  "dep-efacts": {
+   "status": "searched",
+   "how": "Ran the eFACTS facility name search, the client search, the authorization search by permit number prefix and single authorization pages for every data center site, the known leads and the Shermans Dale applications.",
+   "found": "Amazon Salem (1522103, 1556707), Amazon Falls (1526061, 1541156, 1565874, 1588436), Greenfield Road Lancaster (1527342, 1575120), Aligned Shippingport (1566012), Invitium Shermans Dale (1579127, 1580003, 1589719), Homer City plan approval 32-00457A (1525661), KDI Wyalusing and TECfusions. None for Gouldsboro, Hummingbird, Five 9s, Boson, Dickson City, Fort Cherry or Zediker. Bruce Mansfield facility 895110 has no air authorization.",
+   "read": [
+    "https://www.ahs.dep.pa.gov/eFACTSWeb/criteria_facility.aspx",
+    "https://www.ahs.dep.pa.gov/eFACTSWeb/criteria_client.aspx",
+    "https://www.ahs.dep.pa.gov/eFACTSWeb/criteria_auth.aspx",
+    "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleAuth.aspx?AuthID=1566012",
+    "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleAuth.aspx?AuthID=1556707",
+    "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleAuth.aspx?AuthID=1527342",
+    "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleAuth.aspx?AuthID=1575120",
+    "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleFacility.aspx?FacilityID=883491",
+    "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleFacility.aspx?FacilityID=883743",
+    "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleFacility.aspx?FacilityID=849626",
+    "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleFacility.aspx?FacilityID=893858",
+    "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleAuth.aspx?AuthID=1525661"
+   ],
+   "date": "2026-12-10"
+  },
+  "dep-air-permit-documents": {
+   "status": "searched",
+   "how": "Downloaded the open folder listing of 3,900 issued permit PDFs and matched authorization numbers; read the PDFs for 40-00158B, 09-0261, 09-0261A, 08-00060A, 65-01147 and 32-00457A.",
+   "found": "The folder holds all of those but not 40-00158C, 36-05169A or B, 04-00953A or 50-05005A to C (not yet issued or not posted). Homer City's operating permit 32-00055 is posted as 1538234.",
+   "read": [
+    "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/",
+    "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1588436%5B09-0261%5D_Issued_v1.pdf",
+    "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1565874%5B09-0261A%5D_Issued_v1.pdf",
+    "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1522103%5B40-00158B%5D_Issued_v1.pdf",
+    "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1511828%5B08-00060A%5D_Issued_v1.pdf",
+    "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1540303%5B65-01147%5D_Issued_v2.pdf",
+    "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1525661%5B32-00457A%5D_Issued_v2.pdf"
+   ],
+   "date": "2026-12-10"
+  },
+  "dep-air-permits-page": {
+   "status": "searched",
+   "how": "Read the Bureau of Air Quality permits page as the entry to the permit folders and regional office community pages.",
+   "found": "Used the regional pages for Homer City, Shermans Dale and the Aligned notice: the Homer City community page lists final plan approval 32-00457A of November 18, 2025 and the Shermans Dale page lists applications 50-05005A to C.",
+   "read": [
+    "https://www.dep.pa.gov/Business/Air/BAQ/PermitsEmissionsReporting/Pages/default.aspx",
+    "https://www.pa.gov/agencies/dep/dep-regions/northwest-regional-office/homer-city-generation-redevelopment",
+    "https://www.pa.gov/agencies/dep/dep-regions/southcentral-regional-office/shermans-dale-energy-center"
+   ],
+   "date": "2026-12-10"
+  },
+  "pa-bulletin": {
+   "status": "searched",
+   "how": "Downloaded the full issue PDFs of the Pennsylvania Bulletin for every issue of volumes 54, 55 and 56 (January 2024 to November 28, 2026) and searched the text for engine and turbine fleets, data centers and the lead names. The harvester's HTML reader returned no air entries for 2025 issues (the notice sits in a different document of those issues), so the PDFs were used.",
+   "found": "Notices for Amazon Salem 40-00158B (Jan and Feb 2025) and 40-00158C (August 15, 2026), Amazon Falls 09-0261 (June 14, 2025) and 09-0261A (issued November 28, 2026), Greenfield Road Lancaster 36-05169A (January 17, 2026) and 36-05169B (September 26, 2026), Aligned Shippingport PA-04-00953A (October 31, 2026) and Invitium 50-05005B (August 15, 2026). Philadelphia data center operating permits seen were small (401 North Broad, two 4,000 kW sets).",
+   "read": [
+    "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol54/",
+    "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol55/",
+    "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/",
+    "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-48/56-48.pdf",
+    "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-39/56-39.pdf",
+    "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-3/56-3.pdf",
+    "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-44/56-44.pdf",
+    "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-33/1169.html"
+   ],
+   "date": "2026-12-10"
+  },
+  "achd-notices": {
+   "status": "searched",
+   "how": "Fetched the Allegheny County notices page through the fetch ladder (browser fingerprint route).",
+   "found": "Only notice 281 of November 14, 2026 is linked. It has no power plant or data center fleet: 4350 Propco has five emergency generators of unstated size. The March 2026 notice 273 (Ardent Data Center, 615 McMichael Road, three diesel emergency generators, permit 0819-OP26) is gone from the county site, returns 404 and has no Wayback copy, so sizes could not be read. No Springdale data center air permit application found.",
+   "read": [
+    "https://www.alleghenycounty.us/Services/Health-Department/Legal/Public-Comment-Notices",
+    "https://www.alleghenycounty.us/files/assets/county/v/1/government/health/documents/air-quality/public-comment-current/0-notice-281-2026-11-14.pdf",
+    "https://www.alleghenycounty.us/files/assets/county/v/2/government/health/documents/0-notice-273-2026-03-12.pdf"
+   ],
+   "date": "2026-12-10"
+  },
+  "achd-notice-pdf": {
+   "status": "searched",
+   "how": "Read the saved notice 281 text from the harvest and tried the notice 273 address, then the Wayback availability and index lookups for it.",
+   "found": "Notice 281 read in full for generators, turbines and data centers. Notice 273 address answers 404 and the Wayback lookup lists no snapshot, so it could not be opened by any route.",
+   "read": [
+    "https://www.alleghenycounty.us/files/assets/county/v/1/government/health/documents/air-quality/public-comment-current/0-notice-281-2026-11-14.pdf"
+   ],
+   "date": "2026-12-10"
+  },
+  "achd-title-v": {
+   "status": "searched",
+   "how": "Opened the Title V and permit page through the fetch ladder and checked the Allegheny Energy Springdale entries.",
+   "found": "Springdale is in GEM as Allegheny Energy power station (556 MW). The Regulated Entities Portal needs an account, so the permit file for the Springdale data center project and Ardent could not be read; a person would ask the Air Quality Program for them.",
+   "read": [
+    "https://www.alleghenycounty.us/Services/Health-Department/Air-Quality/Air-Quality-Permitting/Title-V-Public-Interest-Permits"
+   ],
+   "date": "2026-12-10"
+  },
+  "phila-ams-notices": {
+   "status": "searched",
+   "how": "Read the Philadelphia Air Management Services page and the saved draft permit text from the harvest; searched the Bulletin text for Philadelphia data center permits.",
+   "found": "One saved document, a children's hospital parking garage draft permit, unrelated. The Bulletin shows Philadelphia data center permits for 401 North Broad (two 4,000 kW and one 400 kW set) and TierPoint Philadelphia, all small.",
+   "read": [
+    "https://www.phila.gov/departments/air-pollution-control-board/air-management-notices/"
+   ],
+   "date": "2026-12-10"
+  },
+  "epa-echo": {
+   "status": "searched",
+   "how": "Read the harvest's ECHO list of power-like facilities that match no GEM plant and compared it with the EIA generator file of October 2026 for size.",
+   "found": "The unmatched list is mostly plants GEM has under other names (Panda, Hill Top, Colver, Scrubgrass and so on). Twelve operating gas or oil plants of 50 MW or more match no GEM plant, raised in one question record. Valley Forge Digital Utility Facility is TierPoint Pennsylvania Two with one emergency generator (below the threshold).",
+   "read": [
+    "scopes/us-pa/work/permits/_unmatched.md",
+    "scopes/us-pa/work/permits/_epa.md",
+    "batches/us-pa/harvest/facilities.json"
+   ],
+   "date": "2026-12-10"
+  },
+  "local-beaver": {
+   "status": "searched",
+   "how": "Read the 322 Beaver County commissioner agendas and minutes from the harvest copies (75 by character recognition) and searched them for generator, natural gas, power plant, megawatt and data center words.",
+   "found": "Aliquippa tax abatement resolution 111926-49 is for Path to Greatness Community, not a power project. Work session minutes of 2025-07-16 say Frontier Group is turning Bruce Mansfield into a natural gas plant (already in GEM). Work session minutes of 2026-08-19 say a data center application from Big Beaver went to the county planning commission, with no generation named. The only generator items are county building emergency generators. No new gas or oil project.",
+   "read": [
+    "https://www.beavercountypa.gov/getmedia/50eb9ff2-8c11-4fc6-97a8-f2269b3be366/111926-AGENDA.pdf",
+    "https://www.beavercountypa.gov/getmedia/eb7584f6-0743-47cc-bcff-74b795316dc0/071625-MINUTES.pdf",
+    "https://www.beavercountypa.gov/getmedia/323eadd2-19d4-4ee6-a957-b2c7eef10461/081926-MINUTES.pdf",
+    "batches/us-pa/harvest/local_records.md"
+   ],
+   "date": "2026-12-10"
+  },
+  "local-indiana": {
+   "status": "searched",
+   "how": "Read the five Indiana County commissioner minutes (September 9 to October 28, 2026), the county planning office page, and the Dropbox folder of the Amazon PIT100 application, including the 346 page plan set.",
+   "found": "Amazon Data Services filed the PIT100 Masterplan land development plan for 36 data centers at the Homer City Energy Campus. It lists redundant electrical generation and shows generator yards on the plans, with no count or size. The campus is powered from the 4.5 gigawatt gas plant Homer City Redevelopment is building, already in GEM. Proposed as a watch item for the Amazon generators.",
+   "read": [
+    "https://www.indianacountypa.gov/wp-content/uploads/October-14-2026-Minutes.pdf",
+    "https://www.icopd.org",
+    "https://www.dropbox.com/scl/fo/00zjkl8wkx903eeqg6494/ABgzhrGtP_hsqfmMgBaaa8w/Homer%20City%20Energy%20Campus%20Narrative%20-%209.9.26.pdf?rlkey=mekflulbgqp5zzocc032a9yhb&dl=1",
+    "https://www.indianacountypa.gov/wp-content/uploads/October-28-2026-Minutes.pdf"
+   ],
+   "date": "2026-12-10"
+  },
+  "local-luzerne": {
+   "status": "searched",
+   "how": "Read the Agenda Center index and downloaded every file filed 2024 to 2026 by plain curl (708 listed, 591 PDFs read as text, 117 addresses returned the county error page). Searched for gas, turbine, megawatt, generator, power plant, data center and Amazon.",
+   "found": "Project Hazelnut (NorthPoint Development): a 15 building data center campus with a tax abatement presentation to the infrastructure committee on 2025-01-21 and 2025-02-18, first buildings from Q4 2026, no generation named. The county planning commission draft data center and energy generation zoning ordinance (docket 2026-04-09 and hearing 2026-12-08) allows on-site emergency power equipment only as an accessory use. Nothing names a Salem Township or Susquehanna generation project. No new gas or oil project.",
+   "read": [
+    "https://www.luzernecounty.org/AgendaCenter",
+    "https://www.luzernecounty.org/AgendaCenter/ViewFile/Agenda/_01212025-4075",
+    "https://www.luzernecounty.org/AgendaCenter/ViewFile/Agenda/_04092026-4734",
+    "https://www.luzernecounty.org/AgendaCenter/ViewFile/Agenda/_12082026-5067"
+   ],
+   "date": "2026-12-10",
+   "access": "The 117 addresses that returned the county error page were tried once each; their meetings are also posted as other files."
+  },
+  "local-lackawanna": {
+   "status": "searched",
+   "how": "Read the two Lackawanna County Legistar documents of 2026-12-02 from the harvest and the calendar page.",
+   "found": "The commissioner agenda of 2026-12-02 and the pension board agenda name no power or data center project. The Legistar web interface lists only these two documents for the period, so the Archbald, Dickson City, Gouldsboro and Boson plants are decided at borough and township level, which are not posted for a script.",
+   "read": [
+    "https://lackawanna.legistar.com/View.ashx?M=A&ID=1467798&GUID=9C30CD8F-B47A-496E-A9B1-3CC3BA3511C9",
+    "batches/us-pa/harvest/local_records.md"
+   ],
+   "date": "2026-12-10"
+  },
+  "local-allegheny": {
+   "status": "searched",
+   "how": "Read the 145 Allegheny County Council and committee documents from the harvest and searched them for Springdale, data center, generation and turbine words.",
+   "found": "Ordinance 14044-26 (first read 2026-08-25, passed 2026-09-22) bars county-owned land from certain data center uses. A resolution on the interconnection process for new energy generation projects is general. No generator fleet or gas plant is named. No new project.",
+   "read": [
+    "https://alleghenycounty.legistar.com/View.ashx?M=M&ID=1445138&GUID=BFFC635A-0BB2-478A-B64F-52EE12BF22F2",
+    "batches/us-pa/harvest/local_records.md"
+   ],
+   "date": "2026-12-10"
+  },
+  "local-lancaster-westmoreland": {
+   "status": "searched",
+   "how": "Read the Westmoreland County Agenda Center (214 files from 2026, through a browser-fingerprint client because plain curl gets a Cloudflare page) and the Lancaster County Agenda Center (fetched file by file with pauses to respect its rate limit).",
+   "found": "Westmoreland commissioner minutes of 2026-05-14 and 2026-09-17 carry public comments about the TECfusions Keystone Connect campus in Upper Burrell, already in GEM, and say no county rule covers data centers. Nothing names generators. Lancaster County files hold nothing on the Greenfield Road data center or any generation project. No new project. The merge spot-checked the Lancaster County Agenda Center files that finished downloading after the part was written (734 files in all, 413 agendas and minutes from January to December 2, 2026, read as text). Searched for data center, megawatt, turbine, emergency generator, power plant and natural gas-fired. The only hits are nuclear emergency planning resolutions, a vendor contract that mentions data centers, and public comments on data centers in the February 25, 2026 minutes. No file names a generator fleet or a gas plant.",
+   "read": [
+    "https://www.westmorelandcountypa.gov/AgendaCenter/ViewFile/Minutes/_09172026-753",
+    "https://www.westmorelandcountypa.gov/AgendaCenter/ViewFile/Minutes/_05142026-715",
+    "https://www.co.lancaster.pa.us/AgendaCenter",
+    "https://www.co.lancaster.pa.us/AgendaCenter/ViewFile/Minutes/_02252026-3552"
+   ],
+   "date": "2026-12-10"
+  },
+  "local-falls-township": {
+   "status": "searched",
+   "how": "Read the 142 Falls Township documents from the harvest and searched for data center, generator, turbine, Bloom and natural gas.",
+   "found": "The environmental advisory council minutes of 2025-07-10 repeat the DEP notice for 72 diesel emergency generators of 2.5 MW (180 MW) and two 750 kW house engines at the Amazon site, which matches GEM Amazon Falls Township. Minutes of 2026-06-11 record a resident worrying about turbines for the data center, with no source naming turbines. The planning commission minutes of 2026-08-25 record a resident asking about Bloom natural gas fuel cells for the Nuuly warehouse, which is not a power plant project. Data center zoning ordinance advertised 2026-11-23. No new project.",
+   "read": [
+    "https://www.fallstwp.com/media/4863/falls-eac-minutes-aug-14-2025-approved.pdf",
+    "https://www.fallstwp.com/media/5112/falls-eac-minutes-nov-13-2025-approved.pdf",
+    "https://www.fallstwp.com/media/5599/bos-agenda-november-23-2026-w-bill-list.pdf"
+   ],
+   "date": "2026-12-10"
+  },
+  "local-washington-greene": {
+   "status": "searched",
+   "how": "Washington County: used the Laserfiche WebLink folder data call and read 62 commissioner agendas filed 2025 to 2026. Greene County: opened the board listing.",
+   "found": "Washington County agendas name no generation project, and the repository holds nothing after the 2026-03-05 meeting. Greene County posts no agendas or minutes on its site. Zediker Station, Fort Cherry and Project Hummingbird are in GEM already. The merge rechecked both counties on 2026-12-10. Washington County's new site, washcopa.gov, links its Agenda and Minutes item to the same WebLink repository, so no other copy exists. Greene County's boards page lists boards and contacts only.",
+   "read": [
+    "https://meetings.washingtoncopa.gov/WebLink/Browse.aspx?dbid=0&repo=Commissioners",
+    "https://greenecountypa.gov/boards",
+    "https://www.washcopa.gov/",
+    "http://web.archive.org/web/20261013023514/https://www.greenecountypa.gov/Boards"
+   ],
+   "date": "2026-12-10",
+   "access": "Washington: the county AgendaCenter address answers 500; the WebLink data call FolderListingService.aspx/GetFolderListing2 worked but lists no 2026 minutes after March. Greene: greenecountypa.gov/boards lists contact details only, the old co.greene.pa.us address redirects there, and the Wayback copy of 2026-10-13 shows the same. A person should ask the Greene County chief clerk in Waynesburg for commissioner and planning commission agendas, and the Washington County clerk for minutes after March 2026. Merge recheck 2026-12-10: fetch.py on https://greenecountypa.gov/boards returned status 200, an 80 kilobyte boards listing with no agenda or minutes files; fetch.py on https://www.co.washington.pa.us/AgendaCenter redirected to https://www.washcopa.gov/, whose Agenda and Minutes link is the WebLink repository already read. The Wayback lookup for greenecountypa.gov/boards gives the snapshot of 2026-10-13 with the same listing, and for co.washington.pa.us/AgendaCenter only a snapshot of 2023-10-04."
+  },
+  "puc-document-search": {
+   "status": "searched",
+   "how": "Opened the docket pages for P-2026-3065185, P-2026-3065186, P-2024-3047290, C-2026-3065756 and the en banc docket M-2025-3054271 (391 filings), and read the key filings of the 15 unmatched dockets in the harvest.",
+   "found": "These are tariff and policy dockets. PPL's large load petitions, the Data Center Coalition and Constellation interventions, the PATER candidate sites study comments of Centennial, and the en banc comments of Amazon (Salem and Falls Townships named, both in GEM), Homer City Redevelopment (3,200 acre campus with natural gas generation, in GEM), Google, Vistra, Talen, Cogentrix and Mainspring name no new generating project or megawatt figure for a site. No new project.",
+   "read": [
+    "https://www.puc.pa.gov/docket/M-2025-3054271",
+    "https://www.puc.pa.gov/pcdocs/1889267.pdf",
+    "https://www.puc.pa.gov/pcdocs/1907791.pdf",
+    "https://www.puc.pa.gov/pcdocs/1957087.pdf",
+    "https://www.puc.pa.gov/pcdocs/1956789.pdf",
+    "https://www.puc.pa.gov/pcdocs/1942227.pdf",
+    "https://www.puc.pa.gov/pcdocs/1955018.pdf"
+   ],
+   "date": "2026-12-10"
+  },
+  "puc-filed-pdf": {
+   "status": "searched",
+   "how": "Opened the PUC filed document pcdocs/1963588.pdf.",
+   "found": "A certificate of service for the Data Center Coalition's first set of questions to PPL Electric in the large load dockets. It names no project.",
+   "read": [
+    "https://www.puc.pa.gov/pcdocs/1963588.pdf"
+   ],
+   "date": "2026-12-10"
+  },
+  "queues-pjm": {
+   "status": "searched",
+   "how": "Read batches/us-pa/harvest/queues.json (PJM serial queue and cycle queue pulled by scripts/pull_queues.py), matched each of the 33 requests needing an answer against the GEM export and the EIA 860M October 2026 file, and opened the interconnection.fyi page for each request I staged or cited.",
+   "found": "33 requests answered: 25 adds (17 requests in 16 new plants, 2 requests that are the EIA plants Chambersburg and West Point, and 6 new units at existing plants) and 8 already in GEM. See queues.",
+   "read": [
+    "batches/us-pa/harvest/queues.json",
+    "https://www.interconnection.fyi/project/pjm-c01-1192",
+    "https://www.interconnection.fyi/project/pjm-c01-1193",
+    "https://www.interconnection.fyi/project/pjm-c01-1194",
+    "https://www.interconnection.fyi/project/pjm-c01-1195",
+    "https://www.interconnection.fyi/project/pjm-c01-1197",
+    "https://www.interconnection.fyi/project/pjm-c01-1590",
+    "https://www.interconnection.fyi/project/pjm-c01-1592",
+    "https://www.interconnection.fyi/project/pjm-c01-1594",
+    "https://www.interconnection.fyi/project/pjm-c01-1396",
+    "https://www.interconnection.fyi/project/pjm-c01-1440",
+    "https://www.interconnection.fyi/project/pjm-c01-1630",
+    "https://www.interconnection.fyi/project/pjm-c01-1723",
+    "https://www.interconnection.fyi/project/pjm-c01-1958",
+    "https://www.interconnection.fyi/project/pjm-c01-1960",
+    "https://www.interconnection.fyi/project/pjm-c01-2022",
+    "https://www.interconnection.fyi/project/pjm-c01-2229",
+    "https://www.interconnection.fyi/project/pjm-c01-1398",
+    "https://www.interconnection.fyi/project/pjm-c01-1881",
+    "https://www.interconnection.fyi/project/pjm-c01-1750",
+    "https://www.interconnection.fyi/project/pjm-c01-1800",
+    "https://www.interconnection.fyi/project/pjm-c01-1801",
+    "https://www.interconnection.fyi/project/pjm-c01-2224",
+    "https://www.interconnection.fyi/project/pjm-c01-1097",
+    "https://www.interconnection.fyi/project/pjm-c01-1250",
+    "https://www.interconnection.fyi/project/pjm-c01-1176",
+    "https://www.interconnection.fyi/project/pjm-c01-1243",
+    "https://www.interconnection.fyi/project/pjm-c01-1763",
+    "https://www.interconnection.fyi/project/pjm-c01-2105",
+    "https://www.interconnection.fyi/project/pjm-c01-2228"
+   ],
+   "date": "2026-12-10"
+  }
+ },
+ "queues": {
+  "PJM C01-1192": {
+   "decision": "add",
+   "record_id": "us-pa:new:invitium-jenkins-palooka-power-station",
+   "plant_id": "",
+   "evidence": "Gas request of Invitium Energy, LLC in Luzerne County at Jenkins - Palooka 230 kV, not matched to any GEM plant by name, developer or connection point (nearest GEM plants: Hunlock Power Station (22 km); Dickson City Power Plant (26 km)). Staged as an announced plant. Page: https://www.interconnection.fyi/project/pjm-c01-1192."
+  },
+  "PJM C01-1193": {
+   "decision": "add",
+   "record_id": "us-pa:new:invitium-lackawanna-hopatcong-power-station",
+   "plant_id": "",
+   "evidence": "Gas request of Invitium Energy, LLC in Lackawanna County at Lackawanna - Hopatcong 500 kV, not matched to any GEM plant by name, developer or connection point (nearest GEM plants: Lackawanna energy center (2 km); Archbald power station (4 km)). Staged as an announced plant. Page: https://www.interconnection.fyi/project/pjm-c01-1193."
+  },
+  "PJM C01-1194": {
+   "decision": "add",
+   "record_id": "us-pa:new:invitium-lackawanna-hopatcong-power-station",
+   "plant_id": "",
+   "evidence": "Gas request of Invitium Energy, LLC in Lackawanna County at Lackawanna - Hopatcong 500 kV, not matched to any GEM plant by name, developer or connection point (nearest GEM plants: Lackawanna energy center (2 km); Archbald power station (4 km)). Staged as an announced plant. Page: https://www.interconnection.fyi/project/pjm-c01-1194."
+  },
+  "PJM C01-1195": {
+   "decision": "add",
+   "record_id": "us-pa:new:invitium-susquehanna-power-station",
+   "plant_id": "",
+   "evidence": "Gas request of Invitium Energy, LLC in Luzerne County at Susquehanna T10 - Susquehanna 230 kV, not matched to any GEM plant by name, developer or connection point (nearest GEM plants: Amazon Salem Township Data Center power station (1 km); Moxie Freedom Generation Plant (2 km)). Staged as an announced plant. Page: https://www.interconnection.fyi/project/pjm-c01-1195."
+  },
+  "PJM C01-1197": {
+   "decision": "add",
+   "record_id": "us-pa:new:shermans-dale-energy-center",
+   "plant_id": "",
+   "evidence": "Gas request of Invitium Energy, LLC in Perry County at Juniata - Bernheisel 500 kV, 750 MW. It is the Shermans Dale Energy Center, which the state environmental agency's project page places in Carroll Township, Perry County, by the same developer. One record. Page: https://www.interconnection.fyi/project/pjm-c01-1197"
+  },
+  "PJM C01-1590": {
+   "decision": "add",
+   "record_id": "us-pa:new:invenergy-tomhicken-power-station",
+   "plant_id": "",
+   "evidence": "Gas request of Invenergy Clean Power Development LLC in Luzerne County at Tomhicken 230 kV, not matched to any GEM plant by name, developer or connection point (nearest GEM plants: Hazleton power station (13 km); Amazon Salem Township Data Center power station (16 km)). Staged as an announced plant. Page: https://www.interconnection.fyi/project/pjm-c01-1590."
+  },
+  "PJM C01-1592": {
+   "decision": "add",
+   "record_id": "us-pa:new:newport-ridge-energy-center-power-station",
+   "plant_id": "",
+   "evidence": "Gas request of Newport Ridge Energy Center LLC in Luzerne County at Susquehanna - Mountain 230 kV and Susquehanna T10 - Mountain 230 kV, not matched to any GEM plant by name, developer or connection point (nearest GEM plants: Amazon Salem Township Data Center power station (1 km); Moxie Freedom Generation Plant (2 km)). Staged as an announced plant. Page: https://www.interconnection.fyi/project/pjm-c01-1592."
+  },
+  "PJM C01-1594": {
+   "decision": "add",
+   "record_id": "us-pa:new:invenergy-shenango-mcclelland-power-station",
+   "plant_id": "",
+   "evidence": "Gas request of Invenergy Clean Power Development LLC in Lawrence County at Shenango - McClelland 345 kV, not matched to any GEM plant by name, developer or connection point (nearest GEM plants: New Castle Plant (6 km); Hickory Run Energy Station (8 km)). Staged as an announced plant. Page: https://www.interconnection.fyi/project/pjm-c01-1594."
+  },
+  "PJM C01-1396": {
+   "decision": "add",
+   "record_id": "us-pa:new:cpv-yukon-southbend-power-station",
+   "plant_id": "",
+   "evidence": "Gas request of CPV Power Holdings, LP in Indiana County at Yukon - Southbend 500 kV, not matched to any GEM plant by name, developer or connection point (nearest GEM plants: Armstrong Gas power station (2 km); Keystone Generating Station (5 km)). Staged as an announced plant. Page: https://www.interconnection.fyi/project/pjm-c01-1396."
+  },
+  "PJM C01-1440": {
+   "decision": "add",
+   "record_id": "us-pa:new:cpv-collier-clinton-power-station",
+   "plant_id": "",
+   "evidence": "Gas request of CPV Power Holdings, LP in Washington County at Collier - Clinton 345 kV, not matched to any GEM plant by name, developer or connection point (nearest GEM plants: Fort Cherry power station (6 km); Robinson Power Company station (10 km)). Staged as an announced plant. Page: https://www.interconnection.fyi/project/pjm-c01-1440."
+  },
+  "PJM C01-1630": {
+   "decision": "add",
+   "record_id": "us-pa:new:seven-creek-energy-power-station",
+   "plant_id": "",
+   "evidence": "Gas request of Seven Creek Energy, LLC in Washington County at Wylie Ridge - Tidd 345 kV, not matched to any GEM plant by name, developer or connection point (nearest GEM plants: Zediker Station Data Center power station (7 km); Fort Cherry power station (19 km)). Staged as an announced plant. Page: https://www.interconnection.fyi/project/pjm-c01-1630."
+  },
+  "PJM C01-1723": {
+   "decision": "add",
+   "record_id": "us-pa:new:verde-ridge-energy-center-power-station",
+   "plant_id": "",
+   "evidence": "Gas request of Verde Ridge Energy Center LLC in Greene County at Hatfield 500 kV, not matched to any GEM plant by name, developer or connection point (nearest GEM plants: Fayette energy facility (1 km); Hatfields Ferry power station (1 km)). Staged as an announced plant. Page: https://www.interconnection.fyi/project/pjm-c01-1723."
+  },
+  "PJM C01-1958": {
+   "decision": "add",
+   "record_id": "us-pa:new:cortex-sycamore-black-oak-hatfield-power-station",
+   "plant_id": "",
+   "evidence": "Gas request of Cortex Sycamore, LLC in Fayette County at Black Oak - Hatfield 500 kV, not matched to any GEM plant by name, developer or connection point (nearest GEM plants: Fayette energy facility (2 km); Hatfields Ferry power station (3 km)). Staged as an announced plant. Page: https://www.interconnection.fyi/project/pjm-c01-1958."
+  },
+  "PJM C01-1960": {
+   "decision": "add",
+   "record_id": "us-pa:new:cortex-sycamore-hatfield-power-station",
+   "plant_id": "",
+   "evidence": "Gas request of Cortex Sycamore, LLC in Greene County at Hatfield 500 kV, not matched to any GEM plant by name, developer or connection point (nearest GEM plants: Project Hummingbird power station (1 km); Hatfields Ferry power station (3 km)). Staged as an announced plant. Page: https://www.interconnection.fyi/project/pjm-c01-1960."
+  },
+  "PJM C01-2022": {
+   "decision": "add",
+   "record_id": "us-pa:new:cortex-sycamore-lackawanna-shickshinny-power-station",
+   "plant_id": "",
+   "evidence": "Gas request of Cortex Sycamore, LLC in Luzerne County at Lackawanna - Shickshinny 500 kV, not matched to any GEM plant by name, developer or connection point (nearest GEM plants: Moxie Freedom Generation Plant (6 km); Amazon Salem Township Data Center power station (7 km)). Staged as an announced plant. Page: https://www.interconnection.fyi/project/pjm-c01-2022."
+  },
+  "PJM C01-2229": {
+   "decision": "add",
+   "record_id": "us-pa:new:forest-city-projectco-power-station",
+   "plant_id": "",
+   "evidence": "Gas request of Forest City ProjectCo, LLC in Wayne County at Lackawanna - Hopatcong 500 kV, not matched to any GEM plant by name, developer or connection point (nearest GEM plants: Project Boson Power Station (13 km); Archbald power station (15 km)). Staged as an announced plant. Page: https://www.interconnection.fyi/project/pjm-c01-2229."
+  },
+  "PJM C01-1398": {
+   "decision": "add",
+   "record_id": "L100000402203:new:exp1",
+   "plant_id": "L100000402203",
+   "evidence": "New gas unit at an existing GEM plant, from PJM request C01-1398; the unit is not in the export. Page: https://www.interconnection.fyi/project/pjm-c01-1398."
+  },
+  "PJM C01-1881": {
+   "decision": "add",
+   "record_id": "L100000402203:new:exp2",
+   "plant_id": "L100000402203",
+   "evidence": "New gas unit at an existing GEM plant, from PJM request C01-1881; the unit is not in the export. Page: https://www.interconnection.fyi/project/pjm-c01-1881."
+  },
+  "PJM C01-1750": {
+   "decision": "add",
+   "record_id": "L100000401722:new:5",
+   "plant_id": "L100000401722",
+   "evidence": "New gas unit at an existing GEM plant, from PJM request C01-1750; the unit is not in the export. Page: https://www.interconnection.fyi/project/pjm-c01-1750."
+  },
+  "PJM C01-1800": {
+   "decision": "add",
+   "record_id": "L100000401618:new:new1",
+   "plant_id": "L100000401618",
+   "evidence": "New gas unit at an existing GEM plant, from PJM request C01-1800; the unit is not in the export. Page: https://www.interconnection.fyi/project/pjm-c01-1800."
+  },
+  "PJM C01-1801": {
+   "decision": "add",
+   "record_id": "L100000402104:new:new1",
+   "plant_id": "L100000402104",
+   "evidence": "New gas unit at an existing GEM plant, from PJM request C01-1801; the unit is not in the export. Page: https://www.interconnection.fyi/project/pjm-c01-1801."
+  },
+  "PJM C01-2224": {
+   "decision": "add",
+   "record_id": "L100000104159:new:gas1",
+   "plant_id": "L100000104159",
+   "evidence": "New gas unit at an existing GEM plant, from PJM request C01-2224; the unit is not in the export. Page: https://www.interconnection.fyi/project/pjm-c01-2224. The Handsome Lake plant check held this request as unverified because it could not open the PJM page; the queue file names Scrubgrass Reclamation Company as developer, so it is a new unit at Scrubgrass."
+  },
+  "PJM E04_W20": {
+   "decision": "below_threshold",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "In service gas request of 88 MW in Franklin County at Guilford 138 kV. It is EIA plant 55654, Chambersburg: the EIA-860M file for October 2026, Operating sheet, rows 12333 and 12334, lists two simple cycle gas turbines (prime mover GT) of 43.8 MW each, UN12 and UN13. Each unit is under 50 MW and they are not a combined cycle block, so the plant is below the threshold."
+  },
+  "PJM AE1-221": {
+   "decision": "below_threshold",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "In service gas request named West Point Cogeneration Facility, Montgomery County, North Wales 34.5 kV, size shown as 0 MW. It is Merck's West Point site, EIA plant 52149. The EIA-860M file for October 2026, Operating sheet, lists gas turbines COG3 at 38.4 MW (row 10106) and GEN2 at 32.3 MW (row 10113), prime mover GT, and engines of 1 to 2.5 MW. No unit reaches 50 MW and no rows form a combined cycle block, so it is below the threshold."
+  },
+  "PJM AH1-734": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000401722",
+   "evidence": "Armstrong Gas power station unit ST (268.6 MW, pre-construction) in the export carries this request ID in its status note. Armstrong Power, LLC, 268.6 MW at South Bend 500 kV in the interconnection.fyi listing matches."
+  },
+  "PJM AH1-734 - moved to TC2": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000401722",
+   "evidence": "Same request as AH1-734, listed again after it moved to Transition Cycle 2. It is unit ST of the GEM Armstrong Gas power station, 268.6 MW."
+  },
+  "PJM C01-1097": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000104145",
+   "evidence": "Homer City Generation, L.P., 1,736 MW gas at Homer City 345 kV, queue date 2026-03-25. GEM holds seven 628 MW gas units and one 310 MW unit under construction at Homer City Generating Station (about 4,700 MW), which exceed this request and C01-1250 together (2,516 MW), so the request is the grid connection of units already in GEM. Page: https://www.interconnection.fyi/project/pjm-c01-1097"
+  },
+  "PJM C01-1250": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000104145",
+   "evidence": "Homer City Generation, L.P., 780 MW gas at Homer City 230 kV. Part of the same redevelopment as C01-1097; the GEM units total about 4,700 MW. Page: https://www.interconnection.fyi/project/pjm-c01-1250"
+  },
+  "PJM C01-1176": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000104151",
+   "evidence": "Montour, LLC, 640 MW energy and 574 MW capacity at Montour 230 kV. GEM holds Montour Steam Station units 3 and 4, gas, pre-construction, 655 MW each, owner Montour LLC. The queue size is close to one of them. Page: https://www.interconnection.fyi/project/pjm-c01-1176"
+  },
+  "PJM C01-1243": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000104132",
+   "evidence": "Shippingport Power Station, LLC, 2,500 MW gas at Bruce Mansfield 345 kV. GEM holds Bruce Mansfield power station with four gas or converted units totaling about 3,640 MW under construction, owner Shippingport Power Station LLC. Page: https://www.interconnection.fyi/project/pjm-c01-1243"
+  },
+  "PJM C01-1763": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100001083215",
+   "evidence": "E Riverside Energy Center, LLC, Fayette County, Hatfield - Rhodes Lane 500 kV. A Construction Review article says the East Riverside Energy Center is a NextEra gas plant in Luzerne Township, Fayette County, with three power blocks to be in service in 2030, 2031 and 2032. GEM holds it as Project South Mon power station, 4,300 MW, announced. The two requests together are 2,700 MW of that. Page: https://www.interconnection.fyi/project/pjm-c01-1763"
+  },
+  "PJM C01-2105": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100001083215",
+   "evidence": "E Riverside Energy Center, LLC, Fayette County, Hatfield - Rhodes Lane 500 kV. A Construction Review article says the East Riverside Energy Center is a NextEra gas plant in Luzerne Township, Fayette County, with three power blocks to be in service in 2030, 2031 and 2032. GEM holds it as Project South Mon power station, 4,300 MW, announced. The two requests together are 2,700 MW of that. Page: https://www.interconnection.fyi/project/pjm-c01-2105"
+  },
+  "PJM C01-2228": {
+   "decision": "add",
+   "record_id": "us-pa:new:dunbar-power-project",
+   "plant_id": "",
+   "evidence": "Dunbar ProjectCo, LLC, 1,364.995 MW gas in Fayette County at Hatfield - Rhodes Lane 500 kV. A Construction Review article of November 25, 2026 names it as EmberClear Dunbar Power Project, a 1.4 GW gas plant in Dunbar Township. Not in GEM. Staged as the Dunbar Power Project add. Page: https://www.interconnection.fyi/project/pjm-c01-2228"
+  }
+ },
+ "ids_followup": {
+  "3110": {
+   "decision": "below_threshold",
+   "gem_plant_id": "",
+   "evidence": "Hunterstown, EIA plant 3110. The EIA-860M file for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), Operating sheet, rows 4511 to 4513: three gas turbines of 20 MW each, generators 1 to 3, prime mover GT, energy source NG, owner Hunterstown Power, LLC. Every unit is under 50 MW. No row carries a combined cycle code (CT, CA or CS) or a shared unit code, so no units form one combined cycle block. GOGPT applies the 50 MW threshold per unit, so the plant is not added."
+  },
+  "3111": {
+   "decision": "below_threshold",
+   "gem_plant_id": "",
+   "evidence": "Mountain, EIA plant 3111. The EIA-860M file for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), Operating sheet, rows 4514 and 4515: two oil turbines of 27 MW each, prime mover GT, energy source DFO, owner Mountain Power, LLC. Every unit is under 50 MW. No row carries a combined cycle code (CT, CA or CS) or a shared unit code, so no units form one combined cycle block. GOGPT applies the 50 MW threshold per unit, so the plant is not added."
+  },
+  "3116": {
+   "decision": "below_threshold",
+   "gem_plant_id": "",
+   "evidence": "Tolna, EIA plant 3116. The EIA-860M file for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), Operating sheet, rows 4523 and 4524: two oil turbines of 27 MW each, prime mover GT, energy source DFO, owner Tolna Power, LLC. Every unit is under 50 MW. No row carries a combined cycle code (CT, CA or CS) or a shared unit code, so no units form one combined cycle block. GOGPT applies the 50 MW threshold per unit, so the plant is not added."
+  },
+  "3157": {
+   "decision": "below_threshold",
+   "gem_plant_id": "",
+   "evidence": "Chester Generating Station, EIA plant 3157. The EIA-860M file for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), Operating sheet, rows 4582 to 4584: three oil turbines of 18.6 MW each, generators 7 to 9, prime mover GT, energy source DFO, owner Constellation Power, Inc. Every unit is under 50 MW. No row carries a combined cycle code (CT, CA or CS) or a shared unit code, so no units form one combined cycle block. GOGPT applies the 50 MW threshold per unit, so the plant is not added."
+  },
+  "3160": {
+   "decision": "below_threshold",
+   "gem_plant_id": "",
+   "evidence": "Delaware Generating Station, EIA plant 3160. The EIA-860M file for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), Operating sheet, rows 4585 to 4588: oil turbines of 18.6, 18.6, 18.6 and 21.2 MW, generators 9 to 12, prime mover GT, energy source DFO, owner Constellation Power, Inc. The Retired sheet rows 6813 and 6814 show the old 156.2 MW oil steam units 7 and 8 retired in February 2004, before GEM's 2020 cutoff. Every unit is under 50 MW. No row carries a combined cycle code (CT, CA or CS) or a shared unit code, so no units form one combined cycle block. GOGPT applies the 50 MW threshold per unit, so the plant is not added."
+  },
+  "3162": {
+   "decision": "below_threshold",
+   "gem_plant_id": "",
+   "evidence": "Falls, EIA plant 3162. The EIA-860M file for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), Operating sheet, rows 4595 to 4597: three oil turbines of 21.2 MW each, prime mover GT, energy source DFO, owner Constellation Power, Inc. Every unit is under 50 MW. No row carries a combined cycle code (CT, CA or CS) or a shared unit code, so no units form one combined cycle block. GOGPT applies the 50 MW threshold per unit, so the plant is not added."
+  },
+  "3163": {
+   "decision": "below_threshold",
+   "gem_plant_id": "",
+   "evidence": "Moser Generating Station, EIA plant 3163. The EIA-860M file for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), Operating sheet, rows 4598 to 4600: three oil turbines of 21.2 MW each, prime mover GT, energy source DFO, owner Constellation Power, Inc. Every unit is under 50 MW. No row carries a combined cycle code (CT, CA or CS) or a shared unit code, so no units form one combined cycle block. GOGPT applies the 50 MW threshold per unit, so the plant is not added."
+  },
+  "3170": {
+   "decision": "below_threshold",
+   "gem_plant_id": "",
+   "evidence": "Southwark, EIA plant 3170. The EIA-860M file for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), Operating sheet, rows 4615 to 4618: four oil turbines of 18.6 MW each, generators 3 to 6, prime mover GT, energy source DFO, owner Constellation Power, Inc. Every unit is under 50 MW. No row carries a combined cycle code (CT, CA or CS) or a shared unit code, so no units form one combined cycle block. GOGPT applies the 50 MW threshold per unit, so the plant is not added."
+  },
+  "52149": {
+   "decision": "below_threshold",
+   "gem_plant_id": "",
+   "evidence": "West Point (PA), EIA plant 52149. The EIA-860M file for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), Operating sheet, rows 10106 to 10120: gas turbines COG3 at 38.4 MW and GEN2 at 32.3 MW, prime mover GT, and thirteen engines of 1 to 2.5 MW; the Planned sheet row 520 adds one 2.5 MW engine, GEN21. The engines sum to about 20 MW, a set below the threshold too. Every unit is under 50 MW. No row carries a combined cycle code (CT, CA or CS) or a shared unit code, so no units form one combined cycle block. GOGPT applies the 50 MW threshold per unit, so the plant is not added."
+  },
+  "55196": {
+   "decision": "below_threshold",
+   "gem_plant_id": "",
+   "evidence": "Springdale 1 & 2, EIA plant 55196. The EIA-860M file for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), Operating sheet, rows 11544 and 11545: two gas turbines of 43.8 MW each, UNT1 and UNT2, prime mover GT, owner Springdale Energy LLC. GEM's Allegheny Energy power station, L100000402302, is the combined cycle units 3 to 5 at the same site, EIA plant 55710. Every unit is under 50 MW. No row carries a combined cycle code (CT, CA or CS) or a shared unit code, so no units form one combined cycle block. GOGPT applies the 50 MW threshold per unit, so the plant is not added."
+  },
+  "55377": {
+   "decision": "below_threshold",
+   "gem_plant_id": "",
+   "evidence": "Gans, EIA plant 55377. The EIA-860M file for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), Operating sheet, rows 11963 and 11964: two gas turbines of 43.8 MW each, UNT8 and UNT9, prime mover GT, owner Gans Energy LLC. Every unit is under 50 MW. No row carries a combined cycle code (CT, CA or CS) or a shared unit code, so no units form one combined cycle block. GOGPT applies the 50 MW threshold per unit, so the plant is not added."
+  },
+  "55654": {
+   "decision": "below_threshold",
+   "gem_plant_id": "",
+   "evidence": "Chambersburg, EIA plant 55654. The EIA-860M file for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), Operating sheet, rows 12333 and 12334: two gas turbines of 43.8 MW each, UN12 and UN13, prime mover GT, owner Chambersburg Energy, LLC. Every unit is under 50 MW. No row carries a combined cycle code (CT, CA or CS) or a shared unit code, so no units form one combined cycle block. GOGPT applies the 50 MW threshold per unit, so the plant is not added."
+  },
+  "50732": {
+   "decision": "out_of_scope",
+   "gem_plant_id": "",
+   "evidence": "EIA 860M October 2026, Operating sheet rows 9745 to 9747: Mon Valley Works, United States Steel, Allegheny County, generators GEN1 and GEN2 at 25 MW and GEN3 at 2.5 MW, energy source BFG (blast furnace gas), prime mover ST. Total 52.5 MW. Blast furnace gas is an industrial by-product fuel, not natural gas or oil, so the units do not belong in the oil and gas tracker."
+  }
+ },
+ "data_centers": {
+  "1778-rich-pike-llc-100-gouldsboro-data-c": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100001083222",
+   "note": "Searched eFACTS by facility name (Gouldsboro, 1778 Rich Pike) and by client; the only hit was Royal Chimney Supply, which is unrelated. Searched the text of every Pennsylvania Bulletin issue from January 2024 to November 2026 for Gouldsboro and Rich Pike air notices and found none. No air permit exists yet, so GEM's 1,500 MW pre-construction row has nothing to compare with.",
+   "checked": "2026-12-10"
+  },
+  "international-electric-p-project-humming": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100001061696",
+   "note": "eFACTS client search finds IEP HUMMINGBIRD ENERGY LLC (client 396070) with no sites or authorizations, and the Bulletin text from 2024 to 2026 has no air notice for Hummingbird. No air permit found, so there is nothing in the permit record to change in GEM's 910 MW row.",
+   "checked": "2026-12-10"
+  },
+  "five-9s-digital-llc-100-aliquippa": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100001083213",
+   "note": "Searched eFACTS by facility and client name (Five 9s, Aliquippa, Fezzik) and the Bulletin text from 2024 to 2026; the only Aliquippa hits are an unrelated metal recovery site. No air permit found, so the GEM rows of 2 x 248 MW are left as they are.",
+   "checked": "2026-12-10"
+  },
+  "essential-energy-llc-100-archbald": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100001084646",
+   "note": "Searched eFACTS by facility and client name (Boson, Essential Energy, Archbald) and the Bulletin text from 2024 to 2026; no air permit or application for Project Boson found.",
+   "checked": "2026-12-10"
+  },
+  "kriger-construction-inc-dickson": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100001084648",
+   "note": "Searched eFACTS by name (Dickson City, Kriger). Kriger Construction holds only portable stone crusher and engine general permits, not a power plant. The Bulletin text from 2024 to 2026 has no air notice for a Dickson City power plant.",
+   "checked": "2026-12-10"
+  },
+  "amazon-falls": {
+   "decision": "update",
+   "record_id": "",
+   "plant_id": "L100001083192",
+   "note": "GEM holds the campus. Plan approval 09-0261 (issued July 25, 2025) covers 72 diesel engines of 2.75 MW and four house engines. Plan approval 09-0261A (issued November 10, 2026) adds 280 INNIO Jenbacher J620 natural gas engines of 3,000 ekW, 840 MW, which is staged as new unit 2. A question record asks to correct unit 1 from 2.5 to 2.75 MW per engine and set Backup Power to yes.",
+   "checked": "2026-12-10"
+  },
+  "liberty-energy-inc-33-im-fort-cherry-development-district": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100001046842",
+   "note": "Searched eFACTS by name (Fort Cherry, Liberty Energy, Imperial Land) and the Bulletin text from 2024 to 2026; only Range Resources well pads turn up. No air permit for the Liberty and Range power plant found.",
+   "checked": "2026-12-10"
+  },
+  "amazon-herndon": {
+   "decision": "update",
+   "record_id": "",
+   "plant_id": "L100001083185",
+   "note": "Not a new plant. The harvest read the owner's mailing address in Herndon, Virginia. Permits 40-00158B and 40-00158C are for the Amazon Salem Township data center at 1125 Electron Avenue, Berwick, Luzerne County, which GEM already holds as L100001083185. The issued permit 40-00158B lists 101 CAT 3516E engines of 2.75 MW and 7 smaller engines, 283.5 MW; 40-00158C, still pending, adds 231.8 MW. GEM shows 434.5 MW with Backup Power no. A question record gives the corrections.",
+   "checked": "2026-12-10"
+  },
+  "homer-city-redevelopment-homer-city": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000104145",
+   "note": "Plan approval 32-00457A issued November 18, 2025 authorizes seven GE 7HA.02 combined cycle turbines and ten Mitsubishi FT8 simple cycle turbines, matching GEM's seven 628 MW units and ten 31 MW units. The twelve diesel emergency sets in the permit (ten of 2.5 MW and two of 1.0 MW, 27 MW) are below the threshold, so no separate backup unit. The Title V renewal 32-00055 was issued February 26, 2026 for the old plant.",
+   "checked": "2026-12-10"
+  },
+  "greenfield-road-owner-ll-lancaster": {
+   "decision": "update",
+   "record_id": "",
+   "plant_id": "L100001083210",
+   "note": "Plan approval 36-05169A (issued December 15, 2025) covers 72 plus 104 diesel engines of 3,250 kW, matching GEM's 572 MW. Plan approval 36-05169B (received June 22, 2026, pending) changes phase two to 84 Caterpillar engines of 3,500 ekW, 294 MW. A question record gives the change and the Backup Power correction.",
+   "checked": "2026-12-10"
+  },
+  "five-9s-digital-llc-100-midland": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100001083214",
+   "note": "Searched eFACTS by facility and client name (Five 9s, Midland, Fezzik) and the Bulletin text from 2024 to 2026; only unrelated Midland sites were found. No air permit found.",
+   "checked": "2026-12-10"
+  },
+  "amazon-salem-township": {
+   "decision": "update",
+   "record_id": "",
+   "plant_id": "L100001083185",
+   "note": "Plant code 387053 is the Salem Township campus that GEM holds. Permit 40-00158B (issued January 7, 2026, 283.5 MW) and pending 40-00158C (231.8 MW) differ from GEM's two rows of 198 and 236.5 MW. See the question record for the corrections and the Backup Power box.",
+   "checked": "2026-12-10"
+  },
+  "shippingport-power-stati-shippingport": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000104132",
+   "note": "Frontier's gas plant at the old Bruce Mansfield site has no air permit application in eFACTS: the facility ENERGY HBR GENERATION LLC/BRUCE MANSFIELD PLT is inactive and SHIPPINGPORT IND PARK LLC/BRUCE MANSFIELD POWER PLT RETIRED (facility 895110) lists no air authorization. The separate Aligned data center plan approval PA-04-00953A at Church Lane is held as a monitor item because it is fuel cells with diesel backup under 50 MW.",
+   "checked": "2026-12-10"
+  },
+  "tecfusions-inc-100-upper-burrell": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100001083211",
+   "note": "Operating permit 65-01147, issued November 18, 2026, covers the existing facility only: five natural gas emergency generators of 0.3 to 3.2 MMBtu per hour and one diesel set of 4.2 MMBtu per hour, about 20 MMBtu per hour in all, which is far under 50 MW. It does not cover the planned 3,000 MW plant, so GEM's announced row stands.",
+   "checked": "2026-12-10"
+  },
+  "kdi-wyalusing-power-llc-wyalusing-township": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100001061737",
+   "note": "Plan approval 08-00060A, issued October 9, 2025, is for eight GE TM2500 simple cycle gas turbines of 31 MW each, 248 MW, matching GEM. The approval expires April 8, 2027.",
+   "checked": "2026-12-10"
+  },
+  "cnx-resources-corp-50-jo-zediker": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100001083212",
+   "note": "Searched eFACTS by name (Zediker, CNX) and the Bulletin text from 2024 to 2026; the only hit is a Range Resources well pad. No air permit for a Zediker power plant found.",
+   "checked": "2026-12-10"
+  },
+  "amazon-homer-city-pit100": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "Amazon PIT100 campus at the Homer City Energy Campus. The Indiana County commissioners minutes of September 9 to October 28, 2026, the Indiana County planning office page and the application folder were opened; the plans show generator yards with no count, size or fuel. No air permit was found. Held as the watch item Amazon Homer City PIT100 data center campus, recheck January 2027.",
+   "checked": "2026-12-10"
+  }
+ },
+ "irp_plans": {
+  "plan PJM Interconnection (load forecast)": {
+   "evidence": "Read the 2026 PJM Load Forecast Report (37 pages, posted January 14, 2026). It forecasts load by transmission zone and states how large loads are counted; it lists no generating plant, no gas or oil resource and no Pennsylvania site, so there is nothing to add. The one gas hit is a sentence on page 6 about firm commitments for large loads.",
+   "pages": "1 to 37; executive summary pages 6 to 8; zone tables follow",
+   "additions": [],
+   "options": [],
+   "newer_checked": "PJM posts one load forecast report a year and the January 2026 edition is the newest; the next is due January 2027. Searched pjm.com on 2026-12-10 and found no later edition."
+  },
+  "plan PJM Interconnection (transmission expansion plan)": {
+   "evidence": "Read the 2025 Regional Transmission Expansion Plan report (362 pages) and the 2025 Pennsylvania State Infrastructure Report (36 pages). Generation appears only as fuel totals: Pennsylvania has 2 active gas interconnection requests totaling 328.6 MW (Table 6.50, report page 247) with no names, and the Reliability Resource Initiative picked six new gas projects across all of PJM (report page 27) with no Pennsylvania site named. Two Pennsylvania-area deactivations are tiny (Warren Evergreen CT1 5 MW, Morris Road 1 D oil 2 MW). No preferred or alternative portfolio of named plants exists in this plan. Named queue requests are handled in the PJM queue answers of this batch.",
+   "pages": "Report pages 27 to 28 (Reliability Resource Initiative), 74 to 76 (deactivations), 247 to 249 (Pennsylvania); state report pages 3, 6 and 7",
+   "additions": [],
+   "options": [],
+   "newer_checked": "The 2026 plan is due about February 2027. Searched pjm.com and found only the 2025 report on 2026-12-10."
+  },
+  "plan Pennsylvania Public Utility Commission (large load proceeding)": {
+   "evidence": "Read the model tariff orders (1901687, 1929842, 1933623, 1940149), the October 2026 tentative order (1952506), the four August 2026 letters and the generator and data center comments in docket M-2025-3054271. They set a 50 MW or 100 MW large load definition and name no generating project. Homer City Redevelopment's comments mention a 7-unit combined cycle example for its site, already in GEM; NRG describes four combined cycle projects of over 5 GW with no site named.",
+   "pages": "Orders 57, 129, 3, 11 and 17 pages; comments read in full or searched",
+   "additions": [
+    {
+     "what": "Homer City Redevelopment seven combined cycle units",
+     "plant_id": "L100000104145"
+    }
+   ],
+   "options": []
+  },
+  "plan Pennsylvania Public Utility Commission (Electric Power Outlook)": {
+   "evidence": "Read the Electric Power Outlook for Pennsylvania 2025-2030 (August 2026, 82 pages). It reports 329 MW of active gas interconnection requests with no names (page 26), describes PJM's Reliability Resource Initiative and the bring-your-own-generation proposals (page 4), and lists existing plants in Table C-2. It names no planned gas or oil plant. Footnote 53 on page 26 says the Eddystone 3 and 4 deactivation was postponed to August 22, 2026 by a Department of Energy order; that is raised as a question on Eddystone. Table C-2 lists West Point Facility (Merck, 66 MW gas) which is not in the GEM export; it belongs to EIA plant 52149 in the batch's id answers. The older 2023-2028 edition of July 2024 was read too: Read the Electric Power Outlook for Pennsylvania 2023-2028 (July 2024, 73 pages). It describes the market, the PJM queue by fuel (Table B-1, page 59: 3 active gas requests, 95 MW, no names) and lists existing plants (Table C-2). It names no planned gas or oil plant. This edition is two editions old: the August 2026 edition for 2025-2030 was also read, see the answer under plan Pennsylvania Public Utility Commission (Electric Power Outlook 2025-2030).",
+   "pages": "1 to 82; pages 4, 23, 26 to 27, 69 and 72 to 77 read closely; 2023-2028 edition: 1 to 73; Table B-1 on report page 59; Table C-2 on report pages 62 to 67",
+   "additions": [],
+   "options": [],
+   "newer_checked": "The 2025-2030 edition of August 25, 2026 is the newest. The Outlook is published every two years; the commission's electricity reports page and a web search of 2026-12-10 show no later edition. scopes/us-pa/irp_plans.json now lists this edition.",
+   "names_checked": "Table C-2 lists existing plants. West Point Facility (Merck, 66 MW) is EIA plant 52149, whose turbines are 38.4 and 32.3 MW, below the per-unit threshold (see ids_followup). Gans Plant is EIA plant 55377, two 43.8 MW gas turbines, also below the threshold; it is not part of GEM's Allegheny Energy power station, which is the Springdale combined cycle. Fairless Works Energy Center is GEM's Fairless energy center (L100000401897). Hill Top Energy Center is GEM's Hill Top energy center (L100000401639). Lackawanna Energy Center is GEM's Lackawanna energy center (L100000402023). Temple SEGF Plant is a 16 MW campus plant, below the threshold."
+  }
+ },
+ "dedup": {
+  "us-pa:new:invitium-jenkins-palooka-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Nearest GEM Pennsylvania plants to the connection point area: Hunlock Power Station (22 km); Dickson City Power Plant (26 km); Gouldsboro Data Center power station (31 km). None is a plant of this developer at this connection point, and no other add in this batch names the same request. Merge check: the other adds in the same county are other developers' requests at other lines."
+  },
+  "us-pa:new:invitium-lackawanna-hopatcong-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Nearest GEM Pennsylvania plants to the connection point area: Lackawanna energy center (2 km); Archbald power station (4 km); Dickson City Power Plant (6 km). None is a plant of this developer at this connection point, and no other add in this batch names the same request. Merge check: Lackawanna energy center, 2.5 km away, is Invenergy's operating plant with its own grid connection; these two requests are Invitium's, at the Lackawanna - Hopatcong 500 kV line. Archbald, Dickson City and Project Boson are other developers' projects of 400 MW or less with no queue entry naming Invitium."
+  },
+  "us-pa:new:invitium-susquehanna-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Nearest GEM Pennsylvania plants to the connection point area: Amazon Salem Township Data Center power station (1 km); Moxie Freedom Generation Plant (2 km); Hunlock Power Station (13 km). None is a plant of this developer at this connection point, and no other add in this batch names the same request. Merge check: Amazon Salem Township is a diesel backup fleet and Moxie Freedom is Talen's operating plant; neither is an Invitium project. Newport Ridge, the other add near the Susquehanna substation, is a different developer's request at a different line."
+  },
+  "us-pa:new:invenergy-tomhicken-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Nearest GEM Pennsylvania plants to the connection point area: Hazleton power station (13 km); Amazon Salem Township Data Center power station (16 km); Moxie Freedom Generation Plant (16 km). None is a plant of this developer at this connection point, and no other add in this batch names the same request. Merge check: the other adds in the same county are other developers' requests at other lines."
+  },
+  "us-pa:new:newport-ridge-energy-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Nearest GEM Pennsylvania plants to the connection point area: Amazon Salem Township Data Center power station (1 km); Moxie Freedom Generation Plant (2 km); Hunlock Power Station (13 km). None is a plant of this developer at this connection point, and no other add in this batch names the same request. Merge check: Amazon Salem Township is a diesel backup fleet and Moxie Freedom is Talen's operating plant. Invitium Susquehanna, the other add near the Susquehanna substation, is a different developer's request at a different line."
+  },
+  "us-pa:new:invenergy-shenango-mcclelland-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Nearest GEM Pennsylvania plants to the connection point area: New Castle Plant (6 km); Hickory Run Energy Station (8 km); Shell Chemical Appalachia power station (35 km). None is a plant of this developer at this connection point, and no other add in this batch names the same request. Merge check: New Castle Plant and Hickory Run are other owners' operating plants."
+  },
+  "us-pa:new:cpv-yukon-southbend-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Nearest GEM Pennsylvania plants to the connection point area: Armstrong Gas power station (2 km); Keystone Generating Station (5 km); Homer City Generating Station (18 km). None is a plant of this developer at this connection point, and no other add in this batch names the same request. Merge check: Armstrong Gas power station, 2 km away, is NRG's plant held by Armstrong Power LLC, whose own requests AH1-734 and C01-1750 are answered separately; this request is CPV's. Keystone is a coal plant."
+  },
+  "us-pa:new:cpv-collier-clinton-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Nearest GEM Pennsylvania plants to the connection point area: Fort Cherry power station (6 km); Robinson Power Company station (10 km); Beech Hollow Energy Project (13 km). None is a plant of this developer at this connection point, and no other add in this batch names the same request. Merge check: Fort Cherry is the Liberty Energy and Imperial Land project and Robinson Power Company station is cancelled; neither is CPV's."
+  },
+  "us-pa:new:seven-creek-energy-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Nearest GEM Pennsylvania plants to the connection point area: Zediker Station Data Center power station (7 km); Fort Cherry power station (19 km); Mitchell Power Station (Pennsylvania) (24 km). None is a plant of this developer at this connection point, and no other add in this batch names the same request. Merge check: Zediker Station is CNX's data center plant. Starpointe, the other Washington County add, is Prime Data Centers' 350 MW plant in Hanover Township; no source ties it to this 750 MW request, though both sit near the West Virginia line, so the reviewer may want to compare them if Starpointe files for a grid connection."
+  },
+  "us-pa:new:verde-ridge-energy-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Nearest GEM Pennsylvania plants to the connection point area: Fayette energy facility (1 km); Hatfields Ferry power station (1 km); Project Hummingbird power station (3 km). None is a plant of this developer at this connection point, and no other add in this batch names the same request. Merge check: Fayette energy facility and Hill Top are operating plants of other owners, Hatfields Ferry is a retired coal plant, and Project Hummingbird is International Electric Power's 910 MW plant meant to run off the grid, which needs no queue request. Cortex Sycamore Hatfield is another developer."
+  },
+  "us-pa:new:cortex-sycamore-black-oak-hatfield-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Nearest GEM Pennsylvania plants to the connection point area: Fayette energy facility (2 km); Hatfields Ferry power station (3 km); Project Hummingbird power station (4 km). None is a plant of this developer at this connection point, and no other add in this batch names the same request. Merge check: The nearby GEM plants are Fayette energy facility, Hill Top, the retired Hatfields Ferry coal plant and Project Hummingbird, none of them Cortex Sycamore's. Cortex Sycamore Hatfield is the same developer's separate request at a different line in Greene County. Dunbar is EmberClear's."
+  },
+  "us-pa:new:cortex-sycamore-hatfield-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Nearest GEM Pennsylvania plants to the connection point area: Project Hummingbird power station (1 km); Hatfields Ferry power station (3 km); Fayette energy facility (3 km). None is a plant of this developer at this connection point, and no other add in this batch names the same request. Merge check: Project Hummingbird, 1.3 km away, is International Electric Power's 910 MW plant meant to run off the grid; no source ties it to Cortex Sycamore. Cortex Sycamore Black Oak-Hatfield is the same developer's separate request in Fayette County."
+  },
+  "us-pa:new:cortex-sycamore-lackawanna-shickshinny-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Nearest GEM Pennsylvania plants to the connection point area: Moxie Freedom Generation Plant (6 km); Amazon Salem Township Data Center power station (7 km); Hunlock Power Station (8 km). None is a plant of this developer at this connection point, and no other add in this batch names the same request. Merge check: The name match is only the Lackawanna line name; Lackawanna energy center is Invenergy's plant about 60 km to the northeast. Moxie Freedom, Amazon Salem Township and Hunlock are other owners' plants."
+  },
+  "us-pa:new:forest-city-projectco-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Nearest GEM Pennsylvania plants to the connection point area: Project Boson Power Station (13 km); Archbald power station (15 km); Lackawanna energy center (16 km). None is a plant of this developer at this connection point, and no other add in this batch names the same request. Merge check: the other adds in the same county are other developers' requests at other lines."
+  },
+  "us-pa:new:starpointe-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Nearest GEM Pennsylvania plants: Robinson Power Company station (7 km); Fort Cherry power station (11 km); Beech Hollow Energy Project (23 km). None carries this project name, developer or site. Merge check: Robinson Power Company station is a cancelled plant of another owner. See Seven Creek for the other Washington County adds."
+  },
+  "us-pa:new:elizabeth-township-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Nearest GEM Pennsylvania plants: Elrama Power Plant (6 km); Mitchell Power Station (Pennsylvania) (12 km); Tenaska Westmoreland generating station (17 km). None carries this project name, developer or site. Merge check: Elrama is a retired coal plant 6.5 km away, not this landfill site."
+  },
+  "us-pa:new:dunbar-power-project": {
+   "decision": "not_a_duplicate",
+   "evidence": "Nearest GEM Pennsylvania plants: Greene Energy Resource Recovery Project (19 km); Tenaska Westmoreland generating station (24 km); Fayette energy facility (28 km). None carries this project name, developer or site. Merge check: PJM request C01-2228 is folded into this record. Cortex Sycamore Black Oak-Hatfield is another developer."
+  },
+  "us-pa:new:misty-hollow-energy-and-data-campus-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Nearest GEM Pennsylvania plants: Armstrong power station (28 km); Allegheny Energy power station (34 km); TECfusions Keystone Connect power station (35 km). None carries this project name, developer or site. Merge check: the other adds in the same county are other developers' requests at other lines."
+  },
+  "us-pa:new:shermans-dale-energy-center": {
+   "decision": "not_a_duplicate",
+   "evidence": "Searched the unfiltered export for Perry County, Shermans Dale, Carroll Township and Invitium. GEM has no plant in Perry County; the nearest are the Susquehanna Resource Management Complex in Harrisburg and Sunbury, both over 30 km away and unrelated. PJM request C01-1197 is folded into this record, and no other add in this batch is in Perry County. Merge check: the other adds in the same county are other developers' requests at other lines."
+  }
+ }
+}

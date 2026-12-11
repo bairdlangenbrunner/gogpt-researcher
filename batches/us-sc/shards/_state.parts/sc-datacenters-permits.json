@@ -1,0 +1,751 @@
+{
+ "meta": {
+  "task": "sc-datacenters-permits",
+  "model": "claude-sonnet-5-5",
+  "generated": "2026-12-10T16:00:00-05:00",
+  "done": true,
+  "urls_attempted": 21,
+  "urls_verified": 21,
+  "searched": [
+   "Read all Valara permit documents and compared them with GEM's three Valara units.",
+   "Read the Autumn Timber and Gannett Enterprises Google data center permits.",
+   "Pulled the full EPA ECHO South Carolina air list and picked data centers by NAICS 518210.",
+   "Compared the unmatched ECHO power facilities with the EIA generator workbook.",
+   "Searched saved county texts and news for data center generation in Spartanburg, Colleton, McCormick, Anderson and Beaufort counties."
+  ]
+ },
+ "newplants": [
+  {
+   "plant_name": "Google Ridgeville Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "South Carolina",
+    "Local area (taluk, county)": "Dorchester",
+    "City": "Ridgeville",
+    "Other Name(s)": "Autumn Timber LLC data center; Mallard LLC; Project Dawson",
+    "Latitude": "33.0966",
+    "Longitude": "-80.3153",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Google [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.datacenterdynamics.com/en/news/google-breaks-ground-on-two-data-center-campuses-in-south-carolina-at-33bn/"
+    ],
+    "Owners Data Source": [
+     "https://www.datacenterdynamics.com/en/news/google-confirms-it-is-behind-project-dawson-data-center-campus-in-south-carolina/"
+    ],
+    "links": [
+     "https://www.des.sc.gov/sites/des/files/Documents/BAQ/Autumn%20Timber/Statement%20of%20Basis%20for%20AIR-Construction%20Permit%20-%20CP-50000183%20v1.0.pdf",
+     "https://www.datacenterdynamics.com/en/news/google-confirms-it-is-behind-project-dawson-data-center-campus-in-south-carolina/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.des.sc.gov/sites/des/files/Documents/BAQ/Autumn%20Timber/Statement%20of%20Basis%20for%20AIR-Construction%20Permit%20-%20CP-50000183%20v1.0.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "State statement of basis dated November 13, 2024 for permit CP-50000183 v1.0, Autumn Timber LLC. Page 1 says the new data center includes emergency generators fueled by diesel or hydrotreated vegetable oil and that quantity and size stay confidential."
+    },
+    {
+     "url": "https://www.datacenterdynamics.com/en/news/google-breaks-ground-on-two-data-center-campuses-in-south-carolina-at-33bn/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "News report from September 2024: Google is developing a 230-acre campus at 1055 Research Center Drive in Ridgeville, Dorchester County, and has broken ground."
+    },
+    {
+     "url": "https://www.datacenterdynamics.com/en/news/google-confirms-it-is-behind-project-dawson-data-center-campus-in-south-carolina/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Data Center Dynamics article of February 2024 says Google has been working behind the Autumn Timber LLC and Mallard LLC names and called the site Project Dawson."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "construction",
+     "year": "2024",
+     "period": "September",
+     "sources": [
+      "https://www.datacenterdynamics.com/en/news/google-breaks-ground-on-two-data-center-campuses-in-south-carolina-at-33bn/"
+     ]
+    }
+   ],
+   "not_found": {
+    "Capacity (MW)": "Searched the state air permit papers and the press; the generator size is confidential.",
+    "Start year": "Searched the state decision and press; no start year for the generators is given."
+   },
+   "researcher_notes": "The permit holder is Autumn Timber LLC. A Data Center Dynamics article names Google as the company behind Autumn Timber LLC and Mallard LLC, and says the site is on Research Center Drive and Highway 17A in the Pine Hill Business Campus. The point is the Ridgeville town center, approximate, because only the street address is published. The state permit gives no generator count or size. Local records and ECHO were also searched for a generator list and none was found.",
+   "action": "Create the plant with one unit row for the emergency generator group and leave the capacity blank.",
+   "units": [
+    {
+     "unit_name": "EG",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.des.sc.gov/sites/des/files/Documents/BAQ/Autumn%20Timber/Statement%20of%20Basis%20for%20AIR-Construction%20Permit%20-%20CP-50000183%20v1.0.pdf"
+      ],
+      "Status Data Source": [
+       "https://www.datacenterdynamics.com/en/news/google-breaks-ground-on-two-data-center-campuses-in-south-carolina-at-33bn/",
+       "https://www.des.sc.gov/sites/des/files/Documents/BAQ/Autumn%20Timber/Statement%20of%20Basis%20for%20AIR-Construction%20Permit%20-%20CP-50000183%20v1.0.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.des.sc.gov/sites/des/files/Documents/BAQ/Autumn%20Timber/Statement%20of%20Basis%20for%20AIR-Construction%20Permit%20-%20CP-50000183%20v1.0.pdf"
+      ],
+      "Captive Data Source": [
+       "https://www.des.sc.gov/sites/des/files/Documents/BAQ/Autumn%20Timber/Statement%20of%20Basis%20for%20AIR-Construction%20Permit%20-%20CP-50000183%20v1.0.pdf"
+      ],
+      "Backup Power Data Source": [
+       "https://www.des.sc.gov/sites/des/files/Documents/BAQ/Autumn%20Timber/Statement%20of%20Basis%20for%20AIR-Construction%20Permit%20-%20CP-50000183%20v1.0.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.des.sc.gov/sites/des/files/Documents/BAQ/Autumn%20Timber/Statement%20of%20Basis%20for%20AIR-Construction%20Permit%20-%20CP-50000183%20v1.0.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "State statement of basis dated November 13, 2024 for permit CP-50000183 v1.0, Autumn Timber LLC. Page 1 says the new data center includes emergency generators fueled by diesel or hydrotreated vegetable oil and that quantity and size stay confidential."
+      },
+      {
+       "url": "https://www.datacenterdynamics.com/en/news/google-breaks-ground-on-two-data-center-campuses-in-south-carolina-at-33bn/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "News report from September 2024: Google is developing a 230-acre campus at 1055 Research Center Drive in Ridgeville, Dorchester County, and has broken ground."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "construction",
+       "year": "2024",
+       "period": "September",
+       "sources": [
+        "https://www.datacenterdynamics.com/en/news/google-breaks-ground-on-two-data-center-campuses-in-south-carolina-at-33bn/"
+       ]
+      }
+     ],
+     "not_found": {
+      "Capacity (MW)": "Searched the statement of basis, the permit, the response to comments and the press coverage; the company asked the state to keep the number and size of the generators confidential, so none is given.",
+      "Number Of Engines": "The state kept the generator count confidential in the statement of basis and the response to comments, and no news report gives it.",
+      "Start year": "Searched the state decision, Google announcements and press coverage; none gives a start year for the generators."
+     },
+     "researcher_notes": "One unit holds the whole emergency generator group. The statement of basis (Autumn Timber LLC statement of basis) says on page 1 that the data center includes emergency generators that can burn diesel or hydrotreated vegetable oil and that the quantity and size are confidential. Page 3 says the engines are compression ignition engines under federal rule Subpart IIII, so the technology is internal combustion. Status is construction because Google announced groundbreaking in September 2024 and the state issued the final permit."
+    }
+   ],
+   "record_id": "us-sc:new:google-ridgeville-data-center-power-station"
+  },
+  {
+   "plant_name": "Google St. George Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "South Carolina",
+    "Local area (taluk, county)": "Dorchester",
+    "City": "St. George",
+    "Other Name(s)": "Gannett Enterprises LLC data center; Project Evergreen",
+    "Latitude": "33.1860",
+    "Longitude": "-80.5757",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Google [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.datacenterdynamics.com/en/news/google-breaks-ground-on-two-data-center-campuses-in-south-carolina-at-33bn/"
+    ],
+    "Owners Data Source": [
+     "https://www.datacenterdynamics.com/en/news/google-breaks-ground-on-two-data-center-campuses-in-south-carolina-at-33bn/"
+    ],
+    "links": [
+     "https://www.des.sc.gov/sites/des/files/Documents/BAQ/DepartmentDecisions/GannettEnterprises/StatementofBasis.pdf",
+     "https://www.datacenterdynamics.com/en/news/google-breaks-ground-on-two-data-center-campuses-in-south-carolina-at-33bn/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.des.sc.gov/sites/des/files/Documents/BAQ/DepartmentDecisions/GannettEnterprises/StatementofBasis.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "State statement of basis dated December 19, 2024 for permit CP-50000227 v1.0, Gannett Enterprises LLC. Page 1 says the new data center includes emergency generators fueled by diesel or hydrotreated vegetable oil and that quantity and size stay confidential."
+    },
+    {
+     "url": "https://www.datacenterdynamics.com/en/news/google-breaks-ground-on-two-data-center-campuses-in-south-carolina-at-33bn/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "News report from September 2024: the second new Google campus is in the Winding Woods Commerce Park in St. George, where Google, going by the names Project Evergreen and Gannett Enterprises LLC, bought 206 acres."
+    },
+    {
+     "url": "https://www.datacenterdynamics.com/en/news/google-breaks-ground-on-two-data-center-campuses-in-south-carolina-at-33bn/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Data Center Dynamics article of September 2024: Google, going by the aliases Project Evergreen and Gannett Enterprises LLC, acquired 206 acres in the Winding Woods Commerce Park in St. George."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "construction",
+     "year": "2024",
+     "period": "September",
+     "sources": [
+      "https://www.datacenterdynamics.com/en/news/google-breaks-ground-on-two-data-center-campuses-in-south-carolina-at-33bn/"
+     ]
+    }
+   ],
+   "not_found": {
+    "Capacity (MW)": "Searched the state air permit papers and the press; the generator size is confidential.",
+    "Start year": "Searched the state decision and press; no start year for the generators is given."
+   },
+   "researcher_notes": "The permit holder is Gannett Enterprises LLC. The September 2024 Data Center Dynamics article names Google as the company behind Gannett Enterprises LLC and Project Evergreen at the Winding Woods Commerce Park in St. George. The point is the St. George town center, approximate. The state permit gives no generator count or size. Page 2 of the statement of basis lets the company add new engines without a new permit for up to ten years, so the fleet may grow.",
+   "action": "Create the plant with one unit row for the emergency generator group and leave the capacity blank.",
+   "units": [
+    {
+     "unit_name": "EG",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.des.sc.gov/sites/des/files/Documents/BAQ/DepartmentDecisions/GannettEnterprises/StatementofBasis.pdf"
+      ],
+      "Status Data Source": [
+       "https://www.datacenterdynamics.com/en/news/google-breaks-ground-on-two-data-center-campuses-in-south-carolina-at-33bn/",
+       "https://www.des.sc.gov/sites/des/files/Documents/BAQ/DepartmentDecisions/GannettEnterprises/StatementofBasis.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.des.sc.gov/sites/des/files/Documents/BAQ/DepartmentDecisions/GannettEnterprises/StatementofBasis.pdf"
+      ],
+      "Captive Data Source": [
+       "https://www.des.sc.gov/sites/des/files/Documents/BAQ/DepartmentDecisions/GannettEnterprises/StatementofBasis.pdf"
+      ],
+      "Backup Power Data Source": [
+       "https://www.des.sc.gov/sites/des/files/Documents/BAQ/DepartmentDecisions/GannettEnterprises/StatementofBasis.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.des.sc.gov/sites/des/files/Documents/BAQ/DepartmentDecisions/GannettEnterprises/StatementofBasis.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "State statement of basis dated December 19, 2024 for permit CP-50000227 v1.0, Gannett Enterprises LLC. Page 1 says the new data center includes emergency generators fueled by diesel or hydrotreated vegetable oil and that quantity and size stay confidential."
+      },
+      {
+       "url": "https://www.datacenterdynamics.com/en/news/google-breaks-ground-on-two-data-center-campuses-in-south-carolina-at-33bn/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "News report from September 2024: the second new Google campus is in the Winding Woods Commerce Park in St. George, where Google, going by the names Project Evergreen and Gannett Enterprises LLC, bought 206 acres."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "construction",
+       "year": "2024",
+       "period": "September",
+       "sources": [
+        "https://www.datacenterdynamics.com/en/news/google-breaks-ground-on-two-data-center-campuses-in-south-carolina-at-33bn/"
+       ]
+      }
+     ],
+     "not_found": {
+      "Capacity (MW)": "Searched the statement of basis, the permit, the response to comments and the press coverage; the company asked the state to keep the number and size of the generators confidential, so none is given.",
+      "Number Of Engines": "The state kept the generator count confidential in the statement of basis and the response to comments, and no news report gives it.",
+      "Start year": "Searched the state decision, Google announcements and press coverage; none gives a start year for the generators."
+     },
+     "researcher_notes": "One unit holds the whole emergency generator group. The statement of basis (Gannett Enterprises LLC statement of basis) says on page 1 that the data center includes emergency generators that can burn diesel or hydrotreated vegetable oil and that the quantity and size are confidential. Page 3 says the engines are compression ignition engines under federal rule Subpart IIII, so the technology is internal combustion. Status is construction because Google announced groundbreaking in September 2024 and the state issued the final permit."
+    }
+   ],
+   "record_id": "us-sc:new:google-st-george-data-center-power-station"
+  },
+  {
+   "plant_name": "Pollard McCormick Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "South Carolina",
+    "Local area (taluk, county)": "McCormick",
+    "City": "McCormick",
+    "Other Name(s)": "Pollard data center",
+    "Latitude": "33.8795",
+    "Longitude": "-82.2798",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Pollard Lumber Company [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.wrdw.com/2026/08/12/hundreds-gather-debate-proposed-mccormick-county-data-center/"
+    ],
+    "Owners Data Source": [
+     "https://www.wrdw.com/2026/08/12/hundreds-gather-debate-proposed-mccormick-county-data-center/"
+    ],
+    "links": [
+     "https://www.wrdw.com/2026/08/12/hundreds-gather-debate-proposed-mccormick-county-data-center/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.wrdw.com/2026/08/12/hundreds-gather-debate-proposed-mccormick-county-data-center/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "WRDW article of August 12, 2026. Developer is Pollard Lumber Company. The site is 1,000 acres between Whitetown Road and Main Street. The article says the site would be 100 percent gas-powered and that a natural gas line would come in partnership with Kinder Morgan."
+    },
+    {
+     "url": "https://www.wrdw.com/2026/09/11/mccormick-county-council-approves-data-center-rezoning-while-tempers-flare/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "WRDW article of September 11, 2026: McCormick County Council approved the data center rezoning by a vote of 3 to 2."
+    }
+   ],
+   "tier": "low",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2026",
+     "period": "September",
+     "sources": [
+      "https://www.wrdw.com/2026/09/11/mccormick-county-council-approves-data-center-rezoning-while-tempers-flare/"
+     ]
+    }
+   ],
+   "not_found": {
+    "Capacity (MW)": "Searched the news coverage and the county records; no report gives the generating size.",
+    "Start year": "Searched the news coverage; no report gives a start year."
+   },
+   "researcher_notes": "A 1,000-acre data center campus proposed by Pollard Lumber Company in McCormick County. The August 12, 2026 article says it would be 100 percent gas-powered and that a gas line would be built with Kinder Morgan at a cost of 200 to 280 million dollars paid by the data center user. The point is the McCormick County center, approximate, because the article gives only streets. The company name differs across reports, so the owner may need to change to the end user. Searched for an air permit application; none is public.",
+   "action": "Create the plant with one unit row for the gas supply and leave the capacity and technology blank.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "no"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.wrdw.com/2026/08/12/hundreds-gather-debate-proposed-mccormick-county-data-center/"
+      ],
+      "Status Data Source": [
+       "https://www.wrdw.com/2026/09/11/mccormick-county-council-approves-data-center-rezoning-while-tempers-flare/"
+      ],
+      "Captive Data Source": [
+       "https://www.wrdw.com/2026/08/12/hundreds-gather-debate-proposed-mccormick-county-data-center/"
+      ],
+      "Backup Power Data Source": [
+       "https://www.wrdw.com/2026/08/12/hundreds-gather-debate-proposed-mccormick-county-data-center/"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.wrdw.com/2026/08/12/hundreds-gather-debate-proposed-mccormick-county-data-center/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "WRDW article of August 12, 2026. Developer is Pollard Lumber Company. The site is 1,000 acres between Whitetown Road and Main Street. The article says the site would be 100 percent gas-powered and that a natural gas line would come in partnership with Kinder Morgan."
+      },
+      {
+       "url": "https://www.wrdw.com/2026/09/11/mccormick-county-council-approves-data-center-rezoning-while-tempers-flare/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "WRDW article of September 11, 2026: McCormick County Council approved the data center rezoning by a vote of 3 to 2."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2026",
+       "period": "September",
+       "sources": [
+        "https://www.wrdw.com/2026/09/11/mccormick-county-council-approves-data-center-rezoning-while-tempers-flare/"
+       ]
+      }
+     ],
+     "not_found": {
+      "Turbine/Engine Technology": "Searched the news coverage and the county records read; none says whether the gas is burned in turbines or engines.",
+      "Capacity (MW)": "Searched the news coverage and the county records; no report gives the generating size, and an event listing of 1 gigawatt is not an official figure.",
+      "Start year": "Searched the news coverage; no report gives a start year."
+     },
+     "researcher_notes": "One unit holds the gas supply for the campus. The August 12, 2026 article quotes the plan that the site would be 100 percent gas-powered. Status is announced because the county council approved the rezoning on September 10, 2026 but no formal application had been received."
+    }
+   ],
+   "record_id": "us-sc:new:pollard-mccormick-data-center-power-station"
+  }
+ ],
+ "newunits": [],
+ "monitor": [
+  {
+   "plant_name": "AIB Tyger River Industrial Park fuel cell data centers",
+   "gem_plant_id": "",
+   "watch_case": "other_scope",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "AIB Data Centers",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://www.foxcarolina.com/2026/11/18/spartanburg-co-council-gives-final-approval-3-data-center-agreements-advances-3-more/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.foxcarolina.com/2026/11/18/spartanburg-co-council-gives-final-approval-3-data-center-agreements-advances-3-more/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Fox Carolina article of November 18, 2026. Three Spartanburg County data centers called CLT2 at 65 megawatts, CLT3 at 50 and CLT4 at 50 would make their own power with solid oxide fuel cells and would not use the grid. The megawatts are data center load, not generation."
+    }
+   ],
+   "researcher_notes": "Fuel cells are not combustion turbines or engines, so they sit outside the tracker. Check again when a state air permit or county paper says the fuel cells are replaced by gas turbines or engines. County papers of November 16, 2026 name AIB CLT2 PG LLC and AIB CLT3 PG LLC as the power companies."
+  }
+ ],
+ "qa": [
+  {
+   "gem_plant_id": "",
+   "plant_name": "Myrtle Beach combustion turbines (Santee Cooper)",
+   "concern_type": "scope_threshold",
+   "question": "Should GEM add the five oil-fired Santee Cooper combustion turbines at Myrtle Beach, which total 111.5 MW but are each below 50 MW?",
+   "finding": "The federal generator list for October 2026 shows five distillate oil turbines at Myrtle Beach in Horry County of 11.5, 11.5, 26.6, 26.6 and 35.3 MW, all operating, and the state air facility list has a Santee Cooper Myrtle Beach Combustion Turbine record. GEM has no Myrtle Beach plant, and GEM carries Hilton Head with only its 64.7 MW unit 3, not its two 26.6 MW units.",
+   "recommendation": "Leave Myrtle Beach out, because no unit reaches 50 MW, which matches how Hilton Head is handled; add it only if the team decides that old turbines at one site count together.",
+   "researcher_notes": "Source is the EIA 860M October 2026 generator workbook, sheet Operating, rows for plant name Myrtle Beach, generator IDs 1 to 5. No web page was cited for this record.",
+   "refs": [],
+   "verifications": []
+  },
+  {
+   "gem_plant_id": "",
+   "plant_name": "Project Spero (TigerDC, Spartanburg County)",
+   "concern_type": "withdrawn_project",
+   "question": "Should GEM record the withdrawn Project Spero data center gas plant at Tyger River Industrial Park in Spartanburg County?",
+   "finding": "Press reports say TigerDC planned up to 550 MW of on-site gas generation, County Council denied its tax deal, and the company pulled the project in February 2026. No air permit or utility filing was found.",
+   "recommendation": "Do not add Project Spero, because it was withdrawn before any permit or construction; add it as cancelled only if the team wants withdrawn announcements in the tracker.",
+   "researcher_notes": "Sources are the Data Center Dynamics article on TigerDC pulling the project and the Fox Carolina article of November 18, 2026, which says the county rejected it earlier in 2026 and the developer withdrew.",
+   "refs": [
+    "https://www.datacenterdynamics.com/en/news/tigerdc-pulls-planned-data-center-project-from-south-carolina-county-after-officials-deny-tax-deal/",
+    "https://www.foxcarolina.com/2026/11/18/spartanburg-co-council-gives-final-approval-3-data-center-agreements-advances-3-more/"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.datacenterdynamics.com/en/news/tigerdc-pulls-planned-data-center-project-from-south-carolina-county-after-officials-deny-tax-deal/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Data Center Dynamics article: TigerDC pulls the planned South Carolina data center after officials deny the tax deal; the campus had up to 550 MW of planned on-site gas generation."
+    },
+    {
+     "url": "https://www.foxcarolina.com/2026/11/18/spartanburg-co-council-gives-final-approval-3-data-center-agreements-advances-3-more/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Fox Carolina article of November 18, 2026 lists Project Spero as rejected by County Council earlier in 2026 with natural gas generation planned on site."
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "L100001084659",
+   "plant_name": "Valara Holdings High Performance Compute Center power station",
+   "concern_type": "temporary_equipment",
+   "question": "Should GEM record the 21 temporary 1,500 kW natural gas generators that the Valara permit allows alongside the permanent units?",
+   "finding": "Permit CP-50000316 was amended on April 21, 2026 to add twenty-one 1,500 kW temporary natural gas generators, 31.5 MW in all. The permit says they cannot run while the permanent generators run and cannot stay on site more than six months.",
+   "recommendation": "Leave the temporary generators out of GEM and keep the three existing unit rows, which match the permits at 85, 324 and 50.4 MW.",
+   "researcher_notes": "Equipment table of CP-50000316 lists GEN as twenty-four 2103 kW generators and TEMPGEN as twenty-one 1500 kW generators. Permit CP-50000422 lists five 17 MW and six 54 MW turbines, which give 85 and 324 MW.",
+   "refs": [
+    "https://des.sc.gov/sites/des/files/Documents/BAQ/Valara/AIRConstructionPermit2025.pdf",
+    "https://des.sc.gov/sites/des/files/Documents/BAQ/Valara/ConstructionPermit.pdf"
+   ],
+   "verifications": [
+    {
+     "url": "https://des.sc.gov/sites/des/files/Documents/BAQ/Valara/AIRConstructionPermit2025.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Equipment table: GEN is Twenty-Four 2103 kW Natural Gas Fired Generators and TEMPGEN is Twenty-One 1500 kW Natural Gas Fired Generators."
+    },
+    {
+     "url": "https://des.sc.gov/sites/des/files/Documents/BAQ/Valara/ConstructionPermit.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Section A.1 equipment table lists five simple cycle 17 MW Baker Hughes turbines and six simple cycle 54 MW General Electric turbines."
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "sources": {
+   "scdes-decisions": {
+    "status": "searched",
+    "how": "Read the current decisions page, then the decision folders for Valara. The page lists only six recent folders. Two older folders for the Google data centers (Autumn Timber and Gannett Enterprises) are not on the page but their files open at the addresses in the records; the harvest missed them. Read every Valara document and the Autumn Timber and Gannett statements of basis, permits and responses to comments.",
+    "found": "Valara matches GEM. Two Google diesel generator permits in Dorchester County are new adds.",
+    "read": [
+     "https://des.sc.gov/programs/bureau-air-quality/air-quality-department-decisions",
+     "https://des.sc.gov/sites/des/files/Documents/BAQ/Valara/StatementofBasis.pdf",
+     "https://des.sc.gov/sites/des/files/Documents/BAQ/Valara/ConstructionPermit.pdf",
+     "https://des.sc.gov/sites/des/files/Documents/BAQ/Valara/AIRConstructionPermit2025.pdf",
+     "https://www.des.sc.gov/sites/des/files/Documents/BAQ/Autumn%20Timber/Statement%20of%20Basis%20for%20AIR-Construction%20Permit%20-%20CP-50000183%20v1.0.pdf",
+     "https://www.des.sc.gov/sites/des/files/Documents/BAQ/DepartmentDecisions/GannettEnterprises/StatementofBasis.pdf"
+    ],
+    "date": "2026-12-10"
+   },
+   "epa-echo-air-sc": {
+    "status": "searched",
+    "how": "Pulled all 3,479 South Carolina records from ECHO and filtered by NAICS 518210 and SIC 7374 for data centers, then compared every power facility in the unmatched list with the EIA 860M October 2026 workbook (operating, planned, retired, canceled sheets).",
+    "found": "Data center records: QTS CLT1 Campus (York), Maguro Enterprises (Moncks Corner), Valara. Power records: no gas or oil plant of 50 MW or more is missing from GEM. Myrtle Beach (five oil turbines, 111.5 MW, none above 35.3 MW) is raised as a question. Palmetto Energy Center, Fork Shoals, Greenville Generating, Greenville County Power, Sumter Heat and Power, Pee Dee, Burton and Faber Place are permanently closed in ECHO. Williams combustion turbines retired in 2022 at 26.9 MW each. Gen Power Anderson is an old planned record at the Highway 81 and True Temper Road site of GEM's Anderson project. The rest are biomass, hydro, waste or small engines.",
+    "read": [
+     "https://echodata.epa.gov/echo/air_rest_services.get_facilities?output=JSON&p_st=SC",
+     "batches/us-sc/harvest/facilities.json",
+     "scopes/us-sc/work/permits/_unmatched.md"
+    ],
+    "date": "2026-12-10"
+   },
+   "scdes-epermitting-notices": {
+    "status": "searched",
+    "how": "Read the five open air notices in the harvest: Ambiopharm, Nucor Steel Berkeley, Suniva Laurens, Marex and Swiss Krono.",
+    "found": "None is a power plant or data center.",
+    "read": [
+     "scopes/us-sc/work/permits/_notices.md"
+    ],
+    "date": "2026-12-10"
+   },
+   "scdes-nsite-explorer": {
+    "status": "blocked",
+    "how": "The permit file for QTS and Maguro cannot be read by script. Tried ECHO, the decisions page, the notice list and web searches; routes are in the access ledger.",
+    "found": "No generator list for QTS or Maguro.",
+    "read": [
+     "https://epermitting.des.sc.gov/ext/nsite/"
+    ],
+    "date": "2026-12-10"
+   },
+   "local-records": {
+    "status": "searched",
+    "how": "Searched all 442 saved county and city texts for generator, turbine, megawatt and data center wording, and read the Spartanburg, Anderson, Beaufort, Pickens and York items in full. Searched by hand for Colleton, Dorchester, Berkeley and Lexington items by web search and the fetch ladder.",
+    "found": "Spartanburg County papers show Valara at 457 MW, grid-powered AIB CLT1, fuel cell AIB CLT2 to CLT4, and 50 and 65 MW grid campuses on Jones Road. Anderson projects Flat Rock, Health and Next are manufacturers; the Anderson gas plant fee-in-lieu papers match GEM's Anderson project. Colleton approved a grid-powered Lighthouse campus. Counties for the in-development plants (Anderson, Colleton, Georgetown, Berkeley, Dorchester, Spartanburg, Cherokee, Greenville) turned up no new generation project; Berkeley's agenda site sits behind a reCAPTCHA and Greenville's index did not answer, both recorded in the access ledger.",
+    "read": [
+     "batches/us-sc/harvest/local_records.json",
+     "scopes/us-sc/work/local/"
+    ],
+    "date": "2026-12-10"
+   },
+   "local-berkeley": {
+    "status": "blocked",
+    "how": "The agenda portal asks for a reCAPTCHA; the ladder and a scripted post both failed.",
+    "found": "No item read.",
+    "read": [
+     "https://agendas.berkeleycountysc.gov/meeting_list.php"
+    ],
+    "date": "2026-12-10",
+    "human_wall": "A person opens the Berkeley County agenda portal in a browser, passes the check and searches 2025 and 2026 agendas for data center generators."
+   },
+   "local-colleton": {
+    "status": "searched",
+    "how": "The harvest read only 2022 files listed on the council page. Read news coverage of the 2025 and 2026 Colleton votes and the December 8, 2026 fee agreement.",
+    "found": "The Colleton campus is grid-powered. The Canadys plant is another agent's record.",
+    "read": [
+     "https://www.live5news.com/2026/12/08/colleton-county-approves-tax-agreement-600-million-data-center-project/"
+    ],
+    "date": "2026-12-10"
+   },
+   "local-anderson": {
+    "status": "searched",
+    "how": "Read the 28 saved Anderson County Council packets for 2026 for generation, data center and project names.",
+    "found": "The council approved a fee-in-lieu agreement for the gas-fired combined cycle unit in March 2026; Projects Flat Rock, Health and Next are manufacturing.",
+    "read": [
+     "scopes/us-sc/work/local/"
+    ],
+    "date": "2026-12-10"
+   }
+  },
+  "queues": {},
+  "ids_followup": {},
+  "data_centers": {
+   "valara-valara": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001084659",
+    "note": "This site is the same facility as the GEM Valara plant. The harvest read the Department Decision folder for permit CP-50000422 and found a single horsepower figure. I read the permit and statement of basis myself: five 17 MW Baker Hughes and six 54 MW General Electric simple cycle turbines, which equal GEM units 1 (85 MW) and 2 (324 MW).",
+    "checked": "2026-12-10"
+   },
+   "valara-holdings-llc-100-spartanburg": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001084659",
+    "note": "Compared with the newest permits. CP-50000422 of September 18, 2026 allows five 17 MW and six 54 MW natural gas turbines (85 and 324 MW, matching GEM units 1 and 2). CP-50000316 allows twenty-four 2103 kW natural gas generators, 50.4 MW, matching unit GEN. Backup Power no is right because the permit says the power is continuous and not sold to the grid. Only difference is 21 temporary 1,500 kW generators, raised as a question.",
+    "checked": "2026-12-10"
+   },
+   "autumn-timber-ridgeville": {
+    "decision": "add",
+    "record_id": "us-sc:new:google-ridgeville-data-center-power-station",
+    "plant_id": "",
+    "note": "Google data center at Ridgeville, permit CP-50000183 of November 13, 2024. Emergency generators on diesel or hydrotreated vegetable oil, size and count confidential, so the add has capacity blank.",
+    "checked": "2026-12-10"
+   },
+   "gannett-enterprises-st-george": {
+    "decision": "add",
+    "record_id": "us-sc:new:google-st-george-data-center-power-station",
+    "plant_id": "",
+    "note": "Google data center at St. George, permit CP-50000227 of December 19, 2024. Same kind of confidential emergency generator fleet, capacity blank.",
+    "checked": "2026-12-10"
+   },
+   "pollard-mccormick": {
+    "decision": "add",
+    "record_id": "us-sc:new:pollard-mccormick-data-center-power-station",
+    "plant_id": "",
+    "note": "Proposed 1,000-acre McCormick County campus described as 100 percent gas-powered. Added with capacity and technology blank.",
+    "checked": "2026-12-10"
+   },
+   "qts-clt1-york": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "EPA ECHO lists QTS CLT1 Campus, 2143 Hands Mill Highway, Rock Hill, source ID SC00024400299, with no operating status. The state decisions page and open notices have no QTS permit, nSITE Explorer cannot be read by script, and web searches found no generator count. A person can ask the Bureau of Air Quality for the permit file by that facility number.",
+    "checked": "2026-12-10"
+   },
+   "maguro-enterprises-moncks-corner": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "EPA ECHO lists Maguro Enterprises LLC, 1669 Garrott Avenue, Moncks Corner, source ID SC00004200104, NAICS 518210, which matches Google's existing Berkeley County campus. No state decision, notice or news item lists its generators.",
+    "checked": "2026-12-10"
+   },
+   "aib-clt1-spartanburg": {
+    "decision": "no_generators",
+    "record_id": "",
+    "plant_id": "",
+    "note": "AIB CLT1 at 389 Tyger River Industrial Drive is a 50 MW IT data center run on grid power, per the Fox Carolina article of November 18, 2026 and county papers.",
+    "checked": "2026-12-10"
+   },
+   "aib-clt2-4-spartanburg": {
+    "decision": "not_data_center",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The three campuses use solid oxide fuel cells, outside the combustion scope. Recorded as a watch item.",
+    "checked": "2026-12-10"
+   },
+   "300-jones-road-spartanburg": {
+    "decision": "no_generators",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Two data center agreements at 300 and 430 Jones Road are capped at 50 and 65 MW of grid power; the Fox Carolina article of December 7, 2026 says none mentions on-site generation.",
+    "checked": "2026-12-10"
+   },
+   "colleton-industrial-campus": {
+    "decision": "no_generators",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Lighthouse DC campus near Interstate 95 exit 62, first phase 20 MW of Coastal Electric Cooperative grid power, per Live 5 News of December 8, 2026. The earlier 860-acre gigawatt proposal is tied to Santee Cooper's share of the Canadys plant, not on-site generation.",
+    "checked": "2026-12-10"
+   },
+   "project-spero-tigerdc": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Withdrawn in February 2026, so no record. Raised as a question.",
+    "checked": "2026-12-10"
+   }
+  },
+  "dedup": {
+   "us-sc:new:google-ridgeville-data-center-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "No GEM plant in Dorchester County. GEM South Carolina plants checked include Canadys and Cope in neighboring counties. The Autumn Timber and Gannett permits are different sites 18 miles apart."
+   },
+   "us-sc:new:google-st-george-data-center-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "No GEM plant in Dorchester County; the Ridgeville record is a different site about 18 miles east."
+   },
+   "us-sc:new:pollard-mccormick-data-center-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "No GEM plant in McCormick County; the nearest GEM South Carolina plants are in Anderson and Aiken counties, over 30 miles away."
+   }
+  },
+  "irp_plans": {}
+ },
+ "source_log": [
+  {
+   "url": "https://des.sc.gov/sites/des/files/Documents/BAQ/Valara/StatementofBasis.pdf",
+   "used_for": [
+    "Valara turbines"
+   ],
+   "outcome": "verified",
+   "note": "Five 17 MW and six 54 MW turbines."
+  },
+  {
+   "url": "https://www.des.sc.gov/sites/des/files/Documents/BAQ/Autumn%20Timber/Statement%20of%20Basis%20for%20AIR-Construction%20Permit%20-%20CP-50000183%20v1.0.pdf",
+   "used_for": [
+    "Google Ridgeville"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.des.sc.gov/sites/des/files/Documents/BAQ/DepartmentDecisions/GannettEnterprises/StatementofBasis.pdf",
+   "used_for": [
+    "Google St. George"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.wrdw.com/2026/08/12/hundreds-gather-debate-proposed-mccormick-county-data-center/",
+   "used_for": [
+    "Pollard McCormick"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://agendas.berkeleycountysc.gov/meeting_list.php",
+   "used_for": [
+    "Berkeley agendas"
+   ],
+   "outcome": "blocked",
+   "note": "reCAPTCHA form; ladder and scripted post failed."
+  },
+  {
+   "url": "https://www.lex-co.com/AgendaCenter",
+   "used_for": [
+    "Lexington agendas"
+   ],
+   "outcome": "dead",
+   "note": "404 on the agenda path."
+  }
+ ]
+}

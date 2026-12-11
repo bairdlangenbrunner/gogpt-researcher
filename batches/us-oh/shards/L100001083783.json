@@ -1,0 +1,116 @@
+{
+ "meta": {
+  "plant_id": "L100001083783",
+  "plant_name": "Portsmouth Powered Land Project",
+  "state": "Ohio",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:00:00-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001094978",
+   "unit_name": "1",
+   "findings": {
+    "Status Detail": {
+     "value": "PORTS Energy Center I and II are two proposed gas plants near Piketon filed with the Ohio Power Siting Board by Portsmouth Gas DevCo, LLC, a developer tied to SB Energy. Center I is up to 2 gigawatts with phased commercial operation planned from the third quarter of 2028. Center II is up to 5 gigawatts with phased commercial operation planned from the first quarter of 2029.\nhttps://portsenergy.com/ports-pike-energy-center-i/\nhttps://portsenergy.com/ports-pike-energy-center-ii/",
+     "refs": [
+      "https://portsenergy.com/ports-pike-energy-center-i/",
+      "https://portsenergy.com/ports-pike-energy-center-ii/"
+     ],
+     "verifications": [
+      {
+       "url": "https://portsenergy.com/ports-pike-energy-center-i/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://portsenergy.com/ports-pike-energy-center-ii/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status and timeline.\n- Open the Center I page at https://portsenergy.com/ports-pike-energy-center-i/. The first paragraph of the letter says up to 2 gigawatts of simple-cycle and combined cycle gas generation, and the text says first-phase construction in the 1st quarter of 2027 and phased commercial operations in the 3rd quarter of 2028.\n- Open the Center II page at https://portsenergy.com/ports-pike-energy-center-ii/. It says up to 5 gigawatts, construction of the first phase in the 1st quarter of 2027 and operations in the first quarter of 2029.\n- Together these are 7 gigawatts of the 9.2 gigawatts in GEM. The Power Siting Board case numbers are 26-0746-EL-BGN and 26-1070-EL-BGN."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Turbine/Engine Technology",
+    "Latest Activity"
+   ],
+   "notes": "The developer pages call the plants simple-cycle and combined cycle, so no single technology value fits the 9,200 MW unit. No turbine maker or model was found. The project is moving, so Latest Activity is left alone. A search of the saved Ohio EPA permit index found no permit for this project; the matches there are other facilities."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001094978",
+   "concern_type": "scope",
+   "question": "Should the 9,200 MW Portsmouth unit be split into PORTS Energy Center I and II?",
+   "finding": "The developer pages show two Power Siting Board projects, Center I at up to 2 gigawatts and Center II at up to 5 gigawatts. GEM holds one 9,200 MW unit from the Department of Energy fact sheet, which says at least 9.2 gigawatts of gas generation.",
+   "recommendation": "Keep the single unit for now and add the two filed projects as separate units once an application states capacity and turbine type, so the 9,200 MW is not counted twice.",
+   "note": "Center I is at https://portsenergy.com/ports-pike-energy-center-i/ and Center II at https://portsenergy.com/ports-pike-energy-center-ii/. The Department of Energy fact sheet is at https://www.energy.gov/articles/fact-sheet-department-energy-ensuring-affordable-energy-access-ohio-while-powering-future and says SoftBank and SB Energy plan at least 9.2 GW of gas generation. Board case pages on dis.puc.state.oh.us rejected my fetch, so I could not read the applications themselves.",
+   "refs": [
+    "https://portsenergy.com/ports-pike-energy-center-i/",
+    "https://portsenergy.com/ports-pike-energy-center-ii/",
+    "https://www.energy.gov/articles/fact-sheet-department-energy-ensuring-affordable-energy-access-ohio-while-powering-future"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001094978",
+   "concern_type": "Status",
+   "question": "Has Portsmouth moved from announced to pre-construction?",
+   "finding": "Case 26-0746-EL-BGN has had intervention rulings in December 2026, which suggests an application is filed. I could not open the application to confirm its date.",
+   "recommendation": "Check the application date in case 26-0746-EL-BGN at https://dis.puc.state.oh.us/CaseRecord.aspx?CaseNo=26-0746. If an application is filed, change status to pre-construction dated to the application.",
+   "note": "The case listing comes from the saved Ohio docket harvest for this batch. The case site refused automated fetches.",
+   "refs": [
+    "https://portsenergy.com/ports-pike-energy-center-i/"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://portsenergy.com/ports-pike-energy-center-i/",
+   "used_for": [
+    "Status Detail",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Developer page for Center I."
+  },
+  {
+   "url": "https://portsenergy.com/ports-pike-energy-center-ii/",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Developer page for Center II."
+  },
+  {
+   "url": "https://www.energy.gov/articles/fact-sheet-department-energy-ensuring-affordable-energy-access-ohio-while-powering-future",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Existing source, still loads."
+  },
+  {
+   "url": "https://dis.puc.state.oh.us/DocumentRecord.aspx?DocID=cc78a1e3-19e9-485a-ac9d-50ffbe02e290",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "The record page loads in a real browser. It shows an application filed 10/23/2026 in case 26-1070-EL-BGN, 'PORTS-Pike Energy Center II pre-application letter', 3 pages. The letter text is in the PDF, which is behind a captcha."
+  }
+ ]
+}

@@ -1,0 +1,1271 @@
+{
+  "meta": {
+    "lane": "qa",
+    "scope": {
+      "country": "United States",
+      "state": "Pennsylvania",
+      "postal": "pa",
+      "kind": "state",
+      "slug": "pennsylvania",
+      "quarter": "q4-2026",
+      "csv": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/scripts/gem_export_gogpt_scoped.csv"
+    },
+    "generated": "2026-12-10T14:04:48-05:00",
+    "mode": "update",
+    "counts": {
+      "records": 53
+    }
+  },
+  "records": [
+    {
+      "gem_unit_id": "G100001093916",
+      "concern_type": "other",
+      "question": "Should one of the two 248 MW Aliquippa units be marked Backup Power yes?",
+      "finding": "The sale flyer at https://assets.ctfassets.net/o03ihmgd94o7/7t30aIjWtDJ2phdGVjjzr/79dc0ef83ebfe255b7a1b52091f9e96a/Western_PA_Data_Center_Sites.pdf says Site 1 has two 248 MW natural gas plants, with 248 MW of primary power and 248 MW of back-up power. It does not say which unit is the backup.",
+      "recommendation": "Ask the project manager whether unit 2, the 8 engine unit, should be marked Backup Power yes. Leave both as no until a document names the backup unit.",
+      "refs": {
+        "links": [
+          "https://assets.ctfassets.net/o03ihmgd94o7/7t30aIjWtDJ2phdGVjjzr/79dc0ef83ebfe255b7a1b52091f9e96a/Western_PA_Data_Center_Sites.pdf"
+        ]
+      },
+      "proposed_value": {
+        "Backup Power": "yes"
+      },
+      "gem_plant_id": "L100001083213",
+      "plant_name": "Aliquippa Data Center Campus power station",
+      "country": "United States",
+      "unit_name": "2",
+      "fields": {},
+      "researcher_notes": "On page 1 of the flyer, the bullet that starts 'Phase 1 of the 86 acres designed to support 496 MW natural gas solution' and the next bullet '248 MW of primary power and 248 MW back-up power' hold this. I looked for a permit or a local record that says which unit is the backup and found none.",
+      "record_id": "L100001083213:G100001093916:qa-backup-power-1",
+      "concern_type_raw": "Backup Power"
+    },
+    {
+      "gem_unit_id": "G100001093915",
+      "concern_type": "location",
+      "question": "Should the Aliquippa point move about 300 m to 71 Woodlawn Road?",
+      "finding": "The flyer at https://assets.ctfassets.net/o03ihmgd94o7/7t30aIjWtDJ2phdGVjjzr/79dc0ef83ebfe255b7a1b52091f9e96a/Western_PA_Data_Center_Sites.pdf and the city notice at https://aliquippapa.gov/wp-content/uploads/2025/02/doc07611720250225144324.pdf both give 71 Woodlawn Road, Aliquippa. A street address lookup places it at 40.62796, -80.23920, about 0.3 km from GEM's point.",
+      "recommendation": "Leave the point as is. The move is under 500 m and the address lookup is only approximate, so it does not make the plant exact.",
+      "refs": {
+        "links": [
+          "https://assets.ctfassets.net/o03ihmgd94o7/7t30aIjWtDJ2phdGVjjzr/79dc0ef83ebfe255b7a1b52091f9e96a/Western_PA_Data_Center_Sites.pdf",
+          "https://aliquippapa.gov/wp-content/uploads/2025/02/doc07611720250225144324.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001083213",
+      "plant_name": "Aliquippa Data Center Campus power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The geocoder result is https://www.google.com/maps/search/?api=1&query=40.62796,-80.23920. I did not open a satellite picture.",
+      "record_id": "L100001083213:G100001093915:qa-location-2"
+    },
+    {
+      "gem_unit_id": "G100001093886",
+      "concern_type": "Capacity (MW)",
+      "question": "Should unit 1 at Salem Township show 101 engines and 277.75 MW?",
+      "finding": "The issued plan approval at https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1522103%5B40-00158B%5D_Issued_v1.pdf says on page 2 'One-hundred and one (101) CAT 3516E 2.75 MW (4,043 BHP) critical emergency engines [53 existing, 48 new]'. GEM unit 1 shows 72 engines and 198 MW, taken from the October 2025 notice.",
+      "recommendation": "Ask the project manager whether unit 1 should cover all 101 engines, which is 277.75 MW, or only the 48 new ones, which is 132 MW. If all 101, change the engine count to 101 and capacity to 277.75.",
+      "refs": {
+        "links": [
+          "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1522103%5B40-00158B%5D_Issued_v1.pdf",
+          "https://paenvironmentdaily.blogspot.com/2025/10/dep-invites-comments-on-air-quality.html"
+        ]
+      },
+      "proposed_value": {
+        "Number Of Engines": "101",
+        "Capacity (MW)": "277.75"
+      },
+      "gem_plant_id": "L100001083185",
+      "plant_name": "Amazon Salem Township Data Center power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The permit description also says 'in addition to the existing 56 emergency generators and 2 fire pump engines'. So an earlier approval, number 40-00158A, appears to cover 53 critical engines that GEM has no unit for. I did not find that earlier approval. The house engines are one 1.00 MW and six 0.75 MW Caterpillar sets. The 72 engine figure in https://paenvironmentdaily.blogspot.com/2025/10/dep-invites-comments-on-air-quality.html was the draft, and the final approval differs.",
+      "record_id": "L100001083185:G100001093886:qa-capacity-mw-1",
+      "checks": [
+        10,
+        39
+      ]
+    },
+    {
+      "gem_unit_id": "G100001052865",
+      "concern_type": "Start year",
+      "question": "Is the steam cycle start year 2030 or the 2028 shown by EIP?",
+      "finding": "GEM shows 2030, matching PJM queue entry AH1-734 (in service date May 31, 2030, per the pre-sweep queue lookup). The EIP Oil and Gas Watch page at https://oilandgaswatch.org/facility/rec_d4f1u58q7easr8ra1ea0 lists a current expected operating year of 2028/2029 for the 512 MW steam turbine expansion and names no source for it.",
+      "recommendation": "Leave 2030 as is, since it rests on the PJM queue. The EIP date has no source behind it.",
+      "refs": {},
+      "proposed_value": {},
+      "gem_plant_id": "L100000401722",
+      "plant_name": "Armstrong Gas power station",
+      "country": "United States",
+      "unit_name": "ST",
+      "fields": {},
+      "researcher_notes": "I found no LS Power announcement of a schedule. The Power magazine article at https://www.powermag.com/ls-power-adding-gas-fired-capacity-as-part-of-pjm-initiative gives no date.",
+      "record_id": "L100000401722:G100001052865:qa-start-year-1",
+      "checks": [
+        10,
+        38
+      ]
+    },
+    {
+      "gem_unit_id": "G100001055690",
+      "concern_type": "Status",
+      "question": "Is Shippingport Power Station really under construction, or still in development?",
+      "finding": "The National Fuel Gas quarterly report for March 2026 calls the power station 'under development' and says construction began in March 2026 on the gas pipeline lateral. The Frontier Group page describes the plan only. I found no air permit, groundbreaking or work start on the plant itself.",
+      "recommendation": "Keep the status as construction only if a reviewer finds a dated start of work on the plant. Otherwise change all four units to pre-construction and date that step.",
+      "refs": {
+        "links": [
+          "https://www.sec.gov/Archives/edgar/data/70145/000007014526000017/nfg-20260331.htm",
+          "https://frontier-companies.com/shippingport-industrial-park/",
+          "https://www.enr.com/articles/61552-industrial-leads-for-the-week-of-october-13-2025",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000104132",
+      "plant_name": "Bruce Mansfield power station",
+      "country": "United States",
+      "unit_name": "4",
+      "fields": {},
+      "researcher_notes": "National Fuel Gas report: https://www.sec.gov/Archives/edgar/data/70145/000007014526000017/nfg-20260331.htm . Search the text for 'Shippingport Power Station'; the sentence ends 'construction commenced in March 2026' and refers to the FERC-authorized pipeline. Frontier page: https://frontier-companies.com/shippingport-industrial-park/ . An Engineering News-Record leads item from October 2025 at https://www.enr.com/articles/61552-industrial-leads-for-the-week-of-october-13-2025 says construction was expected to begin in 2026. The Pennsylvania DEP permit harvest listed only the old coal plant's permits, so no new air permit was found. The Energy Information Administration generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx (Retired sheet, plant 6094, generators 1, 2, 3) lists the old coal units as retired in 2019 and 2019, which matches the coal retirement and does not describe the conversion.",
+      "record_id": "L100000104132:G100001055690:qa-status-1",
+      "checks": [
+        10,
+        38,
+        39,
+        49
+      ]
+    },
+    {
+      "gem_unit_id": "G100001055690",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Could a date be found for the construction step on the four Shippingport units?",
+      "finding": "I searched and found no dated start of work on the plant. The only 2026 construction report is for the gas pipeline.",
+      "recommendation": "Leave the construction date blank. I searched the Frontier Group page, the National Fuel Gas March 2026 report and the Engineering News-Record item, and nothing dates the start of plant work.",
+      "refs": {
+        "links": [
+          "https://frontier-companies.com/shippingport-industrial-park/",
+          "https://www.sec.gov/Archives/edgar/data/70145/000007014526000017/nfg-20260331.htm",
+          "https://www.enr.com/articles/61552-industrial-leads-for-the-week-of-october-13-2025"
+        ]
+      },
+      "sibling_unit_ids": [
+        "G100001055686",
+        "G100001055687",
+        "G100001055688"
+      ],
+      "gem_plant_id": "L100000104132",
+      "plant_name": "Bruce Mansfield power station",
+      "country": "United States",
+      "unit_name": "4",
+      "fields": {},
+      "researcher_notes": "Sources opened: https://frontier-companies.com/shippingport-industrial-park/ , https://www.sec.gov/Archives/edgar/data/70145/000007014526000017/nfg-20260331.htm , https://www.enr.com/articles/61552-industrial-leads-for-the-week-of-october-13-2025 . A web search for a groundbreaking or air permit also returned nothing for the plant. The Pennsylvania DEP eFACTS harvest lists no plan approval for the new project.",
+      "record_id": "L100000104132:G100001055690:qa-validation-2"
+    },
+    {
+      "gem_unit_id": "G100001055690",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document that states the Backup Power value or turbine model for the Shippingport units?",
+      "finding": "No document I opened mentions backup power or names a turbine maker for the new 900 MW unit.",
+      "recommendation": "Leave Backup Power and the equipment model as they are. I looked at the Frontier Group page, the National Fuel Gas report and the October 2025 Engineering News-Record item and found nothing on either.",
+      "refs": {
+        "links": [
+          "https://frontier-companies.com/shippingport-industrial-park/",
+          "https://www.enr.com/articles/61552-industrial-leads-for-the-week-of-october-13-2025"
+        ]
+      },
+      "gem_plant_id": "L100000104132",
+      "plant_name": "Bruce Mansfield power station",
+      "country": "United States",
+      "unit_name": "4",
+      "fields": {},
+      "researcher_notes": "The Engineering News-Record item at https://www.enr.com/articles/61552-industrial-leads-for-the-week-of-october-13-2025 says a 900 MW simple-cycle gas plant is under consideration, with no maker named. No data center backup engine permit was found.",
+      "record_id": "L100000104132:G100001055690:qa-validation-3"
+    },
+    {
+      "gem_unit_id": "G100001055690",
+      "concern_type": "existence",
+      "question": "Does the 3,641 MW total include Shippingport PJM queue entry C01-1243 at 2,500 MW?",
+      "finding": "The PJM queue file lists C01-1243 at 2,500 MW at the Bruce Mansfield 345 kV point, developer Shippingport Power Station, LLC, queued April 27, 2026, in service November 15, 2028. That matches the three refurbished steam units. The 97 MW entries Y2-065 and Y3-103 are old and may be unrelated.",
+      "recommendation": "Leave as is. The three conversion units at 913.7 MW are well inside the 2,500 MW entry.",
+      "refs": {},
+      "gem_plant_id": "L100000104132",
+      "plant_name": "Bruce Mansfield power station",
+      "country": "United States",
+      "unit_name": "4",
+      "fields": {},
+      "researcher_notes": "The PJM queue page is https://www.pjm.com/planning/m/cycle-service-request-status . The row for C01-1243 came from the queue file read for this batch (queues.json, entry C01-1243).",
+      "record_id": "L100000104132:G100001055690:qa-existence-4"
+    },
+    {
+      "gem_unit_id": "G100001017935",
+      "concern_type": "Status",
+      "question": "Should unit 1 stay announced when EIA lists generator 1 as operating?",
+      "finding": "The October 2026 EIA-860M table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists plant 3140 generators 1, 2 and 3 as operating since 1961, 1965 and 1969. These are the existing dual-fuel steam units. The database record is the planned gas-only conversion, which Talen says will happen by the end of 2028 at https://www.talenenergy.com/plant/brunner-island-steam-electric-station/.",
+      "recommendation": "Leave the status as announced. Operating belongs to the earlier unit record for the same boiler.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.talenenergy.com/plant/brunner-island-steam-electric-station/"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100000104133",
+      "plant_name": "Brunner Island power station",
+      "country": "United States",
+      "unit_name": "Unit 1, timepoint 2",
+      "fields": {},
+      "researcher_notes": "The earlier unit records G100000101070, G100000101071 and G100000101072 carry the operating history. The source questions on carbon capture, capacity and technology for those earlier records are answered in the separate validation question on this plant.",
+      "record_id": "L100000104133:G100001017935:qa-status-1",
+      "checks": [
+        10,
+        38
+      ]
+    },
+    {
+      "gem_unit_id": "G100001017936",
+      "concern_type": "Status",
+      "question": "Should unit 2 stay announced when EIA lists generator 2 as operating?",
+      "finding": "The October 2026 EIA-860M table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists plant 3140 generators 1, 2 and 3 as operating since 1961, 1965 and 1969. These are the existing dual-fuel steam units. The database record is the planned gas-only conversion, which Talen says will happen by the end of 2028 at https://www.talenenergy.com/plant/brunner-island-steam-electric-station/.",
+      "recommendation": "Leave the status as announced. Operating belongs to the earlier unit record for the same boiler.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.talenenergy.com/plant/brunner-island-steam-electric-station/"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100000104133",
+      "plant_name": "Brunner Island power station",
+      "country": "United States",
+      "unit_name": "Unit 2, timepoint 2",
+      "fields": {},
+      "researcher_notes": "The earlier unit records G100000101070, G100000101071 and G100000101072 carry the operating history. The source questions on carbon capture, capacity and technology for those earlier records are answered in the separate validation question on this plant.",
+      "record_id": "L100000104133:G100001017936:qa-status-2",
+      "checks": [
+        10,
+        38
+      ]
+    },
+    {
+      "gem_unit_id": "G100001017937",
+      "concern_type": "Status",
+      "question": "Should unit 3 stay announced when EIA lists generator 3 as operating?",
+      "finding": "The October 2026 EIA-860M table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists plant 3140 generators 1, 2 and 3 as operating since 1961, 1965 and 1969. These are the existing dual-fuel steam units. The database record is the planned gas-only conversion, which Talen says will happen by the end of 2028 at https://www.talenenergy.com/plant/brunner-island-steam-electric-station/.",
+      "recommendation": "Leave the status as announced. Operating belongs to the earlier unit record for the same boiler.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.talenenergy.com/plant/brunner-island-steam-electric-station/"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100000104133",
+      "plant_name": "Brunner Island power station",
+      "country": "United States",
+      "unit_name": "Unit 3, timepoint 2",
+      "fields": {},
+      "researcher_notes": "The earlier unit records G100000101070, G100000101071 and G100000101072 carry the operating history. The source questions on carbon capture, capacity and technology for those earlier records are answered in the separate validation question on this plant.",
+      "record_id": "L100000104133:G100001017937:qa-status-3",
+      "checks": [
+        10,
+        38
+      ]
+    },
+    {
+      "gem_unit_id": "G100001017937",
+      "concern_type": "Planned retire",
+      "question": "Does the 2035 retirement still hold for the Brunner Island units?",
+      "finding": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx still shows planned retirement June 2035 for all three generators. I found no newer filing that changes it.",
+      "recommendation": "Leave the 2035 planned retirement as is.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100000104133",
+      "plant_name": "Brunner Island power station",
+      "country": "United States",
+      "unit_name": "Unit 3, timepoint 2",
+      "fields": {},
+      "researcher_notes": "The Talen page at https://www.talenenergy.com/plant/brunner-island-steam-electric-station/ speaks only of ending coal by 2028 and does not give a retirement year.",
+      "record_id": "L100000104133:G100001017937:qa-planned-retire-4",
+      "checks": [
+        21
+      ]
+    },
+    {
+      "gem_unit_id": "G100001017937",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document for the open validation items on the earlier Brunner Island unit records?",
+      "finding": "The validation report names the earlier unit records G100000101070, G100000101071 and G100000101072 for carbon capture, capacity and technology sources. The October 2026 EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx states capacity and steam turbine technology for generators 1 to 3. I found no document that gives a carbon capture value.",
+      "recommendation": "Add the EIA October 2026 file as the capacity and technology source on the earlier records. No document mentions carbon capture, so leave that value as it is.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.talenenergy.com/plant/brunner-island-steam-electric-station/"
+        ]
+      },
+      "proposed_value": {},
+      "sibling_unit_ids": [
+        "G100000101070",
+        "G100000101071",
+        "G100000101072"
+      ],
+      "gem_plant_id": "L100000104133",
+      "plant_name": "Brunner Island power station",
+      "country": "United States",
+      "unit_name": "Unit 3, timepoint 2",
+      "fields": {},
+      "researcher_notes": "I looked at the EIA table and the Talen plant page at https://www.talenenergy.com/plant/brunner-island-steam-electric-station/ and searched for carbon capture at Brunner Island. Neither page mentions it, and no source states a carbon capture value. The earlier records are not in this plant's unit list, so this question is filed against the new records and lists the earlier ones as siblings.",
+      "record_id": "L100000104133:G100001017937:qa-validation-5"
+    },
+    {
+      "gem_unit_id": "G100001096125",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Does any air permit or filing state the technology and backup power for Dickson City?",
+      "finding": "I searched for an air permit, a state utility commission filing and any statement of the turbine design, and found none. The Times-Tribune article of May 12, 2026 at https://www.thetimes-tribune.com/2026/05/12/data-center-developer-to-seeks-approval-for-three-dickson-city-power-plants/ says the developer will seek zoning approval for at least three power plants, and the Times-Tribune report of June 29, 2026 at https://www.thetimes-tribune.com/2026/06/29/monday-update-data-center-developer-appeals-dickson-city-zoning-denial/ says the developer appealed the zoning denial.",
+      "recommendation": "Leave Turbine/Engine Technology as unknown and Backup Power as no until a permit application appears. Check the Department of Environmental Protection air permit list again after the zoning appeal is decided.",
+      "refs": {
+        "links": [
+          "https://www.thetimes-tribune.com/2026/05/12/data-center-developer-to-seeks-approval-for-three-dickson-city-power-plants/",
+          "https://www.thetimes-tribune.com/2026/06/29/monday-update-data-center-developer-appeals-dickson-city-zoning-denial/",
+          "https://www.audacy.com/wilknews/news/local/developer-plans-more-power-plants-in-lackawanna-county"
+        ]
+      },
+      "gem_plant_id": "L100001084648",
+      "plant_name": "Dickson City Power Plant",
+      "country": "United States",
+      "unit_name": "One",
+      "fields": {},
+      "researcher_notes": "Where I looked:\n\n- The harvested permit index for Pennsylvania found no permit for this plant.\n- The two state commission dockets in the lead list are a gas utility notice in New Castle and a rail crossing letter, so they do not concern this plant.\n- The two PJM queue entries Z1-091 and Z1-092 are 19.9 MW entries from 2013 at other substations, so they do not match.\n- The Times-Tribune article is at https://www.thetimes-tribune.com/2026/05/12/data-center-developer-to-seeks-approval-for-three-dickson-city-power-plants/ and I confirmed it names Dickson City and the 399 MW total.\n- The status page used for the current value is https://www.audacy.com/wilknews/news/local/developer-plans-more-power-plants-in-lackawanna-county.",
+      "record_id": "L100001084648:G100001096125:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100001053116",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "What date did Fort Cherry reach the pre-construction step?",
+      "finding": "I found no document that dates a pre-construction step. The April 2025 announcement at https://www.datacenterdynamics.com/en/news/liberty-energy-range-resources-ilc-to-build-gas-plant-for-data-centers-in-pennsylvania says the buildout timeline is unclear, and no permit application, land filing or interconnection request for the site turned up.",
+      "recommendation": "Leave the step undated. Search again when an air permit application or interconnection request is filed for Fort Cherry.",
+      "refs": {
+        "links": [
+          "https://www.datacenterdynamics.com/en/news/liberty-energy-range-resources-ilc-to-build-gas-plant-for-data-centers-in-pennsylvania",
+          "https://www.utilitydive.com/news/liberty-energy-to-deploy-modular-gas-fired-power-blocks-at-pennsylvania-i/744854/"
+        ]
+      },
+      "gem_plant_id": "L100001046842",
+      "plant_name": "Fort Cherry power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Where I looked:\n\n- The harvested Pennsylvania permit index has no permit for this plant.\n- The announcement at https://www.datacenterdynamics.com/en/news/liberty-energy-range-resources-ilc-to-build-gas-plant-for-data-centers-in-pennsylvania and the Utility Dive article at https://www.utilitydive.com/news/liberty-energy-to-deploy-modular-gas-fired-power-blocks-at-pennsylvania-i/744854/ give only the partnership, not a filing date.\n- I ran out of search budget before searching the Washington County planning records.",
+      "record_id": "L100001046842:G100001053116:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100001053116",
+      "concern_type": "location",
+      "question": "Can the Fort Cherry point be improved beyond the approximate one in the database?",
+      "finding": "I did not find an address or parcel for the power plant. The announcement names the Fort Cherry Development District in Robinson Township, Washington County.",
+      "recommendation": "Leave the point as is for now and check Washington County planning records for the parcel.",
+      "refs": {
+        "links": [
+          "https://www.datacenterdynamics.com/en/news/liberty-energy-range-resources-ilc-to-build-gas-plant-for-data-centers-in-pennsylvania",
+          "https://www.utilitydive.com/news/liberty-energy-to-deploy-modular-gas-fired-power-blocks-at-pennsylvania-i/744854/"
+        ]
+      },
+      "gem_plant_id": "L100001046842",
+      "plant_name": "Fort Cherry power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Searched the announcement at https://www.datacenterdynamics.com/en/news/liberty-energy-range-resources-ilc-to-build-gas-plant-for-data-centers-in-pennsylvania and the Utility Dive article at https://www.utilitydive.com/news/liberty-energy-to-deploy-modular-gas-fired-power-blocks-at-pennsylvania-i/744854/. Neither gives an address. I did not run the geocoder or satellite look because no address was found.",
+      "record_id": "L100001046842:G100001053116:qa-location-2"
+    },
+    {
+      "gem_unit_id": "G100001093934",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is the Gouldsboro gas plant still planned, and when did it reach pre-construction?",
+      "finding": "The Wilkes-Barre area reports say the developer offered to drop the on-site gas plant or nuclear reactor in a proposed zoning settlement, which the township rejected on September 30, 2025. No document dates a pre-construction step or names a turbine design.",
+      "recommendation": "Leave the status and the undated step as they are and keep the Status Detail text. Check the developer's land-use appeal and any air permit application.",
+      "refs": {
+        "links": [
+          "https://www.datacenterdynamics.com/en/news/15gw-data-center-campus-proposed-in-pennsylvania/"
+        ]
+      },
+      "gem_plant_id": "L100001083222",
+      "plant_name": "Gouldsboro Data Center power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Sources:\n\n- The Data Center Dynamics article at https://www.datacenterdynamics.com/en/news/15gw-data-center-campus-proposed-in-pennsylvania/ says the campus is 1.5 GW and mentions Clifton. It is the page that passed.\n- The WVIA report of September 30, 2025 at https://www.wvia.org/news/local/2025-09-30/settlement-with-data-center-developer-over-zoning-rejected-in-lackawanna-county-township loaded but did not pass the check for the word gas, so I did not cite it.\n- No permit for this plant is in the harvested Pennsylvania permit index.\n- The two PJM queue entries Z1-091 and Z1-092 are 19.9 MW entries from 2013 at other substations, so they do not match.",
+      "record_id": "L100001083222:G100001093934:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100001093934",
+      "concern_type": "location",
+      "question": "Where exactly is the Gouldsboro power plant site?",
+      "finding": "Reports say the 1,000 acre campus lies on both sides of Interstate 380 just north of Clifton Beach Road in Clifton Township. The database point is approximate.",
+      "recommendation": "Keep the approximate point and set City to Clifton when a county record confirms it.",
+      "refs": {
+        "links": [
+          "https://www.datacenterdynamics.com/en/news/15gw-data-center-campus-proposed-in-pennsylvania/"
+        ]
+      },
+      "gem_plant_id": "L100001083222",
+      "plant_name": "Gouldsboro Data Center power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "I read the Data Center Dynamics article at https://www.datacenterdynamics.com/en/news/15gw-data-center-campus-proposed-in-pennsylvania/ for the location. I did not run the geocoder or satellite look within budget, so the point is unchanged.",
+      "record_id": "L100001083222:G100001093934:qa-location-2"
+    },
+    {
+      "gem_unit_id": "G100001048349",
+      "concern_type": "Status",
+      "question": "Should units 1 to 7 stay at construction although EIA lists them as planned?",
+      "finding": "EIA-860M for October 2026 lists CT and CA generators as planned with approvals not initiated. Company releases and news from March to September 2026 report construction and turbine deliveries.",
+      "recommendation": "Leave all seven units at construction. The EIA table lags the permit approved November 2025.",
+      "refs": {
+        "links": [
+          "https://www.businesswire.com/news/home/20260401716982/en/Homer-City-Redevelopment-Crosses-the-First-Steel-Threshold",
+          "https://www.power-eng.com/?p=137533",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000104145",
+      "plant_name": "Homer City Generating Station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "See the Business Wire release at https://www.businesswire.com/news/home/20260401716982/en/Homer-City-Redevelopment-Crosses-the-First-Steel-Threshold and the Power Engineering article at https://www.power-eng.com/?p=137533. The EIA file is at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Planned, plant 3122.",
+      "record_id": "L100000104145:G100001048349:qa-status-1",
+      "checks": [
+        10,
+        38,
+        39,
+        49
+      ]
+    },
+    {
+      "gem_unit_id": "G100001070694",
+      "concern_type": "Status",
+      "question": "Is unit 8 (ten FT8 turbines) under construction as EIP says?",
+      "finding": "The air permit covers the ten FT8 turbines and was issued in November 2025. No document found says work on those turbines has begun. EIP lists the campus as under construction without naming them.",
+      "recommendation": "Leave unit 8 at pre-construction until a source reports work on the FT8 turbines.",
+      "refs": {
+        "links": [
+          "https://files.dep.state.pa.us/regionalresources/NWRO/NWROPortalFiles/Homer-City/Air/Final-AQ-Plan-Approval/Tech%20Review%20Memo%20Signed%2020251118.pdf"
+        ]
+      },
+      "gem_plant_id": "L100000104145",
+      "plant_name": "Homer City Generating Station",
+      "country": "United States",
+      "unit_name": "8",
+      "fields": {},
+      "researcher_notes": "Permit memo: https://files.dep.state.pa.us/regionalresources/NWRO/NWROPortalFiles/Homer-City/Air/Final-AQ-Plan-Approval/Tech%20Review%20Memo%20Signed%2020251118.pdf. EIP page: https://oilandgaswatch.org/facility/rec_d4f1u5gq7easr8ra1f50.",
+      "record_id": "L100000104145:G100001070694:qa-status-2",
+      "checks": [
+        10,
+        38,
+        39
+      ]
+    },
+    {
+      "gem_unit_id": "G100001070694",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "What do the data center fleet figures for Homer City compare to in the newest permit?",
+      "finding": "The Pennsylvania air permit memo of November 18, 2025 lists ten FT8 gas turbines, twelve diesel emergency engines (ten of 2.5 MW and two of 1.0 MW, 27 MW in total, limited to 500 hours a year) and one fire pump. The harvest figure of 10 engines, 4,706 MW and fuel dual mixes the turbines with the whole plant.",
+      "recommendation": "Make no backup power add. The emergency engines total 27 MW, below the 50 MW bar, and serve the power plant.",
+      "refs": {
+        "links": [
+          "https://files.dep.state.pa.us/regionalresources/NWRO/NWROPortalFiles/Homer-City/Air/Final-AQ-Plan-Approval/Tech%20Review%20Memo%20Signed%2020251118.pdf"
+        ]
+      },
+      "gem_plant_id": "L100000104145",
+      "plant_name": "Homer City Generating Station",
+      "country": "United States",
+      "unit_name": "8",
+      "fields": {},
+      "researcher_notes": "Memo at https://files.dep.state.pa.us/regionalresources/NWRO/NWROPortalFiles/Homer-City/Air/Final-AQ-Plan-Approval/Tech%20Review%20Memo%20Signed%2020251118.pdf, page 1 source list for Source IDs 118 to 130. No permit for a separate data center backup fleet was found in the harvest or in the Pennsylvania eFACTS list; the hyperscale tenants are not yet permitted. Fuel for the turbines is natural gas only.",
+      "record_id": "L100000104145:G100001070694:qa-validation-3"
+    },
+    {
+      "gem_unit_id": "G100001048349",
+      "concern_type": "Owner(s)",
+      "question": "Is the owner Homer City Redevelopment LLC or Homer City Generation LP?",
+      "finding": "The air permit applicant and the EIA entity is Homer City Generation LP. GEM and the company site name Homer City Redevelopment LLC. Releases use both names.",
+      "recommendation": "Leave the owner as is unless the PM confirms the generation company holds the plant.",
+      "refs": {
+        "links": [
+          "https://files.dep.state.pa.us/regionalresources/NWRO/NWROPortalFiles/Homer-City/Air/Final-AQ-Plan-Approval/Tech%20Review%20Memo%20Signed%2020251118.pdf"
+        ]
+      },
+      "gem_plant_id": "L100000104145",
+      "plant_name": "Homer City Generating Station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Permit memo at https://files.dep.state.pa.us/regionalresources/NWRO/NWROPortalFiles/Homer-City/Air/Final-AQ-Plan-Approval/Tech%20Review%20Memo%20Signed%2020251118.pdf names Homer City Generation LP as applicant.",
+      "record_id": "L100000104145:G100001048349:qa-owner-s-4",
+      "checks": [
+        10,
+        38,
+        49
+      ]
+    },
+    {
+      "gem_unit_id": "G100001048349",
+      "concern_type": "existence",
+      "question": "Is the Sierra Club row 'Holdridge Energy' unit GEN5 a project GEM should hold?",
+      "finding": "A web search found no document linking Holdridge Energy to Homer City. I could not tell what the row is.",
+      "recommendation": "Do not add anything. Ask the Sierra Club list owner if the row matters.",
+      "refs": {},
+      "gem_plant_id": "L100000104145",
+      "plant_name": "Homer City Generating Station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Searched the web for the name with Homer City and Pennsylvania. Nothing came up.",
+      "record_id": "L100000104145:G100001048349:qa-existence-5"
+    },
+    {
+      "gem_unit_id": "G100001093918",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a dated source for when the Midland data center was announced?",
+      "finding": "I searched the sales flyer at https://assets.ctfassets.net/o03ihmgd94o7/7t30aIjWtDJ2phdGVjjzr/79dc0ef83ebfe255b7a1b52091f9e96a/Western_PA_Data_Center_Sites.pdf, news searches and the data center tracker pages and found no date for the announcement. The flyer itself has no date, though it quotes news from March 2025.",
+      "recommendation": "Leave the announced step undated unless the project manager knows the date. I found nothing to enter.",
+      "refs": {
+        "links": [
+          "https://assets.ctfassets.net/o03ihmgd94o7/7t30aIjWtDJ2phdGVjjzr/79dc0ef83ebfe255b7a1b52091f9e96a/Western_PA_Data_Center_Sites.pdf"
+        ]
+      },
+      "sibling_unit_ids": [
+        "G100001093919"
+      ],
+      "gem_plant_id": "L100001083214",
+      "plant_name": "Midland Data Center power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Also searched for the technology and a Pennsylvania DEP air permit under the owner name and Midland. The permit harvest found none. The Midland Borough Data Center listing on a tracker site at https://morethanjustparks.com/data-center-tracker/midland-borough-data-center-fezzik-energy-pa--47d57577-9f69-4f70-8dc3-4acbc6f37277 was withdrawn from that site in September 2026 for re-checking, so the project's existence rests on the sales flyer alone.",
+      "record_id": "L100001083214:G100001093918:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100001093918",
+      "concern_type": "location",
+      "question": "Is the Midland point near the real site?",
+      "finding": "The flyer at https://assets.ctfassets.net/o03ihmgd94o7/7t30aIjWtDJ2phdGVjjzr/79dc0ef83ebfe255b7a1b52091f9e96a/Western_PA_Data_Center_Sites.pdf gives the address as 'O Midland Ave, Midland, Pennsylvania' on a 234 acre site. Satellite imagery of the current point shows cleared slag ground on a former mill site beside the Ohio River. I could not tie the point to a named parcel.",
+      "recommendation": "Leave the point as approximate. Do not change it.",
+      "refs": {
+        "links": [
+          "https://assets.ctfassets.net/o03ihmgd94o7/7t30aIjWtDJ2phdGVjjzr/79dc0ef83ebfe255b7a1b52091f9e96a/Western_PA_Data_Center_Sites.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001083214",
+      "plant_name": "Midland Data Center power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Geocoding Midland Avenue gave a point 1.4 km east, which is a street and not the site, so the point was not moved.",
+      "record_id": "L100001083214:G100001093918:qa-location-2"
+    },
+    {
+      "gem_unit_id": "G100001017952",
+      "concern_type": "Retired year",
+      "question": "Do the Montour gas and coal units now agree on 2024 as the end of coal burning?",
+      "finding": "The Department's water permit fact sheet says coal burning ceased on June 30, 2024 and the plant switched to gas on July 1, 2024. Talen's 2023 filing says the gas conversion finished in August 2023 with dual fuel capability kept.",
+      "recommendation": "Leave the coal units retired in 2024 and the gas units starting in 2023. Both are right, because the units burned gas from August 2023 and could still burn coal until June 2024.",
+      "refs": {
+        "links": [
+          "https://files.dep.state.pa.us/water/Wastewater%20Management/eDMRPortalFiles/Permits/PA0008443_FACT_SHEET_20250908_DRAFT_V4.pdf",
+          "https://www.sec.gov/Archives/edgar/data/1622536/000162828023034940/filename1.htm"
+        ]
+      },
+      "gem_plant_id": "L100000104151",
+      "plant_name": "Montour Steam Station",
+      "country": "United States",
+      "unit_name": "Unit 1, timepoint 2",
+      "fields": {},
+      "researcher_notes": "Fact sheet at https://files.dep.state.pa.us/water/Wastewater%20Management/eDMRPortalFiles/Permits/PA0008443_FACT_SHEET_20250908_DRAFT_V4.pdf, the sentence 'on July 1, 2024, the facility has ceased burning coal and has switched to burning natural gas', and a later section giving June 30, 2024. Talen filing at https://www.sec.gov/Archives/edgar/data/1622536/000162828023034940/filename1.htm. I did not find a Talen quarterly filing for 2024 or an EIA-860M row for the retired coal units, so the 2024 date rests on the fact sheet.",
+      "record_id": "L100000104151:G100001017952:qa-retired-year-1",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100001096196",
+      "concern_type": "duplicate",
+      "question": "Is PJM queue entry C01-1176 at 574 MW part of the two 655 MW Montour trains?",
+      "finding": "The earlier search found a PJM entry for natural gas at Montour 230 kV at 574 MW, in service 2031. The air application names two trains of about 655 MW each.",
+      "recommendation": "Treat it as the same project for now and keep 655 MW per unit. Check the PJM queue file for C01-1176 if the capacities need to be reconciled.",
+      "refs": {},
+      "gem_plant_id": "L100000104151",
+      "plant_name": "Montour Steam Station",
+      "country": "United States",
+      "unit_name": "3",
+      "fields": {},
+      "researcher_notes": "I did not open the PJM queue page, which is drawn by scripts. The entry is a lead only and is not cited.",
+      "record_id": "L100000104151:G100001096196:qa-duplicate-2"
+    },
+    {
+      "gem_unit_id": "G100001096196",
+      "concern_type": "Notes",
+      "question": "Is the new Status Detail line for the Montour combined cycle units the only update needed?",
+      "finding": "The application, Bulletin notice and project page all give 2028 construction start and 2031 operation, matching GEM's 2031.",
+      "recommendation": "Add the Status Detail line on top and leave Latest Activity blank, since the project is active.",
+      "refs": {
+        "links": [
+          "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-34/1203.html"
+        ]
+      },
+      "gem_plant_id": "L100000104151",
+      "plant_name": "Montour Steam Station",
+      "country": "United States",
+      "unit_name": "3",
+      "fields": {},
+      "researcher_notes": "The Montour 'Known leads' items in the scope plan for other plants (Homer City, Susquehanna, Bruce Mansfield, Hatfield, Lackawanna, Springdale, PUC dockets, Allegheny emergency generators) are not about this plant and were not worked here.",
+      "record_id": "L100000104151:G100001096196:qa-notes-3"
+    },
+    {
+      "gem_unit_id": "G100001096114",
+      "concern_type": "existence",
+      "question": "Is the Project Boson gas plant still proposed and at 400 MW?",
+      "finding": "A community tracker (https://stoparchbalddatacenters.notion.site/32fa4bb7caed8091892ae6a1e24ebd40) says Essential Energy LLC proposed a gas plant at 1000 Main Street, across from the data center site. No capacity, permit or date could be confirmed by me.",
+      "recommendation": "Leave the units as they are. Check the Times-Tribune articles of March 20 and April 27, 2026 and the Department of Environmental Protection air permit list for a capacity.",
+      "refs": {},
+      "gem_plant_id": "L100001084646",
+      "plant_name": "Project Boson Power Station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The permit harvest found no matching permit. The PJM queue entries in the brief are for the existing Archbald plants, not this project.",
+      "record_id": "L100001084646:G100001096114:qa-existence-1"
+    },
+    {
+      "gem_unit_id": "G100001070736",
+      "concern_type": "Status",
+      "question": "Is the Hummingbird on-site gas plant still planned?",
+      "finding": "The Herald-Standard on December 19, 2025 and Utility Dive on August 28, 2025 describe a 910 MW on-site plant. A data center tracker (Baxtel, https://baxtel.com/campus/iep-project-hummingbird-campus) says power was switched to the grid in January 2026 and work has stalled.",
+      "recommendation": "Leave the status as pre-construction for now. Ask the project manager to look for an IEP or county statement that confirms or denies the switch before the next update.",
+      "refs": {
+        "links": [
+          "https://www.heraldstandard.com/gcm/2025/dec/19/greene-county-planners-ok-early-work-on-proposed-data-center-site",
+          "https://www.utilitydive.com/news/iep-plans-944-mw-behind-the-meter-gas-plant-in-pennsylvania-to-power-data-c/758830/"
+        ]
+      },
+      "gem_plant_id": "L100001061696",
+      "plant_name": "Project Hummingbird power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "I did not find a primary source for the switch to grid power. The Baxtel claim is a single tracker page and is not cited as evidence.",
+      "record_id": "L100001061696:G100001070736:qa-status-1",
+      "checks": [
+        10,
+        39
+      ]
+    },
+    {
+      "gem_unit_id": "G100001093920",
+      "concern_type": "Capacity (MW)",
+      "question": "Should South Mon be 4,300 MW or about 3,750 MW?",
+      "finding": "The Axios article of March 20, 2026 at https://www.axios.com/local/pittsburgh/2026/03/20/17-billion-gas-hub-pennsylvania-trump and the NextEra release at https://www.investor.nexteraenergy.com/news-and-events/news-releases/2026/08-12-2026-211611676 say up to 4.3 gigawatts. The Washington Examiner of September 2, 2026 at https://www.washingtonexaminer.com/?p=4709586 describes three blocks of roughly 1,250 MW each, about 3,750 MW, for the East Riverside site.",
+      "recommendation": "Leave 4,300 MW for now, because the 4.3 gigawatts may include other parts of the hub. Revisit when NextEra publishes its configuration.",
+      "refs": {
+        "links": [
+          "https://www.axios.com/local/pittsburgh/2026/03/20/17-billion-gas-hub-pennsylvania-trump",
+          "https://www.investor.nexteraenergy.com/news-and-events/news-releases/2026/08-12-2026-211611676",
+          "https://www.washingtonexaminer.com/?p=4709586"
+        ]
+      },
+      "gem_plant_id": "L100001083215",
+      "plant_name": "Project South Mon power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The NextEra release says more details on configurations will follow.",
+      "record_id": "L100001083215:G100001093920:qa-capacity-mw-1",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001093920",
+      "concern_type": "Owner(s)",
+      "question": "Who holds the South Mon plant given the joint ownership remark?",
+      "finding": "Axios at https://www.axios.com/local/pittsburgh/2026/03/20/17-billion-gas-hub-pennsylvania-trump says the plant would be jointly owned by Japan and the United States under the trade deal but built and operated by NextEra. No owning company or shares are named.",
+      "recommendation": "Keep NextEra Energy Resources as owner until a filing names the owning company. Ask the project manager if a government owner should be tracked.",
+      "refs": {
+        "links": [
+          "https://www.axios.com/local/pittsburgh/2026/03/20/17-billion-gas-hub-pennsylvania-trump",
+          "https://www.investor.nexteraenergy.com/news-and-events/news-releases/2026/08-12-2026-211611676"
+        ]
+      },
+      "gem_plant_id": "L100001083215",
+      "plant_name": "Project South Mon power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The NextEra release names no project owning entity.",
+      "record_id": "L100001083215:G100001093920:qa-owner-s-2",
+      "checks": [
+        8,
+        10,
+        19
+      ]
+    },
+    {
+      "gem_unit_id": "G100001083211",
+      "concern_type": "Capacity (MW)",
+      "question": "Should Keystone Connect stay at 3,000 MW of gas?",
+      "finding": "TribLive at https://triblive.com/local/valley-news-dispatch/upper-burrell-data-center-to-use-natural-gas-for-more-than-2-gigawatts-of-power-generation says the site could hold three gigawatts once built out over about 20 years. Early plans have West Penn Power supplying 280 MW and the rest from on-site gas. Its headline says more than 2 gigawatts of generation.",
+      "recommendation": "Leave 3,000 MW for now. Ask the project manager whether the first phase should be entered instead of the full build-out.",
+      "refs": {
+        "links": [
+          "https://triblive.com/local/valley-news-dispatch/upper-burrell-data-center-to-use-natural-gas-for-more-than-2-gigawatts-of-power-generation"
+        ]
+      },
+      "gem_plant_id": "L100001083211",
+      "plant_name": "TECfusions Keystone Connect power station",
+      "country": "United States",
+      "fields": {},
+      "researcher_notes": "No generator count or type was found.",
+      "record_id": "L100001083211:G100001083211:qa-capacity-mw-1",
+      "checks": [
+        39
+      ]
+    },
+    {
+      "gem_unit_id": "G100001083211",
+      "concern_type": "location",
+      "question": "Is the Upper Burrell point near the former Alcoa Research Center?",
+      "finding": "TribLive at https://triblive.com/local/valley-news-dispatch/upper-burrell-data-center-to-use-natural-gas-for-more-than-2-gigawatts-of-power-generation places the data center at the former Alcoa Research Center in Upper Burrell. I did not turn that into a point.",
+      "recommendation": "Leave the point as approximate. Place it on the former Alcoa Research Center parcel when an address is found.",
+      "refs": {
+        "links": [
+          "https://triblive.com/local/valley-news-dispatch/upper-burrell-data-center-to-use-natural-gas-for-more-than-2-gigawatts-of-power-generation"
+        ]
+      },
+      "gem_plant_id": "L100001083211",
+      "plant_name": "TECfusions Keystone Connect power station",
+      "country": "United States",
+      "fields": {},
+      "researcher_notes": "Address and parcel searches were not completed in this run.",
+      "record_id": "L100001083211:G100001083211:qa-location-2"
+    },
+    {
+      "gem_unit_id": "G100001093914",
+      "concern_type": "Owner(s)",
+      "question": "Is Jones Lang LaSalle an owner of Zediker Station, or only its marketer?",
+      "finding": "CBS Pittsburgh at https://www.cbsnews.com/pittsburgh/news/south-strabane-township-zediker-station-data-center says CNX Resources owns the land. JLL is described as marketing the site.",
+      "recommendation": "Change the owner to CNX Resources Corp [100%] unless a document shows JLL holds a share.",
+      "refs": {
+        "links": [
+          "https://www.cbsnews.com/pittsburgh/news/south-strabane-township-zediker-station-data-center",
+          "https://www.wesa.fm/environment-energy/2025-10-21/washington-county-carbon-neutral-data-center-development"
+        ]
+      },
+      "proposed_value": {
+        "Owner(s)": "CNX Resources Corp [100%]"
+      },
+      "gem_plant_id": "L100001083212",
+      "plant_name": "Zediker Station Data Center power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "WESA at https://www.wesa.fm/environment-energy/2025-10-21/washington-county-carbon-neutral-data-center-development says CNX is 'teaming up with' JLL to 'market and lease' the site. No document I found gives JLL an ownership share. Also, the data center power plant itself has no named owner yet.",
+      "record_id": "L100001083212:G100001093914:qa-owner-s-1",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001070804",
+      "concern_type": "Status",
+      "question": "Should unit 4 at Lackawanna stay shelved, or be treated as cancelled?",
+      "finding": "The only record of unit 4 is PJM queue entry AH1-697 for 78.6 MW at the Lackawanna 230 kV point, developer Lackawanna Energy Center LLC, planned in service May 19, 2028, withdrawn on July 3, 2025. The existing Status Detail also says it was withdrawn in July 2025. I found no other document about it.",
+      "recommendation": "Keep it shelved for now. A withdrawn queue entry with no other activity is the only evidence, so change it to cancelled if no new report appears by the next check.",
+      "refs": {},
+      "proposed_value": {},
+      "gem_plant_id": "L100000402023",
+      "plant_name": "Lackawanna energy center",
+      "country": "United States",
+      "unit_name": "4",
+      "fields": {},
+      "researcher_notes": "Searched: the EIA-860M table for October 2026 (no planned or canceled row for plant 60357), a web search for an Invenergy expansion at Jessup (nothing found), and the PJM queue data read for this batch (batches/us-pa/harvest/queues.json, entries AH1-697 and AH1-697 moved to TC2). The PJM queue web page at https://www.pjm.com/planning/m/cycle-service-request-status is drawn by script, so I could not verify the row on the page itself.",
+      "record_id": "L100000402023:G100001070804:qa-status-1",
+      "checks": [
+        24
+      ]
+    },
+    {
+      "gem_unit_id": "G100001070804",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a verifiable document that dates when unit 4 at Lackawanna was shelved?",
+      "finding": "I searched the EIA-860M table for October 2026, the Invenergy and Data Center Dynamics pages, a web search for an Invenergy expansion at Jessup, and the PJM queue data read for this batch. Only the PJM queue data gives a date. It shows entry AH1-697 withdrawn on July 3, 2025, which matches the July 2025 withdrawal already written in Status Detail.",
+      "recommendation": "Add a dated Status Detail line saying the PJM queue entry AH1-697 was withdrawn on July 3, 2025, and enter July 2025 as the shelved step in the milestone timeline. I could not verify the PJM page itself, so the source is the batch's PJM queue file.",
+      "refs": {},
+      "gem_plant_id": "L100000402023",
+      "plant_name": "Lackawanna energy center",
+      "country": "United States",
+      "unit_name": "4",
+      "fields": {},
+      "researcher_notes": "The PJM queue page at https://www.pjm.com/planning/m/cycle-service-request-status is drawn by script and its text holds no request numbers, so url_verifier could not confirm the row. The date comes from PJM's own queue data downloaded for this batch (queues.json, entry AH1-697, withdrawn 2025-07-03). No news article or filing about the withdrawal was found.",
+      "record_id": "L100000402023:G100001070804:qa-validation-2"
+    },
+    {
+      "gem_unit_id": "G100000403373",
+      "concern_type": "Owner(s)",
+      "question": "Is BP PLC still the right owner of Archbald, or is it PEI Power Corp?",
+      "finding": "The EIA-860M table for October 2026 lists the plant under the entity PEI Power Corp. The database shows BP PLC at 100 percent. I found no document in the time spent that confirms BP's ownership or a sale.",
+      "recommendation": "Check the owner against a dated company document. If none names BP PLC as holder, ask the project manager whether to change it to PEI Power Corp.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {
+        "Owner(s)": "PEI Power Corp [100%]"
+      },
+      "gem_plant_id": "L100000402199",
+      "plant_name": "Archbald power station",
+      "country": "United States",
+      "unit_name": "Gen2",
+      "fields": {},
+      "researcher_notes": "EIA-860M at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 50279, column Entity Name. An EIA entity can be the operator and not the holder, so this is a question only.",
+      "record_id": "L100000402199:G100000403373:qa-owner-s-1",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000403373",
+      "concern_type": "existence",
+      "question": "Should GEM hold the proposed 485 MW Archbald Energy Partners plant, now shown as terminated elsewhere?",
+      "finding": "A Natural Gas Intelligence article at https://www.naturalgasintel.com/?p=94987 describes Archbald Energy Partners, backed by Ember Partners and DCO Energy, planning a 485 MW gas plant in Archbald. Pennsylvania air permit records list plan approvals for 'Archbald Energy Partners/Natural Gas Power Plant' from 2016 and 2018. No unit in the database carries it, and I found no report that it was built.",
+      "recommendation": "Leave it out for now, because cancelled projects are tracked from 2020 only and I found no source dated after 2020 for it. Ask the project manager if an add as cancelled is wanted.",
+      "refs": {
+        "links": [
+          "https://www.naturalgasintel.com/?p=94987"
+        ]
+      },
+      "gem_plant_id": "L100000402199",
+      "plant_name": "Archbald power station",
+      "country": "United States",
+      "unit_name": "Gen2",
+      "fields": {},
+      "researcher_notes": "Air permit records are in the harvested index for this plant, facility 808267 in the Pennsylvania Department of Environmental Protection eFACTS system. The Sierra Club list was used for the lead only and is not cited.",
+      "record_id": "L100000402199:G100000403373:qa-existence-2"
+    },
+    {
+      "gem_unit_id": "G100000402098",
+      "concern_type": "Status",
+      "question": "Should CPV Fairview unit 2 being out of service change the status?",
+      "finding": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists generator GEN2 at plant 60589 as 'Out of service but expected to return to service in next calendar year'. GEN1 and GEN3 are operating.",
+      "recommendation": "Leave the status as operating. Re-check the next EIA-860M table in December 2026 to see whether GEN2 returns or is reclassified.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000402399",
+      "plant_name": "CPV Fairview energy center",
+      "country": "United States",
+      "unit_name": "CC1",
+      "fields": {},
+      "researcher_notes": "GEM holds the whole 1,197 MW block as one unit. An out of service code expected to return is not a mothball.",
+      "record_id": "L100000402399:G100000402098:qa-status-1",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000414130",
+      "concern_type": "other",
+      "question": "Do the Pennsylvania lead list items apply to Croydon?",
+      "finding": "The plant has PJM queue entries, but none is an active request for a new unit. Those in service or withdrawn are old.",
+      "recommendation": "Leave as is. No new unit is needed at Croydon.",
+      "refs": {},
+      "gem_plant_id": "L100000409244",
+      "plant_name": "Croydon CT Generating Station",
+      "country": "United States",
+      "unit_name": "11",
+      "fields": {},
+      "researcher_notes": "I read the PJM queue lines listed in the brief. Entries B30, R81, U2-063 and AA1-079 are in service. G13, G41, S105, T114 and T115 are withdrawn. The leads in the state plan for other sites do not concern this plant.",
+      "record_id": "L100000409244:G100000414130:qa-other-1"
+    },
+    {
+      "gem_unit_id": "G100000401876",
+      "concern_type": "Owner(s)",
+      "question": "Is Vistra Corp the right owner, when EIA lists Edgewater Generation, LLC?",
+      "finding": "The EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, rows for plant 55298, names the entity 'Edgewater Generation, LLC'. GEM shows Vistra Corp [100%]. I did not find a document that ties the two together.",
+      "recommendation": "Check the owner against a Vistra or Edgewater filing. If Edgewater Generation, LLC holds the plant, change Owner(s) to it at 100%.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {
+        "Owner(s)": "Edgewater Generation, LLC [100%]"
+      },
+      "gem_plant_id": "L100000401897",
+      "plant_name": "Fairless energy center",
+      "country": "United States",
+      "unit_name": "BLK1",
+      "fields": {},
+      "researcher_notes": "No owner research was asked for in this check, so this is a flag only.",
+      "record_id": "L100000401897:G100000401876:qa-owner-s-1",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000401659",
+      "concern_type": "Owner(s)",
+      "question": "Should the owner of Hunlock be changed from UGI Development Co to Riverview Power Holdings LLC?",
+      "finding": "A Castleton Commodities International press release from November 19, 2024 says a subsidiary bought the Hunlock Creek Energy Center from UGI Energy Services. A Rigzone article from September 2026 says Hunlock is owned by Riverview Power Holdings LLC, part of Castleton.",
+      "recommendation": "Change the owner to Riverview Power Holdings LLC [100%] after checking that this company is in the entity list. Add a Notes line that Shell has agreed to buy Hunlock Creek Generating LLC, with closing expected in 2027.",
+      "refs": {
+        "links": [
+          "https://www.cci.com/press-releases/news/castleton-commodities-international-llc-acquires-the-hunlock-creek-energy-center/",
+          "https://www.rigzone.com/news/shell_acquires_pjm_gas_power_plant-11-sep-2026-184601-article/?rss=true"
+        ]
+      },
+      "proposed_value": {
+        "Owner(s)": "Riverview Power Holdings LLC [100%]"
+      },
+      "gem_plant_id": "L100000104146",
+      "plant_name": "Hunlock Power Station",
+      "country": "United States",
+      "unit_name": "HUN1",
+      "fields": {},
+      "researcher_notes": "Owner:\n- Open the press release at https://www.cci.com/press-releases/news/castleton-commodities-international-llc-acquires-the-hunlock-creek-energy-center/. The first paragraph reads 'a subsidiary has acquired the Hunlock Creek Energy Center (Hunlock) in Luzerne County, Pennsylvania, from UGI Energy Services LLC'. It is dated November 19, 2024.\n- Open the Rigzone article at https://www.rigzone.com/news/shell_acquires_pjm_gas_power_plant-11-sep-2026-184601-article/?rss=true. The paragraph that starts 'Shell will acquire Hunlock Creek Generating LLC' says 'Hunlock is owned by Riverview Power Holdings LLC, part of Castleton Commodities International LLC'.\n- The EIA-860M file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx names the entity Hunlock Energy, LLC for plant 3176. The legal owner could be Hunlock Creek Generating LLC instead, which Shell is buying.\n- I did not find a second independent publisher that names the exact buying company, and neither company is in the entity list, so I did not propose a change.\n- Pending sale: a Shell news release says Shell Energy North America will buy Hunlock Creek Generating LLC. This is not closed. Add it to Notes and the possible updates sheet.",
+      "record_id": "L100000104146:G100000401659:qa-owner-s-1",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000401659",
+      "concern_type": "conversion-link",
+      "question": "Should unit HUN1 be renamed 'HUN1, timepoint 2' and the coal unit 'Unit 3, timepoint 1'?",
+      "finding": "HUN1 is a gas combined cycle unit that replaced coal unit 3 at the same plant, but neither name carries the timepoint label. The coal unit is named 'Unit 3' and retired in 2010.",
+      "recommendation": "Rename the gas unit to 'HUN1, timepoint 2' and the coal unit to 'Unit 3, timepoint 1' if the team agrees this is a conversion. Also check the Conversion/replacement field, which now reads 'use of ST in CC set'.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://web.archive.org/web/20250808075858/https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1499801%5B40-00005%5D_Issued_v1.pdf"
+        ]
+      },
+      "gem_plant_id": "L100000104146",
+      "plant_name": "Hunlock Power Station",
+      "country": "United States",
+      "unit_name": "HUN1",
+      "fields": {},
+      "researcher_notes": "Names:\n- The export shows the gas unit as HUN1 and the coal unit as Unit 3 with a start year of 1959 and retired year of 2010.\n- The EIA-860M file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists generator 3 at 49.9 MW with operating year 1959 as natural gas fired combined cycle, and generators 5 and 6 as combined cycle operating from July 2011.\n- A Pennsylvania DEP operating permit for Hunlock, number 40-00005, saved at https://web.archive.org/web/20250808075858/https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1499801%5B40-00005%5D_Issued_v1.pdf (a saved copy, the live page is gone), lists Unit 5 and Unit 6 as combined-cycle turbines with heat recovery steam generators. It does not describe the old coal unit 3.\n- Search results say the coal boiler of unit 3 was retired in May 2010 after DEP approved retrofitting it with two gas turbines in 2009. The StateImpact Pennsylvania article that reports it would not load for the page checker, so I did not cite it.\n- Whether to call this a conversion is a naming choice for a person.",
+      "record_id": "L100000104146:G100000401659:qa-conversion-link-2"
+    },
+    {
+      "gem_unit_id": "G100000403198",
+      "concern_type": "other",
+      "question": "Is there any document stating Backup Power for Moxie Freedom units?",
+      "finding": "I searched the EIA-860M table for October 2026 and the Pennsylvania air permit index for the plant. None says whether the units are backup power. The plant sells to the PJM grid.",
+      "recommendation": "Leave Backup Power as no and leave the source box empty. Ask the project manager whether an EIA table can serve as the source for a plain no.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {
+        "Backup Power": "no"
+      },
+      "gem_plant_id": "L100000402104",
+      "plant_name": "Moxie Freedom Generation Plant",
+      "country": "United States",
+      "unit_name": "GEN1",
+      "fields": {},
+      "researcher_notes": "The Pennsylvania Department of Environmental Protection permit list for the plant is at scopes/us-pa/work/permits/L100000402104.md. I did not open the permit PDFs for this check.",
+      "record_id": "L100000402104:G100000403198:qa-backup-power-1",
+      "concern_type_raw": "Backup Power"
+    },
+    {
+      "gem_unit_id": "G100001017860",
+      "concern_type": "Start year",
+      "question": "Should the start year stay 2016 for the New Castle converted units?",
+      "finding": "The EIA-860M table for October 2026 gives operating years 1952, 1958 and 1964 for units 3, 4 and 5. Those are the original coal-era start dates. GEM records 2016 as the year they began on gas.",
+      "recommendation": "Leave the start year as 2016 for all three units, because conversion units use the year they began on the new fuel. I could not find a dated source for the 2016 gas start, so ask the project manager if one is wanted.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {
+        "Start year": "2016"
+      },
+      "gem_plant_id": "L100000104153",
+      "plant_name": "New Castle Plant",
+      "country": "United States",
+      "unit_name": "Unit 3, timepoint 2",
+      "fields": {},
+      "researcher_notes": "EIA file: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 3138. An archived StateImpact article from June 2013 (https://web.archive.org/web/20260714010336/https://stateimpact.npr.org/pennsylvania/2013/06/25/western-pa-coal-plant-slated-for-closure-will-stay-open-with-natural-gas/) covers the decision to convert but not the completion date.",
+      "record_id": "L100000104153:G100001017860:qa-start-year-1",
+      "checks": [
+        38
+      ]
+    },
+    {
+      "gem_unit_id": "G100001017860",
+      "concern_type": "other",
+      "question": "Is there any document stating Backup Power for New Castle units?",
+      "finding": "I found no document that states Backup Power for units 3, 4 or 5. The EIA table lists them as grid-selling steam units.",
+      "recommendation": "Leave Backup Power as no and the source box empty.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {
+        "Backup Power": "no"
+      },
+      "gem_plant_id": "L100000104153",
+      "plant_name": "New Castle Plant",
+      "country": "United States",
+      "unit_name": "Unit 3, timepoint 2",
+      "fields": {},
+      "researcher_notes": "I looked in the EIA-860M table for October 2026 and the harvested permit index. The index only lists permits for Ellwood City Forge, a different site in New Castle.",
+      "record_id": "L100000104153:G100001017860:qa-backup-power-2",
+      "concern_type_raw": "Backup Power"
+    },
+    {
+      "gem_unit_id": "G100000403363",
+      "concern_type": "Owner(s)",
+      "question": "Is Hamilton Patriot LLC still the right owner of Panda Patriot?",
+      "finding": "A DEP permit list from EPA names Hamilton Patriot LLC as holder of permit 41-00084C for the Hamilton Patriot Generation Plant. I could not open the permit itself.",
+      "recommendation": "Leave the owner as Hamilton Patriot LLC. Add the permit as the owner source once someone can open it in the DEP eFACTS system.",
+      "refs": {},
+      "proposed_value": {
+        "Owner(s)": "Hamilton Patriot LLC [100%]"
+      },
+      "gem_plant_id": "L100000402192",
+      "plant_name": "Panda Patriot Generation Plant",
+      "country": "United States",
+      "unit_name": "GEN1",
+      "fields": {},
+      "researcher_notes": "I searched the DEP permit folder and the web for permit 41-00084 and did not find the document. No owner change was found.",
+      "record_id": "L100000402192:G100000403363:qa-owner-s-1",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100001017845",
+      "concern_type": "Start year",
+      "question": "Is the 2016 start year right for all four converted Shawville units?",
+      "finding": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx gives operating years 1954, 1954, 1959 and 1960 for units 1 to 4. Those are the dates the original coal units began. A Utility Dive article at https://www.utilitydive.com/news/nrg-completes-conversion-of-4-coal-plants-to-burn-natural-gas/433026/ from December 2016 says NRG converted all four units to natural gas.",
+      "recommendation": "Leave the start year at 2016 for all four units, because the conversion rule uses the year the unit began burning the new fuel.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.utilitydive.com/news/nrg-completes-conversion-of-4-coal-plants-to-burn-natural-gas/433026/"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100000104161",
+      "plant_name": "Shawville Generating Station",
+      "country": "United States",
+      "unit_name": "Unit 1, timepoint 2",
+      "fields": {},
+      "researcher_notes": "The article gives the completion of the conversion in December 2016 but not a month per unit. No new evidence of a different gas start date was found.",
+      "record_id": "L100000104161:G100001017845:qa-start-year-1",
+      "checks": [
+        38
+      ]
+    },
+    {
+      "gem_unit_id": "G100000401953",
+      "concern_type": "Owner(s)",
+      "question": "Should York I's owner change from Calpine Mid Merit LLC to the LS Power buyer?",
+      "finding": "Constellation announced on November 25, 2026 that it completed the sale of York 1 and York 2 to LS Power. The press release does not name the LS Power company that now holds the plant.",
+      "recommendation": "Find the buying LS Power entity in a second independent source, then change the owner to that entity at 100 percent. Until then leave the owner as it is and add the pending detail to Notes.",
+      "refs": {
+        "links": [
+          "https://www.constellationenergy.com/news/2026/11/constellation-completes-divestiture-of-legacy-calpine-pjm-generation-assets-to-ls-power.html",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {
+        "Owner(s)": "LS Power entity name to be confirmed [100%]"
+      },
+      "gem_plant_id": "L100000401769",
+      "plant_name": "York I Energy Center",
+      "country": "United States",
+      "unit_name": "CCB1",
+      "fields": {},
+      "researcher_notes": "Source:\n- Open the Constellation press release at https://www.constellationenergy.com/news/2026/11/constellation-completes-divestiture-of-legacy-calpine-pjm-generation-assets-to-ls-power.html. The first paragraph says it 'has completed the sale of approximately 4.4 gigawatts of predominantly natural gas-fired generation assets in PJM to LS Power' and lists 'the Bethlehem, York 1, York 2, Hay Road and Edge Moor facilities'.\n- It is dated November 25, 2026. It says the sale agreement was signed in March 2026.\n\nWhat is missing:\n- The release names the buyer only as LS Power. A web search showed other news coverage but I did not open a second publisher or find the legal name of the owning company.\n- The existing note from October 2025 says Constellation proposed to divest this plant, so this sale is the outcome of that.\n\nOther:\n- The October 2026 EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx still lists the plant 55524 owner as Calpine Mid-Merit LLC.\n- The same EIA plant code also lists CTG5, CTG6 and STG2 (889.4 MW, started 2019), which are York II, a separate plant in GEM.",
+      "record_id": "L100000401769:G100000401953:qa-owner-s-1",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100001070799",
+      "concern_type": "Owner(s)",
+      "question": "Is Calpine Mid Merit LLC the right owner of Block 2 at York II?",
+      "finding": "A Department of Energy notice in the Federal Register of January 27, 2015 at https://www.govinfo.gov/content/pkg/FR-2015-01-27/html/2015-01413.htm says Calpine Mid Merit II, LLC, York Energy Center, Block 2, is the owner and operator of the additional base load powerplant. The database shows Calpine Mid Merit LLC at 100 percent for this unit.",
+      "recommendation": "Change the owner of this unit to Calpine Mid Merit II LLC [100%] after checking that the company is in the entity list. Then see the York I question, because Constellation reported on November 25, 2026 that it sold both York units to LS Power.",
+      "refs": {
+        "links": [
+          "https://www.govinfo.gov/content/pkg/FR-2015-01-27/html/2015-01413.htm"
+        ]
+      },
+      "gem_plant_id": "L100001061742",
+      "plant_name": "York II Energy Center",
+      "country": "United States",
+      "unit_name": "CCB2",
+      "fields": {},
+      "researcher_notes": "Owner:\n- Open the Federal Register notice at https://www.govinfo.gov/content/pkg/FR-2015-01-27/html/2015-01413.htm and find the paragraph that starts 'On December 18, 2014, Calpine Mid Merit II, LLC, York Energy Center--Block 2'. It describes a coal capability self-certification for the new plant.\n- A Pennsylvania DEP Title V air permit for the site, number 67-05147, is also titled 'Calpine Mid Merit II LLC/York Energy Center Block 2' in a search result, but I did not open that file for this note.\n- The EIA-860M file for October 2026 lists one owner name for the whole plant code, so it does not separate Block 2.\n- The Constellation sale to LS Power in November 2026 may have changed the owner again.",
+      "record_id": "L100001061742:G100001070799:qa-owner-s-1",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_plant_id": "L100001083192",
+      "plant_name": "Amazon Falls Township Data Center power station",
+      "concern_type": "Capacity (MW)",
+      "question": "Should the Falls Township diesel unit be corrected to 72 engines of 2.75 MW?",
+      "finding": "GEM unit 1 shows 72 engines of 2.5 MW, 180 MW. Plan approval 09-0261 says 72 diesel engines of 2.75 MW, which is 198 MW, plus two 1,000 kW and two 750 kW house engines, 3.5 MW.",
+      "recommendation": "Change Capacity Per Engine to 2.75 and Capacity (MW) to 198.0 on unit 1, citing plan approval 09-0261. Leave the four house engines out of the unit, since they are small and the permit lists them apart.",
+      "researcher_notes": "Plan approval 09-0261, issued July 25, 2025, says on page 2 '72 2.75-megawatt (MW) diesel-fired critical emergency generator engines'. Plan approval 09-0261A, the later version, says under Source ID 101 that each set has 2,750 ekW. The Bulletin notice of June 14, 2025 said 2.5 MW, and GEM kept that older figure. The plant check already sets Backup Power to yes on unit 1, so that part is not repeated here. The 280 gas engines of plan approval 09-0261A are a new unit 2 in this batch.",
+      "refs": {
+        "links": [
+          "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1588436%5B09-0261%5D_Issued_v1.pdf",
+          "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1565874%5B09-0261A%5D_Issued_v1.pdf",
+          "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleFacility.aspx?FacilityID=883491"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1588436%5B09-0261%5D_Issued_v1.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Plan approval 09-0261 for the Falls Township data center. The description reads 'seventy-two (72) 2.75-megawatt (MW) diesel-fired critical emergency generator engines, two (2) 1,000-kilowatt (kW) ... and two (2) 750-kW diesel-fired house emergency generator engines'."
+        },
+        {
+          "url": "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1565874%5B09-0261A%5D_Issued_v1.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Plan approval 09-0261A issued November 10, 2026 to Amazon Data Services for the Falls Township data center. Section A inventory row 104 lists '280-4287 HP INNIO CRITICAL BACK-UP ENGINES' on natural gas, and condition #011 under Source ID 104 says each of the 280 Jenbacher J620 engines is rated at 4,287 horsepower with an electrical output of 3,000 ekW."
+        },
+        {
+          "url": "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleFacility.aspx?FacilityID=883491",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "DEP eFACTS facility page for AMAZON DATA SVCS INC PNE100, Falls Township, Bucks County, with four plan approvals (authorizations 1526061, 1541156, 1565874 and 1588436)."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-pa:plant:qa-capacity-1",
+      "concern_type_raw": "capacity"
+    },
+    {
+      "gem_plant_id": "L100001083210",
+      "plant_name": "Lancaster Data Center power station 1",
+      "concern_type": "Capacity (MW)",
+      "question": "Should the second Lancaster unit be changed from 104 engines of 3.25 MW to 84 engines of 3.5 MW?",
+      "finding": "GEM unit Phase 2-3 shows 104 engines of 3.3 MW (338 MW). Pending plan approval 36-05169B, received June 22, 2026, replaces the second building with 84 Caterpillar engines of 3,500 ekW (294 MW), so the total of 156 engines is 72 plus 84. Backup Power is no in GEM.",
+      "recommendation": "Keep Phase 1 at 72 engines of 3.25 MW, 234 MW, and change Phase 2-3 to 84 engines of 3.5 MW, 294 MW, status pre-construction, citing the Bulletin of September 26, 2026 and the eFACTS record of plan approval 36-05169B.",
+      "researcher_notes": "The Bulletin of January 17, 2026 says plan approval 36-05169A, issued December 29, 2025, allows 72 Rolls Royce engines in phase one and 104 in phase two, each 3,250 kW. The Bulletin of September 26, 2026 says 36-05169B covers phase two as 84 Caterpillar C175-20 engines of 3,500 ekW and that 156 diesel emergency generators will be installed in total. 72 plus 84 is 156, so the 84 replace the 104 rather than add to them. The eFACTS record for 36-05169B lists '(84) - 3.5 MW EMERGENCY GENERATORS - BLDG #2'. The plant check did not find the newer application and kept 104 engines. It already sets Backup Power to yes on both units.",
+      "refs": {
+        "links": [
+          "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-39/56-39.pdf",
+          "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-3/56-3.pdf",
+          "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleAuth.aspx?AuthID=1527342",
+          "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleAuth.aspx?AuthID=1575120",
+          "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleFacility.aspx?FacilityID=883743"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-39/56-39.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Pennsylvania Bulletin of September 26, 2026, Southcentral Region entry 36-05169B for Greenfield Road Owner, LLC, 216 Greenfield Road, Lancaster. Phase one is already approved under 36-05169A with 72 generators of 3,250 kW. The subject of this plan approval is phase two: '84-3,500 ekW Caterpillar Model C175-20 generators'. The entry also says 156 diesel emergency generators will be installed in total."
+        },
+        {
+          "url": "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-3/56-3.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Pennsylvania Bulletin of January 17, 2026, entry 36-05169A for Greenfield Road Owner, LLC in the City of Lancaster: 176 diesel generators in two phases, 72 in phase one and 104 in phase two, each 3,250 kW. Issued December 29, 2025."
+        },
+        {
+          "url": "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleAuth.aspx?AuthID=1527342",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "DEP eFACTS record for authorization 1527342, permit 36-05169A, issued 12/15/2025. The sub-facility list shows '(72) - 3.25 MW EMERGENCY GENERATORS - BLDG #1' and '(104) - 3.25 MW EMERGENCY GENERATORS - BLDG #2'."
+        },
+        {
+          "url": "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleAuth.aspx?AuthID=1575120",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "DEP eFACTS record for authorization 1575120, permit 36-05169B, status Pending, received 06/22/2026. The sub-facility list shows '(84) - 3.5 MW EMERGENCY GENERATORS - BLDG #2'."
+        },
+        {
+          "url": "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleFacility.aspx?FacilityID=883743",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "DEP eFACTS facility page for GREENFIELD RD OWNER LLC/LANCASTER with plan approvals 36-05169A (issued) and 36-05169B (pending)."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-pa:plant:qa-capacity-2",
+      "concern_type_raw": "capacity"
+    }
+  ]
+}

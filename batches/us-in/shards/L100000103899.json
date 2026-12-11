@@ -1,0 +1,106 @@
+{
+ "meta": {
+  "plant_id": "L100000103899",
+  "plant_name": "Wabash River Generating Station",
+  "state": "Indiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T22:53:23-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001052619",
+   "unit_name": "Unit 8",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Operating check.\n\nStatus:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating. Plant 57842, Wabash Valley Power IGCC, generator 1A, Vigo County, status '(OP) Operating', nameplate 192.0 MW, operating year 1995.\n- No planned retirement month or year is filled in on that row, and the unit is not on the Retired sheet.\n- Status stays operating, so no change."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.in.gov/iurc/files/WVPA-2023-Integrated-Resource-Plan-Redacted.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.in.gov/iurc/files/WVPA-2023-Integrated-Resource-Plan-Redacted.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup power:\n- Open the 2023 Wabash Valley Power Alliance resource plan at https://www.in.gov/iurc/files/WVPA-2023-Integrated-Resource-Plan-Redacted.pdf, page 31 of the file, section 'd. Wabash River Highland'. It says the Unit 8 combustion turbine 'operates as a simple cycle peaker using natural gas as its only fuel source' and is a grid resource owned by the association.\n- The plan describes a peaking power plant for the system, not a backup engine at a data center or industrial site. So Backup Power stays no.\n- The plan does not use the words 'backup power', so this is implied by the description."
+    }
+   },
+   "not_found": [
+    "Planned retire"
+   ],
+   "notes": "Unit 8 is still operating in the October 2026 EIA table. No retirement notice, mothballing or owner change was found. The 2023 resource plan models retirement of this unit in 2041 as a planning assumption, which is not a commitment."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001052619",
+   "concern_type": "Capacity (MW)",
+   "question": "Should Unit 8 capacity be raised from 165 MW to the 192 MW nameplate?",
+   "finding": "The EIA-860M table for October 2026 gives 192.0 MW nameplate for generator 1A at plant 57842. The 2023 Wabash Valley resource plan says the unit now ranges from 153 MW in summer to 192 MW in winter after 2022 upgrades.",
+   "recommendation": "Review the capacity. If the 192 MW nameplate is accepted, change 165.0 to 192.0 and set Capacity Per Engine to match.",
+   "note": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 57842, generator 1A, nameplate 192.0 MW. Open https://www.in.gov/iurc/files/WVPA-2023-Integrated-Resource-Plan-Redacted.pdf, page 31, section 'd. Wabash River Highland', sentence 'capacity ranging from 153 MW in the summer to 192 MW in the winter'. The figure comes from the plan page named above and no second document gives a different value, so it is raised as a question for a reviewer to settle.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.in.gov/iurc/files/WVPA-2023-Integrated-Resource-Plan-Redacted.pdf"
+   ],
+   "proposed_value": {
+    "Capacity (MW)": "192.0"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read row for plant 57842 generator 1A."
+  },
+  {
+   "url": "https://www.in.gov/iurc/files/WVPA-2023-Integrated-Resource-Plan-Redacted.pdf",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Read the Wabash River Highland section."
+  },
+  {
+   "url": "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/f15ea05e-ff93-ec11-8d20-001dd8034b08/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=45656_wabash%20valley_notice_022222.pdf",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "failed",
+   "note": "Loaded but the word peaker is not in it, so not used."
+  }
+ ]
+}

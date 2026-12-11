@@ -1,0 +1,124 @@
+{
+ "meta": {
+  "plant_id": "L100000402395",
+  "plant_name": "Cadiz power plant",
+  "state": "Ohio",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:30:00-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403794",
+   "unit_name": "GEN 1",
+   "findings": {
+    "Cancellation year": {
+     "value": "2023",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/archive/xls/may_generator2023.xlsx",
+      "https://www.pjm.com/pub/planning/project-queues/isa/ac1_103_isa.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/may_generator2023.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      },
+      {
+       "url": "https://www.pjm.com/pub/planning/project-queues/isa/ac1_103_isa.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The EIA-860M file for May 2023 at https://www.eia.gov/electricity/data/eia860m/archive/xls/may_generator2023.xlsx has the sheet 'Canceled or Postponed'. Plant 62153, Cadiz Power Plant, generators GEN 1 and GEN 2, 660.0 MW each, are listed there. The PJM interconnection service agreement at https://www.pjm.com/pub/planning/project-queues/isa/ac1_103_isa.pdf shows 'ISA Cancelled in EQR' in its header page. The agreement is for Harrison Power LLC, queue AC1-103 and AD2-005. The month of cancellation is not stated in either document, so the year 2023 is the year the project first shows as cancelled or postponed."
+    }
+   },
+   "not_found": [
+    "Backup Power: no document states it; the project was a grid plant and its documents do not mention backup power",
+    "Latest Activity: not filled for a plainly cancelled unit"
+   ],
+   "notes": "The cancellation year comes from the EIA file for May 2023. No news report or company statement announcing the withdrawal was found."
+  },
+  {
+   "gem_unit_id": "G100000403795",
+   "unit_name": "GEN 2",
+   "findings": {
+    "Cancellation year": {
+     "value": "2023",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/archive/xls/may_generator2023.xlsx",
+      "https://www.pjm.com/pub/planning/project-queues/isa/ac1_103_isa.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/may_generator2023.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      },
+      {
+       "url": "https://www.pjm.com/pub/planning/project-queues/isa/ac1_103_isa.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The EIA-860M file for May 2023 at https://www.eia.gov/electricity/data/eia860m/archive/xls/may_generator2023.xlsx has the sheet 'Canceled or Postponed'. Plant 62153, Cadiz Power Plant, generators GEN 1 and GEN 2, 660.0 MW each, are listed there. The PJM interconnection service agreement at https://www.pjm.com/pub/planning/project-queues/isa/ac1_103_isa.pdf shows 'ISA Cancelled in EQR' in its header page. The agreement is for Harrison Power LLC, queue AC1-103 and AD2-005. The month of cancellation is not stated in either document, so the year 2023 is the year the project first shows as cancelled or postponed."
+    }
+   },
+   "not_found": [
+    "Backup Power: no document states it; the project was a grid plant and its documents do not mention backup power",
+    "Latest Activity: not filled for a plainly cancelled unit"
+   ],
+   "notes": "The cancellation year comes from the EIA file for May 2023. No news report or company statement announcing the withdrawal was found."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.pjm.com/pub/planning/project-queues/isa/ac1_103_isa.pdf",
+   "used_for": [
+    "Cancellation year"
+   ],
+   "outcome": "verified",
+   "note": "Header says ISA Cancelled in EQR."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/may_generator2023.xlsx",
+   "used_for": [
+    "Cancellation year"
+   ],
+   "outcome": "verified",
+   "note": "Canceled or Postponed sheet lists both generators."
+  },
+  {
+   "url": "https://www.timesleaderonline.com/news/local-news/2022/03/union-pushing-for-local-labor-to-build-harrison-county-power-plant/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Existing source, loads and names Harrison."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "October 2026 file still lists both units as cancelled or postponed."
+  }
+ ]
+}

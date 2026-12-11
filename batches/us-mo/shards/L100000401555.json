@@ -1,0 +1,326 @@
+{
+ "meta": {
+  "plant_id": "L100000401555",
+  "plant_name": "State Line Combined Cycle power station",
+  "state": "Missouri",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T09:40:33-05:00",
+  "done": true,
+  "urls_attempted": 8,
+  "urls_verified": 7
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402835",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 still lists this unit as operating and shows no planned retirement.\n\nWhere to check:\n- Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 7296, State Line Combined Cycle. Generator 1, status OP, nameplate 123.0 MW, operating May 1995, planned retirement blank.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 1995,
+       "period": "May",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "the EIA table gives the operating date as May 1995"
+      }
+     ]
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://efis.psc.mo.gov/Document/Display/825712"
+     ],
+     "verifications": [
+      {
+       "url": "https://efis.psc.mo.gov/Document/Display/825712",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The value stays no. The unit serves Liberty's customers through the grid.\n\nWhere to check:\n- Open https://efis.psc.mo.gov/Document/Display/825712, Volume 1 of Liberty's 2025 resource plan, in the table of owned generation near printed page 16. It lists State Line CT among the utility's owned resources, with summer and winter capacity, for serving customers. The same table shows 'State Line CT' as natural gas and oil, 100% owned. The plan assumes no retirement for it in the preferred plan."
+    }
+   },
+   "not_found": [
+    "Retired year (none announced)",
+    "Planned retire (none found)"
+   ],
+   "notes": "Unit 1 is still operating. No retirement, mothballing or ownership change was found in the October 2026 EIA table, the commission order of June 17, 2026, or the 2025 resource plan, which assumes the existing units run through the plan period."
+  },
+  {
+   "gem_unit_id": "G100001101255",
+   "unit_name": "3",
+   "findings": {
+    "Status": {
+     "value": "pre-construction",
+     "refs": [
+      "https://efis.psc.mo.gov/Document/Display/879765",
+      "https://www.efis.psc.mo.gov/Document/Display/867095"
+     ],
+     "verifications": [
+      {
+       "url": "https://efis.psc.mo.gov/Document/Display/879765",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.efis.psc.mo.gov/Document/Display/867095",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "The unit stays pre-construction. The commission granted the certificate on June 17, 2026. Construction has not started.\n\nWhere to check:\n- Open https://efis.psc.mo.gov/Document/Display/879765, the order approving the stipulation and granting a certificate of convenience and necessity. The page 1 summary says it grants Liberty a certificate to build a combustion turbine at State Line Power Station in Joplin. The Background says Liberty applied on October 24, 2025.\n- Open https://www.efis.psc.mo.gov/Document/Display/867095, Liberty's 2026 annual report on plant in service accounting, section 'New Thermal Generation at State Line'. It says construction will begin in late 2028 or early 2029.",
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2025,
+       "period": "October",
+       "sources": [
+        "https://efis.psc.mo.gov/Document/Display/879765"
+       ],
+       "note": "Liberty filed its certificate application on October 24, 2025"
+      }
+     ]
+    },
+    "Status Detail": {
+     "value": "Jun 17, 2026: The Missouri Public Service Commission approved a stipulation and granted Liberty a certificate of convenience and necessity for an approximately 250 MW simple-cycle F-class combustion turbine at State Line Power Station. The order took effect June 27, 2026. Liberty expects construction to begin in late 2028 or early 2029 and service in the third quarter of 2030.",
+     "refs": [
+      "https://efis.psc.mo.gov/Document/Display/879765",
+      "https://www.efis.psc.mo.gov/Document/Display/867095"
+     ],
+     "verifications": [
+      {
+       "url": "https://efis.psc.mo.gov/Document/Display/879765",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.efis.psc.mo.gov/Document/Display/867095",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "New entry for the top of the box. The older text stays below it.\n\nWhere to check:\n- https://efis.psc.mo.gov/Document/Display/879765 says the order was issued June 17, 2026 with effective date June 27, 2026.\n- https://www.efis.psc.mo.gov/Document/Display/867095 says 'construction will begin in late 2028 or early 2029 and that the new unit will be available for service in the third quarter of 2030.'"
+    },
+    "Capacity (MW)": {
+     "value": "250",
+     "refs": [
+      "https://efis.psc.mo.gov/Document/Display/879765"
+     ],
+     "verifications": [
+      {
+       "url": "https://efis.psc.mo.gov/Document/Display/879765",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The capacity of 250 MW is confirmed.\n\nWhere to check:\n- Open https://efis.psc.mo.gov/Document/Display/879765. The Background paragraph says Liberty asked for a certificate 'to build an approximately 250 MW simple-cycle F-class combustion turbine'. Ordered paragraph 1 repeats 250 MW.\n- The Southwest Power Pool queue entry ERAS-2025-034 is also 250.0 MW at the State Line 161 kV substation, with in service December 2029. The commission order and Liberty's own report say 2030, so the start year stays 2030."
+    },
+    "Start year": {
+     "value": "2030",
+     "refs": [
+      "https://www.efis.psc.mo.gov/Document/Display/867095"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.efis.psc.mo.gov/Document/Display/867095",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The start year 2030 is confirmed.\n\nWhere to check:\n- Open https://www.efis.psc.mo.gov/Document/Display/867095, section 'New Thermal Generation at State Line'. It says the unit 'will be available for service in the third quarter of 2030'.\n- The human adds a scheduled event with Event Year 2030 and Source Year 2026. The queue entry shows December 2029, which is a queue date only."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://efis.psc.mo.gov/Document/Display/879765"
+     ],
+     "verifications": [
+      {
+       "url": "https://efis.psc.mo.gov/Document/Display/879765",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The value stays no. The unit is a grid resource added for resource adequacy, not a backup fleet.\n\nWhere to check:\n- Open https://efis.psc.mo.gov/Document/Display/879765. The case title is 'Certificate of Convenience and Necessity to Support Resource Adequacy'. The order treats the turbine as utility generation recovered from customers through the Plant in Service Accounting deferral."
+    },
+    "Turbine/Engine Technology": {
+     "value": "gas turbine",
+     "refs": [
+      "https://efis.psc.mo.gov/Document/Display/879765"
+     ],
+     "verifications": [
+      {
+       "url": "https://efis.psc.mo.gov/Document/Display/879765",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "A simple-cycle combustion turbine is a gas turbine.\n\nWhere to check:\n- https://efis.psc.mo.gov/Document/Display/879765, Background paragraph, 'simple-cycle F-class combustion turbine'."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model (the order, the annual report and the queue entry say only F-class; Liberty's technology selection study is not public)",
+    "Latest Activity (not needed, project is moving)",
+    "CHP"
+   ],
+   "notes": "Unit 3 moved forward in 2026 with the certificate order. The existing researcher note stays. The 2025 resource plan names a 240 MW gas frame turbine in 2029, which is this project, and the later filings say 250 MW in 2030. No resource plan value differs from the proposed values in a way that needs a change, so no finding is marked as coming from the plan."
+  },
+  {
+   "gem_unit_id": "G100000402148",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 still lists this unit as operating and shows no planned retirement.\n\nWhere to check:\n- Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 7296, State Line Combined Cycle. Generators 2-1, 2-2 and 2-3, all status OP, 181.0, 180.0 and 206.5 MW, operating June 2001, June 1997 and June 2001, planned retirement blank.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2001,
+       "period": "June",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "the EIA table gives the operating date as June 2001"
+      }
+     ]
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://efis.psc.mo.gov/Document/Display/825712"
+     ],
+     "verifications": [
+      {
+       "url": "https://efis.psc.mo.gov/Document/Display/825712",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The value stays no. The unit serves Liberty's customers through the grid.\n\nWhere to check:\n- Open https://efis.psc.mo.gov/Document/Display/825712, Volume 1 of Liberty's 2025 resource plan, in the table of owned generation near printed page 16. It lists State Line CC among the utility's owned resources, with summer and winter capacity, for serving customers. The same table shows 'State Line CC' as natural gas, 60% owned."
+    }
+   },
+   "not_found": [
+    "Retired year (none announced)",
+    "Planned retire (none found)"
+   ],
+   "notes": "CC1 is still operating. The 2025 resource plan, Volume 1 section 3.1.1.1, says the preferred plan assumes no retirement date for State Line CC. Only the net zero alternative plans test retirement in 2050. No change of owner was announced, so the 60 and 40 percent ownership split is left as GEM has it."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://efis.psc.mo.gov/Document/Display/879765",
+   "used_for": [
+    "Status",
+    "Capacity (MW)",
+    "Backup Power",
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Commission order granting the certificate, June 17, 2026."
+  },
+  {
+   "url": "https://www.efis.psc.mo.gov/Document/Display/867095",
+   "used_for": [
+    "Start year",
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Liberty's 2026 plant in service accounting annual report, February 27, 2026."
+  },
+  {
+   "url": "https://efis.psc.mo.gov/Document/Display/825712",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Volume 1 of the 2025 resource plan; owned resource table and retirement assumptions."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Operating sheet rows for plant 7296."
+  },
+  {
+   "url": "https://opsportal.spp.org/Studies/GIActive",
+   "used_for": [
+    "Capacity (MW)",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Queue entry ERAS-2025-034."
+  },
+  {
+   "url": "https://www.newstalkkzrg.com/2026/06/19/liberty-granted-request-to-add-on-to-state-line-power-station/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "failed",
+   "note": "Existing link loads but the verifier did not find the year 2029; not used as a source in findings and not dropped."
+  }
+ ]
+}

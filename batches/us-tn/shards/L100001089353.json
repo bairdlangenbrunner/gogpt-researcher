@@ -1,0 +1,149 @@
+{
+ "meta": {
+  "plant_id": "L100001089353",
+  "plant_name": "Project River power station",
+  "state": "Tennessee",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T09:27:38-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001101752",
+   "unit_name": "1",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://projectriver.energy/your-questions/"
+     ],
+     "verifications": [
+      {
+       "url": "https://projectriver.energy/your-questions/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup power:\n- Open the Project River questions page at https://projectriver.energy/your-questions/ and read the answer to the question 'Will it be loud?'.\n- It says the facility 'is engineered to run quietly without diesel generators'. So no backup engine fleet is planned.\n- The page implies the value and does not state 'no backup power' in those words, so this is medium."
+    },
+    "Status": {
+     "value": "announced",
+     "refs": [
+      "https://newschannel9.com/news/local/project-river-developers-ask-cleveland-to-pause-action-on-113b-campus-amid-backlash"
+     ],
+     "verifications": [
+      {
+       "url": "https://newschannel9.com/news/local/project-river-developers-ask-cleveland-to-pause-action-on-113b-campus-amid-backlash",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "milestones": [
+      {
+       "status": "announced",
+       "year": 2026,
+       "period": "September",
+       "sources": [
+        "https://newschannel9.com/news/local/project-river-developers-ask-cleveland-to-pause-action-on-113b-campus-amid-backlash"
+       ],
+       "note": "The Wright family publicly announced the Project River campus and asked Cleveland in September 2026 to pause action."
+      }
+     ],
+     "note": "Replacement for the dead Wright family delay link.\n\nStatus:\n- Open the NewsChannel 9 article at https://newschannel9.com/news/local/project-river-developers-ask-cleveland-to-pause-action-on-113b-campus-amid-backlash. The headline says developers asked Cleveland to pause action on the campus.\n- No permit, queue entry or construction start was found, so the status stays announced. This is the same value GEM shows."
+    },
+    "Owner(s)": {
+     "value": "Wright Family [100%]",
+     "refs": [
+      "https://newschannel9.com/news/local/project-river-developers-ask-cleveland-to-pause-action-on-113b-campus-amid-backlash"
+     ],
+     "verifications": [
+      {
+       "url": "https://newschannel9.com/news/local/project-river-developers-ask-cleveland-to-pause-action-on-113b-campus-amid-backlash",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Replacement for the dead Wright family delay link.\n\nOwner:\n- The NewsChannel 9 article at https://newschannel9.com/news/local/project-river-developers-ask-cleveland-to-pause-action-on-113b-campus-amid-backlash names the Wright family as the developers.\n- It names a family, not a company, so the share of 100 percent is an assumption carried over from GEM."
+    }
+   },
+   "not_found": [
+    "Turbine/Engine Technology",
+    "Equipment Manufacturer/Model",
+    "Start year",
+    "Operator(s)"
+   ],
+   "notes": "The unit is still announced. Coverage in September 2026 says the Wright family asked Cleveland to delay action, so the project is moving and Latest Activity is left alone. No turbine technology, maker, start year or operator was found. The project site says 1,000 MW of the onsite power is natural gas and the rest is biomass."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001101752",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a Tennessee air permit for the Project River gas plants?",
+   "finding": "I searched for a permit, a queue entry and local planning records for Project River in Bradley County and found none. The only sources are the project's own site and September 2026 news stories.",
+   "recommendation": "Leave the status as announced and check again when a Tennessee Department of Environment and Conservation or Cleveland planning record appears. Technology stays unknown.",
+   "note": "Searched: the project questions page at https://projectriver.energy/your-questions/, NewsChannel 9 and Times Free Press coverage, the Tennessee air permit viewer by the name Wright, which returned only a Wright Brothers quarry, and the Cleveland Planning Commission minutes of September 15, 2026, which say Project River was held for a special meeting on September 21 with no vote. No later Cleveland record and no permit names a unit count.",
+   "refs": [
+    "https://projectriver.energy/your-questions/",
+    "https://newschannel9.com/news/local/project-river-developers-ask-cleveland-to-pause-action-on-113b-campus-amid-backlash"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://projectriver.energy/your-questions/",
+   "used_for": [
+    "Backup Power",
+    "Fuel",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Loads. Says no diesel generators and gives the power mix."
+  },
+  {
+   "url": "https://newschannel9.com/news/local/project-river-developers-ask-cleveland-to-pause-action-on-113b-campus-amid-backlash",
+   "used_for": [
+    "Status",
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Replacement for the dead wehco.com link."
+  },
+  {
+   "url": "https://justthenews.com/nation/states/center-square/family-slows-proposed-tennessee-data-center-project/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Center Square story on the delay, not cited."
+  },
+  {
+   "url": "https://tfpdev.wehco.com/news/2026/sep/18/wright-family-requests-project-river-delay-to/",
+   "used_for": [
+    "Status",
+    "Owner(s)"
+   ],
+   "outcome": "dead",
+   "note": "The development copy of the Times Free Press address no longer loads. A saved copy exists at https://web.archive.org/web/20260925144523/https://www.timesfreepress.com/news/2026/sep/18/wright-family-requests-project-river-delay-to/; the NewsChannel 9 story of the same request is cited instead."
+  }
+ ]
+}

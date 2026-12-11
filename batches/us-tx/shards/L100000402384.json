@@ -1,0 +1,173 @@
+{
+ "meta": {
+  "plant_id": "L100000402384",
+  "plant_name": "Wolf Hollow I power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T11:20:00-05:00",
+  "done": true,
+  "urls_attempted": 6,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401814",
+   "unit_name": "BLK1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Re-checked, no change. Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 55139 Wolf Hollow I LP. Generators CTG1, CTG2 and ST (unit code BLK1) all show status (OP) Operating, operating year 2003. No retirement date or planned retirement is listed, and the plant is not on the Retired sheet. I found no mothballing or sale announcement after the last update.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2003,
+       "period": "August",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "The EIA table lists operating month 8 and operating year 2003 for all three generators."
+      }
+     ]
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup power is a document that states it directly, and none does for this plant. The nearest evidence is the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 55139. The Sector column reads 'IPP Non-CHP', which means an independent power producer selling to the grid. It is not a backup fleet at a data center or an industrial site. So the value no stays."
+    },
+    "Owner(s)": {
+     "value": "TotalEnergies SE [100%]",
+     "refs": [
+      "https://www.powermag.com/three-texas-gas-fired-plants-sold-in-635-million-deal/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.powermag.com/three-texas-gas-fired-plants-sold-in-635-million-deal/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "This replaces the dead TotalEnergies press release link. Open the POWER magazine article at https://www.powermag.com/three-texas-gas-fired-plants-sold-in-635-million-deal/. It reports that TotalEnergies agreed to buy three Texas gas plants from TexGen for $635 million, and Wolf Hollow is one of them. The article describes the deal when announced. It does not itself show the closing. The saved copy of the TotalEnergies release is already staged."
+    },
+    "Notes": {
+     "value": "RN100219195",
+     "refs": [
+      "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN100219195"
+     ],
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN100219195",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The TCEQ regulated entity number is RN100219195.\n\nWhere it was read:\n- TCEQ's own sites were down after a cyber incident on December 10, 2026, so the Central Registry page on tceq.texas.gov could not be read. The same registry is published as open data. Open https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN100219195 and read the row where ref_num_txt is RN100219195. It names the site as WOLF HOLLOW I at 9201 Wolf Hollow Ct, Granbury, Hood County.\n- The brief's Notes box was blank, so this is a new line."
+    }
+   },
+   "not_found": [
+    "Latest Activity (not asked for an operating unit)"
+   ],
+   "notes": "Still operating. Backup Power rests on the plant type only, not on a document that says no backup."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401814",
+   "concern_type": "Owner(s)",
+   "question": "Is TotalEnergies SE the right owner name for Wolf Hollow I?",
+   "finding": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists the entity as Wolf Hollow I Power, LLC for plant 55139. GEM shows TotalEnergies SE [100%], which is the parent company named in the 2023 purchase.",
+   "recommendation": "Ask the project manager whether GEM wants the holding company Wolf Hollow I Power LLC here, with TotalEnergies as its parent. Leave as is until then.",
+   "note": "I did not find a document that names the exact company holding the plant after the sale closed. The TCEQ registry at https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN100219195 names the principal company as Wolf Hollow II Power LLC, which looks like a registry error for this site.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN100219195"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Opened and read; plant 55139 rows."
+  },
+  {
+   "url": "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN100219195",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "verified",
+   "note": "TCEQ Central Registry open data on data.texas.gov; TCEQ site down."
+  },
+  {
+   "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN100219195",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "blocked",
+   "note": "TCEQ down after cyber incident 2026-12-10; fetch ladder and Wayback lookup found no copy. Open data used instead. A person can read this page once TCEQ is back."
+  },
+  {
+   "url": "https://www.powermag.com/three-texas-gas-fired-plants-sold-in-635-million-deal/",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Names Wolf Hollow."
+  },
+  {
+   "url": "https://totalenergies.com/node/23071",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "dead",
+   "note": "HTTP 410 live and no Wayback copy found by the verifier."
+  },
+  {
+   "url": "https://www.totalenergies.com/news/press-releases/united-states-totalenergies-acquires-15-gw-flexible-power-generation",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "dead",
+   "note": "HTTP 404, no Wayback snapshot found by the verifier. A saved copy is already staged per the brief."
+  }
+ ]
+}

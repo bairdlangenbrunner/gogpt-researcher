@@ -1,0 +1,130 @@
+{
+ "meta": {
+  "plant_id": "L100000401573",
+  "plant_name": "Lost Pines 1 power project",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T10:57:21-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401820",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. On the rows for Plant ID 55154 Lost Pines 1 Power Project, Generator IDs CTA, CTB and ST share Unit Code CC1. They show 202.5, 202.5 and 204.0 MW, which add up to 609.0 MW, technology Natural Gas Fired Combined Cycle, operating year 2001 and month 5. Nothing in the retirement columns is filled in, and the unit is not on the Retired sheet. So the unit is still operating with no planned retirement.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2001,
+       "period": "May",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "the Operating sheet lists May 2001 as the operating month and year"
+      }
+     ]
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.lcra.org/energy/electric-power/facilities/lost-pines-1-power-project/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.lcra.org/energy/electric-power/facilities/lost-pines-1-power-project/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The LCRA page at https://www.lcra.org/energy/electric-power/facilities/lost-pines-1-power-project/ describes GenTex Power Corporation as the developer of Lost Pines 1, 'a 540MW natural gasfired plant serving wholesale electric customers'. The plant sells to the grid and is not backup power for a site, so Backup Power stays no."
+    },
+    "Notes": {
+     "value": "RN100723915",
+     "refs": [
+      "https://data.texas.gov/resource/msah-s2rv.json?$q=lost%20pines&$limit=20"
+     ],
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/msah-s2rv.json?$q=lost%20pines&$limit=20",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the Texas Central Registry open data at https://data.texas.gov/resource/msah-s2rv.json?$q=lost%20pines&$limit=20 and find the rows with reg_ent_name 'LOST PINES 1 POWER PLANT'. They give regulated entity number RN100723915 with GenTex Power Corporation and Calpine Gentex Lost Pines Operations among the customers. The harvest found no number for this plant by name, so this is new. Add the line RN100723915 above the existing Notes text, which is blank. TCEQ's own pages were down on December 10, 2026, so the open data was used instead."
+    }
+   },
+   "not_found": [
+    "Planned retire",
+    "Retired year"
+   ],
+   "notes": "The unit is still listed as operating in the EIA-860M table for October 2026, with no planned retirement. The owner shares in GEM match the LCRA page at https://www.lcra.org/energy/electric-power/facilities/lost-pines-1-power-project/, which says 'LCRA owns an undivided 50% share of Lost Pines 1 Power Project (the share once owned by Calpine). GenTex Power Corporation owns its original 50% share.' GenTex is LCRA's own taxable nonprofit, so no owner change is staged. The Texas Central Registry open data lists Calpine Gentex Lost Pines Operations LP as a company tied to the plant, which points to Calpine as the operator. The page does not say who operates the plant today, so Operator is left blank."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401820",
+   "concern_type": "existence",
+   "question": "Do the ERCOT queue entries at Lost Pines 345 kV describe new units at this plant?",
+   "finding": "The ERCOT queue report at https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933 lists three gas entries at the Lost Pines 345 kV point, all owned by LCRA: 29INR0166 'LOST PINES GAS RECIP' (113.02 MW, engines), 30INR0052 'Lost Pines Power Park' (880.0 MW, combined cycle) and 31INR0010 'LOST PINES GAS RECIP PHASE 2' (113.02 MW, engines). Each shows a signed interconnection agreement dated December 2025 and a planned in-service date of June 1, 2033. These are new projects next to the existing plant and not changes to its 609 MW unit.",
+   "recommendation": "Leave this unit as it is. The queue entries are staged as new plants in the Texas queue records, so add nothing to this plant.",
+   "note": "I read the queue rows in the Texas queue harvest, which carry the project name, owner, size, point of interconnection and signed agreement date. The owner is LCRA on all three rows and the names say Lost Pines, which ties them to this site. The other two entries near this area, 26INR0261 and 26INR0560, name other owners (MPH Bastrop Peakers LLC and Fort Worth Power Core LLC) and other points of interconnection, so they are not tied to this plant.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "The EIA-860M workbook for October 2026 lists the three Lost Pines units as operating with 609.0 MW in total."
+  },
+  {
+   "url": "https://www.lcra.org/energy/electric-power/facilities/lost-pines-1-power-project/",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "LCRA page for the plant."
+  },
+  {
+   "url": "https://data.texas.gov/resource/msah-s2rv.json?$q=lost%20pines&$limit=20",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "verified",
+   "note": "Texas Central Registry open data, Central Texas dataset."
+  }
+ ]
+}

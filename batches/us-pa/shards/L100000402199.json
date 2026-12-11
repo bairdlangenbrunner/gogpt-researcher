@@ -1,0 +1,110 @@
+{
+ "meta": {
+  "plant_id": "L100000402199",
+  "plant_name": "Archbald power station",
+  "state": "Pennsylvania",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T11:01:51-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403373",
+   "unit_name": "Gen2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "EIA-860M October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 50279, generator Gen2, '(OP) Operating', 60.5 MW nameplate, natural gas combustion turbine, operating May 2001. No planned retirement is listed.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2001,
+       "period": "May",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "EIA operating month May 2001"
+      }
+     ]
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Still operating. Backup Power: the EIA monthly generator table has no backup power column, and I found no permit or filing that states it either way for this unit. The value stays as it is."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000403373",
+   "concern_type": "Owner(s)",
+   "question": "Is BP PLC still the right owner of Archbald, or is it PEI Power Corp?",
+   "finding": "The EIA-860M table for October 2026 lists the plant under the entity PEI Power Corp. The database shows BP PLC at 100 percent. I found no document in the time spent that confirms BP's ownership or a sale.",
+   "recommendation": "Check the owner against a dated company document. If none names BP PLC as holder, ask the project manager whether to change it to PEI Power Corp.",
+   "note": "EIA-860M at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 50279, column Entity Name. An EIA entity can be the operator and not the holder, so this is a question only.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {
+    "Owner(s)": "PEI Power Corp [100%]"
+   }
+  },
+  {
+   "gem_unit_id": "G100000403373",
+   "concern_type": "existence",
+   "question": "Should GEM hold the proposed 485 MW Archbald Energy Partners plant, now shown as terminated elsewhere?",
+   "finding": "A Natural Gas Intelligence article at https://www.naturalgasintel.com/?p=94987 describes Archbald Energy Partners, backed by Ember Partners and DCO Energy, planning a 485 MW gas plant in Archbald. Pennsylvania air permit records list plan approvals for 'Archbald Energy Partners/Natural Gas Power Plant' from 2016 and 2018. No unit in the database carries it, and I found no report that it was built.",
+   "recommendation": "Leave it out for now, because cancelled projects are tracked from 2020 only and I found no source dated after 2020 for it. Ask the project manager if an add as cancelled is wanted.",
+   "note": "Air permit records are in the harvested index for this plant, facility 808267 in the Pennsylvania Department of Environmental Protection eFACTS system. The Sierra Club list was used for the lead only and is not cited.",
+   "refs": [
+    "https://www.naturalgasintel.com/?p=94987"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Excel file read directly."
+  },
+  {
+   "url": "https://www.naturalgasintel.com/?p=94987",
+   "used_for": [
+    "existence"
+   ],
+   "outcome": "verified",
+   "note": "Names Archbald and 485 MW."
+  },
+  {
+   "url": "https://wnep.com/2017/05/15/dep-approves-air-quality-plan-for-archbald-power-plant/",
+   "used_for": [
+    "existence"
+   ],
+   "outcome": "failed",
+   "note": "Page loaded but the verifier did not find the expected text."
+  }
+ ]
+}

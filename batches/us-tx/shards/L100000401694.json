@@ -1,0 +1,112 @@
+{
+ "meta": {
+  "plant_id": "L100000401694",
+  "plant_name": "Victoria Port power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T11:08:29-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402398",
+   "unit_name": "VP-1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (released November 24, 2026), at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, has this row: Plant 61242 Tres Port Power, LLC, generator VP-1, status OP, nameplate 50.0 MW, operating year 2019. No planned retirement year is listed. So the unit is still operating and no retirement, mothballing or planned retirement is shown."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Notes"
+   ],
+   "notes": "I looked for a document that states whether the unit is a backup unit. The EIA-860M table gives no backup flag, and web searches found only descriptions of a peaking or merchant plant. I did not find a document that states Backup Power, so the value no stays without a source."
+  },
+  {
+   "gem_unit_id": "G100000402399",
+   "unit_name": "VP-2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (released November 24, 2026), at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, has this row: Plant 61242 Tres Port Power, LLC, generator VP-2, status OP, nameplate 50.0 MW, operating year 2019. No planned retirement year is listed. So the unit is still operating and no retirement, mothballing or planned retirement is shown."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Notes"
+   ],
+   "notes": "I looked for a document that states whether the unit is a backup unit. The EIA-860M table gives no backup flag, and web searches found only descriptions of a peaking or merchant plant. I did not find a document that states Backup Power, so the value no stays without a source."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402398",
+   "concern_type": "Notes",
+   "question": "Should the Texas air permit number for this plant go in Notes?",
+   "finding": "The harvest of Texas Central Registry data matched the site Victoria Port Peaking Facility, company Tres Port Power LLC, in Victoria County, to RN109784165 with permits 146805 and 4846900049. I could not open the TCEQ page to confirm it, because TCEQ sites were down after the December 10, 2026 cyber incident and no saved copy exists.",
+   "recommendation": "Add RN109784165 as a new first line in Notes only after the Central Registry page can be opened and shows Tres Port Power LLC. Until then leave Notes as it is.",
+   "note": "The match came from the file scopes/us-tx/work/permits/L100000401694.md. The owner name and county agree with GEM. The related site Victoria Port II Peaking Facility, RN110451648, belongs to Victoria Port Power II LLC and is a different plant.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Plant 61242 rows VP-1 and VP-2."
+  },
+  {
+   "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN109784165",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "blocked",
+   "note": "Verifier got no response and no Wayback copy; TCEQ down since the December 10, 2026 cyber incident. Record request route: TCEQ Central Registry."
+  },
+  {
+   "url": "https://echo.epa.gov/detailed-facility-report?fid=110070357745",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "not relevant",
+   "note": "This ECHO record is for Victoria Port II, not this plant, and did not contain the expected text."
+  }
+ ]
+}

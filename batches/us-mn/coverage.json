@@ -1,0 +1,1235 @@
+{
+ "sources": {
+  "mpca-wimn": {
+   "status": "searched",
+   "how": "Read the harvest's permit files and re-read the application scans by character recognition: Jimnist (Meta Rosemount), Eagan 5 MW, Optum Chaska, Fairview, HealthPartners, Iron Gate Eagan, United Health Group Elk River, Optum Plymouth, and the full text of MSP 4 and MSP 5. Searched the data center, Meta, Tract, Amazon, Microsoft, Google, Scannell, Oppidan, CloudHQ and Archer names in the saved site list.",
+   "found": "Nine data center sites with air permits, none at 50 MW. MSP 4 and MSP 5 are 11 generators of 2,250 kW each. No site for Amazon, Microsoft, Tract, Google, Scannell, Oppidan or Archer.",
+   "read": [
+    "scopes/us-mn/work/permits/docs/258472/4198907.pdf",
+    "scopes/us-mn/work/permits/docs/261675/4461139.pdf",
+    "scopes/us-mn/work/permits/docs/132882/4363239.pdf",
+    "scopes/us-mn/work/permits/docs/129342/4363236.pdf",
+    "scopes/us-mn/work/permits/docs/99948/4281935.pdf",
+    "scopes/us-mn/work/permits/docs/1399/4331180.pdf",
+    "scopes/us-mn/work/permits/docs/269813/4943627.pdf",
+    "scopes/us-mn/work/permits/docs/271480/4967381.pdf",
+    "scopes/us-mn/work/permits/docs/125698/4359699.pdf",
+    "scopes/us-mn/work/permits/docs/2075/4359664.pdf",
+    "batches/us-mn/harvest/facilities.json (matched and unmatched)"
+   ],
+   "date": "2026-12-09"
+  },
+  "mpca-wimn-service": {
+   "status": "searched",
+   "how": "Used the harvest's cached service answers (sites, activities, documents) for every data center site and the 60 unmatched power-like sites.",
+   "found": "No air permit for Amazon, Microsoft, Tract, Google, Scannell, Oppidan, CloudHQ or Archer. Permit actions for Jimnist: one, May 2, 2024.",
+   "read": [
+    "scopes/us-mn/work/permits/api/ (sites_activities and sites_documents files)",
+    "batches/us-mn/harvest/facilities.json"
+   ],
+   "date": "2026-12-09"
+  },
+  "mpca-eqb": {
+   "status": "searched",
+   "how": "Read all 58 Environmental Quality Board projects in the harvest and the summaries of the data center projects (Nobles County, Archer Faribault, Farmington, Hermantown, Cannon Falls, Hampton, North Mankato, Rosemount).",
+   "found": "No project record states generator counts in its summary. The Hermantown and Farmington documents themselves were read or tried (see data_centers).",
+   "read": [
+    "batches/us-mn/harvest/facilities.json eqb_projects",
+    "https://hermantownmn.com/wp-content/uploads/2026/08/Appendix-J.-Draft-AUAR-Comment-Responses-1.pdf"
+   ],
+   "date": "2026-12-09"
+  },
+  "data-centers": {
+   "status": "searched",
+   "how": "Read the commission docket PT7151/CN-24-435 from the saved files, searched the harvest of 348 commission dockets for data center and backup generator words, read city packets for Hermantown and Monticello, and searched the news for every lead.",
+   "found": "Amazon Becker is the only data center backup fleet with a commission docket. Largest fleets found in documents: Hermantown up to 16 generators of 2.75 MW (44 MW), Monticello under 25 MW. Tract Farmington claims 236 generators in one secondary source.",
+   "read": [
+    "scopes/us-mn/work/psc/PT7151_CN-24-435/",
+    "batches/us-mn/harvest/psc_dockets.json",
+    "scopes/us-mn/work/local/hermantown/",
+    "scopes/us-mn/work/local/monticello/",
+    "https://www.startribune.com/developer-halts-two-minnesota-data-centers-over-permits-for-backup-generators/601507579",
+    "https://hermantownmn.com/wp-content/uploads/2026/08/Presentation-PZ-8-18.pdf"
+   ],
+   "date": "2026-12-09"
+  },
+  "industrial-cogeneration": {
+   "status": "searched",
+   "how": "Read the Operating, Planned and Retired sheets of the EIA-860M October 2026 file for Minnesota gas and oil plants, and the unmatched site list for industrial sites.",
+   "found": "No Rapids Energy Center, Mesabi Nugget or taconite plant with gas or oil generation at 50 MW. Rapids Energy Center is 26.5 MW of gas steam units. Hibbing is 35.9 MW. SMMPA Fairmont is 39.0 MW. Mesabi Nugget and the taconite plants have no rows in the EIA file. Taconite Harbor is retired coal.",
+   "read": [
+    "work/eia/october_generator2026.xlsx"
+   ],
+   "date": "2026-12-09"
+  },
+  "puc-efiling": {
+   "status": "searched",
+   "how": "Settled all 68 commission dockets that matched no GEM plant, by reading titles and the saved filings, and read the Lyon, Cambridge 2 and Steele dockets. The merge also read the eFiling document lists for dockets E015/RP-25-127, PT7151/CN-24-435, ET9/M-26-146, ET2/GS-22-122 and E002/CN-25-145 through a real Chrome browser and downloaded the Minnesota Power order of October 21, 2026, the Steele request and notice, and the Cambridge 2 compliance filing of June 15, 2026.",
+   "found": "None of the 68 is a new gas or oil plant. 12 are resource plans for the resource plan task, 1 is a battery project, and 55 are tariff, company, solar, gas utility, pipeline, siting hearing or coal site cleanup filings. See meta.docket_answers. Lyon County Generating Station is already in GEM as Lyon power station.",
+   "read": [
+    "batches/us-mn/harvest/psc_dockets.json",
+    "batches/us-mn/harvest/psc_dockets.md",
+    "batches/us-mn/work_scope/merge/doc_lists.json",
+    "batches/us-mn/work_scope/merge/202610-237873-01.txt",
+    "batches/us-mn/work_scope/merge/20264-229957-01.txt",
+    "batches/us-mn/work_scope/merge/20266-232923-01.txt"
+   ],
+   "date": "2026-12-09"
+  },
+  "local-records": {
+   "status": "searched",
+   "how": "Opened every harvested local record that names a lead or a plant and ran a word search on the rest by title.",
+   "found": "One add from a final AUAR (Tract Farmington), and watch items for Hermantown, Monticello, Archer Faribault, Austin, Hampton, North Mankato, Nobles County, Pine Island, Cannon Falls and Rosemount. Hermantown, Monticello, Farmington, Owatonna and Dakota County records were read in full. Rosemount, Hampton, North Mankato, Nobles County, Cannon Falls, Pine Island, Faribault and Steele County post no files online; each needs a clerk request, written in the watch item.",
+   "read": [
+    "batches/us-mn/harvest/local_records.json"
+   ],
+   "date": "2026-12-09"
+  },
+  "mpca-public-notices": {
+   "status": "searched",
+   "how": "Read the harvest list of 280 public notices, 27 of them air permits, in scopes/us-mn/work/permits/_notices.md, and opened the three that name a power plant.",
+   "found": "Mankato Energy Center (in GEM), Hibbing Public Utilities (35.9 MW of gas steam units in the EIA file, under the threshold) and Hennepin County Energy Center (waste to energy, not a gas or oil plant). No data center notice.",
+   "read": [
+    "scopes/us-mn/work/permits/_notices.md",
+    "https://comment.pca.state.mn.us/mankato-energy-center-air-permit",
+    "https://comment.pca.state.mn.us/hibbing-public-utilities-air-permit",
+    "https://comment.pca.state.mn.us/hennepin-county-energy-center-air-permit"
+   ],
+   "date": "2026-12-09"
+  },
+  "mpca-application-trackers": {
+   "status": "blocked",
+   "how": "The Tableau permit application tracker loads behind the agency captcha, and its csv export gives only a summary count.",
+   "access": "fetch.py returned the captcha page through curl, curl_cffi and the Chrome clearance step on December 9, 2026. The Wayback lookup for the dashboard address found no snapshot. The permit record service (mpca-wimn-service) was read instead for every GEM plant and every lead by name.",
+   "human_wall": "A person signed in to a normal browser can open the dashboard and filter by SIC 4911 and 7374 to list pending power plant and data center applications.",
+   "found": "Not readable by script. Every lead was searched by name in the permit record service instead.",
+   "read": [
+    "https://data.pca.state.mn.us/views/Permitapplicationtracker/PermitApplicationTracker"
+   ],
+   "date": "2026-12-09"
+  },
+  "puc-irp-page": {
+   "status": "searched",
+   "how": "Read scopes/us-mn/irp_plans.json, built from the Commission resource plan page and confirmed against the docket list.",
+   "found": "Eleven plans and their dockets, each read; see irp_plans.",
+   "read": [
+    "scopes/us-mn/irp_plans.json",
+    "https://mn.gov/puc/activities/economic-analysis/planning/irp/"
+   ],
+   "date": "2026-12-09"
+  },
+  "puc-power-plants": {
+   "status": "searched",
+   "how": "Read the Commission power plant project pages that the harvest matched to GEM plants, including project 16322 for the Lyon County Generating Station.",
+   "found": "Lyon County Generating Station is the only new gas plant with a siting docket. It is in GEM as Lyon power station. No other gas or oil plant siting case since 2024.",
+   "read": [
+    "https://puc.eip.mn.gov/web/project/16322",
+    "batches/us-mn/harvest/psc_dockets.json"
+   ],
+   "date": "2026-12-09"
+  },
+  "epa-echo": {
+   "status": "searched",
+   "how": "Read the 18 ECHO facilities with no permit record match by name in scopes/us-mn/work/permits/_unmatched.md, a cross check only.",
+   "found": "New Ulm Public Utilities municipal power is the one gas or oil plant over 50 MW GEM lacks; it is added. The rest are under the threshold or not power plants.",
+   "read": [
+    "scopes/us-mn/work/permits/_unmatched.md"
+   ],
+   "date": "2026-12-09"
+  },
+  "queues-miso": {
+   "status": "searched",
+   "how": "Read batches/us-mn/harvest/queues.json from pull_queues.py and answered all 82 requests in needs_answer. The merge checked six fuel-blank requests against the MISO queue JSON (https://www.misoenergy.org/api/giqueue/getprojects); the fuel column is blank in every one.",
+   "found": "74 requests with no fuel published and no public document tying them to gas or oil, 4 in other states, 4 tied to plants GEM has. No add.",
+   "read": [
+    "batches/us-mn/harvest/queues.json",
+    "https://www.misoenergy.org/api/giqueue/getprojects"
+   ],
+   "date": "2026-12-09"
+  },
+  "irp-plans": {
+   "status": "searched",
+   "how": "Read every plan in scopes/us-mn/irp_plans.json in full from the saved text under scopes/us-mn/work/irp/, with the orders and comments. Xcel's Appendix BB, about 1,960 pages of financial and modeling schedules, was searched by keyword only.",
+   "found": "Watch items for Great River Energy's 420 MW of unsited turbines, Otter Tail's 50 MW turbine and Xcel's Sherco tie line turbine; questions on Boswell Unit 3, the Minnesota Power 750 MW row, the Xcel 800 MW row, Cannon Falls, Faribault and Minnesota River.",
+   "read": [
+    "batches/us-mn/harvest/plan_reads/",
+    "scopes/us-mn/work/irp/"
+   ],
+   "date": "2026-12-09"
+  },
+  "eia-860m": {
+   "status": "searched",
+   "how": "Read the Operating, Planned, Retired and Canceled or Postponed sheets of the October 2026 file for Minnesota, through match_ids.py and by hand.",
+   "found": "Three plants missing from GEM: New Ulm (added), Franklin Heating Station (a question) and Lyon County Generating Station (in GEM as Lyon power station).",
+   "read": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "work/ids_us-minnesota.md"
+   ],
+   "date": "2026-12-09"
+  },
+  "captive-lng-sheet": {
+   "status": "searched",
+   "how": "Read work/captive_us-minnesota.json from captive_lng.py.",
+   "found": "The captive LNG workbook has no qualifying Minnesota terminal with on-site generation at 50 MW.",
+   "read": [
+    "work/captive_us-minnesota.json",
+    "work/captive_us-minnesota.md"
+   ],
+   "date": "2026-12-09"
+  },
+  "state-news": {
+   "status": "searched",
+   "how": "Searched the Star Tribune, MPR News, KAXE, KTTC, the Marshall Independent, the Mesabi Tribune and trade press for gas plant, power plant, combustion turbine, generators and data center since 2024, and chased every lead in plan.md.",
+   "found": "The Amazon Becker abandonment, the Oppidan pauses, the Minnesota Power order, the Lyon groundbreaking and the data center leads, each answered in a record or below.",
+   "read": [
+    "https://www.startribune.com/developer-halts-two-minnesota-data-centers-over-permits-for-backup-generators/601507579",
+    "https://www.mprnews.org/story/2025/05/23/amazon-pulls-back-on-plans-for-large-data-center-in-becker",
+    "https://www.kaxe.org/local-news/2026-09-11/commission-approves-plan-to-partially-convert-boswell-energy-center-to-natural-gas",
+    "https://www.marshallindependent.com/news/local-news/2026/08/building-stronger-energy-system/",
+    "https://enerknol.com/minnesota-commission-rejects-gas-plant-addition-in-minnesota-powers-resource-plan/"
+   ],
+   "date": "2026-12-09"
+  }
+ },
+ "queues": {
+  "MISO J4180": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4180 (755 MW, Northern States Power Company, Active, DPP-2026, queued 2025-10-07, in service 2030) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant. Spot check by the merge on December 9, 2026: the MISO queue JSON has an empty fuelType for this request."
+  },
+  "MISO J4187": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4187 (755 MW, Northern States Power Company, Active, DPP-2026, queued 2025-10-07, in service 2030) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant. Spot check by the merge on December 9, 2026: the MISO queue JSON has an empty fuelType for this request."
+  },
+  "MISO R5092": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request R5092 (185 MW, Northern States Power Company, Active, NO_CYCLE, queued 2026-04-10, in service 2024) with the fuel blank and the point of interconnection 4JORD - 4ASHLEY 138.0kV. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4306": {
+   "decision": "other_state",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4306 (300 MW, Northern States Power Company, Active, DPP-2026, queued 2026-09-08, in service 2031) with the fuel blank and the point of interconnection Other_. The county shown is Ford, which is not a Minnesota county, so this request is not a Minnesota plant. Ford is not one of Minnesota's 87 counties, and MISO shows no Minnesota point of interconnection for it."
+  },
+  "MISO J4288": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4288 (140 MW, Great River Energy, Active, DPP-2026, queued 2026-08-18, in service 2029) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4470": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4470 (188.75 MW, Northern States Power Company, Active, DPP-2026, queued 2026-09-10, in service 2029) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4442": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4442 (584 MW, Northern States Power Company, Active, DPP-2026, queued 2026-09-10, in service 2030) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4289": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4289 (215 MW, Northern States Power Company, Active, DPP-2026, queued 2026-08-25, in service 2030) with the fuel blank and the point of interconnection North Rochester - Prairie Island 345.0kV. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant. The point of interconnection sits at Rochester power station in GEM, but that does not show the fuel."
+  },
+  "MISO J4457": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4457 (300 MW, Northern States Power Company, Active, DPP-2026, queued 2026-09-04, in service 2030) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4479": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4479 (320 MW, Otter Tail Power Company Otp, Active, DPP-2026, queued 2026-09-03, in service 2029) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4427": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4427 (250 MW, Northern States Power Company, Active, DPP-2026, queued 2026-09-02, in service 2030) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4514": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4514 (250 MW, Northern States Power Company, Active, DPP-2026, queued 2026-09-02, in service 2030) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4338": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4338 (300 MW, Great River Energy, Active, DPP-2026, queued 2026-09-03, in service 2030) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4486": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4486 (100 MW, Great River Energy, Active, DPP-2026, queued 2026-09-10, in service 2030) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4482": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4482 (200 MW, Northern States Power Company, Active, DPP-2026, queued 2026-09-10, in service 2030) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4370": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4370 (400 MW, Northern States Power Company, Active, DPP-2026, queued 2026-09-09, in service 2031) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4509": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4509 (76.6 MW, Northern States Power Company, Active, DPP-2026, queued 2026-09-11, in service 2031) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4432": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4432 (420 MW, Northern States Power Company, Active, DPP-2026, queued 2026-09-12, in service 2031) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4503": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4503 (100 MW, Northern States Power Company, Active, DPP-2026, queued 2026-09-09, in service 2031) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4372": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4372 (470 MW, Northern States Power Company, Active, DPP-2026, queued 2026-09-12, in service 2031) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant. Spot check by the merge on December 9, 2026: the MISO queue JSON has an empty fuelType for this request."
+  },
+  "MISO J4431": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4431 (200 MW, Great River Energy, Active, DPP-2026, queued 2026-09-11, in service 2031) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4450": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4450 (235 MW, Northern States Power Company, Active, DPP-2026, queued 2026-09-11, in service 2031) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4375": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4375 (250 MW, Otter Tail Power Company Otp, Active, DPP-2026, queued 2026-09-09, in service 2031) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4396": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4396 (250 MW, Northern States Power Company, Active, DPP-2026, queued 2026-09-10, in service 2031) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4374": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4374 (250 MW, Otter Tail Power Company Otp, Active, DPP-2026, queued 2026-09-10, in service 2031) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4376": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4376 (250 MW, Northern States Power Company, Active, DPP-2026, queued 2026-09-09, in service 2031) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4453": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4453 (200 MW, Otter Tail Power Company Otp, Active, DPP-2026, queued 2026-09-22, in service 2031) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4394": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4394 (400 MW, Northern States Power Company, Active, DPP-2026, queued 2026-09-09, in service 2030) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4395": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4395 (100 MW, Northern States Power Company, Active, DPP-2026, queued 2026-09-11, in service 2031) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4397": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4397 (300 MW, Minnesota Power Inc., Active, DPP-2026, queued 2026-09-09, in service 2031) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4523": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4523 (108.93 MW, Northern States Power Company, Active, DPP-2026, queued 2026-09-10, in service 2031) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4484": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4484 (283.14 MW, Northern States Power Company, Active, DPP-2026, queued 2026-09-10, in service 2030) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4476": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4476 (300 MW, Northern States Power Company, Active, DPP-2026, queued 2026-09-11, in service 2031) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4489": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4489 (350 MW, Great River Energy, Active, DPP-2026, queued 2026-09-12, in service 2031) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant. Spot check by the merge on December 9, 2026: the MISO queue JSON has an empty fuelType for this request."
+  },
+  "MISO J4430": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4430 (125 MW, Northern States Power Company, Active, DPP-2026, queued 2026-09-10, in service 2031) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4348": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4348 (200 MW, Northern States Power Company, Active, DPP-2026, queued 2026-09-10, in service 2030) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4422": {
+   "decision": "other_state",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4422 (350 MW, Otter Tail Power Company Otp, Active, DPP-2026, queued 2026-09-12, in service 2031) with the fuel blank and the point of interconnection GREENWOOD - RAPSON 345.0kV. The county shown is Clinton, which is not a Minnesota county, so this request is not a Minnesota plant. Clinton is not one of Minnesota's 87 counties."
+  },
+  "MISO J4240": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4240 (250 MW, Otter Tail Power Company Otp, Active, DPP-2026, queued 2026-05-13, in service 2031) with the fuel blank and the point of interconnection Big Stone South 345 kV substation. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO S1166": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request S1166 (108.93 MW, Northern States Power Company, Active, NO_CYCLE, queued 2026-05-04, in service 2029) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4355": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4355 (500 MW, Minnesota Municipal Power Agency M2Pa, Active, DPP-2026, queued 2026-09-09, in service 2031) with the fuel blank and the point of interconnection Cedar Mountain - Lyon County 345.0kV. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant. The point of interconnection sits at Lyon power station in GEM, but that does not show the fuel."
+  },
+  "MISO J4391": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4391 (392 MW, Great River Energy, Active, DPP-2026, queued 2026-09-09, in service 2031) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4364": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4364 (200 MW, Northern States Power Company, Active, DPP-2026, queued 2026-09-10, in service 2029) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4499": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4499 (280 MW, Northern States Power Company, Active, DPP-2026, queued 2026-09-01, in service 2031) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4516": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4516 (280 MW, Northern States Power Company, Active, DPP-2026, queued 2026-09-04, in service 2031) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4305": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4305 (200 MW, Northern States Power Company, Active, DPP-2026, queued 2026-09-02, in service 2031) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4481": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4481 (110 MW, Northern States Power Company, Active, DPP-2026, queued 2026-09-04, in service 2031) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4333": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4333 (490 MW, Great River Energy, Active, DPP-2026, queued 2026-09-03, in service 2031) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4500": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4500 (110 MW, Northern States Power Company, Active, DPP-2026, queued 2026-09-04, in service 2031) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4408": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4408 (500 MW, Northern States Power Company, Active, DPP-2026, queued 2026-09-04, in service 2031) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4311": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4311 (200 MW, Otter Tail Power Company Otp, Active, DPP-2026, queued 2026-09-10, in service 2030) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO S1140": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request S1140 (200 MW, Great River Energy, Active, no study cycle, queued 2026-03-07, in service 2028) with the fuel blank and the point of interconnection Calamus East. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO S1160": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request S1160 (no stated size, Otter Tail Power Company Otp, Active, NO_CYCLE, queued 2026-03-28, in service 2028) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant. Spot check by the merge on December 9, 2026: the MISO queue JSON has an empty fuelType for this request."
+  },
+  "MISO J3163": {
+   "decision": "other_state",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The queue lists a combustion turbine (simple cycle) of 481 MW, fuel type Hybrid, at the BISON point of interconnection in Cass County, with the state blank. Bison is Xcel's 345 kV substation near Casselton in North Dakota, and a queue summary at https://www.infrasure.ai/project/miso-j3163 places this request in Cass County, North Dakota. A Cass County, Minnesota location is not supported. Hybrid means a storage or renewable pairing, and no source names a gas or oil plant. Treated as a North Dakota request for the North Dakota run."
+  },
+  "MISO J3213": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000104694",
+   "evidence": "The MISO file lists a 55 MW gas combined-cycle steam plant request at the Riverside 115 kV substation in Hennepin County, Northern States Power, in service 2026. GEM already holds Riverside (MN) power station, an operating 586 MW gas plant at the same site. A 55 MW request there reads as an upgrade of that plant, not a new plant. The queue file gives no more detail, and no public document was found that says otherwise."
+  },
+  "MISO S1009": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000401990",
+   "evidence": "The MISO file shows this 258.92 MW Great River Energy request at Pleasant Valley 161 kV as Done, in service 2023. GEM already holds Pleasant Valley (MN) power station at that site. The queue shows no fuel."
+  },
+  "MISO J4251": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4251 (200 MW, Southern Minnesota Municipal Power Agency, Active, DPP-2026, queued 2026-07-15, in service 2029) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO S1013": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000401989",
+   "evidence": "The MISO file shows this 200 MW ITC Midwest request at Lakefield Junction 345 kV as Done, in service 2023. GEM already holds Lakefield Junction power station at that site. The queue shows no fuel."
+  },
+  "MISO R1036": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request R1036 (710 MW, Northern States Power Company, Done, no study cycle, queued 2022-12-28, in service 2024) with the fuel blank and the point of interconnection Sherburne County 345kV Substation. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant. The request is marked Done, so it is already built or in the interconnection agreement stage."
+  },
+  "MISO S1185": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request S1185 (no stated size, Northern States Power Company, Active, NO_CYCLE, queued 2026-07-11, in service 2028) with the fuel blank and the point of interconnection Huntley - Blue Earth 161 kV. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO S1154": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request S1154 (150 MW, Great River Energy, Active, NO_CYCLE, queued 2026-03-10, in service 2029) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J3289": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000401988",
+   "evidence": "The MISO file lists a 60 MW combustion turbine (simple cycle) request, fuel type Hybrid, at the ELK RIVER 14 point of interconnection in Sherburne County, Great River Energy, in service 2026. GEM already holds the Elk River power station, a 191 MW gas turbine at that site. Searches of Great River Energy pages and news found no 60 MW turbine at Elk River, so the request may be a storage pairing or an uprate. It is not a new plant that can be added from this source."
+  },
+  "MISO J4223": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4223 (250 MW, Northern States Power Company, Active, DPP-2026, queued 2026-03-11, in service 2029) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO R5089": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request R5089 (no stated size, Northern States Power Company, Active, no study cycle, queued 2026-01-01, in service 2027) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO S1148": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request S1148 (no stated size, Northern States Power Company, Active, NO_CYCLE, queued 2026-01-09, in service 2027) with the fuel blank and the point of interconnection Magnolia. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO R5090": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request R5090 (no stated size, Northern States Power Company, Active, no study cycle, queued 2025-12-30, in service 2028) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4224": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4224 (250 MW, Northern States Power Company, Active, DPP-2026, queued 2026-03-20, in service 2031) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO S1173": {
+   "decision": "other_state",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request S1173 (100 MW, Northern States Power Company, Active, NO_CYCLE, queued 2026-03-16, in service 2028) with the fuel blank and the point of interconnection HUTTIG SS - STRONG SS 115.0kV. The county shown is Union, which is not a Minnesota county, so this request is not a Minnesota plant. Union is not one of Minnesota's 87 counties, and the Huttig and Strong substations named as its point of interconnection are in Union County, Arkansas."
+  },
+  "MISO J4230": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4230 (250 MW, Northern States Power Company, Active, DPP-2026, queued 2026-03-20, in service 2031) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4225": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4225 (250 MW, Northern States Power Company, Active, DPP-2026, queued 2026-03-20, in service 2031) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4252": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4252 (250 MW, Great River Energy, Active, DPP-2026, queued 2026-07-15, in service 2029) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4250": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4250 (200 MW, Great River Energy, Active, DPP-2026, queued 2026-07-15, in service 2029) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4297": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4297 (200 MW, Otter Tail Power Company Otp, Active, DPP-2026, queued 2026-09-04, in service 2030) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4280": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4280 (245.8 MW, Otter Tail Power Company Otp, Active, DPP-2026, queued 2026-08-28, in service 2030) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4515": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4515 (240 MW, Northern States Power Company, Active, DPP-2026, queued 2026-09-04, in service 2031) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO J4300": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request J4300 (238.7 MW, Otter Tail Power Company Otp, Active, DPP-2026, queued 2026-08-28, in service 2030) with the fuel blank. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO R1038": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request R1038 (100 MW, Northern States Power Company, Done, no study cycle, queued 2023-11-28, in service 2025) with the fuel blank and the point of interconnection Mayhew Lake 115kV. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant. The request is marked Done, so it is already built or in the interconnection agreement stage."
+  },
+  "MISO S1055": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request S1055 (50 MW, Otter Tail Power Company Otp, Active, no study cycle, queued 2024-07-09, in service 2026) with the fuel blank and the point of interconnection Wilton (endpoint 1) to Bagley (endpoint 2) 115kV. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant."
+  },
+  "MISO R1045": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request R1045 (237 MW, Northern States Power Company, Done, no study cycle, queued 2024-03-01, in service 2025) with the fuel blank and the point of interconnection Wheaton 161kV. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant. The request is marked Done, so it is already built or in the interconnection agreement stage."
+  },
+  "MISO R1051": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request R1051 (55 MW, an owner the file hides, Done, no study cycle, queued 2024-05-16, in service 2025) with the fuel blank and the point of interconnection Blue Lake 115kV. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant. The point of interconnection sits at Blue Lake power station in GEM, but that does not show the fuel. The request is marked Done, so it is already built or in the interconnection agreement stage."
+  },
+  "MISO S1053": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request S1053 (100 MW, Northern States Power Company, Active, no study cycle, queued 2024-07-09, in service 2026) with the fuel blank and the point of interconnection Chisago County Substation. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant. Spot check by the merge on December 9, 2026: the MISO queue JSON has an empty fuelType for this request."
+  },
+  "MISO R1050": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request R1050 (135.5 MW, Northern States Power Company, Done, no study cycle, queued 2024-05-31, in service 2027) with the fuel blank and the point of interconnection Blue Lake 115kV. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant. The point of interconnection sits at Blue Lake power station in GEM, but that does not show the fuel. The request is marked Done, so it is already built or in the interconnection agreement stage."
+  },
+  "MISO S1054": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The MISO queue file read on 2026-12-09 lists request S1054 (300 MW, Northern States Power Company, Active, no study cycle, queued 2024-07-19, in service 2027) with the fuel blank and the point of interconnection Lakefield Junction 345kV. No public document found, including Public Utilities Commission project pages, utility resource plans and news, ties this request number to a gas or oil plant. The point of interconnection sits at Lakefield Junction power station in GEM, but that does not show the fuel."
+  }
+ },
+ "ids_followup": {
+  "2001": {
+   "decision": "add",
+   "evidence": "New Ulm, federal plant 2001, 78.5 MW at the New Ulm Public Utilities Commission, is staged as the add us-mn:new:new-ulm-power-station. The New Ulm city Electric page (saved copy of June 6, 2026) says the plant burns natural gas and keeps two combustion turbines for peak load, and the federal table lists 15 MW and 6 MW gas steam turbines and 24 MW and 27.5 MW oil turbines.",
+   "gem_plant_id": "",
+   "record_id": "us-mn:new:new-ulm-power-station"
+  },
+  "54224": {
+   "decision": "below_threshold",
+   "evidence": "Franklin Heating Station, EIA plant 54224, is Mayo Clinic's heat plant in Rochester. The EIA-860M file for October 2026 lists 27.5 MW operating, gas steam turbines and standby diesel engines, under the 50 MW threshold, and 27.6 MW more under construction or approved for 2027 and 2028. With the planned units the plant reaches 55.1 MW, so a question card on the statewide list asks to add it once they are built. It is a different plant from GEM's Rochester power station.",
+   "gem_plant_id": ""
+  },
+  "69537": {
+   "decision": "already_in_gem",
+   "evidence": "Lyon County Generating Station, federal plant 69537, is the project GEM holds as Lyon power station (two 210 MW units, pre-construction). The Public Utilities Commission project page for docket 25-145 describes two combustion turbines of about 210 MW. A question on Lyon power station asks for the federal code to be added to Other IDs and for the point to be checked, since the federal point is about 25 km from GEM's.",
+   "gem_plant_id": "L100001047834"
+  }
+ },
+ "data_centers": {
+  "amazon-amazon-data-center-power-station": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100001047926",
+   "note": "GEM has the shelved diesel row at 650 MW. The commission's docket PT7151/CN-24-435 says about 250 diesel generators, 250 kW to 2.75 MW each, up to 600 MW. See the question on this plant for status and capacity. No air permit for Amazon in Becker is in the Pollution Control Agency's record.",
+   "checked": "2026-12-09"
+  },
+  "optum-c-o-united-health-chaska": {
+   "decision": "below_threshold",
+   "record_id": "",
+   "plant_id": "",
+   "note": "The July 2010 permit application in the permit file (document 4363239, 93 pages of scan, read by character recognition) says on page 6 the site at 1707 West Creek Lane has ten 2,725 kW prime backup diesel generators and two 5.5 million Btu fuel oil boilers. Ten times 2.725 is 27.25 MW. The permit is an Option D registration permit.",
+   "checked": "2026-12-09",
+   "summed_nameplate_mw": 27.25
+  },
+  "eagan-5-mw-data-center-eagan": {
+   "decision": "below_threshold",
+   "record_id": "",
+   "plant_id": "",
+   "note": "The permit application in document 4461139 (102 pages of scan, read by character recognition) says seven emergency diesel generators will be installed beginning April 2025: six 1,750 kWe Kohler sets and one 500 kWe house set. Six times 1.75 plus 0.5 is 11.0 MW.",
+   "checked": "2026-12-09",
+   "summed_nameplate_mw": 11.0
+  },
+  "iron-gate-data-centers-e-eagan": {
+   "decision": "below_threshold",
+   "record_id": "",
+   "plant_id": "",
+   "note": "The 2007 permit application in document 4331180 (106 pages of scan, first 45 read by character recognition) lists standby generators 1 to 10 at the Unisys Eagan site, each with a rated mechanical output of 1,112 hp. That is about 0.8 MW each and about 8 MW for ten engines. The April 2026 change permit (document 4758756, one page) adds no equipment.",
+   "checked": "2026-12-09",
+   "summed_nameplate_mw": 8.0
+  },
+  "united-health-group-next-elk-river": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "Documents 4359699 and 4359701 are two to six page letters from 2008 issuing an Option D registration permit and an address change at 14100 Business Center Drive. Read by character recognition, they name no generator. The permit application is not in the public record I could open. An Option D registration permit is limited to emissions below half the major source thresholds. This is also the site the CloudHQ lead may refer to in Elk River, which I could not tie to any larger fleet. The Elk River city council records in the local records harvest name no generator fleet at this address.",
+   "checked": "2026-12-09"
+  },
+  "healthpartners-data-cent-mendota-heights": {
+   "decision": "below_threshold",
+   "record_id": "",
+   "plant_id": "",
+   "note": "The 2009 permit file (document 4281935, 52 pages of scan) holds a letter for two new emergency generators, each rated 1,500 kW, so 3.0 MW total.",
+   "checked": "2026-12-09",
+   "summed_nameplate_mw": 3.0
+  },
+  "fairview-data-center-minneapolis": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "The 2010 permit in document 4363236 (122 pages of scan, first 50 read by character recognition) is an Option D registration permit for 323 Stinson Blvd. The pages I read include a generator data sheet for 1600 to 2000 kW sets and heater and generator emission tables but no count of generators. An Option D permit holds emissions under half the major source thresholds. This is a 2010 registration permit for an existing hospital data center; the Minneapolis city planning records were not part of the harvest, and the permit itself is the record of its generators.",
+   "checked": "2026-12-09"
+  },
+  "optum-technology-plymouth": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "Documents 4359663 and 4359664 are five page letters of 2008 issuing an Option D registration permit for 6150 Trenton Lane North. Read by character recognition, they name no generator or fuel. This is a 2008 registration permit for an existing office data center; the Plymouth city planning records were not part of the harvest, and the permit itself is the record of its generators.",
+   "checked": "2026-12-09"
+  },
+  "jimnist-llc-rosemount": {
+   "decision": "below_threshold",
+   "record_id": "",
+   "plant_id": "",
+   "note": "This is the Meta Rosemount data center campus (the 2024 city abatement went to Jimnist). The permit application of February 2024 in document 4198907 (217 pages, read by character recognition) lists three diesel emergency generators and one diesel fire pump: Cummins engines of 4,286 bhp, 2,922 bhp and 732 bhp and a 121 bhp Clarke pump engine on the application form (page 29 of the PDF). That is roughly 3 MW, 2 MW and 0.5 MW. The permit is an Option D registration permit of May 2, 2024. A Star Tribune article of 2024 quotes a Meta spokeswoman saying the generators would be an order of magnitude below the commission's threshold. The July 2026 report in the lead list about a Meta minor source permit and the Sierra Club is about Meta's Richland Parish, Louisiana site and not Rosemount. The agency record shows no later permit for Rosemount.",
+   "checked": "2026-12-09",
+   "summed_nameplate_mw": 5.5
+  },
+  "msp-4-shakopee": {
+   "decision": "below_threshold",
+   "record_id": "",
+   "plant_id": "",
+   "note": "The permit with application (document 4943627, 433 pages, permit issued November 2, 2026) says on page 4 that the site at 5201 Dean Lakes Boulevard, Shakopee will have 11 emergency generators each rated 2,250 kW. The emission table on page 419 says 11 generators expected at 2250 ekW. That is 24.75 MW.",
+   "checked": "2026-12-09",
+   "summed_nameplate_mw": 24.75
+  },
+  "msp-5-shakopee": {
+   "decision": "below_threshold",
+   "record_id": "",
+   "plant_id": "",
+   "note": "The permit with application (document 4967381, 437 pages) says on page 4 that the site at 300 Emery Way, Shakopee will have 11 emergency generators each rated 2,250 kW. The emission table on page 422 says 11 generators expected at 2250 ekW. That is 24.75 MW. MSP 4 and MSP 5 are separate sites 1.5 miles apart and together are 49.5 MW, still below 50 MW.",
+   "checked": "2026-12-09",
+   "summed_nameplate_mw": 24.75
+  },
+  "tract-farmington-technology-park": {
+   "decision": "add",
+   "record_id": "us-mn:new:tract-farmington-technology-park-data-center-power-station",
+   "plant_id": "",
+   "note": "The Final AUAR of October 2024 says several hundred diesel backup generators. Added with capacity blank, status pre-construction. The 236 generator figure from a secondary source is not used.",
+   "checked": "2026-12-09"
+  },
+  "microsoft-becker": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "Microsoft bought about 295 acres in Becker from an Xcel affiliate in February 2024. No source gives a generator count or size. The Becker city agendas through December 2026 name Microsoft only in passing, the commission has no docket, and the Pollution Control Agency record has no site for it. A Star Tribune article of November 2025 says no data center company had yet applied to the commission for a backup generator permit. The Becker city council and planning agendas through December 2026 were read in the local records harvest.",
+   "checked": "2026-12-09"
+  },
+  "meta-rosemount": {
+   "decision": "below_threshold",
+   "record_id": "us-mn:watch:meta-rosemount-data-center-power-station",
+   "plant_id": "",
+   "note": "See Jimnist LLC (site 258472): three diesel generators and a fire pump in the 2024 registration permit.",
+   "checked": "2026-12-09",
+   "watch_name": "Meta Rosemount Data Center power station",
+   "summed_nameplate_mw": 5.5
+  },
+  "google-hermantown": {
+   "decision": "below_threshold",
+   "record_id": "us-mn:watch:google-hermantown-data-center-power-station",
+   "plant_id": "",
+   "note": "The city's August 18, 2026 planning presentation (slide titled Maximum Scenario Backup Generators and Fuel Storage) says the review studied up to 16 backup generators under an Option D permit, with 80,000 gallons of fuel. Appendix J of the draft areawide review comment responses says the analysis assumes 16 diesel generators of 2.75 MW, a total of 44 MW. The October 26, 2026 city council packet says at most 16 generators. A second scenario slide says up to 20 generators and 99,800 gallons. Twenty generators of 2.75 MW would be 55 MW, so the final count matters. The packet of October 5, 2026 says that more than 50 MW of backup capacity would need the commission's permit. Google told the radio station KAXE that backup generators would not run the center.",
+   "checked": "2026-12-09",
+   "watch_name": "Google Hermantown Data Center power station",
+   "summed_nameplate_mw": 45.5
+  },
+  "google-pine-island": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "The city adopted the areawide review on September 16, 2025. A lawsuit by the Minnesota Center for Environmental Advocacy and a September 2026 report say the project is on hold and state permits are pending. I found no generator count in any document I could open. The city's planned unit development narrative lists no generators. The commission has no docket and the Pollution Control Agency has no air site for the project. The Pine Island city site did not connect, and the Goodhue County board records in the harvest name no generators. Watch item us-mn:watch:google-pine-island-data-center-power-station.",
+   "checked": "2026-12-09"
+  },
+  "scannell-monticello": {
+   "decision": "below_threshold",
+   "record_id": "us-mn:watch:monticello-tech-edmonson-business-center-data-center-power-s",
+   "plant_id": "",
+   "note": "The Monticello planning packets of October 6, November 9 and November 30, 2026 for the Edmonson Business Center data center planned unit development (applicant Monticello Tech LLC) say the project proposes a diesel backup generator system totaling less than 25 MW. The city ordinance bars backup generation of 25 MW or more. The packets were read through the fetch ladder on December 9, 2026, but the city's server now answers errors, so they are not cited as links.",
+   "checked": "2026-12-09",
+   "watch_name": "Monticello Tech Edmonson Business Center Data Center power station",
+   "summed_nameplate_mw": 25.0
+  },
+  "tract-cannon-falls": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "The Cannon Falls Industrial areawide review (251 acres, scenario of 1,750,000 square feet of technology park) states no generator count in the summaries I could read. An opposing comment says the count is not disclosed. The commission has no docket and the Pollution Control Agency has no air site. The Cannon Falls city council records are not posted online; a city joint work session file of October 2025 was opened and gives no count. Watch item us-mn:watch:tract-cannon-falls-technology-park-data-center-power-station.",
+   "checked": "2026-12-09"
+  },
+  "oppidan-hampton-north-mankato": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "Oppidan paused both projects in November 2025 because of the state backup generator permit timeline (Star Tribune). No generator count is in any document I could open. The city record sites for Hampton and North Mankato do not connect. The Hampton city records are not posted online and the North Mankato city agenda pages have no date index; the Dakota County board presentation of April 2026 lists a Hampton Industrial AUAR. Watch items us-mn:watch:oppidan-hampton-data-center-power-station and us-mn:watch:oppidan-north-mankato-data-center-power-station.",
+   "checked": "2026-12-09"
+  },
+  "cloudhq-elk-river": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "The only Elk River data center in the Pollution Control Agency record is the United Health Group Next Technology Center. A Star Tribune article of 2025 says CloudHQ told the city of Chaska it cannot proceed without a tenant. No generator count was found. The Elk River city council records in the local records harvest name no generator fleet.",
+   "checked": "2026-12-09"
+  },
+  "archer-faribault": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "Archer's sales memorandum says on-site gas generation up to 200 MW is only an evaluated option. The Environmental Quality Board shows an environmental assessment worksheet for 84.3 acres and 500,000 square feet. The Faribault city agenda page lists no files. Watch item us-mn:watch:archer-faribault-data-center-power-station, case not_committed.",
+   "checked": "2026-12-09"
+  },
+  "geronimo-nobles-county": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "The Nobles County data center areawide review (959 acres, Summit Lake and Elk townships, comment period to April 16, 2026) was followed by a county board vote on April 21, 2026 against the zoning change that would allow the project. A fact sheet says diesel backup generators, with no count. No generator count was found. The Nobles County board records are not posted online; the April 21, 2026 county board vote is from news reports. Watch item us-mn:watch:geronimo-power-nobles-county-data-center-power-station.",
+   "checked": "2026-12-09"
+  }
+ },
+ "irp_plans": {
+  "plan Northern States Power Company, Minnesota (Xcel Energy)": {
+   "status": "read",
+   "documents": [
+    "https://www.xcelenergy.com/staticfiles/xe-responsive/Company/Rates%20&%20Regulations/Resource%20Plans/01%202024%20to%202040%20Upper%20Midwest%20IRP_Cover%20Letter,%20Chapters%201%20thru%206,%20Service%20Lists.pdf",
+    "https://www.xcelenergy.com/staticfiles/xe-responsive/Company/Rates%20&%20Regulations/Resource%20Plans/02%202024%20to%202040%20Upper%20Midwest%20IRP%20Appendices%20A%20thru%20N.pdf",
+    "https://radiomankato.com/xcel-energy-gains-approval-for-natural-gas-plant-in-southwest-minnesota/"
+   ],
+   "pages": 3368,
+   "gas_resources": "Preferred plan firm peaking, generic gas turbines 3592 MW (not sited, 2027 to 2039); Firm dispatchable by 2030 2244 MW (not sited, 2027, 2028, 2030); Sherco generation tie line combustion turbine 374 MW (Minnesota, Sherburne County, 2028); Lyon County Generating Station 420 MW (Minnesota, Lyon County, 2028); Mankato Energy Center purchase agreement extension 375 MW (Minnesota, Blue Earth County, 2028); Cannon Falls Energy Center purchase agreement extension 357 MW (Minnesota, Goodhue County, 2028); Cannon Falls expansion 45 to 70 MW (Minnesota, Goodhue County, not stated); Scenario 1 and scenario 2 firm peaking 4488 MW (not sited, to 2040); Data center load study firm peaking 5462 MW (not sited, to 2040)",
+   "date": "2026-12-09",
+   "evidence": "Read the 2024-2040 Upper Midwest plan filed February 1, 2024 in docket E002/RP-24-67: the 202 page chapters volume, the 357 page appendices A through N, the 316 page appendices N1 through Z, appendix AA (327 pages) and appendix BB parts 1 to 4 (655, 655, 330 and 324 pages). The text of every page was extracted and searched for gas, oil, turbine and megawatt words. The chapters and the resource options appendix were read closely. Appendix BB is financial schedules and holds no generation. The plan models generic firm peaking in 374 MW and 225 MW gas turbines and 108 MW engine sets. It adds no named site except the Sherco generation tie line, where one 374 MW turbine is allowed in 2028. Preferred plan firm peaking is 748 MW in 2027, 748 MW in 2028, 748 MW in 2030, 225 MW in 2032, 374 MW in 2036, 374 MW in 2037 and 374 MW in 2039, 3,592 MW through 2040 and 2,244 MW by 2030. Scenario 1 and scenario 2 hold 4,488 MW, scenario 3 holds 3,592 MW, the data center load study holds 5,462 MW, and the long duration storage study holds 2,244 MW with all turbines retired by 2050. The April 21, 2025 order approved a settlement that picks the Lyon County Generating Station, a 420 MW natural gas turbine plant, and extensions of the Mankato Energy Center and Cannon Falls power purchase agreements. The December 3, 2025 expedited study petition adds a 45 to 70 MW upsizing of the existing Cannon Falls turbines. The next plan, 2027-2042, is not filed. Docket E002/RP-26-212 holds two workshop invitations and two sets of workshop materials.",
+   "pages_read": {
+    "chapters (202 pages)": "all pages searched; read closely 38 to 41, 76, 92 to 101, 117 to 124, 133 to 137, 146 to 158",
+    "appendices A to N (357 pages)": "all pages searched; read closely 159 to 170 (Appendix H resource options and Table H-3 existing fleet) and 222, 250 to 256, 288",
+    "appendices N1 to Z (316 pages)": "all pages searched; read 306 to 311 (Appendix Z summary)",
+    "appendix AA (327 pages) and BB (655, 655, 330, 324 pages)": "all pages searched; no generation resource named",
+    "April 21, 2025 order (54 pages)": "6 to 10, 19 to 24, 28",
+    "settlement agreement (57 pages)": "6 to 9, 25",
+    "October 2026 Department of Commerce comments (45 pages)": "3 to 5, 12",
+    "December 2025 expedited study petition (46 pages)": "1, 6, 12 to 14, 29, 31"
+   },
+   "read_by_hand": "The Commission's eFiling site answers scripts with a captcha. The plan, the order and the petitions were downloaded through the real Chrome driver in scopes/us-mn/mn_browser.py and read as text. The chapters and the appendices A to N were also confirmed at the utility's own address.",
+   "newer_checked": "Checked the eFiling document table for docket E002/RP-26-212 on 2026-12-09. It holds four letters and workshop materials from May to August 2026 and no plan. The Commission's plan status page says the next plan was expected in November 2026. The 2024-2040 plan is the newest. The North Dakota plan in docket E002/RP-24-163 is for the North Dakota system and was not read for Minnesota plants.",
+   "names_checked": [
+    "Lyon County Generating Station: two combustion turbines of about 210 MW each, matches GEM plant Lyon power station L100001047834",
+    "Mankato Energy Center and Cannon Falls Energy Center: existing plants under contract, both in GEM",
+    "Black Dog, High Bridge, Riverside, Blue Lake, Inver Hills: existing owned plants in GEM; Table H-3 maximum capacities differ from GEM nameplate figures and were not treated as findings",
+    "Angus Anson, Wheaton and French Island: South Dakota and Wisconsin plants, other states",
+    "Sherco tie line combustion turbine: a modeled option, no project named"
+   ],
+   "additions": [
+    {
+     "what": "Lyon County Generating Station, 2 x 210 MW combustion turbines",
+     "plant_id": "L100001047834"
+    },
+    {
+     "what": "Cannon Falls agreement extension and 45 to 70 MW upsizing",
+     "plant_id": "L100000402020"
+    }
+   ],
+   "options": [
+    {
+     "what": "Preferred plan firm peaking 3,592 MW and the 800 MW placeholder",
+     "plant_id": "L100000407865"
+    },
+    {
+     "what": "Sherco tie line combustion turbine, 374 MW",
+     "why_not": "The plan names no unit or site beyond the tie line and no certificate of need exists; it is a watch item named Xcel Energy Sherco generation tie line combustion turbine."
+    }
+   ],
+   "how": " Appendix BB, about 1,960 pages of financial and modeling schedules, was searched by keyword only, not read page by page."
+  },
+  "plan Minnesota Power (ALLETE)": {
+   "status": "read",
+   "documents": [
+    "https://minnesotapower.blob.core.windows.net/content/Content/Images/Environment/EnergyForward/2025IRP.pdf",
+    "https://enerknol.com/minnesota-commission-rejects-gas-plant-addition-in-minnesota-powers-resource-plan/",
+    "https://www.kaxe.org/local-news/2026-09-11/commission-approves-plan-to-partially-convert-boswell-energy-center-to-natural-gas"
+   ],
+   "pages": 899,
+   "gas_resources": "Boswell Unit 3 gas refuel 355 MW (Minnesota, Itasca County, 2030); New combined cycle plant, base plan 750 MW (Minnesota, at Boswell per June 2026 comments, 2035); New gas, growth plan 1500 MW (not sited, 2035); Boswell Unit 4 40 percent gas refuel not stated MW (Minnesota, Itasca County, 2029); Clean Firm Plan pathway 2, turbines in place of combined cycle 1300 MW (not sited, 2035); Clean Firm Plan pathway 4, smaller combined cycle 650 MW (not sited, 2035); Order point 8, combined cycle plant denied 750 MW (Minnesota, 2035)",
+   "date": "2026-12-09",
+   "evidence": "Read the 2025-2039 plan filed March 3, 2025 in docket E015/RP-25-127: the 105 page plan, appendix D future resource options (19 pages), appendix K detailed analysis (62 pages), appendix E (19), appendix C existing supply (26), appendix H (15), appendix I (11) and appendix O (32). Also read the October 21, 2026 order (33 pages), the January 15, 2026 Clean Firm Plan supplement (73 pages), the June 15, 2026 supplemental comments (29 pages) and the Department of Commerce comments of April 21, 2026 (155 pages), and searched the 320 page September 10, 2026 briefing papers. The base plan refuels Boswell Unit 3 with gas by 2030 at 355 MW and adds a 750 MW combined cycle plant by 2035. The growth plan raises new gas to 1,500 MW. The refuel scenarios study Boswell Unit 4 at 40 percent gas by 2029. Appendix K lists candidate gas plants of 600 and 700 MW combined cycle, 200 and 400 MW turbines and 110 MW engine sets. The Clean Firm Plan has four pathways: no new gas, 1,300 MW of turbines in place of the combined cycle plant, a reduced gas run time, and a smaller 650 MW combined cycle plant. In June 2026 the company named Boswell as the site of the 750 MW plant. The Commission decided on September 10, 2026 and issued its order on October 21, 2026. It approved the Boswell Unit 3 refuel by 2030, put off the Unit 4 decision to the next plan, and denied the 750 MW combined cycle plant at order point 8.",
+   "pages_read": {
+    "plan (105 pages)": "all pages searched; read closely 7, 18, 20, 26, 52, 61, 71 to 73, 78",
+    "appendices D, K, E, C, H, I, O (184 pages)": "all pages searched; read D pages 7 and 8, K pages 4, 6 and 12",
+    "October 21, 2026 order (33 pages)": "4 to 6, 8, 9, 15, 16",
+    "Clean Firm Plan supplement (73 pages)": "3, 4, 9 to 11, 25 to 30",
+    "June 2026 supplemental comments (29 pages)": "7, 9, 10",
+    "Department of Commerce comments (155 pages) and briefing papers (320 pages)": "all pages searched for site names and megawatt figures"
+   },
+   "read_by_hand": "The Commission's eFiling site answers scripts with a captcha. The documents were downloaded through the real Chrome driver and read as text. The plan summary and appendix K were also confirmed at the utility's own address.",
+   "newer_checked": "The 2025-2039 plan is the newest. The Commission's plan status page lists the next plan due by December 31, 2027. The order of October 21, 2026 is the written order of the September 10 decision. A petition for reconsideration by the large power intervenors was filed on November 10, 2026 and the Commission noticed an agenda meeting for December 17, 2026.",
+   "names_checked": [
+    "Boswell Energy Center Unit 3: GEM plant L100000103998, refuel approved",
+    "Boswell Unit 4: refuel decision deferred, no GEM change",
+    "Laskin Energy Center: existing 100 MW gas peaker, in GEM",
+    "Nemadji Trail Energy Center in Superior, Wisconsin: 625 MW, other state",
+    "Hibbard Renewable Energy Center: biomass, out of scope"
+   ],
+   "additions": [
+    {
+     "what": "Boswell Unit 3 gas refuel, 355 MW",
+     "plant_id": "L100000103998"
+    }
+   ],
+   "options": [
+    {
+     "what": "750 MW combined cycle plant, denied",
+     "plant_id": "L100001064650"
+    },
+    {
+     "what": "Clean Firm Plan pathways, 1,300 MW of turbines or 650 MW combined cycle",
+     "why_not": "These are options set aside by the Commission order and name no site, so no record is needed beyond the existing placeholder."
+    }
+   ]
+  },
+  "plan Otter Tail Power Company": {
+   "status": "read",
+   "documents": [
+    "https://www.businesswire.com/news/home/20260515440406/en/"
+   ],
+   "pages": 233,
+   "gas_resources": "New natural gas combustion turbine 50 MW (not sited, 2031 to 2032); Reliability study turbine 47 MW (not sited, 2031); 100 MW eight hour battery in place of the turbine 100 MW (not sited, 2031)",
+   "date": "2026-12-09",
+   "evidence": "Read the 2027-2041 plan filed May 15, 2026 in docket E017/RP-26-90 from the Commission's eFiling site: the 91 page petition, appendix C existing resources (18 pages), appendix D potential resources (12), appendix E (12), appendix F (21), appendix G (10), appendix H (50), appendix I sensitivity summary (4), appendix K (9) and appendix L reliability analysis (6). Also read the company news release. The preferred plan adds one new 50 MW natural gas combustion turbine in about 2031 to 2032, 50 MW of wind in 2035 and 50 MW of wind in 2040. The petition says the unit could be engines, aeroderivative or frame turbines and names no site. The reliability appendix models a 47 MW turbine in 2031 and compares it with a 50 MW and a 100 MW eight hour battery. Sensitivities include an oil peaker retirement in 2033 and a Big Stone exit. Existing gas and oil turbines are Astoria in South Dakota, Jamestown in North Dakota, Lake Preston in South Dakota and Solway in Minnesota.",
+   "pages_read": {
+    "petition (91 pages)": "all pages searched; read closely 6, 10, 14, 16 to 23",
+    "appendices C, D, E, F, G, H, I, K, L (142 pages)": "all pages searched; read C pages 5 and 6, D pages 4 to 9, L pages 3 to 6",
+    "news release (1 page)": "1"
+   },
+   "read_by_hand": "The petition and appendices were downloaded from the Commission's eFiling site through the real Chrome driver. The plan list had only the news release.",
+   "newer_checked": "The 2027-2041 plan is the newest. The Commission lists it as pending, with a Department of Commerce comment filed October 12, 2026.",
+   "names_checked": [
+    "Solway combustion turbine: GEM plant L100000402182, existing, 50 MW",
+    "Astoria Station, Jamestown and Lake Preston: South Dakota and North Dakota plants, other states",
+    "The new 50 MW turbine names no site, so it is a watch item, not a plant"
+   ],
+   "additions": [],
+   "options": [
+    {
+     "what": "New 50 MW natural gas combustion turbine",
+     "why_not": "The plan names no site and does not place the unit in Minnesota; it is a watch item named Otter Tail Power 2027-2041 plan combustion turbine."
+    }
+   ]
+  },
+  "plan Great River Energy": {
+   "status": "read",
+   "documents": [
+    "https://greatriverenergy.com/wp-content/uploads/2026/05/2026-2040-GRE-IRP-FINAL-4-24-2026.pdf"
+   ],
+   "pages": 133,
+   "gas_resources": "New natural gas combustion turbine with fuel oil backup 280 MW (not sited, 2031); New natural gas combustion turbine with fuel oil backup 140 MW (not sited, 2032); Sites for the reliability turbines 420 MW (not sited, 2031 to 2032); Combined cycle in the Member Look and mid load sensitivities 600 MW (not sited, not stated); Combined cycle in the high load sensitivities 1800 MW (not sited, not stated)",
+   "date": "2026-12-09",
+   "evidence": "Read the 2026-2040 plan, 70 pages, filed April 1, 2026 in docket ET2/RP-26-145, in the April 24 version at the utility's site. The April 1 version is the same length. The preferred plan, Table 2 on page 9, adds 280 MW of natural gas combustion turbines with fuel oil backup in 2031 and 140 MW in 2032, 420 MW in all. Pages 12 and 13 say the sites are not yet chosen. Table 14 on pages 50 and 51 lists 41 sensitivity plans. The combustion turbine amount runs from zero to 1,260 MW. Combined cycle appears at 600 MW in seven sensitivities, at 1,200 MW in four and at 1,800 MW in one. The Base Member Look plan was not chosen because it holds a 600 MW combined cycle plant. Table 5 on page 38 lists the existing fleet. The older 2023-2037 plan of docket ET2/RP-22-75, 63 pages, adds no fossil fuel resource and is replaced by the 2026 plan.",
+   "pages_read": {
+    "2026-2040 plan (70 pages)": "all pages read closely for resource tables; pages 9, 12, 13, 37, 38, 39, 49 to 51 read in full",
+    "2023-2037 plan (63 pages) and its appendices B and H": "all pages searched; pages 6, 11, 12, 15, 19, 30 read"
+   },
+   "read_by_hand": "Both 2026 versions loaded as text. No document needed hand reading.",
+   "newer_checked": "The 2026-2040 plan is the newest. The Commission lists it as pending. Docket ET2/RP-22-75 holds the 2023-2037 plan, its order of June 11, 2024 and later notices. It has no newer plan.",
+   "names_checked": [
+    "Cambridge, Elk River, Lakefield Junction, Pleasant Valley and St. Bonifacius: existing plants in GEM; the plan lists maximum nameplate figures that differ from GEM and were not treated as findings",
+    "Rock Lake in Pine City and Maple Lake: oil turbines of 28.5 MW each, under 50 MW, not in GEM",
+    "Arrowhead Station in Cook County: nine oil engines of 2 MW, under 50 MW, not in GEM",
+    "Spiritwood in North Dakota: other state"
+   ],
+   "additions": [],
+   "options": [
+    {
+     "what": "280 MW and 140 MW combustion turbines with fuel oil backup",
+     "why_not": "The plan says sites are still being evaluated, so there is no Minnesota site; it is a watch item named Great River Energy 2026 plan reliability combustion turbines."
+    },
+    {
+     "what": "Combined cycle options of 600 to 1,800 MW in sensitivity plans",
+     "why_not": "These are sensitivity cases that the preferred plan does not choose and they name no site."
+    }
+   ]
+  },
+  "plan Southern Minnesota Municipal Power Agency": {
+   "status": "read",
+   "documents": [
+    "https://www.lrl.mn.gov/archive/minutes/house/Lnw9_SXvn0egkDabxBDW7g.pdf"
+   ],
+   "pages": 208,
+   "gas_resources": "New conventional dual fuel generation 55 MW (Minnesota, site not named in the plan, before 2030); Five year action plan natural gas dispatchable 49 to 70 MW (Minnesota, 2028); Steele Energy Station 49 MW (Minnesota, Owatonna, not stated); Austin Energy Station 49 MW (Minnesota, Austin, not stated)",
+   "date": "2026-12-09",
+   "evidence": "Read the 2025-2039 plan filed November 26, 2024 in docket ET9/RP-24-356 (104 pages), the Department of Commerce comments of March 26, 2025 (36 pages), the agency's comments of May 29, 2025 (9 pages), the Department's supplemental comments of June 26, 2025 (12 pages), the Commission order of September 8, 2025 (47 pages) and the October 31, 2025 update of resource additions (3 pages). The preferred plan adds about 55 MW of conventional dual fuel generation and 14 MW of small diesel generators in member cities before 2030, plus 225 MW of solar and 50 MW of wind. The five year action plan says 49 MW to 70 MW of natural gas dispatchable resources. The plan names no site. The agency's own fact sheet names two 49 MW combustion turbine plants, the Steele Energy Station in Owatonna and the Austin Energy Station in Austin. Table 4-2 lists 58 member engines of about 144 MW. The Commission accepted the plan on September 8, 2025.",
+   "pages_read": {
+    "plan (104 pages)": "all pages searched; read closely 11, 13, 18, 46 to 48",
+    "Department comments and agency replies (57 pages)": "all pages searched; pages 6, 7, 16 to 20 read",
+    "order (47 pages)": "pages 1 and 6 to 9 read"
+   },
+   "read_by_hand": "The Commission's eFiling site answers scripts with a captcha. The plan was downloaded through the real Chrome driver and read as text. The agency's fact sheet on the two plants is a public document at the Minnesota Legislative Reference Library.",
+   "newer_checked": "The Commission page says the next plan is due December 1, 2027. Docket ET9/RP-24-356 holds no newer plan. The 2025-2039 plan is the newest. The earlier harvest note about a 2026 plan was a mention of other utilities' 2026 plans.",
+   "names_checked": [
+    "Steele Energy Station in Owatonna: GEM plant L100001047844, 49 MW, matches the plan's 49 MW to 70 MW addition",
+    "Austin Energy Station: 49 MW, not in GEM, watch item",
+    "Fairmont Energy Station 26 MW and Owatonna Energy Station 38.8 MW: engine plants under 50 MW each, not in GEM",
+    "Sherco Unit 3: coal, retires in 2030"
+   ],
+   "additions": [
+    {
+     "what": "Dual fuel addition of about 55 MW, matched to Steele Energy Station",
+     "plant_id": "L100001047844"
+    }
+   ],
+   "options": [
+    {
+     "what": "Austin Energy Station, 49 MW",
+     "why_not": "The agency says it is only exploring the plant and it is under 50 MW; it is a watch item named Southern Minnesota Municipal Power Agency Austin Energy Station."
+    }
+   ]
+  },
+  "plan Minnesota Municipal Power Agency": {
+   "status": "read",
+   "documents": [
+    "https://www.mmpa.org/wp-content/uploads/2025/08/2025-MMPA-IRP-FINAL-PUBLIC.pdf"
+   ],
+   "pages": 209,
+   "gas_resources": "Faribault Energy Park combustion turbine replacement about 62 summer accredited MW (Minnesota, Rice County, 2030)",
+   "date": "2026-12-09",
+   "evidence": "Read the 2025-2039 plan filed July 31, 2025 in docket ET6133/RP-25-302, 83 pages, from the agency's site and 97 pages from the Commission's site, and the April 21, 2026 order (29 pages). The preferred plan adds 435 MW of solar and 50 MW of batteries and no new gas. The plan lists three gas plants, Faribault Energy Park (263 MW summer, 293 MW winter), Minnesota River Station in Chaska (44 MW) and Shakopee Energy Park (46 MW of engines). Section 10 on page 38 commits to replacing the Faribault combustion turbine with a hydrogen ready unit by 2030, which adds 61.8 MW of summer accredited capacity. Pages 48 to 58 show that batteries are the preferred new capacity and that a combustion turbine was the lowest cost only at low capacity factors.",
+   "pages_read": {
+    "plan (83 pages, agency copy)": "all pages read for resource sections; pages 36 to 41, 48 to 58, 62, 67 read in full",
+    "plan (97 pages, Commission copy) and order (29 pages)": "all pages searched"
+   },
+   "read_by_hand": "Both plan copies loaded as text. No document needed hand reading.",
+   "newer_checked": "The 2025-2039 plan is the newest. The Commission page lists the compliance filing due August 1, 2029 and the next plan due August 1, 2031.",
+   "names_checked": [
+    "Faribault Energy Park: GEM plant L100000402093, existing, the combustion turbine replacement is a planned upgrade",
+    "Minnesota River Station in Chaska: GEM plant L100001047810, plan says 44 MW, GEM says 49 MW",
+    "Shakopee Energy Park: GEM plant L100001047812, plan says 46 MW, GEM says 46.5 MW",
+    "The Chaska Energy Park proposed in 2016 is the Minnesota River Station site, already in GEM"
+   ],
+   "additions": [
+    {
+     "what": "Faribault Energy Park combustion turbine replacement",
+     "plant_id": "L100000402093"
+    }
+   ],
+   "options": []
+  },
+  "plan Missouri River Energy Services": {
+   "status": "read",
+   "documents": [
+    "https://web.archive.org/web/20251208125753/https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/Application.pdf"
+   ],
+   "pages": 543,
+   "gas_resources": "Toronto Power Plant 142 MW (South Dakota, Deuel County, late 2029); Municipal diesel generators in Minnesota 39.7 MW (Minnesota, not stated)",
+   "date": "2026-12-09",
+   "evidence": "Read the 2026 plan filed July 1, 2026 in docket ET10/RP-26-241, 465 pages, from the Commission's eFiling site, and the North Dakota copy of 19 pages. The plan assumes one new gas plant in every scenario, the Toronto Power Plant, a 142 MW combustion turbine plant with fuel oil backup, owned by the Western Minnesota Municipal Power Agency and run by MRES, in service in late 2029. The plan does not say where it is. The South Dakota Public Utilities Commission permit application in docket EL25-028 places it near Toronto in Deuel County, South Dakota. The plan also lists diesel generators for emergency use at member cities, 11 MW in Marshall, 12.6 MW in Detroit Lakes, 10.7 MW in Willmar and 5.4 MW in Luverne in Minnesota, and Exira Station, a 140 MW plant in Iowa, and Watertown, a 55 MW plant in South Dakota. The Department of Commerce comments of November 2, 2026 (54 pages) were searched.",
+   "pages_read": {
+    "plan (465 pages)": "all pages searched; pages 17, 18, 26 to 28, 31, 33, 35, 98, 102 to 104 read in full",
+    "North Dakota copy (19 pages), Department comments (54 pages), MRES comments (5 pages)": "all pages searched"
+   },
+   "read_by_hand": "The plan was downloaded through the real Chrome driver and read as text.",
+   "newer_checked": "The 2026 plan is the newest. The Commission lists it as pending with comments filed in October and November 2026.",
+   "names_checked": [
+    "Toronto Power Plant: Deuel County, South Dakota, not Minnesota; no GEM record is needed in the Minnesota batch",
+    "Municipal diesel generators in Marshall, Detroit Lakes, Willmar and Luverne: under 50 MW in total, not in GEM",
+    "Exira in Iowa and Watertown in South Dakota: other states"
+   ],
+   "additions": [],
+   "options": [
+    {
+     "what": "Toronto Power Plant, 142 MW",
+     "why_not": "The plant is in Deuel County, South Dakota, under South Dakota permit docket EL25-028, so it belongs to the South Dakota tracker scope and not Minnesota."
+    }
+   ]
+  },
+  "plan Dairyland Power Cooperative": {
+   "status": "read",
+   "documents": [],
+   "pages": 37,
+   "gas_resources": "Nemadji Trail Energy Center combined cycle, 50 percent share 625 MW (Wisconsin, Superior, not stated)",
+   "date": "2026-12-09",
+   "evidence": "Read the 2025 optional plan filed June 26, 2025 in docket ET3/RP-25-271 (18 pages) and the earlier optional reports of dockets ET3/RP-22-313 (13 pages), ET3/RP-23-259 (19 pages) and ET3/RP-24-233 (19 pages). The cooperative owns Elk Mound (68 MW) and RockGen (447 MW), both in Wisconsin, and buys 2 MW from a gas engine. It names no new gas plant in Minnesota. It shares 50 percent of the 625 MW Nemadji Trail Energy Center combined cycle project in Superior, Wisconsin, with Basin Electric and Minnesota Power. The Commission closed the docket on June 30, 2026.",
+   "pages_read": {
+    "2025 plan (18 pages)": "all pages read; pages 10, 12 and 18 in full",
+    "2022, 2023 and 2024 reports (13, 19, 19 pages)": "all pages searched"
+   },
+   "read_by_hand": "The Commission's eFiling site answers scripts with a captcha. The documents were downloaded through the real Chrome driver and read as text.",
+   "newer_checked": "The 2025 report is the newest. The Commission page lists the plan as completed with the order of June 30, 2026 and gives no next date. Dockets ET3/RP-22-313, ET3/RP-23-259 and ET3/RP-24-233 hold the earlier annual reports and were closed on June 30, 2026.",
+   "names_checked": [
+    "Nemadji Trail Energy Center in Superior, Wisconsin: 625 MW, other state",
+    "Elk Mound and RockGen in Wisconsin: other state"
+   ],
+   "additions": [],
+   "options": [
+    {
+     "what": "Nemadji Trail Energy Center, 625 MW, 50 percent share",
+     "why_not": "The plant is in Superior, Wisconsin, so it belongs to the Wisconsin scope and not Minnesota."
+    }
+   ]
+  },
+  "plan Basin Electric Power Cooperative": {
+   "status": "read",
+   "documents": [],
+   "pages": 361,
+   "gas_resources": "Simple cycle natural gas project in an expedited study 250 MW (South Dakota, Brookings County, not stated); Statement that no Minnesota generation is planned 0 MW (Minnesota, not stated)",
+   "date": "2026-12-09",
+   "evidence": "Read the interim optional plan filed June 25, 2026 in docket ET6125/RP-25-266 (127 pages), the June 27, 2025 filing (98 pages), the Commission's order of November 13, 2025 (10 pages), and the older optional reports of 2022 (41 pages read by text recognition), 2023 (41 pages) and 2024 (126 pages) in docket ET6125/RP-22-311. Every version says the same on page 8: Basin is not planning to build any generation in Minnesota. Its Minnesota gas assets are a purchase of 245 to 262 MW from the LSP Cottage Grove plant and an 11 MW Pine Lake plant. New gas is in other states, a 250 MW simple cycle project in Brookings County, South Dakota, two engines and turbines at Pioneer in North Dakota, the Bison Generation Station in North Dakota, and a 30 percent share of the Nemadji Trail project in Wisconsin.",
+   "pages_read": {
+    "interim plan, June 2026 (127 pages)": "all pages searched; pages 5 to 8, 12 and 13 read in full",
+    "June 2025 filing (98 pages) and order (10 pages)": "all pages searched",
+    "2022, 2023 and 2024 reports (41, 41, 126 pages)": "all pages searched; the 2022 filing had no text layer and was read by text recognition"
+   },
+   "read_by_hand": "The Commission's eFiling site answers scripts with a captcha. The documents were downloaded through the real Chrome driver. The 2022 filing is an image and was read by text recognition.",
+   "newer_checked": "The interim plan of June 25, 2026 is the newest. The Commission page says the first full plan is due October 1, 2027.",
+   "names_checked": [
+    "LSP Cottage Grove: GEM plant L100000401675, a power purchase, not a Basin plant",
+    "Pine Lake in Minnesota, 11 MW: under 50 MW, not in GEM",
+    "Pioneer, Bison, Brookings County project and Nemadji Trail: other states"
+   ],
+   "additions": [],
+   "options": [
+    {
+     "what": "250 MW simple cycle in Brookings County",
+     "why_not": "The project is in South Dakota, and the plan says Basin is not planning any generation in Minnesota."
+    }
+   ]
+  },
+  "plan Minnkota Power Cooperative / Northern Municipal Power Agency": {
+   "status": "read",
+   "documents": [],
+   "pages": 336,
+   "gas_resources": "Potential natural gas generation not stated MW (North Dakota, not stated)",
+   "date": "2026-12-09",
+   "evidence": "Read the 2026-2040 plan filed December 1, 2025 in docket ET6/RP-25-417 (247 pages), the Department of Commerce comments of July 6, 2026 (33 pages) and September 28, 2026 (11 pages), the briefing papers of October 22, 2026 (32 pages) and the Commission order of October 27, 2026 (13 pages). The cooperative owns no gas plants. It studies new natural gas generation in North Dakota, tied to a gas pipeline from the Bakken, and the order of October 27, 2026 accepted the plan and said a later plan should size and type the gas. The plan names no site in Minnesota. The newer plan flagged by the script is this plan itself, a December 2025 filing called the 2026-2040 plan.",
+   "pages_read": {
+    "plan (247 pages)": "all pages searched; pages 15 to 18, 23 and 25 read in full",
+    "comments, briefing papers and order (89 pages)": "all pages searched; order pages 1 to 4, 8 and 9 read"
+   },
+   "read_by_hand": "The Commission's eFiling site answers scripts with a captcha. The documents were downloaded through the real Chrome driver and read as text.",
+   "newer_checked": "The December 2025 filing is the newest and the Commission accepted it on October 22, 2026. The next plan is due December 3, 2029.",
+   "names_checked": [
+    "Coyote Station in North Dakota: coal, other state",
+    "Natural gas development in North Dakota: other state"
+   ],
+   "additions": [],
+   "options": [
+    {
+     "what": "Possible natural gas generation",
+     "why_not": "The plan studies gas only in North Dakota and gives no size or site."
+    }
+   ]
+  },
+  "plan Minnesota Public Utilities Commission": {
+   "status": "read",
+   "documents": [
+    "https://mn.gov/puc/activities/economic-analysis/planning/irp/"
+   ],
+   "pages": 1,
+   "gas_resources": "None named.",
+   "date": "2026-12-09",
+   "evidence": "The Minnesota PUC row on the US IRPs tab is the regulator, not a utility. The Commission's resource plan status page was opened through the real Chrome driver on 2026-12-09 and was read in full. It lists each utility's docket and whether the plan is pending or complete. The page agrees with the plan list: Xcel Energy 24-67 complete with the next plan expected in November 2026 in docket 26-212, Minnesota Power 25-127 decided on September 10, 2026, Otter Tail 26-90 pending, Great River Energy 26-145 pending, SMMPA 24-356 complete, MMPA 25-302 complete, MRES 26-241 pending, Dairyland 25-271 complete, Basin 25-266 interim plan pending, and Minnkota 25-417 pending.",
+   "pages_read": {
+    "status page (1 page)": "read in full"
+   },
+   "read_by_hand": "The status page sits behind a captcha for scripts. It was read through the real Chrome driver.",
+   "newer_checked": "No plan on the status page is newer than the plans read for each utility.",
+   "names_checked": [
+    "No generation resource is named on the status page"
+   ],
+   "additions": [],
+   "options": []
+  }
+ },
+ "dedup": {
+  "us-mn:new:tract-farmington-technology-park-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Searched the unfiltered export for Farmington and Dakota County. The nearby GEM plants are Black Dog in Burnsville, Inver Hills in Inver Grove Heights, Flint Hills Pine Bend and Blue Lake in Shakopee. None is a data center or sits on the Farmington site. No other add in this part file is in Dakota County. The merge also checked the Tract Cannon Falls watch item in Goodhue County; it is a separate 251 acre site about 25 km away."
+  },
+  "us-mn:new:new-ulm-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "The unfiltered export has no plant named New Ulm and no gas or oil plant in Brown County. The nearest GEM Minnesota plants are Minnesota River power station (Carver County, about 70 km) and Lakefield Junction (Martin County, about 90 km). No other add in this batch is in Brown County. The duplicate check found a gem.wiki page named New Ulm Power Plant. Opened to detect, not cited: it sits in the category Coal plants cancelled in 2011, so it is a cancelled coal proposal, not this operating gas and oil plant. No row of any fuel in the unfiltered export names New Ulm."
+  }
+ }
+}

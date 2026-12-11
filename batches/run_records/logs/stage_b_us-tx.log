@@ -1,0 +1,105 @@
+### 09:10:59 python worklist.py --state Texas --all
+  priority 1: 210
+  priority 2: 3
+  priority 3: 7
+  priority 4: 35
+  priority 5: 304
+  priority 9: 46
+### exit 0 09:11:00
+### 09:11:00 python validation_report.py --state Texas
+state: Texas  plants: 256  with errors: 128
+fix: 212  person: 2  exception (ignored, coal-only): 59
+wrote work/validation_us-texas.json
+wrote work/validation_us-texas.md
+### exit 0 09:11:06
+### 09:11:06 python no_tracker.py --state Texas
+Texas: 0 unit(s) with no tracker. Wrote no_tracker_us-texas.json and no_tracker_us-texas.md in work/.
+### exit 0 09:11:10
+### 09:11:10 python assigned_comments.py --state Texas
+state: Texas  threads: 12  open: 0
+wrote work/comments_us-texas.json
+wrote work/comments_us-texas.md
+### exit 0 09:11:10
+### 09:11:10 python match_ids.py --state Texas
+state: Texas  plants: 281  EIA file: october_generator2026.xlsx  EIP tab: EIP 07/28/26 data filtered
+tasks: 119  ids to add: 9  sheet fills: 3 SC / 4 EIP  leads: 41  problems: 16
+wrote work/ids_us-texas.json
+wrote work/ids_us-texas.md
+### exit 0 09:11:45
+### 09:11:45 python irp_sheet.py --state Texas --save-json ../work/irp_tab.json
+Texas: 1 utility row(s), 11 GEM plant(s) matched, 3 plant task(s), 4 unit(s) with the IRP box ticked. Wrote work/irp_us-texas.json and work/irp_us-texas.md
+  CPS Energy (Vision 2027 Generation Plan): Arthur Von Rosenberg power station, Barney M Davis power station, CPS Energy IRP 2023 power station 1, CPS Energy IRP 2023 power station 2, J. K. Spruce Station, Laredo power station, Leon Creek power station, Nueces Bay power station, O W Sommers power station, Rio Nogales power project, V H Braunig power station
+### exit 0 09:11:49
+### 09:11:49 python captive_lng.py --state Texas
+  Q Freeport LNG Terminal (T100000130224): no GEM plant matched
+  Q Golden Pass LNG Terminal (T100000130227) [mechanical drive only]: no GEM plant matched
+  Q Port Arthur LNG Terminal (T100000130237): no GEM plant matched
+  Q Rio Grande LNG Terminal (T100000130239) [mechanical drive only]: no GEM plant matched
+  Q ST LNG FLNG Terminal (T100001061236): no GEM plant matched
+  X Port Pelican LNG Terminal (T100000130647): no GEM plant matched
+### exit 0 09:12:00
+### 09:12:00 python location_candidates.py --state Texas
+281 plants checked, 45 candidates; wrote work/location_us-tx.json and .md
+### exit 0 09:12:42
+### 09:12:42 python pull_queues.py --state TX
+[queues]   Wise County power station: 1
+[queues]   Wolf Hollow I power station: 0
+[queues]   Wolf Hollow II power station: 0
+[queues]   Wolf Hollow III power station: 1
+[queues]   Woodrow Data Center power station: 1
+[queues]   Xenergy Monahans 1 power station: 4
+### exit 0 09:13:05
+### 09:13:05 python irp_plans.py --state TX
+Southwestern Electric Power Company: 3 of 4 documents read, 201 gas lines, 0 named sites not in GEM, NEWER PLAN HINT
+Austin Energy: 2 of 2 documents read, 116 gas lines, 0 named sites not in GEM
+CPS Energy: 4 of 5 documents read, 14 gas lines, 0 named sites not in GEM
+Electric Reliability Council of Texas (system planner): 6 of 6 documents read, 1782 gas lines, 0 named sites not in GEM, OVERDUE
+Southwest Power Pool (system planner): 2 of 2 documents read, 8 gas lines, 0 named sites not in GEM, OVERDUE
+Wrote batches/us-tx/harvest/irp_plans.json and .md
+### exit 0 09:14:37
+### 09:14:37 python check_existing_links.py --state Texas
+  checked 475/511
+  checked 500/511
+distinct URLs: 511  live: 339  blocked: 1  unclear: 7  dead: 164 (verified snapshot: 36, without: 128)
+staged 152 saved-copy record(s) (0 already there) in batches/us-tx/staging/staged_updates.json
+wrote batches/us-tx/existing_links.json
+wrote batches/us-tx/existing_links.md
+### exit 0 11:11:38
+### 09:12:42 harvest_permits start
+Central Registry open data: 153821 records
+https://www.tceq.texas.gov/assets/public/comm_exec/permits/permit-datatables.html: read the Wayback copy https://web.archive.org/web/20251223155008id_/https://www.tceq.texas.gov/assets/public/comm_exec/permits/permit-datatables.html
+https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/nsr-pending-permits.html: read the Wayback copy https://web.archive.org/web/20261129035600id_/https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/nsr-pending-permits.html
+TCEQ pending lists: 415 records
+ECHO: 184 records
+### 13:45:53 harvest_permits exit 143
+[harvest-tx-psc] (11/2855) 57524: DELEGATION RELATED TO REPRESENTATION IN PUBLIC INFORMATION ACT APPEALS; 5 documents
+[harvest-tx-psc] (12/2855) 57566: REQUEST FOR PROPOSALS TO PROVIDE THE TEXAS ENERGY FUND FINANCIAL MANAG; 5 documents
+[harvest-tx-psc] (13/2855) 57830: TEXAS ENERGY FUND "GRANTS FOR FACILITIES OUTSIDE OF THE ERCOT REGION" ; 20 documents
+[harvest-tx-psc] (14/2855) 57937: TEXAS ENERGY FUND COMPLETION BONUS GRANT PROGRAM REPORTS AND FILINGS; 15 documents
+[harvest-tx-psc] (15/2855) 58492: TEXAS ENERGY FUND GRANTS FOR FACILITIES OUTSIDE OF THE ERCOT REGION RE; 16 documents
+[harvest-tx-psc] (16/2855) 58635: PUC Request for Information Regarding Texas Energy Fund Texas Backup P; 20 documents
+### 09:18:42 harvest_psc exit 143
+### 12:12:53 harvest_psc restart
+### 09:12:42 harvest_local start
+[harvest-tx-local] comptroller-313: 689 applications listed, 40 name a power or data center project, a plant or a lead
+[harvest-tx-local] comptroller-jeti: 26 applications listed, 6 name a power or data center project, a plant or a lead
+[harvest-tx-local] ector: 75 documents listed since 2024-01-01, 75 read (2 by OCR)
+### 09:16:21 harvest_local exit 143
+### 12:12:53 harvest_local restart
+### 13:00:21 harvest_local exit 0
+### 13:45:53 python data_center_fleets.py --state Texas
+no facilities.json for us-tx: read the harvest markdown lists (0 candidates)
+Texas: 51 sites, threshold 50 MW: in_gem 51
+wrote scopes/us-tx/work/permits/_data_centers.json
+wrote scopes/us-tx/work/permits/_data_centers.md
+### exit 0 13:45:53
+### 13:45:53 python access_check.py --scope us-tx
+| tceq-records-online | NO | curl | 000 | html | 0 | PERSON: TCEQ announced a cyber incident (its temporary homepage, checked 2026-12-10) and this host timed out or answered 404 from every route tried (fetch ladder, Chrome render, host variants, Wayback). The harvester reads the newest Wayback copy and the Central Registry open data on data.texas.gov instead. When TCEQ restores the system, rerun scopes/us-tx/harvest_permits.py; until then a person with the TCEQ Central Registry or Records Online open (or a call to the regional office, 512-239-1000) checks any plant whose air permit is only on this system. |
+| tceq-registry-open-data | yes | curl | 200 | json | 4760 |  |
+| tceq-titlev-pending | yes | curl | 200 | html | 102078 |  |
+
+Samples are under the scope's work folder (`access/`), never committed. A NO with no PERSON line blocks the batch: fix the route (fetch.py --render, a harvester, the real document's address) and run the check again.
+
+### exit 0 13:50:52
+### STAGE B DONE 13:50:52
+batches/run_records/logs/baird_stage_b.sh:34: unmatched "

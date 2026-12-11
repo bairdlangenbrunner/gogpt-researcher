@@ -1,0 +1,365 @@
+{
+ "meta": {
+  "task": "oh-plans",
+  "model": "claude-sonnet-5-5",
+  "generated": "2026-12-10T14:13:36-05:00",
+  "done": true,
+  "urls_attempted": 23,
+  "urls_verified": 23,
+  "searched": [
+   "Read the PJM 2026 load forecast report, supplement and AEP documentation; no gas or oil plant is named.",
+   "Read the PJM 2025 transmission plan Ohio state report and the Ohio parts of the main report and Window 1 report; only Ohio gas queue totals appear.",
+   "Read the Kentucky Commission staff report on the Duke Energy Kentucky 2024 plan; Woodsdale is unchanged and the only new gas is at East Bend, Kentucky.",
+   "Read the Duke Energy Indiana 2024 plan summary and searched Volume II; new gas is only in Indiana.",
+   "Read two Buckeye Power slide decks; a combined cycle or turbine is only a ten-year possibility.",
+   "Read the AMP 2025 annual report, its PJM proposal summary and a planning consultant press release; no plan is published yet.",
+   "Searched the City of Hamilton site and the web; no resource plan exists.",
+   "Read the AEP Ohio security plan company page and press story; no generation is named."
+  ],
+  "irp_summary": {
+   "PJM Interconnection": "The 2026 load forecast is demand only and names no gas or oil plant; nothing was staged.",
+   "PJM Interconnection (transmission plan)": "The 2025 transmission plan gives Ohio gas queue totals (4 projects with agreements, 56 under study) but no project names; nothing was staged and the next plan is due in January 2027.",
+   "Duke Energy Kentucky": "The 2024 plan keeps Woodsdale in Ohio at 564 MW and adds a 664 MW combined cycle at East Bend, Kentucky, in 2039; nothing was staged for Ohio and the next plan is due in 2027.",
+   "Duke Energy Indiana": "The 2024 plan adds three combined cycles at Cayuga and Gibson in Indiana and names no Ohio site, so nothing was staged for Ohio; the next plan is due in 2027.",
+   "Buckeye Power": "Buckeye Power commits to no new unit but expects a combined cycle or turbine within ten years; one watch item was staged and one owner question was written for Mone.",
+   "American Municipal Power": "AMP has published no resource plan and names no new gas unit; its member plans are under way with a consultant chosen in January 2026.",
+   "City of Hamilton": "Hamilton publishes no resource plan; it owns its electric utility and shares hydro plants with AMP.",
+   "AEP Ohio": "AEP Ohio owns no generation and its Electric Security Plan V (June 2024 to May 2028) names no generating plant."
+  }
+ },
+ "newplants": [],
+ "newunits": [],
+ "monitor": [
+  {
+   "plant_name": "Buckeye Power new combined cycle or combustion turbine",
+   "gem_plant_id": "",
+   "watch_case": "not_committed",
+   "recheck_by": "2027-06",
+   "monitor_kind": "new_to_tracker",
+   "irp": true,
+   "owner": "Buckeye Power Inc",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://ohioec.org/sites/default/files/2026-02/Grooms%20Charging%20Ahead%20with%20Q%26A%202.10.26.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://ohioec.org/sites/default/files/2026-02/Grooms%20Charging%20Ahead%20with%20Q%26A%202.10.26.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Page 7: \"10 years: Likely CC/CT: Build / Buy / PPA\"; also \"Several companies are developing new generation (CC) in the PJM region and desire to partner with OEC\"."
+    }
+   ],
+   "researcher_notes": "Buckeye Power presented a possible new combined cycle or combustion turbine within ten years. No site, size or year is given and the board has not chosen it. A February 2026 cooperative conference deck, page 7. Look again after the next Buckeye Power board or conference update."
+  }
+ ],
+ "qa": [
+  {
+   "gem_plant_id": "L100000401756",
+   "plant_name": "Robert P Mone Plant",
+   "concern_type": "owner",
+   "question": "Should the owner of Robert P Mone Plant and of Greenville Electric generating station be checked against Buckeye Power, which presents both plants as its own generation?",
+   "finding": "GEM lists Mone with National Power Cooperative Inc as owner (three units, 594 MW) and Greenville with Buckeye Power Inc (four units, 236 MW). A February 2026 Buckeye Power slide deck names Mone and Greenville together as 650 MW of natural gas.",
+   "recommendation": "Open the Mone owner record and confirm whether National Power Cooperative is a Buckeye Power subsidiary, then keep or add Buckeye Power as owner and leave the 594 MW capacity alone unless a nameplate source says otherwise.",
+   "researcher_notes": "The deck is the Ohio Electric Cooperatives winter conference deck, page 2 lists Natural Gas (650 MW) with Mone in Van Wert County and Greenville in Darke County. The 650 MW figure is lower than GEM and is probably a summer rating, so it is not used as a capacity change.",
+   "refs": [
+    "https://ohioec.org/sites/default/files/2026-02/Grooms%20Charging%20Ahead%20with%20Q%26A%202.10.26.pdf"
+   ],
+   "verifications": [
+    {
+     "url": "https://ohioec.org/sites/default/files/2026-02/Grooms%20Charging%20Ahead%20with%20Q%26A%202.10.26.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Winter conference statewide deck, page 2, the line \"Natural Gas (650 MW)\" with Mone and Greenville listed under it."
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "sources": {
+   "pjm-load": {
+    "status": "searched",
+    "how": "Read the load forecast report, supplement and AEP documentation from start to end through downloaded text.",
+    "found": "A demand forecast only. It names no gas or oil plant or addition. AEP Ohio adds about 11.1 GW of data center load from 2031.",
+    "read": [
+     "https://www.pjm.com/-/media/DotCom/library/reports-notices/load-forecast/2026-load-report.pdf",
+     "https://www.pjm.com/-/media/DotCom/planning/res-adeq/load-forecast/load-forecast-supplement-2026.pdf",
+     "https://www.pjm.com/-/media/DotCom/planning/res-adeq/load-forecast/aep-documentation.ashx",
+     "scopes/us-oh/work/irp/pjm/1.txt"
+    ],
+    "date": "2026-12-10"
+   },
+   "pjm-rtep-ohio": {
+    "status": "searched",
+    "how": "Read the Ohio state report in full and the Ohio sections of the main plan and Window 1 report.",
+    "found": "Ohio gas queue totals only: 4 projects with agreements (8.5 GW) and 56 under study (41.8 GW). No named generation project.",
+    "read": [
+     "https://www.pjm.com/-/media/DotCom/library/reports-notices/state-specific-reports/2025/ohio.pdf",
+     "https://www.pjm.com/-/media/DotCom/library/reports-notices/2025-rtep/2025-rtep-report.pdf",
+     "https://www.pjm.com/-/media/DotCom/committees-groups/committees/teac/2026/20260106/20260106-2025-rtep-window-1-reliability-analysis-report.pdf"
+    ],
+    "date": "2026-12-10"
+   },
+   "duke-ky-irp": {
+    "status": "searched",
+    "how": "Read the whole Kentucky Commission staff report on the 2024 plan, checking every portfolio for Woodsdale.",
+    "found": "Woodsdale stays at 564 MW through 2040. The only new gas is a 664 MW combined cycle at East Bend, Kentucky, in 2039.",
+    "read": [
+     "https://psc.ky.gov/order_vault/Orders_2025/202400197_04072025.pdf"
+    ],
+    "date": "2026-12-10"
+   },
+   "duke-in-irp": {
+    "status": "searched",
+    "how": "Read the executive summary in full and searched Volume II for Ohio and Madison.",
+    "found": "New gas is at Cayuga (two 719 MW units) and Gibson (1,438 MW) in Indiana. No Ohio site. No newer plan is listed.",
+    "read": [
+     "https://in.gov/iurc/files/2024-dei-irp-executive-summary.pdf",
+     "https://www.in.gov/iurc/files/2024-IRP-Attachments-Volume-II.pdf",
+     "https://www.in.gov/iurc/energy-division/electricity-industry/integrated-resource-plans/"
+    ],
+    "date": "2026-12-10"
+   },
+   "buckeye-plan": {
+    "status": "searched",
+    "how": "Read both slide decks in full.",
+    "found": "No committed unit. A new combined cycle or combustion turbine is likely within ten years by build, buy or purchase agreement. Existing gas is 650 MW.",
+    "read": [
+     "https://ohioec.org/sites/default/files/2026-02/Kevin_Resouce%20Planning_Winter_Conferece_26.pdf",
+     "https://ohioec.org/sites/default/files/2026-02/Grooms%20Charging%20Ahead%20with%20Q%26A%202.10.26.pdf"
+    ],
+    "date": "2026-12-10"
+   },
+   "amp-plan": {
+    "status": "searched",
+    "how": "Read the annual report, the PJM proposal summary and the planning consultant press release; searched the web for a published plan.",
+    "found": "No plan is published and no new gas unit is named. The existing Fremont Energy Center is covered on page 8.",
+    "read": [
+     "https://www.amppartners.org/wp-content/uploads/2026/07/AMP-2025-Annual-Report.pdf",
+     "https://www.pjm.com/-/media/DotCom/committees-groups/cifp-rbp/2026/20260630/20260630-item-02d---american-municipal-power---cm-and-rbp---executive-summary.pdf",
+     "https://www.utilitydive.com/press-release/20260120-ascend-analytics-selected-by-amp-to-support-integrated-resource-planning-ne/"
+    ],
+    "date": "2026-12-10"
+   }
+  },
+  "irp_plans": {
+   "plan PJM Interconnection": {
+    "evidence": "Read the 2026 load forecast report (37 pages), its supplement (62 pages) and the AEP documentation (5 pages) from start to end. It is a demand forecast with no resource portfolios and names no gas or oil plant. The AEP documentation says AEP Ohio added about 11.1 GW of data center load for 2031 to 2035.",
+    "pages": "Report pages 1 to 37, supplement pages 1 to 62, AEP documentation pages 1 to 5. Forecast scenarios are in the report; there are no generation portfolios.",
+    "additions": [],
+    "options": []
+   },
+   "plan PJM Interconnection (transmission plan)": {
+    "evidence": "Read the Ohio state report (36 pages) in full and the Ohio parts of the 362 page 2025 transmission plan and the 180 page Window 1 analysis. They name no gas plant for Ohio. The Ohio queue shows 4 gas projects with agreements (8.5 GW) and 56 under study (41.8 GW) on page 11 of the state report, and 92 gas requests (27,985.5 MW) in Table 6.44 on page 227 of the main report, with no project names.",
+    "pages": "State report pages 1 to 36 (gas queue on pages 9 to 12), main report pages 226 and 227, Window 1 recommended proposals pages 118 to 121 (transmission only).",
+    "additions": [],
+    "options": [
+     {
+      "what": "Ohio gas interconnection queue totals",
+      "why_not": "The plan lists only counts and megawatts by fuel with no project names; named queue entries are answered under the queue answers of the batch."
+     }
+    ]
+   },
+   "plan Duke Energy Kentucky": {
+    "evidence": "Read the 47 page Kentucky Commission staff report on the 2024 plan from start to end. The preferred portfolio keeps the 564 MW Woodsdale gas turbines in Ohio unchanged through 2040 and adds one 664 MW combined cycle at East Bend, Kentucky, in 2039. The 17 alternate portfolios vary only East Bend. GEM lists Woodsdale as six 95 MW units (570 MW); the plan states 564 MW.",
+    "pages": "Staff report pages 6 and 7 (existing resources), 25 to 27 (resources considered), 32 to 35 (portfolios and preferred table on page 34), 36 to 45 (comments and recommendations).",
+    "additions": [],
+    "options": [
+     {
+      "what": "East Bend 1x1 combined cycle, 664 MW, 2039",
+      "plant_id": "L100000103938",
+      "why_not": "East Bend is in Boone County, Kentucky, outside Ohio; the Kentucky batch holds it."
+     },
+     {
+      "what": "Woodsdale combustion turbines, 564 MW unchanged",
+      "plant_id": "L100000401880",
+      "why_not": "No change to status, capacity or year; the plan rounds the summer rating."
+     }
+    ],
+    "newer_checked": "Checked the commission order vault address of the staff report on December 10, 2026; the 2024 plan (case 2024-00197) is the newest found, with the next plan due in 2027."
+   },
+   "plan Duke Energy Indiana": {
+    "evidence": "Read the 20 page executive summary in full and searched the 663 page Volume II for every gas, oil, Ohio and Madison mention. The preferred Blend 2 adds two 719 MW combined cycles at Cayuga in 2030 and 2031 and a 1,438 MW combined cycle at Gibson in 2032, all in Indiana. Nothing in the plan names an Ohio site.",
+    "pages": "Executive summary pages 4 to 6, 9 to 10, 12 to 16 and 19; Volume II tables of generation strategies and the Wheatland and Noblesville tables.",
+    "additions": [],
+    "options": [
+     {
+      "what": "Cayuga two 1x1 combined cycles 719 MW each, Gibson 2x1 combined cycle 1,438 MW",
+      "why_not": "These sites are in Indiana, outside Ohio."
+     },
+     {
+      "what": "Madison power station, Butler County, Ohio, owner Duke Energy Indiana in GEM",
+      "plant_id": "L100000401877",
+      "why_not": "Page 5 of the summary labels Madison on its map without capacity; the plan changes nothing about it."
+     }
+    ],
+    "newer_checked": "Opened the Indiana commission plan page on December 10, 2026. Its mentions of 2025 and 2026 are comment filings on the 2024 plan; no newer Duke Energy Indiana plan is listed. The next plan is due in 2027.",
+    "names_checked": "Madison is the only site name that matches an Ohio GEM plant. It appears on the map on page 5 with no table."
+   },
+   "plan Buckeye Power": {
+    "evidence": "Read both decks in full (30 slides and 13 slides). Buckeye names no new unit. Page 7 of the second deck says the next ten years are likely a new combined cycle or combustion turbine by build, buy or purchase agreement, and that several companies want to partner on combined cycle plants in PJM. Existing gas is Mone and Greenville at 650 MW.",
+    "pages": "First deck slides 1 to 30 (options on 21 to 24, timing on 27); second deck pages 1 to 13 (generation on pages 2 and 7).",
+    "additions": [],
+    "options": [
+     {
+      "what": "Possible new Buckeye combined cycle or combustion turbine",
+      "why_not": "No site, size, year or Ohio location is given, so it goes on the watch list as an option the board has not chosen."
+     }
+    ]
+   },
+   "plan American Municipal Power": {
+    "evidence": "Read the 19 page annual report and the 4 page PJM proposal summary in full. No new gas unit is named. The report covers the existing Fremont Energy Center, hydro, a Michigan peaking project, a 20 MW site in Lebanon and the start of member resource plans with a consultant.",
+    "pages": "Annual report pages 3, 7, 8, 9 and the rest; proposal summary pages 1 to 4.",
+    "additions": [],
+    "options": [],
+    "newer_checked": "Searched the AMP site and the web on December 10, 2026 for a published integrated resource plan; none is out. The consultant was chosen in January 2026 and the plan is under way."
+   },
+   "plan City of Hamilton (Ohio) electric utility": {
+    "evidence": "Opened the city utilities page and searched the web for a resource plan, council action or a new city gas plant. None was found. The city owns its electric utility and takes power from the Meldahl and Greenup hydro plants through AMP.",
+    "pages": "Utilities page of the city site; web search of December 10, 2026.",
+    "additions": [],
+    "options": []
+   },
+   "plan Ohio Power Company (AEP Ohio)": {
+    "evidence": "Read the company page on the plan and a trade press story on its approval. The plan runs June 2024 to May 2028, funds over $1.5 billion of distribution work and the standard service auction, and names no generating plant. The commission order in case 23-23-EL-SSO was not opened because it sits in the commission portal.",
+    "pages": "Company page on Electric Security Plan V and the April 15, 2024 press story.",
+    "additions": [],
+    "options": []
+   }
+  }
+ },
+ "source_log": [
+  {
+   "url": "https://www.pjm.com/-/media/DotCom/library/reports-notices/load-forecast/2026-load-report.pdf",
+   "used_for": [
+    "plan read"
+   ],
+   "outcome": "verified",
+   "note": "Opened and verified with url_verifier.py on 2026-12-10."
+  },
+  {
+   "url": "https://www.pjm.com/-/media/DotCom/planning/res-adeq/load-forecast/aep-documentation.ashx",
+   "used_for": [
+    "plan read"
+   ],
+   "outcome": "verified",
+   "note": "Opened and verified with url_verifier.py on 2026-12-10."
+  },
+  {
+   "url": "https://www.pjm.com/-/media/DotCom/library/reports-notices/2025-rtep/2025-rtep-report.pdf",
+   "used_for": [
+    "plan read"
+   ],
+   "outcome": "verified",
+   "note": "Opened and verified with url_verifier.py on 2026-12-10."
+  },
+  {
+   "url": "https://www.pjm.com/-/media/DotCom/library/reports-notices/state-specific-reports/2025/ohio.pdf",
+   "used_for": [
+    "plan read"
+   ],
+   "outcome": "verified",
+   "note": "Opened and verified with url_verifier.py on 2026-12-10."
+  },
+  {
+   "url": "https://psc.ky.gov/order_vault/Orders_2025/202400197_04072025.pdf",
+   "used_for": [
+    "plan read"
+   ],
+   "outcome": "verified",
+   "note": "Opened and verified with url_verifier.py on 2026-12-10."
+  },
+  {
+   "url": "https://in.gov/iurc/files/2024-dei-irp-executive-summary.pdf",
+   "used_for": [
+    "plan read"
+   ],
+   "outcome": "verified",
+   "note": "Opened and verified with url_verifier.py on 2026-12-10."
+  },
+  {
+   "url": "https://ohioec.org/sites/default/files/2026-02/Kevin_Resouce%20Planning_Winter_Conferece_26.pdf",
+   "used_for": [
+    "plan read"
+   ],
+   "outcome": "verified",
+   "note": "Opened and verified with url_verifier.py on 2026-12-10."
+  },
+  {
+   "url": "https://ohioec.org/sites/default/files/2026-02/Grooms%20Charging%20Ahead%20with%20Q%26A%202.10.26.pdf",
+   "used_for": [
+    "plan read"
+   ],
+   "outcome": "verified",
+   "note": "Opened and verified with url_verifier.py on 2026-12-10."
+  },
+  {
+   "url": "https://www.amppartners.org/wp-content/uploads/2026/07/AMP-2025-Annual-Report.pdf",
+   "used_for": [
+    "plan read"
+   ],
+   "outcome": "verified",
+   "note": "Opened and verified with url_verifier.py on 2026-12-10."
+  },
+  {
+   "url": "https://www.pjm.com/-/media/DotCom/committees-groups/cifp-rbp/2026/20260630/20260630-item-02d---american-municipal-power---cm-and-rbp---executive-summary.pdf",
+   "used_for": [
+    "plan read"
+   ],
+   "outcome": "verified",
+   "note": "Opened and verified with url_verifier.py on 2026-12-10."
+  },
+  {
+   "url": "https://www.hamilton-oh.gov/utilities",
+   "used_for": [
+    "plan read"
+   ],
+   "outcome": "verified",
+   "note": "Opened and verified with url_verifier.py on 2026-12-10."
+  },
+  {
+   "url": "https://www.in.gov/iurc/energy-division/electricity-industry/integrated-resource-plans/",
+   "used_for": [
+    "plan read"
+   ],
+   "outcome": "verified",
+   "note": "Opened and verified with url_verifier.py on 2026-12-10."
+  },
+  {
+   "url": "https://www.aepohio.com/community/projects/electric-security-plan",
+   "used_for": [
+    "plan read"
+   ],
+   "outcome": "verified",
+   "note": "Opened and verified with url_verifier.py on 2026-12-10."
+  },
+  {
+   "url": "https://www.tdworld.com/overhead-distribution/article/55018208/aep-ohio-receives-approval-of-electric-security-plan-from-public-utilities-commission-of-ohio",
+   "used_for": [
+    "plan read"
+   ],
+   "outcome": "verified",
+   "note": "Opened and verified with url_verifier.py on 2026-12-10."
+  },
+  {
+   "url": "https://www.utilitydive.com/press-release/20260120-ascend-analytics-selected-by-amp-to-support-integrated-resource-planning-ne/",
+   "used_for": [
+    "plan read"
+   ],
+   "outcome": "verified",
+   "note": "Opened and verified with url_verifier.py on 2026-12-10."
+  },
+  {
+   "url": "https://dis.puc.state.oh.us/CaseRecord.aspx?CaseNo=23-23-EL-SSO",
+   "used_for": [
+    "AEP Ohio order"
+   ],
+   "outcome": "blocked",
+   "note": "Commission docketing portal; the order was not opened. The company page and press story were used instead."
+  }
+ ]
+}

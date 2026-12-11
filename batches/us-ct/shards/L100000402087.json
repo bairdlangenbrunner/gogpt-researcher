@@ -1,0 +1,367 @@
+{
+ "meta": {
+  "plant_id": "L100000402087",
+  "plant_name": "Middletown power station",
+  "state": "Connecticut",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T15:55:05-05:00",
+  "done": true,
+  "urls_attempted": 8,
+  "urls_verified": 8
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403174",
+   "unit_name": "2",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://portal.ct.gov/-/media/deep/air/permits/titlev/middletown_power/p-104-0106tv.pdf?rev=fa8476242b9548b0bd6c99569a4defc2&hash=6FB383ACA5DEC7E9EF69CD5388CE8BD9"
+     ],
+     "verifications": [
+      {
+       "url": "https://portal.ct.gov/-/media/deep/air/permits/titlev/middletown_power/p-104-0106tv.pdf?rev=fa8476242b9548b0bd6c99569a4defc2&hash=6FB383ACA5DEC7E9EF69CD5388CE8BD9",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup power.\n\n- Open the Connecticut environment department Title V air permit 104-0106-TV at https://portal.ct.gov/-/media/deep/air/permits/titlev/middletown_power/p-104-0106tv.pdf?rev=fa8476242b9548b0bd6c99569a4defc2&hash=6FB383ACA5DEC7E9EF69CD5388CE8BD9 and go to the plant description near the start of the permit.\n- The sentence 'The station produces electricity for sale' says the units sell power to the grid. They are not backup units.\n- So the value stays no."
+    },
+    "Owner(s)": {
+     "value": "Generation Bridge LLC [100%]",
+     "refs": [
+      "https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF",
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Generation Bridge annual report of February 20, 2026, item 3: 'Generation Bridge LLC is the owner of the following facilities', a table that lists MIDDLETOWN 2."
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Federal monthly generator list for October 2026, Operating sheet, plant 562 Middletown, generators 2, 3, 4 and 10: Entity Name 'Middletown Power LLC', the project company."
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Owner.\n\n- The Generation Bridge annual report to the Connecticut Siting Council of February 20, 2026, at https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF, item 3, says 'Generation Bridge LLC is the owner of the following facilities' and lists MIDDLETOWN 2 in the table. Its footnote 1 says Alpha Generation is a partnership owned by an ArcLight affiliate that manages the plants, and that its formation 'did not impact the asset ownership structure'. So Alpha Generation is the manager, not the owner.\n- The federal monthly generator list for October 2026, plant 562, names the project company Middletown Power LLC for this unit.\n- GEM's Repower unit at this plant already shows Generation Bridge LLC, an existing entity. GEM's current value for this unit is Alpha Generation LLC."
+    }
+   },
+   "not_found": [
+    "Retired year",
+    "Planned retire"
+   ],
+   "notes": "Unit 2 stays operating. EIA lists it as out of service, but the Generation Bridge filing to the Siting Council lists Middletown unit 2 among 2025 generating units, so it still ran in 2025. See the question about this."
+  },
+  {
+   "gem_unit_id": "G100000403175",
+   "unit_name": "3",
+   "findings": {
+    "Status": {
+     "value": "mothballed",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Status.\n\n- EIA: Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 562, generator 3, reads 239.4 MW natural gas steam turbine, operating since 1964, status 'Out of service and NOT expected to return to service in next calendar year'.\n- Siting Council filing: open the Generation Bridge annual forecast filed February 20, 2026 at https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF and find footnote 2 under the Middletown generation table. It reads 'Middletown Unit 3 was placed into a long term forced outage on July 30, 2023, and has not been returned to service.' The 2024 and 2025 generation rows no longer list unit 3, and the table of existing resources lists Middletown 2 and 4 only.\n- Two publishers agree, but EIA data comes from the owner's own reports, so I rate this medium. No retirement notice was found.\n- Two publishers agree: the federal generator list and the owner's own report to the Siting Council. That is enough for a status change at high confidence.",
+     "milestones": [
+      {
+       "status": "mothballed",
+       "year": "2023",
+       "period": "July",
+       "sources": [
+        "https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF"
+       ],
+       "note": "Footnote 2 of the Generation Bridge report: the unit was placed into a long term forced outage on July 30, 2023."
+      }
+     ]
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://portal.ct.gov/-/media/deep/air/permits/titlev/middletown_power/p-104-0106tv.pdf?rev=fa8476242b9548b0bd6c99569a4defc2&hash=6FB383ACA5DEC7E9EF69CD5388CE8BD9"
+     ],
+     "verifications": [
+      {
+       "url": "https://portal.ct.gov/-/media/deep/air/permits/titlev/middletown_power/p-104-0106tv.pdf?rev=fa8476242b9548b0bd6c99569a4defc2&hash=6FB383ACA5DEC7E9EF69CD5388CE8BD9",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup power.\n\n- Open the Connecticut environment department Title V air permit 104-0106-TV at https://portal.ct.gov/-/media/deep/air/permits/titlev/middletown_power/p-104-0106tv.pdf?rev=fa8476242b9548b0bd6c99569a4defc2&hash=6FB383ACA5DEC7E9EF69CD5388CE8BD9 and go to the plant description near the start of the permit.\n- The sentence 'The station produces electricity for sale' says the units sell power to the grid. They are not backup units.\n- So the value stays no."
+    },
+    "Owner(s)": {
+     "value": "Generation Bridge LLC [100%]",
+     "refs": [
+      "https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF",
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Generation Bridge annual report of February 20, 2026: item 3 lists Middletown 2, 4 and 10 under Generation Bridge LLC as owner, and footnote 2 reports on Middletown unit 3 in the same filing."
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Federal monthly generator list for October 2026, Operating sheet, plant 562 Middletown, generators 2, 3, 4 and 10: Entity Name 'Middletown Power LLC', the project company."
+      }
+     ],
+     "tier": "medium",
+     "independent": true,
+     "note": "Owner.\n\n- The Generation Bridge annual report to the Connecticut Siting Council of February 20, 2026, at https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF, item 3, lists Middletown units 2, 4 and 10 under 'Generation Bridge LLC is the owner'. Unit 3 is left out of that table because it has been in a forced outage since 2023, but footnote 2 of the same report gives its status, so the owner reports on it.\n- The federal monthly generator list for October 2026, plant 562, names the same project company, Middletown Power LLC, for units 2, 3 and 4.\n- No document names unit 3's owner in so many words, so the value is only implied by the other units and is marked medium."
+    }
+   },
+   "not_found": [
+    "Retired year"
+   ],
+   "notes": "Unit 3 has been idle since July 2023 and is no longer listed as available capacity."
+  },
+  {
+   "gem_unit_id": "G100000414229",
+   "unit_name": "4",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://portal.ct.gov/-/media/deep/air/permits/titlev/middletown_power/p-104-0106tv.pdf?rev=fa8476242b9548b0bd6c99569a4defc2&hash=6FB383ACA5DEC7E9EF69CD5388CE8BD9"
+     ],
+     "verifications": [
+      {
+       "url": "https://portal.ct.gov/-/media/deep/air/permits/titlev/middletown_power/p-104-0106tv.pdf?rev=fa8476242b9548b0bd6c99569a4defc2&hash=6FB383ACA5DEC7E9EF69CD5388CE8BD9",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup power.\n\n- Open the Connecticut environment department Title V air permit 104-0106-TV at https://portal.ct.gov/-/media/deep/air/permits/titlev/middletown_power/p-104-0106tv.pdf?rev=fa8476242b9548b0bd6c99569a4defc2&hash=6FB383ACA5DEC7E9EF69CD5388CE8BD9 and go to the plant description near the start of the permit.\n- The sentence 'The station produces electricity for sale' says the units sell power to the grid. They are not backup units.\n- So the value stays no."
+    },
+    "Owner(s)": {
+     "value": "Generation Bridge LLC [100%]",
+     "refs": [
+      "https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF",
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Generation Bridge annual report of February 20, 2026, item 3: 'Generation Bridge LLC is the owner of the following facilities', a table that lists MIDDLETOWN 4."
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Federal monthly generator list for October 2026, Operating sheet, plant 562 Middletown, generators 2, 3, 4 and 10: Entity Name 'Middletown Power LLC', the project company."
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Owner.\n\n- The Generation Bridge annual report to the Connecticut Siting Council of February 20, 2026, at https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF, item 3, says 'Generation Bridge LLC is the owner of the following facilities' and lists MIDDLETOWN 4 in the table. Its footnote 1 says Alpha Generation is a partnership owned by an ArcLight affiliate that manages the plants, and that its formation 'did not impact the asset ownership structure'. So Alpha Generation is the manager, not the owner.\n- The federal monthly generator list for October 2026, plant 562, names the project company Middletown Power LLC for this unit.\n- GEM's Repower unit at this plant already shows Generation Bridge LLC, an existing entity. GEM's current value for this unit is Alpha Generation LLC."
+    }
+   },
+   "not_found": [],
+   "notes": "Unit 4 stays operating for now. EIA lists it as out of service, but the Generation Bridge filing still lists Middletown 4 at 402 MW winter capacity as an existing resource. See the question about this."
+  },
+  {
+   "gem_unit_id": "G100000410565",
+   "unit_name": "Repower",
+   "findings": {
+    "Cancellation year": {
+     "value": "2022",
+     "refs": [
+      "https://www.ctinsider.com/middletown/article/Facing-opposition-fossil-fuel-project-scrapped-16915033.php",
+      "https://www.middletownpress.com/middletown/article/Facing-opposition-fossil-fuel-project-scrapped-16915033.php"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.ctinsider.com/middletown/article/Facing-opposition-fossil-fuel-project-scrapped-16915033.php",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.middletownpress.com/middletown/article/Facing-opposition-fossil-fuel-project-scrapped-16915033.php",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Cancellation year.\n\n- Open the Middletown Press article from February 13, 2022 at https://www.ctinsider.com/middletown/article/Facing-opposition-fossil-fuel-project-scrapped-16915033.php (also at https://www.middletownpress.com/middletown/article/Facing-opposition-fossil-fuel-project-scrapped-16915033.php; one article, two addresses). Its first paragraph says the new owner 'will not pursue the prior owners' plan to build a 375 megawatt fossil-fired facility'.\n- The new owner is Generation Bridge, a subsidiary of ArcLight. So the project was dropped in 2022. The existing Status Detail already reads 'plans scrapped 2022'.",
+     "milestones": [
+      {
+       "status": "cancelled",
+       "year": 2022,
+       "period": "February",
+       "sources": [
+        "https://www.ctinsider.com/middletown/article/Facing-opposition-fossil-fuel-project-scrapped-16915033.php"
+       ],
+       "note": "A news article dated February 13, 2022 reports the new owner dropped the 375 MW plan."
+      }
+     ]
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://portal.ct.gov/-/media/deep/air/permits/titlev/middletown_power/p-104-0106tv.pdf?rev=fa8476242b9548b0bd6c99569a4defc2&hash=6FB383ACA5DEC7E9EF69CD5388CE8BD9"
+     ],
+     "verifications": [
+      {
+       "url": "https://portal.ct.gov/-/media/deep/air/permits/titlev/middletown_power/p-104-0106tv.pdf?rev=fa8476242b9548b0bd6c99569a4defc2&hash=6FB383ACA5DEC7E9EF69CD5388CE8BD9",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup power.\n\n- Open the Connecticut environment department Title V air permit 104-0106-TV at https://portal.ct.gov/-/media/deep/air/permits/titlev/middletown_power/p-104-0106tv.pdf?rev=fa8476242b9548b0bd6c99569a4defc2&hash=6FB383ACA5DEC7E9EF69CD5388CE8BD9 and go to the plant description near the start of the permit.\n- The sentence 'The station produces electricity for sale' says the units sell power to the grid. They are not backup units.\n- So the value stays no."
+    }
+   },
+   "not_found": [],
+   "notes": "The 375 MW repower was dropped in February 2022. No Siting Council or air permit denial was needed."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000403174",
+   "concern_type": "Status",
+   "question": "Is Middletown unit 2 still operating, as GEM shows, or mothballed as EIA shows?",
+   "finding": "The EIA-860M table for October 2026 lists unit 2 as out of service and not expected to return next year. The Generation Bridge filing of February 20, 2026 lists Middletown 2 as a 2025 generating unit and as an existing resource.",
+   "recommendation": "Leave unit 2 as operating for now and ask the project manager to recheck after the ISO New England capacity auction results or the next EIA release.",
+   "note": "Open the filing at https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF and see the Middletown generation table: the 2025 row lists 'MID 10, MID 2' and the existing-resource table lists 'MIDDLETOWN 2' at 120 MW. Alpha Generation also told the legislature at https://www.cga.ct.gov/2025/envdata/TMY/2025HB-07174-R000317-Schwall,%20Matthew,%20Director%20Regulatory%20Affairs-Alpha%20Generation-Opposes-TMY.PDF that the Middletown Generating Station 'is already scheduled for permanent retirement on June 1, 2025'. The statement does not say which units. No retirement notice was found, and unit 2 still appears in the February 2026 filing.",
+   "refs": [
+    "https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF",
+    "https://www.cga.ct.gov/2025/envdata/TMY/2025HB-07174-R000317-Schwall,%20Matthew,%20Director%20Regulatory%20Affairs-Alpha%20Generation-Opposes-TMY.PDF",
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000414229",
+   "concern_type": "Status",
+   "question": "Is Middletown unit 4 still operating, or has it been idle since 2025?",
+   "finding": "EIA shows unit 4 out of service for the long term. The Generation Bridge filing still lists Middletown 4 at 402 MW winter capacity, but its 2025 generation row lists only units 10 and 2.",
+   "recommendation": "Leave unit 4 as operating and ask the project manager to look for a retirement or mothball notice from the Connecticut Siting Council or ISO New England.",
+   "note": "See https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF, the Middletown generation table for 2024 ('MID 10, MID 2, MID 4') and 2025 ('MID 10, MID 2'). Unit 4 is missing in 2025. No document says why. Alpha Generation's statement at https://www.cga.ct.gov/2025/envdata/TMY/2025HB-07174-R000317-Schwall,%20Matthew,%20Director%20Regulatory%20Affairs-Alpha%20Generation-Opposes-TMY.PDF mentions a June 1, 2025 retirement without naming units.",
+   "refs": [
+    "https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF",
+    "https://www.cga.ct.gov/2025/envdata/TMY/2025HB-07174-R000317-Schwall,%20Matthew,%20Director%20Regulatory%20Affairs-Alpha%20Generation-Opposes-TMY.PDF",
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Plant 562 rows read from the downloaded file."
+  },
+  {
+   "url": "https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF",
+   "used_for": [
+    "Status",
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Generation Bridge filing to the Siting Council, February 20, 2026."
+  },
+  {
+   "url": "https://www.cga.ct.gov/2025/envdata/TMY/2025HB-07174-R000317-Schwall,%20Matthew,%20Director%20Regulatory%20Affairs-Alpha%20Generation-Opposes-TMY.PDF",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Alpha Generation statement to the legislature, March 17, 2025."
+  },
+  {
+   "url": "https://www.ctinsider.com/middletown/article/Facing-opposition-fossil-fuel-project-scrapped-16915033.php",
+   "used_for": [
+    "Cancellation year"
+   ],
+   "outcome": "verified",
+   "note": "Same article as the Middletown Press address."
+  },
+  {
+   "url": "https://www.middletownpress.com/middletown/article/Facing-opposition-fossil-fuel-project-scrapped-16915033.php",
+   "used_for": [
+    "Cancellation year"
+   ],
+   "outcome": "verified",
+   "note": "Middletown Press address of the same article."
+  },
+  {
+   "url": "https://portal.ct.gov/-/media/deep/air/permits/titlev/middletown_power/p-104-0106tv.pdf?rev=fa8476242b9548b0bd6c99569a4defc2&hash=6FB383ACA5DEC7E9EF69CD5388CE8BD9",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Title V permit 104-0106-TV."
+  },
+  {
+   "url": "https://www.iso-ne.com/static-assets/documents/100042/interconnection-cluster-public-queue.xlsx",
+   "used_for": [
+    "whole plant"
+   ],
+   "outcome": "verified",
+   "note": "Queue file read for Singer and Kleen rows."
+  },
+  {
+   "url": "https://www.alphagen.com/compliance/plant/middletown-ct/",
+   "used_for": [
+    "Operator(s)"
+   ],
+   "outcome": "verified",
+   "note": "Owner site page."
+  }
+ ]
+}

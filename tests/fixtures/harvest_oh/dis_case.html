@@ -1,0 +1,552 @@
+<!DOCTYPE html><html><head><title>
+
+</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><link rel="icon" href="/images/2012/favicon.ico" type="image/x-icon"><link rel="shortcut icon" href="/images/2012/favicon.ico" type="image/x-icon"><link rel="stylesheet" href="/css/2012/reset.css" type="text/css" media="all"><link rel="stylesheet" href="/css/2012/typography.css" type="text/css" media="all"><link rel="stylesheet" href="/css/2012/puco.css" type="text/css" media="all"><link rel="stylesheet" href="/css/2012/print.css" type="text/css" media="print"><link rel="stylesheet" href="/css/2012/dis.css" type="text/css" media="all">
+    <script type="text/javascript" src="/scripts/jquery-3.6.0.js"></script>
+    <script type="text/javascript" src="/scripts/jquery-ui.js"></script>
+    <link rel="stylesheet" href="/Content/jquery-ui.css"><link rel="stylesheet" href="/css/Site.css">
+    <script>            
+        document.createElement("footer");
+        document.createElement("header");
+    </script>
+    <script language="JavaScript" type="text/javascript">
+
+        //remove the word "search" from the search bar when the user selects the textbox
+        function clearSearch() {
+            var box = document.getElementById("SearchCriteria");
+            if (box.value == "search" || box.value == undefined) {
+                box.value = "";
+            }
+        }
+        function clearCaseLookup() {
+            var box = document.getElementById("case_search");
+            if (box.value == "00-0000" || box.value == undefined) {
+                box.value = "";
+            }
+        }
+
+    </script>
+
+    <!-- Google tag (gtag.js) --> 
+    <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-QK0Z5GPSDH"></script> 
+    <script> 
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-QK0Z5GPSDH');
+    </script>
+
+
+    <script type="text/javascript">
+        var appInsights = window.appInsights || function (config) { function r(config) { t[config] = function () { var i = arguments; t.queue.push(function () { t[config].apply(t, i) }) } } var t = { config: config }, u = document, e = window, o = "script", s = u.createElement(o), i, f; s.src = config.url || "https://az416426.vo.msecnd.net/scripts/a/ai.0.js"; u.getElementsByTagName(o)[0].parentNode.appendChild(s); try { t.cookie = u.cookie } catch (h) { } for (t.queue = [], i = ["Event", "Exception", "Metric", "PageView", "Trace", "Dependency"]; i.length;) r("track" + i.pop()); return r("setAuthenticatedUserContext"), r("clearAuthenticatedUserContext"), config.disableExceptionTracking || (i = "onerror", r("_" + i), f = e[i], e[i] = function (config, r, u, e, o) { var s = f && f(config, r, u, e, o); return s !== !0 && t["_" + i](config, r, u, e, o), s }), t }({ instrumentationKey: "9e6cfea2-0a80-4d82-8374-53f7cc04db6c" }); window.appInsights = appInsights; appInsights.trackPageView();
+    </script><script src="https://az416426.vo.msecnd.net/scripts/a/ai.0.js"></script>
+
+</head>
+<body>
+
+    <div id="container" class="sysPuco">
+        <header class="clearfix">
+            <hgroup id="mainlogo">
+                <h1><a href="https://puco.ohio.gov">PUCO</a></h1>
+            </hgroup>
+            <div id="search">
+                <nav>
+                    <div id="ohiodotgov">
+                        <a href="http://www.ohio.gov" id="ohiodotgovlink">Ohio.Gov</a>
+                        <ul class="navUtility">
+                            <li><a href="http://www.ohio.gov/agencies">State Agencies</a></li>
+                            <li class="last"><a href="http://www.ohio.gov/services">Online Services</a></li>
+                        </ul>
+                    </div>
+                </nav>
+                <form action="https://puco.ohio.gov/wps/portal/gov/puco/search/" id="searchForm">
+                    <fieldset>
+                        <input aria-label="search PUCO web site" type="text" name="search_query" id="txtKeywords" class="text" value="Search PUCO Website" onfocus="this.value=(this.value=='Search PUCO Website') ? '' : this.value;" onblur="this.value=(this.value=='') ? 'Search PUCO Website' : this.value;">
+                        <input type="image" src="/images/2012/search_sm.png" value="Go" alt="submit search" aria-label="submit search PUCO web site">
+                    </fieldset>
+                </form>
+                <form action="../../CaseRecord.aspx" method="get" name="Search" id="caselookupform" title="Search By Case Number">
+                    <fieldset>
+                        <label for="txtCaseLookup">Case Lookup</label>
+                        <input type="text" name="CaseNo" id="txtCaseLookup" title="Enter a case number to find it in DIS" value="00-0000" onfocus="this.value=(this.value=='00-0000') ? '' : this.value;" onblur="this.value=(this.value=='') ? '00-0000' : this.value;">
+                        <input src="/images/2012/search_sm.png" value="submit" alt="Search" align="top" type="image">
+                    </fieldset>
+                </form>
+            </div>
+            <div id="followusbuttons"></div>
+            <nav id="navbarContainer">
+                <ul id="navPrimary">
+                    <li class="first"><a href="https://puco.ohio.gov/wps/portal/gov/puco/about-us">About</a>
+                    </li>
+                    <li><a href="https://puco.ohio.gov/wps/portal/gov/puco/utilities/electricity/">Electricity</a>
+                    </li>
+                    <li><a href="https://puco.ohio.gov/wps/portal/gov/puco/utilities/gas/">Natural Gas</a>
+                    </li>
+                    <li><a href="https://puco.ohio.gov/wps/portal/gov/puco/utilities/telecom/ ">Telecom</a>
+                    </li>
+                    <li><a href="https://puco.ohio.gov/wps/portal/gov/puco/utilities/water/">Water</a>
+                    </li>
+                    <li><a href="https://puco.ohio.gov/wps/portal/gov/puco/transportation/railroad/">Railroad</a>
+                    </li>
+                    <li><a href="https://puco.ohio.gov/wps/portal/gov/puco/transportation/trucking/">Motor Carrier</a>
+                    </li>
+                    <li><a href="https://puco.ohio.gov/wps/portal/gov/puco/help-center/contact-us">Contact Us</a>
+                    </li>
+                    <li class="last">
+                        <a href="https://puco.ohio.gov/wps/portal/gov/puco/about-us/resources/puco-community2/puco-community">Community</a>
+                    </li>
+                </ul>
+            </nav>
+            <a name="main"></a>
+        </header>
+
+    </div>
+    <div id="content" class="clearfix">
+        
+
+
+    <script>
+        document.createElement("article");
+        document.createElement("hgroup");
+        document.createElement("nav");
+        document.createElement("aside");
+    </script>
+
+
+    <!-- InstanceBeginEditable name="HeaderRegion" -->
+    <title>DIS - Case Record for 21-0001-AU-RPT</title>
+
+
+    <style type="text/css">
+        <!--
+        A:visited {
+            text-decoration: underline;
+            color: #CC3300;
+        }
+        -->
+    </style>
+    <!-- InstanceEndEditable -->
+
+    <a href="#content" class="sr-only sr-only-focusable">Skip to main content</a>
+    <div id="container" class="sysPuco">
+        <div id="content" class="clearfix">
+            <nav>
+                <ul id="crumbList">
+                    <li class="first"><a href="https://puco.ohio.gov">PUCO</a></li>
+                    
+                    <li class=""><span class="navArrow">»&nbsp;</span><a href="https://dis.puc.state.oh.us">DIS</a></li>
+                    <span class="navArrow">»</span>
+                    
+						    Case Record 
+						  
+						  
+						  &nbsp;<!-- InstanceEndEditable -->
+                </ul>
+            </nav>
+            <article>
+                <div id="titlearea">
+                    <!-- InstanceBeginEditable name="Page Title" -->
+                    <!--	<h1>Public Utilities Commission <span>Page Title Here</span></h1>   -->
+                    <!-- InstanceEndEditable -->
+                </div>
+                <div id="bodyarea">
+                    <!-- InstanceBeginEditable name="PrimaryContentRegion" -->
+                    <form method="post" action="./CaseRecord.aspx?CaseNo=21-0001-EL-BGN" id="form1">
+<div class="aspNetHidden">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="x">
+</div>
+
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="767A088F">
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="/wEdAAnNlInbGJQa+uKkzKx+Y4MEWUjDhxFCiCXi5VsoJqzUzoxJ+CWjrs15ZtHPkHMM8cmSVUoBuUIbYstQ7NbvG0FPZAxvu1yyT5pGhU0IlAiCGA2jKzMlckTBFRPetAqp8p2S0p28ljRVNZDVvhxmyAHfDKSnnjbfHL8sux3DspTCAw/6RgTxujKMZVliWWrW4EOMUL4pjkpauZO5xNBEv1nCHuPIbg==">
+</div>
+                        <table width="100%">
+                            <tbody><tr>
+                                <td>
+                                    <span id="ContentPlaceHolderMaster_lblsearchcaseno"></span></td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div id="ContentPlaceHolderMaster_pnlCase">
+	
+                                        <table width="100%">
+                                            <tbody><tr>
+                                                <td>
+                                                    <h1 style="margin-left: 0px">Case Record For:</h1>
+                                                </td>
+                                                <td>
+                                                    <h1 style="margin-left: 0px">
+                                                        <span id="ContentPlaceHolderMaster_mlblCase">21-0001-AU-RPT</span></h1>
+                                                </td>
+                                                <td>
+                                                    <a id="ContentPlaceHolderMaster_lnkFileComment" href="PublicCommentEfiling.aspx?CaseNo=21-0001">File a Public Comment</a></td>
+                                            </tr>
+                                            <tr>
+                                                <th class="metainfotitle" scope="row">Case Title:</th>
+                                                <td colspan="2">
+                                                    <span id="ContentPlaceHolderMaster_mlblCaseDesc">In the Matter of the Annual Reports for the Fiscal Assessment of all Regulated Entities for Calendar Year 2020</span></td>
+                                            </tr>
+                                            <tr>
+                                                <th class="metainfotitle" scope="row">Status:</th>
+                                                <td colspan="2">
+                                                    <span id="ContentPlaceHolderMaster_mlblStatus">OPEN-OPEN</span></td>
+                                            </tr>
+                                            <tr>
+                                                <th class="metainfotitle" scope="row">Industry Code:</th>
+                                                <td colspan="2">
+                                                    <span id="ContentPlaceHolderMaster_mlblIndustry">AU-MORE THAN TWO UTILITIES</span></td>
+                                            </tr>
+                                            <tr>
+                                                <th class="metainfotitle" scope="row">Purpose Code:</th>
+                                                <td colspan="2">
+                                                    <span id="ContentPlaceHolderMaster_mlblPurpose">RPT-ANNUAL REPORTS</span></td>
+                                            </tr>
+                                            <tr>
+                                                <th class="metainfotitle" scope="row">Date Opened:</th>
+                                                <td colspan="2">
+                                                    <span id="ContentPlaceHolderMaster_mlblOpenedDate">1/25/2021</span></td>
+                                            </tr>
+                                            <tr>
+                                                <th class="metainfotitle" scope="row">Date Closed:</th>
+                                                <td colspan="2">
+                                                    <span id="ContentPlaceHolderMaster_mlblClosedDate"></span>
+                                                </td>
+                                            </tr>
+                                        </tbody></table>
+                                    
+</div>
+
+
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+
+                                    <div id="ContentPlaceHolderMaster_pnlLink">
+	
+
+
+                                        <ul class="tabbedmenu">
+
+                                            
+                                            <li class="selectedtab"><a href="CaseRecord.aspx?Caseno=21-0001&amp;link=DI">Case Documents</a></li>
+                                            <li><a href="CaseRecord.aspx?Caseno=21-0001&amp;link=COM">Public Comments</a></li>
+                                            <li><a href="CaseRecord.aspx?Caseno=21-0001&amp;link=POR">Parties of Record</a></li>
+                                            <li><a href="CaseRecord.aspx?Caseno=21-0001&amp;link=RC">Related Cases</a></li>
+
+                                            
+                                        </ul>
+                                    
+</div>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+
+                                    <div id="ContentPlaceHolderMaster_PnlDocketInformation">
+	
+                                        <table border="1" width="100%">
+                                            <tbody><tr>
+                                                <td colspan="2">
+                                                    <table width="100%">
+                                                        <tbody><tr>
+                                                            <td width="20%">
+                                                                <a href="CaseRecord.aspx?Caseno=21-0001&amp;link=PDC">Printable Docket Card
+                                                                </a>
+                                                            </td>
+                                                            <td>
+                                                                <a href="CaseRecord.aspx?Caseno=21-0001&amp;link=SN">Service List
+                                                                </a>
+                                                            </td>
+                                                        </tr>
+                                                    </tbody></table>
+                                                </td>
+                                            </tr>
+
+                                            <!--
+            
+            
+            
+            //-->
+
+                                            <tr>
+                                                <td width="100%" align="right" colspan="2">
+                                                    
+                                                        <a href="CaseRecord.aspx?Caseno=21-0001&amp;link=DIVA">View All</a>
+                                                    
+                                                </td>
+                                            </tr>
+                                            
+
+                                            <tr>
+                                                <td align="center" width="60%">
+                                                    <span id="ContentPlaceHolderMaster_lblRows">1 - 15 of 124 documents</span>
+
+                                                </td>
+                                                <td align="right">
+                                                    <span id="ContentPlaceHolderMaster_CurrentPage" style="font-weight:bold;">1</span>
+                                                    <span id="ContentPlaceHolderMaster_SepLbl" class="aspNetDisabled" style="font-size:X-Small;">/</span>
+                                                    &nbsp;<span id="ContentPlaceHolderMaster_TotalPages" style="font-weight:bold;">9</span>&nbsp;
+                
+                <input type="image" name="ctl00$ContentPlaceHolderMaster$FirstPage" id="ContentPlaceHolderMaster_FirstPage" title="First" src="images/firstGV.gif" align="absbottom">
+                                                    <input type="image" name="ctl00$ContentPlaceHolderMaster$PreviousPage" id="ContentPlaceHolderMaster_PreviousPage" title="Previous" src="images/previousGV.gif" align="absbottom">
+
+
+
+                                                    <input type="image" name="ctl00$ContentPlaceHolderMaster$NextPage" id="ContentPlaceHolderMaster_NextPage" title="Next" src="images/nextGV.gif" align="absbottom">
+                                                    <input type="image" name="ctl00$ContentPlaceHolderMaster$LastPage" id="ContentPlaceHolderMaster_LastPage" title="Last" src="images/lastGV.gif" align="absbottom">
+
+
+                                                </td>
+                                            </tr>
+
+                                            
+                                            <tr>
+                                                <td colspan="6" width="100%">
+                                                    <div>
+		<table cellspacing="0" rules="all" border="1" id="ContentPlaceHolderMaster_gvDocketInformation" style="width:100%;border-collapse:collapse;">
+			<tbody><tr>
+				<th scope="col">Date Filed</th><th scope="col">Summary</th><th scope="col">Pages</th>
+			</tr><tr>
+				<td><a href="DocumentRecord.aspx?DocID=8b6060bd-8095-48ed-87a3-c4da41df5290">02/19/2026</a></td><td>Case Action Form reflecting Regulatory Contact change with an effective date of 2/19/26 electronically filed by Mr. Leslie Carter on behalf of PUCO Staff.</td><td align="right">2</td>
+			</tr><tr>
+				<td><a href="DocumentRecord.aspx?DocID=61803d26-b384-418a-b272-c25abd296659">02/17/2026</a></td><td>Case Action Form to Reflect Regulatory Contact Change electronically filed by Mr. Leslie Carter on behalf of PUCO Staff.</td><td align="right">2</td>
+			</tr><tr>
+				<td><a href="DocumentRecord.aspx?DocID=b6d07761-19b8-44ac-9947-1c12a8661314">02/12/2026</a></td><td>Case Action Form Reflect Regulatory Contact Change electronically filed by Mr. Leslie Carter on behalf of PUCO Staff.</td><td align="right">2</td>
+			</tr><tr>
+				<td><a href="DocumentRecord.aspx?DocID=d744e851-a5ae-4caa-a718-901085a30ac8">08/18/2025</a></td><td>Service Notice electronically filed by Docketing Staff.</td><td align="right">2</td>
+			</tr><tr>
+				<td><a href="DocumentRecord.aspx?DocID=42d66c86-9d87-4bae-95c0-71ee12549040">08/18/2025</a></td><td>Administrative Law Judge Entry granting the motion filed by Archer in accordance with Paragraph 3 electronically filed by Debbie Ryan on behalf of Isabel M. Marcelletti, Administrative Law Judge, Public Utilities Commission of Ohio.</td><td align="right">3</td>
+			</tr><tr>
+				<td><a href="DocumentRecord.aspx?DocID=ce635458-7822-4991-a3a7-46193b54ef03">05/01/2025</a></td><td>Primary contact update electronically filed by Mr. Leslie Carter on behalf of PUCO Staff.</td><td align="right">2</td>
+			</tr><tr>
+				<td><a href="DocumentRecord.aspx?DocID=175f2d38-e5d8-4fc0-ac1c-6ae52fb4a714">04/04/2025</a></td><td>Motion for Leave to Amend Annual Report and Memorandum in Support electronically filed by Mrs. Kimberly W. Bojko on behalf of Archer Energy, LLC.</td><td align="right">5</td>
+			</tr><tr>
+				<td><a href="DocumentRecord.aspx?DocID=767e3931-c6b0-4c01-ae56-8319035d15eb">11/25/2024</a></td><td>Returned Mail mailed to Arrow Energy RRH LLC. attn: Lindsay Kreppel, Return to Sender, Not Deliverable as Addressed, Unable to Forward.</td><td align="right">1</td>
+			</tr><tr>
+				<td><a href="DocumentRecord.aspx?DocID=31709456-3a3a-4cd9-b5df-a50c3eafb637">11/05/2024</a></td><td>Service Notice electronically filed by Docketing Staff.</td><td align="right">10</td>
+			</tr><tr>
+				<td><a href="DocumentRecord.aspx?DocID=5769d729-ec50-448b-825c-0ee5645e6b5b">11/05/2024</a></td><td>Administrative Law Judge Entry ordering that the administrative law judge determines that PBF PM’s motion for leave to file an amended annual report for calendar year 2020 should be granted. PBF PM is directed to contact the Commission’s Fiscal Division to make arrangements to submit its corrected 2020 annual report for fiscal assessment electronically filed by Ms. Donielle M. Hunter on behalf of Isabel M. Marcelletti, Administrative Law Judge, Public Utilities Commission of Ohio.</td><td align="right">3</td>
+			</tr><tr>
+				<td><a href="DocumentRecord.aspx?DocID=079825e1-57f7-4894-97ea-705282b37437">10/02/2024</a></td><td>Returned Mail: Entry dated 9/4/2024 mailed to Dortch, Michael D. Return to Sender. Not Deliverable as Addressed. Unable to Forward.</td><td align="right">1</td>
+			</tr><tr>
+				<td><a href="DocumentRecord.aspx?DocID=50fd724b-743c-4cf6-b2ae-ec0d2a486e1d">09/30/2024</a></td><td>Motion  for Leave to Amend Annual Report and Memorandum in Support electronically filed by Mr. Joseph S. Simpson on behalf of PBF Power Marketing LLC.</td><td align="right">4</td>
+			</tr><tr>
+				<td><a href="DocumentRecord.aspx?DocID=9850f518-3dd6-4a99-9327-14a3cd6e6737">09/30/2024</a></td><td>Returned Mail: Entry dated 9/4/2024 mailed to Trusted Energy, LLC, President Nathan Cartwright. Return to Sender. Undeliverable as Addressed. Unable to Forward. </td><td align="right">1</td>
+			</tr><tr>
+				<td><a href="DocumentRecord.aspx?DocID=d6a902e4-26ce-445e-9768-3f2648027568">09/23/2024</a></td><td>Returned Mail: Entry dated 9/4/2024 mailed to CIS Energy, LLC Attn: Shane Porter. Return to Sender. Attempted - Not Known. Unable to Forward.</td><td align="right">1</td>
+			</tr><tr>
+				<td><a href="DocumentRecord.aspx?DocID=430845cf-abaf-4d7c-86b8-01b1e1493f09">09/23/2024</a></td><td>Returned Mail: Entry dated 9/4/2024 mailed to KT Energy LLC, Attn: Khanh Tran. Return to Sender. No Such Number. Unable to Forward.</td><td align="right">1</td>
+			</tr>
+		</tbody></table>
+	</div>
+
+
+                                                    &nbsp; 
+                
+                                                </td>
+                                            </tr>
+                                            
+
+                                            <tr>
+                                                <td align="center" width="60%">
+                                                    <span id="ContentPlaceHolderMaster_lblRows2"></span>
+
+                                                </td>
+                                                <td align="right">
+                                                    <span id="ContentPlaceHolderMaster_CurrentPage2" style="font-weight:bold;">1</span>
+                                                    <span id="ContentPlaceHolderMaster_SepLbl2" class="aspNetDisabled" style="font-size:X-Small;">/</span>
+                                                    &nbsp;<span id="ContentPlaceHolderMaster_TotalPages2" style="font-weight:bold;">9</span>&nbsp;
+                
+                <input type="image" name="ctl00$ContentPlaceHolderMaster$FirstPage2" id="ContentPlaceHolderMaster_FirstPage2" title="First" src="images/firstGV.gif" align="absbottom">
+                                                    <input type="image" name="ctl00$ContentPlaceHolderMaster$PreviousPage2" id="ContentPlaceHolderMaster_PreviousPage2" title="Previous" src="images/previousGV.gif" align="absbottom">
+
+
+
+                                                    <input type="image" name="ctl00$ContentPlaceHolderMaster$NextPage2" id="ContentPlaceHolderMaster_NextPage2" title="Next" src="images/nextGV.gif" align="absbottom">
+                                                    <input type="image" name="ctl00$ContentPlaceHolderMaster$LastPage2" id="ContentPlaceHolderMaster_LastPage2" title="Last" src="images/lastGV.gif" align="absbottom">
+
+
+                                                </td>
+                                            </tr>
+
+                                            
+                                        </tbody></table>
+                                    
+</div>
+                                    &nbsp;
+       
+                                    &nbsp; &nbsp;&nbsp;
+             
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+
+                                    
+                                    &nbsp;
+       
+                                    &nbsp; &nbsp;&nbsp;
+             
+                                </td>
+                            </tr>
+
+
+
+                            <tr>
+                                <td colspan="2" width="100%">
+                                    
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    
+
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td width="100%">
+                                    <div id="ContentPlaceHolderMaster_pnlAttyBtn">
+	
+                                        <table width="100%">
+                                            <tbody><tr>
+                                                <td>
+                                                    
+                                                </td>
+                                                <td>
+                                                    
+                                                </td>
+                                                <td>
+                                                    
+                                                </td>
+                                            </tr>
+
+                                        </tbody></table>
+                                    
+</div>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div id="ContentPlaceHolderMaster_PnlAtty">
+	
+                                        <table>
+                                            <tbody><tr>
+                                                <td>
+                                                    <table id="ContentPlaceHolderMaster_dlattygen" cellspacing="0" style="width:753px;border-collapse:collapse;">
+		<tbody><tr>
+			<td>
+                                                            <table>
+                                                                <tbody><tr>
+                                                                    <td>Attorney General:</td>
+                                                        
+		</tr><tr>
+			<td></td></tr></tbody></table></td>
+		</tr>
+	</tbody></table>
+
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+
+
+                                                    <table id="ContentPlaceHolderMaster_dlattyexam" cellspacing="0" style="width:753px;border-collapse:collapse;">
+		<tbody><tr>
+			<td>
+                                                            <table>
+                                                                <tbody><tr>
+                                                                    <td>Attorney Examiner:</td>
+                                                        
+		</tr><tr>
+			<td></td></tr></tbody></table></td>
+		</tr>
+	</tbody></table>
+
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+
+
+                                                    
+
+                                                </td>
+                                            </tr>
+
+                                        </tbody></table>
+                                    
+</div>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    
+                                </td>
+                            </tr>
+                        </tbody></table>
+                    </form>
+                </div>
+                <!-- Div to display the related cases -->
+                
+                <div class="SecondaryContentRegion">
+                    &nbsp;<!-- InstanceEndEditable -->
+                    <!-- InstanceBeginEditable name="SecondaryContentRegion" -->
+                    &nbsp;<!-- InstanceEndEditable -->
+                </div>
+            </article>
+        </div>
+    </div>
+
+
+
+    </div>
+    <div>
+        <footer>
+            <div class="wrap clearfix footerbox">
+                <div class="footerleft">
+                    <a href="https://puco.ohio.gov">PUCO.Ohio.gov</a>
+                </div>
+                <div class="footerright">
+                    <ul class="navUtility">
+                        <li><a href="/">DIS Home</a></li>
+                        <li><a href="https://puco.ohio.gov/wps/portal/gov/puco/help-center/privacy-notice-and-policies">Privacy Notice</a></li>
+                        <li class="last"><a href="https://puco.ohio.gov/wps/portal/gov/puco/help-center/contact-us">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="wrap clearfix footerbox">
+                <div class="footerleft">
+                    <a href="http://www.ohio.gov">Ohio.gov</a>
+                </div>
+                <div class="footerright">
+                    <ul class="navUtility">
+                        <li><a href="http://www.ohio.gov/agencies">State Agencies</a></li>
+                        <li class="last"><a href="http://www.ohio.gov/services">Online Services</a></li>
+                    </ul>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+
+
+
+</body></html>

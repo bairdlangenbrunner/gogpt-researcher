@@ -295,7 +295,12 @@ def _verifier_results(batch_dirs: list[Path]) -> dict[str, dict]:
 
 
 def host_of(url: str) -> str:
-    return (urlsplit(url).hostname or "").lower()
+    """The lowercase host, or "" for an address Python cannot parse (a stray "[" in
+    harvested permit text crashed the Minnesota audit, 2026-12-09)."""
+    try:
+        return (urlsplit(url).hostname or "").lower()
+    except ValueError:
+        return ""
 
 
 def retry(failures: dict[str, dict], render_missing: bool) -> dict[str, tuple[bool, str]]:

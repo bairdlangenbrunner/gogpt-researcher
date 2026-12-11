@@ -1,0 +1,139 @@
+{
+ "_about": "Queue settings for pull_queues.py --state MN. name is the State/Province value in the GEM export. The only market is MISO: Minnesota sits in MISO North (Xcel Energy's Northern States Power, Minnesota Power, Otter Tail, Great River Energy, SMMPA, MRES, Dairyland) and the SPP and Western Area Power Administration parts of the state have no public queue list that is read here. MISO's JSON had 262 rows with state MN on 2026-12-09 (4 gas, 2 diesel, 10 with no fuel shown). owner is the transmission owner text that MISO shows for Minnesota owners, so state-blank rows of those owners are kept as leads, fuel unknown. shared_owner holds owners whose blank rows can belong to Iowa, Wisconsin or the Dakotas (ITC Midwest, Dairyland, Missouri River Energy Services, Minnkota and the generic Xcel label) so they are counted and not kept. Northern States Power Company also serves Wisconsin and the Dakotas under other names; its blank rows are kept because the Minnesota company dominates the owner text. pjm_states is empty. known is hand-checked patterns, GEM plant id to regexes that name that plant in a point of interconnection, project name or developer. Every match still says check. A county-only match is never a known match. SPP is not read for Minnesota: its list was not checked for Minnesota rows on 2026-12-09, so the sweep answers it by hand as market SPP if any Minnesota row shows.",
+ "state": "MN",
+ "name": "Minnesota",
+ "markets": [
+  "MISO"
+ ],
+ "owner": "minnesota|northern states power|\\bxcel\\b|great river energy|\\bgre\\b|otter tail|\\botp\\w*\\b|minnesota power|southern minnesota|smmpa|minnesota municipal|mmpa",
+ "shared_owner": "itc midwest|dairyland|\\bdpc\\b|missouri river energy|minnkota|^xcel energy$",
+ "pjm_states": [],
+ "known": {
+  "L100001047926": [
+   "amazon"
+  ],
+  "L100000103997": [
+   "black dog"
+  ],
+  "L100000402137": [
+   "blue lake"
+  ],
+  "L100000103998": [
+   "boswell"
+  ],
+  "L100000401987": [
+   "cambridge"
+  ],
+  "L100000402020": [
+   "cannon falls"
+  ],
+  "L100000407483": [
+   "cascade creek"
+  ],
+  "L100000401988": [
+   "elk river"
+  ],
+  "L100000402093": [
+   "faribault"
+  ],
+  "L100000408058": [
+   "pine bend",
+   "flint hills"
+  ],
+  "L100001047815": [
+   "glencoe"
+  ],
+  "L100000104685": [
+   "high bridge"
+  ],
+  "L100000402006": [
+   "hutchinson"
+  ],
+  "L100001047793": [
+   "inver hills"
+  ],
+  "L100000401675": [
+   "cottage grove"
+  ],
+  "L100000401989": [
+   "lakefield"
+  ],
+  "L100001047834": [
+   "lyon"
+  ],
+  "L100000402287": [
+   "mankato"
+  ],
+  "L100001064650": [
+   "minnesota power"
+  ],
+  "L100001047810": [
+   "minnesota river"
+  ],
+  "L100000401990": [
+   "pleasant valley"
+  ],
+  "L100000104694": [
+   "riverside"
+  ],
+  "L100001047842": [
+   "rochester"
+  ],
+  "L100001047812": [
+   "shakopee energy"
+  ],
+  "L100000402182": [
+   "solway"
+  ],
+  "L100000409229": [
+   "bonifacius"
+  ],
+  "L100001047844": [
+   "steele",
+   "owatonna"
+  ],
+  "L100000104006": [
+   "laskin"
+  ],
+  "L100001047833": [
+   "westside"
+  ],
+  "L100000407865": [
+   "xcel.*\\blyon\\b",
+   "\\blyon\\b"
+  ]
+ },
+ "known_set": "2026-12-09, from the MISO list read that day (J3213 Riverside 115 kV, 55 MW gas, Active, Hennepin County, in service 2026-12-31; J3445 Westside, Olmsted County, 45 MW, Withdrawn; J3549 Great River Energy Mower County 484.5 MW, Withdrawn; J863 Rosemount Nininger 115 kV 220 MW, Withdrawn). Patterns are plant place names only and every match must be checked in the queue page.",
+ "known_names": {
+  "L100001047926": "Amazon Data Center power station",
+  "L100000103997": "Black Dog Generating Station",
+  "L100000402137": "Blue Lake power station",
+  "L100000103998": "Boswell Energy Center",
+  "L100000401987": "Cambridge Station power plant",
+  "L100000402020": "Cannon Falls energy center",
+  "L100000407483": "Cascade Creek power station",
+  "L100000401988": "Elk River power station",
+  "L100000402093": "Faribault energy park",
+  "L100000408058": "Flint Hills Pine Bend power station",
+  "L100001047815": "Glencoe power station",
+  "L100000104685": "High Bridge power station",
+  "L100000402006": "Hutchinson Plant-2 power station",
+  "L100001047793": "Inver Hills power station",
+  "L100000401675": "LSP-Cottage Grove power station",
+  "L100000401989": "Lakefield Junction power station",
+  "L100001047834": "Lyon power station",
+  "L100000402287": "Mankato energy center",
+  "L100001064650": "Minnesota Power 2025 IRP power station",
+  "L100001047810": "Minnesota River power station",
+  "L100000401990": "Pleasant Valley (MN) power station",
+  "L100000104694": "Riverside (MN) power station",
+  "L100001047842": "Rochester power station",
+  "L100001047812": "Shakopee Energy Park power station",
+  "L100000402182": "Solway CT power station",
+  "L100000409229": "St Bonifacius power station",
+  "L100001047844": "Steele Energy Station",
+  "L100000104006": "Syl Laskin Energy Center",
+  "L100001047833": "Westside Energy Station",
+  "L100000407865": "Xcel IRP power station"
+ }
+}

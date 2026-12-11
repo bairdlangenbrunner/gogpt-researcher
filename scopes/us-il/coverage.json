@@ -34,7 +34,12 @@
     "name": "Illinois Environmental Protection Agency air permit notices, current and archive",
     "url": "https://webapps.illinois.gov/EPA/WebSiteApi/api/PublicNotices/",
     "what": "Read every current and archived Bureau of Air notice through the notice web service the public notice page calls, and open every construction, PSD, nonattainment new source review and Title V construction record for power, data center and utility facilities since 2020. List each gas or oil turbine, engine or boiler of 50 MW or more, with the permit number, date and the permit document URL.",
-    "role": "permit_notices"
+    "role": "permit_notices",
+    "proof": {
+      "sample": "https://webapps.illinois.gov/EPA/WebSiteApi/api/PublicNotices/GetPermitTypes",
+      "kind": "json",
+      "expect": "Title V Construction"
+    }
   },
   {
     "id": "iepa-document-explorer",
@@ -46,8 +51,13 @@
   {
     "id": "rblc",
     "name": "EPA RACT/BACT/LAER Clearinghouse, Illinois entries",
-    "url": "https://cfpub.epa.gov/rblc/",
-    "what": "Query Illinois combustion turbine, engine and utility boiler determinations since 2020 and match each to a GEM plant or a permit notice."
+    "url": "https://cdxoarapps.epa.gov/oar-rblc/",
+    "what": "Query Illinois combustion turbine, engine and utility boiler determinations since 2020 and match each to a GEM plant or a permit notice.",
+    "proof": {
+      "sample": "https://cdxoarapps.epa.gov/oar-rblc/api/reference/states",
+      "kind": "json",
+      "expect": "ILLINOIS"
+    }
   },
   {
     "id": "icc-edocket",
@@ -77,7 +87,12 @@
     "id": "owner-news",
     "name": "Owner, utility and local news for Illinois gas and oil plants",
     "url": "https://news.google.com/search?q=Illinois%20gas%20power%20plant",
-    "what": "Search news and read the release pages of Vistra, Constellation (Calpine), NRG, Hull Street Energy, Invenergy, LS Power, Dairyland, Springfield City Water Light and Power, Prairie Power, Southern Illinois Power Cooperative, the Illinois Municipal Electric Agency and MidAmerican for new, converted, sold or retired gas and oil units since 2024."
+    "what": "Search news and read the release pages of Vistra, Constellation (Calpine), NRG, Hull Street Energy, Invenergy, LS Power, Dairyland, Springfield City Water Light and Power, Prairie Power, Southern Illinois Power Cooperative, the Illinois Municipal Electric Agency and MidAmerican for new, converted, sold or retired gas and oil units since 2024.",
+    "proof": {
+      "sample": "https://www.constellationenergy.com/news.html",
+      "kind": "html",
+      "expect": "Constellation"
+    }
   },
   {
     "id": "possible-updates-sheet",
@@ -102,5 +117,16 @@
     "name": "Data center gas generation in Illinois",
     "url": "https://www.datacenterdynamics.com/en/search/?q=Illinois%20gas%20turbines",
     "what": "Search trade press, permit notices and city council records for on-site gas generation at Illinois data center campuses (Monarch Rock Air in Rockford, Hut 8, the Joliet Technology Center, the Eagle Rock site in Christian County and any newer ones). Each goes on the watch list with the data center hold case."
+  },
+  {
+    "id": "local-planning-records",
+    "role": "local_records",
+    "name": "City, village and county councils, boards, plan commissions, zoning boards of appeals and tax abatement or development agreement records around the GEM plants and the leads",
+    "url": "https://www.cityofrockford.org/",
+    "what": "Open the city, village and county planning and zoning records for every lead and every in-development plant: agendas, staff reports, packets, minutes, rezonings, plats, conditional or special use permits, development agreements and tax abatements. Illinois leads and plants sit in Winnebago County and Rockford (Monarch Rock Air, Milkweed Energy Center), Lee County (Nelson), Will County and Joliet (Powerhouse Joliet Technology Center, Will County Facility request), Ogle County, LaSalle County, Putnam County, Macon County and Decatur (Broadwing, J2656), Sangamon County (Lincoln Land), DeKalb County and DeKalb (Meta), Lake County and Grayslake (T5), Cook County, Stickney and the Metropolitan Water Reclamation District (MicroLink), Scott County (Alsey) and Kane and DuPage counties for the Aurora and Chicago area data center campuses. They name data center generator fleets and small plants long before an air permit exists. Say in each lead's note which bodies were opened, the document and date, and what it showed.",
+    "proof": {
+      "kind": "html"
+    },
+    "human_wall": "Illinois has no local records harvester yet; the bodies are opened by hand per lead. A person must ask the clerk for the records no site serves: Scott County board minutes since 2016 (Alsey), the Winnebago County board and Rockford council packets, Decatur, Latham and Logan County, Cicero and Cook County zoning, and the Grayslake plan commission packets. Ask for minutes or packets that name a power plant, generators or a data center."
   }
 ]

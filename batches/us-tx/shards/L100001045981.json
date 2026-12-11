@@ -1,0 +1,233 @@
+{
+ "meta": {
+  "plant_id": "L100001045981",
+  "plant_name": "Elmax power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T12:00:00-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 5
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001051849",
+   "unit_name": "1",
+   "findings": {
+    "Cancellation year": {
+     "value": "2026",
+     "refs": [
+      "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1221842626"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1221842626",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Elmax Power Station and the ERCOT request 23INR0345 (518.83 MW, gas) appear on the Cancellation Update tab of the ERCOT Generator Interconnection Status report for April 2026, at https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1221842626. The row reads 'Elmax Power Station', Gas, Harris, 2026-04-01 07:19:57, 518.83. So the cancellation year is 2026. The same request was still active in every monthly report from May 2025 through March 2026."
+    },
+    "Status": {
+     "value": "cancelled",
+     "refs": [
+      "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1221842626"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1221842626",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The same April 2026 ERCOT cancellation row confirms the cancelled status. The earlier withdrawal from the Texas Energy Fund in March 2025 only ended the loan request, which is why the project stayed in the ERCOT queue for another year.",
+     "milestones": [
+      {
+       "status": "cancelled",
+       "year": 2026,
+       "period": "April",
+       "sources": [
+        "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1221842626"
+       ],
+       "note": "ERCOT Cancellation Update tab lists request 23INR0345 on 2026-04-01"
+      }
+     ]
+    },
+    "Capacity (MW)": {
+     "value": "519.0",
+     "refs": [
+      "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1108440374"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1108440374",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The May 2025 ERCOT report at https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1108440374, tab Project Details - Large Gen, row for 23INR0345, Elmax Power Station, shows 518.83 MW, gas, gas turbine. Rounded this is 519 MW."
+    },
+    "Equipment Manufacturer/Model": {
+     "value": "GE Vernova: LM6000",
+     "refs": [
+      "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2024_12_20_Elmax_Power_Station_167032_Technical_Re_f84b86a4.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2024_12_20_Elmax_Power_Station_167032_Technical_Re_f84b86a4.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Texas air quality standard permit technical review for registration 167032, dated December 2024, at the address in the sources, page 1, Project Description says the turbines are 'General Electric (GE) LM6000 series aeroderivative' units, simple cycle, natural gas, nominally 50 MW each. This replaces the dead Texas environmental agency link."
+    },
+    "Status Detail": {
+     "value": "April 2026: ERCOT listed the Elmax Power Station interconnection request 23INR0345 as cancelled on its April 2026 Cancellation Update tab.",
+     "refs": [
+      "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1221842626"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1221842626",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Source is the April 2026 ERCOT report named above, tab Cancellation Update."
+    },
+    "Notes": {
+     "value": "23INR0345\nRN111366449",
+     "refs": [
+      "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1108440374"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1108440374",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "ERCOT request number 23INR0345 is on the Project Details - Large Gen tab of the May 2025 ERCOT report. The RN line was already in Notes and stays below the new line."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The permit document describes grid-supplying simple cycle turbines and does not state backup power, so I left Backup Power alone."
+  },
+  {
+   "gem_unit_id": "G100001054512",
+   "unit_name": "2",
+   "findings": {},
+   "not_found": [
+    "Cancellation year source",
+    "Backup Power",
+    "Fuel source",
+    "Capacity source"
+   ],
+   "notes": "The Texas environmental agency's site was down on 2026-12-10 and no saved copy of document 8510526 exists. The December 2024 permit review I could read does not mention a second phase."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001051849",
+   "concern_type": "Start year",
+   "question": "Should the 2028 start year on the cancelled Elmax unit 1 be cleared?",
+   "finding": "The unit is cancelled, and the manual says cancelled units carry no start year. ERCOT's last listing gave 5 July 2028 as the planned date.",
+   "recommendation": "Clear the start year and keep the cancellation year of 2026.",
+   "note": "The 2028 figure comes from the monthly ERCOT reports before April 2026 at https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1108440374, tab Project Details - Large Gen.",
+   "refs": [
+    "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1108440374"
+   ],
+   "proposed_value": {
+    "Start year": ""
+   }
+  },
+  {
+   "gem_unit_id": "G100001054512",
+   "concern_type": "Cancellation year",
+   "question": "Can a live source be found for the 2024 cancellation of Elmax unit 2?",
+   "finding": "The saved link is a Texas environmental agency record that is down after the agency's December 2026 cyber incident. I could not open it or find a saved copy.",
+   "recommendation": "Keep 2024 for now and ask a person to open the record (document ID 8510526) once the agency site returns.",
+   "note": "I read the December 2024 technical review at https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2024_12_20_Elmax_Power_Station_167032_Technical_Re_f84b86a4.pdf page 1. It describes ten 50 MW turbines at one plant and says nothing about a second phase being dropped.",
+   "refs": [
+    "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2024_12_20_Elmax_Power_Station_167032_Technical_Re_f84b86a4.pdf"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001051849",
+   "concern_type": "Status",
+   "question": "Does the Environmental Integrity Project's 'proposed' label for Elmax need any action?",
+   "finding": "The Environmental Integrity Project page for this plant is drawn by scripts and I could not read it. ERCOT removed the project in April 2026.",
+   "recommendation": "Leave the status as cancelled. The EIP entry is out of date.",
+   "note": "ERCOT source: https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1221842626, tab Cancellation Update.",
+   "refs": [
+    "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1221842626"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1221842626",
+   "used_for": [
+    "Cancellation year",
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "April 2026 ERCOT report"
+  },
+  {
+   "url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1108440374",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "May 2025 ERCOT report"
+  },
+  {
+   "url": "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2024_12_20_Elmax_Power_Station_167032_Technical_Re_f84b86a4.pdf",
+   "used_for": [
+    "Equipment Manufacturer/Model"
+   ],
+   "outcome": "verified",
+   "note": "TCEQ technical review"
+  },
+  {
+   "url": "https://web.archive.org/web/20250611000214/https://www.latitudemedia.com/news/high-costs-delays-prompt-withdrawal-of-five-more-texas-gas-plants/",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy"
+  },
+  {
+   "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8510526&Rendition=Web",
+   "used_for": [],
+   "outcome": "blocked",
+   "note": "Agency site down; no Wayback snapshot via the availability API"
+  }
+ ]
+}

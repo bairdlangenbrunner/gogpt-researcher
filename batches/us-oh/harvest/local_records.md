@@ -1,0 +1,1409 @@
+# Ohio local planning and commissioner, trustee and council records (2026-12-10)
+
+Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodies around the GEM plants and the leads, searched for plant and developer names and for power and data center words. A record is a lead: open the document at its address and cite it there. Copies are in scopes/us-oh/work/local/ and are not committed.
+
+## Bodies read
+
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord) (Licking County, wpmedia): 769 documents listed since 2024-01-01, 769 read (30 by OCR)
+- Jerome Township trustees, planning commission and zoning board (Union County) (Union County, pages): 98 documents listed since 2024-01-01, 98 read
+- Pickaway County Commissioners (Pickaway County, pages): 41 documents listed since 2024-01-01, 41 read
+- Fayette County Commissioners (Fayette County, agendacenter): 213 documents listed since 2024-01-01, 213 read (18 by OCR)
+- Fairfield County Commissioners (Fairfield County, pages): 384 documents listed since 2024-01-01, 384 read (2 by OCR)
+- Village of Piketon council and boards (Pike County) (Pike County, wpmedia): 1 documents listed since 2024-01-01, 1 read
+
+## Records that name a GEM plant
+
+### Amazon Hilliard Data Center power station (L100001083797), Franklin County
+
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-11-17, minutes: Council Minutes 11-17-26, https://newalbanyohio.org/wp-content/uploads/2026/12/Council-Minutes-11-17-26.pdf
+  - Leads named: Behind-the-meter gas plant, Bloom Energy fuel cells (AEP Ohio), PowerConneX and EdgeConneX, Socrates (Meta, Williams)
+  - Also mentions: moratorium
+  - "Public Comments Andrew Reaven, 5340 Snyder Loop, stated that he opposed the direction of development involving data centers and proposed power plants."
+  - "He raised concerns about transparency, water consumption, air pollution, light pollution, natural gas prices, and the efficiency of behind-the-meter generation."
+  - "Carolyn Mott, 5104 Harlem Road, requested a moratorium on approval of future data centers and power plants and a stoppage of work on current projects."
+  - "Her husband, Mike Mott, had served on council from 1991 to 2009 and again from 2014 to 2016, and acknowledged that earlier council decisions had contributed to initial data center development."
+  - "She requested stronger regulation and a greater resident role in determining future development. 2 == NEW = Council Minutes — Regular Meeting == ALBANY oom November 17, 2026 COMMUNITY CONNECTS US natural gas facilities and stated that the proposed Socrates the Younger facility could be permitted to "
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-11-03, minutes: Council Minutes 11-3-26, https://newalbanyohio.org/wp-content/uploads/2026/11/Council-Minutes-11-3-26.pdf
+  - Leads named: Behind-the-meter gas plant, PowerConneX and EdgeConneX, Socrates (Meta, Williams), Will-Power OH (NEO, Meta)
+  - Also mentions: tax abatement
+  - "Mayor Spalding encouraged residents with questions about this council meeting to contact the city’s communications team by email and referred residents to the city’s website for the energy generation FAQ page. 1 a=—_ NEW ce Council Minutes — Regular Meeting — — me ALBAN Y 2 November3, 2026 COMMUNITY"
+  - "He explained that the Ohio Power Siting Board (OPSB) was created by the Ohio legislature under Chapter 4906 of the Ohio Revised Code (ORC), they had accompanying rules that had been adopted pursuant to legislative authority, and ORC section 4906.13 gave the state primacy over the siting of a number "
+  - "Director Williams reported that Licking County had seven applications for behind-the-meter gas-fired generation, three of them accelerated and four full applications."
+  - "PowerConnex 3, Socrates South, and Socrates the Younger were already industrial in nature and were auto-approved in the 90-day accelerated rate."
+  - "Two of the full applications had been decided, and two, Neo Power Generation Facility (Neo) and PCX 3PowerConnex 3 were pending."
+
+### EdgeConneX New Albany North power station (L100001083751), Licking County
+
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-12-08, minutes: Approved 26 1116 PC Meeting Minutes and Appendix, https://newalbanyohio.org/wp-content/uploads/2026/12/Approved-26-1116-PC-Meeting-Minutes-and-Appendix-.pdf
+  - Also mentions: pud
+  - "The addendum expressly prohibits data centers, and the landscaping standards will exceed the rigorous Intel landscaping standards."
+  - "New Albany North Zoning District I-PUD STRATEGIC PLAN:"
+  - "Activity District LI GE Industrial Categories • Industrial Product Sales P C • Industrial Service P C • Industrial Manufacturing and Assembly C C • Manufacturing and Production P P • Warehouse and Distribution P P • Research and Production P P • General Office Activities & Data Centers C P • Persona"
+  - "(1) General office activities and data centers."
+  - "Prohibit data centers, require noise studies for future zoning districts, and set standards for construction practices such as site-wide lighting and construction traffic."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-11-24, minutes: DRAFT 26 1116 PC Meeting Minutes and Appendix – reduced, https://newalbanyohio.org/wp-content/uploads/2026/11/DRAFT-26-1116-PC-Meeting-Minutes-and-Appendix-reduced.pdf
+  - Also mentions: pud
+  - "The addendum expressly prohibits data centers, and the landscaping standards will exceed the rigorous Intel landscaping standards."
+  - "New Albany North Zoning District I-PUD STRATEGIC PLAN:"
+  - "Activity District LI GE Industrial Categories • Industrial Product Sales P C • Industrial Service P C • Industrial Manufacturing and Assembly C C • Manufacturing and Production P P • Warehouse and Distribution P P • Research and Production P P • General Office Activities & Data Centers C P • Persona"
+  - "(1) General office activities and data centers."
+  - "Prohibit data centers, require noise studies for future zoning districts, and set standards for construction practices such as site-wide lighting and construction traffic."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-11-09, packet: 26 1116 PC Meeting Packet – reduced, https://newalbanyohio.org/wp-content/uploads/2026/11/26-1116-PC-Meeting-Packet-reduced.pdf
+  - Also mentions: conditional use, pud
+  - "Saigal confirmed that the 20% data center limitation language is for the combined parcels."
+  - "Rubey agreed and clarified that this user has no data center component."
+  - "Data center uses, except when all of the following conditions are met: i."
+  - "The data center use is associated with and is operated as part of (or in support of) another permitted use or conditional use that is operating within the Zoning District and the data center use is not operated to serve uses, users, or consumers that are not directly associated with such operational"
+  - "The data center use or uses occupy no more than 20% of the total gross square footage of primary buildings located within the Zoning District; and iii."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-03-09, packet: 26 0316 PC Meeting Packet, https://newalbanyohio.org/wp-content/uploads/2026/03/26-0316-PC-Meeting-Packet-1.pdf
+  - Also mentions: conditional use
+  - "DRAFT F E A B D C H G F E B A D C H G 8 8 7 7 6 6 (R/W HAR WIDTH V LEM ARIES ROA ) D 5 5 4 4 3 3 LEGEND 2 2 OVERALL WIDTH OVERALL LENGTH MAX TRACK WIDTH MAX WHEEL ANGLE LOCK-TO-LOCK TIME OVERALL BODY HEIGHT MIN BODY GROUND CLEARANCE NEW ALBANY NORTH 1.21' 10.00' 10.78' 10.00' 4.00S 48.54' 42.00° 247"
+  - "The proposed Limited General Employment District permits office, manufacturing and production, warehouse and distribution, and research and production uses as well as data center uses as accessory uses under specific circumstances."
+  - "Data center uses are prohibited, except when all of the following conditions are met: o The data center is operated as a secondary use to a primary permitted or conditional use within the zoning district; o The data center use occupies no more than 20 percent of the gross square footage of primary b"
+  - "Data center uses, except when all of the following conditions are met: 1."
+  - "The data center use is associated with and is operated as part of (or in support of) another permitted use or conditional use that is operating within the Zoning District and the data center use is not operated primarily to serve uses, users, or consumers that are not directly associated with such o"
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-03-09, packet: 26 0316 PC Meeting Packet, https://newalbanyohio.org/wp-content/uploads/2026/03/26-0316-PC-Meeting-Packet.pdf
+  - Also mentions: conditional use
+  - "DRAFT F E A B D C H G F E B A D C H G 8 8 7 7 6 6 (R/W HAR WIDTH V LEM ARIES ROA ) D 5 5 4 4 3 3 LEGEND 2 2 OVERALL WIDTH OVERALL LENGTH MAX TRACK WIDTH MAX WHEEL ANGLE LOCK-TO-LOCK TIME OVERALL BODY HEIGHT MIN BODY GROUND CLEARANCE NEW ALBANY NORTH 1.21' 10.00' 10.78' 10.00' 4.00S 48.54' 42.00° 247"
+  - "The proposed Limited General Employment District permits office, manufacturing and production, warehouse and distribution, and research and production uses as well as data center uses as accessory uses under specific circumstances."
+  - "Data center uses are prohibited, except when all of the following conditions are met: o The data center is operated as a secondary use to a primary permitted or conditional use within the zoning district; o The data center use occupies no more than 20 percent of the gross square footage of primary b"
+  - "Data center uses, except when all of the following conditions are met: 1."
+  - "The data center use is associated with and is operated as part of (or in support of) another permitted use or conditional use that is operating within the Zoning District and the data center use is not operated primarily to serve uses, users, or consumers that are not directly associated with such o"
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-03-03, packet: 26 0309 ARB Meeting Packet, https://newalbanyohio.org/wp-content/uploads/2026/03/26-0309-ARB-Meeting-Packet-1.pdf
+  - "DRAFT F E A B D C H G F E B A D C H G 8 8 7 7 6 6 (R/W HAR WIDTH V LEM ARIES ROA ) D 5 5 4 4 3 3 LEGEND 2 2 OVERALL WIDTH OVERALL LENGTH MAX TRACK WIDTH MAX WHEEL ANGLE LOCK-TO-LOCK TIME OVERALL BODY HEIGHT MIN BODY GROUND CLEARANCE NEW ALBANY NORTH 1.21' 10.00' 10.78' 10.00' 4.00S 48.54' 42.00° 247"
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-03-02, packet: 26 0309 ARB Meeting Packet, https://newalbanyohio.org/wp-content/uploads/2026/03/26-0309-ARB-Meeting-Packet.pdf
+  - "DRAFT F E A B D C H G F E B A D C H G 8 8 7 7 6 6 (R/W HAR WIDTH V LEM ARIES ROA ) D 5 5 4 4 3 3 LEGEND 2 2 OVERALL WIDTH OVERALL LENGTH MAX TRACK WIDTH MAX WHEEL ANGLE LOCK-TO-LOCK TIME OVERALL BODY HEIGHT MIN BODY GROUND CLEARANCE NEW ALBANY NORTH 1.21' 10.00' 10.78' 10.00' 4.00S 48.54' 42.00° 247"
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-01-12, packet: 26 0121 PC Meeting Packet – Reduced, https://newalbanyohio.org/wp-content/uploads/2026/01/26-0121-PC-Meeting-Packet-Reduced.pdf
+  - Leads named: Stack Infrastructure
+  - Also mentions: site plan
+  - "FDP-96-2025 Stack Data Center Final Development Plan Final Development Plan for a new Stack Infrastructure data center on the east side of Souder Road (PID: 222-005106)."
+  - "Commissioner Briggs further discussed the site plan, the landscaping, the existing facility, the location of the proposed data center, and the adjacent properties."
+  - "Appendix FDP-96-2025 Staff Report Record of Action 25 1215 PC Meeting Minutes – DRAFT 4 Planning Commission Staff Report December 15, 2025 Meeting STACK DATA CENTER FINAL DEVELOPMENT PLAN LOCATION:"
+  - "REQUEST AND BACKGROUND The application is for a final development plan for a proposed Stack Infrastructure data center generally located east on Souder Road and north of New Albany Road East on approximately 16.81 acres."
+  - "The zoning text permits the uses included in the OCD (Office Campus District) zoning district found in the city code, including administrative, business, and professional offices, warehousing as an ancillary use, and data centers."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-01-05, packet: 26 0112 ARB Updated Meeting Packet – Reduced, https://newalbanyohio.org/wp-content/uploads/2026/01/26-0112-ARB-Updated-Meeting-Packet-Reduced.pdf
+  - "DRAFT F E A B D C H G F E B A D C H G 8 8 7 7 6 6 (R/W HAR WIDTH V LEM ARIES ROA ) D 5 5 4 4 3 3 LEGEND 2 2 OVERALL WIDTH OVERALL LENGTH MAX TRACK WIDTH MAX WHEEL ANGLE LOCK-TO-LOCK TIME OVERALL BODY HEIGHT MIN BODY GROUND CLEARANCE NEW ALBANY NORTH 1.21' 10.00' 10.78' 10.00' 4.00S 48.54' 42.00° 247"
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-01-05, packet: 26 0112 ARB Meeting Packet – Reduced, https://newalbanyohio.org/wp-content/uploads/2026/01/26-0112-ARB-Meeting-Packet-Reduced.pdf
+  - "DRAFT F E A B D C H G F E B A D C H G 8 8 7 7 6 6 (R/W HAR WIDTH V LEM ARIES ROA ) D 5 5 4 4 3 3 LEGEND 2 2 OVERALL WIDTH OVERALL LENGTH MAX TRACK WIDTH MAX WHEEL ANGLE LOCK-TO-LOCK TIME OVERALL BODY HEIGHT MIN BODY GROUND CLEARANCE NEW ALBANY NORTH 1.21' 10.00' 10.78' 10.00' 4.00S 48.54' 42.00° 247"
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-10-21, minutes: Approved Minutes and Appendix 25 0915 PC Meeting, https://newalbanyohio.org/wp-content/uploads/2025/10/Approved-Minutes-and-Appendix-25-0915-PC-Meeting.pdf
+  - Also mentions: pud
+  - "New Albany North Zoning District I-PUD STRATEGIC PLAN:"
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-10-13, minutes: DRAFT Minutes and Appendix 25 0915 PC Meeting, https://newalbanyohio.org/wp-content/uploads/2025/10/DRAFT-Minutes-and-Appendix-25-0915-PC-Meeting.pdf
+  - Also mentions: pud
+  - "New Albany North Zoning District I-PUD STRATEGIC PLAN:"
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-09-05, packet: 25 0915 PC Meeting Packet, https://newalbanyohio.org/wp-content/uploads/2025/09/25-0915-PC-Meeting-Packet.pdf
+  - Also mentions: pud
+  - "Activity District LI GE Industrial Categories • Industrial Product Sales P C • Industrial Service P C • Industrial Manufacturing and Assembly C C • Manufacturing and Production P P • Warehouse and Distribution P P • Research and Production P P • General Office Activities & Data Centers C P • Persona"
+  - "(1) General office activities and data centers."
+  - "(b) The provisions of the New Albany Design Guidelines and Requirements (DGRs), provided in Section 1157.01, shall not apply to warehousing, distribution, manufacturing, industrial, research and production facilities, and data centers in the Limited Industrial (LI) District and General Employment (G"
+  - "New Albany North Zoning District I-PUD STRATEGIC PLAN:"
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-02-13, packet: 24 0219 PC Meeting Packet – Reduced, https://newalbanyohio.org/wp-content/uploads/2025/02/24-0219-PC-Meeting-Packet-Reduced.pdf
+  - "Sierra Saumenig Planner I City of New Albany Community Development Department 7815 Walton Parkway New Albany, Ohio 43054 Re: 7-Eleven New Albany North NWC Mink Street and Innovation Campus Way New Albany, Ohio 43054 Dear Ms."
+  - "Sierra Saumenig Planner I City of New Albany – Community Development 7815 Walton Parkway New Albany, Ohio 43054 Re: 7-Eleven New Albany North Design Concept Review Dear Sierra, For your consideration, please find our Final Development Plan application for a proposed 7-Eleven / Speedway at Mink Road "
+
+### Fairfield Energy Center (L100001083782), Fairfield County
+
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-11-17, minutes: Council Minutes 11-17-26, https://newalbanyohio.org/wp-content/uploads/2026/12/Council-Minutes-11-17-26.pdf
+  - Leads named: Behind-the-meter gas plant, Bloom Energy fuel cells (AEP Ohio), PowerConneX and EdgeConneX, Socrates (Meta, Williams)
+  - Also mentions: moratorium
+  - "Public Comments Andrew Reaven, 5340 Snyder Loop, stated that he opposed the direction of development involving data centers and proposed power plants."
+  - "He raised concerns about transparency, water consumption, air pollution, light pollution, natural gas prices, and the efficiency of behind-the-meter generation."
+  - "Carolyn Mott, 5104 Harlem Road, requested a moratorium on approval of future data centers and power plants and a stoppage of work on current projects."
+  - "Her husband, Mike Mott, had served on council from 1991 to 2009 and again from 2014 to 2016, and acknowledged that earlier council decisions had contributed to initial data center development."
+  - "She requested stronger regulation and a greater resident role in determining future development. 2 == NEW = Council Minutes — Regular Meeting == ALBANY oom November 17, 2026 COMMUNITY CONNECTS US natural gas facilities and stated that the proposed Socrates the Younger facility could be permitted to "
+- Fairfield County Commissioners, 2026-12-01, agenda: Review for Tuesday, December 1, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/agenda/review-agenda-12.01.26.pdf
+  - "Letter from a resident regarding the Fairfield Energy Center in Millersport. vii."
+- Fairfield County Commissioners, 2026-10-13, agenda: Review for Tuesday, October 13, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/agenda/review-agenda-10.13.26.pdf
+  - "Ohio Environmental Protection Agency, Email Regarding Fairfield Energy Center, LLC, Permit #P0140492 viii."
+  - "AEP Transmission, Conesville – West Millersport 765-kV Transmission Line Project Open House Invitation, Case No. 26-0914-EL-BTX x."
+- Fairfield County Commissioners, 2026-08-11, agenda: Review for Tuesday, August 11, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/agenda/review-agenda-08.11.26.pdf
+  - "Notice of Application to the OPSB and Upcoming Public and Evidentiary Hearings for the Proposed Fairfield Energy Project. 7."
+- Fairfield County Commissioners, 2026-08-11, minutes: Minutes for Tuesday, August 11, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/08.11.26-meeting-minutes.pdf
+  - "Correspondence • Notice from EQT Corporation regarding upcoming geological testing. • Notice of Application to the OPSB and Upcoming Public and Evidentiary Hearings for the Proposed Fairfield Energy Project."
+  - "Old Business Commissioner Fix reported attending a meeting with a Millersport resident regarding the data center and having a positive discussion with Congressman Troy Balderson."
+  - "New Business Commissioner Fix reported that he will meet with the Farm Bureau to discuss their concerns and priorities and will attend a MORPC meeting regarding public concerns about data centers."
+- Fairfield County Commissioners, 2026-07-21, agenda: Review for Tuesday, July 21, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/agenda/review-agenda-07.21.26.pdf
+  - Also mentions: annex
+  - "Type II Expedited Annexation of 46.649 Acres from Walnut Township into the Village of Millersport, Submitted July 10, 2026, Agent for the Petitioner Michael Huber iii."
+  - "Application for Certificate Before the Ohio Power Siting Board, Fairfield Energy Center Project, OPSB Case No. 26-0160-EL-BGN vii."
+  - "Fairfield Energy Center, July 8, 2026, Re:"
+  - "Upcoming Public and Adjudicatory Hearings for the Proposed Fairfield Energy Center Project in the Village of Millersport, Fairfield County, Ohio viii."
+- Fairfield County Commissioners, 2026-07-21, minutes: Minutes for Tuesday, July 21, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/07.21.26-meeting-minutes.pdf
+  - "Application for Certificate Before the Ohio Power Siting Board, Fairfield Energy Center Project, OPSB Case No. 26-0160-EL-BGN • Fairfield Energy Center, July 8, 2026, Re:"
+  - "Upcoming Public and Adjudicatory Hearings for the Proposed Fairfield Energy Center Project in the Village of Millersport, Fairfield County, Ohio • Fairfield County Sheriff’s Office, Litter Report, April – June 2026 • Juvenile & Probate Court’s 2025 Annual Report • City of Lancaster’s Annual Comprehe"
+- Fairfield County Commissioners, 2026-05-19, agenda: Review for Tuesday, May 19, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/agenda/review-agenda-05.19.26.pdf
+  - "Millersport Business Group, May 20, 2026, 8:30 a.m., American Legion, 2557 Canal Dr., Millersport iii."
+  - "Vorys, May 15, 2026, Letter Regarding Application for Certificate Before the Ohio Power Siting Board Fairfield Energy Center Project, OPSB Case No. 26-0160-EL- BGN iv."
+- Fairfield County Commissioners, 2026-03-31, agenda: Review for Tuesday, March 31, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/agenda/review-agenda-03.31.26.pdf
+  - "Fairfield Energy Center, Second Public Informational Meeting, April 2, 2026, 6:00 p.m., Millersport High School Cafeteria, 11850 Lancaster St., Millersport iv."
+- Fairfield County Commissioners, 2026-03-30, document: Weekly schedule for Monday, March 30, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/pdf/03.30.26-Commissioners-Schedule.pdf
+  - "Main St., Lancaster Thursday, April 2, 2026 6:00 p.m. – Fairfield Energy Center Second Public Informational Meeting, Millersport High School Cafeteria, 11850 Lancaster St., Millersport Friday, April 3, 2026 12:00 p.m. – Fairfield County Offices Close in Observance of Good Friday Saturday, April 4, 2"
+- Fairfield County Commissioners, 2026-03-23, document: Weekly schedule for Monday, March 23, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/pdf/03.23.26-Commissioners-Schedule.pdf
+  - "Columbus St., Lancaster 6:00 p.m. – Fairfield Energy Center’s First Public Informational Meeting, Millersport High School Cafeteria 11850 Lancaster St., Millersport 7:00 p.m. – Fairfield County Health District Advisory Council Meeting, The Levacy Center, 1550 Sheridan Dr., Suite 100, Lancaster Frida"
+- Fairfield County Commissioners, 2026-03-17, agenda: Review for Tuesday, March 17, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/agenda/review-agenda-03.17.26.pdf
+  - "Millersport Business Group, March 18, 2026, 8:30 a.m., American Legion, 2557 Canal St., Millersport ii."
+  - "Fairfield Energy Center, March 5, 2026, Re:"
+  - "Fairfield Energy Center Public Informational Meeting for Proposed Natural Gas Generation Facility in the Village of Millersport, Fairfield County, Ohio, First Meeting iii."
+  - "Fairfield Energy Center, March 11, 2026, Re:"
+  - "Fairfield Energy Center Second Public Informational Meeting for Proposed Natural Gas Generation Facility in the Village of Millersport, Fairfield County, Ohio 7."
+- Fairfield County Commissioners, 2026-03-17, minutes: Minutes for Tuesday, March 17, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/03.17.26-meeting-minutes.pdf
+  - "Budget Review Budget Director, Bart Hampson Calendar Review/Invitations Received - The Calendar Review and Invitations Received were provided by Communications and Information Coordinator, Bennett Niceswanger. • Millersport Business Group, March 18, 2026, 8:30 a.m., American Legion, 2557 Canal St., "
+  - "High St., Columbus Correspondence • County Municipal Court, Criminal/Traffic Division Fees Collected Report, February 2026 • Fairfield Energy Fairfield Center, March 5, 2026, Re:"
+  - "Fairfield Energy Center Public Informational Meeting for Proposed Natural Gas Generation Facility in the Village of Millersport, Fairfield County, Ohio, First Meeting • ‘Fairfield Energy Center, March 11, 2026, Re:"
+  - "Fairfield Energy Center Second Public Informational Meeting for Proposed Natural Gas Generation Facility in the Village of Millersport, Fairfield County, Ohio Updates from Elected Officials and Department Heads Commissioner Davis stated he appreciates that so many elected officials and department he"
+  - "Utilities was able to maintain services during the recent outages and the office has been working with the Village of Millersport on the design of their new wastewater facility."
+
+### Millersport Energy Center (L100001048117), Fairfield County
+
+- Fairfield County Commissioners, 2026-12-01, agenda: Review for Tuesday, December 1, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/agenda/review-agenda-12.01.26.pdf
+  - "Letter from a resident regarding the Fairfield Energy Center in Millersport. vii."
+- Fairfield County Commissioners, 2026-11-17, agenda: Review for Tuesday, November 17, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/agenda/review-agenda-11.17.26.pdf
+  - "Millersport Business Group, Wednesday, November 18, 2026, 8:30 a.m. at the American Legion, 2557 Canal Dr., Millersport, OH. v."
+- Fairfield County Commissioners, 2026-11-16, document: Weekly schedule for Monday, November 16, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/pdf/11.16.26-Commissioners-Schedule.pdf
+  - "NW, Carroll Wednesday, November 18, 2026 8:30 a.m. – Millersport Business Group, American Legion, 2557 Canal Dr., Millersport Thursday, November 19, 2026 11:30 a.m. – Lancaster-Fairfield Community Action Agency’s Board of Director’s Meeting, Recycling Center, 1761 E."
+- Fairfield County Commissioners, 2026-11-10, agenda: Review for Tuesday, November 10, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/agenda/review-agenda-11.10.26.pdf
+  - "Commissioner Fix and Team to meet with the Village of Millersport, Tuesday, November 10, 2026, 7:00 p.m. at 2245 Refugee St., Millersport, OH. iv."
+- Fairfield County Commissioners, 2026-11-10, minutes: Minutes for Tuesday, November 10, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/11.10.26-meeting-minutes.pdf
+  - "Greg Bolin of Colorado mentioned that the justification for the transmission lines is primarily to serve data centers."
+  - "NW, Carroll, OH. e Commissioner Fix and Team to meet with the Village of Millersport, Tuesday, November 10, 2026, 7:00 p.m. at 2245 Refugee St., Millersport, OH. e MORPC/Central Ohio MPO Board meeting, Thursday, November 12, 2026, 1:30 p.m. at 111 Liberty St., Room 113, Columbus, OH. e Commissioner "
+- Fairfield County Commissioners, 2026-11-09, document: Weekly schedule for Monday, November 9, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/pdf/11.09.26-Commissioners-Schedule.pdf
+  - "NW, Carroll 7:00 p.m. – Commissioner Fix and Team to Meet with the Village of Millersport, 2245 Refugee St., Millersport Wednesday, November 11, 2026 Fairfield County Offices are Closed in Observance of Veterans Day Thursday, November 12, 2026 1:30 p.m. – MORPC/Central Ohio MPO Board Meeting, 111 Li"
+- Fairfield County Commissioners, 2026-11-03, minutes: Roundtable minutes for Tuesday, November 3, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/11.03.26-roundtable-minutes.pdf
+  - Leads named: Vantage
+  - "Economic and Workforce Development Director Rick Szabrak provided an update on the Vantage Data Center project in Millersport."
+  - "He explained that the project includes a natural gas-fired power plant, which will allow it to operate without impacting the existing power grid."
+  - "He announced that Westerman in Bremen plans to add 210 new jobs, driven in part by growth in the nuclear energy and data center industries."
+- Fairfield County Commissioners, 2026-10-20, agenda: Review for Tuesday, October 20, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/agenda/review-agenda-10.20.26.pdf
+  - "Millersport Business Group Meeting, October 21, 2026, 8:30 a.m., American Legion, 2557 Canal Dr., Millersport iii."
+- Fairfield County Commissioners, 2026-10-20, minutes: Budget hearing for Tuesday, October 20, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/10.20.26-budget-hearing-minutes.pdf
+  - Leads named: Vantage
+  - "He went on to describe the progression of the Vantage Data Center and the investments in the Village of Millersport."
+- Fairfield County Commissioners, 2026-10-13, agenda: Review for Tuesday, October 13, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/agenda/review-agenda-10.13.26.pdf
+  - "Ohio Environmental Protection Agency, Email Regarding Fairfield Energy Center, LLC, Permit #P0140492 viii."
+  - "AEP Transmission, Conesville – West Millersport 765-kV Transmission Line Project Open House Invitation, Case No. 26-0914-EL-BTX x."
+- Fairfield County Commissioners, 2026-09-29, agenda: Review for Tuesday, September 29, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/agenda/review-agenda-09.29.26.pdf
+  - "Conesville – West Millersport 765-kV Transmission Line Project Open House Invitation Case No. 26-0814-EL-BTX ii."
+- Fairfield County Commissioners, 2026-09-15, minutes: Minutes for Tuesday, September 15, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/09.15.26-meeting-minutes.pdf
+  - "Commissioner Fix also reported attending a Millersport Village Council meeting regarding a housing initiative that has received significant public opposition."
+  - "He stated that the meeting provided an opportunity to discuss the importance of the initiative to the Village of Millersport."
+- Fairfield County Commissioners, 2026-09-14, document: Weekly schedule for Monday, September 14, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/pdf/09.14.26-Commissioners-Schedule.pdf
+  - "Broad St., Lancaster Tuesday, September 15, 2026 9:00 a.m. – Review and Regular Meeting 10:00 a.m. – Executive Session 10:50 a.m. – Engineer’s Annual Viewings 4:00 p.m. – Development Team Meeting Wednesday, September 16, 2026 8:30 a.m. – Millersport Business Group Meeting 7:00 p.m. – Walnut Township"
+- Fairfield County Commissioners, 2026-09-01, minutes: Minutes for Tuesday, September 1, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/09.01.26-meeting-minutes.pdf
+  - Leads named: Vantage
+  - "Fox also discussed the Vantage Data Center, including the revenue it generates and its potential impact on the environment and surrounding land."
+  - "Commissioner Levacy stated he looks forward to the Millersport Sweet Com Festival."
+- Fairfield County Commissioners, 2026-08-25, minutes: Minutes for Tuesday, August 25, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/08.25.26-meeting-minutes.pdf
+  - "Lamar also highlighted Westerman’s growing involvement in the data center industry, including orders for water-cooling boxes."
+  - "He also reported that his office is preparing for the Millersport Sweet Corn Festival and the Luke Bryan concert in September."
+  - "Aundrea Cordle noted that Fairfield County Transit is offering shuttle services for the Millersport Sweet Corn Festival."
+- Fairfield County Commissioners, 2026-08-18, agenda: Review for Tuesday, August 18, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/agenda/review-agenda-08.18.26.pdf
+  - "Millersport Business Group, August 19, 2026, 8:30 a.m., American Legion, 2557 Canal Dr., Millersport ii."
+- Fairfield County Commissioners, 2026-08-18, minutes: Minutes for Tuesday, August 18, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/08.18.26-meeting-minutes.pdf
+  - "Calendar Review/Invitations Received Informational Items and Invitations Received • Millersport Business Group, August 19, 2026, 8:30 a.m., American Legion, 2557 Canal Dr., Millersport • Guardianship Services Board Quarterly Meeting, August 19, 2026, 11:00 a.m., Fairfield County Records Center, 138 "
+  - "Szabrak stated that he recently spent time in Millersport during the OPSB hearing."
+  - "Old Business Commissioner Fix attended a meeting with the Mid-Ohio Regional Planning Commission regarding data centers."
+  - "The discussion included recommendations for improving communication and public education surrounding data center development."
+- Fairfield County Commissioners, 2026-08-17, document: Weekly schedule for Monday, August 17, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/pdf/08.17.26-Commissioners-Schedule.pdf
+  - "High St., Lancaster 8:30 a.m. – Millersport Business Group, American Legion, 2557 Canal Dr., Millersport 11:00 a.m. – Guardianship Services Board Quarterly Meeting, Fairfield County Records Center, 138 W."
+- Fairfield County Commissioners, 2026-08-11, minutes: Minutes for Tuesday, August 11, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/08.11.26-meeting-minutes.pdf
+  - "Correspondence • Notice from EQT Corporation regarding upcoming geological testing. • Notice of Application to the OPSB and Upcoming Public and Evidentiary Hearings for the Proposed Fairfield Energy Project."
+  - "Old Business Commissioner Fix reported attending a meeting with a Millersport resident regarding the data center and having a positive discussion with Congressman Troy Balderson."
+  - "New Business Commissioner Fix reported that he will meet with the Farm Bureau to discuss their concerns and priorities and will attend a MORPC meeting regarding public concerns about data centers."
+- Fairfield County Commissioners, 2026-08-04, minutes: Minutes for Tuesday, August 4, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/08.04.26-meeting-minutes.pdf
+  - Also mentions: annex, cra
+  - "Joshua Hillberry discussed the administration of floodplain management and zoning assistance, including work on model zoning codes for Thurston, Millersport, Greenfield Township, and the Village of Rushville."
+  - "Congratulations to the Canal Winchester Chamber on this milestone and thank you for your lasting contributions to the community. • There is a resolution on the agenda to approve an Expedited Type II Annexation of 46.649 Acres from Walnut Township into the Village of Millersport. • And the Commission"
+  - "Commissioner Fix thanked Tony Vogel for his continued assistance with development projects, particularly those involving Liberty Center and the Village of Millersport, and with development discussions with the county's townships and villages."
+- Fairfield County Commissioners, 2026-07-21, agenda: Review for Tuesday, July 21, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/agenda/review-agenda-07.21.26.pdf
+  - Also mentions: annex
+  - "Type II Expedited Annexation of 46.649 Acres from Walnut Township into the Village of Millersport, Submitted July 10, 2026, Agent for the Petitioner Michael Huber iii."
+  - "Application for Certificate Before the Ohio Power Siting Board, Fairfield Energy Center Project, OPSB Case No. 26-0160-EL-BGN vii."
+  - "Fairfield Energy Center, July 8, 2026, Re:"
+  - "Upcoming Public and Adjudicatory Hearings for the Proposed Fairfield Energy Center Project in the Village of Millersport, Fairfield County, Ohio viii."
+- Fairfield County Commissioners, 2026-07-21, minutes: Minutes for Tuesday, July 21, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/07.21.26-meeting-minutes.pdf
+  - "Application for Certificate Before the Ohio Power Siting Board, Fairfield Energy Center Project, OPSB Case No. 26-0160-EL-BGN • Fairfield Energy Center, July 8, 2026, Re:"
+  - "Upcoming Public and Adjudicatory Hearings for the Proposed Fairfield Energy Center Project in the Village of Millersport, Fairfield County, Ohio • Fairfield County Sheriff’s Office, Litter Report, April – June 2026 • Juvenile & Probate Court’s 2025 Annual Report • City of Lancaster’s Annual Comprehe"
+- Fairfield County Commissioners, 2026-07-21, minutes: Roundtable minutes for Tuesday, July 21, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/07.21.26-roundtable-minutes.pdf
+  - "He also noted that Transit employees have received new uniforms, thanked Facilities for completing the Workforce Center café, announced grant funding supporting respiratory and radiology education programs, recognized the graduation of 101 students, discussed financing related to the Shumaker Buildi"
+  - "During discussion, Commissioner Fix emphasized that Fairfield County is not actively recruiting data centers but evaluates proposals that meet the County's established standards, including whether the project will pay for improved infrastructure and power that will benefit residents and future devel"
+  - "Szabrak added that many proposed data center projects originate from companies contacting landowners and that each proposal must be evaluated based on available infrastructure and must contribute to improvements to water and wastewater systems, energy capacity, schools, and other community needs."
+- Fairfield County Commissioners, 2026-07-13, document: Weekly schedule for Monday, July 13, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/pdf/07.13.26-Commissioners-Schedule.pdf
+  - "Chestnut St., Lancaster Wednesday, July 15, 2026 8:30 a.m. – Millersport Business Group, American Legion, 2557 Canal Dr., Millersport Thursday, July 16, 2026 11:30 a.m.- Lancaster Fairfield Community Action Board of Directors’ Meeting 5:30 p.m. – Lancaster Festival Welcome Picnic, Ohio University - "
+- Fairfield County Commissioners, 2026-06-23, minutes: Minutes for Tuesday, June 23, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/06.23.26-meeting-minutes.pdf
+  - "Robert Slater II of Walnut Township spoke regarding the data center currently under construction in Millersport."
+- Fairfield County Commissioners, 2026-06-16, agenda: Review for Tuesday, June 16, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/agenda/review-agenda-06.16.26.pdf
+  - Leads named: Vantage
+  - "Millersport Business Group meeting, Wednesday, June 17, 2026, 8:30 a.m. at the American Legion, 2557 Canal Dr., Millersport, OH. iii."
+  - "Letter from a resident regarding the Vantage Data Center. 7."
+- Fairfield County Commissioners, 2026-06-16, minutes: Minutes for Tuesday, June 16, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/06.16.26-meeting-minutes.pdf
+  - Leads named: Vantage
+  - "Millersport Business Group meeting, Wednesday, June 17, 2026, 8:30 a.m. at the American Legion, 2557 Canal Dr., Millersport, OH. iii."
+  - "Letter from a resident regarding the Vantage Data Center."
+  - "He also highlighted partnerships with Anduril and Vantage Data Centers to support workforce training initiatives."
+- Fairfield County Commissioners, 2026-06-15, document: Weekly schedule for Monday, June 15, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/pdf/06.15.26-Commissioners-Schedule.pdf
+  - "Week of June 15, 2026 as of June 12, 2026 Monday, June 15, 2026 11:30 a.m. – Rotary, Levacy Center, 1550 Sheridan Drive, Lancaster Tuesday, June 16, 2026 9:00 a.m. – Review and Regular Meeting 11:00 a.m. – Veterans Hall of Fame Meeting Wednesday, June 17, 2026 8:30 a.m. – Millersport Business Group "
+- Fairfield County Commissioners, 2026-06-02, agenda: Review for Tuesday, June 2, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/agenda/review-agenda-06.02.26.pdf
+  - "Department of Commerce Division of Liquor Control, New Liquor Permit #10016639-1, The Pines at Buckeye Ridge, LLC, 3550 Blacklick Eastern Rd NE, Millersport ii."
+- Fairfield County Commissioners, 2026-06-02, minutes: Minutes for Tuesday, June 2, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/06.02.26-meeting-minutes.pdf
+  - Leads named: Vantage
+  - "Department of Commerce Division of Liquor Control, New Liquor Permit #10016639-1, The Pines at Buckeye Ridge, LLC, 3550 Blacklick Eastern Rd NE, Millersport ii."
+  - "Utilities Director Tony Vogel provided an update on ongoing discussions surrounding data centers."
+  - "He reported that the Vantage Data Center project continues to progress and reiterated that the facility will generate its own power and utilize less water than a typical data center."
+  - "Commissioner Levacy shared highlights from his Memorial Day activities in Millersport, where he participated in the community's observance honoring those who have served in the military."
+- Fairfield County Commissioners, 2026-05-19, agenda: Review for Tuesday, May 19, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/agenda/review-agenda-05.19.26.pdf
+  - "Millersport Business Group, May 20, 2026, 8:30 a.m., American Legion, 2557 Canal Dr., Millersport iii."
+  - "Vorys, May 15, 2026, Letter Regarding Application for Certificate Before the Ohio Power Siting Board Fairfield Energy Center Project, OPSB Case No. 26-0160-EL- BGN iv."
+- Fairfield County Commissioners, 2026-05-19, minutes: Minutes for Tuesday, May 19, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/05.19.26-meeting-minutes.pdf
+  - "Commissioner Levacy added that county growth continues alongside villages and townships and noted that the assistance provided to Millersport has been invaluable."
+  - "Calendar Review/Invitations Received Informational Items © Open House & Ribbon Cutting, Fairfield Center of Hope and Supported Housing, May 19, 2026, 12:30 p.m., 230 & 231 Venture Place, Lancaster • Millersport Business Group, May 20, 2026, 8:30 a.m., American Legion, 2557 Canal Dr., Millersport • G"
+- Fairfield County Commissioners, 2026-05-18, document: Weekly schedule for Monday, May 18, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/pdf/05.18.26-Commissioners-Schedule.pdf
+  - "Week of May 18, 2026 as of May 15, 2026 Monday, May 18, 2026 No Events Scheduled Tuesday, May 19, 2026 9:00 a.m. – Review and Regular Meeting 9:15 a.m. – Community Development Block Grant 2nd Hearing 10:30 a.m. – Commission Connection Video 12:30 p.m. – Venture Place Open House & Ribbon Cutting, 230"
+- Fairfield County Commissioners, 2026-04-14, agenda: Review for Tuesday, April 14, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/agenda/review-agenda-04.14.26.pdf
+  - "Millersport Business Group, April 15, 2026, 8:30 a.m., American Legion, 2557 Canal St., Millersport iii."
+- Fairfield County Commissioners, 2026-04-14, minutes: Minutes for Tuesday, April 14, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/04.14.26-meeting-minutes.pdf
+  - "Chestnut St., Lancaster • Millersport Business Group, April 15, 2026, 8:30 a.m., American Legion, 2557 Canal St., Millersport • Harcum House Donor Appreciation Reception, April 15, 2026, 4:00 p.m., Harcum House, 216 Trace Dr., Lancaster • Family and Children First Council Executive Committee Meeting"
+- Fairfield County Commissioners, 2026-04-13, document: Weekly schedule for Monday, April 13, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/pdf/04.13.26-Commissioners-Schedule.pdf
+  - "Chestnut St., Lancaster Wednesday, April 15, 2026 8:30 a.m. – Millersport Business Group, American Legion, 2557 Canal St., Millersport 4:00 p.m. - Harcum House Donor Appreciation Reception, Harcum House, 216 Trace Dr., Lancaster Thursday, April 16, 2026 No Events Scheduled Friday, April 17, 2026 8:3"
+- Fairfield County Commissioners, 2026-04-07, minutes: Minutes for Tuesday, April 7, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/04.07.26-meeting-minutes.pdf
+  - "Silcott noted that there are many opportunities throughout the county that could positively impact the workforce, including the emergence of data centers, though he expressed his reservations about them due to their resource usage and limited job creation."
+  - "Claypool indicated that he would favor large-scale manufacturing operations and noted that data centers can also be beneficial, particularly due to the construction jobs and economic activity they generate."
+  - "He also addressed the Millersport area data center, clarifying that it is a closed system that cools its own water, emphasizing that misconceptions exist but the benefits outweigh any concerns."
+- Fairfield County Commissioners, 2026-03-31, agenda: Review for Tuesday, March 31, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/agenda/review-agenda-03.31.26.pdf
+  - "Fairfield Energy Center, Second Public Informational Meeting, April 2, 2026, 6:00 p.m., Millersport High School Cafeteria, 11850 Lancaster St., Millersport iv."
+- Fairfield County Commissioners, 2026-03-31, minutes: Minutes for Tuesday, March 31, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/03.31.26-meeting-minutes.pdf
+  - "Tony Vogel shared an update about repairs for the Lancaster Festival and said that he would be attending upcoming meetings in Millersport and Greenfield Township."
+- Fairfield County Commissioners, 2026-03-30, document: Weekly schedule for Monday, March 30, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/pdf/03.30.26-Commissioners-Schedule.pdf
+  - "Main St., Lancaster Thursday, April 2, 2026 6:00 p.m. – Fairfield Energy Center Second Public Informational Meeting, Millersport High School Cafeteria, 11850 Lancaster St., Millersport Friday, April 3, 2026 12:00 p.m. – Fairfield County Offices Close in Observance of Good Friday Saturday, April 4, 2"
+- Fairfield County Commissioners, 2026-03-24, minutes: Minutes for Tuesday, March 24, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/03.24.26-meeting-minutes.pdf
+  - Leads named: Vantage
+  - "He also noted ongoing collaboration with the Village of Millersport on the design of its new wastewater facility."
+  - "Commissioner Levacy stated that he had asked Tony Vogel and his staff to speak to the Buckeye Lake for Tomorrow group regarding the Vantage Data Center."
+- Fairfield County Commissioners, 2026-03-23, document: Weekly schedule for Monday, March 23, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/pdf/03.23.26-Commissioners-Schedule.pdf
+  - "Columbus St., Lancaster 6:00 p.m. – Fairfield Energy Center’s First Public Informational Meeting, Millersport High School Cafeteria 11850 Lancaster St., Millersport 7:00 p.m. – Fairfield County Health District Advisory Council Meeting, The Levacy Center, 1550 Sheridan Dr., Suite 100, Lancaster Frida"
+- Fairfield County Commissioners, 2026-03-17, agenda: Review for Tuesday, March 17, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/agenda/review-agenda-03.17.26.pdf
+  - "Millersport Business Group, March 18, 2026, 8:30 a.m., American Legion, 2557 Canal St., Millersport ii."
+  - "Fairfield Energy Center, March 5, 2026, Re:"
+  - "Fairfield Energy Center Public Informational Meeting for Proposed Natural Gas Generation Facility in the Village of Millersport, Fairfield County, Ohio, First Meeting iii."
+  - "Fairfield Energy Center, March 11, 2026, Re:"
+  - "Fairfield Energy Center Second Public Informational Meeting for Proposed Natural Gas Generation Facility in the Village of Millersport, Fairfield County, Ohio 7."
+- Fairfield County Commissioners, 2026-03-17, minutes: Minutes for Tuesday, March 17, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/03.17.26-meeting-minutes.pdf
+  - "Budget Review Budget Director, Bart Hampson Calendar Review/Invitations Received - The Calendar Review and Invitations Received were provided by Communications and Information Coordinator, Bennett Niceswanger. • Millersport Business Group, March 18, 2026, 8:30 a.m., American Legion, 2557 Canal St., "
+  - "High St., Columbus Correspondence • County Municipal Court, Criminal/Traffic Division Fees Collected Report, February 2026 • Fairfield Energy Fairfield Center, March 5, 2026, Re:"
+  - "Fairfield Energy Center Public Informational Meeting for Proposed Natural Gas Generation Facility in the Village of Millersport, Fairfield County, Ohio, First Meeting • ‘Fairfield Energy Center, March 11, 2026, Re:"
+  - "Fairfield Energy Center Second Public Informational Meeting for Proposed Natural Gas Generation Facility in the Village of Millersport, Fairfield County, Ohio Updates from Elected Officials and Department Heads Commissioner Davis stated he appreciates that so many elected officials and department he"
+  - "Utilities was able to maintain services during the recent outages and the office has been working with the Village of Millersport on the design of their new wastewater facility."
+- Fairfield County Commissioners, 2026-03-16, document: Weekly schedule for Monday, March 16, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/pdf/03.16.26-Commissioners-Schedule.pdf
+  - "Week of March 16, 2026 as of March 13, 2026 Monday, March 16, 2026 No Events Scheduled Tuesday, March 17, 2026 9:00 a.m. – Review and Regular Meeting 10:00 a.m. – Executive Session, Pending or Imminent Court Action 10:15 a.m. – Executive Session, Security Matters Wednesday, March 18, 2026 8:30 a.m. "
+- Fairfield County Commissioners, 2026-02-24, minutes: Minutes for Tuesday, February 24, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/02.24.26-meeting-minutes.pdf
+  - Leads named: Vantage
+  - "Old Business Commissioner Levacy stated that Vantage Data Center and Village of Millersport will be holding a meeting."
+- Fairfield County Commissioners, 2026-02-24, minutes: Roundtable minutes for Tuesday, February 24, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/02.24.26-meeting-roundtable-minutes.pdf
+  - Leads named: Vantage
+  - "He announced an upcoming ribbon cutting for new lab and office space and provided an update on the Vantage Data Center project, including planned water system improvements in Millersport."
+  - "He stated that his office is assisting with water system upgrades in Millersport related to the Data Center project and indicated that the facility’s anticipated water usage will be minimal."
+- Fairfield County Commissioners, 2026-02-17, agenda: Review for Tuesday, February 17, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/agenda/review-agenda-02.17.26.pdf
+  - "Millersport Business Group Meeting, February 18, 2026, 8:30 a.m., American Legion, 2557 Canal Dr., Millersport ii."
+- Fairfield County Commissioners, 2026-02-17, minutes: Minutes for Tuesday, February 17, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/02.17.26-meeting-minutes.pdf
+  - Leads named: Vantage
+  - "Calendar Review/Invitations Received Informational Items • Millersport Business Group Meeting, February 18, 2026, 8:30 a.m., American Legion, 2557 Canal Dr., Millersport • Veteran Services Meeting, February 18, 2026, 3:00 p-m., Veteran Services, 1550 Sheridan Dr., Lancaster • Capital Budget Discussi"
+  - "Commissioner Davis asked if Vantage Data was at a point where concerns regarding State legislature had passed."
+  - "Rick Szabrak replied that Vantage Data has already received the necessary approvals."
+- Fairfield County Commissioners, 2026-02-16, document: Weekly schedule for Monday, February 16, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/pdf/02.16.26-Commissioners-Schedule.pdf
+  - "Week of February 16, 2026 as of February 13, 2026 Monday, February 16, 2026 Fairfield County Offices are Closed in Observance of Presidents Day Tuesday, February 17, 2026 9:00 a.m. – Review and Regular Meeting 10:30 a.m. – Land Bank Meeting Wednesday, February 18, 2026 8:30 a.m. – Millersport Busine"
+- Fairfield County Commissioners, 2026-02-10, minutes: Minutes for Tuesday, February 10, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/02.10.26-meeting-minutes.pdf
+  - "Jon Kochis, stated that EMA will consult with a public safety team that will guide the outfitting process for the vehicle. • JFS has nine resolutions for service agreements for network placements for children in the care and custody of Child Protective Services. • The Sheriff’s Office has a resoluti"
+  - "She plans to pursue a Neighborhood Revitalization Grant with the Village of Thurston, and highlighted ongoing work with Millersport on a transportation overlay plan."
+- Fairfield County Commissioners, 2026-01-20, agenda: Review for Tuesday, January 20, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/agenda/review-agenda-01.20.26.pdf
+  - "Millersport Business Group Meeting, January 21, 2026, 8:30 a.m., American Legion, 2557 Canal St., Millersport ii."
+- Fairfield County Commissioners, 2026-01-20, minutes: Minutes for Tuesday, January 20, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/01.20.26-meeting-minutes.pdf
+  - Leads named: Vantage
+  - "Calendar Review/Invitations Received Calendar Review/Invitations Received Informational Items Informational Items •• Millersport Millersport Business Business Group Group Meeting, Meeting, January January 21, 21, 2026, 2026, 8:30 8:30 a.m., a.m., American American Legion, Legion, 2557 2557 Canal Can"
+  - "Rick Rick Szabrak Szabrak stated stated he he attended attended a a meeting in Millersport, meeting in Millersport, and and the the Vantage Vantage Data Data Center Center has has been been very very transparent transparent with with the community."
+  - "The dialogue dialogue around around the the data data center center has has been been great. great."
+  - "Vogel’s involvement Vogel’s with the involvement with the $50,000,000 $50,000,000 water water system system in in Millersport."
+  - "Vogel Vogel replied replied that that the the data data center center will will have have staging staging areas areas that that will will cool cool the the water water down down before it before it is is treated. treated."
+- Fairfield County Commissioners, 2026-01-19, document: Weekly schedule for Monday, January 19, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/pdf/01.19.26-Commissioners-Schedule.pdf
+  - "Columbus St., Lancaster Wednesday, January 21, 2026 8:30 a.m. – Millersport Business Group, American Legion, 2557 Canal St., Millersport Thursday, January 22, 2026 11:30 a.m. – Lancaster-Fairfield Community Action Agency Board Meeting, Recycling Center, 1761 E."
+- Fairfield County Commissioners, 2026-01-06, minutes: Minutes for Tuesday, January 6, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/pdf/01.06.26-meeting-minutes.pdf
+  - Leads named: Vantage
+  - "Tony Vogel stated Utilities will continue helping Millersport with the data center."
+  - "Commissioner Davis met with Vantage Data regarding donating to United Way, and they donated."
+  - "Rick Szabrak thanked Utilities for their work with the Village of Millersport."
+  - "Commissioner Levacy spoke on the impact of the Vantage Data Center on the Village of Millersport."
+- Fairfield County Commissioners, 2025-12-02, agenda: Agenda for Tuesday, December 2, 2025 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/agenda/agenda-12.02.25.pdf
+  - Also mentions: annex
+  - "REGULAR AGENDA #52 - 2025 FAIRFIELD COUNTY COMMISSIONERS' OFFICE DECEMBER 02, 2025 AGENDA FOR TUESDAY, DECEMBER 02, 2025 9:00 AM Review Regular Meeting Pledge of Allegiance Announcements Approval of Minutes for November 18, 2025 Commissioners 2025-12.02.a A Resolution to Approve the Expedited Type I"
+- Fairfield County Commissioners, 2025-12-02, minutes: Minutes for Tuesday, December 2, 2025 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/12.02.25-meeting-minutes.pdf
+  - Leads named: Vantage
+  - Also mentions: annex
+  - "Resolutions of note: • The first resolution is to approve a petition for a Expedited Type II Annexation of 0.51 +/- acres from Walnut Township to the Village of Millersport."
+  - "Vantage Data Center officially purchased property in Millersport and will now have compliance steps to complete."
+  - "Steve Davis and Jeff Fix Approval of Resolutions from the Fairfield County Board of Commissioners On the motion of Steve Davis and the second of Jeff Fix, the Board of Commissioners voted to approve the following resolutions: 2025-12.02.a A Resolution to Approve the Expedited Type II Annexation of 0"
+- Fairfield County Commissioners, 2025-11-04, agenda: Review for Tuesday, November 4, 2025 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/agenda/review-agenda-11.04.25.pdf
+  - Also mentions: annex
+  - "Expedited Type II Annexation, .51 +/- Acres, Walnut Township to the Village of Millersport, Agent for the Petitioner, Zachary Walker ii."
+- Fairfield County Commissioners, 2025-11-04, minutes: Minutes for Tuesday, November 4, 2025 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/11.04.25-meeting-minutes.pdf
+  - Also mentions: annex
+  - "NW, Carroll Correspondence • Expedited Type II Annexation, .51 Acres +/- Acres, Walnut Township to the Village of Millersport, Agent for the Petitioner, Zachary Walker • Email from JobsOhio for Commissioner Fix, October 29, 2025, Regarding Appreciation of Partnership in Driving Economic Development "
+  - "Tony Vogel stated his office is assisting the Village of Millersport with a proposal for a new wastewater treatment facility."
+  - "Rick Szabrak stated that the Utilities department has been invaluable with the project, which will be transformational Millersport."
+- Fairfield County Commissioners, 2025-11-04, minutes: Roundtable for Tuesday, November 4, 2025 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/11.04.25-roundtable-minutes.pdf
+  - Leads named: Vantage
+  - "Rick Szabrak stated that Vantage Data Centers and the Village of Millersport are close to completing an agreement which will bring hundreds of jobs to that area."
+  - "The data center will have its own power plant and will not use electricity from the grid."
+  - "Millersport has adopted it as well and is using it with the Vantage Data Center."
+- Fairfield County Commissioners, 2025-10-21, agenda: Agenda for Tuesday, October 21, 2025 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/agenda/agenda-10.21.25.pdf
+  - Leads named: Vantage
+  - "AND APPROVING RELATED MATERIALS [Economic & Workforce Development] 2025-10.21.e A RESOLUTION AUTHORIZING THE EXECUTION AND DELIVERY OF AN ESCROW AGREEMENT BETWEEN THE COUNTY, THE VILLAGE OF MILLERSPORT, NORTH VALLEY BANK, AND VANTAGE DATA CENTERS MANANGEMENT COMPANY;"
+- Fairfield County Commissioners, 2025-10-21, minutes: Minutes for Tuesday, October 21, 2025 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/10.21.25-meeting-minutes.pdf
+  - Leads named: Vantage
+  - Also mentions: enterprise zone
+  - "The first is a resolution authorizing an Enterprise Zone agreement between Fairfield County and Vantage Data Centers and authorizing a school compensation agreement."
+  - "The second resolution is to authorize an escrow agreement between the county, the Village of Millersport, North Valley Bank, and Vantage Data Centers."
+  - "Rick Szabrak stated the resolution for the enterprise agreement allows Vantage Data Centers to power the data center without taking away electricity from the power grid."
+  - "Under the escrow agreement, legal fees and other costs will be covered by Vantage Data Centers."
+  - "Szabrak stated the agreement is a opportunity for the Village of Millersport and the two area school districts. • The Engineer’s Office has a resolution to authorize a Road Usage Agreement between Fairfield County and the Ohio Power Company. • Facilities has a resolution to approve an easement for n"
+- Fairfield County Commissioners, 2025-10-14, minutes: Budget hearing for Tuesday, October 14, 2025 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/10.14.25-budget-hearings-minutes-packet.pdf
+  - "Commissioner Levacy asked about the data center meetings."
+  - "Mattei stated RPC entered into a Memorandum of Understanding with Millersport to provide services."
+  - "Gorsuch West Elementary, Head Start Preschool, Medill Elementary, Millersport i Elementary, Mt."
+  - "After School Programs of Lancaster, Fairfield 2-1-1, Fairfield County District Libraries, Health Department, Lutheran Social Services Keller Market, Lancaster City Parks, Meals on Wheels, Fairfield Center of Hope (adults in recovery), Women Infants & Children (WIC) NS The program partners with sever"
+- Fairfield County Commissioners, 2025-10-07, minutes: Minutes for Tuesday, October 7, 2025 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/10.07.25-meeting-minutes.pdf
+  - Leads named: Behind-the-meter gas plant, Vantage, Will-Power OH (NEO, Meta)
+  - Also mentions: development agreement
+  - "Resolutions of note: • A resolution from Economic and Workforce Development to authorize the development agreement between Fairfield County, the Village of Millersport, Karis Critical CMH, LLC, and the Vantage Data Centers Management Company."
+  - "Sean Byrne, Scott Owens, and John Jarman with the Vantage Data Center project in Millersport stated that they are in the final stages before construction of their facility can begin."
+  - "Commissioner Davis asked how this data center is different from others in its consumption of water."
+  - "The representatives explained that the data center will use a closed loop system which reuses the water."
+  - "A natural gas power plant will also sit next to the facility and generate power behind the meter."
+- Fairfield County Commissioners, 2025-10-07, minutes: Budget hearing for Tuesday, October 7, 2025 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/10.07.25-budget-hearings-minutes-packet.pdf
+  - "Commissioner Levacy asked about the data center meetings."
+  - "Mattei stated RPC entered into a Memorandum of Understanding with Millersport to provide services."
+- Fairfield County Commissioners, 2025-09-30, minutes: Minutes for Tuesday, September 30, 2025 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/09.30.25-meeting-minutes.pdf
+  - "Holly Mattei stated that they have entered into a Memorandum of Understating with the Village of Millersport to help the village administer zoning regulations."
+  - "Vince Carpico stated that there would be a resolution on the agenda for the next meeting regarding the Millersport Data Center."
+- Fairfield County Commissioners, 2025-09-08, document: Weekly schedule for the week of Monday, September 8, 2025 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/pdf/09.08.25-Commissioners-Schedule.pdf
+  - "Chestnut St., Lancaster Wednesday, September 10, 2025 8:30 a.m. – Fairfield 33 Development Alliance Meeting, Kingsbury Senior Living, 1572 Timbertop St., Lancaster Thursday, September 11, 2025 5:30 p.m. – Soil & Water Conservation District Banquet, Millersport Lions Clubhouse, 2905 Chautauqua Blvd."
+  - "Millersport Friday, September 12, 2025 No Events Scheduled Saturday, September 13, 2025 No Events Scheduled Sunday, September 14, 2025 No Events Scheduled"
+- Fairfield County Commissioners, 2025-09-04, minutes: Minutes for Thursday, September 4, 2025 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/09.04.25-meeting-minutes.pdf
+  - "Thurston and Millersport have already adopted a new zoning code and there are several other communities working to adopt their zoning codes."
+- Fairfield County Commissioners, 2025-08-12, minutes: Minutes for Tuesday, August 12, 2025 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/08.12.25-meeting-minutes.pdf
+  - "Josh Anders reported that the Utilities Department has been working with the Village of Millersport and the Village of Rushville on various projects."
+- Fairfield County Commissioners, 2025-07-22, minutes: Minutes for Tuesday, July 22, 2025 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/07.22.25-meeting-minutes.pdf
+  - "Paul McCord of Millersport stated he has solar panels on his house but opposes the use of solar on agricultural land."
+  - "Josh Anders stated that Utilities is helping Millersport with water and wastewater needs."
+  - "Kochis spoke about flooding in Millersport and asked people to stay weather aware."
+- Fairfield County Commissioners, 2025-07-15, minutes: Minutes for Tuesday, July 15, 2025 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/07.15.25-meeting-minutes.pdf
+  - "She also provided other statistics on the number of impacted homes and megawatts generated."
+  - "Selina McCord of Millersport requested a letter of opposition against the Eastern Cottontail solar project, adding that there would be negative impacts to her property."
+  - "Menningen. e Soil & Water Conservation District’s Annual Meeting, September 11, 2025, 5:30 p.m., Millersport Lions Clubhouse, 2905 Chautauqua Blvd., Millersport Correspondence e AEP Ohio, June 17, 2025, Construction Notice, West Lancaster – South Baltimore 138 kV Transmission Line Adjustment Project"
+  - "Rick Szabrak announced that Governor DeWine vetoed the item in the state budget bill that would have impacted on the Millersport data center project and is pleased that the project will continue."
+- Fairfield County Commissioners, 2025-07-15, minutes: Roundtable minutes for Tuesday, July 15, 2025 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/07.15.25-meeting-roundtable-minutes.pdf
+  - "Holly Mattei is assisting communities with the adoption of a model zoning code, noting that Thurston and Millersport have already adopted it."
+- Fairfield County Commissioners, 2025-07-08, agenda: Review for Tuesday, July 8, 2025 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/agenda/review-agenda-07.08.25.pdf
+  - "Soil & Water Conservation District’s Annual Meeting, September 11, 2025, 5:30 p.m., Millersport Lions Clubhouse, 2905 Chautauqua Blvd., Millersport e."
+- Fairfield County Commissioners, 2025-07-08, minutes: Minutes for Tuesday, July 8, 2025 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/07.08.25-meeting-minutes.pdf
+  - "Menningen. • Soil & Water Conservation District’s Annual Meeting, September 11, 2025, 5:30 p.m., Millersport Lions Clubhouse, 2905 Chautauqua Blvd., Millersport Correspondence • AEP Ohio, June 17, 2025, Construction Notice, West Lancaster – South Baltimore 138 kV Transmission Line Adjustment Project"
+  - "Rick Szabrak announced that Governor DeWine vetoed the item in the state budget bill that would have impacted on the Millersport data center project and is pleased that the project will continue."
+- Fairfield County Commissioners, 2025-06-24, minutes: Minutes for Tuesday, June 24, 2025 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/06.24.25-meeting-minutes.pdf
+  - "Sherry Pymer of Millersport commented that the residents in Amanda are experiencing the same challenges her community faced a year ago with the solar companies."
+  - "He also noted that the budget contains language that may affect the Millersport data center, and he is collaborating with Senator Schaffer on ways to address this."
+  - "Commissioner Levacy explained that the Millersport data center would create more jobs than typical data centers which he believes should be taken into account by the legislators."
+- Fairfield County Commissioners, 2025-06-17, minutes: Minutes for Tuesday, June 17, 2025 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/06.17.25-meeting-minutes.pdf
+  - Also mentions: annex
+  - "Do not click links or open attachments unless you recognize the sender and know the content is safe. > > >> >>I am writing to give my approval of solar projects. >> National Grid Renewables/Geronimo Power are nearly finished with a >> solar facility built on my property and two other adjoining farms"
+  - "Columbus Dispatch’s May 30th Article on the expected Millersport Data Center The Dispatch ran an article written by Max Filby on a new $1 billion data center that is expected to start construction by the end of the year in Millersport."
+  - "The data center will be built by Vantage, a Denver-based company, on the 496 +/- acres annexed into the Village of Millersport near state routes 204 and 37."
+  - "The project is expected to create hundreds of jobs and become the largest employer in Millersport."
+  - "Correspondence • Board of Elections’ Certificate of Result of Election, Fairfield County Board of Developmental Disabilities Renewal Levy • Columbus Dispatch, Max Filby, May 30, 2025, “Central Ohio in Line for $1 Billion-Plus Data Center” • Thank You Note to Commissioner Levacy from the Military Vet"
+- Fairfield County Commissioners, 2025-06-10, minutes: Minutes for Tuesday, June 10, 2025 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/06.10.25-meeting-minutes.pdf
+  - Also mentions: annex
+  - "Columbus Dispatch’s May 30th Article on the expected Millersport Data Center The Dispatch ran an article written by Max Filby on a new $1 billion data center that is expected to start construction by the end of the year in Millersport."
+  - "The data center will be built by Vantage, a Denver-based company, on the 496 +/- acres annexed into the Village of Millersport near state routes 204 and 37."
+  - "The project is expected to create hundreds of jobs and become the largest employer in Millersport."
+  - "Correspondence • Board of Elections’ Certificate of Result of Election, Fairfield County Board of Developmental Disabilities Renewal Levy • Columbus Dispatch, Max Filby, May 30, 2025, “Central Ohio in Line for $1 Billion-Plus Data Center” • Thank You Note to Commissioner Levacy from the Military Vet"
+  - "Adjournment Sherry Pymer stated that the proposed data center in Millersport must go through the OPSB for approval and has a case number assigned to it."
+- Fairfield County Commissioners, 2025-05-13, minutes: Minutes for Tuesday, May 13, 2025 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/05.13.25-meeting-minutes.pdf
+  - "The second is from petitioner Elizabeth Seedorf for 496.232 acres from Walnut Township to the Village of Millersport."
+  - "Tangeman stated she was working for the company that is bringing the data center to the county and stated her appreciation for those who have helped with the process."
+  - "Tangeman stated Millersport is working on agreements that will ensure everything is in place before the data center breaks ground."
+  - "Commissioner Fix stated the data center team adhered to the non-disclosure agreement and that he has only heard positive comments from his team about working with the developers."
+- Fairfield County Commissioners, 2025-04-15, agenda: Review for Tuesday, April 15, 2025 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/agenda/review-agenda-04.15.25.pdf
+  - Also mentions: annex
+  - "Expedited Type II Annexation, 496.232 +/- Acres from Walnut Township to the Village of Millersport, Agent for the Petitioner – Elizabeth Seedorf iii."
+- Fairfield County Commissioners, 2025-04-15, minutes: Minutes for Tuesday, April 15, 2025 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/04.15.25-meeting-minutes.pdf
+  - Also mentions: annex
+  - "LPA • Expedited Type II Annexation, 496.232 +/- Acres from Walnut Township to the Village of Millersport, Agent for the Petitioner – Elizabeth Seedorf • Fairfield County Municipal Court Fee Report, Criminal/Traffic Division, March 2025 Updates from Elected Officials and Department Heads Sheriff Lape"
+  - "Old Business Commissioner Levacy spoke about the Bicentennial Celebration for Millersport and the many proclamations the village received from state officials."
+  - "Expedited Type IT Annexation, 496.232 +/- Acres from ee Ce Walnut Township to the Village of Millersport, Agent for Aundrea N."
+  - "Hustead 1998 Refugee Street NE 1.221 + acres Millersport, Ohio 43046 (PIDs 0460044000, 0460044800) Sherrie L."
+  - "Hustead Date Signed 4/15/2025 030 PETITION FOR ANNEXATION TO THE VILLAGE OF MILLERSPORT, OHIO OF 496.232 +/-ACRES, MORE OR LESS, IN WALNUT TOWNSHIP, FAIRFIELD COUNTY, OHIO Now comes the undersigned, petitioner in the premises and being the sole owner of a certain area as hereinafter described, consi"
+- Fairfield County Commissioners, 2025-04-08, minutes: Minutes for Tuesday, April 8, 2025 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/04.08.25-meeting-minutes.pdf
+  - "Resolutions of note: • A proclamation recognizing the Bicentennial of the Village of Millersport."
+  - "David Levacy, Steve Davis, and Jeff Fix Approval of Resolutions from the Fairfield County Commissioners On the motion of David Levacy and the second of Steve Davis, the Board of Commissioners voted to approve the following resolutions from the Fairfield County Commissioners: 2025-04.08.a A Resolutio"
+  - "Commissioner Levacy provided some of the history of the canal and the many immigrants who helped to build and operate the canal that led to the settlement of the Village of Millersport. 2025-04.08.b A Resolution in Support of State Issue 2, Renewal of the State Capital Improvement Program, on the Ma"
+- Fairfield County Commissioners, 2025-02-25, minutes: Minutes for Tuesday, February 25, 2025 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/02.25.25-meeting-minutes.pdf
+  - "Public Comments Robert Slater II of Millersport spoke on the process for the upcoming evidentiary hearing for the Eastern Cottontail solar project and believes many of the other board members on the Ohio Power Siting Board are not qualified to pass judgement on the project because they are directors"
+- Fairfield County Commissioners, 2025-02-18, minutes: Minutes for Tuesday, February 18, 2025 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/02.18.25-meeting-minutes.pdf
+  - Leads named: Google Ohio
+  - "Four pertaining to Advertising and Drawing Approvals for the Old Millersport Road and Old Mill Road Bridge Replacement Projects."
+  - "Commissioner Fix met with a representative from Google who spoke about the data center in Lancaster."
+- Fairfield County Commissioners, 2025-02-04, minutes: Minutes for Tuesday, February 4, 2025 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/02.04.25-meeting-minutes.pdf
+  - "Allison Barrick of Millersport stated she lives % mile form the project and asked the Commissioners to write a letter of opposition to the OPSB."
+- Fairfield County Commissioners, 2025-01-07, minutes: Minutes for Tuesday, January 7, 2025 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/01.07.25-meeting-minutes.pdf
+  - "Selina McCord of Millersport asked that the Commissioners be in unison with the Citizens for Fair Fields in their fight against solar energy farms."
+  - "Pastor Jim Condry of Millersport does not believe solar projects will benefit the county since the energy is to be exported."
+
+### Neo Power Generation Facility (L100001083753), Licking County
+
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-11-03, minutes: Council Minutes 11-3-26, https://newalbanyohio.org/wp-content/uploads/2026/11/Council-Minutes-11-3-26.pdf
+  - Leads named: Behind-the-meter gas plant, PowerConneX and EdgeConneX, Socrates (Meta, Williams), Will-Power OH (NEO, Meta)
+  - Also mentions: tax abatement
+  - "Mayor Spalding encouraged residents with questions about this council meeting to contact the city’s communications team by email and referred residents to the city’s website for the energy generation FAQ page. 1 a=—_ NEW ce Council Minutes — Regular Meeting — — me ALBAN Y 2 November3, 2026 COMMUNITY"
+  - "He explained that the Ohio Power Siting Board (OPSB) was created by the Ohio legislature under Chapter 4906 of the Ohio Revised Code (ORC), they had accompanying rules that had been adopted pursuant to legislative authority, and ORC section 4906.13 gave the state primacy over the siting of a number "
+  - "Director Williams reported that Licking County had seven applications for behind-the-meter gas-fired generation, three of them accelerated and four full applications."
+  - "PowerConnex 3, Socrates South, and Socrates the Younger were already industrial in nature and were auto-approved in the 90-day accelerated rate."
+  - "Two of the full applications had been decided, and two, Neo Power Generation Facility (Neo) and PCX 3PowerConnex 3 were pending."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2016-05-19, minutes: Council Minutes 5-19-16, https://newalbanyohio.org/wp-content/uploads/2026/06/Council-Minutes-5-19-16.pdf
+  - Leads named: QTS, Will-Power OH (NEO, Meta)
+  - "Council Member Kist reported the SAB heard a presentation from city staff about the history and planning of data centers in New Albany."
+  - "A monetary donation arrangement with QTS was finalized, replacing a prior plan for direct sapling donation."
+  - "QTS would contribute $34,000 in 2026 to fund the planting of 3,149 trees and an associated invasive species removal effort."
+  - "Council Member Kist asked and Manager Christian answered that a percentage of the overall site was how the city determined if a data center was considered a primary usage."
+  - "Data centers could occupy no more than 20% of the primary buildings within the zoning district."
+- Fairfield County Commissioners, 2026-02-24, agenda: Review for Tuesday, February 24, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/agenda/review-agenda-02.24.26.pdf
+  - Leads named: Will-Power OH (NEO, Meta)
+  - "Bricker Graydon Wyatt, February 13, 2026, Notice of Filing, Application of Will-Power Pipeline OH, LLC for the Aristotle Booster Station in Liberty Township ii."
+- Fairfield County Commissioners, 2025-10-07, minutes: Minutes for Tuesday, October 7, 2025 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/10.07.25-meeting-minutes.pdf
+  - Leads named: Behind-the-meter gas plant, Vantage, Will-Power OH (NEO, Meta)
+  - Also mentions: development agreement
+  - "Resolutions of note: • A resolution from Economic and Workforce Development to authorize the development agreement between Fairfield County, the Village of Millersport, Karis Critical CMH, LLC, and the Vantage Data Centers Management Company."
+  - "Sean Byrne, Scott Owens, and John Jarman with the Vantage Data Center project in Millersport stated that they are in the final stages before construction of their facility can begin."
+  - "Commissioner Davis asked how this data center is different from others in its consumption of water."
+  - "The representatives explained that the data center will use a closed loop system which reuses the water."
+  - "A natural gas power plant will also sit next to the facility and generate power behind the meter."
+
+### Portsmouth Powered Land Project (L100001083783), Pike County
+
+- Village of Piketon council and boards (Pike County), 2026-01-20, document: Mintues for January 20, 2026, https://piketonohio.gov/wp-content/uploads/2026/03/Mintues-for-January-20-2026.pdf
+  - "VILLAGE OF PIKETON January 20, 2026 COUNCIL MEETING MINUTES CALL TO ORDER:"
+  - "The Mayor also addressed Bryan and asked if he has had any dealings in the past with data centers?"
+  - "The Mayor read aloud Resolution 2026-02, allowing the Mayor to enter into a supplemental water supply revolving loan account agreement on behalf of the Village of Piketon."
+
+### PowerConneX Ashville Energy Center (L100001080986), Pickaway County
+
+- Pickaway County Commissioners, 2026-11-24, minutes: Minutes for November 24, 2026, https://pickawaycountyohio.gov/pdf/Minutes-2026-11-24-Minutes.pdf
+  - "The following is a summary of the report provided by Sheriff Hafey, Pickaway County Sheriff. • Detectives and Sheriff met with Elected Coroner Cotton. • Retired Sergent Billy Huffman passed away. • John Strawser, and Ashley Dailey receiving award for assisting with command staff in Ashville. • Capta"
+- Pickaway County Commissioners, 2026-11-17, minutes: Minutes for November 17, 2026, https://pickawaycountyohio.gov/pdf/Minutes-2026-11-17-Minutes.pdf
+  - Also mentions: cra, plat, rezon
+  - "November 10th Agenda Review ➢ Anduril Site Replat ➢ Scioto Township Zoning Amendment – Data Centers ➢ Harrison Township Rezoning Amendment -- RBD Outstanding Plats: ➢ Duvall Road Right-of-Way Dedication West ➢ Duvall Road Right-of-Way Dedication East ➢ Arsenal Avenue ROW Dedication • Lot Splits: ➢ 2"
+  - "The following is a summary of the report provided by Major John Strawser, Pickaway County Sheriff’s Office. • November 6 staff of the Sheriff’s Office toured the Andruil building. • Sgt David Mcintyre struck a deer with cruiser, currently being repaired. • Sheriff’s Office had a truck given to us fr"
+- Pickaway County Commissioners, 2026-08-04, minutes: Minutes for August 4, 2026, https://pickawaycountyohio.gov/pdf/Minutes-2026-08-04-Minutes.pdf
+  - "The following is a summary of the report provided by Sheriff Hafey, Pickaway County Sheriff. 5 TUESDAY, AUGUST 4, 2026 OFFICE OF THE BOARD OF COMMISSIONERS PICKAWAY COUNTY, OHIO • National Night Out is tonight with Ashville, Tarlton, and Williamsport. • Attended Friday in the Park this past Friday w"
+- Pickaway County Commissioners, 2026-06-30, minutes: Minutes for June 30, 2026, https://pickawaycountyohio.gov/pdf/Minutes-2026-06-30-Minutes.pdf
+  - "Teays Valley Local School District 385 Circleville Avenue Ashville, Ohio 43103 Attn:"
+- Pickaway County Commissioners, 2026-05-12, minutes: Minutes for May 12, 2026, https://pickawaycountyohio.gov/pdf/Minutes-2026-05-12-Minutes.pdf
+  - Leads named: PowerConneX and EdgeConneX
+  - Also mentions: plat
+  - "May 12th Agenda ➢ Deercreek Zoning Code Amendment ➢ Monroe Township Zoning Code Amendment ➢ Pickaway Township – AG to Commercial Business ➢ Park 762 – Final Plat ➢ Circleville Township – AG to R-2 Outstanding Plats: ➢ Rickenbacker Land Expansion (Anduril) • Lot Splits: ➢ Approved 6 lot splits in the"
+  - "Commissioner Gary Scherer offered the motion, seconded by Commissioner Harold Henson, to approve the quote for $562.00 for weed control at the following locations: • 56 Lift Station • 56 Radio Tower • 22 Lift Station • 22 Radio Tower • Knollwood Lift Station • Bridlewood • Ashville Lift Station • Or"
+  - "Brandy Stewart, Clerk In the Matter of Sue Moore Ashville Energy Discussion:"
+  - "Sue Moore and Dave Horning met with the Commissioners to discuss the Ashville Energy Center that will be built with the Data Center that will potentially be located on SR 752."
+  - "Moore has been a lifelong Pickaway County Resident, and a 35-year property owner and resident of the Ashville Area that lives on Marcy Road in Madison Township."
+- Pickaway County Commissioners, 2026-04-28, minutes: Minutes for April 28, 2026, https://pickawaycountyohio.gov/pdf/Minutes-2026-04-28-Minutes.pdf
+  - Also mentions: plat
+  - "May 12th Agenda ➢ Deercreek Zoning Code Amendment ➢ Monroe Township Zoning Code Amendment ➢ Pickaway Township – AG to Commercial Business ➢ Park 762 – Final Plat Outstanding Plats: ➢ None • Lot Splits: ➢ Approved a lot split in the last week, 12 open applications currently. • CDBG ➢ Ashville Project"
+- Pickaway County Commissioners, 2026-04-14, minutes: Minutes for April 14, 2026, https://pickawaycountyohio.gov/pdf/Minutes-2026-04-14-Minutes.pdf
+  - Also mentions: plat
+  - "April 14th Agenda ➢ Rickenbacker Land Expansion – Final Plat ➢ Rickenbacker Parkway Easy – Fury Court – Airbase Road Dedication Plat ➢ Monroe Township Zoning Code Amendment Outstanding Plats: ➢ None • Lot Splits: ➢ Approved 4 lot splits in the last week, 12 open applications currently. • CDBG ➢ Apri"
+- Pickaway County Commissioners, 2026-03-24, minutes: Minutes for March 24, 2026, https://pickawaycountyohio.gov/pdf/Minutes-2026-03-24-Minutes.pdf
+  - "Columbus, Ohio 43207 Fredericktown, Ohio 43019 Melvin Stone Company Roese Bros Paving Sabina, Ohio 45169 Ashville, Ohio 43103 Asphalt Materials Inc."
+- Pickaway County Commissioners, 2026-03-03, minutes: Minutes for March 3, 2026, https://pickawaycountyohio.gov/pdf/Minutes-2026-03-03-Minutes.pdf
+  - "Columbus, Ohio 43207 Fredericktown, Ohio 43019 Melvin Stone Company Roese Bros Paving Sabina, Ohio 45169 Ashville, Ohio 43103 Asphalt Materials Inc."
+
+### PowerConneX I and II New Albany Energy Center (L100001046579), Licking County
+
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-11-17, minutes: Council Minutes 11-17-26, https://newalbanyohio.org/wp-content/uploads/2026/12/Council-Minutes-11-17-26.pdf
+  - Leads named: Behind-the-meter gas plant, Bloom Energy fuel cells (AEP Ohio), PowerConneX and EdgeConneX, Socrates (Meta, Williams)
+  - Also mentions: moratorium
+  - "Public Comments Andrew Reaven, 5340 Snyder Loop, stated that he opposed the direction of development involving data centers and proposed power plants."
+  - "He raised concerns about transparency, water consumption, air pollution, light pollution, natural gas prices, and the efficiency of behind-the-meter generation."
+  - "Carolyn Mott, 5104 Harlem Road, requested a moratorium on approval of future data centers and power plants and a stoppage of work on current projects."
+  - "Her husband, Mike Mott, had served on council from 1991 to 2009 and again from 2014 to 2016, and acknowledged that earlier council decisions had contributed to initial data center development."
+  - "She requested stronger regulation and a greater resident role in determining future development. 2 == NEW = Council Minutes — Regular Meeting == ALBANY oom November 17, 2026 COMMUNITY CONNECTS US natural gas facilities and stated that the proposed Socrates the Younger facility could be permitted to "
+
+### PowerConneX New Albany 3 Energy Center (L100001083725), Licking County
+
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-11-17, minutes: Council Minutes 11-17-26, https://newalbanyohio.org/wp-content/uploads/2026/12/Council-Minutes-11-17-26.pdf
+  - Leads named: Behind-the-meter gas plant, Bloom Energy fuel cells (AEP Ohio), PowerConneX and EdgeConneX, Socrates (Meta, Williams)
+  - Also mentions: moratorium
+  - "Public Comments Andrew Reaven, 5340 Snyder Loop, stated that he opposed the direction of development involving data centers and proposed power plants."
+  - "He raised concerns about transparency, water consumption, air pollution, light pollution, natural gas prices, and the efficiency of behind-the-meter generation."
+  - "Carolyn Mott, 5104 Harlem Road, requested a moratorium on approval of future data centers and power plants and a stoppage of work on current projects."
+  - "Her husband, Mike Mott, had served on council from 1991 to 2009 and again from 2014 to 2016, and acknowledged that earlier council decisions had contributed to initial data center development."
+  - "She requested stronger regulation and a greater resident role in determining future development. 2 == NEW = Council Minutes — Regular Meeting == ALBANY oom November 17, 2026 COMMUNITY CONNECTS US natural gas facilities and stated that the proposed Socrates the Younger facility could be permitted to "
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-11-03, minutes: Council Minutes 11-3-26, https://newalbanyohio.org/wp-content/uploads/2026/11/Council-Minutes-11-3-26.pdf
+  - Leads named: Behind-the-meter gas plant, PowerConneX and EdgeConneX, Socrates (Meta, Williams), Will-Power OH (NEO, Meta)
+  - Also mentions: tax abatement
+  - "Mayor Spalding encouraged residents with questions about this council meeting to contact the city’s communications team by email and referred residents to the city’s website for the energy generation FAQ page. 1 a=—_ NEW ce Council Minutes — Regular Meeting — — me ALBAN Y 2 November3, 2026 COMMUNITY"
+  - "He explained that the Ohio Power Siting Board (OPSB) was created by the Ohio legislature under Chapter 4906 of the Ohio Revised Code (ORC), they had accompanying rules that had been adopted pursuant to legislative authority, and ORC section 4906.13 gave the state primacy over the siting of a number "
+  - "Director Williams reported that Licking County had seven applications for behind-the-meter gas-fired generation, three of them accelerated and four full applications."
+  - "PowerConnex 3, Socrates South, and Socrates the Younger were already industrial in nature and were auto-approved in the 90-day accelerated rate."
+  - "Two of the full applications had been decided, and two, Neo Power Generation Facility (Neo) and PCX 3PowerConnex 3 were pending."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-04-07, packet: 26 0413 ARB Meeting Packet, https://newalbanyohio.org/wp-content/uploads/2026/04/26-0413-ARB-Meeting-Packet.pdf
+  - Also mentions: site plan
+  - "TRAINING FACILITY CITY OF NEW ALBANY 3/4 Engineers ● Surveyors ● Planners ● Scientists 1" = 30' 2025-0895 5500 New Albany Road, Columbus, OH 43054 EAST WALNUT STREET March 3, 2026 054.57.416 :e n o h P 8463.57.88 :erF l loT e m co .m h t SITE PLAN LANDSCAPE CALCULATIONS FUTURE CONCEPTUAL SERVICE COM"
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-03-30, packet: April 6th Planning Commission Meeting Packet, https://newalbanyohio.org/wp-content/uploads/2026/03/26-0406-PC-Meeting-Packet-reduced.pdf
+  - Leads named: Stack Infrastructure
+  - Also mentions: conditional use, site plan
+  - "Box 188 ● New Albany, Ohio 43054 ● 614.855.3913 ● Fax 939.2234 ● newalbanyohio.org FDM-16-2026 Stack Final Development Plan Modification Request to modify the final development plan FDP-96-2025 for the Stack data center to allow the relocation of the entry drive and stormwater basin on 16.81+/- acre"
+  - "The proposed Limited General Employment District permits office, manufacturing and production, warehouse and distribution, and research and production uses as well as data center uses as accessory uses under specific circumstances."
+  - "Data center uses are prohibited, except when all of the following conditions are met: o The data center is operated as a secondary use to a primary permitted or conditional use within the zoning district; o The data center use occupies no more than 20 percent of the gross square footage of primary b"
+  - "TRAINING FACILITY CITY OF NEW ALBANY 3/4 Engineers ● Surveyors ● Planners ● Scientists 1" = 30' 2025-0895 5500 New Albany Road, Columbus, OH 43054 March 3, 2026 054.57.416 :e n o h P 8463.57.88 :erF l loT EAST WALNUT STREET e m co .m h t SITE PLAN LANDSCAPE CALCULATIONS FUTURE CONCEPTUAL SERVICE COM"
+  - "The Stack data center final development plan (FDP-96-2025) was approved with conditions by the Planning Commission on December 15, 2025."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-03-13, packet: 26 0319 RFBA Meeting Packet, https://newalbanyohio.org/wp-content/uploads/2026/03/26-0319-RFBA-Meeting-Packet.pdf
+  - Also mentions: site plan
+  - "TRAINING FACILITY CITY OF NEW ALBANY 3/4 Engineers ● Surveyors ● Planners ● Scientists 1" = 30' 2025-0895 5500 New Albany Road, Columbus, OH 43054 EAST WALNUT STREET March 3, 2026 054.57.416 :e n o h P 8463.57.88 :erF l loT e m co .m h t SITE PLAN LANDSCAPE CALCULATIONS FUTURE CONCEPTUAL SERVICE COM"
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-07-15, agenda: Agenda, https://newalbanyohio.org/wp-content/uploads/2025/07/Council-Agenda-7-15-25-Amended.pdf
+  - Also mentions: community reinvestment, tax incentive
+  - "RESOLUTION R-24-2025 A RESOLUTION TO REQUEST THE FRANKLIN COUNTY BUDGET COMMISSION TO GRANT THE .74 MILLS IN AVAILABLE INSIDE MILLAGE TO THE CITY OF NEW ALBANY 3 RESOLUTION R-25-2025 A RESOLUTION TO AMEND THE OAK GROVE II COMMUNITY REINVESTMENT AREA TO ADD APPROXIMATELY 115.445 +/- ACRES TO THAT ARE"
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2024-12-02, packet: 24 1209 ARB Meeting Packet Reduced, https://newalbanyohio.org/wp-content/uploads/2024/12/24-1209-ARB-Meeting-Packet-Reduced.pdf
+  - "Easement D.B. 2548, Pg. 539 5.165 Acres (Deed) T 60' Reciprocal PID: 220-001668 40' City of New Albany 30' Access Easement Asp Approx."
+
+### Socrates South Power Generation Project (L100001046651), Licking County
+
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-11-03, minutes: Council Minutes 11-3-26, https://newalbanyohio.org/wp-content/uploads/2026/11/Council-Minutes-11-3-26.pdf
+  - Leads named: Behind-the-meter gas plant, PowerConneX and EdgeConneX, Socrates (Meta, Williams), Will-Power OH (NEO, Meta)
+  - Also mentions: tax abatement
+  - "Mayor Spalding encouraged residents with questions about this council meeting to contact the city’s communications team by email and referred residents to the city’s website for the energy generation FAQ page. 1 a=—_ NEW ce Council Minutes — Regular Meeting — — me ALBAN Y 2 November3, 2026 COMMUNITY"
+  - "He explained that the Ohio Power Siting Board (OPSB) was created by the Ohio legislature under Chapter 4906 of the Ohio Revised Code (ORC), they had accompanying rules that had been adopted pursuant to legislative authority, and ORC section 4906.13 gave the state primacy over the siting of a number "
+  - "Director Williams reported that Licking County had seven applications for behind-the-meter gas-fired generation, three of them accelerated and four full applications."
+  - "PowerConnex 3, Socrates South, and Socrates the Younger were already industrial in nature and were auto-approved in the 90-day accelerated rate."
+  - "Two of the full applications had been decided, and two, Neo Power Generation Facility (Neo) and PCX 3PowerConnex 3 were pending."
+
+## Records that name a lead
+
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-11-03, agenda: Agenda, https://newalbanyohio.org/wp-content/uploads/2026/10/Council-Agenda-11-3-26.pdf
+  - Leads named: Socrates (Meta, Williams)
+  - "Proclamation Celebrating Police Chief Gregory Jones on His Distinguished Service with the New Albany Police Department and Congratulating Him on His Retirement Ohio Auditor of State Keith Faber’s Commendation for Chief Gregory Jones – Scott Brown, regional liaison, Auditor of State Ohio Power Siting"
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-10-20, minutes: Council Minutes 10-20-26, https://newalbanyohio.org/wp-content/uploads/2026/11/Council-Minutes-10-20-26.pdf
+  - Leads named: Behind-the-meter gas plant, PowerConneX and EdgeConneX
+  - "The board discussed behind-the-meter power generation and requested staff identify experts to present."
+  - "City Manager Stefanov reported an Ohio Power Siting Board (OPSB) representative would attend the November 3 council meeting to talk about the city’s role in the board’s decisions on matters such as behind-the-meter power and the approval of electric infrastructure."
+  - "Council Member Kist reported that the PowerConneX hearing would be held that Thursday at the New Albany High School cafeteria. 11 == NEW = Council Minutes — Regular Meeting EPE a] A L B A N Y October 20, 2026 COMMUNITY CONNECTS US Council Member Brisk acknowledged the unique moment with City Manager"
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-10-14, minutes: 2026-10-14 SAB minutes-final, https://newalbanyohio.org/wp-content/uploads/2026/11/2026-10-14-SAB-minutes-final.pdf
+  - Leads named: Behind-the-meter gas plant, PowerConneX and EdgeConneX
+  - "Barnes highlighted the New Albany Foundation’s interest in pollinator plantings. • Councilmember Kist highlight city discussions with Stack (data center) and pollinators."
+  - "Barnes expressed interest in learning more about the natural gas plants and turbines that some data centers are investing in for behind the meter energy."
+  - "The second hearing of the EdgeConneX application to the Ohio Power Siting Board is October 22nd."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-07-21, minutes: Council Minutes 7-21-2026, https://newalbanyohio.org/wp-content/uploads/2026/08/Council-Minutes-7-21-2026.pdf
+  - Leads named: Flint Grid
+  - Also mentions: annex
+  - "Deputy Public Service Director Steven Mayer stated this resolution concerned a property more commonly known as Flint Grid, which was being developed in Licking County outside the corporate limits of the City of New Albany and had not yet annexed."
+  - "The Memorandum of Understanding (MOU) would put Flint Grid on notice if the city chose to discontinue its gray water system in the future."
+  - "Flint Grid would be required to annex into the city and connect to the permanent water system at that time."
+  - "Flint Grid was functioning as a substation with no occupants and no need for running water; a permanent water connection was not currently necessary."
+  - "City Manager Stefanov added that the MOU would allow Flint Grid to meet its obligations in the business park by connecting to the existing gray water system for fire suppression purposes only."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-07-21, minutes: 26 0615 PC Meeting Minutes and Appendix – Approved, https://newalbanyohio.org/wp-content/uploads/2026/07/26-0615-PC-Meeting-Minutes-and-Appendix-Approved.pdf
+  - Leads named: Meta Platforms Ohio
+  - Also mentions: conditional use
+  - "Council Member Wiltrout confirmed that data center uses are prohibited on the property."
+  - "Commission Member Larsen remarked that data centers are prohibited in the new part but the text says that data centers can be 20% of the accessory use."
+  - "Applicant Aaron Underhill responded that there is language that allows data centers as an accessory use, not as a primary use."
+  - "He explained that some users need their own data centers."
+  - "He also indicated a Meta building, the Cupertino building, and the Licking County Park n Ride."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-07-14, minutes: 26 0720 PC Meeting Agenda and 26 0615 Meeting Minutes – DRAFT, https://newalbanyohio.org/wp-content/uploads/2026/07/26-0720-PC-Meeting-Agenda-and-26-0615-Meeting-Minutes-DRAFT.pdf
+  - Leads named: Meta Platforms Ohio
+  - Also mentions: conditional use
+  - "Council Member Wiltrout confirmed that data center uses are prohibited on the property."
+  - "Commission Member Larsen remarked that data centers are prohibited in the new part but the text says that data centers can be 20% of the accessory use."
+  - "Applicant Aaron Underhill responded that there is language that allows data centers as an accessory use, not as a primary use."
+  - "He explained that some users need their own data centers."
+  - "He also indicated a Meta building, the Cupertino building, and the Licking County Park n Ride."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-06-16, minutes: 26 0518 PC Meeting Minutes and Appendix – Approved, https://newalbanyohio.org/wp-content/uploads/2026/06/26-0518-PC-Meeting-Minutes-and-Appendix-Approved.pdf
+  - Leads named: PowerConneX and EdgeConneX
+  - Also mentions: conditional use, site plan
+  - "CU-26-2026 EdgeConneX Batch Plant Conditional Use Request for conditional use to operate an existing batch plant on 12+/- acres at 2675 Clover Valley Road (PID: 095-112056-00.006)."
+  - "Appendix CU-26-2026 26 0518 PC Meeting Minutes – DRAFT 6 Staff Report Record of Action FPL-28-2026 Staff Report Record of Action FDP-31-2026 Staff Report Record of Action Approved Proposed Zoning Code Changes to C.O. 1165.07 and Ordinances Referencing Same 26 0518 PC Meeting Minutes – DRAFT 7 Planni"
+  - "PC 26 0518 EdgeConneX Batch Plant Conditional Use CU-26-2026 1 of 4 In requesting the conditional use, the applicant has provided a site plan that demonstrates the intended layout of the batch plant operations."
+  - "(b) The proposed use will be harmonious with the existing or intended character of the general vicinity and that such use will not change the essential character of the same area.  The proposed use complements the manufacturing and production, warehouse, data center, and distribution uses, which ar"
+  - "PC 26 0518 EdgeConneX Batch Plant Conditional Use CU-26-2026 2 of 4 o The applicant, as part of the conditional use statement, has noted that traffic would be reduced by an estimated 33%."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-06-12, minutes: 26 0513 SAB Agenda-minutes-final, https://newalbanyohio.org/wp-content/uploads/2026/06/26-0513-SAB-Agenda-minutes-final.pdf
+  - Leads named: QTS
+  - "Data Centers Presentation-Community Development o Director Chrysler gave an informational presentation on data centers in New Albany."
+  - "City’s Tree Planting Plan Including QTS o The Board heard from Public Service Operations Manager—Will King presented on the street tree 5-year pruning schedule, techniques, benefits, workload distribution."
+  - "He has a staff of three that are actively inventorying the number of street trees and currently has documented over 22,500 street trees in New Albany. o Will King described the QTS monetary tree donation which will go towards planting, maintenance, and invasive tree removal."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-06-08, packet: 26 0615 PC Meeting Packet, https://newalbanyohio.org/wp-content/uploads/2026/06/26-0615-PC-Meeting-Packet.pdf
+  - Leads named: PowerConneX and EdgeConneX
+  - Also mentions: conditional use, site plan
+  - "CU-26-2026 EdgeConneX Batch Plant Conditional Use Request for conditional use to operate an existing batch plant on 12+/- acres at 2675 Clover Valley Road (PID: 095-112056-00.006)."
+  - "Appendix CU-26-2026 26 0518 PC Meeting Minutes – DRAFT 6 Staff Report Record of Action FPL-28-2026 Staff Report Record of Action FDP-31-2026 Staff Report Record of Action Approved Proposed Zoning Code Changes to C.O. 1165.07 and Ordinances Referencing Same 26 0518 PC Meeting Minutes – DRAFT 7 Planni"
+  - "PC 26 0518 EdgeConneX Batch Plant Conditional Use CU-26-2026 1 of 4 In requesting the conditional use, the applicant has provided a site plan that demonstrates the intended layout of the batch plant operations."
+  - "(b) The proposed use will be harmonious with the existing or intended character of the general vicinity and that such use will not change the essential character of the same area.  The proposed use complements the manufacturing and production, warehouse, data center, and distribution uses, which ar"
+  - "PC 26 0518 EdgeConneX Batch Plant Conditional Use CU-26-2026 2 of 4 o The applicant, as part of the conditional use statement, has noted that traffic would be reduced by an estimated 33%."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-05-28, minutes: 26 0518 PC Meeting Minutes and Appendix – DRAFT, https://newalbanyohio.org/wp-content/uploads/2026/05/26-0518-PC-Meeting-Minutes-and-Appendix-DRAFT.pdf
+  - Leads named: PowerConneX and EdgeConneX
+  - Also mentions: conditional use, site plan
+  - "CU-26-2026 EdgeConneX Batch Plant Conditional Use Request for conditional use to operate an existing batch plant on 12+/- acres at 2675 Clover Valley Road (PID: 095-112056-00.006)."
+  - "Appendix CU-26-2026 26 0518 PC Meeting Minutes – DRAFT 6 Staff Report Record of Action FPL-28-2026 Staff Report Record of Action FDP-31-2026 Staff Report Record of Action Approved Proposed Zoning Code Changes to C.O. 1165.07 and Ordinances Referencing Same 26 0518 PC Meeting Minutes – DRAFT 7 Planni"
+  - "PC 26 0518 EdgeConneX Batch Plant Conditional Use CU-26-2026 1 of 4 In requesting the conditional use, the applicant has provided a site plan that demonstrates the intended layout of the batch plant operations."
+  - "(b) The proposed use will be harmonious with the existing or intended character of the general vicinity and that such use will not change the essential character of the same area.  The proposed use complements the manufacturing and production, warehouse, data center, and distribution uses, which ar"
+  - "PC 26 0518 EdgeConneX Batch Plant Conditional Use CU-26-2026 2 of 4 o The applicant, as part of the conditional use statement, has noted that traffic would be reduced by an estimated 33%."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-05-08, packet: 26 0518 PC Meeting Packet, https://newalbanyohio.org/wp-content/uploads/2026/05/26-0518-PC-Meeting-Packet.pdf
+  - Leads named: PowerConneX and EdgeConneX
+  - Also mentions: conditional use, site plan
+  - "CU-26-2026 EdgeConneX Batch Plant Conditional Use Request for conditional use to operate an existing batch plant on 12+/- acres at 2675 Clover Valley Road (PID: 095-112056-00.006)."
+  - "The proposed Limited General Employment District permits office, manufacturing and production, warehouse and distribution, and research and production uses as well as data center uses as accessory uses under specific circumstances."
+  - "Data center uses are prohibited, except when all of the following conditions are met: o The data center is operated as a secondary use to a primary permitted or conditional use within the zoning district; o The data center use occupies no more than 20 percent of the gross square footage of primary b"
+  - "Josh Albright, Development Engineer (attachment) Page 1 of 1 Planning Commission Staff Report May 18, 2026 Meeting EDGECONNEX BATCH PLANT CONDITIONAL USE LOCATION:"
+  - "PC 26 0518 EdgeConneX Batch Plant Conditional Use CU-26-2026 1 of 4 In requesting the conditional use, the applicant has provided a site plan that demonstrates the intended layout of the batch plant operations."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-05-06, agenda: Sustainability Advisory Board Agenda, https://newalbanyohio.org/wp-content/uploads/2026/05/26-0513-SAB-Agenda.pdf
+  - Leads named: QTS
+  - "Data Centers Presentation-Community Development ii."
+  - "City’s Tree Planting Plan Including QTS- Public Service iv."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-05-01, agenda: Agenda, https://newalbanyohio.org/wp-content/uploads/2026/05/26-0518-PC-Meeting-Agenda.pdf
+  - Leads named: PowerConneX and EdgeConneX
+  - Also mentions: conditional use
+  - "CU-26-2026 EdgeConneX Batch Plant Conditional Use Request for conditional use to operate an existing batch plant on 12+/- acres at 2675 Clover Valley Road (PID: 095-112056-00.006)."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-04-21, minutes: Council Minutes 4-21-26, https://newalbanyohio.org/wp-content/uploads/2026/05/Council-Minutes-4-21-26.pdf
+  - Leads named: QTS
+  - "Teresa Fellows briefly thanked council, noting that her husband loved being part of the city council and working with all the members. 1 == NEW = Council Minutes — Regular Meeting — — wa ALBAN Y = spi Apu 21, 2026 COMMUNITY CONNECTS US Jack Gabalski, 711 Babbitt Rd, raised concerns about constructio"
+  - "She stated that QTS had been using Ganton Parkway until unforeseen circumstances with the roundabout construction had required them to shift to Babbitt Road access."
+  - "Brad Sibley, 7764 Pine Meadow Drive, raised concerns about data center operations, specifically noise pollution, light pollution, potential well water contamination, and electrical costs."
+  - "A quick internet search could provide many issues and potential risks of living near a data center."
+  - "President Pro Tem Kist clarified that the city was in the process of addressing this issue, adding general concerns and FAQs about data centers to the city’s website."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-04-21, minutes: Approved Minutes and Appendix 26 0406 PC Meeting, https://newalbanyohio.org/wp-content/uploads/2026/04/Approved-Minutes-and-Appendix-26-0406-PC-Meeting.pdf
+  - Leads named: Stack Infrastructure
+  - "FDM-16-2026 Stack Final Development Plan Modification Request to modify the final development plan FDP-96-2025 for the Stack data center to allow the relocation of the entry drive and stormwater basin on 16.81+/- acres of land generally located north of New Albany Road East on the eastern side of So"
+  - "The Stack data center final development plan (FDP-96-2025) was approved with conditions by the Planning Commission on December 15, 2025."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-04-14, minutes: 26 0408 SAB Minutes final, https://newalbanyohio.org/wp-content/uploads/2026/04/26-0408-SAB-Minutes-final.pdf
+  - Leads named: QTS
+  - "Quarterly Sustainability Stakeholder Meeting Recap • Food waste and recycling was discussed at the meeting in terms of opportunities for SWACO’s restaurants and apartments programs. • Tree planting discussion in terms of QTS, AEP, where to plant, where to prioritize and potential partners. • City is"
+  - "Poll Members for Comment • Chair Schumacher will be out of town for the June meeting. • For the June or July meeting have a mid-year review of success this year and reflection. • Webpage on data centers in process. • The Elementary School building is silver-ready; they added a little more parking. •"
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-04-14, packet: 26 0420 PC Meeting Packet, https://newalbanyohio.org/wp-content/uploads/2026/04/26-0420-PC-Meeting-Packet.pdf
+  - Leads named: Stack Infrastructure
+  - Also mentions: conditional use
+  - "FDM-16-2026 Stack Final Development Plan Modification Request to modify the final development plan FDP-96-2025 for the Stack data center to allow the relocation of the entry drive and stormwater basin on 16.81+/- acres of land generally located north of New Albany Road East on the eastern side of So"
+  - "The Stack data center final development plan (FDP-96-2025) was approved with conditions by the Planning Commission on December 15, 2025."
+  - "The proposed Limited General Employment District permits office, manufacturing and production, warehouse and distribution, and research and production uses as well as data center uses as accessory uses under specific circumstances."
+  - "Data center uses are prohibited, except when all of the following conditions are met: o The data center is operated as a secondary use to a primary permitted or conditional use within the zoning district; o The data center use occupies no more than 20 percent of the gross square footage of primary b"
+  - "Data center uses, except when all of the following conditions are met: 1."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-04-07, minutes: Council Minutes 4-7-26, https://newalbanyohio.org/wp-content/uploads/2026/04/Council-Minutes-4-7-26.pdf
+  - Leads named: Stack Infrastructure
+  - "Council Member Shull reported that the PC approved the final development plan (FDP) modifications for the Stack data center to relocate the entry drive and stormwater basin."
+  - "It prohibited data centers except when operated as a secondary use to a permitted use, when it occupied no more than 20 percent of the square footage of buildings in the zoning district, and when it received certificates of zoning compliance and occupancy permits after the permitted use."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-03-23, agenda: Agenda, https://newalbanyohio.org/wp-content/uploads/2026/03/26-0406-PC-Meeting-Agenda-1.pdf
+  - Leads named: Stack Infrastructure
+  - "Box 188 ● New Albany, Ohio 43054 ● 614.855.3913 ● Fax 939.2234 ● newalbanyohio.org FDM-16-2026 Stack Final Development Plan Modification Request to modify the final development plan FDP-96-2025 for the Stack data center to allow the relocation of the entry drive and stormwater basin on 16.81+/- acre"
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-03-23, agenda: 26 0406 PC Meeting Agenda, https://newalbanyohio.org/wp-content/uploads/2026/03/26-0406-PC-Meeting-Agenda.pdf
+  - Leads named: Stack Infrastructure
+  - "FDM-16-2026 Stack Final Development Plan Modification Request to modify the final development plan FDP-96-2025 for the Stack data center to allow the relocation of the entry drive and stormwater basin on 16.81+/- acres of land generally located north of New Albany Road East on the eastern side of So"
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-03-17, minutes: Council Minutes 3-17-26, https://newalbanyohio.org/wp-content/uploads/2026/04/Council-Minutes-3-17-26.pdf
+  - Leads named: QTS
+  - "A city tree planting and maintenance strategy was necessary, partly due to the QTS donation of 140,000 trees."
+  - "Mayor Spalding reported that he continued to receive many communications about New Albany’s experiences with datacenters."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-01-22, minutes: Approved 25 1215 PC Meeting Minutes and Appendix, https://newalbanyohio.org/wp-content/uploads/2026/01/Approved-25-1215-PC-Meeting-Minutes-and-Appendix.pdf
+  - Leads named: Stack Infrastructure
+  - Also mentions: site plan
+  - "FDP-96-2025 Stack Data Center Final Development Plan Final Development Plan for a new Stack Infrastructure data center on the east side of Souder Road (PID: 222-005106)."
+  - "Commissioner Briggs further discussed the site plan, the landscaping, the existing facility, the location of the proposed data center, and the adjacent properties."
+  - "Appendix FDP-96-2025 Staff Report Record of Action 25 1215 PC Meeting Minutes – DRAFT 4 Planning Commission Staff Report December 15, 2025 Meeting STACK DATA CENTER FINAL DEVELOPMENT PLAN LOCATION:"
+  - "REQUEST AND BACKGROUND The application is for a final development plan for a proposed Stack Infrastructure data center generally located east on Souder Road and north of New Albany Road East on approximately 16.81 acres."
+  - "The zoning text permits the uses included in the OCD (Office Campus District) zoning district found in the city code, including administrative, business, and professional offices, warehousing as an ancillary use, and data centers."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-01-13, packet: Amended Packet 26 0121 PC Meeting – Reduced, https://newalbanyohio.org/wp-content/uploads/2026/01/Amended-Packet-26-0121-PC-Meeting-Reduced-1.pdf
+  - Leads named: Stack Infrastructure
+  - Also mentions: site plan
+  - "FDP-96-2025 Stack Data Center Final Development Plan Final Development Plan for a new Stack Infrastructure data center on the east side of Souder Road (PID: 222-005106)."
+  - "Commissioner Briggs further discussed the site plan, the landscaping, the existing facility, the location of the proposed data center, and the adjacent properties."
+  - "Appendix FDP-96-2025 Staff Report Record of Action 25 1215 PC Meeting Minutes – DRAFT 4 Planning Commission Staff Report December 15, 2025 Meeting STACK DATA CENTER FINAL DEVELOPMENT PLAN LOCATION:"
+  - "REQUEST AND BACKGROUND The application is for a final development plan for a proposed Stack Infrastructure data center generally located east on Souder Road and north of New Albany Road East on approximately 16.81 acres."
+  - "The zoning text permits the uses included in the OCD (Office Campus District) zoning district found in the city code, including administrative, business, and professional offices, warehousing as an ancillary use, and data centers."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-01-13, packet: Amended Packet 26 0121 PC Meeting – Reduced, https://newalbanyohio.org/wp-content/uploads/2026/01/Amended-Packet-26-0121-PC-Meeting-Reduced.pdf
+  - Leads named: Stack Infrastructure
+  - Also mentions: site plan
+  - "FDP-96-2025 Stack Data Center Final Development Plan Final Development Plan for a new Stack Infrastructure data center on the east side of Souder Road (PID: 222-005106)."
+  - "Commissioner Briggs further discussed the site plan, the landscaping, the existing facility, the location of the proposed data center, and the adjacent properties."
+  - "Appendix FDP-96-2025 Staff Report Record of Action 25 1215 PC Meeting Minutes – DRAFT 4 Planning Commission Staff Report December 15, 2025 Meeting STACK DATA CENTER FINAL DEVELOPMENT PLAN LOCATION:"
+  - "REQUEST AND BACKGROUND The application is for a final development plan for a proposed Stack Infrastructure data center generally located east on Souder Road and north of New Albany Road East on approximately 16.81 acres."
+  - "The zoning text permits the uses included in the OCD (Office Campus District) zoning district found in the city code, including administrative, business, and professional offices, warehousing as an ancillary use, and data centers."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-01-06, minutes: DRAFT 25 1215 PC Meeting Minutes and Appendix, https://newalbanyohio.org/wp-content/uploads/2026/01/DRAFT-25-1215-PC-Meeting-Minutes-and-Appendix.pdf
+  - Leads named: Stack Infrastructure
+  - Also mentions: site plan
+  - "FDP-96-2025 Stack Data Center Final Development Plan Final Development Plan for a new Stack Infrastructure data center on the east side of Souder Road (PID: 222-005106)."
+  - "Commissioner Briggs further discussed the site plan, the landscaping, the existing facility, the location of the proposed data center, and the adjacent properties."
+  - "Appendix FDP-96-2025 Staff Report Record of Action 25 1215 PC Meeting Minutes – DRAFT 4 Planning Commission Staff Report December 15, 2025 Meeting STACK DATA CENTER FINAL DEVELOPMENT PLAN LOCATION:"
+  - "REQUEST AND BACKGROUND The application is for a final development plan for a proposed Stack Infrastructure data center generally located east on Souder Road and north of New Albany Road East on approximately 16.81 acres."
+  - "The zoning text permits the uses included in the OCD (Office Campus District) zoning district found in the city code, including administrative, business, and professional offices, warehousing as an ancillary use, and data centers."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-12-16, minutes: Council Minutes 12-16-25, https://newalbanyohio.org/wp-content/uploads/2026/01/Council-Minutes-12-16-25.pdf
+  - Leads named: Meta Platforms Ohio, Sidecat (Meta), Stack Infrastructure
+  - Also mentions: community reinvestment, cra, moratorium
+  - "He reviewed articles regarding datacenters which delineated concerns about cancer, power, water, and described moratoriums on datacenters."
+  - "He read the title of an opinion piece, “Datacenters Could Ruin Ohio.” He requested that New Albany provide a formal report on what was happening in the city."
+  - "We need to know all the tax advantages; tax structure of property owners and the residents; the water situation. 5 years ago, New Albany was looking for water in Granville; how could it keep inviting datacenters to build here?"
+  - "He understood a 2-story datacenter was being built on East New Albany Road."
+  - "He didn’t know how many datacenters there 1 == NEW & Council Minutes - Regular Meeting — 0 == ALBANY = mecember 16,2025 COMMUNITY CONNECTS US > were; he guessed between 15-100, he didn’t know."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-12-09, packet: 25 1215 PC Meeting Packet, https://newalbanyohio.org/wp-content/uploads/2025/12/25-1215-PC-Meeting-Packet.pdf
+  - Leads named: Stack Infrastructure
+  - Also mentions: variance
+  - "FDP-96-2025 Stack Data Center Final Development Plan Final Development Plan for a new Stack Infrastructure data center on the east side of Souder Road (PID: 222-005106)."
+  - "They remarked that this is not good for property values, and nobody wants to live across from a data center."
+  - "Commissioner Wallace asked Planning Manager Christian to show an example of data center frontage."
+  - "The Limited General Employment District permits office, data center, manufacturing & production, warehouse & distribution, and research & production uses."
+  - "The limitation text will allow for manufacturing & production, general office activities, warehouse & distribution, data centers, and research & production uses."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-12-02, agenda: Agenda, https://newalbanyohio.org/wp-content/uploads/2025/12/25-1215-PC-Meeting-Agenda.pdf
+  - Leads named: Stack Infrastructure
+  - "FDP-96-2025 Stack Data Center Final Development Plan Final Development Plan for a new Stack Infrastructure data center on the east side of Souder Road (PID: 222-005106)."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-11-18, minutes: Minutes, https://newalbanyohio.org/wp-content/uploads/2025/12/Council-Minutes-11-18-25.pdf
+  - Leads named: QTS
+  - "Local business QTS provided volunteers at every event this season."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-10-28, minutes: Approved Minutes and Appendix 25 0825 BZA Meeting, https://newalbanyohio.org/wp-content/uploads/2025/10/Approved-Minutes-and-Appendix-25-0825-BZA-Meeting.pdf
+  - Leads named: Amazon Data Services
+  - "The owner purchased the property as it is configured today in June 2025, which was a part of the Amazon Data Services campus."
+  - "The adjacent parcel to the west is owned by Amazon Data Services, which primarily consists of uses internal to the building and has a reduced amount of activity outside of the structure. 3."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-10-28, document: Appendix 25 0825 BZA Meeting, https://newalbanyohio.org/wp-content/uploads/2025/10/Appendix-25-0825-BZA-Meeting.pdf
+  - Leads named: Amazon Data Services
+  - "The owner purchased the property as it is configured today in June 2025, which was a part of the Amazon Data Services campus."
+  - "The adjacent parcel to the west is owned by Amazon Data Services, which primarily consists of uses internal to the building and has a reduced amount of activity outside of the structure. 3."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-10-21, minutes: Council Minutes 10-21-25, https://newalbanyohio.org/wp-content/uploads/2025/11/Council-Minutes-10-21-25.pdf
+  - Leads named: Stack Infrastructure
+  - Also mentions: variance
+  - "The PC approved with conditions Stack Infrastructure’s request for a variance on Souder Road to raise a building height from 45 feet to 55 feet because the surrounding uses were not residential and most datacenters were 65 feet tall."
+  - "The height variance would only be applicable for datacenters."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-10-20, packet: 25 1027 BZA Meeting Packet, https://newalbanyohio.org/wp-content/uploads/2025/10/25-1027-BZA-Meeting-Packet.pdf
+  - Leads named: Amazon Data Services
+  - "The owner purchased the property as it is configured today in June 2025, which was a part of the Amazon Data Services campus."
+  - "The adjacent parcel to the west is owned by Amazon Data Services, which primarily consists of uses internal to the building and has a reduced amount of activity outside of the structure. 3."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-10-13, packet: 25 1020 PC Meeting Packet, https://newalbanyohio.org/wp-content/uploads/2025/10/25-1020-PC-Meeting-Packet.pdf
+  - Leads named: Stack Infrastructure
+  - Also mentions: pud, variance
+  - "The developer intends to construct a data center on the site."
+  - "Additionally, the existing data center to the east of this property would serve as a visual buffer to the future data center. 2."
+  - "The allowance of the variance would allow the owner to meet modern data center programming requirements, as stated by the applicant."
+  - "The proposed building will be at a further distance than the data center to the east that borders residential properties. 6."
+  - "It does not appear that the essential character of the surrounding area will be altered if the variance is granted, as the property is surrounded by commercial development that includes data centers or undeveloped commercial ground in all directions of this site."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-09-11, minutes: 25 0813 SAB Minutes Approved v2, https://newalbanyohio.org/wp-content/uploads/2025/09/25-0813-SAB-Minutes-Approved-v2.pdf
+  - Leads named: QTS
+  - "QTS Sustainability & Tree Planting City staff met with a representative from QTS regarding their company’s tree replacement program."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-09-02, minutes: Council Minutes 9-2-25, https://newalbanyohio.org/wp-content/uploads/2025/09/Council-Minutes-9-2-25.pdf
+  - Leads named: QTS, Sidecat (Meta)
+  - Also mentions: community reinvestment, cra
+  - "QTS was a company that was sustainable and conscientious about replacing all trees they removed."
+  - "RESOLUTION R-30-2025 Mayor Spalding read by title A RESOLUTION APPROVING AND AUTHORIZING THE EXECUTION OF A THIRD AMENDED AND RESTATED COMMUNITY REINVESTMENT AREA AGREEMENT AND A MEMORANDUM OF UNDERSTANDING WITH SIDECAT LLC, AND MAKING RELATED AUTHORIZATIONS."
+  - "Economic Development Manager Sara Zeigler stated this resolution authorized the city manager to execute a third amended and restated Community Reinvestment Area (CRA) agreement with Sidecat, LLC."
+  - "The project included the construction of 1 or more data center buildings on 373.356 acres on Green Chapel Road and Clover Valley Road."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-08-06, agenda: 25 0813 SAB Agenda, https://newalbanyohio.org/wp-content/uploads/2025/08/25-0813-SAB-Agenda.pdf
+  - Leads named: QTS
+  - "QTS Sustainability & Tree Planting iii."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-07-22, minutes: Approved Meeting Minutes and Appendix 25 0616 PC, https://newalbanyohio.org/wp-content/uploads/2025/07/Approved-Meeting-Minutes-and-Appendix-25-0616-PC-.pdf
+  - Leads named: PowerConneX and EdgeConneX
+  - Also mentions: conditional use
+  - "CU-38-2025 EdgeConneX Conditional Use Conditional use application to allow for an industrial manufacturing and assembly use for the operation of a temporary concrete batch plant on 12.6 acres located at 12525 Jug Street Road (PID: 095-112056-00.006)."
+  - "He further noted a minor typographical error in the first condition, “2025” should be “2027.” Development Engineer Albright added that per regulation, it would go through EdgeConnex."
+  - "Kylie Blackburn Planner Planning Commission Staff Report June 16, 2025 Meeting EDGECONNEX BATCH PLANT CONDITIONAL USE LOCATION:"
+  - "PC 25 0616 EdgeConneX Batch Plant Conditional Use CU-38-2025 1 of 4 III."
+  - "(b) The proposed use will be harmonious with the existing or intended character of the general vicinity and that such use will not change the essential character of the same area.  The proposed use complements the manufacturing and production, warehouse, data center, and distribution uses, which ar"
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-07-21, packet: 25 0728 BZA Meeting Packet, https://newalbanyohio.org/wp-content/uploads/2025/07/25-0728-BZA-Meeting-Packet.pdf
+  - Leads named: QTS
+  - Also mentions: variance
+  - "A size variance request similar to the proposed 297-square-foot wall sign was made in November 2024 for wall signs at QTS to be 311 square feet in area, which would each comprise only 0.9% of the façades."
+  - "QTS requested four additional wall signs per building frontage for a total of six wall signs. b."
+  - "The property is a 206,000-square-foot data center featuring a well-balanced design, with approximately 18,455 square feet along the East/West elevation and 16,265 square feet along the North/South elevation."
+  - "DESCRIPTION DATE LINE OF ROOF SLOPE, TYPICAL 3 1 SHELL IFC 04/19/2024 24' - 0" 2 9MW BUILD 08/13/2024 SIGNAGE AREA 3 CITY PERMIT REV4 09/12/2024 L1 L1 L1 133' - 5" MP05:"
+  - "ALUMINUM COMPOSITE 1 SHELL IFC 04/19/2024 6991 BLACK MAGIC PANEL, COLOR TO MATCH 2 ADDENDUM 01 07/19/2024 ALPOLIC, CNC CHARCOAL 3 9MW BUILD 08/13/2024 24' - 0" 24' - 0" MP03:"
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-07-14, packet: 25 0721 PC Meeting Packet, https://newalbanyohio.org/wp-content/uploads/2025/07/25-0721-PC-Meeting-Packet.pdf
+  - Leads named: PowerConneX and EdgeConneX
+  - Also mentions: conditional use
+  - "CU-38-2025 EdgeConneX Conditional Use Conditional use application to allow for an industrial manufacturing and assembly use for the operation of a temporary concrete batch plant on 12.6 acres located at 12525 Jug Street Road (PID: 095-112056-00.006)."
+  - "He further noted a minor typographical error in the first condition, “2025” should be “2027.” Development Engineer Albright added that per regulation, it would go through EdgeConnex."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-07-08, minutes: DRAFT Minutes and Appendix 25 0616 PC Meeting – Reduced, https://newalbanyohio.org/wp-content/uploads/2025/07/DRAFT-Minutes-and-Appendix-25-0616-PC-Meeting-Reduced.pdf
+  - Leads named: PowerConneX and EdgeConneX
+  - Also mentions: conditional use
+  - "CU-38-2025 EdgeConneX Conditional Use Conditional use application to allow for an industrial manufacturing and assembly use for the operation of a temporary concrete batch plant on 12.6 acres located at 12525 Jug Street Road (PID: 095-112056-00.006)."
+  - "He further noted a minor typographical error in the first condition, “2025” should be “2027.” Development Engineer Albright added that per regulation, it would go through EdgeConnex."
+  - "Kylie Blackburn Planner Planning Commission Staff Report June 16, 2025 Meeting EDGECONNEX BATCH PLANT CONDITIONAL USE LOCATION:"
+  - "PC 25 0616 EdgeConneX Batch Plant Conditional Use CU-38-2025 1 of 4 III."
+  - "(b) The proposed use will be harmonious with the existing or intended character of the general vicinity and that such use will not change the essential character of the same area.  The proposed use complements the manufacturing and production, warehouse, data center, and distribution uses, which ar"
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-06-24, minutes: Council Minutes 6-24-25, https://newalbanyohio.org/wp-content/uploads/2025/07/Council-Minutes-6-24-25.pdf
+  - Leads named: PowerConneX and EdgeConneX, QTS
+  - "The PC approved an EdgeConneX concrete batch plant near the old Kennel Club USA site."
+  - "The widening of Babbitt Road would serve the QTS site and extend close to the city’s southern corporation limit."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-06-16, packet: 25 0623 BZA Meeting Packet, https://newalbanyohio.org/wp-content/uploads/2025/06/25-0623-BZA-Meeting-Packet.pdf
+  - Leads named: QTS
+  - Also mentions: variance
+  - "The site is planned to be developed as a data center campus."
+  - "A size variance request similar to the proposed 297-square-foot wall sign was made in November 2024 for wall signs at QTS to be 311 square feet in area, which would each comprise only 0.9% of the façades."
+  - "QTS requested four additional wall signs per building frontage for a total of six wall signs. b."
+  - "The property is a 206,000-square-foot data center featuring a well-balanced design, with approximately 18,455 square feet along the East/West elevation and 16,265 square feet along the North/South elevation."
+  - "DESCRIPTION DATE LINE OF ROOF SLOPE, TYPICAL 3 1 SHELL IFC 04/19/2024 24' - 0" 2 9MW BUILD 08/13/2024 SIGNAGE AREA 3 CITY PERMIT REV4 09/12/2024 L1 L1 L1 133' - 5" MP05:"
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-06-09, packet: 25 0616 PC Meeting Packet – Reduced, https://newalbanyohio.org/wp-content/uploads/2025/06/25-0616-PC-Meeting-Packet-Reduced.pdf
+  - Leads named: Amazon Data Services, PowerConneX and EdgeConneX
+  - Also mentions: conditional use, development agreement
+  - "CU-38-2025 EdgeConneX Conditional Use 99 West Main Street ● P.O."
+  - "Thank you Larry Canini Planning Commission Staff Report June 16, 2025 Meeting EDGECONNEX BATCH PLANT CONDITIONAL USE LOCATION:"
+  - "PC 25 0616 EdgeConneX Batch Plant Conditional Use CU-38-2025 1 of 4 III."
+  - "(b) The proposed use will be harmonious with the existing or intended character of the general vicinity and that such use will not change the essential character of the same area.  The proposed use complements the manufacturing and production, warehouse, data center, and distribution uses, which ar"
+  - "PC 25 0616 EdgeConneX Batch Plant Conditional Use CU-38-2025 2 of 4 (d) The area will be adequately served by essential public facilities and services such as highways, streets, police, and fire protection, drainage structures, refuse disposal, water and sewers, and schools; or that the persons or a"
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-06-03, agenda: Agenda, https://newalbanyohio.org/wp-content/uploads/2025/06/25-0616-PC-Meeting-Agenda.pdf
+  - Leads named: PowerConneX and EdgeConneX
+  - Also mentions: conditional use
+  - "CU-38-2025 EdgeConneX Conditional Use 99 West Main Street ● P.O."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-05-15, document: Dickinson Wright – Notice – PowerConnex New AlbanyLLC for PCX I Ohio Power Siting Board application – 5-15-25, https://newalbanyohio.org/wp-content/uploads/2025/05/Dickinson-Wright-Notice-PowerConnex-New-AlbanyLLC-for-PCX-I-Ohio-Power-Siting-Board-application-5-15-25.pdf
+  - Leads named: Behind-the-meter gas plant, PowerConneX and EdgeConneX
+  - "Notice — PowerConneX New Albany, LLC for PCX I Ohio Power Siting Board Application— April 23, 2025 Case No. 25-90-EL-BLN Dear Property Owner/Tenant:"
+  - "On April 23, 2025, PowerConneX New Albany, LLC (Applicant) filed an application with the Ohio Power Siting Board (OPSB) for a Certificate of Environmental Compatibility and Public Need to construct and operate a 120-megawatt alternating current (MW) behind-the-meter, natural gas fired, electric gene"
+  - "Energy generated at the facility will deliver power to the existing building that will house a data center."
+  - "The general purpose of the facility is to provide a reliable and efficient behindthe-meter prime power source to meet the operational needs of a data center located on the same site."
+  - "Broad St., 11th floor, Columbus, OH 43215, 1-866- 270-6772, and is available on the OPSB website at https://dis.puc.state.oh.us/CaseRecord.aspx?CaseNo=25-90&x=0&y=0 and Project website at https://www.edgeconnex.com/pex-new-albany-energy-center/, Access to an electronic copy of the Application is ava"
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-05-06, minutes: Council Minutes 5-6-25, https://newalbanyohio.org/wp-content/uploads/2025/06/Council-Minutes-5-6-25.pdf
+  - Leads named: PowerConneX and EdgeConneX
+  - Also mentions: planned unit, pud, rezon
+  - "ORDINANCE O-18-2025 President Pro Tem Shull read by title AN ORDINANCE TO AMEND THE ZONING ORDINANCE OF THE CITY OF NEW ALBANY BY AMENDING THE ZONING MAP TO REZONE 15.504+/- ACRES OF LAND GENERALLY LOCATED SOUTH OF JUG STREET AND WEST OF CLOVER VALLEY ROAD, FROM IT CURRENT ZONING OF INFILL PLANNED U"
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-05-06, minutes: Council Minutes 5-6-25, https://newalbanyohio.org/wp-content/uploads/2025/05/Council-Minutes-5-6-25.pdf
+  - Leads named: PowerConneX and EdgeConneX
+  - Also mentions: planned unit, pud, rezon
+  - "ORDINANCE O-18-2025 President Pro Tem Shull read by title AN ORDINANCE TO AMEND THE ZONING ORDINANCE OF THE CITY OF NEW ALBANY BY AMENDING THE ZONING MAP TO REZONE 15.504+/- ACRES OF LAND GENERALLY LOCATED SOUTH OF JUG STREET AND WEST OF CLOVER VALLEY ROAD, FROM IT CURRENT ZONING OF INFILL PLANNED U"
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-05-06, minutes: Approved Minutes and Appendix 25 0421 PC Meeting, https://newalbanyohio.org/wp-content/uploads/2025/05/Approved-Minutes-and-Appendix-25-0421-PC-Meeting.pdf
+  - Leads named: QTS
+  - "She also referenced QTS and the new data centers Planning Manager Christian explained that the heavy traffic will not be on Babbit Road."
+  - "It is right in front of QTS."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-04-28, packet: 25 0505 PC Meeting Packet, https://newalbanyohio.org/wp-content/uploads/2025/04/25-0505-PC-Meeting-Packet.pdf
+  - Leads named: QTS
+  - "She also referenced QTS and the new data centers Planning Manager Christian explained that the heavy traffic will not be on Babbit Road."
+  - "It is right in front of QTS."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-04-22, minutes: Approved Minutes and Appendix 25 0407 PC Informal Meeting, https://newalbanyohio.org/wp-content/uploads/2025/04/Approved-Minutes-and-Appendix-25-0407-PC-Informal-Meeting.pdf
+  - Leads named: PowerConneX and EdgeConneX
+  - "Applicant Jack Reynolds, counsel for the property owners, EdgeConneX MCN, New Albany South Propco 1 LLC spoke in support of the application."
+  - "Planning Manager Christian explained the second change involved regulations for advanced fabric structures are already being constructed in New Albany for use as data centers."
+  - "EdgeConneX MCN c/o Jack Reynolds REQUEST:"
+  - "City of New Albany Board and Commission Record of Action Dear EdgeConneX, Attached is the Record of Action for your recent application that was heard by one of the City of New Albany Boards and Commissions."
+  - "EdgeConneX, Application:"
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-04-15, minutes: Council Minutes 4-15-25, https://newalbanyohio.org/wp-content/uploads/2025/05/Council-Minutes-4-15-25.pdf
+  - Leads named: Amazon Data Services, PowerConneX and EdgeConneX, Sidecat (Meta)
+  - Also mentions: community reinvestment, cra, planned unit, pud
+  - "ORDINANCE 0-14-2025 Mayor Spalding read by title Mayor Spalding read by title ANORDINANCE TO ACCEPT THE LIMITED WARRANTY DEED FOR THE PARCEL KNOWN AS 095-111648-00.000, LOCATED GENERALLY AT THE NORTHEAST CORNER OF BEECH ROAD AND MILLER ROAD FROM AMAZON DATA SERVICES INC AND AUTHORIZE THE CITY MANAGE"
+  - "If CURRENT ZONING OF INFILL PLANNED UNIT DEVELOPMENT (I-PUD) TO LIMITED GENERAL EMPLOYMENT (L-GE) FOR AN AREA TO BE KNOWN AS THE “CLOVER VALLEY EXPANSION ZONING DISTRICT” AS REQUESTED BY EDGECONNEX MCN, C/O JACK REYNOLDS."
+  - "RESOLUTION R-15-2025 Mayor Spalding read by title A RESOLUTION APPROVING AND AUTHORIZING THE EXECUTION OF A SECOND AMENDED AND RESTATED COMMUNITY REINVESTMENT AREA AGREEMENT AND A MEMORANDUM OF UNDERSTANDING WITH SIDECAT, LLC AND MAKING RELATED AUTHORIZATIONS."
+  - "Development Director Jennifer Chrysler stated this resolution authorized the city manager to execute a second amended and restated Community Reinvestment Area (CRA) agreement with Sidecat, LLC."
+  - "The project included the construction of one or more data center buildings on 200 acres on Green Chapel Road."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-04-14, packet: 25 0421 PC Meeting Packet, https://newalbanyohio.org/wp-content/uploads/2025/04/25-0421-PC-Meeting-Packet.pdf
+  - Leads named: PowerConneX and EdgeConneX
+  - "Applicant Jack Reynolds, counsel for the property owners, EdgeConneX MCN, New Albany South Propco 1 LLC spoke in support of the application."
+  - "Planning Manager Christian explained the second change involved regulations for advanced fabric structures are already being constructed in New Albany for use as data centers."
+  - "EdgeConneX MCN c/o Jack Reynolds REQUEST:"
+  - "All new utilities installed solely to serve this zoning district shall be installed underground. 5 edgeconnex.txt 1/30/25 S:Docs/s&htexts/2025 6 123 Community Development Department RE:"
+  - "City of New Albany Board and Commission Record of Action Dear EdgeConneX, Attached is the Record of Action for your recent application that was heard by one of the City of New Albany Boards and Commissions."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-04-07, minutes: Approved Meeting Minutes and Appendix 25 0303 PC, https://newalbanyohio.org/wp-content/uploads/2025/04/Approved-Meeting-Minutes-and-Appendix-25-0303-PC.pdf
+  - Leads named: QTS
+  - "He added that there is construction traffic all night because it is a staging area for QTS."
+  - "Planning Manager Christian responded that nothing has been submitted for QTS but staff will reach out to them."
+  - "The Limited General Employment District permits office, data center, manufacturing & production, warehouse & distribution, and research & production uses."
+  - "The text allows office, data center, manufacturing & production, warehouse & distribution, and research & production uses."
+  - "The New Albany Company LLC, MBJ Holdings, LLC, and QTS New Albany III LLC own or control 194.6+/- acres of real property (the “Property”) located to the south of and adjacent to Ganton Parkway and to the east of and adjacent to Babbitt Road."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-04-07, packet: 25 0414 ARB Meeting Packet, https://newalbanyohio.org/wp-content/uploads/2025/04/25-0414-ARB-Meeting-Packet.pdf
+  - Leads named: Applied Digital
+  - "(letters) ALL SIGNS EQUIPT WITH DISCONNECT SWITCHES ELECTRICAL ACCESS MUST BE BROUGHT WITHIN cap, White returns and White acrylic faces with applied digitally printed vinyl."
+  - "JOB SPECIFICATIONS Manufacture (4) 40” x 24” 1/8” non-illuminated aluminum sign panels with applied digitally printed graphics for (2) double-sided projecting signs."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-04-01, minutes: Council Minutes 4-1-25, https://newalbanyohio.org/wp-content/uploads/2025/04/Council-Minutes-4-1-25.pdf
+  - Leads named: Amazon Data Services
+  - "He proposed the school district’s bus fleet was one of the biggest polluters in the city and mentioned surrounding school districts’ electric, propane, and compressed natural gas-powered buses."
+  - "ORDINANCE 0-14-2025 Mayor Spalding read by title Mayor Spalding read by title AN ORDINANCE TO ACCEPT THE LIMITED WARRANTY DEED FOR THE PARCEL KNOWN AS 095-111648-00.000, LOCATED GENERALLY AT THE NORTHEAST CORNER OF BEECH ROAD AND MILLER ROAD FROM AMAZON DATA SERVICES INC AND AUTHORIZE THE CITY MANAG"
+  - "The project included the construction of 1 data center totaling 275,000 square feet."
+  - "Council Member Kist expressed concern about the data center receiving power as other companies were building powerplants due to AEP Ohio limitations."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-03-28, packet: 25 0407 PC Meeting Packet, https://newalbanyohio.org/wp-content/uploads/2025/03/25-0407-PC-Meeting-Packet.pdf
+  - Leads named: PowerConneX and EdgeConneX, QTS
+  - "He added that there is construction traffic all night because it is a staging area for QTS."
+  - "Planning Manager Christian responded that nothing has been submitted for QTS but staff will reach out to them."
+  - "The Limited General Employment District permits office, data center, manufacturing & production, warehouse & distribution, and research & production uses."
+  - "The text allows office, data center, manufacturing & production, warehouse & distribution, and research & production uses."
+  - "EdgeConneX MCN c/o Jack Reynolds REQUEST:"
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-02-25, packet: 25 0303 PC Meeting Packet, https://newalbanyohio.org/wp-content/uploads/2025/02/25-0303-PC-Meeting-Packet.pdf
+  - Leads named: QTS
+  - "The Limited General Employment District permits office, data center, manufacturing & production, warehouse & distribution, and research & production uses."
+  - "The text allows office, data center, manufacturing & production, warehouse & distribution, and research & production uses."
+  - "The New Albany Company LLC, MBJ Holdings, LLC, and QTS New Albany III LLC own or control 194.6+/- acres of real property (the “Property”) located to the south of and adjacent to Ganton Parkway and to the east of and adjacent to Babbitt Road."
+  - "The portion of the Property that is owned by QTS New Albany III LLC is being developed with data center uses, while the balance of the Property is undeveloped."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-02-18, minutes: Council Minutes 2-18-25, https://newalbanyohio.org/wp-content/uploads/2025/03/Council-Minutes-2-18-25.pdf
+  - Leads named: PowerConneX and EdgeConneX
+  - Also mentions: annex
+  - "Council Member Kist reported on reading about a public information meeting at the school annex for a gas- fired power plant slated to serve a datacenter."
+  - "The parcel was for EdgeConneX at SR 161 and Mink Street."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-02-18, agenda: Agenda, https://newalbanyohio.org/wp-content/uploads/2025/02/rfba-february-2025-agenda.pdf
+  - Leads named: QTS
+  - "QTS New Albany III LLC; all in c/o Aaron Underhill, Esq."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-02-13, packet: 25 0224 BZA Meeting Packet, https://newalbanyohio.org/wp-content/uploads/2025/02/25-0224-BZA-Meeting-Packet.pdf
+  - Leads named: Amazon Data Services
+  - Also mentions: variance
+  - "The site is planned to be developed as a data center campus."
+  - "NearMap BZA 25 0224 Landscape Requirement Variance VAR-08-2025 4 of 4 Variance Request Amazon Data Center – Campus 4 13360 Miller Road Per the Zoning Code, Section VI, (J), a landscape screening element is required when any permanent structure is within eight (800’-0”) hundred feet of a residential "
+  - "Amazon is currently in the design phase for a CMH105 site, but this design is not available at this time."
+  - "However, this will be transferred to the CMH105 construction team once that site gets started."
+  - "DATA CENTER TITLE:"
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2024-12-24, minutes: Approved Meeting Minutes and Appendix 24 1125 BZA, https://newalbanyohio.org/wp-content/uploads/2024/12/Approved-Meeting-Minutes-and-Appendix-24-1125-BZA.pdf
+  - Leads named: QTS
+  - Also mentions: variance
+  - "Cases VAR-65-2024 Variance Variance to codified ordinance 1169 relating to the size and quantity of signage for QTS located at 1235 and 1225 Beech Road SW (094-106404-00.011 and 094-106404-00.010)."
+  - "Board Member Jacob referenced variance B and confirmed that all of the proposed signs are for QTS, the sole occupant of the structure."
+  - "Applicant Alex Zimmerman of SNHA A Woolpert on behalf of QTS stated that as originally intended the building would have multiple tenants, but as it turned out QTS was the only tenant."
+  - "Zimmerman responded yes, there have been modifications and that she was willing to present suggested modifications to QTS."
+  - "Board Member Schell remarked that the board and the city is excited to have QTS in New Albany and that the board would feel more comfortable if the applicant would work with staff to get closer to 200square feet."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2024-12-10, packet: 24 1216 PC Meeting Packet II, https://newalbanyohio.org/wp-content/uploads/2024/12/24-1216-PC-Meeting-Packet-II.pdf
+  - Leads named: QTS
+  - Also mentions: variance
+  - "QTS (VAR-65-2024) - Wall signs to be 200 sq. ft. *these cases may have requested additional variances but for the purposes of this memo, the table only includes the variances related to the code amendment."
+  - "This section of code was adopted in 2010, and is a one size fits all approach meaning that the 75 square foot size limitation is for all types of commercial uses and different sizes of buildings including office, warehouse, data centers, etc."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2024-12-03, minutes: Council Minutes 12-3-24, https://newalbanyohio.org/wp-content/uploads/2024/12/Council-Minutes-12-3-24.pdf
+  - Leads named: QTS
+  - Also mentions: variance
+  - "Council Member Shull reported that the BZA approved the QTS Datacenter requests for multiple variances for wall and directional signs."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2024-11-18, packet: 24 1125 BZA Meeting Packet, https://newalbanyohio.org/wp-content/uploads/2024/11/24-1125-BZA-Meeting-Packet.pdf
+  - Leads named: Google Ohio, QTS
+  - Also mentions: site plan, variance
+  - "Cases VAR-65-2024 Variance Variance to codified ordinance 1169 relating to the size and quantity of signage for QTS located at 1235 and 1225 Beech Road SW (094-106404-00.011 and 094-106404-00.010)."
+  - "Kylie Blackburn Planner Board of Zoning Appeals Staff Report November 25, 2024 Meeting QTS SIGN VARIANCES LOCATION: 1235 Beech Road SW and 1225 Beech Road SW (PID: 094-106404- 00.011 and 094-106404-00.010) APPLICANT:"
+  - "REQUEST AND BACKGROUND The applicant requests the following variances related to a new sign package for two QTS buildings located in the Licking County portion of the New Albany Business Park and accessed off Beech Road."
+  - "SITE DESCRIPTION & USE The QTS buildings are located on the west side of Beech Road and south of Ganton Parkway."
+  - "EVALUATION BZA 24 0925 QTS Sign Variances VAR-65-2024 1 of 8 The application complies with application submittal requirements in C.O. 1113.03, and is considered complete."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2024-11-12, minutes: Council Minutes 11-12-24 Budget Workshop, https://newalbanyohio.org/wp-content/uploads/2025/08/Council-Minutes-11-12-24-Budget-Workshop.pdf
+  - Leads named: CyrusOne, QTS
+  - "New construction and recent announcements, including Amgen phase 3, American Regents phase 3, QTS, and Microsoft, were not included in the projections."
+  - "Mayor Spalding stated that QTS came in fast with their construction schedule and brought in new contractors."
+  - "Each package can contain multiple plan reviews. 6 Director Chrysler reviewed the 2024 Major Announcements slide, including announcements by Microsoft, American Regents, Vantage, CyrusOne."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2024-11-08, agenda: Agenda, https://newalbanyohio.org/wp-content/uploads/2024/11/24-1125-BZA-Agenda.pdf
+  - Leads named: QTS
+  - Also mentions: variance
+  - "Cases VAR-65-2024 Variance Variance to codified ordinance 1169 relating to the size and quantity of signage for QTS located at 1235 and 1225 Beech Road SW (094-106404-00.011 and 094-106404-00.010)."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2024-10-01, minutes: Council Minutes 10-1-24, https://newalbanyohio.org/wp-content/uploads/2024/10/Council-Minutes-10-1-24.pdf
+  - Leads named: Microsoft Ohio
+  - "The site currently allowed for office, research and production, religious uses, park-and-ride facilities, and data centers."
+  - "The proposed project would establish a data center development."
+  - "Phase I would include the construction of a 245,000-square-foot data center."
+  - "The timing of future data center buildings is dependent on customer demand and operating expenditures compared to data center operations elsewhere."
+  - "Matthew DeStefano, Director of Community Relations, Microsoft Data Center Organization, introduced Tyler Riegle, Senior Program Manager of Land Development, Microsoft Data Center Organization."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2024-09-04, packet: 24-0805-PC-Meeting-Packet, https://newalbanyohio.org/wp-content/uploads/2024/09/24-0805-PC-Meeting-Packet.pdf
+  - Leads named: QTS
+  - Also mentions: rezon
+  - "(a) Administrative business and professional offices & General administrative and executive offices (b) Research and Production (c) Religious exercise facilities and related uses (d) A park-and-ride facility (e) Data Centers 4."
+  - "(a) General Office Activities (existing permitted use) PC 24 0715 7800 Walton Parkway Rezoning ZC-28-2024 2 of 4 (b) Research and Production (existing permitted use) (c) Religious exercise facilities and related uses (existing permitted use) (d) A park-and-ride facility (existing permitted use) (e) "
+  - "CURVE DATA 5 EM 76 A N QTS NEW ALBANY III, LLC, A DELAWARE A.P.N. 222-004864-00 EN 3 T S58 ."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2024-08-20, minutes: Council-Minutes-8-20-24, https://newalbanyohio.org/wp-content/uploads/2024/09/Council-Minutes-8-20-24.pdf
+  - Leads named: Vantage
+  - Also mentions: community reinvestment, cra
+  - "Subarea 2 allowed offices, but not datacenters."
+  - "RESOLUTION R-37-2024 Mayor Spalding read by title A RESOLUTION APPROVING AND AUTHORIZING THE EXECUTION OF A COMMUNITY REINVESTMENT AREA AGREEMENT AND A MEMORANDUM OF UNDERSTANDING WITH VANTAGE DATA CENTERS OH11, LLC AND MAKING RELATED AUTHORIZATIONS."
+  - "Economic Development Manager Sara Zeigler stated this resolution authorized the city manager to execute a Community Reinvestment Area (CRA) Agreement and Memorandum of Understanding (MOU) with Vantage Data Centers OH11 LLC."
+  - "The parent company, Vantage Data Centers Management LLC, was a leading global data center provider."
+  - "The proposed project would establish up to 3 new data center buildings with accessory space."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2024-08-06, minutes: Council-Minutes-8-6-24, https://newalbanyohio.org/wp-content/uploads/2024/09/Council-Minutes-8-6-24.pdf
+  - Leads named: QTS
+  - Also mentions: development agreement, plat
+  - "Director Chrysler added the roadway extension was part of the development agreement with QTS who needed the road for access."
+  - "The right-of-way dedication and plat were needed to get ready for construction so that when QTS gave notice, the city could start."
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2023-11-13, minutes: Council Minutes 11-13-23 Budget Workshop, https://newalbanyohio.org/wp-content/uploads/2024/10/Council-Minutes-11-13-23-Budget-Workshop.pdf
+  - Leads named: QTS
+  - "Director Chrysler talked about major announcements including Amazon Web Services’ negotiated incentive agreement, DSV’s 1.2 million square foot facility, Rinchem’s selection of the supplier park, and QTS’ proposed new facilities’ sites."
+- Pickaway County Commissioners, 2026-08-18, minutes: Minutes for August 18, 2026, https://pickawaycountyohio.gov/pdf/Minutes-2026-08-18-Minutes.pdf
+  - Leads named: PowerConneX and EdgeConneX
+  - "The following is a summary of the report provided by Robert Adkins, IT Director. • Electricians rewired the load on the generator to include the power panel feeding the system racks in the Datacenter. • CTI came onsite to verify the operation of the Common Pleas Court audio visual system • Service a"
+  - "Attendees from both families submitted with slide show photos. ➢ CCAO Group Retro Webinar Wednesday, August 26, 2026. ➢ 2nd Noice – Power Connex Procedural Schedule ➢ WDC Project Update email ➢ Palmer Energy Report August 13, 2026. ➢ Engineer – Lift Station Change Order, and pump rental. ➢ CORSA 39t"
+- Fayette County Commissioners, 2026-08-17, minutes: minutes, https://www.fayette-co-oh.com/AgendaCenter/ViewFile/Minutes/_08172026-376
+  - Leads named: Amazon Data Services
+  - Also mentions: moratorium
+  - "PUBLIC COMMENT ON DATA CENTER MORATORIUM REQUEST FOR PAINT TOWNSHIP Dan Drake, resident of Paint Township, presented concern for potential development in Paint Township and requested the commissioners consider enacting a 1 -year moratorium on data center development projects for Paint Township to al"
+  - "JEFFRIES CHRIS D 3770 WHITE RD SE WASHINGTON COURT HOUSE OH 43160-9223 060-011-0-00-014-00 MINOR JOAN ALLEN 2321 BRIXTON RD COLUMBUS OH 43221-3119 060-015-0-00-023-00 AMAZON DATA SERVICES INC PO BOX 80416 ATTENTION REAL ESTATE MANAGE AWS CMH 205/220 SEATTLE WA 98108-0416 060-016-0-00-015-00 Submitte"
+- Fairfield County Commissioners, 2026-03-03, minutes: Minutes for Tuesday, March 3, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/03.03.26-meeting-minutes.pdf
+  - Leads named: Vantage
+  - Also mentions: enterprise zone
+  - "Resolutions of note: • A resolution from Economic & Workforce Development consenting to and approving the execution of an assignment and assumption agreement between the Commissioners, Vantage Data Centers Management Company, LLC, and Vantage Data Centers OH21, LLC in connections with an Enterprise "
+- Fairfield County Commissioners, 2025-10-14, minutes: Minutes for Tuesday, October 14, 2025 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/10.14.25-meeting-minutes.pdf
+  - Leads named: Vantage
+  - "He also spoke about the resources for the Vantage Data Center and added that there are more than sufficient utility resources."
+
+## Other power or data center mentions (check whether they are a new project)
+
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-11-30, packet: 26 1207 PC Meeting Packet, https://newalbanyohio.org/wp-content/uploads/2026/11/26-1207-PC-Meeting-Packet.pdf
+  - Also mentions: rezon
+  - "To preserve the area for employment-intensive uses, the zoning text prohibits data center uses."
+  - "Data centers are prohibited in the Babbitt Road Plan Area. 12."
+  - "It prohibits data centers, requires sound studies, sets lighting limits for both construction and permanent lighting, and requires construction traffic to use East Dublin-Granville Road and/or Ganton Parkway."
+  - "The limitation text contains the same list of permitted, conditional, and prohibited uses as other similar zoning districts that are also zoned L-GE, with the notable exception that data centers are prohibited."
+  - "Prohibited uses include industrial product sales, industrial service, mini-warehouses available for rental to the general public, personal services, vehicle services, data centers, radio/television broadcast facilities, and sexually oriented business. 6."
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-11-20, minutes: 26 1015 RFBA Meeting Minutes – Approved, https://newalbanyohio.org/wp-content/uploads/2026/11/26-1015-RFBA-Meeting-Minutes-Approved.pdf
+  - "He discussed the noise impact from the soccer fields versus other area noise such as a dog kennel and data centers."
+  - "Kuts stated that the noise from the data center shakes his home, but the soccer field noise would go away when play ends."
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-11-18, minutes: 2026-11-18 SAB meeting minutes-final, https://newalbanyohio.org/wp-content/uploads/2026/12/2026-11-18-SAB-meeting-minutes-final.pdf
+  - "Information is on the city data center website. ii."
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-11-18, minutes: Approved 26 1019 PC Meeting Minutes and Appendix, https://newalbanyohio.org/wp-content/uploads/2026/11/Approved-26-1019-PC-Meeting-Minutes-and-Appendix.pdf
+  - Also mentions: conditional use
+  - "Saigal confirmed that the 20% data center limitation language is for the combined parcels."
+  - "Rubey agreed and clarified that this user has no data center component."
+  - "Data center uses, except when all of the following conditions are met: i."
+  - "The data center use is associated with and is operated as part of (or in support of) another permitted use or conditional use that is operating within the Zoning District and the data center use is not operated to serve uses, users, or consumers that are not directly associated with such operational"
+  - "The data center use or uses occupy no more than 20% of the total gross square footage of primary buildings located within the Zoning District; and iii."
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-11-13, packet: 26 1119 RFBA Meeting Packet, https://newalbanyohio.org/wp-content/uploads/2026/11/26-1119-RFBA-Meeting-Packet.pdf
+  - Also mentions: rezon
+  - "He discussed the noise impact from the soccer fields versus other area noise such as a dog kennel and data centers."
+  - "Kuts stated that the noise from the data center shakes his home, but the soccer field noise would go away when play ends."
+  - "To preserve this area for the continued growth of New Albany’s Health & Life Sciences cluster, the zoning text prohibits data center development."
+  - "The zoning text expressly prohibits data center development, which keeps the district focused on the type of employment uses envisioned for this area."
+  - "The overall effect of the development advances and benefits the general welfare of the community by allowing for business development, with the exception of data centers."
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-10-14, packet: 26 1015 RFBA Meeting Packet, https://newalbanyohio.org/wp-content/uploads/2026/10/26-1015-RFBA-Meeting-Packet-1.pdf
+  - "The Morse Rd. and Pine Meadow residents have recently been negatively affected by the installation of data centers in New Albany to the east."
+  - "This noise is not a burden or a nuisance, unlike the data center noise and vibrations with which the community is already suffering.  Water Management Water management will be a significant concern for this project and require substantial investment."
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-10-12, packet: 26 1019 PC Meeting Packet, https://newalbanyohio.org/wp-content/uploads/2026/10/26-1019-PC-Meeting-Packet.pdf
+  - Also mentions: conditional use
+  - "Data center uses, except when all of the following conditions are met: i."
+  - "The data center use is associated with and is operated as part of (or in support of) another permitted use or conditional use that is operating within the Zoning District and the data center use is not operated to serve uses, users, or consumers that are not directly associated with such operational"
+  - "The data center use or uses occupy no more than 20% of the total gross square footage of primary buildings located within the Zoning District; and iii."
+  - "The data center use or uses shall not be issued a certificate of zoning compliance unless and until certificates of zoning compliance and occupancy permits have been issued by the City for those portions of the primary buildings within the Zoning District from which permitted or conditional uses oth"
+  - "Data center uses, except when all of the following conditions are met: 1."
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-10-12, packet: 26 1015 RFBA Meeting Packet, https://newalbanyohio.org/wp-content/uploads/2026/10/26-1015-RFBA-Meeting-Packet.pdf
+  - "The Morse Rd. and Pine Meadow residents have recently been negatively affected by the installation of data centers in New Albany to the east."
+  - "This noise is not a burden or a nuisance, unlike the data center noise and vibrations with which the community is already suffering.  Water Management Water management will be a significant concern for this project and require substantial investment."
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-10-06, minutes: Council Minutes 10-6-26, https://newalbanyohio.org/wp-content/uploads/2026/10/Council-Minutes-10-6-26.pdf
+  - Also mentions: cra, plat
+  - "The CRA abatement term for the Encova Insurance Data Center had concluded with tax year 2025 and did not require further action."
+  - "Due to efforts to continue to diversify the city’s Business Park, data center was not a contemplated use."
+  - "The approved usages for this project included office, laboratory and research, manufacturing and warehouse and it would not be eligible for data center development."
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-09-15, minutes: Council Minutes 9-15-26 – Capital Projects Workshop, https://newalbanyohio.org/wp-content/uploads/2026/10/Council-Minutes-9-15-26-Capital-Projects-Workshop.pdf
+  - "What remained, mainly revenue from other data centers and developments such as AmGen, Pharmavite, and Axiom, as well as new projects, created meaningful capacity for investment in facilities, parks, and infrastructure across the broader community."
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-08-18, minutes: Council Minutes 8-18-26, https://newalbanyohio.org/wp-content/uploads/2026/09/Council-Minutes-8-18-26.pdf
+  - "Community Development Director Jennifer Chrysler participated as a panelist in a breakout session on data center development, and MORPC was preparing a resource guide that listed New Albany's website as a reference source."
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-07-09, minutes: 26 0610 SAB minutes-final, https://newalbanyohio.org/wp-content/uploads/2026/07/26-0610-SAB-minutes-final.pdf
+  - "Other Business Councilmember Kist mentioned the city’s data center website is live."
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-07-07, minutes: Council Minutes 7-7-26, https://newalbanyohio.org/wp-content/uploads/2026/07/Council-Minutes-7-7-26.pdf
+  - "Council Member Wiltrout asked and Manager Zeigler answered that the anticipated uses were business related, including warehouse and logistics operations; it would not be a data center."
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-06-16, minutes: Council Minutes 6-16-26, https://newalbanyohio.org/wp-content/uploads/2026/07/Council-Minutes-6-16-26.pdf
+  - "Data centers were not an approved use for this district."
+  - "The board also reviewed the newly launched data center information page on the city’s website, receiving strong feedback for its clarity and content."
+  - "Data centers were explicitly excluded as a permitted use."
+  - "MORPC’s legislative advocate reported on the statehouse concerns related to data centers and the work of the Energy Committee."
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-06-02, minutes: Council Minutes 6-2-26, https://newalbanyohio.org/wp-content/uploads/2026/06/Council-Minutes-6-2-26.pdf
+  - "Did anyone know how many generators were approved for data centers in New Albany?"
+  - "Mayor Spalding reported a legislative committee of the Ohio General Assembly was hearing ongoing data center development testimony. 5 NEW SS Council Minutes — Regular Meeti — 0 | ㅣ — 때 ALBANY comm june 2,206 COMMUNITY CONNECTS US ."
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-05-19, minutes: Approved Minutes and Appendix 26 0420 PC Meeting, https://newalbanyohio.org/wp-content/uploads/2026/05/Approved-Minutes-and-Appendix-26-0420-PC-Meeting.pdf
+  - Also mentions: conditional use
+  - "The proposed Limited General Employment District permits office, manufacturing and production, warehouse and distribution, and research and production uses as well as data center uses as accessory uses under specific circumstances."
+  - "Data center uses are prohibited, except when all of the following conditions are met: o The data center is operated as a secondary use to a primary permitted or conditional use within the zoning district; o The data center use occupies no more than 20 percent of the gross square footage of primary b"
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-05-05, minutes: Council Minutes 5-5-26, https://newalbanyohio.org/wp-content/uploads/2026/05/Council-Minutes-5-5-26.pdf
+  - "Data centers were prohibited except when operated as a secondary use to a permitted use, when occupying no more than 20 percent of the square footage of buildings in the district, and when receiving certificates of zoning compliance and occupancy permits after the permitted primary use."
+  - "Underhill answered that the property would be marketed for industrial-type uses and the data center restriction was a newer element he had seen in a small number of recent zoning approvals, reflecting an intent to emphasize employment-generating uses."
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-03-27, document: VIEW FULL ORDINANCE, https://newalbanyohio.org/wp-content/uploads/2026/03/Proposed-O-07-2026.pdf
+  - Also mentions: conditional use
+  - "Data center uses, except when all of the following conditions are met: 1."
+  - "The data center use is associated with and is operated as part of (or in support of) another permitted use or conditional use that is operating within the Zoning District and the data center use is not operated primarily to serve uses, users, or consumers that are not directly associated with such o"
+  - "The data center use or uses occupy no more than 20% of the total gross square footage of primary buildings located within the Zoning District; and 3."
+  - "The data center use or uses shall not be issued a certificate of zoning compliance unless and until certificates of zoning compliance and occupancy permits have been issued by the City for those portions of the primary buildings within the Zoning District from which permitted or conditional uses oth"
+  - "For example, buildings that are constructed for the operation of data centers, warehousing and/or distribution uses are not subject to the DGRs and can present challenges in meeting the community standard for architectural design."
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-02-17, minutes: Council Minutes 2-17-26, https://newalbanyohio.org/wp-content/uploads/2026/03/Council-Minutes-2-17-26.pdf
+  - "The driveway to the north was owned by Discover, served their data center, and the land was both private and gated."
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-02-03, minutes: Council Minutes 2-3-26, https://newalbanyohio.org/wp-content/uploads/2026/02/Council-Minutes-2-3-26.pdf
+  - "There were many conversations around federal law enforcement, shut down of the federal government, federal health care programs, data centers, the future of AI, and energy generation’s effects on communities around the country."
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2026-01-20, minutes: Council Minutes 1-20-26 – Reg Meeting, https://newalbanyohio.org/wp-content/uploads/2026/02/Council-Minutes-1-20-26-Reg-Meeting.pdf
+  - "Jonathan Hager, 8200 Griswold Drive, wanted to discuss the datacenters being built in New Albany."
+  - "Hager was concemed about the number of data centers in New Albany, more were coming, and he had not heard good stories about places with datacenters."
+  - "He advocated for any and all regulations to be put on New Albany datacenters."
+  - "Hager wanted the datacenters to take care of themselves and not make everything the residents’ problem."
+  - "He had lived in New Albany for a long time and was concerned he would not be able to much longer if the datacenters were allowed to function unregulated."
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-12-17, minutes: Approved Minutes and Appendix 25 1201 PC Meeting, https://newalbanyohio.org/wp-content/uploads/2025/12/Approved-Minutes-and-Appendix-25-1201-PC-Meeting.pdf
+  - "They remarked that this is not good for property values, and nobody wants to live across from a data center."
+  - "Commissioner Wallace asked Planning Manager Christian to show an example of data center frontage."
+  - "The Limited General Employment District permits office, data center, manufacturing & production, warehouse & distribution, and research & production uses."
+  - "The limitation text will allow for manufacturing & production, general office activities, warehouse & distribution, data centers, and research & production uses."
+  - "For example, buildings that are constructed for the operation of data centers, warehousing and/or distribution uses are not subject to the DGRs and can present challenges in meeting the community standard for architectural design."
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-12-09, minutes: DRAFT Minutes and Appendix 25 1201 PC Meeting, https://newalbanyohio.org/wp-content/uploads/2025/12/DRAFT-Minutes-and-Appendix-25-1201-PC-Meeting.pdf
+  - "They remarked that this is not good for property values, and nobody wants to live across from a data center."
+  - "Commissioner Wallace asked Planning Manager Christian to show an example of data center frontage."
+  - "The Limited General Employment District permits office, data center, manufacturing & production, warehouse & distribution, and research & production uses."
+  - "The limitation text will allow for manufacturing & production, general office activities, warehouse & distribution, data centers, and research & production uses."
+  - "For example, buildings that are constructed for the operation of data centers, warehousing and/or distribution uses are not subject to the DGRs and can present challenges in meeting the community standard for architectural design."
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-12-04, document: VIEW FULL ORDINANCE, https://newalbanyohio.org/wp-content/uploads/2025/12/O-47-2025.pdf
+  - "For example, buildings that are constructed for the operation of data centers, warehousing and/or distribution uses are not subject to the DGRs and can present challenges in meeting the community standard for architectural design."
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-11-24, packet: 25 1201 PC Meeting Packet reduced, https://newalbanyohio.org/wp-content/uploads/2025/11/25-1201-PC-Meeting-Packet-reduced.pdf
+  - "The Limited General Employment District permits office, data center, manufacturing & production, warehouse & distribution, and research & production uses."
+  - "The limitation text will allow for manufacturing & production, general office activities, warehouse & distribution, data centers, and research & production uses."
+  - "For example, buildings that are constructed for the operation of data centers, warehousing and/or distribution uses are not subject to the DGRs and can present challenges in meeting the community standard for architectural design."
+  - "A fire substation is located to the north of the property and data center development to the east."
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-11-18, minutes: Approved Minutes and Appendix 25 1020 PC Meeting, https://newalbanyohio.org/wp-content/uploads/2025/11/Approved-Minutes-and-Appendix-25-1020-PC-Meeting.pdf
+  - Also mentions: variance
+  - "He explained that his company specialized in developing data centers."
+  - "Chair Kirby then stated that the nieghboring data centers provided the applicant’s screening from the residential properties."
+  - "Chair Kirby agreed and reiterated that the surrounding data centers insulated the property."
+  - "The 55-foot extension only applies if the property is used as a data center. 2."
+  - "The developer intends to construct a data center on the site."
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-11-07, minutes: DRAFT Minutes and Appendix 25 1020 PC Meeting – reduced, https://newalbanyohio.org/wp-content/uploads/2025/11/DRAFT-Minutes-and-Appendix-25-1020-PC-Meeting-reduced.pdf
+  - Also mentions: variance
+  - "He explained that his company specialized in developing data centers."
+  - "Chair Kirby then stated that the nieghboring data centers provided the applicant’s screening from the residential properties."
+  - "Chair Kirby agreed and reiterated that the surrounding data centers insulated the property."
+  - "The 55-foot extension only applies if the property is used as a data center. 2."
+  - "The developer intends to construct a data center on the site."
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-09-16, minutes: Council Minutes 9-16-25, https://newalbanyohio.org/wp-content/uploads/2025/10/Council-Minutes-9-16-25.pdf
+  - Also mentions: moratorium
+  - "He hoped Plain Township and New Albany could work together to solve this disruption to their neighborhood and to further protect them from the other data centers and gas burning generating systems that were coming soon."
+  - "He was hoping to find resolution. 8 more datacenters were expected soon and his neighborhood was already hearing noise from the existing 2."
+  - "She played a video with the hum of fans from datacenters."
+  - "Why did the city not know datacenters produced this kind of noise?"
+  - "Dublin or Hilliard had put a moratorium on datacenters until sound issues were resolved."
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-09-05, minutes: DRAFT Minutes and Appendix 25 0818 PC Meeting, https://newalbanyohio.org/wp-content/uploads/2025/09/DRAFT-Minutes-and-Appendix-25-0818-PC-Meeting.pdf
+  - "Activity District LI GE Industrial Categories • Industrial Product Sales P C • Industrial Service P C • Industrial Manufacturing and Assembly C C • Manufacturing and Production P P • Warehouse and Distribution P P • Research and Production P P • General Office Activities & Data Centers C P • Persona"
+  - "(1) General office activities and data centers."
+  - "(b) The provisions of the New Albany Design Guidelines and Requirements (DGRs), provided in Section 1157.01, shall not apply to warehousing, distribution, manufacturing, industrial, research and production facilities, and data centers in the Limited Industrial (LI) District and General Employment (G"
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-08-19, minutes: Approved Minutes and Appendix 25 0721 PC Meeting, https://newalbanyohio.org/wp-content/uploads/2025/08/Approved-Minutes-and-Appendix-25-0721-PC-Meeting.pdf
+  - "(g) Data Centers."
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-08-11, minutes: DRAFT Meeting Minutes and Appendix 25 0721 Planning Commission, https://newalbanyohio.org/wp-content/uploads/2025/08/DRAFT-Meeting-Minutes-and-Appendix-25-0721-Planning-Commission-1.pdf
+  - "(g) Data Centers."
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-08-11, minutes: DRAFT Meeting Minutes and Appendix 25 0721 Planning Commission, https://newalbanyohio.org/wp-content/uploads/2025/08/DRAFT-Meeting-Minutes-and-Appendix-25-0721-Planning-Commission.pdf
+  - "(g) Data Centers."
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-07-21, document: 25 0721 Office Campus District Zoning Code Amendment SENT TO PC, https://newalbanyohio.org/wp-content/uploads/2025/07/25-0721-Office-Campus-District-Zoning-Code-Amendment-SENT-TO-PC.pdf
+  - "(g) Data Centers."
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-06-25, minutes: 25 0224 BZA Approved Minutes and Appendix, https://newalbanyohio.org/wp-content/uploads/2025/06/25-0224-BZA-Approved-Minutes-and-Appendix.pdf
+  - "The site is planned to be developed as a data center campus."
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-06-16, document: O-25-2025 Rezone 115.445 acres to L-GE – Smart Farms Zoning District, https://newalbanyohio.org/wp-content/uploads/2025/06/O-25-2025-Rezone-115.445-acres-to-L-GE-Smart-Farms-Zoning-District.pdf
+  - "Buildings that are constructed for industrial and data center uses are not subject to the Design Guidelines & Requirements (DGRs) and can present challenges in meeting the community standard for architectural design."
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-05-20, minutes: Approved Minutes and Appendix 25 0505 PC Meeting, https://newalbanyohio.org/wp-content/uploads/2025/05/Approved-Minutes-and-Appendix-25-0505-PC-Meeting.pdf
+  - "Srba continued that this substation is necessary for the data center."
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-05-12, minutes: DRAFT Minutes and Appendix 25 0505 PC Meeting, https://newalbanyohio.org/wp-content/uploads/2025/05/DRAFT-Minutes-and-Appendix-25-0505-PC-Meeting.pdf
+  - "Srba continued that this substation is necessary for the data center."
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-02-21, document: Power Siting Board Public Participation Process, https://newalbanyohio.org/wp-content/uploads/2025/02/Power-Siting-Board-Public-Participation-Process.pdf
+  - "The OPSB reviews applications for the construction of major utility facilities, including electric power plants and transmission lines, gas transmission lines, and wind farms."
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-02-04, minutes: Approved Meeting Minutes and Appendix 25 0122 PC, https://newalbanyohio.org/wp-content/uploads/2025/02/Approved-Meeting-Minutes-and-Appendix-25-0122-PC.pdf
+  - "Subarea B uses include office and data centers similar to other uses in the business park and are reviewed and approved administratively."
+  - "The text allows office, data center, manufacturing & production, warehouse & distribution, and research & production uses. 5."
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-01-29, packet: 25 0203 PC Meeting Packet, https://newalbanyohio.org/wp-content/uploads/2025/01/25-0203-PC-Meeting-Packet.pdf
+  - "Subarea B uses include office and data centers similar to other uses in the business park and are reviewed and approved administratively."
+  - "The text allows office, data center, manufacturing & production, warehouse & distribution, and research & production uses. 5."
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-01-23, minutes: 24 1216 PC Approved Meeting Meeting Minutes and Appendix, https://newalbanyohio.org/wp-content/uploads/2025/01/24-1216-PC-Approved-Meeting-Meeting-Minutes-and-Appendix.pdf
+  - "Planning Manager Mayer added that this provision includes almost everything else - warehouses and datacenters."
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-01-16, packet: 25 0122 PC Meeting Packet, https://newalbanyohio.org/wp-content/uploads/2025/01/25-0122-PC-Meeting-Packet.pdf
+  - "Planning Manager Mayer added that this provision includes almost everything else - warehouses and datacenters."
+  - "The text allows office, data center, manufacturing & production, warehouse & distribution, and research & production uses. 5."
+  - "Significant employers such as Amgen and Amazon Distribution are found nearby, as well as a number of data centers."
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2025-01-07, minutes: Regular Minutes, https://newalbanyohio.org/wp-content/uploads/2025/01/Council-Minutes-1-7-25-Reg-Meeting.pdf
+  - Also mentions: cra
+  - "Many of the buildings were hundreds of thousands of square feet, but the code did not consider larger buildings and datacenters."
+  - "The property owner requested a modification of the agreement to include datacenter uses."
+  - "The proposed revised CRA agreement included the city’s revenue benchmark formula for data centers."
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2024-12-17, minutes: Council Minutes 12-17-24, https://newalbanyohio.org/wp-content/uploads/2025/01/Council-Minutes-12-17-24.pdf
+  - Also mentions: community reinvestment, cra, tax abatement, tax incentive
+  - "Economic Development Specialist I Alex Klosterman stated the city and American Electric Power (AEP) entered into a community reinvestment agreement (CRA) in 2014, granting AEP a 15-year, 65% real 10 == NEW 를 를 Council Minutes - Regular Meeting == ALBANY = 8” COMMUNITY CONNECTS US on . property tax a"
+  - "Along with the data center, AEP had 2 other facilities in New Albany that functioned as a campus and involved a regular exchange of employees, payroll, and workspaces."
+  - "The data center performed below CRA benchmarks in tax years 2022 and 2023, but the Tax Incentive Review Council (TIRC) approved of the continuation of the CRA due to a collective payroll and employment overage across AEP operations within the city."
+  - "Specialist Klosterman replied that the data center CRA agreement was benchmarked on the creation of 20 jobs."
+  - "Council Member Shull asked and Specialist Klosterman answered that the data center was projected to fall short on employment and the transmission building would have a lower payroll."
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2024-10-15, minutes: Council Minutes 10-15-24, https://newalbanyohio.org/wp-content/uploads/2024/11/Council-Minutes-10-15-24.pdf
+  - "The Tech Park would include ~ 4-8 buildings totaling an estimated 2 million square feet of speculative industrial, manufacturing, or data center buildings."
+  - "Council Member Fellows asked if this would be set up for Intel’s “fellow travelers” or was just for more data centers."
+  - "They wanted to set up phase 3 for data center uses as there was expressed interest in that."
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2024-10-14, packet: PC 24 1021 Digital Packet, https://newalbanyohio.org/wp-content/uploads/2024/10/PC-24-1021-Digital-Packet.pdf
+  - "Firm.02041 G GENERATOR RECEPTACLE HH, V HAND HOLE, VAULT HFC HYDROGEN FUEL CELL THESE DRAWINGS AND/OR THE ACCOMPANYING SPECIFICATION AS INSTRUMENTS OR SERVICE ARE THE EXCLUSIVE PROPERTY HSM HYDROGEN STORAGE MATERIAL OF AMERICAN TOWER."
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2024-09-04, packet: 24-0812-ARB-Meeting-Packet, https://newalbanyohio.org/wp-content/uploads/2024/09/24-0812-ARB-Meeting-Packet.pdf
+  - "Subarea Acreage Permitted Uses Conditional Notes Uses 1 27.2+/- • Hospitals, with or without None acres emergency departments and overnight patient beds • Several accessory uses within a hospital including but not limited to cafeterias, fitness clubs and pharmacies • In-patient surgery centers • Amb"
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2024-09-04, packet: 24-0708-ARB-Digital-Packet-Complete, https://newalbanyohio.org/wp-content/uploads/2024/09/24-0708-ARB-Digital-Packet-Complete.pdf
+  - "Subarea Acreage Permitted Uses Conditional Notes Uses 1 27.2+/- • Hospitals, with or without None acres emergency departments and overnight patient beds • Several accessory uses within a hospital including but not limited to cafeterias, fitness clubs and pharmacies • In-patient surgery centers • Amb"
+  - "Permitted uses within Subarea 2 shall include those uses which are permitted in the Office Campus District (OCD) of the Codified Ordinances, Section 1143.02, as they exist on the date when this text becomes legally effective, but excluding data centers."
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2024-09-04, minutes: 24-0708-ARB-Approved-Meeting-Minutes-and-Appendix, https://newalbanyohio.org/wp-content/uploads/2024/09/24-0708-ARB-Approved-Meeting-Minutes-and-Appendix.pdf
+  - "Subarea Acreage Permitted Uses Conditional Notes Uses 1 27.2+/- • Hospitals, with or without None acres emergency departments and overnight patient beds • Several accessory uses within a hospital including but not limited to cafeterias, fitness clubs and pharmacies • In-patient surgery centers • Amb"
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2024-09-04, packet: 24-0529-BZA-Meeting-Packet, https://newalbanyohio.org/wp-content/uploads/2024/09/24-0529-BZA-Meeting-Packet.pdf
+  - "Parcel #095-111756-00.010 - Situated in the City of New Albany, County of Licking, State of Ohio, also being a part of Farm Lot 19 and Farm Lot 30, Quarter Township 2, Township 3, Range 155, United States Military Lands, also being part of a 190.699 acre tract of land conveyed to New Albany Data Cen"
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2024-09-04, packet: PC-24-0715-Digital-PC-PACKET-Reduced, https://newalbanyohio.org/wp-content/uploads/2024/09/PC-24-0715-Digital-PC-PACKET-Reduced.pdf
+  - Also mentions: rezon
+  - "(a) Administrative business and professional offices & General administrative and executive offices (b) Research and Production (c) Religious exercise facilities and related uses (d) A park-and-ride facility (e) Data Centers 4."
+  - "(a) General Office Activities (existing permitted use) PC 24 0715 7800 Walton Parkway Rezoning ZC-28-2024 2 of 4 (b) Research and Production (existing permitted use) (c) Religious exercise facilities and related uses (existing permitted use) (d) A park-and-ride facility (existing permitted use) (e) "
+  - "Permitted uses within Subarea 2 shall include those uses which are permitted in the Office Campus District (OCD) of the Codified Ordinances, Section 1143.02, as they exist on the date when this text becomes legally effective, but excluding data centers."
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2024-09-04, minutes: Approved-24-0715-PC-Meeting-Minutes-and-Appendix, https://newalbanyohio.org/wp-content/uploads/2024/09/Approved-24-0715-PC-Meeting-Minutes-and-Appendix.pdf
+  - Also mentions: rezon
+  - "(a) Administrative business and professional offices & General administrative and executive offices (b) Research and Production (c) Religious exercise facilities and related uses (d) A park-and-ride facility (e) Data Centers 4."
+  - "(a) General Office Activities (existing permitted use) PC 24 0715 7800 Walton Parkway Rezoning ZC-28-2024 2 of 4 (b) Research and Production (existing permitted use) (c) Religious exercise facilities and related uses (existing permitted use) (d) A park-and-ride facility (existing permitted use) (e) "
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2024-09-04, packet: 24-0415-PC-Final-Digital-Packet, https://newalbanyohio.org/wp-content/uploads/2024/09/24-0415-PC-Final-Digital-Packet.pdf
+  - "(b) The proposed use will be harmonious with the existing or intended character of the general vicinity and that such use will not change the essential character of the same area. ▪ The proposed use complements the office, data center and distribution uses which are permitted uses within the overall"
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- City of New Albany (council, planning commission, board of zoning appeals, Rocky Fork-Blacklick Accord), 2024-09-03, minutes: Council Minutes 9-3-24, https://newalbanyohio.org/wp-content/uploads/2024/10/Council-Minutes-9-3-24.pdf
+  - "Last year, the Ohio Power Company Data Center agreement was recommended for conditional continuation and approval."
+  - GEM plants in the same county: PowerConneX I and II New Albany Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project, PowerConneX New Albany 3 Energy Center, EdgeConneX New Albany North power station, Neo Power Generation Facility
+- Jerome Township trustees, planning commission and zoning board (Union County), 2026-12-02, document: December 2, 2026 Planning Comission Meeting, https://www.jerometownship.org/wp-content/uploads/2026/12/12.02.2026_PC_meeting_draft.pdf
+  - Also mentions: moratorium
+  - "Discussion on Data Center Moratorium;"
+  - "Senator Dingell’s office informed me that she is a cosponsor of a federal bill on data centers requiring reimbursement of all power and water expenses to the area residents or governmental entities involved."
+- Jerome Township trustees, planning commission and zoning board (Union County), 2026-10-07, document: October 7, 2026 Planning Commission Meeting, https://www.jerometownship.org/wp-content/uploads/2026/10/10.07.2026_PC_meeting_draft.pdf
+  - "Update on status of State and Federal bills on Data Centers."
+  - "Review the sample data center ordinance from the MTA."
+  - "Discussion on bond to be preserved when/if data center abandoned or closed out."
+  - "The Data Center Ordinance will be a separate ordinance within the Jerome Township Ordinances. 4."
+- Jerome Township trustees, planning commission and zoning board (Union County), 2026-09-02, document: September 2, 2026 Planning Commission Meeting, https://www.jerometownship.org/wp-content/uploads/2026/09/09.02.2026_PC_meeting_draft.pdf
+  - Also mentions: moratorium
+  - "The Data Center moratorium was accepted and put onto effect."
+- Jerome Township trustees, planning commission and zoning board (Union County), 2026-08-05, document: August 5, 2026 Planning Commission Meeting, https://www.jerometownship.org/wp-content/uploads/2026/09/08.05.2026_PC_meeting_final.pdf
+  - Also mentions: moratorium
+  - "Data Center Moratorium;"
+- Jerome Township trustees, planning commission and zoning board (Union County), 2026-06-01, document: June 1, 2026 Planning Commission Meeting, https://www.jerometownship.org/wp-content/uploads/2026/08/06.01.2026_PC_meeting_final.pdf
+  - Also mentions: moratorium
+  - "Datacenter Moratorium:"
+  - "The township board has approved a datacenter moratorium and published it in the Midland Daily News, as well as registered the ordinance with the county clerk."
+  - "The moratorium is now in effect and the planning commission will now collect data pertinent for a data center change to the township ordinance. b."
+- Jerome Township trustees, planning commission and zoning board (Union County), 2026-05-13, document: May 13,2026 Jerome Township Regular Meeting, https://www.jerometownship.org/wp-content/uploads/2026/06/05132026_MM_Final.pdf
+  - Also mentions: moratorium
+  - "Motion Rice to approve Ordinance 20260513 Data Center Moratorium to establish a 6 month moratorium on data centers-CARRIED h."
+- Jerome Township trustees, planning commission and zoning board (Union County), 2026-05-06, document: May 6, 2026 Planning Commission Meeting, https://www.jerometownship.org/wp-content/uploads/2026/06/05.06.2026_PC_meeting_final.pdf
+  - Also mentions: moratorium
+  - "Discussion on data centers and land use issues with them as discussed at MTA training."
+  - "The Jerome Township Planning Commission recommends that the Jerome Township Board pass a six (6) month moratorium on data centers and computer rooms in order to review the impact on the township, seconded by Steve Arndt-CARRIED 1|Page b."
+- Pickaway County Commissioners, 2026-11-03, minutes: Minutes for November 3, 2026, https://pickawaycountyohio.gov/pdf/Minutes-2026-11-03-Minutes.pdf
+  - Also mentions: cra, plat, rezon
+  - "November 10th Agenda ➢ Anduril Site Replat ➢ Scioto Township Zoning Amendment – Data Centers ➢ Harrison Township Rezoning Amendment -- RBD Outstanding Plats: ➢ Duvall Road Right-of-Way Dedication West ➢ Duvall Road Right-of-Way Dedication East • Lot Splits: ➢ 6 Approved lot splits in the last week, "
+  - GEM plants in the same county: Darby Power power station, PowerConneX Ashville Energy Center
+- Pickaway County Commissioners, 2026-10-27, minutes: Minutes for October 27, 2026, https://pickawaycountyohio.gov/pdf/Minutes-2026-10-27-Minutes.pdf
+  - Also mentions: cra, plat, tax incentive
+  - "November 10th Agenda ➢ Anduril Site Replat ➢ Scioto Township Zoning Amendment – Data Centers Outstanding Plats: ➢ Duvall Road Right-of-Way Dedication West ➢ Duvall Road Right-of-Way Dedication East • Lot Splits: ➢ 0 Approved lot splits in the last week, 15 open applications. • CDBG ➢ Pay App #3 – Wi"
+  - GEM plants in the same county: Darby Power power station, PowerConneX Ashville Energy Center
+- Pickaway County Commissioners, 2026-10-13, minutes: Minutes for October 13, 2026, https://pickawaycountyohio.gov/pdf/Minutes-2026-10-13-Minutes.pdf
+  - Also mentions: cra, plat, tax incentive
+  - "October 13th Agenda ➢ Anduril Site Replat ➢ Rivers Edge – Jackson Township Major Subdivision ➢ Washington Township Zoning – Data Center Amendment Outstanding Plats: ➢ Duvall Road Right-of-Way Dedication West ➢ Duvall Road Right-of-Way Dedication East • Lot Splits: ➢ 1 Approved lot split in the last "
+  - GEM plants in the same county: Darby Power power station, PowerConneX Ashville Energy Center
+- Pickaway County Commissioners, 2026-10-06, minutes: Minutes for October 6, 2026, https://pickawaycountyohio.gov/pdf/Minutes-2026-10-06-Minutes.pdf
+  - Also mentions: cra, plat, tax incentive
+  - "October 13th Agenda ➢ Anduril Site Replat ➢ Rivers Edge – Jackson Township Major Subdivision ➢ Washington Township Zoning – Data Center Amendment • Outstanding Plats: ➢ Duvall Road Right-of-Way Dedication West ➢ Duvall Road Right-of-Way Dedication East • Lot Splits: ➢ 2 Approved lot splits in the la"
+  - GEM plants in the same county: Darby Power power station, PowerConneX Ashville Energy Center
+- Pickaway County Commissioners, 2026-06-23, minutes: Minutes for June 23, 2026, https://pickawaycountyohio.gov/pdf/Minutes-2026-06-23-Minutes.pdf
+  - "The following is a summary of the report provided by Robert Adkins, IT Director. • Quote from People Driven Technology for SO MERAKI Licensing Renewal • Mark Yarnell was on site Wednesday to finalize Fiber drawings and establish a redundant connection between data centers."
+  - GEM plants in the same county: Darby Power power station, PowerConneX Ashville Energy Center
+- Pickaway County Commissioners, 2026-06-16, minutes: Minutes for June 16, 2026, https://pickawaycountyohio.gov/pdf/Minutes-2026-06-16-Minutes.pdf
+  - "Putting move on hold until further research concerning compliance requirements and demonstration of an alternative collaboration model. • Mark Yarnell on site Wednesday finalizing Fiber drawings and second connection from new Palos to SO Datacenter."
+  - GEM plants in the same county: Darby Power power station, PowerConneX Ashville Energy Center
+- Pickaway County Commissioners, 2026-02-03, minutes: Minutes for February 3, 2026, https://pickawaycountyohio.gov/pdf/Minutes-2026-02-03-Minutes.pdf
+  - Also mentions: tax abatement
+  - "In the matter of Data Center Discussion With Tracy Latham:"
+  - "Lathem of London Road, Williamsport, Ohio came in to discuss the possibility of a Data Center in Muhlenberg Township, and tax abatements for the property located on the corner of Pherson and London Road."
+  - GEM plants in the same county: Darby Power power station, PowerConneX Ashville Energy Center
+- Pickaway County Commissioners, 2026-01-06, minutes: Minutes for January 6, 2026, https://pickawaycountyohio.gov/pdf/Minutes-2026-01-06-Minutes.pdf
+  - "In the Matter of Data Center Concern with Ashley Belford:"
+  - "Ashley Belford stopped to address her concerns with a potential data center that is looking at a location on Pherson Pike and London Road in Muhlenberg and Monroe Township."
+  - "Commissioner Wippel explained that nothing has come to the Commissioners’ office relative to the data center and has heard that there is a township meeting next Monday."
+  - GEM plants in the same county: Darby Power power station, PowerConneX Ashville Energy Center
+- Fayette County Commissioners, 2026-09-21, agenda: agenda, https://www.fayette-co-oh.com/AgendaCenter/ViewFile/Agenda/_09212026-382
+  - Also mentions: moratorium
+  - "Discuss Resolution for a one-year moratorium on data center-related applications, zoning approvals, building permits, etc. within unincorporated areas of Concord, Green, Jasper, Madison, Marion, Paint, and Perry Township & declaring emergency ; 4."
+  - GEM plants in the same county: Bluegrass power station, CPV Walker Energy Center
+- Fayette County Commissioners, 2026-09-21, minutes: minutes, https://www.fayette-co-oh.com/AgendaCenter/ViewFile/Minutes/_09212026-382
+  - Also mentions: moratorium, rezon
+  - "Any individual wishing to address the Board of Commissioners regarding the issue of Data Centers and the proposed moratorium shall be limited to five minutes at the time that comments are opened up. 476 - 加 要 ~ ~ Regular Meeting Minutes Mapeite Connty Commissioners Washington Ch, Ohio September 2, 2"
+  - "PUBLIC COMMENT REGARDING MORATORIUM FOR DATA CENTERS A group of residents expressed their various concerns regarding any potential data center development."
+  - "RESOLUTION IMPOSING A MORATORIUM FOR A PERIOD OF SEPTEMBER 21, 2026 — JUNE 1, 2027 ON ALL APPLICATIONS, REVIEW, AND ISSUANCE OF, ZONING APPROVALS, REZONING, ZONING CERTIFICATES AND/OR BUILDING PERMITS, AND ALL OTHER PROCESSING OF ALL APPLICATIONS OR REQUESTS UNDER THE FAYETTE COUNTY ZONING RESOLUTIO"
+  - "For the purposes of this Resolution, a data center or data processing center is defined as industrial-scale facilities or buildings that house a centralized network or computing systems, servers, storage devices, and networking equipment to enable businesses and organizations to store, process, and "
+  - "Prohibited activities include any and all governmental actions which could result in the acceptance and processing of any application or petition for any type of permit, zoning, or building or land use approval for a data center or data processing center."
+  - GEM plants in the same county: Bluegrass power station, CPV Walker Energy Center
+- Fayette County Commissioners, 2026-09-14, agenda: agenda, https://www.fayette-co-oh.com/AgendaCenter/ViewFile/Agenda/_09142026-381
+  - Also mentions: moratorium
+  - "Tabled until 9/21/2026 Discussion Potential Resolution for a one-year moratorium on data center-related applications, zoning approvals, building permits, etc. within unincorporated areas of Concord, Green, Jasper, Madison, Marion, Paint, and Perry Township & declaring emergency | IX."
+  - GEM plants in the same county: Bluegrass power station, CPV Walker Energy Center
+- Fayette County Commissioners, 2026-09-08, agenda: agenda, https://www.fayette-co-oh.com/AgendaCenter/ViewFile/Agenda/_09082026-380
+  - Also mentions: moratorium
+  - "Resolution for a one-year moratorium on data center-related applications, zoning approvals, building permits, etc. within unincorporated areas of Concord, Green, Jasper, Madison, Marion, Paint, and Perry Township IX."
+  - GEM plants in the same county: Bluegrass power station, CPV Walker Energy Center
+- Fayette County Commissioners, 2026-09-08, minutes: minutes, https://www.fayette-co-oh.com/AgendaCenter/ViewFile/Minutes/_09082026-380
+  - Also mentions: moratorium
+  - "Any individual wishing to address the Board of Commissioners regarding the issue of Data Centers and the proposed moratorium shall be limited to five minutes at the time that comments are opened up. 3."
+  - "PUBLIC COMMENT REGARDING MORATORIUM FOR DATA CENTERS A group of residents expressed their various concerns regarding any potential data center development."
+  - GEM plants in the same county: Bluegrass power station, CPV Walker Energy Center
+- Fayette County Commissioners, 2026-04-20, minutes: minutes, https://www.fayette-co-oh.com/AgendaCenter/ViewFile/Minutes/_04202026-359
+  - "Supplier will implement two edge routers, capable of encryption for up to twenty-five simultaneous calls over two dedicated Mbps connections, provided by the Customer, to the state of Ohio ESLnet data centers in Columbus and Cleveland."
+  - GEM plants in the same county: Bluegrass power station, CPV Walker Energy Center
+- Fairfield County Commissioners, 2026-12-10, agenda: Review for Thursday, December 10, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/agenda/review-agenda-12.10.26.pdf
+  - "Letter from a resident regarding proposed data center development. 6."
+  - GEM plants in the same county: Millersport Energy Center, Fairfield Energy Center
+- Fairfield County Commissioners, 2026-12-08, agenda: Review for Tuesday, December 8, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/agenda/review-agenda-12.08.26.pdf
+  - "Letter from a resident regarding large-scale data center development. 6."
+  - GEM plants in the same county: Millersport Energy Center, Fairfield Energy Center
+- Fairfield County Commissioners, 2026-12-01, minutes: Minutes for Tuesday, December 1, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/12.01.26-meeting-minutes.pdf
+  - "He also reported attending a meeting in Liberty Township, where a resident shared information regarding data center construction."
+  - GEM plants in the same county: Millersport Energy Center, Fairfield Energy Center
+- Fairfield County Commissioners, 2026-09-22, minutes: Minutes for Tuesday, September 22, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/09.22.26-meeting-minutes.pdf
+  - "During the discussion, Commissioner Fix asked about data centers and the amount of electricity they require, including whether MORPC is seeing similar trends statewide."
+  - "Murdock thanked Commissioner Fix for the question and said MORPC wants communities to be prepared to make informed decisions regarding data center development and its potential impacts."
+  - "He expressed appreciation to those participating and providing updates and noted that data centers remain a significant concern among residents."
+  - GEM plants in the same county: Millersport Energy Center, Fairfield Energy Center
+- Fairfield County Commissioners, 2026-07-28, minutes: Minutes for Tuesday, July 28, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/07.28.26-meeting-minutes.pdf
+  - "New Business Commissioner Fix shared that a resident recently approached him with concerns regarding data centers."
+  - "Commissioner Levacy agreed there is considerable misinformation surrounding data centers."
+  - GEM plants in the same county: Millersport Energy Center, Fairfield Energy Center
+- Fairfield County Commissioners, 2026-03-10, minutes: Minutes for Tuesday, March 10, 2026 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/03.10.26-meeting-minutes.pdf
+  - "Josh Anders spoke about an upcoming meeting between Utilities and Walnut Township regarding drainage and the new data center."
+  - GEM plants in the same county: Millersport Energy Center, Fairfield Energy Center
+- Fairfield County Commissioners, 2025-06-10, agenda: Review for Tuesday, June 10, 2025 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/agenda/review-agenda-06.10.25.pdf
+  - "Columbus Dispatch, Max Filby, May 30, 2025, “Central Ohio in Line for $1 Billion-Plus Data Center” iii."
+  - GEM plants in the same county: Millersport Energy Center, Fairfield Energy Center
+- Fairfield County Commissioners, 2025-05-20, minutes: Minutes for Tuesday, May 20, 2025 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/05.20.25-meeting-minutes.pdf
+  - "Szabrak said there has been media coverage on the data center."
+  - "He added that data centers are needed, or the nation will fall behind other nations."
+  - GEM plants in the same county: Millersport Energy Center, Fairfield Energy Center
+- Fairfield County Commissioners, 2025-03-18, minutes: Minutes for Tuesday, March 18, 2025 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/03.18.25-meeting-minutes.pdf
+  - "She also spoke about a proposed data center in Walnut Township and added that there is a non-disclosure statement regarding the name of that data center’s parent company."
+  - GEM plants in the same county: Millersport Energy Center, Fairfield Energy Center
+- Fairfield County Commissioners, 2025-01-21, minutes: Minutes for Tuesday, January 21, 2025 (PDF document, opens in a new window), https://www.co.fairfield.oh.us/COMMISH/minutes/01.21.25-meeting-minutes.pdf
+  - "PROJECT OVERVIEW SCHEDULE The Carnation Solar Project is a 142 megawatt (MW) solar development located in Fairfield County, Ohio."
+  - GEM plants in the same county: Millersport Energy Center, Fairfield Energy Center
+
+## Bodies whose records are not posted or sit behind a portal a person opens
+
+- Licking County Commissioners (agendas, resolutions, minutes since 2024) (Licking County): lickingcounty.gov (commissioners page) lists the members and a calendar of meeting days but no agenda or minutes files; a 2025 news report links the commissioners' agenda to a Mapsys public documents portal (crms-licking-public.poweredbymapsys.com) that has no index a script could list; New Albany, PowerConneX, NEO, Socrates and EdgeConneX sites are in Licking County. GEM plants in the county: EdgeConneX New Albany North power station, Neo Power Generation Facility, PowerConneX I and II New Albany Energy Center, PowerConneX New Albany 3 Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project.
+- Jersey Township trustees and zoning (Licking County) (Licking County): no township site was found at any address tried (jersey-township.org and jerseytownship.net do not connect); Jersey Township holds seven of the New Albany area gas plants for data centers. GEM plants in the county: EdgeConneX New Albany North power station, Neo Power Generation Facility, PowerConneX I and II New Albany Energy Center, PowerConneX New Albany 3 Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project.
+- Monroe Township, Harrison Township and Plain City (Madison, Union and Franklin counties) (Union County): plaincity.com and violettownship.org answer with a parked-domain redirect to a script; the real sites were not found.
+- Pike County Commissioners (Waverly) (Pike County): pikecountyohcommissioners.gov is a script-built page with no agenda or minutes files in its text (checked 2026-12-10); Portsmouth Powered Land (Piketon) is in Pike County. GEM plants in the county: Portsmouth Powered Land Project.
+- Piketon Village minutes by year (Pike County): piketonohio.gov posts each year's minutes as a single zip of PDFs (2024, 2025 and 2026 zips); the media listing carries the individual 2026 files this run reads, the zips are opened by a person. GEM plants in the county: Portsmouth Powered Land Project.
+- Union County Commissioners and planning (meeting archive) (Union County): unioncountyohio.gov/meetingdashboard is a script-built archive with no document links in the page text (checked 2026-12-10); Jerome Township, Marysville and Plain City projects are in Union County.
+- City of Hilliard council and planning and zoning commission (Franklin County): agendas and packets are on a CivicWeb portal (hilliardohio.civicweb.net); the Amazon Hilliard Data Center power station is in Hilliard. GEM plants in the county: Amazon Hilliard Data Center power station.
+- City of Oregon council and planning commission (Lucas County) (Lucas County): oregonohio.org answered a gateway error on 2026-12-10; CPV Oregon Energy Center, Oregon Energy Park and Oregon Clean Energy Center are in Oregon. GEM plants in the county: Bay Shore Plant, CPV Oregon Energy Center power station, Oregon Clean energy center.
+- Wood County Commissioners and Bowling Green city council (Wood County): woodcountyohio.gov posts a calendar and no agenda files a script found (checked 2026-12-10); Apollo Power Generation Facility and Troy Energy are in Wood County. GEM plants in the county: Apollo Power Generation Facility, Troy Energy power station.
+- Carroll County Commissioners (Carroll County): no county site connects at the addresses tried (carrollcountyohio.gov and .org); Carroll County Energy and Chestnut Run are in Carroll County. GEM plants in the county: Carroll County Energy power station, Chestnut Run Energy power station.
+- Franklin County Commissioners and City of Columbus (council, development commission) (Franklin County): franklincountyohio.gov and columbus.gov answer 403 to every plain request on 2026-12-10; Ohio State CHP and the AWS campuses are in Columbus and Franklin County. GEM plants in the county: Amazon Hilliard Data Center power station.

@@ -23,23 +23,23 @@ several of its JSON services answer anonymously. What was found (2026-10-21):
     (2022 onward) to recover notices that have since come down. The PDFs
     themselves stay on the KDHE document center and download by plain request.
 
-  Needs a login, not usable
-  - KEIMS site search, permit search and the permit and document lists
-    (/ss/sitesearch, /ss/permitslist, ...) answer 401 "IAM session is invalid".
-  - The "Data Explorer" (keims.kdhe.ks.gov/nsuite/nsite/) loads, and its public
-    mode says it continues as a public user, but its service proxy
-    (/nsuite/nsite/ss/explorersites, explorersitefilter ...) fails for every
-    request with HTTP 400 "Value cannot be null (uriString)": the server's
-    services host setting is empty. The site profile pages it links to are
-    the same single page app. Retry it from time to time.
-  - The Kansas Register (now rules.ks.gov, an Esper single page app whose API
-    returns 403) was not usable; the old kssos.org Register URLs redirect to
-    that site.
+  The Data Explorer (checked again 2026-12-10, replaces the October note that it failed)
+  - keims.kdhe.ks.gov/nsuite/nsite/ss/explorersites and the site profile services answer without a
+    login once every request carries the header
+    Referer: https://keims.kdhe.ks.gov/nsuite/nsite/default/map/results. Without it the server
+    answers 400 "Value cannot be null (uriString)", which looks like a block and is not (the Michigan
+    portal, the same platform, does the same). The October run took that 400 for a server fault.
+    scopes/us-ks/ks_keims.py reads it: sites by SIC or NAICS code and name among air sites, then each
+    site's permits, applications, notices and every document, downloaded through
+    /nsuite/ncore/downloadpdf/<id>. This is the complete permit record, not only what went on public notice.
+  - KEIMS' own site search, permit list and document list under /nsuite/ncore/ss/ (not /nsite/) still answer
+    401 "IAM session is invalid". The Explorer replaces them.
+  - The Kansas Register (now rules.ks.gov, an Esper single page app whose API returns 403) was not usable;
+    the old kssos.org Register URLs redirect to that site.
 
-So the harvest covers permits and applications that were on public notice,
-not every permit ever issued. A permit issued without a public notice (a minor
-construction approval) is not here; ask KDHE for it through KORA (open
-records) or check it in KEIMS with a login.
+So the notice half of the harvest covers permits and applications that were on public
+notice. The Explorer half covers every air site's permits and applications whether or not
+they went to notice.
 
 The document center deletes a notice's PDFs soon after the comment period
 closes (live links answer 404), but the Wayback Machine holds most of them at
@@ -63,7 +63,8 @@ Steps:
      lines that give the permit number, equipment, manufacturer, model, sizes
      (MW, kW, MMBtu/hr, horsepower) and the site address or coordinates.
 
-Output: one plain-text index per plant under scopes/<scope>/work/permits/<GEM
+Output: batches/<scope>/harvest/facilities.json (the Explorer's matched and unmatched air sites, read by
+build_state_brief.py --harvest and data_center_fleets.py), one plain-text index per plant under scopes/<scope>/work/permits/<GEM
 location id>.md, plus _unmatched.md, _notices.md (every air notice read) and
 harvest_log.jsonl. Permit PDFs name agency and company staff with their
 contact details: they stay in work/ (never committed). Nothing here stages a
@@ -88,17 +89,22 @@ import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
 from fetch import CHROME_UA, fetch_page  # noqa: E402
-from harvest_lib import CDX, CSV, REPO, SIZE, clean, get, harvest_out, lines_of, pick  # noqa: E402
+from harvest_lib import CDX, CSV, REPO, SIZE, clean, get, harvest_out, lines_of, log_download, pick  # noqa: E402
+
+import ks_keims  # noqa: E402  (the scope folder is on sys.path; the module name is unique to Kansas)
 
 KEIMS = "https://keims.kdhe.ks.gov/nsuite/ncore"
 KDHE = "https://www.kdhe.ks.gov"
 NOTICE_PAGE = f"{KDHE}/413/Public-Notices"
+NOTICE_DOCS = REPO / "scopes" / "us-ks" / "work" / "permits" / "docs" / "notices"
 
 # Hand-checked name patterns (2026-10-21): GEM plant -> regexes that must hit
 # the facility name or address of a KEIMS/KDHE record. A plant missing here is
 # matched by its name words, and those matches are marked for checking.
 KNOWN = {
-    "L100001043000": [r"viola"],                                   # Viola Generating Station
+    "L100001043000": [r"viola", r"chisholm trail"],                # Chisholm Trail Energy Center (was Viola)
+    "L100001088911": [r"crooked creek"],                           # added to the database 2026-10
+    "L100001088900": [r"sherlock"],
     "L100001023601": [r"mc ?new"],            # McNew Generating Station
     "L100001023564": [r"walnut energy", r"kansas power pool"],     # Walnut Energy Center, Winfield
     "L100000103924": [r"lawrence energy", r"lawrence generating"],
@@ -408,7 +414,24 @@ def read_docs(rec, cap=8):
             continue
         d["state"] = f"saved{via}" if ok else f"not saved, HTTP {page.status}"
         d["facts"] = doc_facts(page.text) if ok else {}
+        if ok:
+            save_text(rec, d, page.text, d.get("archive") or d["url"])
         n += 1
+
+
+def save_text(rec, d, text, source):
+    """Keep the text of a notice document under scopes/us-ks/work/permits/docs/notices/ and log it
+    (clean_work.py reads the ledger to restore it). Never raises."""
+    try:
+        folder = NOTICE_DOCS
+        folder.mkdir(parents=True, exist_ok=True)
+        name = re.sub(r"[^A-Za-z0-9]+", "_", f"{rec.get('tracking') or rec['facility']}_{d['name']}")[:90].strip("_")
+        path = folder / f"{name}.txt"
+        path.write_text(text, encoding="utf-8")
+        log_download(path, source, "harvest_permits: text of a KDHE notice document")
+        d["saved"] = str(path.relative_to(REPO))
+    except OSError:
+        pass
 
 
 def rec_block(r, full=True):
@@ -442,6 +465,122 @@ def rec_block(r, full=True):
     return L
 
 
+
+# ------------------------------------------------------- KEIMS Explorer ---
+
+POWER_CODE = re.compile(r"\b(4911|4931|4932|4939|4961|7374|2211\d\d|221330|518210)\b")
+
+
+def site_text(f):
+    return f"{f.get('site_name') or f.get('name') or ''} {f.get('address') or ''} {f.get('full_address') or ''}".lower()
+
+
+def site_power_like(f):
+    """A site that looks like a power plant or a data center: a power or data center code, or a power-like name."""
+    name = f.get("site_name") or f.get("name") or ""
+    code = POWER_CODE.search(" ".join(f.get("codes") or []) + " " + " ".join(f.get("sources") or []))
+    return bool((code or POWER_NAME.search(name)) and not POWER_DROP.search(name))
+
+
+def match_site(plant, f):
+    """(how or '') for one plant and one Explorer site: hand-checked patterns first, else every distinctive
+    word of the plant's name in the site name, else the plant's city with a power-like site name."""
+    t = site_text(f)
+    pats = KNOWN.get(plant["id"])
+    if pats:
+        return "checked by hand" if any(re.search(p, t) for p in pats) else ""
+    ws = plant["name_words"]
+    if ws and ws <= words(f.get("site_name") or f.get("name")):
+        return "name match, check it is this plant"
+    city = plant["city"].lower()
+    if city and city in t and site_power_like(f):
+        return "same city, power-like name, check it is this plant"
+    return ""
+
+
+def explorer_sites(kx, plants, since, docs_per_site, folder, match_only=False, limit=0):
+    """Read the Explorer. Returns (matched {plant id: [(site, how)]}, matched sites, unmatched power-like sites).
+    Every candidate is read for its permits; only air sites that match a plant or look like a power plant or
+    data center are read in full (documents downloaded, newest first)."""
+    extra = {w for p in plants for w in p["name_words"] if len(w) >= 5} | {o for p in plants for o in p.get("other_words", [])}
+    found = ks_keims.list_sites(kx, sorted(extra))
+    # Name searches return everything with "electric" or "generation" in the name (926 sites on 2026-12-10), most of them
+    # not power plants. Read in full only the sites with a power or data center code, a power-like name or a plant match.
+    sites = [f for f in found.values() if site_power_like(f) or any(match_site(p, f) for p in plants)]
+    log(f"{len(sites)} of {len(found)} candidate sites are power-like or match a plant")
+    if limit:
+        sites = sites[:limit]
+    kept = []
+    for i, f in enumerate(sites, 1):
+        ks_keims.read_site(kx, f)
+        if ks_keims.is_air(f):
+            kept.append(f)
+        if i % 50 == 0:
+            log(f"read {i}/{len(sites)} candidate sites, {len(kept)} are air sites")
+    matches = {p["id"]: [] for p in plants}
+    matched_ids, unmatched = set(), []
+    for f in kept:
+        hit = False
+        for p in plants:
+            how = match_site(p, f)
+            if how:
+                matches[p["id"]].append((f, how))
+                hit = True
+        if hit:
+            matched_ids.add(f["site_id"])
+        elif site_power_like(f):
+            unmatched.append(f)
+    log(f"{len(kept)} air sites; {len(matched_ids)} match a GEM plant; {len(unmatched)} power or data center sites match none")
+    if not match_only:
+        for f in [x for x in kept if x["site_id"] in matched_ids]:
+            ks_keims.download_docs(kx, f, folder, docs_per_site, since)
+        for f in unmatched:
+            ks_keims.download_docs(kx, f, folder, max(3, docs_per_site // 2), since)
+    return matches, [f for f in kept if f["site_id"] in matched_ids], unmatched
+
+
+def site_block(f, how=""):
+    where = ", ".join(x for x in (f.get("city"), f.get("county") and f"{f['county']} County") if x)
+    L = [f"- {ks_keims.slim(f)['name']} (KEIMS site {f['site_id']}; {where or 'place not shown'}; {f.get('site_type') or 'site type not shown'})"]
+    if how:
+        L.append(f"    - match: {how}")
+    if f.get("full_address") or f.get("address"):
+        L.append(f"    - address: {f.get('full_address') or f.get('address')}")
+    if f.get("lat") is not None and f.get("lon") is not None:
+        L.append(f"    - the Explorer gives the site point {f['lat']:.6f}, {f['lon']:.6f} (https://www.google.com/maps?q={f['lat']:.6f},{f['lon']:.6f})")
+    if f.get("codes"):
+        L.append("    - codes: " + "; ".join(f["codes"]))
+    for p in f.get("permits", []):
+        if p["category"].lower().startswith("air"):
+            L.append(f"    - permit {p['number']}: {p['category']}, {p['type']}, {p['status']}, effective {p['effective'] or 'not shown'}"
+                     + (f", ends {p['expires']}" if p["expires"] else "") + (f", terminated {p['terminated']}" if p["terminated"] else ""))
+    for a in f.get("applications", []):
+        L.append(f"    - submission {a['ref']}: {a['form']} ({a['kind']}), received {a['received'] or 'date not shown'}" + (f". {a['about']}" if a["about"] else ""))
+    for n in f.get("site_notices", []):
+        L.append(f"    - public notice open {n['start']} to {n['end']}: {n['url']}")
+    for d in ks_keims.pick_docs(f.get("docs", []), 99, "2022-01-01"):
+        L.append(f"    - document ({d.get('state', 'listed, not read')}): {d['name']} ({d['category']}, {d['date']}): {d['url']}"
+                 + (f" (saved {d['saved']})" if d.get("saved") else ""))
+        for key, label in (("ids", "numbers"), ("equipment", "equipment"), ("makers", "maker or model"), ("sizes", "size"),
+                           ("location", "site address or location"), ("coords", "coordinates")):
+            for line in (d.get("facts") or {}).get(key, []):
+                L.append(f"        - {label}: {line}")
+    return L
+
+
+def write_facilities(hv_dir, matches, matched_sites, unmatched, today):
+    """batches/<scope>/harvest/facilities.json: the shape build_state_brief.py --harvest and data_center_fleets.py read
+    (name, address, city, county, codes, permits [{number}], applications, docs [{name, url, date}], ai)."""
+    hv_dir = Path(hv_dir)
+    hv_dir.mkdir(parents=True, exist_ok=True)
+    data = {"harvested": today, "source": "KDHE KEIMS Data Explorer (keims.kdhe.ks.gov/nsuite/nsite/)",
+            "matched": [ks_keims.slim(f) for f in matched_sites], "unmatched": [ks_keims.slim(f) for f in unmatched],
+            "matches": {pid: [{"site_id": f["site_id"], "name": ks_keims.slim(f)["name"], "how": how} for f, how in ms]
+                        for pid, ms in matches.items() if ms}}
+    (hv_dir / "facilities.json").write_text(json.dumps(data, indent=1), encoding="utf-8")
+    return data
+
+
 # ---------------------------------------------------------------- plants ---
 
 def load_plants(args):
@@ -464,20 +603,21 @@ def load_plants(args):
     return plants
 
 
-def write_index(path, plant, matched):
+def write_index(path, plant, matched, sites=()):
     L = [f"# Kansas air permit files for {plant['name']} ({plant['id']})", "",
          "Source: KDHE Bureau of Air public notices (KEIMS public notice list and documents, "
          "keims.kdhe.ks.gov/nsuite/ncore/, and the KDHE public notice page with its Wayback snapshots). "
-         "Only permits and applications that went on public notice are listed; KEIMS site and permit "
-         "search needs a login. Documents marked saved are in the local fetch cache, so "
+         "The KEIMS Data Explorer (keims.kdhe.ks.gov/nsuite/nsite/, no login) gives each site's whole permit file; "
+         "the notice records below are the permits and applications that went on public notice. Documents marked saved are in the local fetch cache, so "
          "`python scripts/fetch.py <url> --text` and `url_verifier.py` read them at once.", "",
          f"Harvested: {time.strftime('%Y-%m-%d %H:%M %Z')}", "",
          f"GEM statuses: {', '.join(plant['statuses'])}. City in GEM: {plant['city'] or 'blank'}.", ""]
-    if not matched:
-        L += ["No public notice record matched this plant. That does not mean it has no permits: only "
-              "notices are visible without a login. Check _notices.md and _unmatched.md in this folder "
-              "for power facilities under another name, and ask KDHE (KORA request) or check KEIMS "
-              "with a login for permits issued without a notice.", ""]
+    for f, how in sites:
+        L += ["KEIMS Data Explorer record (the whole permit file of the site, not only notices)."] + site_block(f, how) + [""]
+    if not matched and not sites:
+        L += ["No KEIMS site or public notice matched this plant by name. Check _unmatched.md and _notices.md in this "
+              "folder for the plant under another name, search the KEIMS Data Explorer by the plant's address "
+              "(keims.kdhe.ks.gov/nsuite/nsite/), and ask KDHE (KORA request) only if the Explorer holds no record.", ""]
     for r, how in sorted(matched, key=lambda m: m[0]["end"] or "", reverse=True):
         L += [f"Matched: {how}."] + rec_block(r) + [""]
     path.write_text("\n".join(L), encoding="utf-8")
@@ -491,6 +631,9 @@ def main():
     ap.add_argument("--no-wayback", action="store_true", help="skip the Wayback snapshots of the KDHE page")
     ap.add_argument("--snapshots", type=int, default=0, help="read only the newest N snapshots (0 = all)")
     ap.add_argument("--docs-per-record", type=int, default=8)
+    ap.add_argument("--no-explorer", action="store_true", help="skip the KEIMS Data Explorer (notices only, as in October)")
+    ap.add_argument("--since", default="2022-01-01", help="Explorer documents dated on or after this day are downloaded")
+    ap.add_argument("--explorer-limit", type=int, default=0, help="read only the first N candidate sites (a test run)")
     args = ap.parse_args()
 
     out_dir = harvest_out(args.scope)
@@ -503,10 +646,19 @@ def main():
     log(f"{len(records)} distinct air notices ({len(kdhe)} KDHE page rows over {nsnap} snapshots)")
     matches = {p["id"]: match(p, records) for p in plants}
 
+    sites_by_plant, matched_sites, unmatched_sites = {p["id"]: [] for p in plants}, [], []
+    if not args.no_explorer:
+        kx = ks_keims.Keims()
+        sites_by_plant, matched_sites, unmatched_sites = explorer_sites(
+            kx, plants, args.since, args.docs_per_record, out_dir / "docs", match_only=args.match_only, limit=args.explorer_limit)
+        log(f"KEIMS Explorer: {kx.calls} calls")
+
     if args.match_only:
         for p in plants:
             for r, how in matches[p["id"]] or [({"facility": "no match", "tracking": "", "end": ""}, "")]:
                 print(f"{p['id']}\t{p['name']}\t{r['facility']}\t{r['tracking']}\t{r['end']}\t{how}")
+            for f, how in sites_by_plant.get(p["id"], []):
+                print(f"{p['id']}\t{p['name']}\tEXPLORER {f['site_name']}\t{f['site_id']}\t\t{how}")
         return
 
     matched_keys = {tracking_key(r["tracking"]) for ms in matches.values() for r, _ in ms}
@@ -521,7 +673,7 @@ def main():
 
     logf = (out_dir / "harvest_log.jsonl").open("a", encoding="utf-8")
     for p in plants:
-        write_index(out_dir / f"{p['id']}.md", p, matches[p["id"]])
+        write_index(out_dir / f"{p['id']}.md", p, matches[p["id"]], sites_by_plant.get(p["id"], []))
         logf.write(json.dumps({"ts": time.strftime("%Y-%m-%dT%H:%M:%S%z"), "plant": p["id"],
                                "name": p["name"],
                                "records": [{"facility": r["facility"], "tracking": r["tracking"],
@@ -537,7 +689,13 @@ def main():
         L += rec_block(r) + [""]
     if not unmatched:
         L.append("None this run.")
+    if unmatched_sites:
+        L += ["", "## From the KEIMS Data Explorer (power or data center sites with an air permit or application)", ""]
+        for f in unmatched_sites:
+            L += site_block(f) + [""]
     (out_dir / "_unmatched.md").write_text("\n".join(L) + "\n", encoding="utf-8")
+    if not args.no_explorer:
+        write_facilities(REPO / "batches" / args.scope / "harvest", sites_by_plant, matched_sites, unmatched_sites, time.strftime("%Y-%m-%d"))
 
     L = [f"# Every Kansas air public notice read ({len(records)})", "",
          "Open now in KEIMS, or recovered from snapshots of the KDHE notice page.", ""]

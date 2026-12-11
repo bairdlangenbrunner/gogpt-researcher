@@ -1,0 +1,171 @@
+{
+ "meta": {
+  "plant_id": "L100001083798",
+  "plant_name": "Fort Wayne Data Center power station",
+  "state": "Indiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T22:50:14-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 5
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001095006",
+   "unit_name": "1",
+   "findings": {
+    "Fuel": {
+     "value": "fossil liquids: diesel",
+     "refs": [
+      "https://permits.air.idem.in.gov/48739f.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://permits.air.idem.in.gov/48739f.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the final permit 48739 at https://permits.air.idem.in.gov/48739f.pdf and find the emission unit summary. It lists 'diesel-fired emergency generators, identified as Gen 1 through Gen 34' and 'Gen 35 through Gen 174'."
+    },
+    "Capacity Per Engine": {
+     "value": "3.0",
+     "refs": [
+      "https://permits.air.idem.in.gov/48739f.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://permits.air.idem.in.gov/48739f.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The same summary gives each main generator '4049 HP (3019.30 kW)'. That is 3.0 MW each."
+    },
+    "Status": {
+     "value": "construction",
+     "refs": [
+      "https://www.wboi.org/business/2026-04-14/idem-grants-google-data-center-developers-permits-for-additional-emergency-generators"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.wboi.org/business/2026-04-14/idem-grants-google-data-center-developers-permits-for-additional-emergency-generators",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "No change. The Northeast Indiana Public Radio story of April 14, 2026 at https://www.wboi.org/business/2026-04-14/idem-grants-google-data-center-developers-permits-for-additional-emergency-generators says the data center is operational and that 'phase 3 of construction is underway'. The engines are backup power, so the project stays under construction while more generators are added."
+    },
+    "Status Detail": {
+     "value": "IDEM issued final permit 48739 on April 10, 2026 for 140 more diesel emergency generators, making 174 main generators of 3,019 kW each. On July 24, 2026 residents petitioned the federal Environmental Protection Agency to object to the permit. Source: https://permits.air.idem.in.gov/48739f.pdf\nhttps://www.epa.gov/system/files/documents/2026-08/hatchworks-petition_7-24-26.pdf",
+     "refs": [
+      "https://permits.air.idem.in.gov/48739f.pdf",
+      "https://www.epa.gov/system/files/documents/2026-08/hatchworks-petition_7-24-26.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://permits.air.idem.in.gov/48739f.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.epa.gov/system/files/documents/2026-08/hatchworks-petition_7-24-26.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Where to check:\n- Final permit https://permits.air.idem.in.gov/48739f.pdf lists Gen 1 through Gen 34 and Gen 35 through Gen 174.\n- The petition at https://www.epa.gov/system/files/documents/2026-08/hatchworks-petition_7-24-26.pdf is dated July 24, 2026 and names Hatchworks."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Start year",
+    "Operator(s)",
+    "Latest Activity"
+   ],
+   "notes": "The permit does not name an engine maker in the parts I read. Latest Activity stays blank because the project is moving, with a permit in April 2026 and a petition in July 2026. A September 2026 application, permits 50788 and 51022 on the harvest list, could not be opened. I searched the web and found no notice for it."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001095006",
+   "concern_type": "Number Of Engines",
+   "question": "Should the Fort Wayne engine count be 174 instead of 179?",
+   "finding": "Final permit 48739 lists 174 main diesel emergency generators of 3,019.3 kW, which is 525.4 MW. It also lists a few small ancillary generators of 415 to 444 kW and fire pumps. GEM shows 179 engines and 528.1 MW, which matches the news count that adds the small ones.",
+   "recommendation": "Leave 179 engines and 528.1 MW. If the team counts only main generators, change to 174 engines and 525.4 MW.",
+   "note": "Where to check: https://permits.air.idem.in.gov/48739f.pdf emission unit summary, items a through c. Permits 50788 and 51022 from September 2026 could not be opened and may add more generators. The Hatchworks site draft at https://www.epa.gov/system/files/documents/2026-08/hatchworks-petition_7-24-26.pdf is a petition, not a permit.",
+   "refs": [
+    "https://permits.air.idem.in.gov/48739f.pdf"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001095006",
+   "concern_type": "other",
+   "question": "Do permits 50788 and 51022 add more generators at the Hatchworks site?",
+   "finding": "The permit list shows two applications from September 21, 2026 for source 18-003-00530. The documents are online but I could not read them. A web search found no notice.",
+   "recommendation": "Open both in the Indiana Virtual File Cabinet by permit number and add any new generators to this plant.",
+   "note": "Source id 18-003-00530, address 7510 Zodiac Way. Not reachable this run.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "Hatchworks LLC",
+   "role": "owner",
+   "lookup_result": "Already the owner in GEM. No new entity named."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://permits.air.idem.in.gov/48739f.pdf",
+   "used_for": [
+    "Fuel",
+    "Capacity Per Engine",
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Final permit 48739, 105 MB PDF"
+  },
+  {
+   "url": "https://www.wboi.org/business/2026-04-14/idem-grants-google-data-center-developers-permits-for-additional-emergency-generators",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "WBOI April 14, 2026"
+  },
+  {
+   "url": "https://www.epa.gov/system/files/documents/2026-08/hatchworks-petition_7-24-26.pdf",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Petition July 24, 2026"
+  },
+  {
+   "url": "https://www.wane.com/top-stories/2-billion-google-data-center-now-operational-in-fort-wayne-outlines-its-plans-for-the-community/",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Existing source, loads; WebFetch blocked but fetcher read it"
+  }
+ ]
+}

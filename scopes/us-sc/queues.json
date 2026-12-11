@@ -1,0 +1,108 @@
+{
+ "_about": "Queue settings for pull_queues.py --state SC. name is the State/Province value in the GEM export. South Carolina has no regional market: Duke Energy Carolinas and Duke Energy Progress (OATI OASIS, oasis.oati.com/DUK, answers a 455 byte stub, so Duke's queue is read from the Berkeley Lab Queued Up workbook, entity Duke, state SC), Dominion Energy South Carolina (its OASIS queue is on OATI too; the workbook entity is Dominion, state SC) and Santee Cooper (the workbook entity S-C, state SC) are all read from the workbook through lbnl_entities. No market reader exists for the three utilities' own postings: pull_queues.py has no OATI reader, so the live postings are read by hand (Duke: https://www.oasis.oati.com/DUK/index.html, Dominion Energy South Carolina: https://www.oasis.oati.com/SCEG/index.html, Santee Cooper: https://www.oasis.oati.com/SCPA/index.html) and answered as 'market DUKE', 'market DESC' and 'market SANTEE'. The workbook runs about a year behind (requests through the end of 2025), as North Carolina found, so it is a lead list and any request filed since is named by hand. TVA, PJM and MISO serve none of South Carolina.",
+ "state": "SC",
+ "name": "South Carolina",
+ "markets": [
+  "DUKE",
+  "DESC",
+  "SANTEE"
+ ],
+ "lbnl_entities": {
+  "DUKE": "Duke",
+  "DESC": "Dominion",
+  "SANTEE": "S-C"
+ },
+ "owner": "",
+ "shared_owner": "",
+ "pjm_states": [],
+ "known": {
+  "L100001047688": [
+   "anderson",
+   "central electric",
+   "e-7 sub 1357"
+  ],
+  "L100000402276": [
+   "rainey"
+  ],
+  "L100000104179": [
+   "lee (cc|steam|plant)",
+   "w\\.? ?s\\.? lee",
+   "pelzer"
+  ],
+  "L100000401862": [
+   "mill creek"
+  ],
+  "L100000401752": [
+   "broad river"
+  ],
+  "L100000402513": [
+   "cherokee county cogen"
+  ],
+  "L100000401882": [
+   "darlington"
+  ],
+  "L100001046954": [
+   "canadys",
+   "canadays"
+  ],
+  "L100000104182": [
+   "winyah"
+  ],
+  "L100000409234": [
+   "hilton head"
+  ],
+  "L100000409268": [
+   "bushy park"
+  ],
+  "L100000401849": [
+   "hagood"
+  ],
+  "L100000401848": [
+   "columbia energy"
+  ],
+  "L100000401850": [
+   "jasper"
+  ],
+  "L100000104177": [
+   "mcmeekin"
+  ],
+  "L100000408055": [
+   "parr"
+  ],
+  "L100000104178": [
+   "urquhart"
+  ],
+  "L100000104171": [
+   "cope"
+  ],
+  "L100001084870": [
+   "ballast",
+   "bethune"
+  ],
+  "L100001084659": [
+   "valara"
+  ]
+ },
+ "known_names": {
+  "L100001047688": "Anderson Natural Gas Plant Project",
+  "L100000402276": "John S Rainey power station",
+  "L100000104179": "W.S. Lee Steam Station",
+  "L100000401862": "Mill Creek (SC) power station",
+  "L100000401752": "Broad River energy center",
+  "L100000402513": "Cherokee County cogeneration power station",
+  "L100000401882": "Darlington County power station",
+  "L100001046954": "Canadays power station",
+  "L100000104182": "Winyah Generating Station",
+  "L100000409234": "Hilton Head power station",
+  "L100000409268": "Bushy Park Combustion Turbine Facility",
+  "L100000401849": "Hagood power station",
+  "L100000401848": "Columbia energy center (SC)",
+  "L100000401850": "Jasper power station",
+  "L100000104177": "McMeekin Station",
+  "L100000408055": "Parr GT power station",
+  "L100000104178": "Urquhart Station",
+  "L100000104171": "Cope Station",
+  "L100001084870": "Project Ballast Power Plant",
+  "L100001084659": "Valara Holdings High Performance Compute Center power station"
+ }
+}

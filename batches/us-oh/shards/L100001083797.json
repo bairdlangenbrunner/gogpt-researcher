@@ -1,0 +1,134 @@
+{
+ "meta": {
+  "plant_id": "L100001083797",
+  "plant_name": "Amazon Hilliard Data Center power station",
+  "state": "Ohio",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T14:09:19-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001095005",
+   "unit_name": "1",
+   "findings": {
+    "Capacity (MW)": {
+     "value": "410.6",
+     "refs": [
+      "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4368567"
+     ],
+     "verifications": [
+      {
+       "url": "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4368567",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Capacity:\n- Open the final Title V air permit P0138861 for CMH072 Campus, issued 11/23/2026, at https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4368567. The permit description on page 1 reads 'TV PTO for 158 emergency generators at a data center.'\n- The main groups add to 406.3 MW: 26 at 2,500 kW, 26 at 2,800 kW, 96 at 2,750 kW and 3 at 1,500 kW, on page 28 and page 37.\n- The insignificant units table on pages 25 and 26 adds seven more diesel emergency generators, P149, P150, P151, P152, P154, P157 and P158, at 600, 750, 750, 750, 750, 600 and 125 kW. That is 4.3 MW.\n- Together the 158 generators come to about 410.6 MW. GEM shows 406.0 MW, which leaves out the seven small units."
+    },
+    "Number Of Engines": {
+     "value": "158",
+     "refs": [
+      "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4368567"
+     ],
+     "verifications": [
+      {
+       "url": "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4368567",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The permit description says 158 emergency generators. The main groups hold 151 units, P001 to P148 plus P153, P155 and P156. The table of insignificant units holds seven more. Capacity per engine is not one value, so it is left blank."
+    },
+    "Backup Power": {
+     "value": "yes",
+     "refs": [
+      "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4368567"
+     ],
+     "verifications": [
+      {
+       "url": "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4368567",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The permit calls every unit a diesel-fired emergency generator at a data center, so these are backup engines."
+    },
+    "Status Detail": {
+     "value": "11/23/2026: Ohio EPA issued final Title V air permit P0138861 for CMH072 Campus, covering 158 diesel emergency generators. The permit lists no construction start date.\n\nhttps://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4368567",
+     "refs": [
+      "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4368567"
+     ],
+     "verifications": [
+      {
+       "url": "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4368567",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The permit was issued on 11/23/2026 as the cover letter and cover page state. Status stays pre-construction because no document shows work has begun. An air permit only allows construction."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Start year",
+    "Latest Activity",
+    "Operator(s)"
+   ],
+   "notes": "The final permit lists engine sizes in kilowatts and brake horsepower but never names a maker or model. A web search of news about the Hilliard site also found no maker. The permit's equipment ID table names units only by letter codes."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001095005",
+   "concern_type": "Equipment Manufacturer/Model",
+   "question": "Who makes the 158 diesel generators at the Hilliard campus?",
+   "finding": "The final Ohio EPA permit P0138861 gives sizes such as 2,500 kW, 2,800 kW and 2,750 kW and engine ratings such as 3,617 bhp but no maker or model. News coverage names none either.",
+   "recommendation": "Leave the value as not found. Ask Ohio EPA for the permit to install P0137314 application, which the existing note says holds make and model.",
+   "note": "The permit is at https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4368567. The permit to install document P0137314 was not reachable from the harvest. The Status Detail text already says a person could not open it.",
+   "refs": [
+    "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4368567"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4368567",
+   "used_for": [
+    "Capacity (MW)",
+    "Number Of Engines",
+    "Backup Power",
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Final Title V permit read in full by text extraction. Two other documents in the harvest list carry identical text."
+  },
+  {
+   "url": "https://hilliardohio.gov/wp-content/uploads/2025/10/OPSB-Report-Certificate-and-Conditions.pdf",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "This is the Power Siting Board report on the fuel cell plant, not the generators. It was not used for a new value."
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "meta": {
+  "plant_id": "L100000401610",
+  "plant_name": "Effingham County Power Project",
+  "state": "Georgia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T23:45:38-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401917",
+   "unit_name": "CC01",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists this unit as operating. Plant 55406 (Bobby C Smith Jr Energy Facility), generators STG, UNT1 and UNT2 of unit CC01, status OP, nameplate 197.8, 199.4 and 199.4 MW, Natural Gas Fired Combined Cycle, operating year 2003.\n\nNo retirement, planned retirement, mothballing or owner change appears in the table or in the other pages I opened."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.rd.usda.gov/sites/default/files/OglethorpePower_Effingham_EnergyFacility_9-28-2022.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.rd.usda.gov/sites/default/files/OglethorpePower_Effingham_EnergyFacility_9-28-2022.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Open the Rural Utilities Service environmental assessment for the Oglethorpe Power Effingham facility at https://www.rd.usda.gov/sites/default/files/OglethorpePower_Effingham_EnergyFacility_9-28-2022.pdf. The regulatory section says the existing combined cycle units 'serve a generator greater than 25 MW' that sells electricity to the grid, and a process diagram is labeled 'BASELOAD OPERATION'. That describes grid baseload duty, not backup duty. So Backup Power stays no."
+    }
+   },
+   "not_found": [
+    "Planned retire",
+    "Retired year"
+   ],
+   "notes": "Still operating. No retirement or owner change found."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Plant 55406 rows for CC01, all operating, no planned retirement."
+  },
+  {
+   "url": "https://www.rd.usda.gov/sites/default/files/OglethorpePower_Effingham_EnergyFacility_9-28-2022.pdf",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Environmental assessment names baseload operation and grid sales."
+  },
+  {
+   "url": "https://www.southerncompany.info/power-bi/transmission-policy-services/index.html",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "Queue entry IC-1177 is a 547 MW in-service combustion turbine, which does not match this plant's 2003 combined cycle. It is a different Southern system project; not used."
+  }
+ ]
+}

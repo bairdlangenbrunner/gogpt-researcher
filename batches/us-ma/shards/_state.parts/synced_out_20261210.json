@@ -1,0 +1,44 @@
+{
+ "records": [
+  {
+   "plant_name": "Medical Area Total Energy Plant",
+   "gem_plant_id": "",
+   "watch_case": "under_threshold",
+   "recheck_by": "2027-06",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "MATEP LLC",
+   "capacity_mw": "38.8",
+   "refs": {
+    "links": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "https://www.mass.gov/doc/boston-medical-area-total-energy-plant-inc/download"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Sheet Operating, plant 10883: CT1 12.5 MW, CT2 12.5 MW, CT3 13.8 MW natural gas combustion turbines; STG2 and STG3 11 MW steam turbines; DEG1 to DEG5 6.8 MW diesel sets, standby."
+    },
+    {
+     "url": "https://www.mass.gov/doc/boston-medical-area-total-energy-plant-inc/download",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Title V operating permit for the Medical Area Total Energy Plant at 474 Brookline Avenue, Boston: page 3 says the combined cycle combustion turbines CTG-1 and CTG-2 with heat recovery steam generators HRSG-100 and HRSG-200; CTG-3 was added by plan approval NE-14-013."
+    }
+   ],
+   "researcher_notes": "A hospital district cogeneration plant at 474 Brookline Avenue, Boston, that GEM does not hold. The federal monthly generator file for October 2026, sheet Operating, plant 10883, lists three gas turbines of 12.5, 12.5 and 13.8 MW (38.8 MW), two 11 MW steam turbines and five 6.8 MW standby diesel sets (34 MW), 94.8 MW in all. It is not a combined cycle block of 60.8 MW. The federal file gives the gas turbines the prime mover code GT, a simple combustion turbine, and the steam turbines the code ST, Natural Gas Steam Turbine, not the CT and CA codes it uses for combined cycle parts. The MassDEP operating permit at https://www.mass.gov/doc/boston-medical-area-total-energy-plant-inc/download shows why: the steam turbines run on a shared steam supply from three large boilers (PSG-1 at 205 and PSG-2 and PSG-3 at 244 million British thermal units an hour) and two Zurn boilers as well as the three heat recovery steam generators (75, 75 and 38.8). So under the rule that a combined cycle block is one unit, there is no block here. Every gas unit is under 50 MW, the gas turbines sum to 38.8 MW, and the diesel standby sets sum to 34 MW, so nothing reaches the threshold and it stays a watch item, not an add. Local records: the Boston plant sits in the Longwood Medical Area; the city's planning agency project list and Boston Zoning Board of Appeal agendas were not part of the harvest, and no city record of a new generator at 474 Brookline Avenue turned up in a news search. A Sierra Club list entry for a planned 55 MW combined cycle here was not cited and no document for it was found. Recheck the plant's next permit for a larger turbine.",
+   "record_id": "us-ma:plant:monitor-1",
+   "source_task": "ma-all",
+   "country": "United States",
+   "fields": {},
+   "monitor_reason": "A hospital district cogeneration plant at 474 Brookline Avenue, Boston, that GEM does not hold.",
+   "removed_from": "staged_monitor.json",
+   "removed_note": "removed 2026-12-10 when the batch was checked against the export pulled that morning; the database already holds this: Warda added MATEP power station (L100001090452) on 2026-12-09"
+  }
+ ]
+}

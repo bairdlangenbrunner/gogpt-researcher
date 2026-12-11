@@ -1,0 +1,123 @@
+{
+ "meta": {
+  "plant_id": "L100000402065",
+  "plant_name": "Graham power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T10:57:41-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403125",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This re-checks the operating status.\n\nStatus:\n- Open the EIA monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant code 3490, Graham.\n- Generator 1 is marked '(OP) Operating' with owner Luminant Generation Company LLC.\n- No planned retirement year is shown.\n- A web search found no Vistra or Luminant announcement of a retirement or mothballing of Graham."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power is no.\n\nWhere to look:\n- Open the EIA monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, rows for plant code 3490.\n- Generator 1 is marked '(OP) Operating' and the sector is 'IPP Non-CHP', an independent plant that sells to the grid.\n- The sector column reads Industrial CHP, which is a combined heat and power plant that supplies a site. It is not listed as an emergency or backup unit.\n\nWhat was not found:\n- No document uses the words backup power for this unit. The no value rests on the EIA classification and on the unit running as regular supply."
+    }
+   },
+   "not_found": [],
+   "notes": "Unit 1 is listed as operating at 247.7 MW in the October 2026 EIA table, in line with GEM's 248 MW."
+  },
+  {
+   "gem_unit_id": "G100000403126",
+   "unit_name": "2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This re-checks the operating status.\n\nStatus:\n- Open the EIA monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant code 3490, Graham.\n- Generator 2 is marked '(OP) Operating' with owner Luminant Generation Company LLC.\n- No planned retirement year is shown.\n- A web search found no Vistra or Luminant announcement of a retirement or mothballing of Graham."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power is no.\n\nWhere to look:\n- Open the EIA monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, rows for plant code 3490.\n- Generator 2 is marked '(OP) Operating' and the sector is 'IPP Non-CHP', an independent plant that sells to the grid.\n- The sector column reads Industrial CHP, which is a combined heat and power plant that supplies a site. It is not listed as an emergency or backup unit.\n\nWhat was not found:\n- No document uses the words backup power for this unit. The no value rests on the EIA classification and on the unit running as regular supply."
+    }
+   },
+   "not_found": [],
+   "notes": "Unit 2 is listed as operating at 387.0 MW in the October 2026 EIA table, matching GEM."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Loaded; rows read from the downloaded file."
+  },
+  {
+   "url": "https://www.luminant.com/wp-content/uploads/2015/02/Graham_Facts.pdf",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Existing source; names Luminant and the 1960 and 1969 start years."
+  }
+ ]
+}

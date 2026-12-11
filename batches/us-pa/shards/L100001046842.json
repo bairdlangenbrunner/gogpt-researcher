@@ -1,0 +1,95 @@
+{
+ "meta": {
+  "plant_id": "L100001046842",
+  "plant_name": "Fort Cherry power station",
+  "state": "Pennsylvania",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T10:59:05-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001053116",
+   "unit_name": "1",
+   "findings": {
+    "Equipment Manufacturer/Model": {
+     "value": "Liberty Energy modular 25 MW power blocks",
+     "refs": [
+      "https://www.utilitydive.com/news/liberty-energy-to-deploy-modular-gas-fired-power-blocks-at-pennsylvania-i/744854/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.utilitydive.com/news/liberty-energy-to-deploy-modular-gas-fired-power-blocks-at-pennsylvania-i/744854/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Equipment:\n\n- Open the Utility Dive article at https://www.utilitydive.com/news/liberty-energy-to-deploy-modular-gas-fired-power-blocks-at-pennsylvania-i/744854/. It says Liberty will supply modular 25 MW gas-fired power blocks at Fort Cherry.\n- A company spokesperson said the project would not rely on gas turbines from GE Vernova or any other maker, so no turbine model is named. The power block is the equipment name given."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Start year",
+    "pre-construction date"
+   ],
+   "notes": "The 40 engines at 25 MW each and the 1,000 MW total match the Utility Dive article. I found no backup power statement, no start year and no dated pre-construction step."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001053116",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "What date did Fort Cherry reach the pre-construction step?",
+   "finding": "I found no document that dates a pre-construction step. The April 2025 announcement at https://www.datacenterdynamics.com/en/news/liberty-energy-range-resources-ilc-to-build-gas-plant-for-data-centers-in-pennsylvania says the buildout timeline is unclear, and no permit application, land filing or interconnection request for the site turned up.",
+   "recommendation": "Leave the step undated. Search again when an air permit application or interconnection request is filed for Fort Cherry.",
+   "note": "Where I looked:\n\n- The harvested Pennsylvania permit index has no permit for this plant.\n- The announcement at https://www.datacenterdynamics.com/en/news/liberty-energy-range-resources-ilc-to-build-gas-plant-for-data-centers-in-pennsylvania and the Utility Dive article at https://www.utilitydive.com/news/liberty-energy-to-deploy-modular-gas-fired-power-blocks-at-pennsylvania-i/744854/ give only the partnership, not a filing date.\n- I ran out of search budget before searching the Washington County planning records.",
+   "refs": [
+    "https://www.datacenterdynamics.com/en/news/liberty-energy-range-resources-ilc-to-build-gas-plant-for-data-centers-in-pennsylvania",
+    "https://www.utilitydive.com/news/liberty-energy-to-deploy-modular-gas-fired-power-blocks-at-pennsylvania-i/744854/"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001053116",
+   "concern_type": "location",
+   "question": "Can the Fort Cherry point be improved beyond the approximate one in the database?",
+   "finding": "I did not find an address or parcel for the power plant. The announcement names the Fort Cherry Development District in Robinson Township, Washington County.",
+   "recommendation": "Leave the point as is for now and check Washington County planning records for the parcel.",
+   "note": "Searched the announcement at https://www.datacenterdynamics.com/en/news/liberty-energy-range-resources-ilc-to-build-gas-plant-for-data-centers-in-pennsylvania and the Utility Dive article at https://www.utilitydive.com/news/liberty-energy-to-deploy-modular-gas-fired-power-blocks-at-pennsylvania-i/744854/. Neither gives an address. I did not run the geocoder or satellite look because no address was found.",
+   "refs": [
+    "https://www.datacenterdynamics.com/en/news/liberty-energy-range-resources-ilc-to-build-gas-plant-for-data-centers-in-pennsylvania",
+    "https://www.utilitydive.com/news/liberty-energy-to-deploy-modular-gas-fired-power-blocks-at-pennsylvania-i/744854/"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.utilitydive.com/news/liberty-energy-to-deploy-modular-gas-fired-power-blocks-at-pennsylvania-i/744854/",
+   "used_for": [
+    "Equipment Manufacturer/Model"
+   ],
+   "outcome": "verified",
+   "note": "Passed for Fort Cherry, 25-MW and GE Vernova."
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/liberty-energy-range-resources-ilc-to-build-gas-plant-for-data-centers-in-pennsylvania",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Passed, read through browser-fingerprint route."
+  }
+ ]
+}

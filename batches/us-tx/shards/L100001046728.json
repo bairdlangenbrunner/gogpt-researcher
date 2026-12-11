@@ -1,0 +1,194 @@
+{
+ "meta": {
+  "plant_id": "L100001046728",
+  "plant_name": "Imperial power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T13:00:00-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001052919",
+   "unit_name": "1",
+   "findings": {
+    "Cancellation year": {
+     "value": "2025",
+     "refs": [
+      "https://interchange.puc.texas.gov/Documents/56896_69_1484234.PDF",
+      "https://www.latitudemedia.com/news/high-costs-delays-prompt-withdrawal-of-five-more-texas-gas-plants/"
+     ],
+     "verifications": [
+      {
+       "url": "https://interchange.puc.texas.gov/Documents/56896_69_1484234.PDF",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.latitudemedia.com/news/high-costs-delays-prompt-withdrawal-of-five-more-texas-gas-plants/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Cancellation year.\n\nSource:\n- Open the Public Utility Commission of Texas filing at https://interchange.puc.texas.gov/Documents/56896_69_1484234.PDF (Texas Energy Fund control number 56896, item 69). The filing date stamp reads 2025-03-28 and the letter is dated March 28, 2025. The letter says WattBridge 'respectfully withdraw the following projects from the TEF process' and lists 'Imperial Generating, LLC: APP-00000217 [408 MWs - Houston Hub]'.\n- A Latitude Media article at https://www.latitudemedia.com/news/high-costs-delays-prompt-withdrawal-of-five-more-texas-gas-plants/ says 'Imperial (408 MW)' is one of the four projects withdrawn, and the project would have been in the Houston Hub region.\n\nThe project was dropped from the loan program in March 2025, so the cancellation year is 2025. The letter says WattBridge will keep evaluating the projects with other financing, so this is a withdrawal, not a statement that the site is dead for good.",
+     "milestones": [
+      {
+       "status": "cancelled",
+       "year": 2025,
+       "period": "March",
+       "sources": [
+        "https://interchange.puc.texas.gov/Documents/56896_69_1484234.PDF",
+        "https://www.latitudemedia.com/news/high-costs-delays-prompt-withdrawal-of-five-more-texas-gas-plants/"
+       ],
+       "note": "WattBridge withdrew the 408 MW Imperial project from the Texas Energy Fund on March 28, 2025"
+      }
+     ]
+    },
+    "Capacity (MW)": {
+     "value": "408.0",
+     "refs": [
+      "https://interchange.puc.texas.gov/Documents/56896_69_1484234.PDF"
+     ],
+     "verifications": [
+      {
+       "url": "https://interchange.puc.texas.gov/Documents/56896_69_1484234.PDF",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Replacement source for the capacity, because the TCEQ record link no longer opens (the agency's sites were down after a cyber incident on December 10, 2026).\n\n- Open https://interchange.puc.texas.gov/Documents/56896_69_1484234.PDF. The bullet list on page 1 reads 'Imperial Generating, LLC: APP-00000217 [408 MWs - Houston Hub]'. This matches the 408.0 MW in the database.\n- The letter does not say whether this is nameplate or net output."
+    },
+    "Status": {
+     "value": "cancelled",
+     "refs": [
+      "https://interchange.puc.texas.gov/Documents/56896_69_1484234.PDF",
+      "https://www.latitudemedia.com/news/high-costs-delays-prompt-withdrawal-of-five-more-texas-gas-plants/"
+     ],
+     "verifications": [
+      {
+       "url": "https://interchange.puc.texas.gov/Documents/56896_69_1484234.PDF",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      },
+      {
+       "url": "https://www.latitudemedia.com/news/high-costs-delays-prompt-withdrawal-of-five-more-texas-gas-plants/",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Status re-verified as cancelled, with a source that works.\n\n- The March 28, 2025 withdrawal letter at https://interchange.puc.texas.gov/Documents/56896_69_1484234.PDF lists the Imperial project among those withdrawn from the Texas Energy Fund.\n- The Latitude Media article at https://www.latitudemedia.com/news/high-costs-delays-prompt-withdrawal-of-five-more-texas-gas-plants/ reports the same withdrawal.\n- Neither says the project was abandoned, only that financing through the loan program was withdrawn. I found no filing after March 2025 that revives it.",
+     "milestones": [
+      {
+       "status": "cancelled",
+       "year": 2025,
+       "period": "March",
+       "sources": [
+        "https://interchange.puc.texas.gov/Documents/56896_69_1484234.PDF",
+        "https://www.latitudemedia.com/news/high-costs-delays-prompt-withdrawal-of-five-more-texas-gas-plants/"
+       ],
+       "note": "withdrawn from the Texas Energy Fund in a letter dated March 28, 2025"
+      }
+     ]
+    }
+   },
+   "not_found": [
+    "Backup Power (no document found that states it)",
+    "Fuel replacement link",
+    "Turbine/Engine Technology replacement link",
+    "Equipment Manufacturer/Model replacement link",
+    "Owner(s) replacement link",
+    "Latest Activity (not filled for a cancelled unit)",
+    "Start year",
+    "CHP",
+    "Operator(s)"
+   ],
+   "notes": "The unit is cancelled. The March 28, 2025 withdrawal letter gives the year and the 408 MW size. It does not name the fuel, the GE LM6000 turbines or the owner company WattBridge Texas LLC, so those still rest on the TCEQ link that is down. A person can request the TCEQ permit file once the agency is back online. The RN and ERCOT numbers (RN112062179 and 27INR0296) are already in Notes."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001052919",
+   "concern_type": "Status",
+   "question": "Is Imperial power station really cancelled, as EIP shows it as proposed?",
+   "finding": "WattBridge withdrew the 408 MW project from the Texas Energy Fund on March 28, 2025. The EIP Oil and Gas Watch page at https://oilandgaswatch.org/facility/rec_d3dtq3o7l7g4fps53bi0 is drawn by script and shows no text I could read, so I could not see what EIP states.",
+   "recommendation": "Leave the status as cancelled. Ask the project manager whether Imperial is the 408 MW Galveston County site or the 147.6 MW Fort Bend County request, and correct the location or the ERCOT number in Notes if they do not match.",
+   "note": "The withdrawal letter at https://interchange.puc.texas.gov/Documents/56896_69_1484234.PDF says WattBridge will 'continue to evaluate further development of these and other projects through alternative financing approaches', and lists Imperial Generating LLC, application APP-00000217, 408 MW, Houston Hub. I checked the ERCOT queue number 27INR0296 from Notes. The queue tracker page at https://www.interconnection.fyi/project/ercot-27inr0296 shows it as a withdrawn gas request of 147.6 MW, named Sugar Land Power Plant, with the company Imperial Power Plant LLC, in Fort Bend County, at a tap on the 138 kV line between W A Parish and Stafford. It does not appear in the November 2026 ERCOT report that the queue harvest read, which fits a withdrawn request. So the queue number names Imperial but gives 147.6 MW in Fort Bend County, while GEM holds 408 MW in Galveston County. I could not tie the two sizes or counties to one project. The queue number in Notes stays as it is, and a person should check which site is right.",
+   "refs": [
+    "https://interchange.puc.texas.gov/Documents/56896_69_1484234.PDF",
+    "https://www.interconnection.fyi/project/ercot-27inr0296"
+   ],
+   "proposed_value": {},
+   "verifications": [
+    {
+     "url": "https://interchange.puc.texas.gov/Documents/56896_69_1484234.PDF",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.interconnection.fyi/project/ercot-27inr0296",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/56896_69_1484234.PDF",
+   "used_for": [
+    "Cancellation year",
+    "Capacity (MW)",
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Texas Energy Fund withdrawal letter"
+  },
+  {
+   "url": "https://www.latitudemedia.com/news/high-costs-delays-prompt-withdrawal-of-five-more-texas-gas-plants/",
+   "used_for": [
+    "Cancellation year",
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "news report"
+  },
+  {
+   "url": "https://oilandgaswatch.org/facility/rec_d3dtq3o7l7g4fps53bi0",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "failed",
+   "note": "page is a script-drawn shell; fetch.py returned no facility text"
+  },
+  {
+   "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8350415&Rendition=Web",
+   "used_for": [
+    "Fuel",
+    "Capacity (MW)",
+    "Status"
+   ],
+   "outcome": "blocked",
+   "note": "TCEQ sites down after the December 10, 2026 cyber incident; no Wayback copy was tried beyond the verifier lookup"
+  }
+ ]
+}

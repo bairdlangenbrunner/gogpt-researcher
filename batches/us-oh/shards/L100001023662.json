@@ -1,0 +1,84 @@
+{
+ "meta": {
+  "plant_id": "L100001023662",
+  "plant_name": "Ohio State University Cogeneration CHP power station",
+  "state": "Ohio",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T14:12:44-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001028317",
+   "unit_name": "1",
+   "findings": {
+    "Status Detail": {
+     "value": "February 2024: The Ohio State trustees report said construction of the combined heat and power plant continues, with a $420.8 million budget.",
+     "refs": [
+      "https://trustees.osu.edu/sites/default/files/documents/2024/02/0_PUBLIC%20MATERIALS_MPF_February%202024_0.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://trustees.osu.edu/sites/default/files/documents/2024/02/0_PUBLIC%20MATERIALS_MPF_February%202024_0.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the trustees facilities report for February 2024 at https://trustees.osu.edu/sites/default/files/documents/2024/02/0_PUBLIC%20MATERIALS_MPF_February%202024_0.pdf and find the Combined Heat and Power Plant block. The project update reads \"Construction continues, including work on the weekends.\" The schedule box shows 9/24 for both construction and facility opening, and the total project is $420.8 M.\n\nStatus:\n- Status stays construction. A December 2025 Marcellus Drilling News article at https://marcellusdrilling.com/2025/12/ohio-state-u-gas-fired-power-plant-completion-delayed-again/ says completion slipped to May 2026 at the earliest. I found no report that the plant has started operating.",
+     "milestones": [
+      {
+       "status": "construction",
+       "year": 2024,
+       "period": "",
+       "period_note": "This is the earliest report of work under way that I found. I looked at the May 2021 trustees report, the February 2024 trustees report, news stories and the university plant site, and none gives a start date for the plant itself. The May 2021 report only says its own different project started in December.",
+       "sources": [
+        "https://trustees.osu.edu/sites/default/files/documents/2024/02/0_PUBLIC%20MATERIALS_MPF_February%202024_0.pdf"
+       ],
+       "note": "trustees report says construction continues as of February 2024"
+      }
+     ]
+    }
+   },
+   "not_found": [
+    "Backup Power: no document found that states it",
+    "Construction start month: no source gives it"
+   ],
+   "notes": "The plant is still not reported as operating. Latest Activity is not filled because the newest report, December 2025, is under a year old."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://trustees.osu.edu/sites/default/files/documents/2024/02/0_PUBLIC%20MATERIALS_MPF_February%202024_0.pdf",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Read with pdftotext."
+  },
+  {
+   "url": "https://marcellusdrilling.com/2025/12/ohio-state-u-gas-fired-power-plant-completion-delayed-again/",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Says May 2026 at the earliest."
+  },
+  {
+   "url": "https://www.energytech.com/energy-efficiency/article/21216886/ohio-state-university-chp-project-nearing-290m-price-tag-commission-date-delayed",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "No construction start date found."
+  }
+ ]
+}

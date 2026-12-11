@@ -1,0 +1,119 @@
+{
+ "meta": {
+  "plant_id": "L100000409263",
+  "plant_name": "Plains End power station",
+  "state": "Colorado",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:53:35-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000414209",
+   "unit_name": "IC",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026, Operating sheet, lists plant 55650, 20 Natural Gas Internal Combustion Engines at 5.7 MW each, status Operating, operating since May 2002, owner Plains End Operating Services LLC. I found no retirement, mothballing or owner change."
+    },
+    "Capacity (MW)": {
+     "value": "114.0",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The brief's 62.7 MW covers only generators GE10 to GE20, which is 11 engines at 5.7 MW. The same EIA table also lists GEN1 to GEN9, 9 more engines at 5.7 MW, for 51.3 MW. The 20 engines total 114.0 MW, which matches GEM. Nothing needs to change."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.power-eng.com/operations-maintenance/electricity-plant-begins-operations-in-denver-area/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.power-eng.com/operations-maintenance/electricity-plant-begins-operations-in-denver-area/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "A POWER magazine article at https://www.power-eng.com/operations-maintenance/electricity-plant-begins-operations-in-denver-area/ describes Plains End as a peaking plant that began operations in the Denver area to serve the grid under contract with Xcel Energy. That is grid service, not backup for one site."
+    }
+   },
+   "not_found": [],
+   "notes": "The EIA table lists nine of the 20 engines as GEN1 to GEN9 rather than GE1 to GE9, which only differs in naming. GEM's unit IDs list GE1 to GE9. No Colorado air permit record matched this plant by name."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000414209",
+   "concern_type": "identity",
+   "question": "Should the Plains End engine IDs GE1 to GE9 become GEN1 to GEN9?",
+   "finding": "The EIA-860M table for October 2026 lists plant 55650 engines GEN1 to GEN9 and GE10 to GE20, while GEM's other unit IDs list GE1 to GE20.",
+   "recommendation": "Leave the capacity as is at 114.0 MW. If you want the IDs to match EIA, change GE1 to GE9 to GEN1 to GEN9 in Other IDs (unit).",
+   "note": "Open the table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, and filter plant ID 55650. The count is 20 rows at 5.7 MW each.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.power-eng.com/operations-maintenance/electricity-plant-begins-operations-in-denver-area/",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://wartsila.com/fwd/references/plains-end",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Loads and names the plant."
+  }
+ ]
+}

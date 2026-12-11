@@ -1,0 +1,363 @@
+# Washington local records, 2026-12-10
+
+Records filed since 2024-01-01. Every file address below is citable as it stands. A record is a lead: open it and cite it there.
+
+## Bodies read
+
+- Grant County commissioners and planning (Quincy area data centers, Grant PUD sites, Goldendale to Quincy gas proposals): 83 file links listed since 2024-01-01, 21 files read
+- Douglas County commissioners and planning (East Wenatchee data centers: Sabey, Actapio, Blackrock): 406 file links listed since 2024-01-01, 29 files read
+- Chelan County commissioners (Wenatchee data centers, Chelan PUD): 37 file links listed since 2024-01-01, 30 files read
+- Yakima County commissioners (Yakima Regional Clean Air Agency area, Yakima gas peaker leads): 808 file links listed since 2024-01-01, 30 files read
+- Klickitat County commissioners and planning (Goldendale generating station, data center information page): 27 file links listed since 2024-01-01, 23 files read
+- Benton County commissioners (Tri-Cities, Hanford area leads, Benton Clean Air Agency): 151 file links listed since 2024-01-01, 2 files read
+- Centralia city council and planning commission (TransAlta Centralia gas conversion): 155 file links listed since 2024-01-01, 30 files read
+- Richland city council and planning commission: 0 file links listed since 2024-01-01, 0 files read
+- Wenatchee city council and planning (Wenatchee data centers: Actapio, Rocky Beach): 15 file links listed since 2024-01-01, 15 files read
+- Pasco city council agendas and minutes (Tri-Cities data center leads): 1 file links listed since 2024-01-01, 1 files read
+- Quincy city council (Microsoft, Sabey, CyrusOne, Vantage, H5, NTT data center campuses): 284 file links listed since 2024-01-01, 30 files read
+- Quincy planning commission and planning and development files: 100 file links listed since 2024-01-01, 30 files read
+- Pasco city council (CivicWeb): 427 file links listed since 2024-01-01, 30 files read
+- Ferndale city council (Ferndale generating station, Cherry Point area): 0 file links listed since 2024-01-01, 0 files read
+- Sumas city council (Sumas power plant): 2 file links listed since 2024-01-01, 1 files read
+- Blaine city council (Whitehorn power station): 0 file links listed since 2024-01-01, 0 files read
+- Anacortes city council (HF Sinclair refinery power station): 0 file links listed since 2024-01-01, 0 files read
+- Elma city council (Grays Harbor energy facility): 0 file links listed since 2024-01-01, 0 files read
+- Tukwila city council (data centers): 2 file links listed since 2024-01-01, 1 files read
+- City of Quincy home page agenda link: 0 file links listed since 2024-01-01, 0 files read
+
+## Records that name a GEM plant
+
+### River Road Gen Plant (L100000402237)
+
+- Chelan County commissioners (Wenatchee data centers, Chelan PUD), 2026-05-04, minutes: 05-04-26 & 05-05-26 BOCC Minutes.pdf, https://www.co.chelan.wa.us/files/board-of-commissioners/archives/2026/05-04-26 & 05-05-26 BOCC Minutes.pdf
+  - "Recommendation to Award and Execute Agreement with Escobar Reforestation, LLC, for FRB Lower Chiwawa River Road Hand Thinning Project 20260405-AGR-3 4."
+
+## Records that name a lead
+
+- Grant County commissioners and planning (Quincy area data centers, Grant PUD sites, Goldendale to Quincy gas proposals), 2026-12-17, packet: Packet, https://www.grantcountywa.gov/AgendaCenter/ViewFile/Agenda/_12172026-686?packet=true
+  - Leads named: aws
+  - "Jim Brakebill, Marj Steinmetz, Rosa Dekker Alternate Members: 9:30 a.m. – 10:30 a.m. • Assessor Overview of 2026-2027 Appeal Season • Policies & Bylaws - Signature • Additional Meetings 2027 • Timesheets, Mileage Next meetings will be:"
+- Grant County commissioners and planning (Quincy area data centers, Grant PUD sites, Goldendale to Quincy gas proposals), 2026-12-15, packet: Packet, https://www.grantcountywa.gov/AgendaCenter/ViewFile/Agenda/_12152026-685?packet=true
+  - Leads named: aws
+  - "Jim Brakebill, Marj Steinmetz, Rosa Dekker Alternate Members: 3:00 p.m. – 4:00 p.m. • Review of Policies & Bylaws • Authorization for Clerk to Sign • Taxpayer Hearing Notice Letter • BOE Appeal Prep Guide Next meeting will be:"
+- Grant County commissioners and planning (Quincy area data centers, Grant PUD sites, Goldendale to Quincy gas proposals), 2026-12-10, packet: Packet, https://www.grantcountywa.gov/AgendaCenter/ViewFile/Agenda/_12102026-684?packet=true
+  - Leads named: Oath
+  - "Jim Brakebill, Marj Steinmetz, Rosa Dekker Alternate Members: 11:00 a.m. – 12:00 p.m. • Introductions • Oath and Election of Chair and Vice-Chair • Alternate Members Discussed • 2027 BOE Meetings (Zoom/YouTube) Next meetings will be:"
+- Douglas County commissioners and planning (East Wenatchee data centers: Sabey, Actapio, Blackrock), 2026-11-30, agenda: Board of County Commissioners Regular Meeting Agenda, https://www.douglascountywa.gov/AgendaCenter/ViewFile/Agenda/_11302026-608
+  - Leads named: Microsoft
+  - "Please visit the Commissioners’ webpage to provide written public comment, request accommodations, or contact the Clerk of the Board. 10:30 AM CHELAN-DOUGLAS BOARD OF HEALTH PLANNING MEETING – COMMISSIONER AGNEW (Microsoft Teams Meeting) 05:30 PM PUBLIC HEARING:"
+- Douglas County commissioners and planning (East Wenatchee data centers: Sabey, Actapio, Blackrock), 2026-11-30, agenda: Board of County Commissioners Regular Meeting Agenda, https://www.douglascountywa.gov/AgendaCenter/ViewFile/ArchivedAgenda/_11302026-1601
+  - Leads named: Microsoft
+  - "Please visit the Commissioners’ webpage to provide written public comment, request accommodations, or contact the Clerk of the Board. 10:30 AM CHELAN-DOUGLAS BOARD OF HEALTH PLANNING MEETING – COMMISSIONER AGNEW (Microsoft Teams Meeting) 05:30 PM PUBLIC HEARING:"
+- Douglas County commissioners and planning (East Wenatchee data centers: Sabey, Actapio, Blackrock), 2026-11-02, agenda: Board of County Commissioners Regular Meeting Agenda, https://www.douglascountywa.gov/AgendaCenter/ViewFile/Agenda/_11022026-600
+  - Leads named: MICROSOFT
+  - "JUVENILE 10:30 AM MICROSOFT DEFERRED IMPROVEMENT AGREEMENT DICSUSSION 11:00 AM TRANSPORTATION AND LAND SERVICES Transportation:"
+- Douglas County commissioners and planning (East Wenatchee data centers: Sabey, Actapio, Blackrock), 2026-11-02, minutes: , https://www.douglascountywa.gov/AgendaCenter/ViewFile/Minutes/_11022026-600
+  - Leads named: Microsoft
+  - "Juvenile 10:30 AM Microsoft Deferred Improvement Agreement Discussion – Anne Hessburg Chief Deputy Prosecuting Attorney Jim Mitchell will review and provide a final copy for approval. 10:45 AM Transportation and Land Services County Engineer 1."
+- Chelan County commissioners (Wenatchee data centers, Chelan PUD), 2026-03-30, minutes: 03-30-26 & 03-31-26 .BOCC Minutes.pdf, https://www.co.chelan.wa.us/files/board-of-commissioners/archives/2026/03-30-26 & 03-31-26 .BOCC Minutes.pdf
+  - Leads named: aws
+  - "Adoption of Amended Bylaws for Chelan Douglas Health District 3."
+- Chelan County commissioners (Wenatchee data centers, Chelan PUD), 2012-08-26, agenda: Agenda (December 7-8, 2026), https://www.co.chelan.wa.us/files/board-of-commissioners/documents/Agenda/12-7-26%20%26%2012-8-26%20BOCC%20Agenda.pdf
+  - Leads named: Backup Generator
+  - "Subaward Agreement with Ponderosa Community Club for Critical Facility Backup Generator 3."
+- Klickitat County commissioners and planning (Goldendale generating station, data center information page), 2026-11-10, agenda: November 10th, 2026 Board of Health Meeting, https://www.klickitatcounty.org/AgendaCenter/ViewFile/Agenda/_11102026-873
+  - Leads named: aws
+  - "Joel McCullough 2:10 2027 Meeting Schedule Erinn Quinn 2:15 Bylaws Erinn Quinn 2:30 Public Comment Public 2:35 Board Discussion / Action Items Board R 2:40 Adjourn Chair Public Access Information Zoom Teleconference:​ D Meeting ID: 865 876 51 Call-In Numbers:​ 669-900-6833 • 929-205-6099 • 301-715-8"
+- Centralia city council and planning commission (TransAlta Centralia gas conversion), 2026-12-08, packet: Packet, https://www.cityofcentralia.com/AgendaCenter/ViewFile/Agenda/_12082026-327?packet=true
+  - Leads named: aws
+  - "Lessee agrees that Lessee will not use the premises, nor permit the same to be used, for any unlawful purpose, that he will comply with all State and governmental laws, rules, and regulations pertaining to the use thereof and the operation of the business therein, and that he will not commit, nor su"
+  - "Ensure that transportation impact fees are imposed through established procedures and criteria so that development is not subject to arbitrary or duplicative charges. 20.78.020 Authority This chapter is adopted pursuant to Chapters 36.70A and 82.02 RCW, including RCW 82.02.050 through 82.02.110, and"
+  - "Any division made by testamentary provisions, or the laws of descent; provided, that there can be only one lot per heir or devisee."
+  - "Z. “Legal Lot of Record” means a lot is considered a lot of record if it complies with CMC Title 20, and other applicable state laws, or properties that are bisected by public right-of-way, railroad right-of-way or navigable streams."
+  - ""Lot" means a physically separate and distinct parcel of property that has been created pursuant to the provisions of this title, or pursuant to any previous laws governing the subdivision, short subdivision or segregation of land."
+- Centralia city council and planning commission (TransAlta Centralia gas conversion), 2026-12-08, packet: Packet, https://www.cityofcentralia.com/AgendaCenter/ViewFile/ArchivedAgenda/_12082026-376?packet=true
+  - Leads named: aws
+  - "Lessee agrees that Lessee will not use the premises, nor permit the same to be used, for any unlawful purpose, that he will comply with all State and governmental laws, rules, and regulations pertaining to the use thereof and the operation of the business therein, and that he will not commit, nor su"
+  - "Ensure that transportation impact fees are imposed through established procedures and criteria so that development is not subject to arbitrary or duplicative charges. 20.78.020 Authority This chapter is adopted pursuant to Chapters 36.70A and 82.02 RCW, including RCW 82.02.050 through 82.02.110, and"
+  - "Any division made by testamentary provisions, or the laws of descent; provided, that there can be only one lot per heir or devisee."
+  - "Z. “Legal Lot of Record” means a lot is considered a lot of record if it complies with CMC Title 20, and other applicable state laws, or properties that are bisected by public right-of-way, railroad right-of-way or navigable streams."
+  - ""Lot" means a physically separate and distinct parcel of property that has been created pursuant to the provisions of this title, or pursuant to any previous laws governing the subdivision, short subdivision or segregation of land."
+- Centralia city council and planning commission (TransAlta Centralia gas conversion), 2026-12-08, packet: Packet, https://www.cityofcentralia.com/AgendaCenter/ViewFile/ArchivedAgenda/_12082026-375?packet=true
+  - Leads named: aws
+  - "Lessee agrees that Lessee will not use the premises, nor permit the same to be used, for any unlawful purpose, that he will comply with all State and governmental laws, rules, and regulations pertaining to the use thereof and the operation of the business therein, and that he will not commit, nor su"
+  - "Ensure that transportation impact fees are imposed through established procedures and criteria so that development is not subject to arbitrary or duplicative charges. 20.78.020 Authority This chapter is adopted pursuant to Chapters 36.70A and 82.02 RCW, including RCW 82.02.050 through 82.02.110, and"
+  - "Any division made by testamentary provisions, or the laws of descent; provided, that there can be only one lot per heir or devisee."
+  - "Z. “Legal Lot of Record” means a lot is considered a lot of record if it complies with CMC Title 20, and other applicable state laws, or properties that are bisected by public right-of-way, railroad right-of-way or navigable streams."
+  - ""Lot" means a physically separate and distinct parcel of property that has been created pursuant to the provisions of this title, or pursuant to any previous laws governing the subdivision, short subdivision or segregation of land."
+- Centralia city council and planning commission (TransAlta Centralia gas conversion), 2026-11-24, packet: Packet, https://www.cityofcentralia.com/AgendaCenter/ViewFile/Agenda/_11242026-326?packet=true
+  - Leads named: TransAlta, aws
+  - "Comments by the Public on Non-Agenda Items Monique Farland, Centralia, spoke about the upcoming Community Film Viewing and Discussion at the TransAlta Commons on November 16, 2026, from 12pm to 3pm."
+  - "She plans to attend the Woody Biomass Conference at the TransAlta Commons on Thursday from 3-6pm."
+  - "(II) Printing or publishing under RCW 82.04.280; and (III) "Radio and television broadcasting" within this state as defined in RCW 82.04 (section 1, chapter 9, Laws of 2025); and (C) Services rendered in respect to out-of-home advertising, including:"
+  - "Ensure that transportation impact fees are imposed through established procedures and criteria so that development is not subject to arbitrary or duplicative charges. 20.78.020 Authority This chapter is adopted pursuant to Chapters 36.70A and 82.02 RCW, including RCW 82.02.050 through 82.02.110, and"
+  - "Any division made by testamentary provisions, or the laws of descent; provided, that there can be only one lot per heir or devisee."
+- Centralia city council and planning commission (TransAlta Centralia gas conversion), 2026-11-12, packet: Packet, https://www.cityofcentralia.com/AgendaCenter/ViewFile/Agenda/_11122026-325?packet=true
+  - Leads named: aws, oath
+  - "Ensure that transportation impact fees are imposed through established procedures and criteria so that development is not subject to arbitrary or duplicative charges. 5 DRAFT 9.23.2026 Version 20.78.020 Authority This chapter is adopted pursuant to Chapters 36.70A and 82.02 RCW, including RCW 82.02."
+  - "WAC 197-11-158 GMA project review – Reliance on existing plans, laws and regulations."
+  - "The actions specified in section 2, chapter 246, Laws of 2022 unless the adoption of such ordinances, development regulations and amendments to such regulations, or other nonproject actions has a probable significant adverse impact on fish habitat; and the increased residential building capacity act"
+  - "At the public appeal hearing, the hearing examiner shall consider all relevant evidence and take testimony on oath."
+  - "All applicable local, State and Federal laws shall apply to properties within shoreline jurisdiction."
+- Centralia city council and planning commission (TransAlta Centralia gas conversion), 2026-11-12, packet: Packet, https://www.cityofcentralia.com/AgendaCenter/ViewFile/Agenda/_11122026-322?packet=true
+  - Leads named: aws, oath
+  - "Ensure that transportation impact fees are imposed through established procedures and criteria so that development is not subject to arbitrary or duplicative charges. 4 DRAFT 9.23.2026 Version 20.78.020 Authority This chapter is adopted pursuant to Chapters 36.70A and 82.02 RCW, including RCW 82.02."
+  - "WAC 197-11-158 GMA project review – Reliance on existing plans, laws and regulations."
+  - "The actions specified in section 2, chapter 246, Laws of 2022 unless the adoption of such ordinances, development regulations and amendments to such regulations, or other nonproject actions has a probable significant adverse impact on fish habitat; and the increased residential building capacity act"
+  - "At the public appeal hearing, the hearing examiner shall consider all relevant evidence and take testimony on oath."
+  - "All applicable local, State and Federal laws shall apply to properties within shoreline jurisdiction."
+- Centralia city council and planning commission (TransAlta Centralia gas conversion), 2026-11-10, packet: Packet, https://www.cityofcentralia.com/AgendaCenter/ViewFile/Agenda/_11102026-323?packet=true
+  - Leads named: TransAlta, aws
+  - "There is a conference about this on November 12th at the TransAlta Commons."
+  - "Consultant shall comply with all federal, state, and local licensing and registration requirements and any other related laws, rules, and regulations regarding transacting business in the State of Washington and the City of Centralia. §2.05 Civil Rights and Equal Opportunity Employment/Nondiscrimina"
+  - "Consultant shall comply with all applicable local, state, and federal statutes and regulations regarding civil rights laws and equal opportunity employment."
+  - "This agreement shall be governed by, construed according to the laws and regulations of, and subject to the jurisdiction of the State of Washington and the City of Centralia."
+  - "Consultant agrees to comply with all federal, state, and local laws, rules, and regulations that are applicable to Consultant's business, equipment, and personnel engaged in operations covered by this agreement or accruing out of the performance of those operations. §5.08 Dispute Resolution;"
+- Centralia city council and planning commission (TransAlta Centralia gas conversion), 2026-10-27, packet: Packet, https://www.cityofcentralia.com/AgendaCenter/ViewFile/Agenda/_10272026-321?packet=true
+  - Leads named: aws
+  - "Contractor shall comply with all federal, state, and local licensing and registration requirements and any other related laws, rules, and regulations regarding transacting business in the State of Washington and the City of Centralia. §5.07 Civil Rights and Equal Opportunity Employment/Nondiscrimina"
+  - "Contractor must comply with all applicable local, state, and federal statutes and regulations regarding civil rights laws and equal opportunity employment."
+  - "This agreement shall be governed by, construed according to the laws and regulations of, and subject to the jurisdiction of the State of Washington and the City of Centralia."
+  - "Contractor agrees to comply with all federal, state, and local laws, rules, and regulations that are applicable to Contractor's business, equipment, and personnel engaged in operations covered by this agreement or accruing out of the performance of those operations. §5.11 Dispute Resolution;"
+  - "Workers’ Compensation coverage as required by the Industrial Insurance laws of the State of Washington."
+- Centralia city council and planning commission (TransAlta Centralia gas conversion), 2026-10-27, packet: Packet, https://www.cityofcentralia.com/AgendaCenter/ViewFile/ArchivedAgenda/_10272026-372?packet=true
+  - Leads named: aws
+  - "Contractor shall comply with all federal, state, and local licensing and registration requirements and any other related laws, rules, and regulations regarding transacting business in the State of Washington and the City of Centralia. §5.07 Civil Rights and Equal Opportunity Employment/Nondiscrimina"
+  - "Contractor must comply with all applicable local, state, and federal statutes and regulations regarding civil rights laws and equal opportunity employment."
+  - "This agreement shall be governed by, construed according to the laws and regulations of, and subject to the jurisdiction of the State of Washington and the City of Centralia."
+  - "Contractor agrees to comply with all federal, state, and local laws, rules, and regulations that are applicable to Contractor's business, equipment, and personnel engaged in operations covered by this agreement or accruing out of the performance of those operations. §5.11 Dispute Resolution;"
+  - "Workers’ Compensation coverage as required by the Industrial Insurance laws of the State of Washington."
+- Quincy city council (Microsoft, Sabey, CyrusOne, Vantage, H5, NTT data center campuses), 2026-12-05, agenda: Special Council - 05 Dec 2026 - Agenda - Pdf, https://quincy.civicweb.net/document/208275
+  - Leads named: Microsoft
+  - "Section 2.2 describes growth of every kind, not data centers alone.  Revised: the Parks & Recreation Director placement is $100,458 (was $105,000); totals are updated to match.  Updated: the Police Captain position has been filled; the appointee starts January 16, 2027 (Section 7, Attachments A an"
+  - "Much of today’s tax base comes from data centers, and that industry brings matching work."
+  - "The City’s Microsoft-funded water reuse facility was designed with 10 water treatment facilities, saving up to 390 million gallons a year and allowing the City to keep potable well water for its residents."
+  - "SOURCES  City of Quincy 2026 Budget (posted at quincywashington.us)  Quincy Municipal Code Chapters 2.08 (Departmental Organization) and 2.10 (Appointive Officers)  DatacenterDynamics, “Quincy, Washington, to open Microsoft-funded water treatment plant,” n.d."
+- Quincy city council (Microsoft, Sabey, CyrusOne, Vantage, H5, NTT data center campuses), 2026-12-01, agenda: Regular Council - 01 Dec 2026 - Agenda - Pdf, https://quincy.civicweb.net/document/208170
+  - Leads named: aws
+  - "Construction and maintenance shall be performed in accordance with applicable engineering and safety standards, including the National Electrical Safety Code where applicable, traffic control requirements, utility locate laws, and reasonable City construction standards of general application. 6.4 Re"
+  - "The parties acknowledge that records held by the City may be subject to the Washington Public Records Act and other disclosure laws."
+  - "Upon approval of the City Attorney, the City Clerk and the code reviser are authorized to make necessary corrections to this Ordinance, including the ORDINANCE No. 26-661 Page 6 Page 117 of 119 correction of clerical errors; references to other local, state or federal laws, codes, rules or regulatio"
+- Quincy city council (Microsoft, Sabey, CyrusOne, Vantage, H5, NTT data center campuses), 2026-11-17, agenda: Regular Council - 17 Nov 2026 - Agenda - Pdf, https://quincy.civicweb.net/document/207872
+  - Leads named: aws
+  - "Construction and maintenance shall be performed in accordance with applicable engineering and safety standards, including the National Electrical Safety Code where applicable, traffic control requirements, utility locate laws, and reasonable City construction standards of general application. 6.4 Re"
+  - "The parties acknowledge that records held by the City may be subject to the Washington Public Records Act and other disclosure laws."
+  - "This increase is exclusive of additional revenue resulting from new construction, improvements to property, newly constructed wind turbines, solar, biomass and geothermal facilities, and any increase in the value of state assessed property, any annexations that have occurred and refunds made."
+  - "Upon approval of the City Attorney, the City Clerk and the Code Reviser are authorized to make necessary corrections to this Ordinance, including the correction of clerical errors; references to other local, state or federal laws, codes, rules or regulations; or ordinance numbering and section/subse"
+  - "Page 40 of 90 Docusign Envelope ID: 1DE05656-3604-8E5D-83BD-63DA3077B294 PROFESSIONAL SERVICES AGREEMENT BETWEEN THE CITY OF QUINCY AND CENTURY WEST ENGINEERIGN CORPORATION PROJECT: 3rd Avenue Speed Limit Engineering and Traffic Investigation THIS AGREEMENT is made by and between the CITY OF QUINCY,"
+- Quincy city council (Microsoft, Sabey, CyrusOne, Vantage, H5, NTT data center campuses), 2026-11-04, agenda: Regular Council - 04 Nov 2026 - Agenda - Pdf, https://quincy.civicweb.net/document/207589
+  - Leads named: Microsoft, aws
+  - "The undersigned Contractor certifies and declares under penalty of perjury under the laws of the State of Washington that the above is complete, accurate and true and that there is due and payable to the Contractor the amount listed om Schedule of Values after "Amount Due This Estimate." Pegram Cons"
+  - "Upon approval of the City Attorney, the City Clerk is authorized to make necessary corrections to this Resolution, including the correction of clerical errors; references to other local, state or federal laws, codes, rules or regulations; or resolution numbering and section/subsection numbering."
+  - "IWTP Industrial Reuse Water Project Owner’s Advisor Services THIS AGREEMENT is made by and between the CITY OF QUINCY, a Washington municipal corporation (the “City”), and HDR ENGINEERING, INC., a corporation organized under the laws of the State of Nebraska and authorized to conduct business in the"
+  - "The Consultant agrees to comply with all federal, state, and municipal laws, rules, and regulations that are now effective or become applicable within the terms of this Agreement to the Consultant’s Professional Services Agreement – page 6 Page 39 of 172 Docusign Envelope ID: 03E06182-C740-8C29-8307"
+  - "This Agreement shall be governed by and construed in accordance with the laws of the State of Washington."
+- Quincy city council (Microsoft, Sabey, CyrusOne, Vantage, H5, NTT data center campuses), 2026-10-20, agenda: Regular Council - 20 Oct 2026 - Agenda - Pdf, https://quincy.civicweb.net/document/207270
+  - Leads named: Microsoft, aws
+  - "He announced Quincy’s selection for the Think Big Innovation Council’s Rural Innovation Film Series highlighting data center growth, and reported a statement of work was issued for a consultant to evaluate the City’s public relations and communications program."
+  - "An occasion in which a group of persons collect to engage in or watch a sport or form of exercise on public property which is anticipated to obstruct, delay or interfere with the normal ?ow of pedestrian or vehicular traf?c, or does not comply with traf?c laws or controls."
+  - "Any organized formation, parade, procession, demonstration or assembly which may include persons, animals, vehicles, or any combination thereof, which is to assemble or travel in unison on any street, alley, sidewalk or other public right-of-way owned or controlled by the city which does not comply "
+  - "The indemnitor agrees to comply with all applicable laws, statutes, ordinances, rules and requirements including, but not limited to, not admitting more attendees than designated by Fire Department as safe for the particular event or facility."
+  - "Upon approval of the City Attorney, the City Clerk is authorized to make necessary corrections to this Resolution, including the correction of clerical errors; references to other local, state or federal laws, codes, rules or regulations; or resolution numbering and section/subsection numbering."
+- Quincy city council (Microsoft, Sabey, CyrusOne, Vantage, H5, NTT data center campuses), 2026-10-06, agenda: Regular Council - 06 Oct 2026 - Agenda - Pdf, https://quincy.civicweb.net/document/206772
+  - Leads named: aws
+  - "The undersigned Contractor certifies and declares under penalty of perjury under the laws of the State of Washington that the above is complete, accurate and true and that there is due and payable to the Contractor the amount listed om Schedule of Values after "Amount Due This Estimate." Pegram Cons"
+  - "Enforce a variety of local, state, and federal laws and regulations."
+  - "The primary goal is to increase compliance with traffic laws and improve overall road safety."
+  - "Upon approval of the City Attorney, the City Clerk and the code reviser are authorized to make necessary corrections to this Ordinance, including the correction of clerical errors; references to other local, state or federal laws, codes, rules or regulations; or ordinance numbering and section/subse"
+  - "QUINCY WEST GATEWAY THIS AGREEMENT is made by and between the CITY OF QUINCY, a Washington municipal corporation (the “City”), and THE BERGER PARTNERSHIP, PS, a professional services corporation organized under the laws of the State of Washington (the “Consultant”)."
+- Quincy city council (Microsoft, Sabey, CyrusOne, Vantage, H5, NTT data center campuses), 2026-09-15, agenda: Regular Council - 15 Sep 2026 - Agenda - Pdf, https://quincy.civicweb.net/document/206453
+  - Leads named: aws
+  - "PUBLIC COMMENT Resident Peter Shelton provided public comment regarding air quality and data centers, firework concerns, and safety concerns at the Third Avenue NE corridor."
+  - "City Administrator City Administrator Harris praised staff for handling recent national news attention regarding data centers smoothly, and highlighted the Finance Department for their heavy lifting during the software transition."
+  - "The undersigned Contractor certifies and declares under penalty of perjury under the laws of the State of Washington that the above is complete, accurate and true and that there is due and payable to the Contractor the amount listed om Schedule of Values after "Amount Due This Estimate." HURST CONST"
+  - "Title XVI Feasibility Study Revisions This First Amendment (“First Amendment”) to the Professional Services Agreement is entered into between CITY OF QUINCY, a municipal corporation (“City”), and Landau Associates, Inc., a corporation organized under the laws of the State of Washington (“Consultant”"
+- Quincy city council (Microsoft, Sabey, CyrusOne, Vantage, H5, NTT data center campuses), 2026-09-01, agenda: Regular Council - 01 Sep 2026 - Agenda - Pdf, https://quincy.civicweb.net/document/206218
+  - Leads named: CyrusOne, Microsoft, NTT DATA, Sabey, aws, data center campus
+  - "After brief discussion, motion carried unanimously. 26-778 – Sweeping Interest Motion by Councilmember Royer, seconded by Councilmember Harris to approve and adopt Resolution 26-778, authorizing and directing the Finance Director to apportion and transfer interest and investment earnings on City fun"
+  - "The undersigned Contractor certifies and declares under penalty of perjury under the laws of the State of Washington that the above is complete, accurate and true and that there is due and payable to the Contractor the amount listed om Schedule of Values after "Amount Due This Estimate." Pegram Cons"
+  - "An occasion in which a group of persons collect to engage in or watch a sport or form of exercise on public property which is anticipated to obstruct, delay or interfere with the normal ?ow of pedestrian or vehicular traf?c, or does not comply with traf?c laws or controls."
+  - "Any organized formation, parade, procession, demonstration or assembly which may include persons, animals, vehicles, or any combination thereof, which is to assemble or travel in unison on any street, alley, sidewalk or other public right-of-way owned or controlled by the city which does not comply "
+  - "The indemnitor agrees to comply with all applicable laws, statutes, ordinances, rules and requirements including, but not limited to, not admitting more attendees than designated by Fire Department as safe for the particular event or facility."
+- Quincy city council (Microsoft, Sabey, CyrusOne, Vantage, H5, NTT data center campuses), 2026-08-18, agenda: Regular Council - 18 Aug 2026 - Agenda - Pdf, https://quincy.civicweb.net/document/205841
+  - Leads named: AWS, aws
+  - "Upon approval of the City Attorney, the City Clerk is authorized to make necessary corrections to this Resolution, including the correction of clerical errors; references to other local, state or federal laws, codes, rules or regulations; or resolution numbering and section/subsection numbering."
+  - "A process effected by an entity’s governing board, management, and staff, designed to 1 | Page Cash Handling Policy Page 69 of 101 provide reasonable assurance regarding the achievement of the following objectives: effectiveness and efficiency of operations, reliability of financial/non-financial re"
+  - "Timely Deposits – City funds shall be deposited promptly and in accordance with applicable laws, regulations, and City policy to reduce the risk of loss and ensure funds are available for public purposes."
+  - "Compliance with RCWs – All cash handling activities shall comply with applicable federal and state laws, City ordinances and resolutions, Washington State Auditor guidance, and this Cash Handling Policy and Administrative Procedures. 6."
+  - "Annual Review – the Finance Director shall review this Policy at least annually and recommend revisions as necessary to maintain compliance with applicable laws, State Auditor guidance, industry best practices, and operational needs. 6 | Page Cash Handling Policy Page 74 of 101 II."
+- Quincy city council (Microsoft, Sabey, CyrusOne, Vantage, H5, NTT data center campuses), 2026-08-04, agenda: Regular Council - 04 Aug 2026 - Agenda - Pdf, https://quincy.civicweb.net/document/205519
+  - Leads named: aws
+  - "The undersigned Contractor certifies and declares under penalty of perjury under the laws of the State of Washington that the above is complete, accurate and true and that there is due and payable to the Contractor the amount listed om Schedule of Values after "Amount Due This Estimate." HURST CONST"
+  - "The undersigned Contractor certifies and declares under penalty of perjury under the laws of the State of Washington that the above is complete, accurate and true and that there is due and payable to the Contractor the amount listed om Schedule of Values after "Amount Due This Estimate." Pegram Cons"
+  - "(dba SCJ Alliance), a corporation organized under the laws of the State of Washington Consultant The City and the Consultant are collectively referred to as the Parties or individually as the Party."
+  - "M STREET NE IMPROVEMENTS – PHASE 3A JACKRABBIT STREET NE INFRASTRUCTURE IMPROVEMENTS THIS AGREEMENT is made by and between the CITY OF QUINCY, a Washington municipal corporation (the “City”), and GRAY & OSBORNE, INC., a corporation organized under the laws of the State of Washington (the “Consultant"
+  - "The Consultant agrees to comply with all federal, state, and municipal laws, rules, and regulations that are now effective or become applicable within the terms of this Agreement to the Consultant’s business, equipment, and personnel engaged in operations covered by this Agreement or accruing out of"
+- Quincy city council (Microsoft, Sabey, CyrusOne, Vantage, H5, NTT data center campuses), 2026-07-21, agenda: Regular Council - 21 Jul 2026 - Agenda - Pdf, https://quincy.civicweb.net/document/205300
+  - Leads named: Microsoft, aws
+  - "The undersigned Contractor certifies and declares under penalty of perjury under the laws of the State of Washington that the above is complete, accurate and true and that there is due and payable to the Contractor the amount listed om Schedule of Values after "Amount Due This Estimate." Hurst Const"
+  - "Our organization warrants and certifies that this Resolution was properly and lawfully adopted following the requirements of our organization and applicable laws and policies and that our organization has full legal authority to commit our organization to the warranties, certifications, promises, an"
+  - "Upon approval of the City Attorney, the City Clerk is authorized to make necessary corrections to this Resolution, including the correction of clerical errors; references to other local, state or federal laws, codes, rules or regulations; or resolution numbering and section/subsection numbering."
+  - "WESTSIDE RESERVOIR AND BOOSTER PUMP STATION THIS AGREEMENT is made by and between the CITY OF QUINCY, a Washington municipal corporation (the “City”), and Gray & Osborne, Inc., a corporation organized under the laws of the State of Washington (the “Consultant”)."
+  - "The Consultant agrees to comply with all federal, state, and municipal laws, rules, and regulations that are now effective or become applicable within the terms of this Agreement to the Consultant’s business, equipment, and personnel engaged in operations covered by this Agreement or accruing out of"
+- Quincy city council (Microsoft, Sabey, CyrusOne, Vantage, H5, NTT data center campuses), 2026-07-07, agenda: Regular Council - 07 Jul 2026 - Agenda - Pdf, https://quincy.civicweb.net/document/204978
+  - Leads named: aws
+  - "Parties shall comply with all applicable local, state and federal laws, regulations, and ordinances. 7."
+  - "Nothing is this MOU is intended to conflict with or violate State or Federal laws, regulations, policies, etc."
+  - "This MOU shall be governed by the laws of the state in which the Customer is located, excluding its conflict of laws rules."
+  - "Jackrabbit Street NE Infrastructure Improvements THIS CONSTRUCTION AGREEMENT is made by and between the CITY OF QUINCY, a Washington municipal corporation (“City”), and PEGRAM CONSTRUICTION, INC., a corporation organized under the laws of the State of Washington (“Contractor”)."
+  - "In addition, the surety company providing such bond shall agree to be bound to the laws of the state of Washington, and subjected to the jurisdiction of the state of Washington and the Grant County Superior Court in any proceeding to enforce the bond."
+- Quincy city council (Microsoft, Sabey, CyrusOne, Vantage, H5, NTT data center campuses), 2026-06-16, agenda: Regular Council - 16 Jun 2026 - Agenda - Pdf, https://quincy.civicweb.net/document/204686
+  - Leads named: Microsoft, aws
+  - "Page 5 of 57 REPORT OF OFFICERS AND DEPARTMENTS Mayor's Report Mayor Worley reported on the B Street event sponsored by Microsoft Corporation (“Microsoft”) in celebration of their 20-year anniversary in Quincy, and thanked Microsoft for their generous support of the local organizations."
+  - "Councilmembers – Committee Reports Councilmembers Spence, Harris, Royer, and Dormier commended everyone on the B Street event, thanked Microsoft, and congratulated the 2026 senior class graduating."
+  - "The undersigned Contractor certifies and declares under penalty of perjury under the laws of the State of Washington that the above is complete, accurate and true and that there is due and payable to the Contractor the amount listed om Schedule of Values after "Amount Due This Estimate." Hurst Const"
+  - "This proposal and any contract resulting therefrom, shall be governed by and construed in accordance with the laws of the State of IllinoisWashington, without regard to conflicts of laws principles."
+- Quincy city council (Microsoft, Sabey, CyrusOne, Vantage, H5, NTT data center campuses), 2026-06-02, agenda: Regular Council - 02 Jun 2026 - Agenda - Pdf, https://quincy.civicweb.net/document/204327
+  - Leads named: Microsoft, aws
+  - "Mayor Worley added that on May 28, 2026, Microsoft will host an event on B Street SE celebrating their 20-year anniversary in Quincy."
+  - "Amendment End Date State: ✓ Proviso# June 30, 2027, if funds are not Date of Execution Laws of 2025, Chapter 414, Section 1030 reappropriated;"
+  - "Laws of 2026, Chapter 259, Section 1021 11."
+  - "The City Clerk is authorized to make necessary corrections to this Resolution, together with Exhibit A, to correct clerical errors; references to local, state or federal laws, codes, rules or regulations; or resolution numbering and section/subsection numbering."
+  - "Upon approval of the City Attorney, the City Clerk is authorized to make necessary corrections to this Resolution, including the correction of clerical errors; references to other local, state or federal laws, codes, rules or regulations; or resolution numbering and section/subsection numbering."
+- Quincy planning commission and planning and development files, 2025-10-20, minutes: Planning Commission - 20 Oct 2025 - Minutes - Html, https://quincy.civicweb.net/document/198626
+  - Leads named: aws
+  - "AMJ, LLC Representative Jessie Dominguez stated that using a hearing examiner took away the passion from decision making and allowed the codes and laws to be followed."
+- Quincy planning commission and planning and development files, 2025-10-20, minutes: Planning Commission - 20 Oct 2025 - Minutes - Pdf, https://quincy.civicweb.net/document/198625
+  - Leads named: aws
+  - "AMJ, LLC Representative Jessie Dominguez stated that using a hearing examiner took away the passion from decision making and allowed the codes and laws to be followed."
+- Pasco city council (CivicWeb), 2026-12-14, agenda: City Council Special Meeting - 14 Dec 2026 - Agenda - Html, https://pasco.civicweb.net/document/365758
+  - Leads named: Microsoft
+  - "City Council Special Meeting - 14 Dec 2026 - Agenda - Html Split-screen / Notes Video AGENDA City Council Special Meeting 7:00 PM - Monday, December 14, 2026 Pasco City Hall, Council Chambers & Microsoft Teams Webinar Page 1."
+- Pasco city council (CivicWeb), 2026-12-14, agenda: City Council Special Meeting - 14 Dec 2026 - Agenda - Pdf, https://pasco.civicweb.net/document/365757
+  - Leads named: Microsoft, aws
+  - "AGENDA City Council Special Meeting 7:00 PM - Monday, December 14, 2026 Pasco City Hall, Council Chambers & Microsoft Teams Webinar Page 1."
+  - "Stream crossings shall be minimized, but when necessary, they shall conform to the applicable provisions of SMP, CAO and other laws (see WDFW or Ecology)."
+  - "Upon approval by the city attorney, the city clerk or the code reviser are authorized to make necessary corrections to this ordinance, including scrivener’s errors or clerical mistakes; reference to other local, state, or federal laws, rules, or regulations; or numbering or referencing of ordinances"
+  - "Question H 3.1 attempts to characterize the values of different species of wildlife at a broad level by highlighting wetlands that provide habitat for species that are recognized by jurisdictions, the state, and federal agencies as having some importance and that are protected by laws and regulation"
+  - "Wetland Rating System for Eastern WA: 2014 Update 101 Effective January 1, 2015 Page 217 of 1336 H 3.1 Does the site provides habitat for species valued in laws, regulations, or policies?"
+- Pasco city council (CivicWeb), 2026-12-09, agenda: Hearing Examiner - 09 Dec 2026 - Agenda - Html, https://pasco.civicweb.net/document/365389
+  - Leads named: Microsoft, microsoft
+  - "Hearing Examiner - 09 Dec 2026 - Agenda - Html Split-screen / Notes Video AGENDA Hearing Examiner 6:00 PM - Wednesday, December 9, 2026 Pasco City Hall, Council Chambers & Microsoft Teams Webinar & GoToWebinar Page 1."
+  - "To access the meeting online, please use this link: https://events.gcc.teams.microsoft.com/event/5921e66a-8355-45f9-81a9-afdc14f49ae3@a0d3d4d1-7eac-4c46-a870-b4f2b34721ab?source=copyLinkLegacyShareLinkDialog Hearing Examiner meetings are broadcast live on PSC-TV Channel 191 on Charter/Spectrum Cable"
+- Pasco city council (CivicWeb), 2026-12-09, agenda: Hearing Examiner - 09 Dec 2026 - Agenda - Pdf, https://pasco.civicweb.net/document/365388
+  - Leads named: Microsoft, microsoft
+  - "AGENDA Hearing Examiner 6:00 PM - Wednesday, December 9, 2026 Pasco City Hall, Council Chambers & Microsoft Teams Webinar & GoToWebinar Page 1."
+  - "To access the meeting online, please use this link: https://events.gcc.teams.microsoft.com/event/5921e66a-8355-45f9-81a9- afdc14f49ae3@a0d3d4d1-7eac-4c46-a870- b4f2b34721ab?source=copyLinkLegacyShareLinkDialog Hearing Examiner meetings are broadcast live on PSC-TV Channel 191 on Charter/Spectrum Cab"
+- Pasco city council (CivicWeb), 2026-12-07, agenda: City Council Regular Meeting - 07 Dec 2026 - Agenda - Html, https://pasco.civicweb.net/document/365258
+  - Leads named: Microsoft
+  - "City Council Regular Meeting - 07 Dec 2026 - Agenda - Html Split-screen / Notes Video AGENDA City Council Regular Meeting 7:00 PM - Monday, December 7, 2026 Pasco City Hall, Council Chambers & Microsoft Teams Webinar Page 1."
+- Pasco city council (CivicWeb), 2026-12-07, agenda: City Council Regular Meeting - 07 Dec 2026 - Agenda - Pdf, https://pasco.civicweb.net/document/365257
+  - Leads named: AWS, Microsoft, aws
+  - "AGENDA City Council Regular Meeting 7:00 PM - Monday, December 7, 2026 Pasco City Hall, Council Chambers & Microsoft Teams Webinar Page 1."
+  - "Page 6 of 306 MINUTES City Council Workshop Meeting 7:00 PM - Monday, November 9, 2026 Pasco City Hall, Council Chambers & Microsoft Teams Webinar CALL TO ORDER The meeting was called to order at 7:00 PM by Charles Grimm, Mayor."
+  - "She noted that data centers are listed as Page Page19 13of of306 15 an allowed use in the code but remain subject to the current moratorium, which is scheduled to return to Council on January 19 for discussion of a possible extension and additional regulations."
+  - "Charles Grimm, Mayor Gabriela Sanchez, City Clerk Page Page21 15of of306 15 MINUTES City Council Regular Meeting 7:00 PM - Monday, November 16, 2026 Pasco City Hall, Council Chambers & Microsoft Teams Webinar CALL TO ORDER The meeting was called to order at 7:00 PM by Charles Grimm, Mayor."
+  - "She emphasized that access to adequate running water is a basic necessity and called for improved water pressure and changes to applicable laws."
+- Pasco city council (CivicWeb), 2026-12-03, agenda: Code Enforcement Board - 03 Dec 2026 CANCELLED - Agenda - Html, https://pasco.civicweb.net/document/365216
+  - Leads named: Microsoft, Oath
+  - "Code Enforcement Board - 03 Dec 2026 CANCELLED - Agenda - Html Split-screen / Notes Video AGENDA Code Enforcement Board 7:00 PM - Thursday, December 3, 2026 Pasco City Hall, Council Chambers & Microsoft Teams Webinar 1."
+  - "HEARINGS (a) Administration of Oaths (b) Hearings Scheduled (c) Amendments (d) Dismissals (e) Motion 5."
+- Pasco city council (CivicWeb), 2026-12-03, agenda: Code Enforcement Board - 03 Dec 2026 CANCELLED - Agenda - Pdf, https://pasco.civicweb.net/document/365215
+  - Leads named: Microsoft, Oath
+  - "AGENDA Code Enforcement Board 7:00 PM - Thursday, December 3, 2026 Pasco City Hall, Council Chambers & Microsoft Teams Webinar 1."
+  - "HEARINGS (a) Administration of Oaths (b) Hearings Scheduled (c) Amendments (d) Dismissals (e) Motion 5."
+- Pasco city council (CivicWeb), 2026-11-23, agenda: City Council Special Meeting - 23 Nov 2026 - Agenda - Html, https://pasco.civicweb.net/document/363860
+  - Leads named: Microsoft
+  - "City Council Special Meeting - 23 Nov 2026 - Agenda - Html Split-screen / Notes Video AGENDA City Council Special Meeting 7:00 PM - Monday, November 23, 2026 Pasco City Hall, Council Chambers & Microsoft Teams Webinar Page 1."
+- Pasco city council (CivicWeb), 2026-11-23, agenda: City Council Special Meeting - 23 Nov 2026 - Agenda - Pdf, https://pasco.civicweb.net/document/363859
+  - Leads named: Microsoft
+  - "AGENDA City Council Special Meeting 7:00 PM - Monday, November 23, 2026 Pasco City Hall, Council Chambers & Microsoft Teams Webinar Page 1."
+- Pasco city council (CivicWeb), 2026-11-23, agenda: City Council Workshop Meeting - 23 Nov 2026 - Agenda - Html, https://pasco.civicweb.net/document/363736
+  - Leads named: Microsoft
+  - "City Council Workshop Meeting - 23 Nov 2026 - Agenda - Html Split-screen / Notes Video AGENDA City Council Workshop Meeting 7:15 PM - Monday, November 23, 2026 Pasco City Hall, Council Chambers & Microsoft Teams Webinar Page 1."
+- Pasco city council (CivicWeb), 2026-11-23, agenda: City Council Workshop Meeting - 23 Nov 2026 - Agenda - Pdf, https://pasco.civicweb.net/document/363735
+  - Leads named: Microsoft, aws, oath
+  - "AGENDA City Council Workshop Meeting 7:15 PM - Monday, November 23, 2026 Pasco City Hall, Council Chambers & Microsoft Teams Webinar Page 1."
+  - "County of Franklin ) I certify that ____________________ appeared personally before me and that I know or have satisfactory evidence that she/he signed this instrument, on oath stated that she/he was authorized to execute the instrument as _________________ of the City of Pasco and acknowledged it t"
+  - "Upon approval by the city attorney, the city clerk or the code reviser are authorized to make necessary corrections to this Ordinance, including scrivener 5 errors or clerical mistakes; reference to other local, state, or federal laws, rules, numbering or referencing of ordinances or their sections "
+  - "Background  In 2025, the State Legislature passed Engrossed Substitute House Bill (ESHB) 2015 (Chapter 350, Laws of 2025)."
+  - "Upon approval by the city attorney, the city clerk or the code reviser are authorized to make necessary corrections to this ordinance, including scrivener’s errors or clerical mistakes; reference to other local, state, or federal laws, rules, or regulations; or numbering or referencing of ordinances"
+- Pasco city council (CivicWeb), 2026-11-17, agenda: Pasco Public Facilities District Board - 17 Nov 2026 - Agenda - Html, https://pasco.civicweb.net/document/363597
+  - Leads named: Microsoft
+  - "Pasco Aquatic Center, 5204 Road 108, Pasco, WA 99301 & Microsoft Teams Meeting Page I."
+- Pasco city council (CivicWeb), 2026-11-17, agenda: Pasco Public Facilities District Board - 17 Nov 2026 - Agenda - Pdf, https://pasco.civicweb.net/document/363596
+  - Leads named: Microsoft
+  - "Pasco Aquatic Center, 5204 Road 108, Pasco, WA 99301 & Microsoft Teams Meeting Page I."
+  - "Pasco Aquatic Center, 5204 Road 108, Pasco, WA 99301 & Microsoft Teams Meeting WELCOME, CALL TO ORDER, AND ROLL CALL Pasco Public Facilities District (PPFD) President Morrissette welcomed members of the audience and called the meeting to order at 4:00 PM."
+- Pasco city council (CivicWeb), 2026-11-16, agenda: City Council Regular Meeting - 16 Nov 2026 - Agenda - Html, https://pasco.civicweb.net/document/363442
+  - Leads named: Microsoft
+  - "City Council Regular Meeting - 16 Nov 2026 - Agenda - Html Split-screen / Notes Video AGENDA City Council Regular Meeting 7:00 PM - Monday, November 16, 2026 Pasco City Hall, Council Chambers & Microsoft Teams Webinar Page 1."
+- Pasco city council (CivicWeb), 2026-11-16, agenda: City Council Regular Meeting - 16 Nov 2026 - Agenda - Pdf, https://pasco.civicweb.net/document/363441
+  - Leads named: Microsoft, aws, backup generator, emergency generator
+  - "AGENDA City Council Regular Meeting 7:00 PM - Monday, November 16, 2026 Pasco City Hall, Council Chambers & Microsoft Teams Webinar Page 1."
+  - "Page 5 of 581 MINUTES City Council Workshop Meeting 7:00 PM - Monday, October 26, 2026 Pasco City Hall, Council Chambers & Microsoft Teams Webinar CALL TO ORDER The meeting was called to order at 7:00 PM by Charles Grimm, Mayor."
+  - "Resolution Microsoft Enterprise Agreement and Purchase Renewal Interim IT Director, Bill Crane presented the City’s proposed Microsoft enterprise agreement renewal, which would extend software, cloud services, email, server licensing, and cybersecurity services for three years following the current "
+  - "The price increase is attributed primarily to Microsoft pricing changes and expanded cybersecurity and data protection capabilities, including Microsoft Defender and additional identity protection and governance tools."
+  - "Councilmember Perales questioned whether the City had audited its Microsoft licenses to identify unused subscriptions."
+- Pasco city council (CivicWeb), 2026-11-09, agenda: City Council Workshop Meeting - 09 Nov 2026 - Agenda - Html, https://pasco.civicweb.net/document/363105
+  - Leads named: Microsoft
+  - "City Council Workshop Meeting - 09 Nov 2026 - Agenda - Html Split-screen / Notes Video AGENDA City Council Workshop Meeting 7:00 PM - Monday, November 9, 2026 Pasco City Hall, Council Chambers & Microsoft Teams Webinar Page 1."
+- Pasco city council (CivicWeb), 2026-11-09, agenda: City Council Workshop Meeting - 09 Nov 2026 - Agenda - Pdf, https://pasco.civicweb.net/document/363104
+  - Leads named: Microsoft, aws
+  - "AGENDA City Council Workshop Meeting 7:00 PM - Monday, November 9, 2026 Pasco City Hall, Council Chambers & Microsoft Teams Webinar Page 1."
+  - "Code 1954 § 10-5.84.] 9.50.60 Selling certain weapons prohibited Weapons prohibited in certain places - Local laws and ordinances - Exceptions - Penalty."
+  - "RCW 9.41.300 - Weapons prohibited in certain places - Local laws and ordinances - Exceptions - Penalty. 9.50.070 Exemption from state law prohibition against carrying firearms in open view Carrying firearms."
+  - "Upon approval by the city attorney, the city clerk or the code reviser are authorized to make necessary corrections to this ordinance, including scrivener’s errors or clerical mistakes; reference to other local, state, or federal laws, rules, or regulations; or numbering or referencing of ordinances"
+  - "Encourage the use of irrigation (non-potable) water for landscape maintenance, consistent with state and federal laws."
+- Pasco city council (CivicWeb), 2026-11-05, agenda: Code Enforcement Board - 05 Nov 2026 - Agenda - Html, https://pasco.civicweb.net/document/363100
+  - Leads named: Microsoft, Oath, microsoft
+  - "Code Enforcement Board - 05 Nov 2026 - Agenda - Html Split-screen / Notes Video AGENDA Code Enforcement Board 6:00 PM - Thursday, November 5, 2026 Pasco City Hall, Council Chambers & Microsoft Teams Webinar Page 1."
+  - "HEARINGS (a) Administration of Oaths 9 - 17 (b) Meeting Packet CEB Meeting Packet 11-5-26 (c) Amendments (d) Dismissals (e) Motion 5."
+  - "Link for online: https://events.gcc.teams.microsoft.com/event/244467ce-5f77-45cf-922f-b38a93450792@a0d3d4d1-7eac-4c46-a870-b4f2b34721ab?source=copyLinkLegacyShareLinkDialog Audio equipment available for the hearing impaired; contact staff for assistance."
+- Pasco city council (CivicWeb), 2026-11-05, agenda: Code Enforcement Board - 05 Nov 2026 - Agenda - Pdf, https://pasco.civicweb.net/document/363099
+  - Leads named: Microsoft, Oath, microsoft
+  - "AGENDA Code Enforcement Board 6:00 PM - Thursday, November 5, 2026 Pasco City Hall, Council Chambers & Microsoft Teams Webinar Page 1."
+  - "HEARINGS (a) Administration of Oaths 9 - 17 (b) Meeting Packet (c) Amendments (d) Dismissals (e) Motion 5."
+  - "Page 1 of 17 https://events.gcc.teams.microsoft.com/event/244467ce-5f77- 45cf-922f-b38a93450792@a0d3d4d1-7eac-4c46-a870- b4f2b34721ab?source=copyLinkLegacyShareLinkDialog Audio equipment available for the hearing impaired; contact staff for assistance."
+  - "Administration of Oaths b."
+- Pasco city council (CivicWeb), 2026-11-02, agenda: City Council Regular Meeting - 02 Nov 2026 - Agenda - Html, https://pasco.civicweb.net/document/362705
+  - Leads named: Microsoft
+  - "City Council Regular Meeting - 02 Nov 2026 - Agenda - Html Split-screen / Notes Video AGENDA City Council Regular Meeting 7:00 PM - Monday, November 2, 2026 Pasco City Hall, Council Chambers & Microsoft Teams Webinar Page 1."
+- Pasco city council (CivicWeb), 2026-11-02, agenda: City Council Regular Meeting - 02 Nov 2026 - Agenda - Pdf, https://pasco.civicweb.net/document/362704
+  - Leads named: MICROSOFT, Microsoft, aws
+  - "AGENDA City Council Regular Meeting 7:00 PM - Monday, November 2, 2026 Pasco City Hall, Council Chambers & Microsoft Teams Webinar Page 1."
+  - "Page 6 of 195 MINUTES City Council Workshop Meeting 7:00 PM - Tuesday, October 13, 2026 Pasco City Hall, Council Chambers & Microsoft Teams Webinar CALL TO ORDER The meeting was called to order at 7:00 PM by Charles Grimm, Mayor."
+  - "She noted that compensation decisions must consider internal equity, salary compression, relationships between employees and supervisors, and applicable Washington State laws regarding equitable compensation."
+  - "Page Page22 16of of195 17 Charles Grimm, Mayor Gabriela Sanchez, City Clerk Page Page23 17of of195 17 MINUTES City Council Regular Meeting 7:00 PM - Monday, October 19, 2026 Pasco City Hall, Council Chambers & Microsoft Teams Webinar CALL TO ORDER The meeting was called to order at 7:00 PM by Charle"
+  - "Charles Grimm, Mayor Gabriela Sanchez, City Clerk Page Page35 12of of195 12 MINUTES City Council Special Meeting 4:00 PM - Thursday, October 22, 2026 Pasco City Hall, Council Chambers & Microsoft Teams Webinar CALL TO ORDER The meeting was called to order at 4:00 PM by Charles Grimm, Mayor."
+- Pasco city council (CivicWeb), 2026-10-26, agenda: City Council Workshop Meeting - 26 Oct 2026 - Agenda - Html, https://pasco.civicweb.net/document/362137
+  - Leads named: Microsoft
+  - "City Council Workshop Meeting - 26 Oct 2026 - Agenda - Html Split-screen / Notes Video AGENDA City Council Workshop Meeting 7:00 PM - Monday, October 26, 2026 Pasco City Hall, Council Chambers & Microsoft Teams Webinar Page 1."
+  - "Staff seeks Council feedback and direction prior to finalizing the legislative agendas for formal consideration and adoption. 41 - 74 (b) Resolution - Wastewater Treatment Plant System Improvements - PSA with RH2 for Engineering Services (5 minutes) Agenda Report from Maria Serra, Director - Pdf Dis"
+- Pasco city council (CivicWeb), 2026-10-26, agenda: City Council Workshop Meeting - 26 Oct 2026 - Agenda - Pdf, https://pasco.civicweb.net/document/362136
+  - Leads named: MICROSOFT, Microsoft, aws, backup generator, emergency generator, microsoft
+  - "AGENDA City Council Workshop Meeting 7:00 PM - Monday, October 26, 2026 Pasco City Hall, Council Chambers & Microsoft Teams Webinar Page 1."
+  - "Staff seeks Council feedback and direction prior to finalizing the legislative agendas for formal consideration and adoption. 41 - 74 (b) Resolution - Wastewater Treatment Plant System Improvements - PSA with RH2 for Engineering Services (5 minutes) Discussion 75 - 100 (c) Resolution Microsoft Enter"
+  - "The City shall be named as an additional insured under the Consultant’s Commercial General Liability insurance policy with respect to the work performed for the City using an additional insured endorsement at least as broad as ISO endorsement form CG 20 26. 10.1.3 Workers’ Compensation coverage as r"
+  - "Consultant shall take such action with respect to this Agreement as may be required to ensure full compliance with local, State and Federal laws prohibiting discrimination in employment. 12."
+  - "Dispute Resolution. 16.1 This Agreement has been and shall be construed as having been made and entered into and delivered within the State of Washington and it is agreed by each party hereto that this Agreement shall be governed by the laws of the State of Washington. 16.2 In the event of a dispute"
+
+## Other power or data center mentions
+
+- Quincy planning commission and planning and development files, 2026-01-12, minutes: Planning Commission - 12 Jan 2026 - Minutes - Pdf, https://quincy.civicweb.net/document/200776
+  - "Water Update – QW1 Manager Bob Davis – QW1 Manager Bob Davis provided a report on the current water usage between the 5 city wells; provided a percentage breakdown of usage between the data centers, food processing plants, and residential; explained that the city is not nearing the end of water leve"
+
+## Not read by a script
+
+- Ferndale city council (Ferndale generating station, Cherry Point area): home page https://www.cityofferndale.org/ not read or names no agenda link (status 200)
+- Blaine city council (Whitehorn power station): home page https://www.cityofblaine.com/ not read or names no agenda link (status 200)
+- Anacortes city council (HF Sinclair refinery power station): home page https://www.anacorteswa.gov/ not read or names no agenda link (status 200)
+- City of Quincy home page agenda link: home page https://www.quincywashington.us/ not read or names no agenda link (status 200)
+- Moses Lake city council and Grant County Port District (Titan, RS Manager, Microsoft sites): cityofmoseslake.com did not answer the fetch ladder (no reply on three tries), so no agenda archive was found; the sweep searches the city's agendas by hand
+- East Wenatchee city council (Sabey, Actapio, Blackrock, Charter, T-Mobile and VMware data center sites): eastwenatchee.org answered with a 114 character stub page and ci.east-wenatchee.wa.us did not resolve; the sweep searches the city's agendas by hand
+- Franklin County commissioners and planning (Pasco area, Tri-Cities): the agenda page address on co.franklin.wa.us answered 404 on the fetch ladder and the home page agenda link was not found; not read
+- Whatcom County council and planning (Ferndale, Encogen, Sumas, Whitehorn, Cherry Point): not probed in the time allowed; the sweep reads Whatcom County planning notices by hand
+- Skagit County commissioners (Fredonia, HF Sinclair Anacortes): not probed in the time allowed
+- Pierce County council and planning (Frederickson): not probed in the time allowed
+- Lewis County commissioners (Centralia, Chehalis generation): lewiscountywa.gov loads but its meeting pages are recordings and legal notices, not agenda files; the crawl found no agenda links
+- Grays Harbor County commissioners (Grays Harbor energy facility): not probed in the time allowed
+- Cowlitz County commissioners (Mint Farm, Longview): not probed in the time allowed
+- Clark County council and the Port of Vancouver (River Road): not probed in the time allowed
+- Spokane County and city council (Northeast turbine): not probed in the time allowed
+- Grant PUD, Chelan PUD and Douglas PUD commission meetings (utility-owned data center power and generation): Grant PUD commission packets are posted as PDFs at grantpud.org/block/documents (found by web search); the PUD sites were not crawled; Chelan PUD answered 522 on 2026-12-10

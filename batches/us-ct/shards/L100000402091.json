@@ -1,0 +1,130 @@
+{
+ "meta": {
+  "plant_id": "L100000402091",
+  "plant_name": "Milford power project",
+  "state": "Connecticut",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T15:53:54-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403185",
+   "unit_name": "CA01",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (released November 24, 2026), sheet Operating, lists this unit as operating. Plant 55126, generator CA01, status OP, nameplate 289.0 MW, operating year 2004. I found no retirement, planned retirement, mothballing or sale notice. This matches GEM's current status, so there is no change."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://portal.ct.gov/-/media/deep/air/permits/titlev/milford_power/p-105-0071-tv.pdf?rev=3a9d7ffbb91b442185d90ec96a2cb506&hash=E8B277720C777521EA23AE6CD2A59A26"
+     ],
+     "verifications": [
+      {
+       "url": "https://portal.ct.gov/-/media/deep/air/permits/titlev/milford_power/p-105-0071-tv.pdf?rev=3a9d7ffbb91b442185d90ec96a2cb506&hash=E8B277720C777521EA23AE6CD2A59A26",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Connecticut Title V operating permit 105-0071-TV for Milford Power Company, issued July 29, 2021 (the PDF at https://portal.ct.gov/-/media/deep/air/permits/titlev/milford_power/p-105-0071-tv.pdf?rev=3a9d7ffbb91b442185d90ec96a2cb506&hash=E8B277720C777521EA23AE6CD2A59A26) says in its facility description that the permittee operates two combined cycle electric generating units, 544 MW in total. Its list of emissions units shows only small emergency diesel generators and a fire pump as backup equipment. The two combined cycle units are routine power units, so Backup Power stays no."
+    }
+   },
+   "not_found": [],
+   "notes": "Operating check only. No retirement or ownership change found. The Connecticut permit notice from 2025 about cooling water use (DIV-202510001) also shows the plant is still in use. Leads: the ISO New England queue entries at the Singer and Kleen substations are not at this plant. The Siting Council harvest holds no Milford Power petition for a repowering or uprate that I found."
+  },
+  {
+   "gem_unit_id": "G100000403186",
+   "unit_name": "CA02",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (released November 24, 2026), sheet Operating, lists this unit as operating. Plant 55126, generator CA02, status OP, nameplate 289.0 MW, operating year 2004. I found no retirement, planned retirement, mothballing or sale notice. This matches GEM's current status, so there is no change."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://portal.ct.gov/-/media/deep/air/permits/titlev/milford_power/p-105-0071-tv.pdf?rev=3a9d7ffbb91b442185d90ec96a2cb506&hash=E8B277720C777521EA23AE6CD2A59A26"
+     ],
+     "verifications": [
+      {
+       "url": "https://portal.ct.gov/-/media/deep/air/permits/titlev/milford_power/p-105-0071-tv.pdf?rev=3a9d7ffbb91b442185d90ec96a2cb506&hash=E8B277720C777521EA23AE6CD2A59A26",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Connecticut Title V operating permit 105-0071-TV for Milford Power Company, issued July 29, 2021 (the PDF at https://portal.ct.gov/-/media/deep/air/permits/titlev/milford_power/p-105-0071-tv.pdf?rev=3a9d7ffbb91b442185d90ec96a2cb506&hash=E8B277720C777521EA23AE6CD2A59A26) says in its facility description that the permittee operates two combined cycle electric generating units, 544 MW in total. Its list of emissions units shows only small emergency diesel generators and a fire pump as backup equipment. The two combined cycle units are routine power units, so Backup Power stays no."
+    }
+   },
+   "not_found": [],
+   "notes": "Operating check only. No retirement or ownership change found. The Connecticut permit notice from 2025 about cooling water use (DIV-202510001) also shows the plant is still in use."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Loaded; rows read from the downloaded file."
+  },
+  {
+   "url": "https://portal.ct.gov/-/media/deep/air/permits/titlev/milford_power/p-105-0071-tv.pdf?rev=3a9d7ffbb91b442185d90ec96a2cb506&hash=E8B277720C777521EA23AE6CD2A59A26",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Title V permit text read."
+  },
+  {
+   "url": "https://portal.ct.gov/deep/public-notices/public-notices-proposed-actions---opportunity-for-comment/proposed-individual-permits/milford-power-company-llc-milford-div-202510001",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "A 2025 state notice of tentative determination for Milford Power Company cooling water use from the Housatonic River shows the plant is still running."
+  }
+ ]
+}

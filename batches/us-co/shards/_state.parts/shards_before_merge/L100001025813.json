@@ -1,0 +1,97 @@
+{
+ "meta": {
+  "plant_id": "L100001025813",
+  "plant_name": "Mountain Peak Power Plant",
+  "state": "Colorado",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:53:35-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001030727",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026, Operating sheet, lists plant 68386, generators MPP_1 to MPP_6, status Operating, started June to August 2025, owner Mountain Peak Power LLC. The Colorado air operating permit 26OPWE629 was issued October 2026 for six LM2500 Xpress turbines. I found no retirement, mothballing or owner change."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.unitedpower.com/united-power-partners-kindle-energy-natural-gas-peaking-unit"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.unitedpower.com/united-power-partners-kindle-energy-natural-gas-peaking-unit",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "A United Power page at https://www.unitedpower.com/united-power-partners-kindle-energy-natural-gas-peaking-unit describes the project as a natural gas peaking unit that sells power to the cooperative's grid. That is routine grid service, not backup for a single site."
+    }
+   },
+   "not_found": [],
+   "notes": "The two links in the database that no longer open were not replaced. The brief says a saved copy already shows the value, so nothing more is needed."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.unitedpower.com/united-power-partners-kindle-energy-natural-gas-peaking-unit",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.unitedpower.com/united-power-celebrates-mountain-peak-power-plant-ribbon-cutting",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://kindle-energy.com/about-us/about-kindle-energy/",
+   "used_for": [
+    "Status",
+    "Start year"
+   ],
+   "outcome": "not relevant",
+   "note": "Existing link, not rechecked; the brief says a saved copy is already staged."
+  }
+ ]
+}

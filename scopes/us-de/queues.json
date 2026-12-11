@@ -1,0 +1,43 @@
+{
+  "_about": "Queue settings for pull_queues.py --state DE. name is the State/Province value in the GEM export; markets are the queues read (all of Delaware is in PJM: Delmarva Power (the Delmarva zone), the Delaware Electric Cooperative, and the municipal utilities served through the Delaware Municipal Electric Corporation (Dover, Newark, New Castle, Middletown, Milford, Seaford and others)); owner and shared_owner are only used for MISO, which does not reach Delaware, so both are empty; pjm_states is the PJM State values kept; known is hand-checked patterns, GEM plant id to regexes that name that plant in a point of interconnection, project name or developer. Every match still says check. Written 2026-12-09 before the first run; known patterns were set 2026-12-09 from the first run. Active entries to settle: C01-1793 Reybold 138 kV 65.7 MW gas, Delmarva zone, New Castle County, in service 2029-01-01 (Reybold substation is at Delaware City, next to the refinery plant and the Starwood data center site); C01-1214 Kent 69 kV 4 MW gas.",
+  "state": "DE",
+  "name": "Delaware",
+  "markets": [
+    "PJM"
+  ],
+  "owner": "",
+  "shared_owner": "",
+  "pjm_states": [
+    "DE"
+  ],
+  "known": {
+    "L100000401768": [
+      "hay road"
+    ],
+    "L100000103818": [
+      "edgemoor|edge moor"
+    ],
+    "L100000401964": [
+      "garrison"
+    ],
+    "L100000401844": [
+      "smyrna",
+      "demec"
+    ],
+    "L100000402448": [
+      "delaware city",
+      "motiva",
+      "pbf delaware",
+      "reybold"
+    ],
+    "L100000402436": [
+      "energy center dover",
+      "^kent$"
+    ],
+    "L100000401541": [
+      "mckee",
+      "north street",
+      "city of dover"
+    ]
+  }
+}

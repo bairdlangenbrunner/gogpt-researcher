@@ -1,0 +1,142 @@
+{
+ "meta": {
+  "plant_id": "L100000401579",
+  "plant_name": "Milford power station",
+  "state": "Massachusetts",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T12:30:00-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401769",
+   "unit_name": "ST-1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status check:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx. On the Operating sheet the row reads: Plant 54805 Milford Power LP, generator GT-1 128.9 MW and ST-1 120.4 MW (total 249.3), status OP, combined cycle, operating March 1993, sector IPP Non-CHP, no planned retirement. The plant is still listed as operating with no retirement planned.\n- The MassDEP operating permit for Milford Power LLC at https://www.mass.gov/doc/milford-milford-power-llc/download says the facility is a natural gas fired combined cycle plant with a Siemens 501D-5 combustion turbine generator, which matches a combined cycle block.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 1993,
+       "period": "March",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "EIA lists the operating month as March 1993"
+      }
+     ]
+    },
+    "Capacity (MW)": {
+     "value": "249.0",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Capacity:\n- Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet. The rows read: Plant 54805 Milford Power LP, generator GT-1 128.9 MW and ST-1 120.4 MW (total 249.3), status OP, combined cycle, operating March 1993, sector IPP Non-CHP, no planned retirement. The summed nameplate rounds to 249.0 MW, the value GEM already holds."
+    },
+    "Start year": {
+     "value": "1993",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Start year:\n- Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, columns Operating Month and Operating Year. They read March 1993 for this plant, which matches GEM."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup power:\n- Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, column Sector for plant 54805. It reads a grid-selling sector, not a backup role. The table has no backup power column, so this only implies the value."
+    }
+   },
+   "not_found": [],
+   "notes": "The unit is still listed as operating in the newest EIA table and no retirement, mothballing or sale was found. Owner conflict is raised as a question."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401769",
+   "concern_type": "Owner(s)",
+   "question": "Who owns Milford Power today, Lotus alone or Lotus with JERA?",
+   "finding": "GEM shows Lotus Infrastructure Partners LP at 100 percent. The federal EIA-860 owner schedule for 2024 lists generator GT-1 as owned 100 percent by Jera Energy America, LLC and generator ST-1 as owned 100 percent by Starwood Energy Group Global. A federal greenhouse gas facility record seen in a web search lists JERA and Lotus at 50 percent each.",
+   "recommendation": "Keep Lotus Infrastructure Partners LP [100%] for now and add a Notes line that the 2024 federal owner schedule names JERA Energy America and Starwood Energy Group; change the owner only when a dated sale or joint venture announcement confirms the split.",
+   "note": "EIA-860 2024 file https://www.eia.gov/electricity/data/eia860/xls/eia8602024.zip, owner schedule (file 4, Owner, 2024), plant 54805 Milford Power LP, rows GT-1 and ST-1, column Owner Name. The two rows name different owners for the two halves of one combined cycle block, which looks like a reporting error, so the shares cannot be set from it. Searched news for a Milford Power sale after 2020 and found no closing announcement.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860/xls/eia8602024.zip",
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)",
+    "Start year",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Loaded and read the rows with python."
+  },
+  {
+   "url": "https://www.mass.gov/doc/milford-milford-power-llc/download",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Air permit loaded through the fetch ladder."
+  }
+ ]
+}

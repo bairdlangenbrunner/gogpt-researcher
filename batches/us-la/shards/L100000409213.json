@@ -1,0 +1,81 @@
+{
+ "meta": {
+  "plant_id": "L100000409213",
+  "plant_name": "D G Hunter power station",
+  "state": "Louisiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:23:13-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000414288",
+   "unit_name": "IC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (released November 24, 2026) at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists this unit as operating. Plant 6558, generators 5 to 11, seven engines of 9.3 MW each, status OP, operating year 2016, Natural Gas Internal Combustion Engine. No retirement, mothballing or planned retirement date is shown in the Operating sheet."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "I could not find a document that states Backup Power for this unit that the repo's checker could read. The state air permit viewer pages at https://edms.deq.louisiana.gov are drawn by scripts and the checker could not match text on them, and the EIA monthly table has no backup power column. The current value of no is left as it is. The unit is still listed as operating, with no planned retirement."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000414288",
+   "concern_type": "location",
+   "question": "Should City be Alexandria for D G Hunter power station?",
+   "finding": "The Louisiana air permit record for the plant at https://edms.deq.louisiana.gov/app/doc/view?doc=10866041 lists its address as 1011 N Third St, Alexandria, Louisiana 71301, according to the permit list harvested for this batch. The checker could not read that viewer page, so the value is not fully verified.",
+   "recommendation": "Set City to Alexandria. Leave Major area blank unless the team has a convention for central Louisiana.",
+   "note": "The permit list names the Department of Environmental Quality region as Acadiana, but the site is in central Louisiana, so I did not propose that as the Major area. The coordinates are marked exact and were left alone.",
+   "proposed_value": {
+    "City": "Alexandria"
+   },
+   "refs": [
+    "https://edms.deq.louisiana.gov/app/doc/view?doc=10866041"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read from the saved file with python. The seven engines match GEM's 65.1 MW."
+  },
+  {
+   "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=10468993",
+   "used_for": [
+    "Backup Power",
+    "City"
+   ],
+   "outcome": "verified",
+   "note": "Read the text of the pages with the scan reader. It says the engines were installed in March 2016 and the plant began operations immediately, and that a separate 500 kilowatt diesel generator is used only for emergencies and testing. The seven gas engines serve the grid."
+  }
+ ]
+}

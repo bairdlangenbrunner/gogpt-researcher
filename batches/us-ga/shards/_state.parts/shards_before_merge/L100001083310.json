@@ -1,0 +1,131 @@
+{
+ "meta": {
+  "plant_id": "L100001083310",
+  "plant_name": "Microsoft Corporation ATL06 Facility Data Center power station",
+  "state": "Georgia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:30:00-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001094085",
+   "unit_name": "GN1-GN42",
+   "findings": {
+    "Status Detail": {
+     "value": "2023: Construction of the first emergency generators (GN1 to GN21) at the East Point data center began, per the Georgia air permit narrative. The second phase (GN22 to GN42) is listed for 2025.\n\nhttps://permitsearch.gaepd.org/permit.aspx?id=PDF-ON-29402",
+     "refs": [
+      "https://permitsearch.gaepd.org/permit.aspx?id=PDF-ON-29402"
+     ],
+     "verifications": [
+      {
+       "url": "https://permitsearch.gaepd.org/permit.aspx?id=PDF-ON-29402",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The permit narrative equipment list is the source of the construction date. See the notes on this unit.",
+     "milestones": [
+      {
+       "status": "construction",
+       "year": 2023,
+       "sources": [
+        "https://permitsearch.gaepd.org/permit.aspx?id=PDF-ON-29402"
+       ],
+       "note": "The permit narrative equipment list gives a construction date of 2023 for the first 21 generators and 2025 for the other 21. No month is given."
+      }
+     ]
+    },
+    "Number Of Engines": {
+     "value": "42",
+     "refs": [
+      "https://permitsearch.gaepd.org/permit.aspx?id=PDF-ON-29402",
+      "https://permitsearch.gaepd.org/permit.aspx?id=PDF-OP-29402"
+     ],
+     "verifications": [
+      {
+       "url": "https://permitsearch.gaepd.org/permit.aspx?id=PDF-ON-29402",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://permitsearch.gaepd.org/permit.aspx?id=PDF-OP-29402",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The permit lists 42 emergency generators for this unit, numbered GN1 to GN42."
+    },
+    "Fuel": {
+     "value": "fossil liquids: diesel",
+     "refs": [
+      "https://permitsearch.gaepd.org/permit.aspx?id=PDF-ON-29402",
+      "https://permitsearch.gaepd.org/permit.aspx?id=PDF-OP-29402"
+     ],
+     "verifications": [
+      {
+       "url": "https://permitsearch.gaepd.org/permit.aspx?id=PDF-ON-29402",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://permitsearch.gaepd.org/permit.aspx?id=PDF-OP-29402",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The permit narrative says all generators are diesel fueled, with renewable hydrocarbon diesel as an alternative."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Start year",
+    "Latest Activity",
+    "Operator(s)",
+    "CHP"
+   ],
+   "notes": "Status, capacity, fuel, technology, owner and backup power match the newest air permit.\n\nGeorgia Environmental Protection Division air permit narrative dated October 16, 2024, for Application 29402 (open https://permitsearch.gaepd.org/permit.aspx?id=PDF-ON-29402). Under 'Purpose of Application' it adds twenty 3,000 kW emergency generators and one 500 kW generator. The 'Updated Equipment List' table shows GN1 at 500 kW, GN2 to GN21 at 3,000 kW, GN22 at 500 kW and GN23 to GN42 at 3,000 kW. That is 40 x 3 MW plus 2 x 0.5 MW, or 121 MW, which matches Amalia Llano's value. The amendment itself, number 7376-121-0969-S-01-1, was issued November 27, 2024 (https://permitsearch.gaepd.org/permit.aspx?id=PDF-OP-29402), and it is still the newest permit found.\n\nEquipment Manufacturer/Model:\n- The permit says the emission rates came from the generator manufacturer but does not name the make or model. A web search for the make found nothing for this site. The value stays not found.\n\nCapacity Per Engine:\n- Left blank because the fleet mixes 3,000 kW and 500 kW engines.\n\nStart year and Latest Activity:\n- The first generators are listed as installed in 2023, but the unit is one fleet marked as construction by Amalia Llano, so no start year was set. Latest Activity is left alone because the project is moving.\n\nThe Microsoft East Point project page (https://local.microsoft.com/blog/east-point-datacenter-project-overview/) describes two data center buildings and a power substation. It gives no generator details."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://permitsearch.gaepd.org/permit.aspx?id=PDF-ON-29402",
+   "used_for": [
+    "Status Detail",
+    "Number Of Engines",
+    "Fuel",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Permit narrative read in full as text."
+  },
+  {
+   "url": "https://permitsearch.gaepd.org/permit.aspx?id=PDF-OP-29402",
+   "used_for": [
+    "Fuel",
+    "Number Of Engines"
+   ],
+   "outcome": "verified",
+   "note": "Newest permit amendment."
+  }
+ ]
+}

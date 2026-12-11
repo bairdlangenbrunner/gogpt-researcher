@@ -301,6 +301,8 @@ def test_every_plant_in_scope_gets_a_card(staging, tmp_path):
     assert old["group"] == 9 and old["checks"] == [53]
     # stale plants wait to be checked; one updated since the cycle start arrives already checked in the database
     assert "checked_in_db" not in l and "checked_in_db" not in old
+    # the units in development not updated this cycle are named for the page to highlight
+    assert l["check_units"] == ["G3"] and old["check_units"] == []
     assert plants["L6"]["no_changes"] is True and plants["L6"]["lines"][0]["checked_in_db"] == "2026-10-01"
     # plants with proposed changes sort before the ones with none; the no-change cards keep the name order
     order = [p["pid"] for p in data["plants"] if p["card_kind"] == "plant"]
@@ -308,26 +310,32 @@ def test_every_plant_in_scope_gets_a_card(staging, tmp_path):
 
 
 
-def test_stale_plant_in_development_with_suggestions_goes_to_check(staging, tmp_path):
-    """A plant with suggestions whose unit in development was not updated this cycle is
-    flagged to_check and gets a major "checked" line beside its suggestions (Baird 2026-12-08);
-    the same plant with that unit updated this cycle, or with no unit in development, is left as
-    it was, and an old date on an operating unit never puts it there (Baird 2026-12-09)."""
+def test_stale_unit_in_development_without_suggestions_goes_to_check(staging, tmp_path):
+    """A plant with suggestions stays on the suggestions tab. Its units in development not updated
+    this cycle and with nothing suggested get a second card, "<id>#check", with one "checked" line
+    naming those units (Baird 2026-12-10). A unit with a suggestion of its own or a change for every
+    unit (the fixture's latitude covers G1 and G2), a unit updated this cycle, or a unit not in
+    development never does (Baird 2026-12-09)."""
     head = ("GEM unit ID,GEM location ID,Plant name,Unit name,Country/Area,State/Province,Status,Capacity (MW),"
             "Last Updated,Researcher,Research status,Wiki URL\n")
-    def build(g2_status, g2_date, g1_date="2026-10-01"):
-        csv = tmp_path / f"export_{g2_status}_{g2_date}_{g1_date}.csv"
-        csv.write_text(head + f"G1,L1,Brandywine power facility,F701,United States,Maryland,operating,400,{g1_date},BL,updated,\n"
-                       f"G2,L1,Brandywine power facility,F702,United States,Maryland,{g2_status},100,{g2_date},,,\n")
-        return {p["pid"]: p for p in review_data.build([staging], export_csv=csv)["plants"]}["L1"]
-    p = build("construction", "2025-01-01")
-    assert p["to_check"] is True and not p.get("no_changes")
-    chk = [l for l in p["lines"] if l["kind"] == "checked"]
-    assert len(chk) == 1 and chk[0]["severity"] == "major" and chk[0]["record_id"] == "checked:L1" and chk[0]["checks"] == [10, 53]
-    assert len(p["lines"]) > 1                                   # the suggestions stay on the card
-    for args in (("construction", "2026-10-02"), ("retired", "2025-01-01"), ("construction", "2026-10-02", "2025-11-26")):
+    def build(g3_status, g3_date, g1_status="operating", g2_status="operating"):
+        csv = tmp_path / f"export_{g3_status}_{g3_date}_{g1_status}_{g2_status}.csv"
+        csv.write_text(head + f"G1,L1,Brandywine power facility,F701,United States,Maryland,{g1_status},400,2025-01-01,BL,updated,\n"
+                       f"G2,L1,Brandywine power facility,F702,United States,Maryland,{g2_status},100,2025-01-01,,,\n"
+                       f"G3,L1,Brandywine power facility,F703,United States,Maryland,{g3_status},100,{g3_date},,,\n")
+        return {p["pid"]: p for p in review_data.build([staging], export_csv=csv)["plants"]}
+    ps = build("construction", "2025-01-01")
+    p, chk = ps["L1"], ps["L1#check"]
+    assert not p.get("to_check") and not p.get("no_changes") and not any(l["kind"] == "checked" for l in p["lines"])
+    assert chk["no_changes"] is True and chk["check_of"] == "L1" and chk["plant_pid"] == "L1" and chk["card_kind"] == "plant"
+    assert len(chk["lines"]) == 1 and chk["lines"][0]["record_id"] == "checked:L1" and chk["lines"][0]["check_units"] == ["G3"]
+    assert [u["gem_unit_id"] for u in chk["units"]] == ["G1", "G2", "G3"]
+    # G1 has suggestions of its own and G2 a change for every unit: in development and stale, they stay off the to check card
+    assert "L1#check" not in build("operating", "2025-01-01", "construction", "announced")
+    for args in (("construction", "2026-10-02"), ("retired", "2025-01-01")):
         q = build(*args)
-        assert not q.get("to_check") and not any(l["kind"] == "checked" for l in q["lines"])
+        assert "L1#check" not in q and not any(l["kind"] == "checked" for l in q["L1"]["lines"])
+
 
 # ---- store -----------------------------------------------------------------------------
 
@@ -902,3 +910,25 @@ def test_chrome_message_points_at_the_public_instructions():
         assert gone not in ext, gone
     sop = (ROOT / "docs" / "sops" / "database-browser-edits.md").read_text(encoding="utf-8")
     assert "chrome_apply_instructions.md" in sop and "raw.githubusercontent.com" in sop
+
+
+def test_watch_item_headline_is_whole_and_never_repeats():
+    """A reason clipped mid-word by an older assembler is completed from the note, the body opens
+    with the next two sentences of the note, and the watch case becomes a plain "not added yet"
+    line (Baird 2026-12-10)."""
+    note = ("The Air Force asked for proposals in April 2026, with the proposer supplying its own power. "
+            "The St. Paul minutes say proposals were due May 29. An award was expected in July. "
+            "No winner is named.")
+    head, rest = review_data.watch_head("The Air Force asked for proposals in April 2026, with the proposer supplying its", note)
+    assert head == "The Air Force asked for proposals in April 2026, with the proposer supplying its own power."
+    assert rest.startswith("The St. Paul minutes")
+    assert review_data.first_sentences(rest, 2) == "The St. Paul minutes say proposals were due May 29. An award was expected in July."
+    # a reason of its own keeps the whole note after it; no note keeps the reason
+    assert review_data.watch_head("Watch the turbine.", note) == ("Watch the turbine.", note)
+    assert review_data.watch_head("Watch it.", "") == ("Watch it.", "")
+    it = review_data.item({"record_id": "us-ak:plant:monitor-2", "monitor_reason": "The Air Force asked for proposals in April 2026, with",
+                           "researcher_notes": note, "watch_case": "no_generation", "monitor_kind": "new_to_tracker"},
+                          "batches/us-ak/staging", "monitor", {}, True)
+    assert it["headline"].endswith("own power.") and "reason" not in it
+    assert it["finding"] == "The St. Paul minutes say proposals were due May 29. An award was expected in July."
+    assert it["why"].startswith("No gas or oil generating unit is named yet")

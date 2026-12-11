@@ -1,0 +1,3801 @@
+{
+ "meta": {
+  "task": "tx-queues-federal",
+  "model": "claude-sonnet-5-5",
+  "generated": "2026-12-11T11:41:52",
+  "done": true,
+  "urls_attempted": 27,
+  "urls_verified": 60,
+  "searched": [
+   "Read the whole El Paso Electric active interconnection queue PDF (110 lines).",
+   "Read MISO queue JSON records for all 17 Texas keys and SPP active queue CSV rows for all 11 keys, plus SPP feasibility study ERAS-2025-016 and GEN-2023-059.",
+   "Read the EIA-860M October 2026 workbook rows for the 13 plants missing from GEM.",
+   "Read the Environmental Integrity Project sheet tabs NewforGEM_Plants and NewforGEM_Units through the work Google account (16 Texas plants and 5 Texas units); 18 of 21 are already in GEM, three were new.",
+   "Searched the Central Registry open data on data.texas.gov for RN112486659, RN102805090, RN112485859 and RN112524897.",
+   "Read the ST LNG deepwater port application and the FERC Port Arthur LNG document.",
+   "Ran news searches for Texas gas plants announced in 2025 and 2026 (Utility Dive, Data Center Dynamics, Power Magazine, Houston Chronicle, company releases) and checked every hit against the export."
+  ]
+ },
+ "newplants": [
+  {
+   "plant_name": "Mustang Ridge Generation Plant",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Caldwell County",
+    "City": "Mustang Ridge",
+    "Latitude": "30.0",
+    "Longitude": "-97.7",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Stella Power Company [100%]",
+    "Notes": "RN112486659\npermit 184634"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=30.0,-97.7"
+    ],
+    "Owners Data Source": [
+     "https://data.texas.gov/resource/msah-s2rv.json?$where=ref_num_txt='RN112486659'"
+    ],
+    "links": [
+     "https://data.texas.gov/resource/msah-s2rv.json?$where=ref_num_txt='RN112486659'"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/msah-s2rv.json?$where=ref_num_txt='RN112486659'",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The Texas Commission on Environmental Quality Central Registry open data row for regulated entity RN112486659 lists MUSTANG RIDGE GENERATION PLANT in Caldwell County, location southwest of Highway 183 and Highway 21, customer Stella Power Company, LLC, with air permit numbers 184634 (active) and 185982 (pending), registered July 10, 2026."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=30.0,-97.7",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A Google Maps pin link at 30.0, -97.7. It marks the city of Mustang Ridge in Caldwell County. The point is a place marker, not a seen site, so accuracy is approximate."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "July",
+     "sources": [
+      "https://data.texas.gov/resource/msah-s2rv.json?$where=ref_num_txt='RN112486659'"
+     ]
+    }
+   ],
+   "not_found": {
+    "Capacity (MW)": "Searched the Central Registry open data, the Wayback copies of the pending permit list and the county records. None gives megawatts. The only figure, 331 MW, is on an Environmental Integrity Project Oil and Gas Watch page that the verifier cannot read, so it is not entered.",
+    "Start year": "Searched the registry rows and news. No source gives a start year; the Oil and Gas Watch lead gives 2029 only.",
+    "Turbine/Engine Technology": "The permit application could not be opened because the commission's document site was down on December 10, 2026. The Oil and Gas Watch lead calls it simple cycle, which is not entered."
+   },
+   "researcher_notes": "The Central Registry open data lists Stella Power Company, LLC as the customer for RN112486659, Mustang Ridge Generation Plant, with air permit 184634 active and 185982 pending, both registered July 10, 2026. The Environmental Integrity Project Oil and Gas Watch lists this as a proposed gas plant of 331 MW for nearby data centers, simple cycle, but that page could not be read by the verifier, so no megawatts are entered. The air permit documents are on Records Online, which was down, so the megawatts and unit count need a person once it is back. Nearby GEM plants checked: Tract Austin Power Plant in Caldwell County (a different developer and site) and Timmerman power station at Maxwell. The point is the city of Mustang Ridge, approximate.",
+   "action": "Create the Mustang Ridge Generation Plant with the unit row below. Fill capacity and technology from permit 184634 when the commission's document site is back.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "unknown"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://data.texas.gov/resource/msah-s2rv.json?$where=ref_num_txt='RN112486659'"
+      ],
+      "Status Data Source": [
+       "https://data.texas.gov/resource/msah-s2rv.json?$where=ref_num_txt='RN112486659'"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/msah-s2rv.json?$where=ref_num_txt='RN112486659'",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The Texas Commission on Environmental Quality Central Registry open data row for regulated entity RN112486659 lists MUSTANG RIDGE GENERATION PLANT in Caldwell County, location southwest of Highway 183 and Highway 21, customer Stella Power Company, LLC, with air permit numbers 184634 (active) and 185982 (pending), registered July 10, 2026."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "July",
+       "sources": [
+        "https://data.texas.gov/resource/msah-s2rv.json?$where=ref_num_txt='RN112486659'"
+       ]
+      }
+     ],
+     "researcher_notes": "Status comes from the open data row: two air permit numbers, one active, registered July 10, 2026. The fuel is the plant's industry code and name only; the Oil and Gas Watch lead says natural gas."
+    }
+   ],
+   "record_id": "us-tx:new:mustang-ridge-generation-plant",
+   "notes_extra": "lead: https://oilandgaswatch.org/facility/0f7a9461-01dc-4dff-a0fb-86e120a6a607"
+  },
+  {
+   "plant_name": "Caprock Ranch Energy Facility",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Midland County",
+    "City": "Midland",
+    "Latitude": "31.788333",
+    "Longitude": "-102.010278",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Enchanted Rock LLC [100%]",
+    "Notes": "RN112485859\npermit 184626"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.07.14_Caprock_Ranch_Energy_Facility_184626,_PSDTX1714,_GHGPSDTX277_NORI_b1b6db8e",
+     "https://www.google.com/maps/search/?api=1&query=31.788333,-102.010278"
+    ],
+    "Owners Data Source": [
+     "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.07.14_Caprock_Ranch_Energy_Facility_184626,_PSDTX1714,_GHGPSDTX277_NORI_b1b6db8e"
+    ],
+    "links": [
+     "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.07.14_Caprock_Ranch_Energy_Facility_184626,_PSDTX1714,_GHGPSDTX277_NORI_b1b6db8e",
+     "https://data.texas.gov/resource/9iad-hrn8.json?$where=ref_num_txt='RN112485859'"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.07.14_Caprock_Ranch_Energy_Facility_184626,_PSDTX1714,_GHGPSDTX277_NORI_b1b6db8e",
+     "ok": true,
+     "contains_value": true,
+     "name_found": false,
+     "note": "A Texas Commission on Environmental Quality notice of receipt of application dated July 14, 2026 for air permit 184626, PSD permit PSDTX1714 and greenhouse gas permit GHGPSDTX277. Page 1 says Enchanted Rock, LLC applied to build an electric power generation facility 14 miles south of Interstate 20 on the east side of State Highway 349 in Midland County, submitted July 8, 2026, with a map marker at -102.010278, 31.788333."
+    },
+    {
+     "url": "https://data.texas.gov/resource/9iad-hrn8.json?$where=ref_num_txt='RN112485859'",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Central Registry open data for RN112485859: Caprock Ranch Energy Facility, Midland County, electric power generation, customers Enchanted Rock, LLC and Naga JV LLC, air permits 184626, 185914, PSDTX1714 and GHGPSDTX277, all pending."
+    },
+    {
+     "url": "https://news.oilandgaswatch.org/template/brief/west-texas-ranch-could-host-over-3-400-gas-fired-engines-for-power-project",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "An Environmental Integrity Project news brief says the plant would have 3,428 internal combustion engines able to generate up to 1,543 megawatts, bridge power for a nearby third party and then a peaking plant. This is the source for the engine count and the megawatts; the permit notice itself gives neither."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=31.788333,-102.010278",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A Google Maps pin link at 31.788333, -102.010278. It marks the map marker in the commission's notice. The point is a place marker, not a seen site, so accuracy is approximate."
+    }
+   ],
+   "tier": "medium",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "July",
+     "sources": [
+      "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.07.14_Caprock_Ranch_Energy_Facility_184626,_PSDTX1714,_GHGPSDTX277_NORI_b1b6db8e"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the notice, the open data rows and the brief. None gives a start year."
+   },
+   "researcher_notes": "Enchanted Rock, LLC (now branded ERock) applied on July 8, 2026 to the Texas Commission on Environmental Quality for an air construction permit for the Caprock Ranch Energy Facility in Midland County. The commission's notice of July 14, 2026 does not give engines or megawatts. An Environmental Integrity Project brief reads the application as 3,428 internal combustion engines and 1,543 MW. 1,543 divided by 3,428 is 0.45 MW, the same 450 kW rating the El Paso Enchanted Rock plant already in GEM uses. The plant gives bridge power to an unnamed third party and later peaks on the grid. Central Registry open data also lists Naga JV LLC as a customer. The owner entered is the applicant named in the notice. Nearest GEM plants are 25 km or more away. The point is the notice's map marker.",
+   "action": "Create the Caprock Ranch Energy Facility with the unit row below.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "3428",
+      "Capacity Per Engine": "0.45",
+      "Capacity (MW)": "1543.0"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://news.oilandgaswatch.org/template/brief/west-texas-ranch-could-host-over-3-400-gas-fired-engines-for-power-project"
+      ],
+      "Status Data Source": [
+       "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.07.14_Caprock_Ranch_Energy_Facility_184626,_PSDTX1714,_GHGPSDTX277_NORI_b1b6db8e"
+      ],
+      "Capacity Data Source": [
+       "https://news.oilandgaswatch.org/template/brief/west-texas-ranch-could-host-over-3-400-gas-fired-engines-for-power-project"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://news.oilandgaswatch.org/template/brief/west-texas-ranch-could-host-over-3-400-gas-fired-engines-for-power-project"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.07.14_Caprock_Ranch_Energy_Facility_184626,_PSDTX1714,_GHGPSDTX277_NORI_b1b6db8e",
+       "ok": true,
+       "contains_value": true,
+       "name_found": false,
+       "note": "A Texas Commission on Environmental Quality notice of receipt of application dated July 14, 2026 for air permit 184626, PSD permit PSDTX1714 and greenhouse gas permit GHGPSDTX277. Page 1 says Enchanted Rock, LLC applied to build an electric power generation facility 14 miles south of Interstate 20 on the east side of State Highway 349 in Midland County, submitted July 8, 2026, with a map marker at -102.010278, 31.788333."
+      },
+      {
+       "url": "https://news.oilandgaswatch.org/template/brief/west-texas-ranch-could-host-over-3-400-gas-fired-engines-for-power-project",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "An Environmental Integrity Project news brief says the plant would have 3,428 internal combustion engines able to generate up to 1,543 megawatts, bridge power for a nearby third party and then a peaking plant. This is the source for the engine count and the megawatts; the permit notice itself gives neither."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "July",
+       "sources": [
+        "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.07.14_Caprock_Ranch_Energy_Facility_184626,_PSDTX1714,_GHGPSDTX277_NORI_b1b6db8e"
+       ]
+      }
+     ],
+     "researcher_notes": "Engine count, megawatts and the internal combustion type are in the Oil and Gas Watch brief, paragraph two. Status rests on the application notice of July 14, 2026, page 1."
+    }
+   ],
+   "record_id": "us-tx:new:caprock-ranch-energy-facility"
+  },
+  {
+   "plant_name": "Karpower Valley Moored Power Plant",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Cameron County",
+    "City": "Brownsville",
+    "Latitude": "25.967",
+    "Longitude": "-97.362",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Karpower Valley LLC [100%]",
+    "Notes": "RN102805090"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=25.967,-97.362",
+     "https://data.texas.gov/resource/9iad-hrn8.json?$where=ref_num_txt='RN102805090'"
+    ],
+    "Owners Data Source": [
+     "https://data.texas.gov/resource/9iad-hrn8.json?$where=ref_num_txt='RN102805090'"
+    ],
+    "links": [
+     "https://news.oilandgaswatch.org/template/brief/floating-gas-power-plant-aboard-moored-ship-in-south-texas-gets-permit",
+     "https://data.texas.gov/resource/9iad-hrn8.json?$where=ref_num_txt='RN102805090'"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://news.oilandgaswatch.org/template/brief/floating-gas-power-plant-aboard-moored-ship-in-south-texas-gets-permit",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "An Environmental Integrity Project news brief says the Texas Commission on Environmental Quality approved an air permit on July 14 for a gas-fired power plant aboard a vessel permanently moored in the Brownsville Ship Channel, with 12 natural gas engines able to generate up to 248 megawatts."
+    },
+    {
+     "url": "https://data.texas.gov/resource/9iad-hrn8.json?$where=ref_num_txt='RN102805090'",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Central Registry open data for RN102805090, the former shipyard at 20000 State Highway 48, Brownsville, now carrying Karpower Valley, LLC on air and wastewater registrations."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=25.967,-97.362",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A Google Maps pin link at 25.967, -97.362. It marks the shipyard site at State Highway 48 in Brownsville. The point is a place marker, not a seen site, so accuracy is approximate."
+    }
+   ],
+   "tier": "medium",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "July",
+     "sources": [
+      "https://news.oilandgaswatch.org/template/brief/floating-gas-power-plant-aboard-moored-ship-in-south-texas-gets-permit"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the brief and the registry rows. The Oil and Gas Watch data gives the fourth quarter of 2027 as an expected date, but no document read states a start year."
+   },
+   "researcher_notes": "The Environmental Integrity Project brief says the Texas Commission on Environmental Quality approved an air permit on July 14, 2026 for a gas plant on a ship permanently moored at the Karpower Valley shipyard in the Port of Brownsville: 12 natural gas engines, up to 248 MW. Karpower Valley, LLC holds the registry entries for the site. Port officials and news call it an affiliate of Karpowership; no document read says so, so the owner is the registered company. The permit itself is on Records Online, which was down. The nearest GEM plant is the Port of Brownsville Energy Complex hydrogen project (L100001026042), 0.7 km away, which is a different project and owner.",
+   "action": "Create the Karpower Valley Moored Power Plant with the unit row below.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "12",
+      "Capacity Per Engine": "20.67",
+      "Capacity (MW)": "248.0"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://news.oilandgaswatch.org/template/brief/floating-gas-power-plant-aboard-moored-ship-in-south-texas-gets-permit"
+      ],
+      "Status Data Source": [
+       "https://news.oilandgaswatch.org/template/brief/floating-gas-power-plant-aboard-moored-ship-in-south-texas-gets-permit"
+      ],
+      "Capacity Data Source": [
+       "https://news.oilandgaswatch.org/template/brief/floating-gas-power-plant-aboard-moored-ship-in-south-texas-gets-permit"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://news.oilandgaswatch.org/template/brief/floating-gas-power-plant-aboard-moored-ship-in-south-texas-gets-permit"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://news.oilandgaswatch.org/template/brief/floating-gas-power-plant-aboard-moored-ship-in-south-texas-gets-permit",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "An Environmental Integrity Project news brief says the Texas Commission on Environmental Quality approved an air permit on July 14 for a gas-fired power plant aboard a vessel permanently moored in the Brownsville Ship Channel, with 12 natural gas engines able to generate up to 248 megawatts."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "July",
+       "sources": [
+        "https://news.oilandgaswatch.org/template/brief/floating-gas-power-plant-aboard-moored-ship-in-south-texas-gets-permit"
+       ]
+      }
+     ],
+     "researcher_notes": "Brief, paragraph two: 12 natural gas-fired engines, up to 248 MW. The per-engine figure is 248 divided by 12."
+    }
+   ],
+   "record_id": "us-tx:new:karpower-valley-moored-power-plant"
+  },
+  {
+   "plant_name": "SpaceX Starbase Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Cameron County",
+    "City": "Starbase",
+    "Latitude": "25.9901",
+    "Longitude": "-97.1857",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Space Exploration Technologies Corp [100%]",
+    "Other Name(s)": "SpaceX Boca Chica data center",
+    "Notes": "RN112524897\npermit 185303"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=25.9901,-97.1857",
+     "https://data.texas.gov/resource/9iad-hrn8.json?$where=ref_num_txt='RN112524897'"
+    ],
+    "Owners Data Source": [
+     "https://mlq.ai/news/texas-issues-the-air-permit-for-spacexs-750-megawatt-gas-plant-at-starbase-as-data-center-permits-resume/"
+    ],
+    "links": [
+     "https://mlq.ai/news/texas-issues-the-air-permit-for-spacexs-750-megawatt-gas-plant-at-starbase-as-data-center-permits-resume/",
+     "https://data.texas.gov/resource/9iad-hrn8.json?$where=ref_num_txt='RN112524897'"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://mlq.ai/news/texas-issues-the-air-permit-for-spacexs-750-megawatt-gas-plant-at-starbase-as-data-center-permits-resume/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A news report of December 2026 (citing Politico and a commission spokesperson) says the Texas Commission on Environmental Quality issued an air permit on Monday, November 16, 2026 for a 750 MW plant of 35 natural gas turbines for a SpaceX data center on a 444-acre site near Brownsville, not connected to the grid. The permit allows 248 tons a year of nitrogen oxides."
+    },
+    {
+     "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A TechCrunch article of December 1, 2026 says SpaceX is installing 35 gas turbines on the site, eight of which will stay to power an AI data center after the rest leave."
+    },
+    {
+     "url": "https://data.texas.gov/resource/9iad-hrn8.json?$where=ref_num_txt='RN112524897'",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Central Registry open data for RN112524897, Boca Chica Facility, Cameron County, customer Space Exploration Technologies, air permit 185303 active and 186012 pending, registered September 8, 2026, parcel north of State Highway 4."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=25.9901,-97.1857",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A Google Maps pin link at 25.9901, -97.1857. It marks the Boca Chica area, near the existing cancelled SpaceX record. The point is a place marker, not a seen site, so accuracy is approximate."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "construction",
+     "year": "2026",
+     "period": "December",
+     "sources": [
+      "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the news reports and the registry rows. The reports do not give a start year."
+   },
+   "researcher_notes": "Reports of November and December 2026 say the Texas Commission on Environmental Quality issued an air permit on November 16, 2026 for 35 natural gas turbines, 750 MW, for a SpaceX data center that will not connect to the grid. TechCrunch on December 1, 2026 says SpaceX is installing the turbines, so the status is construction. The registry lists the Boca Chica Facility, RN112524897, with air permit 185303 active and a second application, 186012, pending; the news reports describe a separate Bloom Energy fuel cell application. The permit documents were not readable because the commission's document site was down, so the turbine maker and size are from the reports only and the unit is one row for the 35-turbine fleet. The point is the existing SpaceX record's point at Boca Chica, approximate. The GEM record SpaceX power station (L100000407369) is a 250 MW plan cancelled in 2022 and is not this project.",
+   "action": "Create the SpaceX Starbase Data Center power station with the unit row below. A person should open permit 185303 when the commission's records are back to confirm the turbine models.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "construction",
+      "Turbine/Engine Technology": "gas turbine",
+      "Number Of Engines": "35",
+      "Capacity (MW)": "750.0",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://mlq.ai/news/texas-issues-the-air-permit-for-spacexs-750-megawatt-gas-plant-at-starbase-as-data-center-permits-resume/"
+      ],
+      "Status Data Source": [
+       "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/"
+      ],
+      "Capacity Data Source": [
+       "https://mlq.ai/news/texas-issues-the-air-permit-for-spacexs-750-megawatt-gas-plant-at-starbase-as-data-center-permits-resume/"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://mlq.ai/news/texas-issues-the-air-permit-for-spacexs-750-megawatt-gas-plant-at-starbase-as-data-center-permits-resume/"
+      ],
+      "Captive Data Source": [
+       "https://mlq.ai/news/texas-issues-the-air-permit-for-spacexs-750-megawatt-gas-plant-at-starbase-as-data-center-permits-resume/"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://mlq.ai/news/texas-issues-the-air-permit-for-spacexs-750-megawatt-gas-plant-at-starbase-as-data-center-permits-resume/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "A news report of December 2026 (citing Politico and a commission spokesperson) says the Texas Commission on Environmental Quality issued an air permit on Monday, November 16, 2026 for a 750 MW plant of 35 natural gas turbines for a SpaceX data center on a 444-acre site near Brownsville, not connected to the grid. The permit allows 248 tons a year of nitrogen oxides."
+      },
+      {
+       "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "A TechCrunch article of December 1, 2026 says SpaceX is installing 35 gas turbines on the site, eight of which will stay to power an AI data center after the rest leave."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "construction",
+       "year": "2026",
+       "period": "December",
+       "sources": [
+        "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/"
+       ]
+      }
+     ],
+     "researcher_notes": "Fleet size and megawatts are in the first paragraph and key points of the December 2026 report. Construction is from the TechCrunch sentence that SpaceX is installing 35 gas turbines."
+    }
+   ],
+   "record_id": "us-tx:new:spacex-starbase-data-center-power-station"
+  },
+  {
+   "plant_name": "PC3000G power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "El Paso County",
+    "City": "El Paso",
+    "Latitude": "31.7619",
+    "Longitude": "-106.485",
+    "Location accuracy": "approximate",
+    "Notes": "queue Q26-LG-3-26-4"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=31.7619,-106.485"
+    ],
+    "links": [
+     "https://www.epelectric.com/el-paso-electric/uploads/epes-interconnection-queue-active.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.epelectric.com/el-paso-electric/uploads/epes-interconnection-queue-active.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "El Paso Electric's active generator interconnection queue PDF, 2026 cluster table, row Q26-LG-3-26-4: project PC3000G, application date 3/26/2026, 3,000 MW gas, El Paso County, Texas, point of interconnection Picante-Caliente 345 kV Line, projected in service 6/30/2031, affiliate No, study stage Cluster Study."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=31.7619,-106.485",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A Google Maps pin link at 31.7619, -106.485. It marks the city of El Paso, the county seat; the queue gives only the point of interconnection Picante-Caliente 345 kV Line. The point is a place marker, not a seen site, so accuracy is approximate."
+    }
+   ],
+   "tier": "medium",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2026",
+     "period": "March",
+     "sources": [
+      "https://www.epelectric.com/el-paso-electric/uploads/epes-interconnection-queue-active.pdf"
+     ]
+    }
+   ],
+   "not_found": {
+    "Owner(s)": "The queue lists the project code PC3000G and says affiliate No, with no company name. Searched El Paso Electric's 2026 system expansion plan, the queue PDF and news; none names the owner.",
+    "Turbine/Engine Technology": "The queue says only Gas and Cluster Study. Searched the queue PDF and El Paso Electric's 2026 system expansion plan, which lists only generic planned combustion turbines without a site.",
+    "Start year": "The queue gives a projected in-service date of 6/30/2031; no document gives a firm start year."
+   },
+   "researcher_notes": "El Paso Electric's active interconnection queue lists request Q26-LG-3-26-4, project PC3000G, a gas project of 3,000 MW filed March 26, 2026 in the 2026 cluster, interconnecting at Picante-Caliente 345 kV Line in El Paso County, projected in service 6/30/2031. The affiliate column says No. No owner or engine type is given anywhere read. The point is the city of El Paso. This is a queue entry only, so the status is announced. A withdrawn 1,033.6 MW request from the 2025 cluster, Pi1000G at the Pine 345 kV substation, is a different request number and is not counted here.",
+   "action": "Create PC3000G power station with the unit row below.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "unknown",
+      "Capacity (MW)": "3000.0"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.epelectric.com/el-paso-electric/uploads/epes-interconnection-queue-active.pdf"
+      ],
+      "Status Data Source": [
+       "https://www.epelectric.com/el-paso-electric/uploads/epes-interconnection-queue-active.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://www.epelectric.com/el-paso-electric/uploads/epes-interconnection-queue-active.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.epelectric.com/el-paso-electric/uploads/epes-interconnection-queue-active.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "El Paso Electric's active generator interconnection queue PDF, 2026 cluster table, row Q26-LG-3-26-4: project PC3000G, application date 3/26/2026, 3,000 MW gas, El Paso County, Texas, point of interconnection Picante-Caliente 345 kV Line, projected in service 6/30/2031, affiliate No, study stage Cluster Study."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2026",
+       "period": "March",
+       "sources": [
+        "https://www.epelectric.com/el-paso-electric/uploads/epes-interconnection-queue-active.pdf"
+       ]
+      }
+     ],
+     "researcher_notes": "Row Q26-LG-3-26-4 in the 2026 cluster table: type of facility Gas, max megawatts 3000.0, application date March 26, 2026."
+    }
+   ],
+   "record_id": "us-tx:new:pc3000g-power-station"
+  },
+  {
+   "plant_name": "Ot516G power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "El Paso County",
+    "City": "El Paso",
+    "Latitude": "31.7619",
+    "Longitude": "-106.485",
+    "Location accuracy": "approximate",
+    "Notes": "queue Q26-LG-3-30"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=31.7619,-106.485"
+    ],
+    "links": [
+     "https://www.epelectric.com/el-paso-electric/uploads/epes-interconnection-queue-active.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.epelectric.com/el-paso-electric/uploads/epes-interconnection-queue-active.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "El Paso Electric's active generator interconnection queue PDF, 2026 cluster table, row Q26-LG-3-30: project Ot516G, application date 3/30/2026, 516.8 MW gas, El Paso County, Texas, point of interconnection Otero 345 kV Substation, projected in service 12/31/2029, affiliate Yes, study stage Cluster Study."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=31.7619,-106.485",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A Google Maps pin link at 31.7619, -106.485. It marks the city of El Paso, the county seat; the queue gives only the point of interconnection Otero 345 kV Substation. The point is a place marker, not a seen site, so accuracy is approximate."
+    }
+   ],
+   "tier": "medium",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2026",
+     "period": "March",
+     "sources": [
+      "https://www.epelectric.com/el-paso-electric/uploads/epes-interconnection-queue-active.pdf"
+     ]
+    }
+   ],
+   "not_found": {
+    "Owner(s)": "The queue lists the project code Ot516G and says affiliate Yes, with no company name. Searched El Paso Electric's 2026 system expansion plan, the queue PDF and news; none names the owner.",
+    "Turbine/Engine Technology": "The queue says only Gas and Cluster Study. Searched the queue PDF and El Paso Electric's 2026 system expansion plan, which lists only generic planned combustion turbines without a site.",
+    "Start year": "The queue gives a projected in-service date of 12/31/2029; no document gives a firm start year."
+   },
+   "researcher_notes": "El Paso Electric's active interconnection queue lists request Q26-LG-3-30, project Ot516G, a gas project of 516.8 MW filed March 30, 2026 in the 2026 cluster, interconnecting at Otero 345 kV Substation in El Paso County, projected in service 12/31/2029. The affiliate column says Yes. No owner or engine type is given anywhere read. The point is the city of El Paso. This is a queue entry only, so the status is announced. A withdrawn 1,033.6 MW request from the 2025 cluster, Pi1000G at the Pine 345 kV substation, is a different request number and is not counted here.",
+   "action": "Create Ot516G power station with the unit row below.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "unknown",
+      "Capacity (MW)": "516.8"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.epelectric.com/el-paso-electric/uploads/epes-interconnection-queue-active.pdf"
+      ],
+      "Status Data Source": [
+       "https://www.epelectric.com/el-paso-electric/uploads/epes-interconnection-queue-active.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://www.epelectric.com/el-paso-electric/uploads/epes-interconnection-queue-active.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.epelectric.com/el-paso-electric/uploads/epes-interconnection-queue-active.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "El Paso Electric's active generator interconnection queue PDF, 2026 cluster table, row Q26-LG-3-30: project Ot516G, application date 3/30/2026, 516.8 MW gas, El Paso County, Texas, point of interconnection Otero 345 kV Substation, projected in service 12/31/2029, affiliate Yes, study stage Cluster Study."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2026",
+       "period": "March",
+       "sources": [
+        "https://www.epelectric.com/el-paso-electric/uploads/epes-interconnection-queue-active.pdf"
+       ]
+      }
+     ],
+     "researcher_notes": "Row Q26-LG-3-30 in the 2026 cluster table: type of facility Gas, max megawatts 516.8, application date March 30, 2026."
+    }
+   ],
+   "record_id": "us-tx:new:ot516g-power-station"
+  },
+  {
+   "plant_name": "PC1033G power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "El Paso County",
+    "City": "El Paso",
+    "Latitude": "31.7619",
+    "Longitude": "-106.485",
+    "Location accuracy": "approximate",
+    "Notes": "queue Q26-LG-3-31"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=31.7619,-106.485"
+    ],
+    "links": [
+     "https://www.epelectric.com/el-paso-electric/uploads/epes-interconnection-queue-active.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.epelectric.com/el-paso-electric/uploads/epes-interconnection-queue-active.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "El Paso Electric's active generator interconnection queue PDF, 2026 cluster table, row Q26-LG-3-31: project PC1033G, application date 3/31/2026, 1,033.6 MW gas, El Paso County, Texas, point of interconnection Pine-Caliente 345 kV Line, projected in service 12/31/2029, affiliate Yes, study stage Cluster Study."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=31.7619,-106.485",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A Google Maps pin link at 31.7619, -106.485. It marks the city of El Paso, the county seat; the queue gives only the point of interconnection Pine-Caliente 345 kV Line. The point is a place marker, not a seen site, so accuracy is approximate."
+    }
+   ],
+   "tier": "medium",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2026",
+     "period": "March",
+     "sources": [
+      "https://www.epelectric.com/el-paso-electric/uploads/epes-interconnection-queue-active.pdf"
+     ]
+    }
+   ],
+   "not_found": {
+    "Owner(s)": "The queue lists the project code PC1033G and says affiliate Yes, with no company name. Searched El Paso Electric's 2026 system expansion plan, the queue PDF and news; none names the owner.",
+    "Turbine/Engine Technology": "The queue says only Gas and Cluster Study. Searched the queue PDF and El Paso Electric's 2026 system expansion plan, which lists only generic planned combustion turbines without a site.",
+    "Start year": "The queue gives a projected in-service date of 12/31/2029; no document gives a firm start year."
+   },
+   "researcher_notes": "El Paso Electric's active interconnection queue lists request Q26-LG-3-31, project PC1033G, a gas project of 1,033.6 MW filed March 31, 2026 in the 2026 cluster, interconnecting at Pine-Caliente 345 kV Line in El Paso County, projected in service 12/31/2029. The affiliate column says Yes. No owner or engine type is given anywhere read. The point is the city of El Paso. This is a queue entry only, so the status is announced. A withdrawn 1,033.6 MW request from the 2025 cluster, Pi1000G at the Pine 345 kV substation, is a different request number and is not counted here.",
+   "action": "Create PC1033G power station with the unit row below.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "unknown",
+      "Capacity (MW)": "1033.6"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.epelectric.com/el-paso-electric/uploads/epes-interconnection-queue-active.pdf"
+      ],
+      "Status Data Source": [
+       "https://www.epelectric.com/el-paso-electric/uploads/epes-interconnection-queue-active.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://www.epelectric.com/el-paso-electric/uploads/epes-interconnection-queue-active.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.epelectric.com/el-paso-electric/uploads/epes-interconnection-queue-active.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "El Paso Electric's active generator interconnection queue PDF, 2026 cluster table, row Q26-LG-3-31: project PC1033G, application date 3/31/2026, 1,033.6 MW gas, El Paso County, Texas, point of interconnection Pine-Caliente 345 kV Line, projected in service 12/31/2029, affiliate Yes, study stage Cluster Study."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2026",
+       "period": "March",
+       "sources": [
+        "https://www.epelectric.com/el-paso-electric/uploads/epes-interconnection-queue-active.pdf"
+       ]
+      }
+     ],
+     "researcher_notes": "Row Q26-LG-3-31 in the 2026 cluster table: type of facility Gas, max megawatts 1033.6, application date March 31, 2026."
+    }
+   ],
+   "record_id": "us-tx:new:pc1033g-power-station"
+  },
+  {
+   "plant_name": "Pirkey 345 kV GEN-2024-377 power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Harrison County",
+    "City": "",
+    "Latitude": "32.461",
+    "Longitude": "-94.4848",
+    "Location accuracy": "approximate",
+    "Notes": "queue GEN-2024-377"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=32.461,-94.4848"
+    ],
+    "links": [
+     "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The Southwest Power Pool active generation interconnection queue CSV (updated 12/9/2026), row GEN-2024-377: Texas, Harrison County, owner at point of interconnection AEP, Pirkey 345 kV Substation, fuel Gas, nameplate capacity 1694.135, status DISIS STAGE, request received 3/1/2025."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=32.461,-94.4848",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A Google Maps pin link at 32.461, -94.4848. It marks the Harrison County area. The point is a place marker, not a seen site, so accuracy is approximate."
+    }
+   ],
+   "tier": "medium",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2025",
+     "period": "March",
+     "sources": [
+      "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+     ]
+    }
+   ],
+   "not_found": {
+    "Owner(s)": "The queue row names the transmission owner AEP and no project owner. Searched the queue row, the interconnection.fyi listing and news; none names the company.",
+    "Turbine/Engine Technology": "The queue says only fuel type Gas; no turbine type is given in the row or the listing."
+   },
+   "researcher_notes": "SPP request GEN-2024-377 is a thermal gas project in Harrison County with nameplate 1,694.135 MW (1,350 MW injection), connecting at the Pirkey 345 kV substation, AEP as transmission owner, in the 2024 cluster study, requested March 1, 2025, in service January 5, 2030. No developer is named. SWEPCO's Hallsville Natural Gas Plant (L100000104209, 450 MW) is the 138 kV replacement request GEN-2022-GR1 and is not this request. The point is the Pirkey substation point already in GEM. Queue entry only, so announced.",
+   "action": "Create Pirkey 345 kV GEN-2024-377 power station with the unit row below.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "unknown",
+      "Capacity (MW)": "1694.135"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+      ],
+      "Status Data Source": [
+       "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+      ],
+      "Capacity Data Source": [
+       "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The Southwest Power Pool active generation interconnection queue CSV (updated 12/9/2026), row GEN-2024-377: Texas, Harrison County, owner at point of interconnection AEP, Pirkey 345 kV Substation, fuel Gas, nameplate capacity 1694.135, status DISIS STAGE, request received 3/1/2025."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2025",
+       "period": "March",
+       "sources": [
+        "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+       ]
+      }
+     ],
+     "researcher_notes": "Queue row GEN-2024-377: fuel type, status and request date are in the same row."
+    }
+   ],
+   "record_id": "us-tx:new:pirkey-345-kv-gen-2024-377-power-station"
+  },
+  {
+   "plant_name": "LeBrock 345 kV GEN-2024-343 power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Harrison County",
+    "City": "",
+    "Latitude": "32.5449",
+    "Longitude": "-94.3674",
+    "Location accuracy": "approximate",
+    "Notes": "queue GEN-2024-343"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=32.5449,-94.3674"
+    ],
+    "links": [
+     "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The Southwest Power Pool active generation interconnection queue CSV (updated 12/9/2026), row GEN-2024-343: Texas, Harrison County, owner at point of interconnection AEP, LeBrock 345 kV Substation, fuel Gas, nameplate capacity 510, status DISIS STAGE, request received 3/1/2025."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=32.5449,-94.3674",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A Google Maps pin link at 32.5449, -94.3674. It marks the Harrison County area. The point is a place marker, not a seen site, so accuracy is approximate."
+    }
+   ],
+   "tier": "medium",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2025",
+     "period": "March",
+     "sources": [
+      "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+     ]
+    }
+   ],
+   "not_found": {
+    "Owner(s)": "The queue row names the transmission owner AEP and no project owner. Searched the queue row, the interconnection.fyi listing and news; none names the company.",
+    "Turbine/Engine Technology": "The queue says only fuel type Gas; no turbine type is given in the row or the listing."
+   },
+   "researcher_notes": "SPP request GEN-2024-343 is a thermal gas project in Harrison County with nameplate 510 MW (235 MW injection), connecting at the LeBrock 345 kV substation, AEP as transmission owner, 2024 cluster study, requested March 1, 2025, in service December 1, 2029. No developer is named. The point is the Marshall area, approximate. Queue entry only, so announced.",
+   "action": "Create LeBrock 345 kV GEN-2024-343 power station with the unit row below.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "unknown",
+      "Capacity (MW)": "510.0"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+      ],
+      "Status Data Source": [
+       "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+      ],
+      "Capacity Data Source": [
+       "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The Southwest Power Pool active generation interconnection queue CSV (updated 12/9/2026), row GEN-2024-343: Texas, Harrison County, owner at point of interconnection AEP, LeBrock 345 kV Substation, fuel Gas, nameplate capacity 510, status DISIS STAGE, request received 3/1/2025."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2025",
+       "period": "March",
+       "sources": [
+        "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+       ]
+      }
+     ],
+     "researcher_notes": "Queue row GEN-2024-343: fuel type, status and request date are in the same row."
+    }
+   ],
+   "record_id": "us-tx:new:lebrock-345-kv-gen-2024-343-power-station"
+  },
+  {
+   "plant_name": "Tap Rockhill GEN-2023-059 power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Harrison County",
+    "City": "",
+    "Latitude": "32.5449",
+    "Longitude": "-94.3674",
+    "Location accuracy": "approximate",
+    "Notes": "queue GEN-2023-059"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=32.5449,-94.3674"
+    ],
+    "links": [
+     "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The Southwest Power Pool active generation interconnection queue CSV (updated 12/9/2026), row GEN-2023-059: Texas, Harrison County, owner at point of interconnection AEP, Tap Rockhill to South Shreveport 138 kV line, fuel Solar and reciprocating engine gas hybrid, nameplate capacity None, status IA PENDING, request received 9/11/2023."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=32.5449,-94.3674",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A Google Maps pin link at 32.5449, -94.3674. It marks the Harrison County area. The point is a place marker, not a seen site, so accuracy is approximate."
+    }
+   ],
+   "tier": "medium",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2023",
+     "period": "September",
+     "sources": [
+      "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+     ]
+    }
+   ],
+   "not_found": {
+    "Owner(s)": "The queue row names the transmission owner AEP and no project owner. Searched the queue row, the interconnection.fyi listing and news; none names the company.",
+    "Turbine/Engine Technology": "The queue says only fuel type Gas; no turbine type is given in the row or the listing.",
+    "Capacity (MW)": "The row gives 200 MW for a solar and reciprocating engine hybrid with no split between the two, so no gas megawatts are entered."
+   },
+   "researcher_notes": "SPP request GEN-2023-059 is a 200 MW hybrid of solar and reciprocating engines (listed as Solar and RECIP Gas) in Harrison and Panola counties, tapping AEP's Rockhill to South Shreveport 138 kV line, interconnection agreement pending, requested September 11, 2023, requested in service September 30, 2026. SPP's feasibility study says the solar and gas facilities share one tie line. The split between solar and engines is not given, so no capacity is entered. Only the engine part is a gas plant; the solar part is out of scope. No developer is named. The point is the Marshall area, approximate.",
+   "action": "Create Tap Rockhill GEN-2023-059 power station with the unit row below.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "unknown"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+      ],
+      "Status Data Source": [
+       "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The Southwest Power Pool active generation interconnection queue CSV (updated 12/9/2026), row GEN-2023-059: Texas, Harrison County, owner at point of interconnection AEP, Tap Rockhill to South Shreveport 138 kV line, fuel Solar and reciprocating engine gas hybrid, nameplate capacity None, status IA PENDING, request received 9/11/2023."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2023",
+       "period": "September",
+       "sources": [
+        "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+       ]
+      }
+     ],
+     "researcher_notes": "Queue row GEN-2023-059: fuel type, status and request date are in the same row."
+    }
+   ],
+   "record_id": "us-tx:new:tap-rockhill-gen-2023-059-power-station"
+  },
+  {
+   "plant_name": "Ascend Performance Materials Texas power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Brazoria County",
+    "City": "Alvin",
+    "Latitude": "29.2558",
+    "Longitude": "-95.2103",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Ascend Performance Materials Operations LLC [100%]",
+    "Notes": ""
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Owners Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "links": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The EIA-860M table for October 2026, sheet Operating, plant 10418 Ascend Performance Materials Texas Inc. (Brazoria County)."
+    }
+   ],
+   "tier": "high",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "1993",
+     "period_note": "EIA gives the operating year only in this read.",
+     "sources": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ]
+    }
+   ],
+   "not_found": {
+    "Notes": "The Texas environmental number (RN) was not found for this plant in this task. The commission's document site was down and the Central Registry was not searched for it."
+   },
+   "researcher_notes": "Industrial combined heat and power steam turbines at the Ascend chemical plant, listed in the EIA-860M table at 29.2558, -95.2103 in Brazoria County. Two operating natural gas steam turbines, 6 MW and 46.1 MW, 52.1 MW together, just over the 50 MW threshold. Two small retired gas units (GEN2, GEN3) are not entered. The coordinates are EIA's published point, left approximate. The owner is the EIA entity Ascend Performance Materials; GEM's entity is Ascend Performance Materials Operations LLC, which is used.",
+   "action": "Create Ascend Performance Materials Texas power station with the unit rows below.",
+   "units": [
+    {
+     "unit_name": "GEN1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "steam turbine",
+      "Capacity (MW)": "6",
+      "Start year": "1993"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The EIA-860M table for October 2026, sheet Operating, plant 10418, generator GEN1: natural gas steam turbine, 6 MW nameplate, operating since 1993."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "1993",
+       "period_note": "EIA lists the operating month in its table but the verifier cannot show it; the year is the table's operating year.",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "EIA-860M October 2026, sheet Operating, plant 10418 Ascend Performance Materials Texas Inc., generator GEN1: natural gas steam turbine, 6 MW, operating year 1993."
+    },
+    {
+     "unit_name": "GEN4",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "steam turbine",
+      "Capacity (MW)": "46.1",
+      "Start year": "2000"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The EIA-860M table for October 2026, sheet Operating, plant 10418, generator GEN4: natural gas steam turbine, 46.1 MW nameplate, operating since 2000."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2000",
+       "period_note": "EIA lists the operating month in its table but the verifier cannot show it; the year is the table's operating year.",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "EIA-860M October 2026, sheet Operating, plant 10418 Ascend Performance Materials Texas Inc., generator GEN4: natural gas steam turbine, 46.1 MW, operating year 2000."
+    }
+   ],
+   "record_id": "us-tx:new:ascend-performance-materials-texas-power-station"
+  },
+  {
+   "plant_name": "ExxonMobil Baytown Refinery power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Harris County",
+    "City": "Baytown",
+    "Latitude": "29.753517",
+    "Longitude": "-94.99728",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Exxon Mobil Corp [100%]",
+    "Notes": ""
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Owners Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "links": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The EIA-860M table for October 2026, sheet Operating, plant 10436 ExxonMobil Baytown Refinery (Harris County)."
+    }
+   ],
+   "tier": "high",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "1989",
+     "period_note": "EIA gives the operating year only in this read.",
+     "sources": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ]
+    }
+   ],
+   "not_found": {
+    "Notes": "The Texas environmental number (RN) was not found for this plant in this task. The commission's document site was down and the Central Registry was not searched for it."
+   },
+   "researcher_notes": "Six operating natural gas combustion turbines at the ExxonMobil Baytown refinery, 201.8 MW together, industrial combined heat and power, in the EIA-860M table at 29.7535, -94.9973. GEM's ExxonMobil Baytown power station (L100000402441, GEN4 99 MW and GEN5 164 MW) is 1.3 km away and has different unit names and sizes, so it is treated as the neighbouring olefins complex; a person who knows the site should confirm these are separate EIA plants. A 7.5 MW waste heat steam unit (ST34) and retired units are not entered. EIA's point is left approximate. Owner is the EIA entity Exxon Mobil Refining and Supply Co.; GEM's existing entity Exxon Mobil Corp is used.",
+   "action": "Create ExxonMobil Baytown Refinery power station with the unit rows below.",
+   "units": [
+    {
+     "unit_name": "GT38",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "45.7",
+      "Start year": "1989"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The EIA-860M table for October 2026, sheet Operating, plant 10436, generator GT38: natural gas fired combustion turbine, 45.7 MW nameplate, operating since 1989."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "1989",
+       "period_note": "EIA lists the operating month in its table but the verifier cannot show it; the year is the table's operating year.",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "EIA-860M October 2026, sheet Operating, plant 10436 ExxonMobil Baytown Refinery, generator GT38: natural gas fired combustion turbine, 45.7 MW, operating year 1989."
+    },
+    {
+     "unit_name": "GT41",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "27.6",
+      "Start year": "1977"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The EIA-860M table for October 2026, sheet Operating, plant 10436, generator GT41: natural gas fired combustion turbine, 27.6 MW nameplate, operating since 1977."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "1977",
+       "period_note": "EIA lists the operating month in its table but the verifier cannot show it; the year is the table's operating year.",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "EIA-860M October 2026, sheet Operating, plant 10436 ExxonMobil Baytown Refinery, generator GT41: natural gas fired combustion turbine, 27.6 MW, operating year 1977."
+    },
+    {
+     "unit_name": "GT42",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "27.6",
+      "Start year": "1977"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The EIA-860M table for October 2026, sheet Operating, plant 10436, generator GT42: natural gas fired combustion turbine, 27.6 MW nameplate, operating since 1977."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "1977",
+       "period_note": "EIA lists the operating month in its table but the verifier cannot show it; the year is the table's operating year.",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "EIA-860M October 2026, sheet Operating, plant 10436 ExxonMobil Baytown Refinery, generator GT42: natural gas fired combustion turbine, 27.6 MW, operating year 1977."
+    },
+    {
+     "unit_name": "GT43",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "27.6",
+      "Start year": "1977"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The EIA-860M table for October 2026, sheet Operating, plant 10436, generator GT43: natural gas fired combustion turbine, 27.6 MW nameplate, operating since 1977."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "1977",
+       "period_note": "EIA lists the operating month in its table but the verifier cannot show it; the year is the table's operating year.",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "EIA-860M October 2026, sheet Operating, plant 10436 ExxonMobil Baytown Refinery, generator GT43: natural gas fired combustion turbine, 27.6 MW, operating year 1977."
+    },
+    {
+     "unit_name": "GT44",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "27.6",
+      "Start year": "1977"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The EIA-860M table for October 2026, sheet Operating, plant 10436, generator GT44: natural gas fired combustion turbine, 27.6 MW nameplate, operating since 1977."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "1977",
+       "period_note": "EIA lists the operating month in its table but the verifier cannot show it; the year is the table's operating year.",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "EIA-860M October 2026, sheet Operating, plant 10436 ExxonMobil Baytown Refinery, generator GT44: natural gas fired combustion turbine, 27.6 MW, operating year 1977."
+    },
+    {
+     "unit_name": "GT45",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "45.7",
+      "Start year": "1988"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The EIA-860M table for October 2026, sheet Operating, plant 10436, generator GT45: natural gas fired combustion turbine, 45.7 MW nameplate, operating since 1988."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "1988",
+       "period_note": "EIA lists the operating month in its table but the verifier cannot show it; the year is the table's operating year.",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "EIA-860M October 2026, sheet Operating, plant 10436 ExxonMobil Baytown Refinery, generator GT45: natural gas fired combustion turbine, 45.7 MW, operating year 1988."
+    }
+   ],
+   "record_id": "us-tx:new:exxonmobil-baytown-refinery-power-station"
+  },
+  {
+   "plant_name": "Valero Corpus Christi West Refinery power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Nueces County",
+    "City": "Corpus Christi",
+    "Latitude": "27.8175",
+    "Longitude": "-97.4814",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Valero Refining Co [100%]",
+    "Notes": ""
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Owners Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "links": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The EIA-860M table for October 2026, sheet Operating, plant 50121 Valero Refinery Corpus Christi West (Nueces County)."
+    }
+   ],
+   "tier": "high",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "1983",
+     "period_note": "EIA gives the operating year only in this read.",
+     "sources": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ]
+    }
+   ],
+   "not_found": {
+    "Notes": "The Texas environmental number (RN) was not found for this plant in this task. The commission's document site was down and the Central Registry was not searched for it."
+   },
+   "researcher_notes": "Two operating petroleum coke steam turbines at the Valero Corpus Christi West refinery, 28.6 MW each, 57.2 MW together, in the EIA-860M table. Petroleum coke is a fossil liquid in GEM's fuel list. A 12 MW waste heat unit (PRU) is not entered. No Valero Texas refining entity exists in GEM's entity list under this name (the only match is Valero Refining Company-California), so the owner needs an entity created or matched by a person. Entity note: entity_lookup found only Valero Refining Company-California; the name Valero Refining Co is staged as written.",
+   "action": "Create Valero Corpus Christi West Refinery power station with the unit rows below.",
+   "units": [
+    {
+     "unit_name": "TG1",
+     "fields": {
+      "Fuel": "fossil liquids: petroleum coke",
+      "Status": "operating",
+      "Turbine/Engine Technology": "steam turbine",
+      "Capacity (MW)": "28.6",
+      "Start year": "1983"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The EIA-860M table for October 2026, sheet Operating, plant 50121, generator TG1: petroleum coke steam turbine, 28.6 MW nameplate, operating since 1983."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "1983",
+       "period_note": "EIA lists the operating month in its table but the verifier cannot show it; the year is the table's operating year.",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "EIA-860M October 2026, sheet Operating, plant 50121 Valero Refinery Corpus Christi West, generator TG1: petroleum coke steam turbine, 28.6 MW, operating year 1983."
+    },
+    {
+     "unit_name": "TG2",
+     "fields": {
+      "Fuel": "fossil liquids: petroleum coke",
+      "Status": "operating",
+      "Turbine/Engine Technology": "steam turbine",
+      "Capacity (MW)": "28.6",
+      "Start year": "1983"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The EIA-860M table for October 2026, sheet Operating, plant 50121, generator TG2: petroleum coke steam turbine, 28.6 MW nameplate, operating since 1983."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "1983",
+       "period_note": "EIA lists the operating month in its table but the verifier cannot show it; the year is the table's operating year.",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "EIA-860M October 2026, sheet Operating, plant 50121 Valero Refinery Corpus Christi West, generator TG2: petroleum coke steam turbine, 28.6 MW, operating year 1983."
+    }
+   ],
+   "record_id": "us-tx:new:valero-corpus-christi-west-refinery-power-station"
+  },
+  {
+   "plant_name": "Union Carbide Seadrift Cogen power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Calhoun County",
+    "City": "Seadrift",
+    "Latitude": "28.5105",
+    "Longitude": "-96.7706",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Union Carbide [100%]",
+    "Notes": ""
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Owners Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "links": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The EIA-860M table for October 2026, sheet Operating, plant 50150 Union Carbide Seadrift Cogen (Calhoun County)."
+    }
+   ],
+   "tier": "high",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "1964",
+     "period_note": "EIA gives the operating year only in this read.",
+     "sources": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ]
+    }
+   ],
+   "not_found": {
+    "Notes": "The Texas environmental number (RN) was not found for this plant in this task. The commission's document site was down and the Central Registry was not searched for it."
+   },
+   "researcher_notes": "Seven operating natural gas turbines and steam turbines at the Union Carbide Seadrift plant, 162 MW, in the EIA-860M table. A further 6 MW steam turbine, GEN7, is listed as out of service and not expected to return in the next calendar year; it is not entered because no date for that is known. The EIA-860M plant total is 168 MW. Owner is the EIA entity Union Carbide Corp-Seadrift; GEM's entity Union Carbide is used.",
+   "action": "Create Union Carbide Seadrift Cogen power station with the unit rows below.",
+   "units": [
+    {
+     "unit_name": "GE10",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "steam turbine",
+      "Capacity (MW)": "15",
+      "Start year": "1964"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The EIA-860M table for October 2026, sheet Operating, plant 50150, generator GE10: natural gas steam turbine, 15 MW nameplate, operating since 1964."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "1964",
+       "period_note": "EIA lists the operating month in its table but the verifier cannot show it; the year is the table's operating year.",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "EIA-860M October 2026, sheet Operating, plant 50150 Union Carbide Seadrift Cogen, generator GE10: natural gas steam turbine, 15 MW, operating year 1964."
+    },
+    {
+     "unit_name": "GE11",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "35",
+      "Start year": "2000"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The EIA-860M table for October 2026, sheet Operating, plant 50150, generator GE11: natural gas fired combustion turbine, 35 MW nameplate, operating since 2000."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2000",
+       "period_note": "EIA lists the operating month in its table but the verifier cannot show it; the year is the table's operating year.",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "EIA-860M October 2026, sheet Operating, plant 50150 Union Carbide Seadrift Cogen, generator GE11: natural gas fired combustion turbine, 35 MW, operating year 2000."
+    },
+    {
+     "unit_name": "GEN5",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "steam turbine",
+      "Capacity (MW)": "15",
+      "Start year": "1987"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The EIA-860M table for October 2026, sheet Operating, plant 50150, generator GEN5: natural gas steam turbine, 15 MW nameplate, operating since 1987."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "1987",
+       "period_note": "EIA lists the operating month in its table but the verifier cannot show it; the year is the table's operating year.",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "EIA-860M October 2026, sheet Operating, plant 50150 Union Carbide Seadrift Cogen, generator GEN5: natural gas steam turbine, 15 MW, operating year 1987."
+    },
+    {
+     "unit_name": "GEN6",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "35",
+      "Start year": "1987"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The EIA-860M table for October 2026, sheet Operating, plant 50150, generator GEN6: natural gas fired combustion turbine, 35 MW nameplate, operating since 1987."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "1987",
+       "period_note": "EIA lists the operating month in its table but the verifier cannot show it; the year is the table's operating year.",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "EIA-860M October 2026, sheet Operating, plant 50150 Union Carbide Seadrift Cogen, generator GEN6: natural gas fired combustion turbine, 35 MW, operating year 1987."
+    },
+    {
+     "unit_name": "GEN8",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "35",
+      "Start year": "1987"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The EIA-860M table for October 2026, sheet Operating, plant 50150, generator GEN8: natural gas fired combustion turbine, 35 MW nameplate, operating since 1987."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "1987",
+       "period_note": "EIA lists the operating month in its table but the verifier cannot show it; the year is the table's operating year.",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "EIA-860M October 2026, sheet Operating, plant 50150 Union Carbide Seadrift Cogen, generator GEN8: natural gas fired combustion turbine, 35 MW, operating year 1987."
+    },
+    {
+     "unit_name": "GEN9",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "steam turbine",
+      "Capacity (MW)": "15",
+      "Start year": "1987"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The EIA-860M table for October 2026, sheet Operating, plant 50150, generator GEN9: natural gas steam turbine, 15 MW nameplate, operating since 1987."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "1987",
+       "period_note": "EIA lists the operating month in its table but the verifier cannot show it; the year is the table's operating year.",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "EIA-860M October 2026, sheet Operating, plant 50150 Union Carbide Seadrift Cogen, generator GEN9: natural gas steam turbine, 15 MW, operating year 1987."
+    },
+    {
+     "unit_name": "IGT",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "12",
+      "Start year": "1969"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The EIA-860M table for October 2026, sheet Operating, plant 50150, generator IGT: natural gas fired combustion turbine, 12 MW nameplate, operating since 1969."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "1969",
+       "period_note": "EIA lists the operating month in its table but the verifier cannot show it; the year is the table's operating year.",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "EIA-860M October 2026, sheet Operating, plant 50150 Union Carbide Seadrift Cogen, generator IGT: natural gas fired combustion turbine, 12 MW, operating year 1969."
+    }
+   ],
+   "record_id": "us-tx:new:union-carbide-seadrift-cogen-power-station"
+  },
+  {
+   "plant_name": "JCO Oxides Olefins Plant power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Jefferson County",
+    "City": "Port Neches",
+    "Latitude": "29.963502",
+    "Longitude": "-93.92974",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Indorama Ventures [100%]",
+    "Notes": ""
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Owners Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "links": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The EIA-860M table for October 2026, sheet Operating, plant 54637 JCO Oxides Olefins Plant (Jefferson County)."
+    }
+   ],
+   "tier": "high",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "1992",
+     "period_note": "EIA gives the operating year only in this read.",
+     "sources": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ]
+    }
+   ],
+   "not_found": {
+    "Notes": "The Texas environmental number (RN) was not found for this plant in this task. The commission's document site was down and the Central Registry was not searched for it."
+   },
+   "researcher_notes": "Two operating natural gas combustion turbines at the JCO Oxides Olefins Plant, 36.9 MW each, 73.8 MW, in the EIA-860M table, owned by the EIA entity Indorama Ventures. Industrial combined heat and power. Entity note: Indorama Ventures exists in the entity system; the exact US entity name was not confirmed.",
+   "action": "Create JCO Oxides Olefins Plant power station with the unit rows below.",
+   "units": [
+    {
+     "unit_name": "GCG1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "36.9",
+      "Start year": "1992"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The EIA-860M table for October 2026, sheet Operating, plant 54637, generator GCG1: natural gas fired combustion turbine, 36.9 MW nameplate, operating since 1992."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "1992",
+       "period_note": "EIA lists the operating month in its table but the verifier cannot show it; the year is the table's operating year.",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "EIA-860M October 2026, sheet Operating, plant 54637 JCO Oxides Olefins Plant, generator GCG1: natural gas fired combustion turbine, 36.9 MW, operating year 1992."
+    },
+    {
+     "unit_name": "GCG2",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "36.9",
+      "Start year": "1992"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The EIA-860M table for October 2026, sheet Operating, plant 54637, generator GCG2: natural gas fired combustion turbine, 36.9 MW nameplate, operating since 1992."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "1992",
+       "period_note": "EIA lists the operating month in its table but the verifier cannot show it; the year is the table's operating year.",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "EIA-860M October 2026, sheet Operating, plant 54637 JCO Oxides Olefins Plant, generator GCG2: natural gas fired combustion turbine, 36.9 MW, operating year 1992."
+    }
+   ],
+   "record_id": "us-tx:new:jco-oxides-olefins-plant-power-station"
+  },
+  {
+   "plant_name": "NAFTA Region Olefins Complex Cogen power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Jefferson County",
+    "City": "Port Arthur",
+    "Latitude": "29.954321",
+    "Longitude": "-93.88359",
+    "Location accuracy": "approximate",
+    "Owner(s)": "BASF (US) Corp [100%]",
+    "Notes": ""
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Owners Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "links": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The EIA-860M table for October 2026, sheet Operating, plant 55122 NAFTA Region Olefins Complex Cogen Fac (Jefferson County)."
+    }
+   ],
+   "tier": "high",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "2001",
+     "period_note": "EIA gives the operating year only in this read.",
+     "sources": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ]
+    }
+   ],
+   "not_found": {
+    "Notes": "The Texas environmental number (RN) was not found for this plant in this task. The commission's document site was down and the Central Registry was not searched for it."
+   },
+   "researcher_notes": "Two operating natural gas combustion turbines at the NAFTA Region Olefins Complex, 41.6 MW each, 83.2 MW, in the EIA-860M table, owned by the EIA entity BASF Corp. Industrial combined heat and power. GEM's entity BASF (US) Corp is used for BASF Corp.",
+   "action": "Create NAFTA Region Olefins Complex Cogen power station with the unit rows below.",
+   "units": [
+    {
+     "unit_name": "UN1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "41.6",
+      "Start year": "2001"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The EIA-860M table for October 2026, sheet Operating, plant 55122, generator UN1: natural gas fired combustion turbine, 41.6 MW nameplate, operating since 2001."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2001",
+       "period_note": "EIA lists the operating month in its table but the verifier cannot show it; the year is the table's operating year.",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "EIA-860M October 2026, sheet Operating, plant 55122 NAFTA Region Olefins Complex Cogen Fac, generator UN1: natural gas fired combustion turbine, 41.6 MW, operating year 2001."
+    },
+    {
+     "unit_name": "UN2",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "41.6",
+      "Start year": "2001"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The EIA-860M table for October 2026, sheet Operating, plant 55122, generator UN2: natural gas fired combustion turbine, 41.6 MW nameplate, operating since 2001."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2001",
+       "period_note": "EIA lists the operating month in its table but the verifier cannot show it; the year is the table's operating year.",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "EIA-860M October 2026, sheet Operating, plant 55122 NAFTA Region Olefins Complex Cogen Fac, generator UN2: natural gas fired combustion turbine, 41.6 MW, operating year 2001."
+    }
+   ],
+   "record_id": "us-tx:new:nafta-region-olefins-complex-cogen-power-station"
+  },
+  {
+   "plant_name": "Frontera Energy Center",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Hidalgo County",
+    "City": "Mission",
+    "Latitude": "26.208",
+    "Longitude": "-98.3992",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Frontera Generation [100%]",
+    "Notes": ""
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Owners Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "links": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The EIA-860M table for October 2026, sheet Operating, plant 55098 Frontera Energy Center (Hidalgo County)."
+    }
+   ],
+   "tier": "high",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "1999",
+     "period_note": "EIA gives the operating year only in this read.",
+     "sources": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ]
+    }
+   ],
+   "not_found": {
+    "Notes": "The Texas environmental number (RN) was not found for this plant in this task. The commission's document site was down and the Central Registry was not searched for it."
+   },
+   "researcher_notes": "Frontera Energy Center in Hidalgo County: three generators listed in the EIA-860M table as natural gas fired combined cycle, 172, 172 and 185 MW, 529 MW, operating since 1999 and 2000, owned by Frontera Generation Limited Partnership. EIA lists three rows; the manual says a combined cycle block is one unit, so a person should merge them if they form one block. GEM's entity name is Frontera Generation (entity id 100002013752).",
+   "action": "Create Frontera Energy Center with the unit rows below.",
+   "units": [
+    {
+     "unit_name": "GEN1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "combined cycle",
+      "Capacity (MW)": "172",
+      "Start year": "1999"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The EIA-860M table for October 2026, sheet Operating, plant 55098, generator GEN1: natural gas fired combined cycle, 172 MW nameplate, operating since 1999."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "1999",
+       "period_note": "EIA lists the operating month in its table but the verifier cannot show it; the year is the table's operating year.",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "EIA-860M October 2026, sheet Operating, plant 55098 Frontera Energy Center, generator GEN1: natural gas fired combined cycle, 172 MW, operating year 1999."
+    },
+    {
+     "unit_name": "GEN2",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "combined cycle",
+      "Capacity (MW)": "172",
+      "Start year": "1999"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The EIA-860M table for October 2026, sheet Operating, plant 55098, generator GEN2: natural gas fired combined cycle, 172 MW nameplate, operating since 1999."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "1999",
+       "period_note": "EIA lists the operating month in its table but the verifier cannot show it; the year is the table's operating year.",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "EIA-860M October 2026, sheet Operating, plant 55098 Frontera Energy Center, generator GEN2: natural gas fired combined cycle, 172 MW, operating year 1999."
+    },
+    {
+     "unit_name": "GEN3",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "combined cycle",
+      "Capacity (MW)": "185",
+      "Start year": "2000"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The EIA-860M table for October 2026, sheet Operating, plant 55098, generator GEN3: natural gas fired combined cycle, 185 MW nameplate, operating since 2000."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2000",
+       "period_note": "EIA lists the operating month in its table but the verifier cannot show it; the year is the table's operating year.",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "EIA-860M October 2026, sheet Operating, plant 55098 Frontera Energy Center, generator GEN3: natural gas fired combined cycle, 185 MW, operating year 2000."
+    }
+   ],
+   "record_id": "us-tx:new:frontera-energy-center"
+  },
+  {
+   "plant_name": "Port Arthur LNG terminal power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Jefferson County",
+    "City": "Port Arthur",
+    "Latitude": "29.8116634",
+    "Longitude": "-93.9596288",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Port Arthur LNG LLC [100%]",
+    "Other Name(s)": "Port Arthur LNG Phase 1 onsite power"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=29.8116634,-93.9596288"
+    ],
+    "Owners Data Source": [
+     "https://www.ferc.gov/sites/default/files/2020-04/C-3.pdf"
+    ],
+    "links": [
+     "https://www.ferc.gov/sites/default/files/2020-04/C-3.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.ferc.gov/sites/default/files/2020-04/C-3.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A FERC document (C-3, 2020) describing the Port Arthur Liquefaction Project lists onsite gas-turbine generators with a generating capacity of 240 megawatts."
+    },
+    {
+     "url": "https://www.ogj.com/pipelines-transportation/lng/article/14299323/ferc-approves-port-arthur-lng-phase-2-other-natural-gas-projects",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "An Oil and Gas Journal article says Port Arthur LNG Trains 1 and 2 (Phase 1) are under construction and expected to finish in 2027 and 2028."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=29.8116634,-93.9596288",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A Google Maps pin link at 29.8116634, -93.9596288. It marks the Port Arthur LNG terminal point from the LNG team's tracker. The point is a place marker, not a seen site, so accuracy is approximate."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    6,
+    44
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "construction",
+     "year": "2026",
+     "period": "December",
+     "sources": [
+      "https://www.ogj.com/pipelines-transportation/lng/article/14299323/ferc-approves-port-arthur-lng-phase-2-other-natural-gas-projects"
+     ]
+    }
+   ],
+   "not_found": {
+    "Turbine/Engine Technology": "Searched the FERC document and news. They say gas-turbine generators and no model. The type is entered as gas turbine from that wording.",
+    "Start year": "Phase 1 trains are expected in 2027 and 2028 per the article; no source gives the start year of the power fleet itself."
+   },
+   "researcher_notes": "FERC's description of the Port Arthur Liquefaction Project lists onsite gas-turbine generators of 240 MW for the site's own power, separate from the Frame 7 turbines that drive the refrigerant compressors, which are mechanical drive and not counted. The Oil and Gas Journal says Phase 1 is under construction, so the generators are entered as construction. FERC's number is the 2020 proposal, and no later as-built figure was found. The owner entered is the project company Port Arthur LNG LLC named in the FERC record; the LNG tracker lists Sempra and KKR as owners of the terminal.",
+   "action": "Create the Port Arthur LNG terminal power station with the unit row below.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "construction",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "240.0",
+      "Captive industry use": "power",
+      "Captive industry type": "LNG liquefaction",
+      "Captive non-industry use": "none"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.ferc.gov/sites/default/files/2020-04/C-3.pdf"
+      ],
+      "Status Data Source": [
+       "https://www.ogj.com/pipelines-transportation/lng/article/14299323/ferc-approves-port-arthur-lng-phase-2-other-natural-gas-projects"
+      ],
+      "Capacity Data Source": [
+       "https://www.ferc.gov/sites/default/files/2020-04/C-3.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.ferc.gov/sites/default/files/2020-04/C-3.pdf"
+      ],
+      "Captive Data Source": [
+       "https://www.ferc.gov/sites/default/files/2020-04/C-3.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.ferc.gov/sites/default/files/2020-04/C-3.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "A FERC document (C-3, 2020) describing the Port Arthur Liquefaction Project lists onsite gas-turbine generators with a generating capacity of 240 megawatts."
+      },
+      {
+       "url": "https://www.ogj.com/pipelines-transportation/lng/article/14299323/ferc-approves-port-arthur-lng-phase-2-other-natural-gas-projects",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "An Oil and Gas Journal article says Port Arthur LNG Trains 1 and 2 (Phase 1) are under construction and expected to finish in 2027 and 2028."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "construction",
+       "year": "2026",
+       "period": "December",
+       "sources": [
+        "https://www.ogj.com/pipelines-transportation/lng/article/14299323/ferc-approves-port-arthur-lng-phase-2-other-natural-gas-projects"
+       ]
+      }
+     ],
+     "researcher_notes": "FERC document page text: onsite, gas-turbine generators with a generating capacity of 240 megawatts. Construction is the OGJ sentence on Phase 1."
+    }
+   ],
+   "record_id": "us-tx:new:port-arthur-lng-terminal-power-station",
+   "captive_lng": true
+  },
+  {
+   "plant_name": "ST LNG FLNG terminal power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Matagorda County",
+    "City": "",
+    "Latitude": "28.4017159",
+    "Longitude": "-95.8284171",
+    "Location accuracy": "approximate",
+    "Owner(s)": "ST LNG LLC [100%]",
+    "Other Name(s)": "ST LNG Deepwater Port"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=28.4017159,-95.8284171"
+    ],
+    "Owners Data Source": [
+     "https://downloads.regulations.gov/MARAD-2025-0096-0001/attachment_1.pdf"
+    ],
+    "links": [
+     "https://downloads.regulations.gov/MARAD-2025-0096-0001/attachment_1.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://downloads.regulations.gov/MARAD-2025-0096-0001/attachment_1.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "ST LNG Deepwater Port License Application Volume I, section 19.6.4: power generation at the deepwater port would consist of four gas-fired Baker Hughes NovaLT16 turbines per phase, four phases, no grid connection."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=28.4017159,-95.8284171",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A Google Maps pin link at 28.4017159, -95.8284171. It marks the offshore deepwater port point from the LNG team's tracker. The point is a place marker, not a seen site, so accuracy is approximate."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    6,
+    44
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2025",
+     "period_note": "The licence application is undated in the pages read; the docket number MARAD-2025-0096 places it in 2025.",
+     "sources": [
+      "https://downloads.regulations.gov/MARAD-2025-0096-0001/attachment_1.pdf"
+     ]
+    }
+   ],
+   "not_found": {
+    "Capacity (MW)": "The application gives the turbine model (Baker Hughes NovaLT16) and counts but no megawatts. The LNG team's sheet gives 16.9 MW each, 270.4 MW in total; that figure was not found in the application.",
+    "Start year": "Searched the application's phase text. No start year given.",
+    "City": "The site is offshore in the Gulf, about 28.40 north, 95.83 west, in federal waters off Matagorda County, so no city applies."
+   },
+   "researcher_notes": "ST LNG LLC applied to the Maritime Administration in 2025 for a deepwater port licence off Texas. Section 19.6.4 of Volume I says power would come from four gas-fired Baker Hughes NovaLT16 turbines per phase, four phases, and the facility would have no connection to the grid. That is 16 turbines. The application gives no megawatts; the LNG team's sheet says 16.9 MW each, 270.4 MW. The eight Siemens turbines that drive the compressors are mechanical drive and are not counted. The plant is offshore, so the county is the nearest coastal county and may need a person's call.",
+   "action": "Create the ST LNG FLNG terminal power station with the unit row below.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "gas turbine",
+      "Number Of Engines": "16",
+      "Captive industry use": "power",
+      "Captive industry type": "LNG liquefaction",
+      "Captive non-industry use": "none"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://downloads.regulations.gov/MARAD-2025-0096-0001/attachment_1.pdf"
+      ],
+      "Status Data Source": [
+       "https://downloads.regulations.gov/MARAD-2025-0096-0001/attachment_1.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://downloads.regulations.gov/MARAD-2025-0096-0001/attachment_1.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://downloads.regulations.gov/MARAD-2025-0096-0001/attachment_1.pdf"
+      ],
+      "Captive Data Source": [
+       "https://downloads.regulations.gov/MARAD-2025-0096-0001/attachment_1.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://downloads.regulations.gov/MARAD-2025-0096-0001/attachment_1.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "ST LNG Deepwater Port License Application Volume I, section 19.6.4: power generation at the deepwater port would consist of four gas-fired Baker Hughes NovaLT16 turbines per phase, four phases, no grid connection."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2025",
+       "period_note": "Application undated in the pages read; docket number places it in 2025.",
+       "sources": [
+        "https://downloads.regulations.gov/MARAD-2025-0096-0001/attachment_1.pdf"
+       ]
+      }
+     ],
+     "researcher_notes": "Section 19.6.4 of Volume I: four gas-fired Baker Hughes NovaLT16 per phase; the phase table shows four phases."
+    }
+   ],
+   "record_id": "us-tx:new:st-lng-flng-terminal-power-station",
+   "captive_lng": true
+  }
+ ],
+ "newunits": [
+  {
+   "gem_plant_id": "L100001063901",
+   "plant_name": "Power Lane Steam Plant",
+   "unit_name": "EP",
+   "fields": {
+    "Fuel": "fossil gas: natural gas",
+    "Status": "operating",
+    "Turbine/Engine Technology": "internal combustion",
+    "Capacity (MW)": "8.4",
+    "Start year": "2010"
+   },
+   "refs": {
+    "Fuel Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Status Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Capacity Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Turbine/Engine Technology Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Start Year Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The EIA-860M table for October 2026, sheet Operating, plant 4195 Powerlane Plant, Hunt County, generator EP: natural gas internal combustion engine, 8.4 MW nameplate, operating since 2010, City of Greenville."
+    }
+   ],
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "2010",
+     "period_note": "EIA gives the operating year in this read.",
+     "sources": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ]
+    }
+   ],
+   "not_found": {},
+   "researcher_notes": "EIA-860M October 2026, sheet Operating, plant 4195 Powerlane Plant, generator EP, natural gas internal combustion engine, 8.4 MW, operating 2010, owner City of Greenville. GEM's Power Lane Steam Plant holds only the new 11-engine project (105.6 MW, pre-construction); these older operating units at the same point are not in GEM. The units total 112.2 MW with the three engines. The fuel for ST2 and ST3 is EIA's distillate fuel oil code, written as fuel oil."
+  },
+  {
+   "gem_plant_id": "L100001063901",
+   "plant_name": "Power Lane Steam Plant",
+   "unit_name": "EP2",
+   "fields": {
+    "Fuel": "fossil gas: natural gas",
+    "Status": "operating",
+    "Turbine/Engine Technology": "internal combustion",
+    "Capacity (MW)": "8.4",
+    "Start year": "2010"
+   },
+   "refs": {
+    "Fuel Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Status Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Capacity Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Turbine/Engine Technology Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Start Year Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The EIA-860M table for October 2026, sheet Operating, plant 4195 Powerlane Plant, Hunt County, generator EP2: natural gas internal combustion engine, 8.4 MW nameplate, operating since 2010, City of Greenville."
+    }
+   ],
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "2010",
+     "period_note": "EIA gives the operating year in this read.",
+     "sources": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ]
+    }
+   ],
+   "not_found": {},
+   "researcher_notes": "EIA-860M October 2026, sheet Operating, plant 4195 Powerlane Plant, generator EP2, natural gas internal combustion engine, 8.4 MW, operating 2010, owner City of Greenville. GEM's Power Lane Steam Plant holds only the new 11-engine project (105.6 MW, pre-construction); these older operating units at the same point are not in GEM. The units total 112.2 MW with the three engines. The fuel for ST2 and ST3 is EIA's distillate fuel oil code, written as fuel oil."
+  },
+  {
+   "gem_plant_id": "L100001063901",
+   "plant_name": "Power Lane Steam Plant",
+   "unit_name": "EP3",
+   "fields": {
+    "Fuel": "fossil gas: natural gas",
+    "Status": "operating",
+    "Turbine/Engine Technology": "internal combustion",
+    "Capacity (MW)": "8.4",
+    "Start year": "2010"
+   },
+   "refs": {
+    "Fuel Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Status Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Capacity Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Turbine/Engine Technology Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Start Year Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The EIA-860M table for October 2026, sheet Operating, plant 4195 Powerlane Plant, Hunt County, generator EP3: natural gas internal combustion engine, 8.4 MW nameplate, operating since 2010, City of Greenville."
+    }
+   ],
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "2010",
+     "period_note": "EIA gives the operating year in this read.",
+     "sources": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ]
+    }
+   ],
+   "not_found": {},
+   "researcher_notes": "EIA-860M October 2026, sheet Operating, plant 4195 Powerlane Plant, generator EP3, natural gas internal combustion engine, 8.4 MW, operating 2010, owner City of Greenville. GEM's Power Lane Steam Plant holds only the new 11-engine project (105.6 MW, pre-construction); these older operating units at the same point are not in GEM. The units total 112.2 MW with the three engines. The fuel for ST2 and ST3 is EIA's distillate fuel oil code, written as fuel oil."
+  },
+  {
+   "gem_plant_id": "L100001063901",
+   "plant_name": "Power Lane Steam Plant",
+   "unit_name": "ST1",
+   "fields": {
+    "Fuel": "fossil gas: natural gas",
+    "Status": "operating",
+    "Turbine/Engine Technology": "steam turbine",
+    "Capacity (MW)": "18.8",
+    "Start year": "1966"
+   },
+   "refs": {
+    "Fuel Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Status Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Capacity Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Turbine/Engine Technology Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Start Year Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The EIA-860M table for October 2026, sheet Operating, plant 4195 Powerlane Plant, Hunt County, generator ST1: natural gas steam turbine, 18.8 MW nameplate, operating since 1966, City of Greenville."
+    }
+   ],
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "1966",
+     "period_note": "EIA gives the operating year in this read.",
+     "sources": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ]
+    }
+   ],
+   "not_found": {},
+   "researcher_notes": "EIA-860M October 2026, sheet Operating, plant 4195 Powerlane Plant, generator ST1, natural gas steam turbine, 18.8 MW, operating 1966, owner City of Greenville. GEM's Power Lane Steam Plant holds only the new 11-engine project (105.6 MW, pre-construction); these older operating units at the same point are not in GEM. The units total 112.2 MW with the three engines. The fuel for ST2 and ST3 is EIA's distillate fuel oil code, written as fuel oil."
+  },
+  {
+   "gem_plant_id": "L100001063901",
+   "plant_name": "Power Lane Steam Plant",
+   "unit_name": "ST2",
+   "fields": {
+    "Fuel": "fossil liquids: fuel oil",
+    "Status": "operating",
+    "Turbine/Engine Technology": "steam turbine",
+    "Capacity (MW)": "25",
+    "Start year": "1967"
+   },
+   "refs": {
+    "Fuel Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Status Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Capacity Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Turbine/Engine Technology Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Start Year Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The EIA-860M table for October 2026, sheet Operating, plant 4195 Powerlane Plant, Hunt County, generator ST2: petroleum liquids steam turbine, 25 MW nameplate, operating since 1967, City of Greenville."
+    }
+   ],
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "1967",
+     "period_note": "EIA gives the operating year in this read.",
+     "sources": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ]
+    }
+   ],
+   "not_found": {},
+   "researcher_notes": "EIA-860M October 2026, sheet Operating, plant 4195 Powerlane Plant, generator ST2, petroleum liquids steam turbine, 25 MW, operating 1967, owner City of Greenville. GEM's Power Lane Steam Plant holds only the new 11-engine project (105.6 MW, pre-construction); these older operating units at the same point are not in GEM. The units total 112.2 MW with the three engines. The fuel for ST2 and ST3 is EIA's distillate fuel oil code, written as fuel oil."
+  },
+  {
+   "gem_plant_id": "L100001063901",
+   "plant_name": "Power Lane Steam Plant",
+   "unit_name": "ST3",
+   "fields": {
+    "Fuel": "fossil liquids: fuel oil",
+    "Status": "operating",
+    "Turbine/Engine Technology": "steam turbine",
+    "Capacity (MW)": "43.2",
+    "Start year": "1978"
+   },
+   "refs": {
+    "Fuel Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Status Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Capacity Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Turbine/Engine Technology Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Start Year Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The EIA-860M table for October 2026, sheet Operating, plant 4195 Powerlane Plant, Hunt County, generator ST3: petroleum liquids steam turbine, 43.2 MW nameplate, operating since 1978, City of Greenville."
+    }
+   ],
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "1978",
+     "period_note": "EIA gives the operating year in this read.",
+     "sources": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ]
+    }
+   ],
+   "not_found": {},
+   "researcher_notes": "EIA-860M October 2026, sheet Operating, plant 4195 Powerlane Plant, generator ST3, petroleum liquids steam turbine, 43.2 MW, operating 1978, owner City of Greenville. GEM's Power Lane Steam Plant holds only the new 11-engine project (105.6 MW, pre-construction); these older operating units at the same point are not in GEM. The units total 112.2 MW with the three engines. The fuel for ST2 and ST3 is EIA's distillate fuel oil code, written as fuel oil."
+  }
+ ],
+ "monitor": [
+  {
+   "plant_name": "Corpus Christi LNG terminal power station",
+   "gem_plant_id": "",
+   "watch_case": "drive_or_storage",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Corpus Christi Liquefaction LLC",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://www.cheniere.com/about/where-we-work/ccl"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.cheniere.com/about/where-we-work/ccl",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A page about the Corpus Christi terminal's main liquefaction turbines, read for generator sets. It describes compressor drive turbines and names no electric generator sets."
+    }
+   ],
+   "researcher_notes": "LNG terminal T100000130216. The sheet's basis is the 18 mechanical compressor drivers (GE LM2500+G4 and Baker Hughes PGT25+G4). Stage 3 uses motor-driven compressors. No generator sets were found in the sources read, and no air permit for power generators was found. Freeport LNG's pretreatment generator is already in GEM as Freeport Pretreatment Facility power station (L100000401960, 87 MW). Recheck when an air permit or the LNG team's sheet names generator sets at this terminal."
+  },
+  {
+   "plant_name": "Golden Pass LNG terminal power station",
+   "gem_plant_id": "",
+   "watch_case": "drive_or_storage",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Golden Pass LNG Terminal",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://www.bakerhughes.com/company/news/baker-hughes-ge-company-supply-turbomachinery-equipment-golden-pass-lng-export"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.bakerhughes.com/company/news/baker-hughes-ge-company-supply-turbomachinery-equipment-golden-pass-lng-export",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A page about the Golden Pass terminal's main liquefaction turbines, read for generator sets. It describes compressor drive turbines and names no electric generator sets."
+    }
+   ],
+   "researcher_notes": "LNG terminal T100000130227. The sheet's basis is six Frame 7EA turbines that drive compressors. No electric generator sets were found in the releases or other sources read. Freeport LNG's pretreatment generator is already in GEM as Freeport Pretreatment Facility power station (L100000401960, 87 MW). Recheck when an air permit or the LNG team's sheet names generator sets at this terminal."
+  },
+  {
+   "plant_name": "Rio Grande LNG terminal power station",
+   "gem_plant_id": "",
+   "watch_case": "drive_or_storage",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Rio Grande LNG LLC",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://www.lngindustry.com/liquefaction/15092025/baker-hughes-to-supply-main-liquefaction-equipment-for-rio-grande-lng-expansion/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.lngindustry.com/liquefaction/15092025/baker-hughes-to-supply-main-liquefaction-equipment-for-rio-grande-lng-expansion/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A page about the Rio Grande terminal's main liquefaction turbines, read for generator sets. It describes compressor drive turbines and names no electric generator sets."
+    }
+   ],
+   "researcher_notes": "LNG terminal T100000130239. The sheet's basis is Frame 7 turbines coupled to compressors. Searches of the NextDecade and Baker Hughes releases found no on-site generator sets. Freeport LNG's pretreatment generator is already in GEM as Freeport Pretreatment Facility power station (L100000401960, 87 MW). Recheck when an air permit or the LNG team's sheet names generator sets at this terminal."
+  }
+ ],
+ "qa": [
+  {
+   "gem_plant_id": "L100001043027",
+   "plant_name": "Permian Power power station",
+   "concern_type": "Capacity (MW)",
+   "question": "Should units 1 and 2 at Permian Power be 440 MW each and under construction, and is the owner of CT1 to CT5 Permian Power I LLC?",
+   "finding": "The EIA-860M table for October 2026 lists Vast Sands Power (plant 69689, Permian Power I LLC) with two 440 MW turbines under construction for 2027, while GEM shows units 1 and 2 at 417 MW, pre-construction. The same table lists the older five 89.4 MW turbines CT1 to CT5 under plant 3494 Permian Basin owned by Luminant Generation Company LLC, not Permian Power I LLC.",
+   "recommendation": "Check the owner of CT1 to CT5 and correct it to Luminant Generation Company LLC if a second document agrees. Change units 1 and 2 to 440 MW and construction only when a second independent source confirms the status and size.",
+   "researcher_notes": "EIA-860M October 2026, sheet Planned, plant 69689 generators CT11 and CT12, 440 MW each, under construction, 2027; sheet Operating, plant 3494 generators CT1 to CT5, entity Luminant Generation Company LLC.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "EIA-860M October 2026, sheet Planned, plant 69689 Vast Sands Power, generators CT11 and CT12, 440 MW each, under construction, planned 2027."
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "sources": {
+   "queues-spp": {
+    "status": "searched",
+    "how": "Opened the SPP active queue CSV (open GET, last updated 12/9/2026, 1,018 rows) and read the row for every Texas key, plus the ERAS-2025-016 draft study and the GEN-2023-059 study.",
+    "found": "11 keys answered: 3 new announced adds, 1 already in GEM with a status note, 5 matched to GEM plants, 2 updates to ELK4.",
+    "read": [
+     "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+     "https://opsportal.spp.org/documents/studies/files/2025_Generation_Studies/ERAS-2025-016%20FS%20-%20Draft%20-%20combined.pdf",
+     "https://opsportal.spp.org/documents/studies/files/2023_Generation_Studies/GEN-2023-059%20FS%20-%20Draft.pdf"
+    ],
+    "date": "2026-12-11"
+   },
+   "queues-miso": {
+    "status": "searched",
+    "how": "Opened the MISO queue JSON (open GET, 4,124 projects) and read the full record of each of the 17 Texas keys.",
+    "found": "14 Entergy Texas rows have no fuel, county or point of interconnection published; R5099 has no fuel or size; J1834 and R1003 are matched to GEM plants at Sabine.",
+    "read": [
+     "https://www.misoenergy.org/api/giqueue/getprojects"
+    ],
+    "date": "2026-12-11"
+   },
+   "queues-epe": {
+    "status": "searched",
+    "how": "Read the whole El Paso Electric active queue PDF.",
+    "found": "Three El Paso County gas requests (3,000, 516.8 and 1,033.6 MW), all filed March 2026, none in GEM; added at announced.",
+    "read": [
+     "https://www.epelectric.com/el-paso-electric/uploads/epes-interconnection-queue-active.pdf"
+    ],
+    "date": "2026-12-11"
+   }
+  },
+  "queues": {
+   "market EPE Q26-LG-3-26-4": {
+    "decision": "add",
+    "record_id": "us-tx:new:pc3000g-power-station",
+    "plant_id": "",
+    "evidence": "Read the whole El Paso Electric active queue PDF (110 lines, 2019 to 2026 clusters). Row Q26-LG-3-26-4, PC3000G, gas, 3,000 MW, El Paso County, is not in GEM. Added at announced."
+   },
+   "market EPE Q26-LG-3-30": {
+    "decision": "add",
+    "record_id": "us-tx:new:ot516g-power-station",
+    "plant_id": "",
+    "evidence": "Read the whole El Paso Electric active queue PDF (110 lines, 2019 to 2026 clusters). Row Q26-LG-3-30, Ot516G, gas, 516.8 MW, El Paso County, is not in GEM. Added at announced."
+   },
+   "market EPE Q26-LG-3-31": {
+    "decision": "add",
+    "record_id": "us-tx:new:pc1033g-power-station",
+    "plant_id": "",
+    "evidence": "Read the whole El Paso Electric active queue PDF (110 lines, 2019 to 2026 clusters). Row Q26-LG-3-31, PC1033G, gas, 1,033.6 MW, El Paso County, is not in GEM. Added at announced."
+   },
+   "market EPE": {
+    "decision": "read_by_hand",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Read the full active queue PDF from epelectric.com (110 lines). The other 36 requests are solar, battery, wind or geothermal, or are in New Mexico, and were not answered. Three El Paso County gas requests are not in GEM and are added. The Berkeley Lab file only runs to December 2025, so these 2026 requests are missing from it."
+   },
+   "SPP GEN-2024-377": {
+    "decision": "add",
+    "record_id": "us-tx:new:pirkey-345-kv-gen-2024-377-power-station",
+    "plant_id": "",
+    "evidence": "Read the Southwest Power Pool active queue CSV (updated 12/9/2026) row for GEN-2024-377: 1,694 MW, Harrison County, AEP point of interconnection, not matched to any GEM plant by name, county or substation. Added at announced."
+   },
+   "SPP GEN-2024-343": {
+    "decision": "add",
+    "record_id": "us-tx:new:lebrock-345-kv-gen-2024-343-power-station",
+    "plant_id": "",
+    "evidence": "Read the Southwest Power Pool active queue CSV (updated 12/9/2026) row for GEN-2024-343: 510 MW, Harrison County, AEP point of interconnection, not matched to any GEM plant by name, county or substation. Added at announced."
+   },
+   "SPP GEN-2023-059": {
+    "decision": "add",
+    "record_id": "us-tx:new:tap-rockhill-gen-2023-059-power-station",
+    "plant_id": "",
+    "evidence": "Read the Southwest Power Pool active queue CSV (updated 12/9/2026) row for GEN-2023-059: 200 MW hybrid, Harrison County, AEP point of interconnection, not matched to any GEM plant by name, county or substation. Added at announced."
+   },
+   "SPP GEN-2022-GR1": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000104209",
+    "evidence": "SPP row GEN-2022-GR1: 513 MW gas, Hallsville, AEP, Pirkey 138 kV, replacement of the retired Pirkey coal plant, agreement fully executed, in service 3/30/2026 per the row, commercial operation 12/15/2027. GEM holds Hallsville Natural Gas Plant GT1 and GT2, 225 MW each, 2027, owned by Southwestern Electric Power Co. SWEPCO's own filings call it 450 MW on the Pirkey site; the 513 MW is the queue figure with winter rating."
+   },
+   "SPP GEN-2023-204": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001023660",
+    "evidence": "SPP row GEN-2023-204: 914.6 MW combustion turbine, Morris County, AEP, Welsh-Lydia 345 kV line, agreement fully executed, in service 4/1/2028, commercial operation 10/3/2028. GEM holds Naples (Texas) power station, two 450 MW units, 2028, owner Arkansas Electric Cooperative."
+   },
+   "SPP GEN-2022-147": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100000401982",
+    "evidence": "SPP row GEN-2022-147: 203 MW combustion turbine, Hale County (Abernathy area), Xcel's Southwestern Public Service Tuco 345 kV, agreement fully executed, commercial operation 12/11/2026, request received 2/21/2023. This is the same point and size class as Elk Station unit ELK4 (GEM 210 MW, pre-construction, 2027, Golden Spread). The queue row says in service 2/27/2024, which is stale. ELK4's shard already holds the EIA table that says under construction, more than 50 percent complete. One more source for the status question there; no new record."
+   },
+   "SPP ERAS-2025-002": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100000401982",
+    "evidence": "SPP row ERAS-2025-002: 217 MW combustion turbine, Abernathy, Southwestern Public Service Tuco 345 kV, agreement fully executed, in service 7/31/2026, commercial operation 3/15/2027, request received 9/12/2025, fast-track study ERAS-2025-001. The Jacobs project page for Elk Station describes a 217 MW simple-cycle unit, and the ELK4 shard uses it for capacity, so this is ELK4. GEM shows ELK4 at 210 MW; the row and Jacobs both say 217 MW. No new record."
+   },
+   "SPP ERAS-2025-016": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000104215",
+    "evidence": "SPP row ERAS-2025-016: 232.5 MW (247.4 MW nameplate) combustion turbine, Earth (Lamb County), Southwestern Public Service, Tolk 230 kV substation, agreement pending, in service 10/31/2028. SPP's draft facilities study says the new generator joins the Tolk 230 kV bus at 970 County Road 65, Earth. GEM holds Tolk Station GT, five units pre-construction 2028, owner Southwestern Public Service Co (Xcel plans five Siemens turbines at Tolk). One turbine of that group is the likeliest match; no document read gives the request holder, so no separate record."
+   },
+   "SPP GEN-2011-048": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000409265",
+    "evidence": "SPP row GEN-2011-048: 175 MW combustion turbine, Denver City, SPS Mustang 230 kV, commercial operation, in service 3/1/2013. GEM holds Mustang Station Unit 4 GEN3, 166.1 MW, 2013, Golden Spread Electric Cooperative, in the same town. The size gap is summer rating against nameplate."
+   },
+   "SPP GEN-2006-015": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000409265",
+    "evidence": "SPP row GEN-2006-015: 150 MW gas, Denver City, SPS Mustang 230 kV, commercial operation, in service 4/1/2007. GEM holds Mustang Station Unit 4 GEN2, 153 MW, 2007, same plant."
+   },
+   "SPP GEN-2004-015": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000409265",
+    "evidence": "SPP row GEN-2004-015: 150 MW combustion turbine, Denver City and Yoakum, SPS, commercial operation, in service 4/1/2006. GEM holds Mustang Station Unit 4 GEN1, 153 MW, 2006, same plant."
+   },
+   "MISO S1156": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Read the MISO queue JSON (https://www.misoenergy.org/api/giqueue/getprojects): project S1156, 632 MW, owner ENTERGY TEXAS, INC. ETTO, study cycle surplus service study, requested 2026-04-13, in service 2026-08-29. MISO publishes no fuel, facility type, county or point of interconnection for it, and Entergy Texas's own gas plants are already in GEM (Legend, Orange County Advanced, Lewis Creek, Montgomery County, Hardin County). Searched Entergy Texas news and filings for a matching request; nothing names this one. Nothing verified to stage."
+   },
+   "MISO S1157": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Read the MISO queue JSON (https://www.misoenergy.org/api/giqueue/getprojects): project S1157, 534 MW, owner ENTERGY TEXAS, INC. ETTO, study cycle surplus service study, requested 2026-04-13, in service 2026-08-29. MISO publishes no fuel, facility type, county or point of interconnection for it, and Entergy Texas's own gas plants are already in GEM (Legend, Orange County Advanced, Lewis Creek, Montgomery County, Hardin County). Searched Entergy Texas news and filings for a matching request; nothing names this one. Nothing verified to stage."
+   },
+   "MISO J4258": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Read the MISO queue JSON (https://www.misoenergy.org/api/giqueue/getprojects): project J4258, 787.3 MW, owner ENTERGY TEXAS, INC. ETTO, study cycle DPP-2026. MISO publishes no fuel, facility type, county or point of interconnection for it, and Entergy Texas's own gas plants are already in GEM (Legend, Orange County Advanced, Lewis Creek, Montgomery County, Hardin County). Searched Entergy Texas news and filings for a matching request; nothing names this one. Nothing verified to stage."
+   },
+   "MISO J4386": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Read the MISO queue JSON (https://www.misoenergy.org/api/giqueue/getprojects): project J4386, 175 MW, owner ENTERGY TEXAS, INC. ETTO, study cycle DPP-2026. MISO publishes no fuel, facility type, county or point of interconnection for it, and Entergy Texas's own gas plants are already in GEM (Legend, Orange County Advanced, Lewis Creek, Montgomery County, Hardin County). Searched Entergy Texas news and filings for a matching request; nothing names this one. Nothing verified to stage."
+   },
+   "MISO J4387": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Read the MISO queue JSON (https://www.misoenergy.org/api/giqueue/getprojects): project J4387, 350 MW, owner ENTERGY TEXAS, INC. ETTO, study cycle DPP-2026. MISO publishes no fuel, facility type, county or point of interconnection for it, and Entergy Texas's own gas plants are already in GEM (Legend, Orange County Advanced, Lewis Creek, Montgomery County, Hardin County). Searched Entergy Texas news and filings for a matching request; nothing names this one. Nothing verified to stage."
+   },
+   "MISO J4390": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Read the MISO queue JSON (https://www.misoenergy.org/api/giqueue/getprojects): project J4390, 175 MW, owner ENTERGY TEXAS, INC. ETTO, study cycle DPP-2026. MISO publishes no fuel, facility type, county or point of interconnection for it, and Entergy Texas's own gas plants are already in GEM (Legend, Orange County Advanced, Lewis Creek, Montgomery County, Hardin County). Searched Entergy Texas news and filings for a matching request; nothing names this one. Nothing verified to stage."
+   },
+   "MISO J4441": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Read the MISO queue JSON (https://www.misoenergy.org/api/giqueue/getprojects): project J4441, 205 MW, owner ENTERGY TEXAS, INC. ETTO, study cycle DPP-2026. MISO publishes no fuel, facility type, county or point of interconnection for it, and Entergy Texas's own gas plants are already in GEM (Legend, Orange County Advanced, Lewis Creek, Montgomery County, Hardin County). Searched Entergy Texas news and filings for a matching request; nothing names this one. Nothing verified to stage."
+   },
+   "MISO J4474": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Read the MISO queue JSON (https://www.misoenergy.org/api/giqueue/getprojects): project J4474, 205 MW, owner ENTERGY TEXAS, INC. ETTO, study cycle DPP-2026. MISO publishes no fuel, facility type, county or point of interconnection for it, and Entergy Texas's own gas plants are already in GEM (Legend, Orange County Advanced, Lewis Creek, Montgomery County, Hardin County). Searched Entergy Texas news and filings for a matching request; nothing names this one. Nothing verified to stage."
+   },
+   "MISO J4385": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Read the MISO queue JSON (https://www.misoenergy.org/api/giqueue/getprojects): project J4385, 250 MW, owner ENTERGY TEXAS, INC. ETTO, study cycle DPP-2026. MISO publishes no fuel, facility type, county or point of interconnection for it, and Entergy Texas's own gas plants are already in GEM (Legend, Orange County Advanced, Lewis Creek, Montgomery County, Hardin County). Searched Entergy Texas news and filings for a matching request; nothing names this one. Nothing verified to stage."
+   },
+   "MISO J4246": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Read the MISO queue JSON (https://www.misoenergy.org/api/giqueue/getprojects): project J4246, 280 MW, owner ENTERGY TEXAS, INC. ETTO, study cycle DPP-2026. MISO publishes no fuel, facility type, county or point of interconnection for it, and Entergy Texas's own gas plants are already in GEM (Legend, Orange County Advanced, Lewis Creek, Montgomery County, Hardin County). Searched Entergy Texas news and filings for a matching request; nothing names this one. Nothing verified to stage."
+   },
+   "MISO J4239": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Read the MISO queue JSON (https://www.misoenergy.org/api/giqueue/getprojects): project J4239, 770 MW, owner ENTERGY TEXAS, INC. ETTO, study cycle DPP-2026. MISO publishes no fuel, facility type, county or point of interconnection for it, and Entergy Texas's own gas plants are already in GEM (Legend, Orange County Advanced, Lewis Creek, Montgomery County, Hardin County). Searched Entergy Texas news and filings for a matching request; nothing names this one. Nothing verified to stage."
+   },
+   "MISO J4410": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Read the MISO queue JSON (https://www.misoenergy.org/api/giqueue/getprojects): project J4410, 100 MW, owner ENTERGY TEXAS, INC. ETTO, study cycle DPP-2026. MISO publishes no fuel, facility type, county or point of interconnection for it, and Entergy Texas's own gas plants are already in GEM (Legend, Orange County Advanced, Lewis Creek, Montgomery County, Hardin County). Searched Entergy Texas news and filings for a matching request; nothing names this one. Nothing verified to stage."
+   },
+   "MISO J4426": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Read the MISO queue JSON (https://www.misoenergy.org/api/giqueue/getprojects): project J4426, 300 MW, owner ENTERGY TEXAS, INC. ETTO, study cycle DPP-2026. MISO publishes no fuel, facility type, county or point of interconnection for it, and Entergy Texas's own gas plants are already in GEM (Legend, Orange County Advanced, Lewis Creek, Montgomery County, Hardin County). Searched Entergy Texas news and filings for a matching request; nothing names this one. Nothing verified to stage."
+   },
+   "MISO J4411": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Read the MISO queue JSON (https://www.misoenergy.org/api/giqueue/getprojects): project J4411, 226 MW, owner ENTERGY TEXAS, INC. ETTO, study cycle DPP-2026. MISO publishes no fuel, facility type, county or point of interconnection for it, and Entergy Texas's own gas plants are already in GEM (Legend, Orange County Advanced, Lewis Creek, Montgomery County, Hardin County). Searched Entergy Texas news and filings for a matching request; nothing names this one. Nothing verified to stage."
+   },
+   "MISO R5099": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Read the MISO queue JSON: project R5099, Liberty County, point of interconnection Colony - Plum Grove 230 kV, energy-only service, size 0 MW, queued 2026-07-22, in service 2029-03-30, Entergy Texas. MISO publishes no fuel and no size. Searched Entergy Texas news for a Liberty County gas project; none. Nothing verified to stage."
+   },
+   "MISO J1834": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000401927",
+    "evidence": "Read the MISO queue JSON: project J1834, Orange County, gas combined cycle, 66.7 MW summer and 126 MW winter, Sabine 138/230 kV substation, Entergy Texas, status Done, in service 2025-04-25. A small addition at the Sabine station. GEM holds Sabine power station (L100000401927, Entergy Texas, 1,811 MW operating) at the same substation. The 66.7 MW summer figure is under the threshold for a new record, and nothing read shows a separate new unit."
+   },
+   "MISO R1003": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000407866",
+    "evidence": "Read the MISO queue JSON: project R1003, Orange County, 1,166 MW summer, point of interconnection Sabine 138 and 230 kV buses, Entergy Texas, status Done, queued 2020-08-05, in service 2026-05-31, no fuel shown. This matches the Orange County Advanced power station (L100000407866, Entergy Texas, 1,215 MW, construction), the new combined cycle plant at Bridge City tied in at Sabine. GEM's status may need checking against the in-service date, which the ORANGE COUNTY shard covers."
+   }
+  },
+  "ids_followup": {
+   "10418": {
+    "decision": "add",
+    "evidence": "EIA-860M October 2026: operating gas steam turbines GEN1 6 MW (1993) and GEN4 46.1 MW (2000), 52.1 MW, industrial CHP, Brazoria County. Not in GEM; nearest plant is Power Island at Alvin, 3.3 km, owned by INEOS. Added.",
+    "gem_plant_id": ""
+   },
+   "10436": {
+    "decision": "add",
+    "evidence": "EIA-860M October 2026: six operating gas turbines GT38 and GT41 to GT45, 201.8 MW, ExxonMobil Baytown Refinery, Harris County. GEM's ExxonMobil Baytown power station (L100000402441) has units GEN4 and GEN5 only, 1.3 km away. Added as a separate plant with a question about overlap.",
+    "gem_plant_id": ""
+   },
+   "50121": {
+    "decision": "add",
+    "evidence": "EIA-860M October 2026: operating petroleum coke steam turbines TG1 and TG2, 28.6 MW each, 57.2 MW, Nueces County. Not in GEM. Added.",
+    "gem_plant_id": ""
+   },
+   "50150": {
+    "decision": "add",
+    "evidence": "EIA-860M October 2026: seven operating gas units totaling 162 MW (plus out of service GEN7 6 MW), Calhoun County. Not in GEM. Added.",
+    "gem_plant_id": ""
+   },
+   "54637": {
+    "decision": "add",
+    "evidence": "EIA-860M October 2026: operating gas turbines GCG1 and GCG2, 36.9 MW each, Jefferson County. Not in GEM. Added.",
+    "gem_plant_id": ""
+   },
+   "55122": {
+    "decision": "add",
+    "evidence": "EIA-860M October 2026: operating gas turbines UN1 and UN2, 41.6 MW each, Jefferson County. Not in GEM. Added.",
+    "gem_plant_id": ""
+   },
+   "55098": {
+    "decision": "add",
+    "evidence": "EIA-860M October 2026: Frontera Energy Center, three natural gas combined cycle generators, 529 MW, Hidalgo County, operating. Not in GEM (nearest Magic Valley and Hidalgo energy center are 25 km away). Added.",
+    "gem_plant_id": ""
+   },
+   "4195": {
+    "decision": "update",
+    "evidence": "EIA-860M October 2026 plant 4195 Powerlane Plant, Greenville, Hunt County, 112.2 MW operating: three gas engines (8.4 MW each, 2010), a gas steam turbine ST1 (18.8 MW, 1966) and two oil steam turbines ST2 (25 MW, 1967) and ST3 (43.2 MW, 1978). At the same point as GEM's Power Lane Steam Plant (L100001063901), which holds only a new 11-engine 105.6 MW project. Six newunits staged for the older units.",
+    "gem_plant_id": "L100001063901"
+   },
+   "3494": {
+    "decision": "already_in_gem",
+    "evidence": "EIA-860M October 2026 plant 3494 Permian Basin, Ward County, five gas turbines CT1 to CT5, 89.4 MW each, operating since 1988 and 1990, Luminant Generation Company LLC. GEM holds them as CT1 to CT5 (89 MW, operating) under Permian Power power station (L100001043027, Permian Power I LLC). The owner in GEM may be wrong for these five units (EIA says Luminant, a Vistra company); a question is staged.",
+    "gem_plant_id": "L100001043027"
+   },
+   "69689": {
+    "decision": "update",
+    "evidence": "EIA-860M October 2026 plant 69689 Vast Sands Power, Ward County, two 440 MW gas turbines CT11 and CT12 under construction, planned 2027, Permian Power I LLC. GEM holds Permian Power power station units 1 and 2 at 417 MW, pre-construction (L100001043027). Capacity and status differ; a question is staged.",
+    "gem_plant_id": "L100001043027"
+   },
+   "69691": {
+    "decision": "update",
+    "evidence": "EIA-860M October 2026 plant 69691 Greens Bayou 6, Harris County, one 447 MW gas turbine, NRG Greens Bayou 6 LLC, under construction (50 percent or less complete), planned 2028. GEM holds Greens Bayou power station unit 1 (L100000402145, announced, 456 MW). The Greens Bayou shard already carries the capacity and EIA identity questions; the status of unit 1 may move to construction, which needs a second source.",
+    "gem_plant_id": "L100000402145"
+   },
+   "69760": {
+    "decision": "already_in_gem",
+    "evidence": "EIA-860M October 2026 plant 69760 Rock Island Generation Project, Colorado County, six 20.3 MW gas engines (121.8 MW), Kerrville Public Utility Board Public Facility Corp, regulatory approvals pending, planned 2027. GEM holds Kerrville power plant (L100001026080), six internal combustion engines, 124.2 MW, pre-construction, 2027.",
+    "gem_plant_id": "L100001026080"
+   },
+   "69799": {
+    "decision": "already_in_gem",
+    "evidence": "EIA-860M October 2026 plant 69799 Project Matador Gas Plant (PMG), Carson County, Fermi America, eight small turbines listed. GEM holds Fermi America Project Matador power station (L100001048045) with 11 units totaling over 10,000 MW.",
+    "gem_plant_id": "L100001048045"
+   }
+  },
+  "data_centers": {},
+  "irp_plans": {},
+  "dedup": {
+   "us-tx:new:mustang-ridge-generation-plant": {
+    "decision": "not_a_duplicate",
+    "evidence": "Checked GEM plants in Caldwell County: Tract Austin Power Plant (L100001084848, Tract, announced) and Timmerman power station (L100000408883, LCRA, operating). Neither has Stella Power Company or an air permit at Highway 183 and Highway 21. No Mustang Ridge plant is in the export and no Texas shard names it."
+   },
+   "us-tx:new:caprock-ranch-energy-facility": {
+    "decision": "not_a_duplicate",
+    "evidence": "Checked GEM plants in Midland and Ector counties and within 30 km: FO Permian Partners data center power station (L100001080965, 25 km away, different developer) and Quail Run, Odessa-Ector. No GEM plant has Enchanted Rock in Midland County; the Enchanted Rock El Paso plant (L100001080805) is a different site."
+   },
+   "us-tx:new:karpower-valley-moored-power-plant": {
+    "decision": "not_a_duplicate",
+    "evidence": "Nearest GEM plants: Port Of Brownsville Energy Complex (L100001026042, Element H2GEN, hydrogen, 0.7 km), Silas Ray power station (L100000401753) and SpaceX power station (L100000407369, cancelled). None has Karpower or a ship-based plant."
+   },
+   "us-tx:new:spacex-starbase-data-center-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "GEM's SpaceX power station (L100000407369, Cameron County, cancelled 2022, 250 MW) is 0.4 km from the stand-in point but is an older plan. The new data center permit is air permit 185303, issued 2026. The Texas data center permit list (scopes/us-tx/work/permits/_data_centers.md) does not name SpaceX. No other agent file names it as of this run."
+   },
+   "us-tx:new:pc3000g-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "El Paso County GEM plants checked: Copper (L100000401900), Montana (L100000401901), Newman (L100000401902), Northstar Station (L100001048428), Socorro (L100001083709) and Enchanted Rock El Paso Data Center (L100001080805). None matches a request of this size, point of interconnection or date. The other two EPE gas requests in this run are separate request numbers."
+   },
+   "us-tx:new:ot516g-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "El Paso County GEM plants checked: Copper (L100000401900), Montana (L100000401901), Newman (L100000401902), Northstar Station (L100001048428), Socorro (L100001083709) and Enchanted Rock El Paso Data Center (L100001080805). None matches a request of this size, point of interconnection or date. The other two EPE gas requests in this run are separate request numbers."
+   },
+   "us-tx:new:pc1033g-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "El Paso County GEM plants checked: Copper (L100000401900), Montana (L100000401901), Newman (L100000401902), Northstar Station (L100001048428), Socorro (L100001083709) and Enchanted Rock El Paso Data Center (L100001080805). None matches a request of this size, point of interconnection or date. The other two EPE gas requests in this run are separate request numbers."
+   },
+   "us-tx:new:pirkey-345-kv-gen-2024-377-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Harrison and Panola County GEM plants checked: Eastman cogeneration facility (L100000402517, operating 468 MW), Harrison County power project (L100000401553, operating 570 MW, 2003), Hallsville Natural Gas Plant (L100000104209, 450 MW, request GEN-2022-GR1), Naples (Texas) power station (L100001023660, Morris County). None has this request, size or point of interconnection."
+   },
+   "us-tx:new:lebrock-345-kv-gen-2024-343-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Harrison and Panola County GEM plants checked: Eastman cogeneration facility (L100000402517, operating 468 MW), Harrison County power project (L100000401553, operating 570 MW, 2003), Hallsville Natural Gas Plant (L100000104209, 450 MW, request GEN-2022-GR1), Naples (Texas) power station (L100001023660, Morris County). None has this request, size or point of interconnection."
+   },
+   "us-tx:new:tap-rockhill-gen-2023-059-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Harrison and Panola County GEM plants checked: Eastman cogeneration facility (L100000402517, operating 468 MW), Harrison County power project (L100000401553, operating 570 MW, 2003), Hallsville Natural Gas Plant (L100000104209, 450 MW, request GEN-2022-GR1), Naples (Texas) power station (L100001023660, Morris County). None has this request, size or point of interconnection."
+   },
+   "us-tx:new:ascend-performance-materials-texas-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Nearest GEM plants: Power Island power station (L100000402459, INEOS, Alvin, 3.3 km), Mark One (21.6 km). No Ascend plant in the export."
+   },
+   "us-tx:new:exxonmobil-baytown-refinery-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Nearest GEM plant is ExxonMobil Baytown power station (L100000402441, GEN4 99 MW and GEN5 164 MW), 1.3 km away. EIA lists the refinery under plant 10436 with six different units, so not the same units. Overlap with the olefins plant record is raised as a question."
+   },
+   "us-tx:new:valero-corpus-christi-west-refinery-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Nearest GEM plants: Corpus Christi energy center (L100000402518, 5.2 km), Nueces Bay (6.1 km). Neither is at the Valero West refinery or lists petroleum coke."
+   },
+   "us-tx:new:union-carbide-seadrift-cogen-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Nearest GEM plants are 21 km or more away (Crusoe-Blue Energy data center, Victoria Texas Plant). No Seadrift plant in the export."
+   },
+   "us-tx:new:jco-oxides-olefins-plant-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Nearest GEM plants are 8 km or more away (Sabine power station, Motiva Port Arthur Refinery). None is the JCO plant."
+   },
+   "us-tx:new:nafta-region-olefins-complex-cogen-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Nearest GEM plants are 8 km or more away (Sabine power station, Orange County Advanced). None is the NAFTA complex."
+   },
+   "us-tx:new:frontera-energy-center": {
+    "decision": "not_a_duplicate",
+    "evidence": "Nearest GEM plants: Magic Valley generating station (L100000401763, 25.5 km), Hidalgo energy center (L100000401537, 26.8 km). Different plants."
+   },
+   "us-tx:new:port-arthur-lng-terminal-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Jefferson County GEM plants checked: Air Products Port Arthur, Motiva Port Arthur Refinery, Legend power station (L100001023653), Sabine power station. None is at the Port Arthur LNG terminal."
+   },
+   "us-tx:new:st-lng-flng-terminal-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "No GEM plant is offshore Matagorda or Brazoria County; nearest are onshore plants. No other LNG terminal record in the export names ST LNG."
+   }
+  }
+ },
+ "source_log": [
+  {
+   "url": "https://data.texas.gov/resource/9iad-hrn8.json?$where=ref_num_txt='RN102805090'",
+   "used_for": [
+    "research"
+   ],
+   "outcome": "verified",
+   "note": "see verifications"
+  },
+  {
+   "url": "https://data.texas.gov/resource/9iad-hrn8.json?$where=ref_num_txt='RN112485859'",
+   "used_for": [
+    "research"
+   ],
+   "outcome": "verified",
+   "note": "see verifications"
+  },
+  {
+   "url": "https://data.texas.gov/resource/9iad-hrn8.json?$where=ref_num_txt='RN112524897'",
+   "used_for": [
+    "research"
+   ],
+   "outcome": "verified",
+   "note": "see verifications"
+  },
+  {
+   "url": "https://data.texas.gov/resource/msah-s2rv.json?$where=ref_num_txt='RN112486659'",
+   "used_for": [
+    "research"
+   ],
+   "outcome": "verified",
+   "note": "see verifications"
+  },
+  {
+   "url": "https://downloads.regulations.gov/MARAD-2025-0096-0001/attachment_1.pdf",
+   "used_for": [
+    "research"
+   ],
+   "outcome": "verified",
+   "note": "see verifications"
+  },
+  {
+   "url": "https://mlq.ai/news/texas-issues-the-air-permit-for-spacexs-750-megawatt-gas-plant-at-starbase-as-data-center-permits-resume/",
+   "used_for": [
+    "research"
+   ],
+   "outcome": "verified",
+   "note": "see verifications"
+  },
+  {
+   "url": "https://news.oilandgaswatch.org/template/brief/floating-gas-power-plant-aboard-moored-ship-in-south-texas-gets-permit",
+   "used_for": [
+    "research"
+   ],
+   "outcome": "verified",
+   "note": "see verifications"
+  },
+  {
+   "url": "https://news.oilandgaswatch.org/template/brief/west-texas-ranch-could-host-over-3-400-gas-fired-engines-for-power-project",
+   "used_for": [
+    "research"
+   ],
+   "outcome": "verified",
+   "note": "see verifications"
+  },
+  {
+   "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+   "used_for": [
+    "research"
+   ],
+   "outcome": "verified",
+   "note": "see verifications"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+   "used_for": [
+    "research"
+   ],
+   "outcome": "verified",
+   "note": "see verifications"
+  },
+  {
+   "url": "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.07.14_Caprock_Ranch_Energy_Facility_184626,_PSDTX1714,_GHGPSDTX277_NORI_b1b6db8e",
+   "used_for": [
+    "research"
+   ],
+   "outcome": "verified",
+   "note": "see verifications"
+  },
+  {
+   "url": "https://www.bakerhughes.com/company/news/baker-hughes-ge-company-supply-turbomachinery-equipment-golden-pass-lng-export",
+   "used_for": [
+    "research"
+   ],
+   "outcome": "verified",
+   "note": "see verifications"
+  },
+  {
+   "url": "https://www.cheniere.com/about/where-we-work/ccl",
+   "used_for": [
+    "research"
+   ],
+   "outcome": "verified",
+   "note": "see verifications"
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "research"
+   ],
+   "outcome": "verified",
+   "note": "see verifications"
+  },
+  {
+   "url": "https://www.epelectric.com/el-paso-electric/uploads/epes-interconnection-queue-active.pdf",
+   "used_for": [
+    "research"
+   ],
+   "outcome": "verified",
+   "note": "see verifications"
+  },
+  {
+   "url": "https://www.ferc.gov/sites/default/files/2020-04/C-3.pdf",
+   "used_for": [
+    "research"
+   ],
+   "outcome": "verified",
+   "note": "see verifications"
+  },
+  {
+   "url": "https://www.lngindustry.com/liquefaction/15092025/baker-hughes-to-supply-main-liquefaction-equipment-for-rio-grande-lng-expansion/",
+   "used_for": [
+    "research"
+   ],
+   "outcome": "verified",
+   "note": "see verifications"
+  },
+  {
+   "url": "https://www.ogj.com/pipelines-transportation/lng/article/14299323/ferc-approves-port-arthur-lng-phase-2-other-natural-gas-projects",
+   "used_for": [
+    "research"
+   ],
+   "outcome": "verified",
+   "note": "see verifications"
+  }
+ ]
+}

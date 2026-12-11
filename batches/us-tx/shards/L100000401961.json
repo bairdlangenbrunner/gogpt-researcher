@@ -1,0 +1,224 @@
+{
+ "meta": {
+  "plant_id": "L100000401961",
+  "plant_name": "Friendswood Energy power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T10:55:05-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402914",
+   "unit_name": "GT-1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Sheet Operating of the EIA-860M table for October 2026, plant 60468, generator GT-1: status (OP) Operating, operating month 11, year 2018, no planned retirement. This also settles the Sierra Club under-construction flag."
+    },
+    "Capacity (MW)": {
+     "value": "121.5",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Same row, Nameplate Capacity (MW) reads 121.5. GEM shows 122.0, which is the same within rounding."
+    },
+    "Turbine/Engine Technology": {
+     "value": "gas turbine",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Same row: Technology reads Natural Gas Fired Combustion Turbine, prime mover GT."
+    },
+    "Notes": {
+     "value": "ERCOT IRN: 24INR0456",
+     "refs": [
+      "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/24INR0456/friendswood-energy-genco"
+     ],
+     "verifications": [
+      {
+       "url": "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/24INR0456/friendswood-energy-genco",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Open the Cleanview page at https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/24INR0456/friendswood-energy-genco. Its address carries the ERCOT request number 24INR0456 and its title is FRIENDSWOOD ENERGY GENCO, Harris County, 144 MW, operational May 2026. That matches the three new units GT-2 to GT-4 at 47.9 MW each, operating since May 2026 in the EIA table. Cleanview is a lead site, so the match rests on the name and the dates. Add the line above the existing Notes text, which stays word for word."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Still operating. No document found that states Backup Power. EIA lists the plant as an independent power producer, not a captive plant."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402914",
+   "concern_type": "existence",
+   "question": "What is the Sierra Club row for Friendswood Energy Generation II unit 1?",
+   "finding": "The Sierra Club row shows a terminated 117 MW project. The October 2026 EIA table lists no cancelled generator at plant 60468, and 117 MW is the summer rating of the operating unit GT-1, whose nameplate is 121.5 MW. I found no document naming a separate 117 MW Generation II project.",
+   "recommendation": "Do not add it. Treat the Sierra Club row as the operating unit GT-1 and the three new units GT-2 to GT-4 as the expansion.",
+   "note": "EIA table: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 60468: GT-1 121.5 MW operating since November 2018, and GT-2 to GT-4 at 47.9 MW each operating since May 2026. A saved page of the plant's builder, Navasota Energy, at https://navasotaenergy.com/projects/friendswood-energy-center/ describes the original Friendswood Energy Center as a 121 MW simple cycle plant. I searched the web for Friendswood Energy Generation II and found nothing. The ERCOT queue entries in the brief belong to other companies: 22INR0546 (30 MW, Deusen 138 kV) is Generate ER-NG LLC, 26INR0345 (25.5 MW, Mirage) is NET Power LLC, and 17INR0022 (11 MW) was withdrawn and names no applicant. None names this plant. The queue request that fits the three new units is 24INR0456, Friendswood Energy Genco, 144 MW, at https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/24INR0456/friendswood-energy-genco.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://navasotaenergy.com/projects/friendswood-energy-center/",
+    "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/24INR0456/friendswood-energy-genco"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [
+  {
+   "unit_name": "GT-2",
+   "status": "operating",
+   "capacity_mw": 47.9,
+   "fuel": "fossil gas: natural gas",
+   "technology": "gas turbine",
+   "start_year": 2026,
+   "milestones": [
+    {
+     "status": "operating",
+     "year": 2026,
+     "period": "May",
+     "sources": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "note": "EIA gives operating month 5, year 2026."
+    }
+   ],
+   "owner": "Tejas Power Generation LLC [100%]",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.publicpower.org/periodical/article/texas-puc-enters-agreement-fifth-texas-energy-fund-completion-bonus-grant",
+    "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/24INR0456/friendswood-energy-genco"
+   ],
+   "checks": [],
+   "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 60468, generator GT-2: nameplate 47.9 MW, Natural Gas Fired Combustion Turbine, operating May 2026. A public power article at https://www.publicpower.org/periodical/article/texas-puc-enters-agreement-fifth-texas-energy-fund-completion-bonus-grant says the Public Utility Commission signed a completion bonus grant with Tejas Power Generation, a Shell Energy North America subsidiary, for a 146 MW expansion at the Friendswood Energy Center, and calls it a natural gas-fired combustion turbine facility. Three units of 47.9 MW sum to 143.7 MW, close to 146 MW. City and county records: the plant is inside the City of Houston in Harris County. I searched the Harris County Commissioners Court agenda site at https://harriscountytx.legistar.com/Legislation.aspx for Friendswood Energy, Tejas Power and Hiram Clarke, and the search returned no items, though it also returned none for a control word, so I also searched the web for Houston City Council agendas, Houston Planning Commission items and Harris County Commissioners Court agendas naming the site at 12100 Hiram Clarke Road. I found no council, planning, rezoning, plat or use permit item for it. The City of Houston has no zoning ordinance, so a rezoning or use permit does not exist to find. The three units are named in a Public Utility Commission grant agreement instead. A Cleanview listing at https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/24INR0456/friendswood-energy-genco shows the ERCOT queue request 24INR0456 as Friendswood Energy Genco, 144 MW, operating May 2026, which fits the three 47.9 MW units. The unit makers were not found.",
+   "recheck_by": "2027-06"
+  },
+  {
+   "unit_name": "GT-3",
+   "status": "operating",
+   "capacity_mw": 47.9,
+   "fuel": "fossil gas: natural gas",
+   "technology": "gas turbine",
+   "start_year": 2026,
+   "milestones": [
+    {
+     "status": "operating",
+     "year": 2026,
+     "period": "May",
+     "sources": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "note": "EIA gives operating month 5, year 2026."
+    }
+   ],
+   "owner": "Tejas Power Generation LLC [100%]",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.publicpower.org/periodical/article/texas-puc-enters-agreement-fifth-texas-energy-fund-completion-bonus-grant",
+    "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/24INR0456/friendswood-energy-genco"
+   ],
+   "checks": [],
+   "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 60468, generator GT-3: nameplate 47.9 MW, Natural Gas Fired Combustion Turbine, operating May 2026. A public power article at https://www.publicpower.org/periodical/article/texas-puc-enters-agreement-fifth-texas-energy-fund-completion-bonus-grant says the Public Utility Commission signed a completion bonus grant with Tejas Power Generation, a Shell Energy North America subsidiary, for a 146 MW expansion at the Friendswood Energy Center, and calls it a natural gas-fired combustion turbine facility. Three units of 47.9 MW sum to 143.7 MW, close to 146 MW. City and county records: the plant is inside the City of Houston in Harris County. I searched the Harris County Commissioners Court agenda site at https://harriscountytx.legistar.com/Legislation.aspx for Friendswood Energy, Tejas Power and Hiram Clarke, and the search returned no items, though it also returned none for a control word, so I also searched the web for Houston City Council agendas, Houston Planning Commission items and Harris County Commissioners Court agendas naming the site at 12100 Hiram Clarke Road. I found no council, planning, rezoning, plat or use permit item for it. The City of Houston has no zoning ordinance, so a rezoning or use permit does not exist to find. The three units are named in a Public Utility Commission grant agreement instead. A Cleanview listing at https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/24INR0456/friendswood-energy-genco shows the ERCOT queue request 24INR0456 as Friendswood Energy Genco, 144 MW, operating May 2026, which fits the three 47.9 MW units. The unit makers were not found.",
+   "recheck_by": "2027-06"
+  },
+  {
+   "unit_name": "GT-4",
+   "status": "operating",
+   "capacity_mw": 47.9,
+   "fuel": "fossil gas: natural gas",
+   "technology": "gas turbine",
+   "start_year": 2026,
+   "milestones": [
+    {
+     "status": "operating",
+     "year": 2026,
+     "period": "May",
+     "sources": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "note": "EIA gives operating month 5, year 2026."
+    }
+   ],
+   "owner": "Tejas Power Generation LLC [100%]",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.publicpower.org/periodical/article/texas-puc-enters-agreement-fifth-texas-energy-fund-completion-bonus-grant",
+    "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/24INR0456/friendswood-energy-genco"
+   ],
+   "checks": [],
+   "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 60468, generator GT-4: nameplate 47.9 MW, Natural Gas Fired Combustion Turbine, operating May 2026. A public power article at https://www.publicpower.org/periodical/article/texas-puc-enters-agreement-fifth-texas-energy-fund-completion-bonus-grant says the Public Utility Commission signed a completion bonus grant with Tejas Power Generation, a Shell Energy North America subsidiary, for a 146 MW expansion at the Friendswood Energy Center, and calls it a natural gas-fired combustion turbine facility. Three units of 47.9 MW sum to 143.7 MW, close to 146 MW. City and county records: the plant is inside the City of Houston in Harris County. I searched the Harris County Commissioners Court agenda site at https://harriscountytx.legistar.com/Legislation.aspx for Friendswood Energy, Tejas Power and Hiram Clarke, and the search returned no items, though it also returned none for a control word, so I also searched the web for Houston City Council agendas, Houston Planning Commission items and Harris County Commissioners Court agendas naming the site at 12100 Hiram Clarke Road. I found no council, planning, rezoning, plat or use permit item for it. The City of Houston has no zoning ordinance, so a rezoning or use permit does not exist to find. The three units are named in a Public Utility Commission grant agreement instead. A Cleanview listing at https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/24INR0456/friendswood-energy-genco shows the ERCOT queue request 24INR0456 as Friendswood Energy Genco, 144 MW, operating May 2026, which fits the three 47.9 MW units. The unit makers were not found.",
+   "recheck_by": "2027-06"
+  }
+ ],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)",
+    "newunits"
+   ],
+   "outcome": "verified",
+   "note": "Operating sheet, plant 60468."
+  },
+  {
+   "url": "https://www.publicpower.org/periodical/article/texas-puc-enters-agreement-fifth-texas-energy-fund-completion-bonus-grant",
+   "used_for": [
+    "newunits"
+   ],
+   "outcome": "verified",
+   "note": "Completion bonus grant for 146 MW expansion."
+  },
+  {
+   "url": "https://gov.texas.gov/news/post/governor-greg-abbott-announces-456-mw-of-new-power-in-houston",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "Does not mention Friendswood."
+  }
+ ]
+}

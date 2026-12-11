@@ -1,0 +1,141 @@
+{
+ "meta": {
+  "plant_id": "L100001047810",
+  "plant_name": "Minnesota River power station",
+  "state": "Minnesota",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T13:45:55-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001054544",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://www.mmpa.org/power-supply/minnesota-river-station/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.mmpa.org/power-supply/minnesota-river-station/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Operating status check.\n\nStatus:\n- Open the EIA-860M file for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating. Plant 7844, generator UOO1 reads Status OP, Operating Year 2001, and no planned retirement year.\n- The Minnesota Municipal Power Agency page at https://www.mmpa.org/power-supply/minnesota-river-station/ describes the plant as running at times of peak demand."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.mmpa.org/power-supply/minnesota-river-station/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.mmpa.org/power-supply/minnesota-river-station/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power.\n\nWhat the document says:\n- The Minnesota Municipal Power Agency page at https://www.mmpa.org/power-supply/minnesota-river-station/ says the agency manages the plant and buys the electricity under a long term contract, and that it runs at times of peak demand. That is grid power, not backup for one site.\n- No document says the word no. The value is an inference."
+    }
+   },
+   "not_found": [
+    "Major area"
+   ],
+   "notes": "Still operating. No retirement, mothballing or completed sale found. The owner and fuel questions are raised separately."
+  }
+ ],
+ "plant_findings": {
+  "City": {
+   "value": "Chaska",
+   "refs": [
+    "https://www.mmpa.org/power-supply/minnesota-river-station/",
+    "https://www.google.com/maps/search/?api=1&query=44.79523,-93.58101"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.mmpa.org/power-supply/minnesota-river-station/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "City.\n\nWhere to find it:\n- The agency page at https://www.mmpa.org/power-supply/minnesota-river-station/ says the station 'consists of an electric generation plant and a distribution substation located in Chaska, Minnesota'.\n- Pin for the existing point: https://www.google.com/maps/search/?api=1&query=44.79523,-93.58101.\n- Major area: I found no document naming a district, so it stays blank."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100001054544",
+   "concern_type": "Owner(s)",
+   "question": "Is the City of Chaska the owner of the Minnesota River power station instead of the municipal power agency?",
+   "finding": "The agency page says 'The City of Chaska owns and financed the project, and MMPA manages the plant and purchases the electricity'. GEM lists Minnesota Municipal Power Agency at 100 percent. The Pollution Control Agency record also lists the owner as the City of Chaska.",
+   "recommendation": "Change the owner to City of Chaska [100%] if the reviewer agrees that the page shows a municipal owner. Keep the agency as the operator.",
+   "note": "Open https://www.mmpa.org/power-supply/minnesota-river-station/ and read the paragraph that starts 'The City of Chaska owns and financed the project'. The EIA-860M file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx names Minnesota Municipal Power Agny as the entity, which may be the reason for the difference. A change of owner needs two independent publishers, and only one document was found.",
+   "refs": [
+    "https://www.mmpa.org/power-supply/minnesota-river-station/"
+   ],
+   "proposed_value": {
+    "Owner(s)": "City of Chaska [100%]"
+   }
+  },
+  {
+   "gem_unit_id": "G100001054544",
+   "concern_type": "Fuel",
+   "question": "Should fuel oil be added as a second fuel for the Minnesota River power station?",
+   "finding": "The agency page lists the plant as 'Dual-fuel (natural gas and fuel oil)'. GEM shows natural gas only, and EIA lists natural gas as the energy source.",
+   "recommendation": "Add fossil liquids: fuel oil to the fuel list if the reviewer accepts the owner's own page as the source.",
+   "note": "Open https://www.mmpa.org/power-supply/minnesota-river-station/ and see the fact list that shows 49 MW and Dual-fuel (natural gas and fuel oil). The EIA-860M file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx shows only NG for generator UOO1. This was seen in passing and was not part of the assigned tasks.",
+   "refs": [
+    "https://www.mmpa.org/power-supply/minnesota-river-station/"
+   ],
+   "proposed_value": {
+    "Fuel": "fossil gas: natural gas, fossil liquids: fuel oil"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read the file, plant 7844."
+  },
+  {
+   "url": "https://www.mmpa.org/power-supply/minnesota-river-station/",
+   "used_for": [
+    "Status",
+    "City",
+    "Backup Power",
+    "Owner(s)",
+    "Fuel"
+   ],
+   "outcome": "verified",
+   "note": "Agency page read in full."
+  }
+ ]
+}

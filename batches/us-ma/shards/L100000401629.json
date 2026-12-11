@@ -1,0 +1,135 @@
+{
+ "meta": {
+  "plant_id": "L100000401629",
+  "plant_name": "Potter Station 2 power station",
+  "state": "Massachusetts",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T12:00:00-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401630",
+   "unit_name": "POT2",
+   "findings": {
+    "Status": {
+     "value": "retired",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Retired. Plant 1660, generators CC2 (76.0 MW) and CC3 (25.0 MW), unit code POT2, retirement January 2024."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The retired status is confirmed by the October 2026 EIA table. No document states a backup power value for this unit."
+  },
+  {
+   "gem_unit_id": "G100000402355",
+   "unit_name": "WAT1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating. Plant 1660, generator WAT1, status '(OP) Operating', nameplate 58.0 MW, operating year 2009. No planned retirement year is listed. I found no news of a retirement, mothballing or owner change."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Still operating in the October 2026 EIA table. No document I found says whether this unit is a backup unit. The Braintree air permit describes Watson Station as two quick-start simple-cycle turbines of 116 MW total, which does not say backup either."
+  },
+  {
+   "gem_unit_id": "G100000402356",
+   "unit_name": "WAT2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating. Plant 1660, generator WAT2, status '(OP) Operating', nameplate 58.0 MW, operating year 2009. No planned retirement year is listed. I found no news of a retirement, mothballing or owner change."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Still operating in the October 2026 EIA table. No document I found says whether this unit is a backup unit. The Braintree air permit describes Watson Station as two quick-start simple-cycle turbines of 116 MW total, which does not say backup either."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402355",
+   "concern_type": "identity",
+   "question": "Is Sierra Club's Thomas A. Watson unit 3 a project GEM should hold?",
+   "finding": "The Sierra Club list has a terminated 64 MW unit 3 at Thomas A. Watson Generating Station. The EIA table for October 2026 lists only WAT1 and WAT2 at plant 1660, at 58.0 MW each, and the Braintree air permit describes two Watson turbines.",
+   "recommendation": "Leave GEM as is. Only add a cancelled unit if a document dated 2020 or later names a third Watson turbine.",
+   "note": "I found no filing or news that names a third Watson unit. The Sierra Club list is a lead only and is not cited. Permit read: https://www.mass.gov/doc/braintree-braintree-electric-light-department/download, section describing Watson Station.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read the Operating and Retired sheets for plant 1660."
+  },
+  {
+   "url": "https://www.mass.gov/doc/braintree-braintree-electric-light-department/download",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Permit names Potter and Watson stations but does not state backup use."
+  },
+  {
+   "url": "https://www.pittsfieldma.gov/AgendaCenter/ViewFile/Agenda/_12082026-1145",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "Read the Pittsfield City Council agenda of December 8, 2026 that the harvest matched on the word peaker. It names no generator at Potter Station or anywhere in Braintree. The ISO New England public queue file of December 9, 2026 was read in full by the statewide search. Its only Massachusetts gas or oil request is C2026-L-045, a gas turbine at the Canal Substation, so no request touches this plant."
+  }
+ ]
+}

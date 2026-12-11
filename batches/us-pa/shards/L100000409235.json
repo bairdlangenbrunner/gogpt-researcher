@@ -1,0 +1,58 @@
+{
+ "meta": {
+  "plant_id": "L100000409235",
+  "plant_name": "Portland (PA) power station",
+  "state": "Pennsylvania",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T11:03:18-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000414079",
+   "unit_name": "5",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [],
+     "note": "Still operating, no change. The EIA-860M generator table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), Operating sheet, shows this row: Plant 3113, generator 5, status OP, nameplate 156.0 MW, petroleum liquids gas turbine, operating April 1997, no planned retirement listed. No retirement, mothballing or owner change was found in that file."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The October 2026 EIA-860M table still lists this unit as operating with no planned retirement. I found no document that states the Backup Power value. EIA tables do not carry that field, and I did not search further within the update budget."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026 Excel file read with python; operating rows matched by plant code."
+  }
+ ]
+}

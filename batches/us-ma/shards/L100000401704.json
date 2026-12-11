@@ -1,0 +1,144 @@
+{
+ "meta": {
+  "plant_id": "L100000401704",
+  "plant_name": "ANP Bellingham Energy Project",
+  "state": "Massachusetts",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T15:53:46-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402417",
+   "unit_name": "U1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2002,
+       "period": "November",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "The EIA table lists operating month 11 and year 2002."
+      }
+     ],
+     "note": "The EIA-860M table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx) is the Operating sheet. Plant 55211, generator U1, status OP Operating, nameplate 289.0 MW, operating year 2002. The same plant code has no row on the Planned, Retired or Canceled or Postponed sheets and no planned retirement year, so the unit is still operating and no retirement is announced."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.mass.gov/doc/bellingham-anp-bellingham-energy-co-llc/download"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.mass.gov/doc/bellingham-anp-bellingham-energy-co-llc/download",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The Massachusetts Department of Environmental Protection operating permit at https://www.mass.gov/doc/bellingham-anp-bellingham-energy-co-llc/download describes the plant as a combined cycle power facility. The text reads 'ABB GT-24 gas turbine rated at approximately 180 megawatts'. A combined cycle plant that sells to the grid is not a backup fleet, so the value stays no. The permit does not use the words backup power. No document uses the words backup power, so the value no is implied from the plant's role."
+    }
+   },
+   "not_found": [],
+   "notes": "The EIA table for October 2026 shows the unit operating with no planned retirement. I found no retirement, mothballing or owner change. Backup Power is confirmed as no only by implication from the permit."
+  },
+  {
+   "gem_unit_id": "G100000402418",
+   "unit_name": "U2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2002,
+       "period": "December",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "The EIA table lists operating month 12 and year 2002."
+      }
+     ],
+     "note": "The EIA-860M table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx) is the Operating sheet. Plant 55211, generator U2, status OP Operating, nameplate 289.0 MW, operating year 2002. The same plant code has no row on the Planned, Retired or Canceled or Postponed sheets and no planned retirement year, so the unit is still operating and no retirement is announced."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.mass.gov/doc/bellingham-anp-bellingham-energy-co-llc/download"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.mass.gov/doc/bellingham-anp-bellingham-energy-co-llc/download",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The Massachusetts Department of Environmental Protection operating permit at https://www.mass.gov/doc/bellingham-anp-bellingham-energy-co-llc/download describes the plant as a combined cycle power facility. The text reads 'ABB GT-24 gas turbine rated at approximately 180 megawatts'. A combined cycle plant that sells to the grid is not a backup fleet, so the value stays no. The permit does not use the words backup power. No document uses the words backup power, so the value no is implied from the plant's role."
+    }
+   },
+   "not_found": [],
+   "notes": "The EIA table for October 2026 shows the unit operating with no planned retirement. I found no retirement, mothballing or owner change. Backup Power is confirmed as no only by implication from the permit."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026 Operating sheet, read with python."
+  },
+  {
+   "url": "https://www.mass.gov/doc/bellingham-anp-bellingham-energy-co-llc/download",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Air permit for ANP Bellingham Energy Co. LLC, confirmed to be this plant by the plant name and the EIA plant code area. The other whole-plant leads in the brief (Waters River, Medway, Mystic, state dockets) are about other plants and are answered on those plants. The ISO New England public queue file of December 9, 2026 was read in full by the statewide search. Its only Massachusetts gas or oil request is C2026-L-045, a gas turbine at the Canal Substation, so no request touches this plant."
+  }
+ ]
+}

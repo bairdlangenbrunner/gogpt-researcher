@@ -1,0 +1,119 @@
+{
+ "meta": {
+  "plant_id": "L100000409275",
+  "plant_name": "Cleveland Cliffs Burns Harbor",
+  "state": "Indiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T22:50:40-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000414106",
+   "unit_name": "GEN5",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 10245, generator GEN5, status OP, nameplate 62.0 MW, operating year 1970. The unit is still listed as operating, with no planned retirement year. This re-checks the current status and changes nothing."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "I found no document that states whether this unit is backup power. The EIA table does not carry that field and the Indiana air permits describe the boilers and generators of the steel mill without a backup label. Backup Power stays at no with no source."
+  },
+  {
+   "gem_unit_id": "G100000414105",
+   "unit_name": "GEN6",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 10245, generator GEN6, status OP, nameplate 51.0 MW, operating year 1969. The unit is still listed as operating, with no planned retirement year. This re-checks the current status and changes nothing."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "I found no document that states whether this unit is backup power. The EIA table does not carry that field and the Indiana air permits describe the boilers and generators of the steel mill without a backup label. Backup Power stays at no with no source."
+  },
+  {
+   "gem_unit_id": "G100000414104",
+   "unit_name": "GEN7",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 10245, generator GEN7, status OP, nameplate 63.2 MW, operating year 1969. The unit is still listed as operating, with no planned retirement year. This re-checks the current status and changes nothing."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "I found no document that states whether this unit is backup power. The EIA table does not carry that field and the Indiana air permits describe the boilers and generators of the steel mill without a backup label. Backup Power stays at no with no source."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026 loads; rows read from the file."
+  },
+  {
+   "url": "https://www.steelmarketupdate.com/2026/04/20/cliffs-advances-modernization-consolidation-and-line-restarts-across-footprint/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "failed",
+   "note": "The page loaded but the check did not find the plant name. It reports a plate mill idled at Burns Harbor, which is not the power units."
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+  "meta": {
+    "lane": "newunits",
+    "scope": {
+      "country": "United States",
+      "state": "Delaware",
+      "postal": "de",
+      "kind": "state",
+      "slug": "delaware",
+      "quarter": "q4-2026",
+      "csv": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/scripts/gem_export_gogpt_scoped.csv"
+    },
+    "generated": "2026-12-09T16:25:44-05:00",
+    "mode": "update",
+    "counts": {
+      "records": 2
+    }
+  },
+  "records": [
+    {
+      "gem_plant_id": "L100000402448",
+      "plant_name": "Delaware City Plant power station",
+      "unit_name": "4",
+      "fields": {
+        "Fuel": "fossil gas: natural gas",
+        "Status": "announced",
+        "Capacity (MW)": "82.7",
+        "Start year": "2029",
+        "Turbine/Engine Technology": "unknown",
+        "Owner(s)": "Delaware City Refining Company LLC [100%]"
+      },
+      "refs": {
+        "Fuel Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-1793"
+        ],
+        "Status Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-1793",
+          "https://www.delawarebusinessnow.com/news/green_biz/indian-river-gas-fired-site-makes-list-of-proposed-power-plants/article_a35727ab-62d1-4a53-8434-7cbccb298688.html"
+        ],
+        "Capacity Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-1793"
+        ],
+        "Start Year Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-1793"
+        ],
+        "Owners Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-1793",
+          "https://www.delawarebusinessnow.com/news/green_biz/indian-river-gas-fired-site-makes-list-of-proposed-power-plants/article_a35727ab-62d1-4a53-8434-7cbccb298688.html"
+        ],
+        "Turbine/Engine Technology Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-1793"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.interconnection.fyi/project/pjm-c01-1793",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "An interconnection.fyi page for PJM request C01-1793 at Reybold 138 kV: gas, developer Delaware City Refining Company LLC, status active, 82.7 MW. The checker passed on '82.7' and 'Delaware City Refining'. PJM's own cycle list, in the file the harvest saved on October 21, 2026, gives the same row: maximum facility output 266.0 MW, energy 82.7 MW, capacity 65.7 MW, submitted April 24, 2026, requested in service January 1, 2029. PJM's page is built by a script. The checker, fetch.py and a full browser render could not read the row so this lead site is the citation and the value needs a second source to count as confirmed."
+        },
+        {
+          "url": "https://www.delawarebusinessnow.com/news/green_biz/indian-river-gas-fired-site-makes-list-of-proposed-power-plants/article_a35727ab-62d1-4a53-8434-7cbccb298688.html",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "A Delaware Business Now article of August 5, 2026, updated October 13, 2026. It says PJM listed an Indian River site conversion to natural gas among the projects that qualified for the first cycle of its new queue process, and 'The list included the Reybold gas-fired plant proposed by Delaware City Refining Co.'"
+        }
+      ],
+      "milestones": [
+        {
+          "status": "announced",
+          "year": "2026",
+          "period": "April",
+          "sources": [
+            "https://www.interconnection.fyi/project/pjm-c01-1793"
+          ]
+        }
+      ],
+      "not_found": {
+        "Turbine/Engine Technology": "Searched the interconnection.fyi page, PJM's cycle list as saved by the harvest, the Delaware Business Now article and the refinery's 2020 proposed Title V permit. None says whether the request is a turbine, engines or a combined cycle.",
+        "Number Of Engines": "No source gives a unit count."
+      },
+      "researcher_notes": "PJM first-cycle request C01-1793 was filed April 24, 2026 by Delaware City Refining Company LLC, the refinery's owner. It is natural gas at the Reybold 138 kV point in New Castle County, with a requested in-service date of January 1, 2029. Reybold is the refinery's own connection point: PJM's older requests there are the refinery's units, such as X3-070, 'PBF Delaware City Refinery Units G3, G6 & G7'. So the request is placed at the Delaware City Plant power station and not at a new site. PJM's row gives three figures. The maximum facility output is 266.0 MW, which covers the whole connection with the existing units. The energy figure is 82.7 MW, the new output this request adds. The capacity figure is 65.7 MW, the part sold as capacity. I used 82.7 MW as the new unit's nameplate because it is the output the request adds. The 266.0 MW is about CT1 and CT2 at 92 MW each plus 82.7 MW, which fits a new unit of about 82.7 MW. Delaware Business Now wrote on August 5, 2026 that PJM's list included 'the Reybold gas-fired plant proposed by Delaware City Refining Co.' The unit name 4 follows CT1, CT2 and G3. The start year 2029 is the requested in-service date. The technology is unknown because no source names it. The status is announced, from a queue entry. See the question on this plant about whether it replaces G3. For the technology I searched the PJM row, the interconnection.fyi page, the Delaware Business Now article, the refinery's 2020 proposed Title V permit and news searches for a turbine or engine order by the refinery. None names a design, so the technology is unknown.",
+      "record_id": "L100000402448:new:4",
+      "checks": [],
+      "source_task": "de-all",
+      "country": "United States"
+    },
+    {
+      "gem_plant_id": "L100000103819",
+      "plant_name": "Indian River power station",
+      "unit_name": "5",
+      "fields": {
+        "Fuel": "fossil gas: natural gas",
+        "Status": "cancelled",
+        "Capacity (MW)": "1496.3",
+        "Cancellation year": "2026",
+        "Turbine/Engine Technology": "unknown",
+        "Owner(s)": "NRG Indian River Energy Center LLC [100%]"
+      },
+      "refs": {
+        "Fuel Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-1130"
+        ],
+        "Status Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-1130",
+          "https://www.delawarebusinessnow.com/news/green_biz/indian-river-gas-fired-site-makes-list-of-proposed-power-plants/article_a35727ab-62d1-4a53-8434-7cbccb298688.html"
+        ],
+        "Capacity Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-1130"
+        ],
+        "Cancellation year Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-1130"
+        ],
+        "Turbine/Engine Technology Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-1130"
+        ],
+        "Owners Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-1130"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.interconnection.fyi/project/pjm-c01-1130",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "An interconnection.fyi page for PJM request C01-1130 at Indian River 230 kV: gas, 1496.3396 MW, developer NRG Indian River Energy Center LLC, Sussex County, status withdrawn. The checker passed on 'Withdrawn' and '1496'. PJM's own cycle list, in the file the harvest saved on October 21, 2026, gives maximum facility output 1,496.3 MW, energy 1,496.3 MW, capacity 1,450.2 MW, submitted February 23, 2026, requested in service December 15, 2031, withdrawn September 24, 2026. PJM's page is built by a script and could not be read by the checker, fetch.py or a full browser render so this lead site is the citation and the values need a second source to count as confirmed."
+        },
+        {
+          "url": "https://www.delawarebusinessnow.com/news/green_biz/indian-river-gas-fired-site-makes-list-of-proposed-power-plants/article_a35727ab-62d1-4a53-8434-7cbccb298688.html",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "A Delaware Business Now article of August 5, 2026, updated October 13, 2026. It says PJM listed an Indian River site conversion to natural gas among the projects that qualified for the first cycle of its new queue process, and 'The list included the Reybold gas-fired plant proposed by Delaware City Refining Co.'"
+        }
+      ],
+      "milestones": [
+        {
+          "status": "announced",
+          "year": "2026",
+          "period": "February",
+          "sources": [
+            "https://www.interconnection.fyi/project/pjm-c01-1130"
+          ]
+        },
+        {
+          "status": "cancelled",
+          "year": "2026",
+          "period": "September",
+          "sources": [
+            "https://www.interconnection.fyi/project/pjm-c01-1130"
+          ]
+        }
+      ],
+      "not_found": {
+        "Turbine/Engine Technology": "Searched the interconnection.fyi page, PJM's cycle list as saved by the harvest, the Delaware Business Now article and the Spotlight Delaware article of April 3, 2026. None says what kind of gas plant was requested.",
+        "Number Of Engines": "No source gives a unit count.",
+        "Owner entity": "The entity lookup found no entity named NRG Indian River Energy Center LLC. The existing plant's owner is Indian River Power LLC, also an NRG company. The queue applicant's name is used as a new entity."
+      },
+      "researcher_notes": "PJM first-cycle request C01-1130 was filed February 23, 2026 by NRG Indian River Energy Center LLC for natural gas at the Indian River 230 kV point in Sussex County, with a requested in-service date of December 15, 2031. Indian River is its own GEM plant, the retired coal station near Millsboro, so the request is a new unit at that plant and not at Delaware City. GEM holds coal units 1 to 4 there, so the new unit is named 5. PJM's row gives 1,496.3 MW as both the maximum facility output and the energy figure, and 1,450.2 MW as the capacity figure. I used 1,496.3 MW because it is the full output the request asks for. The project was public. Delaware Business Now reported on August 5, 2026 that an Indian River conversion to natural gas was on PJM's first-cycle list. Spotlight Delaware reported on April 3, 2026 that two state senators planned to meet NRG about a gas plant there, while NRG called its plans undetermined. PJM shows the request withdrawn on September 24, 2026. No newer request at Indian River is in PJM's list, and no NRG statement about a gas plant was found. The unit is added as cancelled with cancellation year 2026 because the only filing for it was withdrawn. See the question on this plant. The status, capacity and withdrawal rest on a site that copies PJM's list, so they need a second source to count as confirmed. For the technology I searched the PJM row, the interconnection.fyi page, the Delaware Business Now and Spotlight Delaware articles, NRG's comment letter of August 14, 2026 to the state, NRG's news releases and news searches for a turbine order at Indian River. None names a turbine, engines or a combined cycle, so the technology is unknown.",
+      "action": "Add unit 5 to Indian River power station: natural gas, technology unknown, 1,496.3 MW, cancelled in 2026, with the timeline below.",
+      "record_id": "L100000103819:new:5",
+      "checks": [],
+      "source_task": "de-all",
+      "country": "United States"
+    }
+  ]
+}

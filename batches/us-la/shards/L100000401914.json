@@ -1,0 +1,152 @@
+{
+ "meta": {
+  "plant_id": "L100000401914",
+  "plant_name": "Louisiana 2 power station",
+  "state": "Louisiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:24:32-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402842",
+   "unit_name": "10",
+   "findings": {
+    "Status": {
+     "value": "mothballed",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This is a re-check with no change. The EIA-860M table for October 2026, in the Operating sheet, plant 1392 Louisiana 2, generator 10, shows 50.0 MW natural gas steam turbine, operating since 1950, status '(SB) Standby/Backup: available for service but not normally used'. That fits mothballed, so the status stays."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Status Detail",
+    "Latest Activity"
+   ],
+   "notes": "The EIA table for October 2026 still lists this unit as standby. No retirement date is listed. I found no document dated for when it was mothballed. An Entergy fossil portfolio sheet from June 2020 (saved copy) lists it as a Reserve unit, which it defines as 'Units presently are non-operational', but gives no date."
+  },
+  {
+   "gem_unit_id": "G100000402843",
+   "unit_name": "11",
+   "findings": {
+    "Status": {
+     "value": "mothballed",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This is a re-check with no change. The EIA-860M table for October 2026, in the Operating sheet, plant 1392 Louisiana 2, generator 11, shows 50.0 MW natural gas steam turbine, operating since 1950, status '(SB) Standby/Backup: available for service but not normally used'. That fits mothballed, so the status stays."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Status Detail",
+    "Latest Activity"
+   ],
+   "notes": "The EIA table for October 2026 still lists this unit as standby. No retirement date is listed. I found no document dated for when it was mothballed. An Entergy fossil portfolio sheet from June 2020 (saved copy) lists it as a Reserve unit, which it defines as 'Units presently are non-operational', but gives no date."
+  },
+  {
+   "gem_unit_id": "G100000402844",
+   "unit_name": "12",
+   "findings": {
+    "Status": {
+     "value": "mothballed",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This is a re-check with no change. The EIA-860M table for October 2026, in the Operating sheet, plant 1392 Louisiana 2, generator 12, shows 75.0 MW natural gas steam turbine, operating since 1953, status '(SB) Standby/Backup: available for service but not normally used'. That fits mothballed, so the status stays."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Status Detail",
+    "Latest Activity"
+   ],
+   "notes": "The EIA table for October 2026 still lists this unit as standby. No retirement date is listed. I found no document dated for when it was mothballed. An Entergy fossil portfolio sheet from June 2020 (saved copy) lists it as a Reserve unit, which it defines as 'Units presently are non-operational', but gives no date."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402842",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a dated document for when Louisiana 2 units 10, 11 and 12 were mothballed?",
+   "finding": "I searched the web, the EIA table for October 2026 and Entergy's fossil portfolio sheet. The sheet, saved at https://web.archive.org/web/20240808175437/https://www.entergy.com/userfiles/content/operations_information/Utility_Fossil_and_Renewable_Portfolio.pdf (Unit Role column, LA Station 2 units 10, 11 and 12), lists all three as Reserve, which it defines as 'Units presently are non-operational', with no date. The EIA table shows standby status and no date.",
+   "recommendation": "Leave the mothballed step undated for now. Ask Entergy Louisiana or check the commission's deactivation filings for the date.",
+   "note": "I looked at the EIA table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, the Entergy portfolio sheet and a general web search. Nothing gave a month or year. The same search found no document stating Backup Power for these units. The EIA standby label is a status, not a statement that the units are backup power at a data center, so Backup Power stays no with no source.",
+   "refs": [
+    "https://web.archive.org/web/20240808175437/https://www.entergy.com/userfiles/content/operations_information/Utility_Fossil_and_Renewable_Portfolio.pdf"
+   ],
+   "sibling_unit_ids": [
+    "G100000402843",
+    "G100000402844"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read plant 1392 in the Operating sheet."
+  },
+  {
+   "url": "https://web.archive.org/web/20240808175437/https://www.entergy.com/userfiles/content/operations_information/Utility_Fossil_and_Renewable_Portfolio.pdf",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Live address returns 404, so this is a saved copy. It names the units as Reserve but gives no date."
+  },
+  {
+   "url": "https://www.entergylouisiana.com/irp/2023-irp",
+   "used_for": [
+    "Whole plant"
+   ],
+   "outcome": "not relevant",
+   "note": "Not opened. The notes say the plan is speculative and the next plan is due late 2026 or early 2027. Leads from the state plan, queue and Cleco sale were not researched in this pass because of the budget."
+  }
+ ]
+}

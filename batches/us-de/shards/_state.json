@@ -1,0 +1,906 @@
+{
+  "meta": {
+    "task": "Delaware statewide merge of the scope-wide part",
+    "state": "Delaware",
+    "kind": "statewide",
+    "generated": "2026-12-09T16:19:39-05:00",
+    "done": true,
+    "model": "Opus 5.5 merge of the de-all part (Sonnet 5.5)",
+    "searched": [
+      "Read the Starwood Digital Ventures status decision application of October 31, 2025 and counted the generators by hand from the project description, the air emissions table and Attachment 2.",
+      "Read the state's status decision letter of February 3, 2026, the notice of February 4, 2026, the Coastal Zone Industrial Control Board's final order of April 17, 2026 and the August 28, 2026 article on the withdrawn Superior Court appeal.",
+      "Read the Delmarva 2016 integrated resource plan from its 294 scanned pages by text recognition, the Delaware Electric Cooperative plan in full, the DEMEC presentation, the state grid analysis and the 2024 energy plan, and wrote four plan reads.",
+      "Checked Senate Bill 191 and 26 Del. C. 1007(c)(1): no Delmarva plan is required after December 2016, so the 2016 plan is the newest.",
+      "Read House Bill 445 and the order opening regulation docket 3016: large loads must produce or procure clean power and single-cycle and open-cycle gas plants do not count.",
+      "Read the Delmarva large load docket 25-0826 testimony, the proposed tariff, Starwood's comments and the joint agency comments for gas plants, on-site generation and Indian River: none proposes one.",
+      "Read the three PJM first-cycle Delaware gas requests and the news on the Indian River restart, which PJM shows withdrawn on September 24, 2026.",
+      "Settled the 125 unmatched commission dockets by title: 96 solar, 24 fuel cell tariff compliance filings, and five others with no gas or oil plant.",
+      "Settled the 65 unmatched DNREC air and Coastal Zone notices: none is a gas or oil plant or fleet of 50 MW.",
+      "Read the October 2026 EIA generator file for Delaware: no planned gas or oil unit, and no operating plant that GEM lacks reaches 50 MW a unit. The Beasley station's 100 MW in DEMEC's slide is two units of 45 and 51 MW and GEM holds the 51 MW unit.",
+      "Searched news for other Delaware data center proposals and found 300 MW, 100 MW and early-stage loads with no generation named.",
+      "Checked PJM's cycle list file saved by the harvest on October 21, 2026 for C01-1793 and C01-1130: maximum facility output, energy and capacity figures.",
+      "Tried PJM's cycle page with the checker, fetch.py and a full browser render; none could read the rows.",
+      "Read the Spotlight Delaware article of April 3, 2026 on the Indian River restart and NRG's August 14, 2026 comment letter on the state's greenhouse gas rules, which names no gas plant.",
+      "Read the state's 2020 proposed Title V permit for the Delaware City refinery for a standby date for G3; none is given.",
+      "Recounted the Starwood generators from the application's equipment table on PDF page 42.",
+      "Opened the Division of Corporations entity search: the page loads but every search needs a CAPTCHA, so no name was searched there. Owners were taken from the documents.",
+      "Environmental Navigator, Smyrna's council page, the state meeting calendar and Wilmington's agenda archive could not be read item by item; the coverage list says what a person must open."
+    ],
+    "irp_summary": "Four plans were read. The Delmarva 2016 plan is the newest and names no new Delaware gas or oil plant. The cooperative and municipal utility plans and the state's grid analysis name none either. Eight independent generators, out-of-state utilities and a financial owner are listed as not planners. Delmarva Power and Light's 2016 integrated resource plan is the newest, because Senate Bill 191 of 2018 ended the two-year plan filing after December 2016."
+  },
+  "newplants": [
+    {
+      "plant_name": "Starwood Delaware City Data Center power station",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Delaware",
+        "Local area (taluk, county)": "New Castle",
+        "City": "Delaware City",
+        "Other Name(s)": "Project Washington; Starwood Digital Ventures data center campus",
+        "Latitude": "39.598",
+        "Longitude": "-75.640",
+        "Location accuracy": "approximate",
+        "Owner(s)": "Starwood Digital Ventures [100%]"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://www.google.com/maps/search/?api=1&query=39.598,-75.640"
+        ],
+        "Owners Data Source": [
+          "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20250425/status-decision-application.pdf",
+          "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20260043/Status-Decision.pdf"
+        ],
+        "links": [
+          "https://dnrec.delaware.gov/public-notices/cce20250425/",
+          "https://dnrec.delaware.gov/public-notices/cce20260043/",
+          "https://spotlightdelaware.org/2026/02/25/delaware-city-data-center-developer-appeals-its-coastal-zone-denial/"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=39.598,-75.640",
+          "ok": true,
+          "contains_value": false,
+          "name_found": false,
+          "note": "A Google Maps pin at 39.598, -75.640, my own estimate of the middle of the two parcels. The application places them between Hamburg Road, River Road, Governor Lea Road and Red Lion Creek north of Delaware City, with a Delmarva substation and the Bloom Energy plant east of the site off Route 9. The point is approximate and was not seen in imagery."
+        },
+        {
+          "url": "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20250425/status-decision-application.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "A status decision application filed October 31, 2025 for Project CZA-448SD, posted by the state environmental agency. PDF page 7, the project description: 'Six data centers are expected to be constructed in Phase 1 and backed up by approximately 252, 3 MW generators and six, 1.5MW house generators', and the same for Phase 2. PDF pages 11 and 12, notes under the air emissions table: '504 data center emergency generator units and 12 house emergency generator units'. PDF page 13: '516 Double-walled 5,020-gallon diesel fuel belly tanks'. PDF page 42, Attachment 2, the equipment table: Data Center Unit Phase 1 252 units, Phase 2 252 units, House Unit Phase 1 6 units, Phase 2 6 units. PDF page 44, the Caterpillar sheet: Engine Power 3,000 ekW, Fuel Type Diesel. I counted 252 + 252 + 6 + 6 = 516 generators myself. The checker passed on '252 units', '3,000 ekW' and 'Starwood'."
+        },
+        {
+          "url": "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20260043/Status-Decision.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The state environmental agency's status decision letter of February 3, 2026 to Starwood Digital Ventures. It says the project includes 516 generators, each co-located with a 5,020-gallon diesel tank, and finds Project Washington a prohibited heavy industry use under the Coastal Zone Act."
+        },
+        {
+          "url": "https://dnrec.delaware.gov/public-notices/cce20250425/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The state notice of the status decision request, published December 10, 2025, for a data center campus on two New Castle County tax parcels on Hamburg Road, River Road and Governor Lea Road."
+        },
+        {
+          "url": "https://dnrec.delaware.gov/public-notices/cce20260043/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The state environmental agency's notice of the Starwood status decision, published February 4, 2026. It says the proposed activities included 'the installation of 516 generators' and gives the appeal deadline of February 18, 2026."
+        },
+        {
+          "url": "https://spotlightdelaware.org/2026/02/25/delaware-city-data-center-developer-appeals-its-coastal-zone-denial/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "A Spotlight Delaware article of February 25, 2026 on Starwood appealing the denial of its Coastal Zone status. It names Starwood Digital Ventures and the Delaware City data center project."
+        }
+      ],
+      "tier": "medium",
+      "checks": [
+        39
+      ],
+      "irp": false,
+      "milestones": [
+        {
+          "status": "pre-construction",
+          "year": "2025",
+          "period": "October",
+          "sources": [
+            "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20250425/status-decision-application.pdf"
+          ]
+        },
+        {
+          "status": "cancelled",
+          "year": "2026",
+          "period": "July",
+          "sources": [
+            "https://www.newsfromthestates.com/article/project-washington-pulls-appeal-data-center-wont-proceed-under-current-plan"
+          ]
+        }
+      ],
+      "not_found": {
+        "Start year": "A cancelled unit takes no start year. The application said Phase 1 was expected to begin operating in 2028.",
+        "Owner entity": "The entity lookup found no entity named Starwood Digital Ventures. Starwood Capital Group Holdings exists, but no document read says it is the parent, so the developer's own name from the application is used as a new entity."
+      },
+      "researcher_notes": "This is the backup diesel generator fleet of Starwood Digital Ventures' Project Washington data center campus north of Delaware City, New Castle County. The developer filed an application for a Coastal Zone Act status decision with the state environmental agency on October 31, 2025. The application describes 11 data center buildings in two phases. The equipment table on PDF page 42 lists 252 data center generators and 6 house generators in each phase. I counted 504 generators of 3 MW and 12 of 1.5 MW, which is 516 generators and 1,530 MW. That matches the 516 diesel tanks on PDF page 13 and the 516 generators in the state's decision. The four unit rows are one per phase and generator size: P1-EG and P2-EG hold 252 generators of 3 MW each, and P1-HG and P2-HG hold 6 house generators of 1.5 MW each. The state decided on February 3, 2026 that the project is a heavy industry use the Coastal Zone Act prohibits, mainly because of this generator and tank fleet. The Coastal Zone Industrial Control Board affirmed that decision on April 17, 2026. Starwood appealed to the Superior Court and withdrew the appeal in early July 2026, according to a Spotlight Delaware article of August 28, 2026 republished by News From The States. The status is cancelled, not shelved. The state's denial is final and no appeal is pending, so this fleet cannot be built in this design. GEM's cancelled status covers a project stopped by a government, and here the state's decision stopped it. Starwood told the reporter it is looking for a path forward with state and local regulators. A new design would need a new application and would be a new entry. The cancellation year is 2026, the month the appeal ended. The timeline has the application in October 2025 as the pre-construction step. The campus would also draw up to 1.2 GW from Delmarva Power. That is a load, not a generator. The point is my estimate between the two parcels on Hamburg Road, River Road and Governor Lea Road, so it is approximate.",
+      "action": "Create the Starwood Delaware City Data Center power station with the four unit rows below, status cancelled with cancellation year 2026. Put the application, the denial, the board's order and the withdrawn appeal in the timeline and Status Detail. Name Project Washington in Project Links.",
+      "units": [
+        {
+          "unit_name": "P1-EG",
+          "fields": {
+            "Fuel": "fossil liquids: diesel",
+            "Status": "cancelled",
+            "Turbine/Engine Technology": "internal combustion",
+            "Number Of Engines": "252",
+            "Capacity Per Engine": "3.0",
+            "Capacity (MW)": "756.0",
+            "Cancellation year": "2026",
+            "Captive industry use": "power",
+            "Captive industry type": "data center",
+            "Captive non-industry use": "none",
+            "Backup Power": "yes"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20250425/status-decision-application.pdf"
+            ],
+            "Status Data Source": [
+              "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20260043/Status-Decision.pdf",
+              "https://documents.dnrec.delaware.gov/Admin/CZICB/Decisions/CZ-2026-01-Starwood-Digital-Ventures.pdf",
+              "https://www.newsfromthestates.com/article/project-washington-pulls-appeal-data-center-wont-proceed-under-current-plan"
+            ],
+            "Cancellation year Data Source": [
+              "https://www.newsfromthestates.com/article/project-washington-pulls-appeal-data-center-wont-proceed-under-current-plan",
+              "https://documents.dnrec.delaware.gov/Admin/CZICB/Decisions/CZ-2026-01-Starwood-Digital-Ventures.pdf"
+            ],
+            "Capacity Data Source": [
+              "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20250425/status-decision-application.pdf"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20250425/status-decision-application.pdf"
+            ],
+            "Captive Data Source": [
+              "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20250425/status-decision-application.pdf"
+            ],
+            "Backup Power Data Source": [
+              "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20250425/status-decision-application.pdf"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20250425/status-decision-application.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "A status decision application filed October 31, 2025 for Project CZA-448SD, posted by the state environmental agency. PDF page 7, the project description: 'Six data centers are expected to be constructed in Phase 1 and backed up by approximately 252, 3 MW generators and six, 1.5MW house generators', and the same for Phase 2. PDF pages 11 and 12, notes under the air emissions table: '504 data center emergency generator units and 12 house emergency generator units'. PDF page 13: '516 Double-walled 5,020-gallon diesel fuel belly tanks'. PDF page 42, Attachment 2, the equipment table: Data Center Unit Phase 1 252 units, Phase 2 252 units, House Unit Phase 1 6 units, Phase 2 6 units. PDF page 44, the Caterpillar sheet: Engine Power 3,000 ekW, Fuel Type Diesel. I counted 252 + 252 + 6 + 6 = 516 generators myself. The checker passed on '252 units', '3,000 ekW' and 'Starwood'."
+            },
+            {
+              "url": "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20260043/Status-Decision.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "The state environmental agency's status decision letter of February 3, 2026 to Starwood Digital Ventures. It says the project includes 516 generators, each co-located with a 5,020-gallon diesel tank, and finds Project Washington a prohibited heavy industry use under the Coastal Zone Act."
+            },
+            {
+              "url": "https://documents.dnrec.delaware.gov/Admin/CZICB/Decisions/CZ-2026-01-Starwood-Digital-Ventures.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "The Coastal Zone Industrial Control Board's Decision and Final Order in appeal 2026-01, dated April 17, 2026. It ends 'The Secretary's Status Decision is AFFIRMED.' and repeats 252 generators of 3 MW and six of 1.5 MW in each phase."
+            },
+            {
+              "url": "https://www.newsfromthestates.com/article/project-washington-pulls-appeal-data-center-wont-proceed-under-current-plan",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "A News From The States and Spotlight Delaware article of August 28, 2026. It says: 'in early July, the company voluntarily withdrew the appeal' to the Delaware Superior Court, and that the project 'is not allowed to move forward under its current design'. It also quotes Starwood saying it is 'continuing its work with state and local regulators ... to find a pathway forward'."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "pre-construction",
+              "year": "2025",
+              "period": "October",
+              "sources": [
+                "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20250425/status-decision-application.pdf"
+              ]
+            },
+            {
+              "status": "cancelled",
+              "year": "2026",
+              "period": "July",
+              "sources": [
+                "https://www.newsfromthestates.com/article/project-washington-pulls-appeal-data-center-wont-proceed-under-current-plan"
+              ]
+            }
+          ],
+          "not_found": {
+            "Equipment Manufacturer/Model": "Searched the application and its attachments. The application attaches a Caterpillar C175-16 sheet of 3,000 ekW but says the final model depends on what is available at purchase, so no model is confirmed.",
+            "Start year": "A cancelled unit takes no start year. The application said Phase 1 was expected to begin operating in 2028."
+          },
+          "researcher_notes": "Unit P1-EG is the Phase 1 group the application describes as 252 data center emergency generators of 3 MW. The count is on PDF page 42 of the application, Attachment 2, the equipment table, and on PDF page 7, the project description. 252 times 3.0 MW is 756.0 MW. The 3 MW figure is the electrical rating on the Caterpillar sheet, PDF page 44, 3,000 ekW. Attachment 2 also gives 3,268 kW, which is horsepower converted to kilowatts, so it is not used. Backup Power is yes because the application says on PDF page 7 that all generators are for emergency use. The status is cancelled for the reason given in the plant note."
+        },
+        {
+          "unit_name": "P1-HG",
+          "fields": {
+            "Fuel": "fossil liquids: diesel",
+            "Status": "cancelled",
+            "Turbine/Engine Technology": "internal combustion",
+            "Number Of Engines": "6",
+            "Capacity Per Engine": "1.5",
+            "Capacity (MW)": "9.0",
+            "Cancellation year": "2026",
+            "Captive industry use": "power",
+            "Captive industry type": "data center",
+            "Captive non-industry use": "none",
+            "Backup Power": "yes"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20250425/status-decision-application.pdf"
+            ],
+            "Status Data Source": [
+              "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20260043/Status-Decision.pdf",
+              "https://documents.dnrec.delaware.gov/Admin/CZICB/Decisions/CZ-2026-01-Starwood-Digital-Ventures.pdf",
+              "https://www.newsfromthestates.com/article/project-washington-pulls-appeal-data-center-wont-proceed-under-current-plan"
+            ],
+            "Cancellation year Data Source": [
+              "https://www.newsfromthestates.com/article/project-washington-pulls-appeal-data-center-wont-proceed-under-current-plan",
+              "https://documents.dnrec.delaware.gov/Admin/CZICB/Decisions/CZ-2026-01-Starwood-Digital-Ventures.pdf"
+            ],
+            "Capacity Data Source": [
+              "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20250425/status-decision-application.pdf"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20250425/status-decision-application.pdf"
+            ],
+            "Captive Data Source": [
+              "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20250425/status-decision-application.pdf"
+            ],
+            "Backup Power Data Source": [
+              "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20250425/status-decision-application.pdf"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20250425/status-decision-application.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "A status decision application filed October 31, 2025 for Project CZA-448SD, posted by the state environmental agency. PDF page 7, the project description: 'Six data centers are expected to be constructed in Phase 1 and backed up by approximately 252, 3 MW generators and six, 1.5MW house generators', and the same for Phase 2. PDF pages 11 and 12, notes under the air emissions table: '504 data center emergency generator units and 12 house emergency generator units'. PDF page 13: '516 Double-walled 5,020-gallon diesel fuel belly tanks'. PDF page 42, Attachment 2, the equipment table: Data Center Unit Phase 1 252 units, Phase 2 252 units, House Unit Phase 1 6 units, Phase 2 6 units. PDF page 44, the Caterpillar sheet: Engine Power 3,000 ekW, Fuel Type Diesel. I counted 252 + 252 + 6 + 6 = 516 generators myself. The checker passed on '252 units', '3,000 ekW' and 'Starwood'."
+            },
+            {
+              "url": "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20260043/Status-Decision.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "The state environmental agency's status decision letter of February 3, 2026 to Starwood Digital Ventures. It says the project includes 516 generators, each co-located with a 5,020-gallon diesel tank, and finds Project Washington a prohibited heavy industry use under the Coastal Zone Act."
+            },
+            {
+              "url": "https://documents.dnrec.delaware.gov/Admin/CZICB/Decisions/CZ-2026-01-Starwood-Digital-Ventures.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "The Coastal Zone Industrial Control Board's Decision and Final Order in appeal 2026-01, dated April 17, 2026. It ends 'The Secretary's Status Decision is AFFIRMED.' and repeats 252 generators of 3 MW and six of 1.5 MW in each phase."
+            },
+            {
+              "url": "https://www.newsfromthestates.com/article/project-washington-pulls-appeal-data-center-wont-proceed-under-current-plan",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "A News From The States and Spotlight Delaware article of August 28, 2026. It says: 'in early July, the company voluntarily withdrew the appeal' to the Delaware Superior Court, and that the project 'is not allowed to move forward under its current design'. It also quotes Starwood saying it is 'continuing its work with state and local regulators ... to find a pathway forward'."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "pre-construction",
+              "year": "2025",
+              "period": "October",
+              "sources": [
+                "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20250425/status-decision-application.pdf"
+              ]
+            },
+            {
+              "status": "cancelled",
+              "year": "2026",
+              "period": "July",
+              "sources": [
+                "https://www.newsfromthestates.com/article/project-washington-pulls-appeal-data-center-wont-proceed-under-current-plan"
+              ]
+            }
+          ],
+          "not_found": {
+            "Equipment Manufacturer/Model": "Searched the application and its attachments. The application attaches a Caterpillar C175-16 sheet of 3,000 ekW but says the final model depends on what is available at purchase, so no model is confirmed.",
+            "Start year": "A cancelled unit takes no start year. The application said Phase 1 was expected to begin operating in 2028."
+          },
+          "researcher_notes": "Unit P1-HG is the Phase 1 group the application describes as 6 house emergency generators of 1.5 MW. The count is on PDF page 42 of the application, Attachment 2, the equipment table, and on PDF page 7, the project description. 6 times 1.5 MW is 9.0 MW. The 1.5 MW figure is in the application text on PDF page 7. Attachment 2 estimates the house unit at half the size of a data center unit. Backup Power is yes because the application says on PDF page 7 that all generators are for emergency use. The status is cancelled for the reason given in the plant note."
+        },
+        {
+          "unit_name": "P2-EG",
+          "fields": {
+            "Fuel": "fossil liquids: diesel",
+            "Status": "cancelled",
+            "Turbine/Engine Technology": "internal combustion",
+            "Number Of Engines": "252",
+            "Capacity Per Engine": "3.0",
+            "Capacity (MW)": "756.0",
+            "Cancellation year": "2026",
+            "Captive industry use": "power",
+            "Captive industry type": "data center",
+            "Captive non-industry use": "none",
+            "Backup Power": "yes"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20250425/status-decision-application.pdf"
+            ],
+            "Status Data Source": [
+              "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20260043/Status-Decision.pdf",
+              "https://documents.dnrec.delaware.gov/Admin/CZICB/Decisions/CZ-2026-01-Starwood-Digital-Ventures.pdf",
+              "https://www.newsfromthestates.com/article/project-washington-pulls-appeal-data-center-wont-proceed-under-current-plan"
+            ],
+            "Cancellation year Data Source": [
+              "https://www.newsfromthestates.com/article/project-washington-pulls-appeal-data-center-wont-proceed-under-current-plan",
+              "https://documents.dnrec.delaware.gov/Admin/CZICB/Decisions/CZ-2026-01-Starwood-Digital-Ventures.pdf"
+            ],
+            "Capacity Data Source": [
+              "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20250425/status-decision-application.pdf"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20250425/status-decision-application.pdf"
+            ],
+            "Captive Data Source": [
+              "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20250425/status-decision-application.pdf"
+            ],
+            "Backup Power Data Source": [
+              "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20250425/status-decision-application.pdf"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20250425/status-decision-application.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "A status decision application filed October 31, 2025 for Project CZA-448SD, posted by the state environmental agency. PDF page 7, the project description: 'Six data centers are expected to be constructed in Phase 1 and backed up by approximately 252, 3 MW generators and six, 1.5MW house generators', and the same for Phase 2. PDF pages 11 and 12, notes under the air emissions table: '504 data center emergency generator units and 12 house emergency generator units'. PDF page 13: '516 Double-walled 5,020-gallon diesel fuel belly tanks'. PDF page 42, Attachment 2, the equipment table: Data Center Unit Phase 1 252 units, Phase 2 252 units, House Unit Phase 1 6 units, Phase 2 6 units. PDF page 44, the Caterpillar sheet: Engine Power 3,000 ekW, Fuel Type Diesel. I counted 252 + 252 + 6 + 6 = 516 generators myself. The checker passed on '252 units', '3,000 ekW' and 'Starwood'."
+            },
+            {
+              "url": "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20260043/Status-Decision.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "The state environmental agency's status decision letter of February 3, 2026 to Starwood Digital Ventures. It says the project includes 516 generators, each co-located with a 5,020-gallon diesel tank, and finds Project Washington a prohibited heavy industry use under the Coastal Zone Act."
+            },
+            {
+              "url": "https://documents.dnrec.delaware.gov/Admin/CZICB/Decisions/CZ-2026-01-Starwood-Digital-Ventures.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "The Coastal Zone Industrial Control Board's Decision and Final Order in appeal 2026-01, dated April 17, 2026. It ends 'The Secretary's Status Decision is AFFIRMED.' and repeats 252 generators of 3 MW and six of 1.5 MW in each phase."
+            },
+            {
+              "url": "https://www.newsfromthestates.com/article/project-washington-pulls-appeal-data-center-wont-proceed-under-current-plan",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "A News From The States and Spotlight Delaware article of August 28, 2026. It says: 'in early July, the company voluntarily withdrew the appeal' to the Delaware Superior Court, and that the project 'is not allowed to move forward under its current design'. It also quotes Starwood saying it is 'continuing its work with state and local regulators ... to find a pathway forward'."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "pre-construction",
+              "year": "2025",
+              "period": "October",
+              "sources": [
+                "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20250425/status-decision-application.pdf"
+              ]
+            },
+            {
+              "status": "cancelled",
+              "year": "2026",
+              "period": "July",
+              "sources": [
+                "https://www.newsfromthestates.com/article/project-washington-pulls-appeal-data-center-wont-proceed-under-current-plan"
+              ]
+            }
+          ],
+          "not_found": {
+            "Equipment Manufacturer/Model": "Searched the application and its attachments. The application attaches a Caterpillar C175-16 sheet of 3,000 ekW but says the final model depends on what is available at purchase, so no model is confirmed.",
+            "Start year": "A cancelled unit takes no start year. The application said Phase 1 was expected to begin operating in 2028."
+          },
+          "researcher_notes": "Unit P2-EG is the Phase 2 group the application describes as 252 data center emergency generators of 3 MW. The count is on PDF page 42 of the application, Attachment 2, the equipment table, and on PDF page 7, the project description. 252 times 3.0 MW is 756.0 MW. The 3 MW figure is the electrical rating on the Caterpillar sheet, PDF page 44, 3,000 ekW. Attachment 2 also gives 3,268 kW, which is horsepower converted to kilowatts, so it is not used. Backup Power is yes because the application says on PDF page 7 that all generators are for emergency use. The status is cancelled for the reason given in the plant note."
+        },
+        {
+          "unit_name": "P2-HG",
+          "fields": {
+            "Fuel": "fossil liquids: diesel",
+            "Status": "cancelled",
+            "Turbine/Engine Technology": "internal combustion",
+            "Number Of Engines": "6",
+            "Capacity Per Engine": "1.5",
+            "Capacity (MW)": "9.0",
+            "Cancellation year": "2026",
+            "Captive industry use": "power",
+            "Captive industry type": "data center",
+            "Captive non-industry use": "none",
+            "Backup Power": "yes"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20250425/status-decision-application.pdf"
+            ],
+            "Status Data Source": [
+              "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20260043/Status-Decision.pdf",
+              "https://documents.dnrec.delaware.gov/Admin/CZICB/Decisions/CZ-2026-01-Starwood-Digital-Ventures.pdf",
+              "https://www.newsfromthestates.com/article/project-washington-pulls-appeal-data-center-wont-proceed-under-current-plan"
+            ],
+            "Cancellation year Data Source": [
+              "https://www.newsfromthestates.com/article/project-washington-pulls-appeal-data-center-wont-proceed-under-current-plan",
+              "https://documents.dnrec.delaware.gov/Admin/CZICB/Decisions/CZ-2026-01-Starwood-Digital-Ventures.pdf"
+            ],
+            "Capacity Data Source": [
+              "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20250425/status-decision-application.pdf"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20250425/status-decision-application.pdf"
+            ],
+            "Captive Data Source": [
+              "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20250425/status-decision-application.pdf"
+            ],
+            "Backup Power Data Source": [
+              "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20250425/status-decision-application.pdf"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20250425/status-decision-application.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "A status decision application filed October 31, 2025 for Project CZA-448SD, posted by the state environmental agency. PDF page 7, the project description: 'Six data centers are expected to be constructed in Phase 1 and backed up by approximately 252, 3 MW generators and six, 1.5MW house generators', and the same for Phase 2. PDF pages 11 and 12, notes under the air emissions table: '504 data center emergency generator units and 12 house emergency generator units'. PDF page 13: '516 Double-walled 5,020-gallon diesel fuel belly tanks'. PDF page 42, Attachment 2, the equipment table: Data Center Unit Phase 1 252 units, Phase 2 252 units, House Unit Phase 1 6 units, Phase 2 6 units. PDF page 44, the Caterpillar sheet: Engine Power 3,000 ekW, Fuel Type Diesel. I counted 252 + 252 + 6 + 6 = 516 generators myself. The checker passed on '252 units', '3,000 ekW' and 'Starwood'."
+            },
+            {
+              "url": "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20260043/Status-Decision.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "The state environmental agency's status decision letter of February 3, 2026 to Starwood Digital Ventures. It says the project includes 516 generators, each co-located with a 5,020-gallon diesel tank, and finds Project Washington a prohibited heavy industry use under the Coastal Zone Act."
+            },
+            {
+              "url": "https://documents.dnrec.delaware.gov/Admin/CZICB/Decisions/CZ-2026-01-Starwood-Digital-Ventures.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "The Coastal Zone Industrial Control Board's Decision and Final Order in appeal 2026-01, dated April 17, 2026. It ends 'The Secretary's Status Decision is AFFIRMED.' and repeats 252 generators of 3 MW and six of 1.5 MW in each phase."
+            },
+            {
+              "url": "https://www.newsfromthestates.com/article/project-washington-pulls-appeal-data-center-wont-proceed-under-current-plan",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "A News From The States and Spotlight Delaware article of August 28, 2026. It says: 'in early July, the company voluntarily withdrew the appeal' to the Delaware Superior Court, and that the project 'is not allowed to move forward under its current design'. It also quotes Starwood saying it is 'continuing its work with state and local regulators ... to find a pathway forward'."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "pre-construction",
+              "year": "2025",
+              "period": "October",
+              "sources": [
+                "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20250425/status-decision-application.pdf"
+              ]
+            },
+            {
+              "status": "cancelled",
+              "year": "2026",
+              "period": "July",
+              "sources": [
+                "https://www.newsfromthestates.com/article/project-washington-pulls-appeal-data-center-wont-proceed-under-current-plan"
+              ]
+            }
+          ],
+          "not_found": {
+            "Equipment Manufacturer/Model": "Searched the application and its attachments. The application attaches a Caterpillar C175-16 sheet of 3,000 ekW but says the final model depends on what is available at purchase, so no model is confirmed.",
+            "Start year": "A cancelled unit takes no start year. The application said Phase 1 was expected to begin operating in 2028."
+          },
+          "researcher_notes": "Unit P2-HG is the Phase 2 group the application describes as 6 house emergency generators of 1.5 MW. The count is on PDF page 42 of the application, Attachment 2, the equipment table, and on PDF page 7, the project description. 6 times 1.5 MW is 9.0 MW. The 1.5 MW figure is in the application text on PDF page 7. Attachment 2 estimates the house unit at half the size of a data center unit. Backup Power is yes because the application says on PDF page 7 that all generators are for emergency use. The status is cancelled for the reason given in the plant note."
+        }
+      ],
+      "record_id": "us-de:new:starwood-delaware-city-data-center-power-station",
+      "source_task": "de-all"
+    }
+  ],
+  "newunits": [
+    {
+      "gem_plant_id": "L100000402448",
+      "plant_name": "Delaware City Plant power station",
+      "unit_name": "4",
+      "fields": {
+        "Fuel": "fossil gas: natural gas",
+        "Status": "announced",
+        "Capacity (MW)": "82.7",
+        "Start year": "2029",
+        "Turbine/Engine Technology": "unknown",
+        "Owner(s)": "Delaware City Refining Company LLC [100%]"
+      },
+      "refs": {
+        "Fuel Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-1793"
+        ],
+        "Status Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-1793",
+          "https://www.delawarebusinessnow.com/news/green_biz/indian-river-gas-fired-site-makes-list-of-proposed-power-plants/article_a35727ab-62d1-4a53-8434-7cbccb298688.html"
+        ],
+        "Capacity Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-1793"
+        ],
+        "Start Year Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-1793"
+        ],
+        "Owners Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-1793",
+          "https://www.delawarebusinessnow.com/news/green_biz/indian-river-gas-fired-site-makes-list-of-proposed-power-plants/article_a35727ab-62d1-4a53-8434-7cbccb298688.html"
+        ],
+        "Turbine/Engine Technology Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-1793"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.interconnection.fyi/project/pjm-c01-1793",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "An interconnection.fyi page for PJM request C01-1793 at Reybold 138 kV: gas, developer Delaware City Refining Company LLC, status active, 82.7 MW. The checker passed on '82.7' and 'Delaware City Refining'. PJM's own cycle list, in the file the harvest saved on October 21, 2026, gives the same row: maximum facility output 266.0 MW, energy 82.7 MW, capacity 65.7 MW, submitted April 24, 2026, requested in service January 1, 2029. PJM's page is built by a script. The checker, fetch.py and a full browser render could not read the row so this lead site is the citation and the value needs a second source to count as confirmed."
+        },
+        {
+          "url": "https://www.delawarebusinessnow.com/news/green_biz/indian-river-gas-fired-site-makes-list-of-proposed-power-plants/article_a35727ab-62d1-4a53-8434-7cbccb298688.html",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "A Delaware Business Now article of August 5, 2026, updated October 13, 2026. It says PJM listed an Indian River site conversion to natural gas among the projects that qualified for the first cycle of its new queue process, and 'The list included the Reybold gas-fired plant proposed by Delaware City Refining Co.'"
+        }
+      ],
+      "milestones": [
+        {
+          "status": "announced",
+          "year": "2026",
+          "period": "April",
+          "sources": [
+            "https://www.interconnection.fyi/project/pjm-c01-1793"
+          ]
+        }
+      ],
+      "not_found": {
+        "Turbine/Engine Technology": "Searched the interconnection.fyi page, PJM's cycle list as saved by the harvest, the Delaware Business Now article and the refinery's 2020 proposed Title V permit. None says whether the request is a turbine, engines or a combined cycle.",
+        "Number Of Engines": "No source gives a unit count."
+      },
+      "researcher_notes": "PJM first-cycle request C01-1793 was filed April 24, 2026 by Delaware City Refining Company LLC, the refinery's owner. It is natural gas at the Reybold 138 kV point in New Castle County, with a requested in-service date of January 1, 2029. Reybold is the refinery's own connection point: PJM's older requests there are the refinery's units, such as X3-070, 'PBF Delaware City Refinery Units G3, G6 & G7'. So the request is placed at the Delaware City Plant power station and not at a new site. PJM's row gives three figures. The maximum facility output is 266.0 MW, which covers the whole connection with the existing units. The energy figure is 82.7 MW, the new output this request adds. The capacity figure is 65.7 MW, the part sold as capacity. I used 82.7 MW as the new unit's nameplate because it is the output the request adds. The 266.0 MW is about CT1 and CT2 at 92 MW each plus 82.7 MW, which fits a new unit of about 82.7 MW. Delaware Business Now wrote on August 5, 2026 that PJM's list included 'the Reybold gas-fired plant proposed by Delaware City Refining Co.' The unit name 4 follows CT1, CT2 and G3. The start year 2029 is the requested in-service date. The technology is unknown because no source names it. The status is announced, from a queue entry. See the question on this plant about whether it replaces G3. For the technology I searched the PJM row, the interconnection.fyi page, the Delaware Business Now article, the refinery's 2020 proposed Title V permit and news searches for a turbine or engine order by the refinery. None names a design, so the technology is unknown.",
+      "record_id": "us-de:newunit:delaware-city-plant-4",
+      "checks": [],
+      "source_task": "de-all"
+    },
+    {
+      "gem_plant_id": "L100000103819",
+      "plant_name": "Indian River power station",
+      "unit_name": "5",
+      "fields": {
+        "Fuel": "fossil gas: natural gas",
+        "Status": "cancelled",
+        "Capacity (MW)": "1496.3",
+        "Cancellation year": "2026",
+        "Turbine/Engine Technology": "unknown",
+        "Owner(s)": "NRG Indian River Energy Center LLC [100%]"
+      },
+      "refs": {
+        "Fuel Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-1130"
+        ],
+        "Status Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-1130",
+          "https://www.delawarebusinessnow.com/news/green_biz/indian-river-gas-fired-site-makes-list-of-proposed-power-plants/article_a35727ab-62d1-4a53-8434-7cbccb298688.html"
+        ],
+        "Capacity Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-1130"
+        ],
+        "Cancellation year Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-1130"
+        ],
+        "Turbine/Engine Technology Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-1130"
+        ],
+        "Owners Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-1130"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.interconnection.fyi/project/pjm-c01-1130",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "An interconnection.fyi page for PJM request C01-1130 at Indian River 230 kV: gas, 1496.3396 MW, developer NRG Indian River Energy Center LLC, Sussex County, status withdrawn. The checker passed on 'Withdrawn' and '1496'. PJM's own cycle list, in the file the harvest saved on October 21, 2026, gives maximum facility output 1,496.3 MW, energy 1,496.3 MW, capacity 1,450.2 MW, submitted February 23, 2026, requested in service December 15, 2031, withdrawn September 24, 2026. PJM's page is built by a script and could not be read by the checker, fetch.py or a full browser render so this lead site is the citation and the values need a second source to count as confirmed."
+        },
+        {
+          "url": "https://www.delawarebusinessnow.com/news/green_biz/indian-river-gas-fired-site-makes-list-of-proposed-power-plants/article_a35727ab-62d1-4a53-8434-7cbccb298688.html",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "A Delaware Business Now article of August 5, 2026, updated October 13, 2026. It says PJM listed an Indian River site conversion to natural gas among the projects that qualified for the first cycle of its new queue process, and 'The list included the Reybold gas-fired plant proposed by Delaware City Refining Co.'"
+        }
+      ],
+      "milestones": [
+        {
+          "status": "announced",
+          "year": "2026",
+          "period": "February",
+          "sources": [
+            "https://www.interconnection.fyi/project/pjm-c01-1130"
+          ]
+        },
+        {
+          "status": "cancelled",
+          "year": "2026",
+          "period": "September",
+          "sources": [
+            "https://www.interconnection.fyi/project/pjm-c01-1130"
+          ]
+        }
+      ],
+      "not_found": {
+        "Turbine/Engine Technology": "Searched the interconnection.fyi page, PJM's cycle list as saved by the harvest, the Delaware Business Now article and the Spotlight Delaware article of April 3, 2026. None says what kind of gas plant was requested.",
+        "Number Of Engines": "No source gives a unit count.",
+        "Owner entity": "The entity lookup found no entity named NRG Indian River Energy Center LLC. The existing plant's owner is Indian River Power LLC, also an NRG company. The queue applicant's name is used as a new entity."
+      },
+      "researcher_notes": "PJM first-cycle request C01-1130 was filed February 23, 2026 by NRG Indian River Energy Center LLC for natural gas at the Indian River 230 kV point in Sussex County, with a requested in-service date of December 15, 2031. Indian River is its own GEM plant, the retired coal station near Millsboro, so the request is a new unit at that plant and not at Delaware City. GEM holds coal units 1 to 4 there, so the new unit is named 5. PJM's row gives 1,496.3 MW as both the maximum facility output and the energy figure, and 1,450.2 MW as the capacity figure. I used 1,496.3 MW because it is the full output the request asks for. The project was public. Delaware Business Now reported on August 5, 2026 that an Indian River conversion to natural gas was on PJM's first-cycle list. Spotlight Delaware reported on April 3, 2026 that two state senators planned to meet NRG about a gas plant there, while NRG called its plans undetermined. PJM shows the request withdrawn on September 24, 2026. No newer request at Indian River is in PJM's list, and no NRG statement about a gas plant was found. The unit is added as cancelled with cancellation year 2026 because the only filing for it was withdrawn. See the question on this plant. The status, capacity and withdrawal rest on a site that copies PJM's list, so they need a second source to count as confirmed. For the technology I searched the PJM row, the interconnection.fyi page, the Delaware Business Now and Spotlight Delaware articles, NRG's comment letter of August 14, 2026 to the state, NRG's news releases and news searches for a turbine order at Indian River. None names a turbine, engines or a combined cycle, so the technology is unknown.",
+      "action": "Add unit 5 to Indian River power station: natural gas, technology unknown, 1,496.3 MW, cancelled in 2026, with the timeline below.",
+      "record_id": "us-de:newunit:indian-river-5",
+      "checks": [],
+      "source_task": "de-all"
+    }
+  ],
+  "monitor": [],
+  "qa": [
+    {
+      "gem_plant_id": "",
+      "plant_name": "Starwood Delaware City Data Center power station",
+      "concern_type": "status",
+      "question": "Should Starwood's Project Washington generator fleet be added as cancelled rather than shelved?",
+      "finding": "The state denied the project on February 3, 2026, the Coastal Zone Industrial Control Board affirmed on April 17, 2026, and Starwood withdrew its Superior Court appeal in early July 2026. Starwood says it is still looking for a path forward but has filed nothing new.",
+      "recommendation": "Keep the four units at cancelled with cancellation year 2026. Change them to shelved only if Starwood files a new plan for this same fleet.",
+      "researcher_notes": "The state's decision letter is at https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20260043/Status-Decision.pdf. The board's final order is at https://documents.dnrec.delaware.gov/Admin/CZICB/Decisions/CZ-2026-01-Starwood-Digital-Ventures.pdf, last page, 'The Secretary's Status Decision is AFFIRMED.' The withdrawn appeal is in the article at https://www.newsfromthestates.com/article/project-washington-pulls-appeal-data-center-wont-proceed-under-current-plan, which says 'in early July, the company voluntarily withdrew the appeal'.",
+      "refs": [
+        "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20260043/Status-Decision.pdf",
+        "https://documents.dnrec.delaware.gov/Admin/CZICB/Decisions/CZ-2026-01-Starwood-Digital-Ventures.pdf",
+        "https://www.newsfromthestates.com/article/project-washington-pulls-appeal-data-center-wont-proceed-under-current-plan"
+      ],
+      "verifications": [
+        {
+          "url": "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20260043/Status-Decision.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The state environmental agency's status decision letter of February 3, 2026 to Starwood Digital Ventures. It says the project includes 516 generators, each co-located with a 5,020-gallon diesel tank, and finds Project Washington a prohibited heavy industry use under the Coastal Zone Act."
+        },
+        {
+          "url": "https://documents.dnrec.delaware.gov/Admin/CZICB/Decisions/CZ-2026-01-Starwood-Digital-Ventures.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The Coastal Zone Industrial Control Board's Decision and Final Order in appeal 2026-01, dated April 17, 2026. It ends 'The Secretary's Status Decision is AFFIRMED.' and repeats 252 generators of 3 MW and six of 1.5 MW in each phase."
+        },
+        {
+          "url": "https://www.newsfromthestates.com/article/project-washington-pulls-appeal-data-center-wont-proceed-under-current-plan",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "A News From The States and Spotlight Delaware article of August 28, 2026. It says: 'in early July, the company voluntarily withdrew the appeal' to the Delaware Superior Court, and that the project 'is not allowed to move forward under its current design'. It also quotes Starwood saying it is 'continuing its work with state and local regulators ... to find a pathway forward'."
+        }
+      ],
+      "source_task": "de-all",
+      "record_id": "us-de:qa:starwood-status"
+    },
+    {
+      "gem_plant_id": "L100000402448",
+      "plant_name": "Delaware City Plant power station",
+      "concern_type": "queue_match",
+      "question": "Is PJM request C01-1793 a new gas unit at the Delaware City refinery power plant, or a restart or replacement of the mothballed G3?",
+      "finding": "PJM first-cycle request C01-1793 by Delaware City Refining Company LLC asks for 82.7 MW of new gas output at Reybold 138 kV, with total facility output of 266.0 MW, in service 2029. The total fits CT1 and CT2 plus about 82.7 MW. No document says whether this is a new unit or G3 brought back.",
+      "recommendation": "Add the new unit 4 at announced with 82.7 MW. If the refinery, the state or a later PJM study says it is G3 or a re-rating, move the capacity and status onto that unit and drop unit 4.",
+      "researcher_notes": "Sources are the interconnection.fyi page for C01-1793 and the Delaware Business Now article of August 5, 2026. The PJM row was read from the cycle list file the harvest saved on October 21, 2026, columns MFO, MW Energy and MW Capacity. PJM's page is built by a script the checker cannot read.",
+      "refs": [
+        "https://www.interconnection.fyi/project/pjm-c01-1793",
+        "https://www.delawarebusinessnow.com/news/green_biz/indian-river-gas-fired-site-makes-list-of-proposed-power-plants/article_a35727ab-62d1-4a53-8434-7cbccb298688.html"
+      ],
+      "verifications": [
+        {
+          "url": "https://www.interconnection.fyi/project/pjm-c01-1793",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "An interconnection.fyi page for PJM request C01-1793: 'Reybold 138 kV', gas, developer Delaware City Refining Company LLC, status active, 82.7 MW capacity. The same request in PJM's own list gives energy 82.7 MW, capacity 65.7 MW, queued April 24, 2026, in service January 1, 2029. PJM's own page is a script page the verifier cannot read, so this lead site is the citation and the value stays yellow."
+        },
+        {
+          "url": "https://www.delawarebusinessnow.com/news/green_biz/indian-river-gas-fired-site-makes-list-of-proposed-power-plants/article_a35727ab-62d1-4a53-8434-7cbccb298688.html",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "A Delaware Business Now article of August 5, 2026, updated October 13, 2026. It says PJM listed an Indian River site conversion to natural gas among the projects that qualified for the first cycle of its new queue process, and 'The list included the Reybold gas-fired plant proposed by Delaware City Refining Co.'"
+        }
+      ],
+      "source_task": "de-all",
+      "record_id": "us-de:qa:delaware-city-c01-1793"
+    },
+    {
+      "gem_plant_id": "L100000103819",
+      "plant_name": "Indian River power station",
+      "concern_type": "status",
+      "question": "Should NRG's withdrawn 1,496 MW gas request at Indian River be kept as a cancelled unit?",
+      "finding": "PJM request C01-1130 for 1,496.3 MW of gas at Indian River was filed February 23, 2026 and withdrawn September 24, 2026. It was reported in the news, but NRG never announced a plant and called its plans undetermined.",
+      "recommendation": "Keep unit 5 at cancelled with cancellation year 2026, since the request was public and has ended. Remove it only if GEM does not record withdrawn queue requests that the owner never announced.",
+      "researcher_notes": "Sources are the interconnection.fyi page for C01-1130, the Delaware Business Now article of August 5, 2026 and the Spotlight Delaware article of April 3, 2026, which quotes NRG's spokesperson. Earlier state batches answered most withdrawn requests in the coverage list without a unit. This one was added because the press covered it as an Indian River gas restart.",
+      "refs": [
+        "https://www.interconnection.fyi/project/pjm-c01-1130",
+        "https://www.delawarebusinessnow.com/news/green_biz/indian-river-gas-fired-site-makes-list-of-proposed-power-plants/article_a35727ab-62d1-4a53-8434-7cbccb298688.html",
+        "https://spotlightdelaware.org/2026/04/03/could-the-indian-river-power-plant-be-restarted/"
+      ],
+      "verifications": [
+        {
+          "url": "https://www.interconnection.fyi/project/pjm-c01-1130",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "An interconnection.fyi page for PJM request C01-1130 at Indian River 230 kV: gas, 1496.3396 MW, developer NRG Indian River Energy Center LLC, Sussex County, status withdrawn. The checker passed on 'Withdrawn' and '1496'. PJM's own cycle list, in the file the harvest saved on October 21, 2026, gives maximum facility output 1,496.3 MW, energy 1,496.3 MW, capacity 1,450.2 MW, submitted February 23, 2026, requested in service December 15, 2031, withdrawn September 24, 2026. PJM's page is built by a script and could not be read by the checker, fetch.py or a full browser render, so this lead site is the citation and the values stay yellow."
+        },
+        {
+          "url": "https://www.delawarebusinessnow.com/news/green_biz/indian-river-gas-fired-site-makes-list-of-proposed-power-plants/article_a35727ab-62d1-4a53-8434-7cbccb298688.html",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "A Delaware Business Now article of August 5, 2026, updated October 13, 2026. It says PJM listed an Indian River site conversion to natural gas among the projects that qualified for the first cycle of its new queue process, and 'The list included the Reybold gas-fired plant proposed by Delaware City Refining Co.'"
+        },
+        {
+          "url": "https://spotlightdelaware.org/2026/04/03/could-the-indian-river-power-plant-be-restarted/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "A Spotlight Delaware article of April 3, 2026, 'Could the Indian River power plant be restarted?'. It says an NRG spokesperson called future plans for Indian River 'undetermined', and that two state senators planned to meet NRG with the goal of making Indian River a natural gas plant. The checker passed on 'undetermined' and 'Indian River'."
+        }
+      ],
+      "source_task": "de-all",
+      "record_id": "us-de:qa:indian-river-c01-1130"
+    }
+  ],
+  "source_log": [
+    {
+      "url": "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20250425/status-decision-application.pdf",
+      "used_for": [
+        "Starwood generator count",
+        "fuel",
+        "technology",
+        "owner"
+      ],
+      "outcome": "verified",
+      "note": "Counted 516 generators by hand."
+    },
+    {
+      "url": "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20260043/Status-Decision.pdf",
+      "used_for": [
+        "denial",
+        "516 generators"
+      ],
+      "outcome": "verified",
+      "note": ""
+    },
+    {
+      "url": "https://documents.dnrec.delaware.gov/Admin/CZICB/Decisions/CZ-2026-01-Starwood-Digital-Ventures.pdf",
+      "used_for": [
+        "board affirmation"
+      ],
+      "outcome": "verified",
+      "note": ""
+    },
+    {
+      "url": "https://www.newsfromthestates.com/article/project-washington-pulls-appeal-data-center-wont-proceed-under-current-plan",
+      "used_for": [
+        "appeal withdrawn"
+      ],
+      "outcome": "verified",
+      "note": ""
+    },
+    {
+      "url": "https://www.interconnection.fyi/project/pjm-c01-1130",
+      "used_for": [
+        "Indian River request"
+      ],
+      "outcome": "verified",
+      "note": "Lead site; PJM's own page is a script page."
+    },
+    {
+      "url": "https://www.interconnection.fyi/project/pjm-c01-1793",
+      "used_for": [
+        "Reybold request"
+      ],
+      "outcome": "verified",
+      "note": "Lead site; PJM's own page is a script page."
+    },
+    {
+      "url": "https://www.delawarebusinessnow.com/news/green_biz/indian-river-gas-fired-site-makes-list-of-proposed-power-plants/article_a35727ab-62d1-4a53-8434-7cbccb298688.html",
+      "used_for": [
+        "Reybold and Indian River in PJM first cycle"
+      ],
+      "outcome": "verified",
+      "note": ""
+    },
+    {
+      "url": "https://delafile.delaware.gov/CaseManagement/ViewFileNetDocument.aspx?Id=382597e2-032f-4d09-83b7-b21ba8665cda&Type=Docket",
+      "used_for": [
+        "House Bill 445"
+      ],
+      "outcome": "verified",
+      "note": ""
+    },
+    {
+      "url": "https://depsc.delaware.gov/wp-content/uploads/sites/54/2017/03/DPL-Public-IRP-113016.pdf",
+      "used_for": [
+        "Delmarva 2016 plan"
+      ],
+      "outcome": "verified",
+      "note": "Scanned; read by text recognition."
+    },
+    {
+      "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+      "used_for": [
+        "PJM cycle list"
+      ],
+      "outcome": "failed",
+      "note": "Script page. The checker, fetch.py and a full browser render could not read the rows. The rows were read from the cycle list file the harvest saved."
+    },
+    {
+      "url": "https://apps.dnrec.delaware.gov/EnvironmentalNavigator",
+      "used_for": [
+        "facility permits"
+      ],
+      "outcome": "blocked",
+      "note": "Connect timeouts on three routes in Stage A; Wayback is a 404."
+    },
+    {
+      "url": "https://spotlightdelaware.org/2026/04/03/could-the-indian-river-power-plant-be-restarted/",
+      "used_for": [
+        "Indian River restart news, NRG's undetermined plans"
+      ],
+      "outcome": "verified",
+      "note": ""
+    },
+    {
+      "url": "https://documents.dnrec.delaware.gov/Admin/Documents/dnrec-hearings/2020-P-A-0017/DCRC-Proposed-Permit-Renewal.pdf",
+      "used_for": [
+        "G3 standby date search"
+      ],
+      "outcome": "verified",
+      "note": "Page 413 says four boilers and turbine generators run as baseload; no standby date."
+    },
+    {
+      "url": "https://documents.dnrec.delaware.gov/Admin/Hearings/2026-R-A-0003/Comments/20260814-David-Bacher-NRG-Energy.pdf",
+      "used_for": [
+        "Indian River gas plans"
+      ],
+      "outcome": "verified",
+      "note": "NRG comment letter on the greenhouse gas rules; no gas plant named."
+    },
+    {
+      "url": "https://icis.corp.delaware.gov/ecorp/entitysearch/namesearch.aspx",
+      "used_for": [
+        "owner entities"
+      ],
+      "outcome": "verified",
+      "note": "The search page loads through fetch.py with status 200. Each name search needs a CAPTCHA, so a person searches by hand. Owners were taken from the documents."
+    }
+  ]
+}

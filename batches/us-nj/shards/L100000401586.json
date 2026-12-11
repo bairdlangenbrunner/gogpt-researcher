@@ -1,0 +1,80 @@
+{
+ "meta": {
+  "plant_id": "L100000401586",
+  "plant_name": "Sayreville cogeneration facility",
+  "state": "New Jersey",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T15:53:56-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401591",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Last check on an operating unit.\n\nStatus:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating.\n- Plant 10308, generators CT1, CT2 and ST1, unit code CC1, status OP, nameplate 143.4 MW each, operating August 1991.\n- No planned retirement year is shown, and the plant is not on the Retired sheet for this unit."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The unit is still operating in the October 2026 EIA table. Vistra's own New Jersey profile of October 2025, https://hub.vistracorp.com/documents/state-profiles/VST-in-NJ.pdf, page 1, lists Sayreville as a Vistra gas plant, and the EIA-860 owner file for 2025 lists Vistra Corp at 100 percent for plant 10308, so GEM's owner stands. I did not find a document stating backup power."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401591",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there any document that states whether Sayreville cogeneration facility has backup power?",
+   "finding": "The database shows Backup Power as no, but its data source box is empty. I searched the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and found no backup power field. I found no other document that states it.",
+   "recommendation": "Leave Backup Power as no. No document was found that states it, so the source box stays empty unless a person finds one.",
+   "note": "Where I looked:\n- The EIA-860M table for October 2026, rows for this plant. It lists status, nameplate and technology only.\n- A web search for the plant's owner pages. Nothing on backup power turned up.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read plant 10308 rows."
+  },
+  {
+   "url": "https://hub.vistracorp.com/documents/state-profiles/VST-in-NJ.pdf",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Vistra New Jersey state profile loads and names Sayreville; not cited as a finding."
+  }
+ ]
+}

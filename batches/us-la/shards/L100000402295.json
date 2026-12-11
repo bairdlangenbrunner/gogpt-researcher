@@ -1,0 +1,107 @@
+{
+ "meta": {
+  "plant_id": "L100000402295",
+  "plant_name": "Lieberman power station",
+  "state": "Louisiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:22:52-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403546",
+   "unit_name": "3",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026, file https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 1417 Lieberman, generator 3, status OP, nameplate 114.0 MW, operating year 1957, planned retirement columns blank. This is a re-check of the current status with a newer source."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Planned retire"
+   ],
+   "notes": "Still operating in the October 2026 EIA table with no planned retirement listed. A 2021 article says retirement was pushed to no later than the end of 2026, raised as a question. No document found that states Backup Power."
+  },
+  {
+   "gem_unit_id": "G100000403547",
+   "unit_name": "4",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026, file https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 1417 Lieberman, generator 4, status OP, nameplate 114.0 MW, operating year 1959, planned retirement columns blank. This is a re-check of the current status with a newer source."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Planned retire"
+   ],
+   "notes": "Still operating in the October 2026 EIA table with no planned retirement listed. A 2021 article says retirement was pushed to no later than the end of 2026, raised as a question. No document found that states Backup Power."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000403546",
+   "concern_type": "Planned retire",
+   "question": "Should Lieberman units 3 and 4 get a planned retirement year of 2026?",
+   "finding": "A TalkBusiness article from December 2021 says SWEPCO delayed the retirement of Lieberman units 3 and 4 to no later than December 31, 2026. The EIA-860M table for October 2026 still shows both units operating with no planned retirement date.",
+   "recommendation": "Leave the units as operating for now. Ask the project manager to check SWEPCO's newest resource plan and Louisiana Public Service Commission filings for a current retirement date before adding one.",
+   "note": "The article is at https://talkbusiness.net/2021/12/swepco-plans-for-coal-plant-retirements-renewable-energy-capacity-additions/ and the passage names Lieberman and 2026. The EIA file is https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 1417, generators 3 and 4, with the planned retirement columns blank. I found no newer source in one search, so the date is unconfirmed.",
+   "refs": [
+    "https://talkbusiness.net/2021/12/swepco-plans-for-coal-plant-retirements-renewable-energy-capacity-additions/",
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Plant 1417 generators 3 and 4 operating, 114.0 MW each, 1957 and 1959."
+  },
+  {
+   "url": "https://talkbusiness.net/2021/12/swepco-plans-for-coal-plant-retirements-renewable-energy-capacity-additions/",
+   "used_for": [
+    "Planned retire"
+   ],
+   "outcome": "verified",
+   "note": "Retirement delay to 2026 stated in 2021."
+  }
+ ]
+}

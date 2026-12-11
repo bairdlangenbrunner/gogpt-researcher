@@ -1,4 +1,4 @@
-# Arizona interconnection queues, gas and oil (2026-12-01)
+# Arizona interconnection queues, gas and oil (2026-12-10)
 
 A queue entry is a lead, not proof that a plant exists or will be built. The queue file or page below is the citation.
 

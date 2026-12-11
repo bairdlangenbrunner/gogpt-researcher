@@ -1,0 +1,88 @@
+{
+ "meta": {
+  "plant_id": "L100000401946",
+  "plant_name": "Butler-Warner generation plant",
+  "state": "North Carolina",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:30:00-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401586",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 is at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx. In the Operating sheet, plant 1016 Butler-Warner lists generators 1, 2, 3, 6, 7, 8 and 9 with unit code CC1 as natural gas fired combined cycle, status operating. The nameplates sum to about 246 MW. The owner is still Fayetteville Public Works Commission."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.faypwc.com/butler-warner-generation-plant/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.faypwc.com/butler-warner-generation-plant/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup power:\n- Open the Fayetteville Public Works Commission plant page at https://www.faypwc.com/butler-warner-generation-plant/. The second paragraph says the plant was 'originally built to protect PWC customers from incurring high peaking power costs'.\n- The same paragraph says Duke Energy Progress was given 'the right to dispatch BWGP to meet the needs of the DEP system', under a lease that runs from 2024 to 2032.\n- So the plant is a grid resource dispatched by the utility and not a backup supply for one site. The value no stands."
+    }
+   },
+   "not_found": [],
+   "notes": "Still operating in the October 2026 EIA-860M table. No retirement found. The commission page gives 265 MW total maximum generating capacity and the table sums to about 246 MW for these seven generators, so the 246 MW in the tracker was left alone."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Plant 1016 operating."
+  },
+  {
+   "url": "https://www.faypwc.com/butler-warner-generation-plant/",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Dispatch lease with Duke."
+  },
+  {
+   "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=382782&dbid=0&repo=AirQuality",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "2023 Title V permit lists the turbines as simple-cycle or combined-cycle with two black start diesel engines. It says nothing about duty, so it was not used for the value."
+  }
+ ]
+}

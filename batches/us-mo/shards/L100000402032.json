@@ -1,0 +1,117 @@
+{
+ "meta": {
+  "plant_id": "L100000402032",
+  "plant_name": "Ralph Green power station",
+  "state": "Missouri",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T09:42:05-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403040",
+   "unit_name": "3",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026, released November 24, 2026, lists this unit as operating.\n\nWhere to find it:\n- Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet.\n- Plant 2092, generator 3, status OP, nameplate 88.9 MW, operating year 1981, owner Evergy Missouri West.\n- The Planned, Retired and Canceled or Postponed sheets have no row for this plant.\n- No planned retirement year is shown, and no sale or mothballing was found."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://oembed-dnr.mo.gov/sites/dnr/files/vfc/2025/09/main/evergy-inc-ralph-green-station-pleasant-hill-op092025-005.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://oembed-dnr.mo.gov/sites/dnr/files/vfc/2025/09/main/evergy-inc-ralph-green-station-pleasant-hill-op092025-005.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The unit is a grid peaking unit, not a backup supply for a customer, so Backup Power stays no.\n\nWhere to find it:\n- Open https://oembed-dnr.mo.gov/sites/dnr/files/vfc/2025/09/main/evergy-inc-ralph-green-station-pleasant-hill-op092025-005.pdf and read the description of the installation.\n- The permit text reads: 'The Evergy, Inc - Ralph Green Generating Station is an unstaffed remotely controlled electric power generation peaking plant located in Pleasant Hill, Missouri.'\n- The permit is Missouri Department of Natural Resources Part 70 operating permit OP092025-005 for site 037-0003, issued September 5, 2025."
+    }
+   },
+   "not_found": [],
+   "notes": "Still operating in the EIA-860M table for October 2026. No retirement, mothballing or change of owner was found. Backup Power is no, based on the state air permit's description of peaking duty."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000403040",
+   "concern_type": "Capacity (MW)",
+   "question": "Should unit 3 capacity be 88.9 MW rather than 85 MW?",
+   "finding": "The EIA-860M table for October 2026 lists nameplate capacity of 88.9 MW for generator 3. GEM shows 85.0 MW. The state air permit calls the turbine a 74 MW unit, which is a heat input based figure.",
+   "recommendation": "Change Capacity to 88.9 MW if the project manager agrees that the EIA nameplate is the figure to record. Otherwise leave it as is.",
+   "note": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet, plant 2092, generator 3. The Nameplate Capacity column reads 88.9 and the Net Summer Capacity column reads 65.8.\n\nThe permit at https://oembed-dnr.mo.gov/sites/dnr/files/vfc/2025/09/main/evergy-inc-ralph-green-station-pleasant-hill-op092025-005.pdf says 'a 74 MW simple cycle combustion turbine'.\n\nThe Southwest Power Pool queue entry GEN-2008-129 at https://opsportal.spp.org/Studies/GIActive lists a 72 MW combustion turbine in service May 2009 at the Pleasant Hill 161 kV point. It also matched South Harper in the pre-sweep search, so I did not treat it as evidence for this unit.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {
+    "Capacity (MW)": "88.9"
+   }
+  },
+  {
+   "gem_unit_id": "G100000403040",
+   "concern_type": "Fuel",
+   "question": "Should unit 3 fuel add fuel oil to natural gas?",
+   "finding": "The 2025 and 2022 state air permits say the turbine burns natural gas and No. 2 fuel oil. GEM lists natural gas only.",
+   "recommendation": "Add fossil liquids: fuel oil to the Fuel field if the project manager agrees, using the 2025 permit as the source.",
+   "note": "Open https://oembed-dnr.mo.gov/sites/dnr/files/vfc/2025/09/main/evergy-inc-ralph-green-station-pleasant-hill-op092025-005.pdf and read the installation description. It says the turbine 'combusts natural gas and fuel oil no. 2'. The EIA-860M sheet I read shows only natural gas as the energy source, so I did not propose a change.",
+   "refs": [
+    "https://oembed-dnr.mo.gov/sites/dnr/files/vfc/2025/09/main/evergy-inc-ralph-green-station-pleasant-hill-op092025-005.pdf"
+   ],
+   "proposed_value": {
+    "Fuel": "fossil gas: natural gas, fossil liquids: fuel oil"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read the Operating sheet for the plant."
+  },
+  {
+   "url": "https://oembed-dnr.mo.gov/sites/dnr/files/vfc/2025/09/main/evergy-inc-ralph-green-station-pleasant-hill-op092025-005.pdf",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "State operating permit read for the installation description."
+  },
+  {
+   "url": "https://opsportal.spp.org/Studies/GIActive",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "not relevant",
+   "note": "Script-drawn page. Used only as the lead from the pre-sweep harvest; the entry matched two plants, so it is not cited."
+  }
+ ]
+}

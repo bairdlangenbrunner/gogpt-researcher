@@ -1,0 +1,819 @@
+{
+ "_about": "Queue settings for pull_queues.py --state TX. name is the State/Province value in the GEM export. Markets: ERCOT (about 90 percent of Texas load; the monthly Generator Interconnection Status report, read by the ERCOT reader in pull_queues.py; the number format is two digits, INR, four digits, which goes in Notes as an additive line, never Other IDs); SPP (the Texas panhandle, Southwestern Public Service and Xcel, SPP list rows in state TX; reader exists); MISO (Entergy Texas in the southeast and SWEPCO's east Texas load; MISO list rows with owner Entergy Texas, state TX; reader exists); EPE (El Paso Electric in far west Texas, WECC, no reader: its own active queue is the public PDF https://www.epelectric.com/el-paso-electric/uploads/epes-interconnection-queue-active.pdf linked from https://epelectric.com/company/generator-interconnection, read by hand until a reader exists; the Berkeley Lab Queued Up file carries entity EPE with 19 Texas rows as a lagging cross-check). On 2026-12-10 the EPE PDF held three El Paso County gas requests with no GEM plant: Q26-LG-3-26-4 (3,000 MW, Picante-Caliente 345 kV line, in service 2031), Q26-LG-3-30 (516.8 MW, Otero 345 kV, 2029) and Q26-LG-3-31 (1,033.6 MW, Pine-Caliente 345 kV line, 2029), all answered as leads. owner is the transmission owner text of state-blank MISO entries kept as leads (Entergy Texas, ETI); shared_owner is the generic Entergy label and Entergy Services, whose blank rows can belong to Arkansas, Louisiana or Mississippi, so they are counted and not kept. pjm_states is empty. known is patterns made from each GEM plant's own name (eight letters or more, plant words dropped), not hand-checked: every match still says check, and a county-only match is never a known match.",
+ "state": "TX",
+ "name": "Texas",
+ "markets": [
+  "ERCOT",
+  "SPP",
+  "MISO",
+  "EPE"
+ ],
+ "lbnl_entities": {
+  "EPE": "EPE"
+ },
+ "owner": "entergy texas|\\beti\\b|texas-new mexico|\\btnmp\\b",
+ "shared_owner": "^entergy$|entergy services|^entergy,? llc$",
+ "pjm_states": [],
+ "known": {
+  "L100001048429": [
+   "\\babi\\-1 electric generating unit\\b"
+  ],
+  "L100000402414": [
+   "\\baegle power generation station\\b"
+  ],
+  "L100001023663": [
+   "\\bair products gulf coast ammonia\\b"
+  ],
+  "L100000401684": [
+   "\\bair products port arthur\\b"
+  ],
+  "L100001084869": [
+   "\\balpha digital campus\\b"
+  ],
+  "L100000409202": [
+   "\\bantelope\\b"
+  ],
+  "L100000401804": [
+   "\\barthur von rosenberg\\b"
+  ],
+  "L100000402455": [
+   "\\bbasf freeport works\\b"
+  ],
+  "L100000402152": [
+   "\\bbarney m davis\\b"
+  ],
+  "L100001045975": [
+   "\\bbastrop county\\b"
+  ],
+  "L100000401742": [
+   "\\bbastrop energy center\\b"
+  ],
+  "L100000402437": [
+   "\\bbayou cogeneration plant\\b",
+   "\\bbayou cogeneration\\b"
+  ],
+  "L100000402523": [
+   "\\bbaytown energy center\\b"
+  ],
+  "L100001045977": [
+   "\\bbell county\\b"
+  ],
+  "L100001083410": [
+   "\\bbig hill energy\\b"
+  ],
+  "L100000402453": [
+   "\\bblack hawk station\\b",
+   "\\bblack hawk\\b"
+  ],
+  "L100001045978": [
+   "\\bboling generation\\b"
+  ],
+  "L100000401760": [
+   "\\bbosque county peaking\\b"
+  ],
+  "L100001083412": [
+   "\\bbowie county\\b"
+  ],
+  "L100000407486": [
+   "\\bbraes bayou plant\\b",
+   "\\bbraes bayou\\b"
+  ],
+  "L100001083713": [
+   "\\bburr computer environments energy center\\b",
+   "\\bburr computer environments\\b"
+  ],
+  "L100000402501": [
+   "\\bc r wing cogeneration plant\\b",
+   "\\bc r wing cogeneration\\b"
+  ],
+  "L100001025975": [
+   "\\bcpv basin ranch energy center\\b",
+   "\\bcpv basin ranch\\b"
+  ],
+  "L100001048149": [
+   "\\bcarson county\\b"
+  ],
+  "L100000401589": [
+   "\\bcedar bayou 4\\b"
+  ],
+  "L100000402144": [
+   "\\bcedar bayou\\b"
+  ],
+  "L100000402533": [
+   "\\bcentral utility plant \\- texas a\\&m\\b"
+  ],
+  "L100000401683": [
+   "\\bchannel energy center llc\\b"
+  ],
+  "L100000401682": [
+   "\\bchannelview cogeneration plant\\b",
+   "\\bchannelview cogeneration\\b"
+  ],
+  "L100001083411": [
+   "\\bcherokee county\\b"
+  ],
+  "L100001083414": [
+   "\\bcirce energy data centers e\\. monahans campus\\b"
+  ],
+  "L100000402397": [
+   "\\bclear springs energy center\\b",
+   "\\bclear springs\\b"
+  ],
+  "L100001047045": [
+   "\\bcloudburst data center\\b",
+   "\\bcloudburst\\b"
+  ],
+  "L100000104195": [
+   "\\bcoleto creek\\b"
+  ],
+  "L100000401937": [
+   "\\bcolorado bend ii\\b"
+  ],
+  "L100000401943": [
+   "\\bcolorado bend energy center\\b",
+   "\\bcolorado bend\\b"
+  ],
+  "L100001045980": [
+   "\\bcomanche creek generating station\\b",
+   "\\bcomanche creek\\b"
+  ],
+  "L100000402518": [
+   "\\bcorpus christi energy center\\b",
+   "\\bcorpus christi\\b"
+  ],
+  "L100000402143": [
+   "\\bcottonwood energy project\\b",
+   "\\bcottonwood\\b"
+  ],
+  "L100001080966": [
+   "\\bcrusoe\\-blue energy data center\\b",
+   "\\bcrusoe\\-blue energy\\b"
+  ],
+  "L100001048059": [
+   "\\bdata city energy center\\b",
+   "\\bdata city\\b"
+  ],
+  "L100000401576": [
+   "\\bdecordova steam electric station\\b",
+   "\\bdecordova steam electric\\b"
+  ],
+  "L100000401732": [
+   "\\bdecker creek\\b"
+  ],
+  "L100000402526": [
+   "\\bdeer park energy center\\b",
+   "\\bdeer park\\b"
+  ],
+  "L100000409251": [
+   "\\bdenton energy center\\b"
+  ],
+  "L100001083722": [
+   "\\bdove creek technology campus\\b"
+  ],
+  "L100001045987": [
+   "\\bempower odessa\\b"
+  ],
+  "L100000402517": [
+   "\\beastman cogeneration facility\\b"
+  ],
+  "L100000402021": [
+   "\\bector county energy center\\b",
+   "\\bector county\\b"
+  ],
+  "L100001084861": [
+   "\\belectrigen\\b"
+  ],
+  "L100000401982": [
+   "\\belk station\\b"
+  ],
+  "L100001026078": [
+   "\\bembergreen\\b"
+  ],
+  "L100001026079": [
+   "\\bemberyork\\b"
+  ],
+  "L100001080805": [
+   "\\benchanted rock el paso data center\\b",
+   "\\benchanted rock el paso\\b"
+  ],
+  "L100000401908": [
+   "\\bennis power company\\b"
+  ],
+  "L100000402044": [
+   "\\bexelon laporte generating station\\b",
+   "\\bexelon laporte\\b"
+  ],
+  "L100000402441": [
+   "\\bexxonmobil baytown\\b"
+  ],
+  "L100000402494": [
+   "\\bexxonmobil beaumont refinery\\b"
+  ],
+  "L100001045988": [
+   "\\bfge eagle pines project\\b"
+  ],
+  "L100000402404": [
+   "\\bfge texas i\\b"
+  ],
+  "L100000401638": [
+   "\\bfge texas ii\\b"
+  ],
+  "L100001080965": [
+   "\\bfo permian partners data center\\b",
+   "\\bfo permian partners\\b"
+  ],
+  "L100001080799": [
+   "\\bfannin county\\b"
+  ],
+  "L100001080949": [
+   "\\bfeatherwood energies pecos plant\\b",
+   "\\bfeatherwood energies pecos\\b"
+  ],
+  "L100001048045": [
+   "\\bfermi america project matador\\b"
+  ],
+  "L100000402472": [
+   "\\bformosa utility venture\\b"
+  ],
+  "L100000402062": [
+   "\\bforney energy center\\b"
+  ],
+  "L100000402447": [
+   "\\bfreeport energy\\b"
+  ],
+  "L100000401960": [
+   "\\bfreeport pretreatment facility\\b"
+  ],
+  "L100000401689": [
+   "\\bfreeport energy center\\b",
+   "\\bfreeport\\b"
+  ],
+  "L100000401560": [
+   "\\bfreestone energy center\\b",
+   "\\bfreestone\\b"
+  ],
+  "L100000401961": [
+   "\\bfriendswood energy\\b"
+  ],
+  "L100001080448": [
+   "\\bgw ranch energy center\\b",
+   "\\bgw ranch\\b"
+  ],
+  "L100001046465": [
+   "\\bgaines county\\b"
+  ],
+  "L100001048155": [
+   "\\bgalaxy helios 1\\b"
+  ],
+  "L100000401659": [
+   "\\bgalveston power station 4\\b"
+  ],
+  "L100001083409": [
+   "\\bgoodnight data center\\b",
+   "\\bgoodnight\\b"
+  ],
+  "L100001048175": [
+   "\\bgranbury opco 1\\b"
+  ],
+  "L100000401687": [
+   "\\bgreen power 2\\b"
+  ],
+  "L100000402145": [
+   "\\bgreens bayou\\b"
+  ],
+  "L100000402515": [
+   "\\bgregory power facility\\b"
+  ],
+  "L100000401994": [
+   "\\bguadalupe generating station\\b",
+   "\\bguadalupe\\b"
+  ],
+  "L100000402460": [
+   "\\bho clarke generating\\b"
+  ],
+  "L100000402483": [
+   "\\bhal c weaver\\b"
+  ],
+  "L100001048151": [
+   "\\bhale county\\b"
+  ],
+  "L100000104209": [
+   "\\bhallsville natural gas plant\\b",
+   "\\bhallsville natural gas\\b"
+  ],
+  "L100000402407": [
+   "\\bhalyard henderson energy center\\b",
+   "\\bhalyard henderson\\b"
+  ],
+  "L100000402408": [
+   "\\bhalyard wharton energy center\\b",
+   "\\bhalyard wharton\\b"
+  ],
+  "L100000401894": [
+   "\\bhardin county peaking facility\\b"
+  ],
+  "L100000104199": [
+   "\\bharrington station\\b",
+   "\\bharrington\\b"
+  ],
+  "L100000401553": [
+   "\\bharrison county power project\\b"
+  ],
+  "L100000401999": [
+   "\\bhays energy project\\b"
+  ],
+  "L100000401537": [
+   "\\bhidalgo energy center\\b"
+  ],
+  "L100001046016": [
+   "\\bhomestead\\b"
+  ],
+  "L100000402482": [
+   "\\bhouston chemical complex battleground\\b"
+  ],
+  "L100001043007": [
+   "\\bimperial\\b"
+  ],
+  "L100001046728": [
+   "\\bimperial\\b"
+  ],
+  "L100000401685": [
+   "\\bingleside cogeneration\\b"
+  ],
+  "L100000402466": [
+   "\\bj robert massengale\\b"
+  ],
+  "L100000104200": [
+   "\\bj\\. k\\. spruce station\\b",
+   "\\bj\\. k\\. spruce\\b"
+  ],
+  "L100001043024": [
+   "\\bjack county generation 3\\b"
+  ],
+  "L100001046495": [
+   "\\bjack county\\b"
+  ],
+  "L100000401748": [
+   "\\bjack county\\b"
+  ],
+  "L100000401758": [
+   "\\bjack fusco energy center\\b",
+   "\\bjack fusco\\b"
+  ],
+  "L100001043028": [
+   "\\bjavelina\\b"
+  ],
+  "L100000401749": [
+   "\\bjohnson county\\b"
+  ],
+  "L100001026080": [
+   "\\bkerrville\\b"
+  ],
+  "L100000402294": [
+   "\\bknox lee\\b"
+  ],
+  "L100001046496": [
+   "\\bkodiak agr1\\b"
+  ],
+  "L100001084758": [
+   "\\blpi palmer generating station\\b",
+   "\\blpi palmer\\b"
+  ],
+  "L100000402066": [
+   "\\blake hubbard\\b"
+  ],
+  "L100000402063": [
+   "\\blamar power project\\b"
+  ],
+  "L100000401805": [
+   "\\bleon creek\\b"
+  ],
+  "L100000401926": [
+   "\\blewis creek\\b"
+  ],
+  "L100001084656": [
+   "\\blimitless energy hub\\b"
+  ],
+  "L100001084864": [
+   "\\blone star data center\\b",
+   "\\blone star\\b"
+  ],
+  "L100001048153": [
+   "\\blone star power station \\- san jacinto\\b"
+  ],
+  "L100001047091": [
+   "\\blonghorn data center\\b",
+   "\\blonghorn\\b"
+  ],
+  "L100001043022": [
+   "\\blongleaf generation station\\b",
+   "\\blongleaf\\b"
+  ],
+  "L100000401573": [
+   "\\blost pines 1 power project\\b"
+  ],
+  "L100001047819": [
+   "\\bmmex pecos\\b"
+  ],
+  "L100000401763": [
+   "\\bmagic valley generating station\\b",
+   "\\bmagic valley\\b"
+  ],
+  "L100000408052": [
+   "\\bmark one\\b"
+  ],
+  "L100001047870": [
+   "\\bmaypearl generation plant\\b",
+   "\\bmaypearl\\b"
+  ],
+  "L100001083724": [
+   "\\bmeitner energy center\\b"
+  ],
+  "L100001084691": [
+   "\\bmidlothian energy support facility\\b"
+  ],
+  "L100000402088": [
+   "\\bmidlothian energy facility\\b",
+   "\\bmidlothian\\b"
+  ],
+  "L100001083708": [
+   "\\bmisae dunamis\\b"
+  ],
+  "L100001081821": [
+   "\\bmisae wilson\\b"
+  ],
+  "L100000402419": [
+   "\\bmontgomery county\\b"
+  ],
+  "L100001084657": [
+   "\\bmoon hammer\\b"
+  ],
+  "L100000402067": [
+   "\\bmorgan creek\\b"
+  ],
+  "L100000402497": [
+   "\\bmotiva enterprises port arthur refinery\\b"
+  ],
+  "L100000402103": [
+   "\\bmountain creek\\b"
+  ],
+  "L100000401983": [
+   "\\bmustang station\\b"
+  ],
+  "L100000409265": [
+   "\\bmustang station unit 4\\b"
+  ],
+  "L100000408884": [
+   "\\bnet power la porte\\b"
+  ],
+  "L100001047728": [
+   "\\bnrg jewett energy center\\b",
+   "\\bnrg jewett\\b"
+  ],
+  "L100000409270": [
+   "\\bnrg thw gt electric generating station\\b",
+   "\\bnrg thw gt electric\\b"
+  ],
+  "L100001048065": [
+   "\\bnrg tolar power center\\b"
+  ],
+  "L100001080706": [
+   "\\bnrg wolf bone energy center\\b",
+   "\\bnrg wolf bone\\b"
+  ],
+  "L100001047952": [
+   "\\bnew gulf energy center\\b",
+   "\\bnew gulf\\b"
+  ],
+  "L100000402068": [
+   "\\bnewgulf cogeneration\\b"
+  ],
+  "L100001080951": [
+   "\\bnextera\\-comstock\\b"
+  ],
+  "L100001048014": [
+   "\\bnexus hubbard\\b"
+  ],
+  "L100001080798": [
+   "\\bnorth royal energy center\\b",
+   "\\bnorth royal\\b"
+  ],
+  "L100001048428": [
+   "\\bnorthstar station\\b",
+   "\\bnorthstar\\b"
+  ],
+  "L100000402154": [
+   "\\bnueces bay\\b"
+  ],
+  "L100000401806": [
+   "\\bo w sommers\\b"
+  ],
+  "L100001082618": [
+   "\\bone nuclear power station 2\\b"
+  ],
+  "L100000402064": [
+   "\\bodessa\\-ector\\b"
+  ],
+  "L100000104207": [
+   "\\boklaunion\\b"
+  ],
+  "L100000402496": [
+   "\\boptim energy altura cogeneration\\b"
+  ],
+  "L100000407866": [
+   "\\borange county advanced\\b"
+  ],
+  "L100000401670": [
+   "\\boyster creek unit viii\\b"
+  ],
+  "L100001048197": [
+   "\\bpacifico spunky\\b"
+  ],
+  "L100000402422": [
+   "\\bpalestine power peaking facility\\b"
+  ],
+  "L100001048049": [
+   "\\bpampa data center\\b"
+  ],
+  "L100000401598": [
+   "\\bpanda temple\\b"
+  ],
+  "L100000402195": [
+   "\\bparis energy center\\b"
+  ],
+  "L100000104208": [
+   "\\bparish generating station\\b"
+  ],
+  "L100000401678": [
+   "\\bpasadena cogenerationeration\\b"
+  ],
+  "L100000409264": [
+   "\\bpearsall\\b"
+  ],
+  "L100001048093": [
+   "\\bpembrook gas plant mobile\\b"
+  ],
+  "L100001043027": [
+   "\\bpermian power\\b"
+  ],
+  "L100001046729": [
+   "\\bperseus peaking power generation facility\\b"
+  ],
+  "L100000402424": [
+   "\\bpinecrest energy center\\b",
+   "\\bpinecrest\\b"
+  ],
+  "L100001083413": [
+   "\\bpoolside generating station\\b",
+   "\\bpoolside\\b"
+  ],
+  "L100000402197": [
+   "\\bport comfort\\b"
+  ],
+  "L100001026042": [
+   "\\bport of brownsville energy complex\\b"
+  ],
+  "L100001080968": [
+   "\\bpower infrastructure partners\\b"
+  ],
+  "L100000402459": [
+   "\\bpower island\\b"
+  ],
+  "L100001063901": [
+   "\\bpower lane steam plant\\b",
+   "\\bpower lane steam\\b"
+  ],
+  "L100001083433": [
+   "\\bprairie energy center\\b"
+  ],
+  "L100001080969": [
+   "\\bproject horizon\\b"
+  ],
+  "L100000408060": [
+   "\\bproject permian\\b"
+  ],
+  "L100000402247": [
+   "\\bquail run energy center\\b",
+   "\\bquail run\\b"
+  ],
+  "L100000401750": [
+   "\\br w miller\\b"
+  ],
+  "L100000401784": [
+   "\\bray olinger\\b"
+  ],
+  "L100001043011": [
+   "\\brayburn energy station\\b"
+  ],
+  "L100000402193": [
+   "\\brayburn energy\\b"
+  ],
+  "L100000409260": [
+   "\\bred gate\\b"
+  ],
+  "L100000408881": [
+   "\\bremy jade\\b"
+  ],
+  "L100000401807": [
+   "\\brio nogales power project\\b"
+  ],
+  "L100001080787": [
+   "\\brock house draw generating station\\b",
+   "\\brock house draw\\b"
+  ],
+  "L100001084760": [
+   "\\broman energy center\\b"
+  ],
+  "L100001063529": [
+   "\\bswepco 2024 power station 7\\b"
+  ],
+  "L100001063530": [
+   "\\bswepco 2024 power station 8\\b"
+  ],
+  "L100000402480": [
+   "\\bsabine river works\\b"
+  ],
+  "L100000401680": [
+   "\\bsabine cogeneration\\b"
+  ],
+  "L100000402467": [
+   "\\bsam rayburn\\b"
+  ],
+  "L100000401895": [
+   "\\bsan jacinto county peaking facility\\b"
+  ],
+  "L100000402147": [
+   "\\bsan jacinto steam electric station\\b",
+   "\\bsan jacinto steam electric\\b"
+  ],
+  "L100000401733": [
+   "\\bsand hill\\b"
+  ],
+  "L100001023569": [
+   "\\bsandow lakes cc\\b"
+  ],
+  "L100001084759": [
+   "\\bschlachter realty data center\\b",
+   "\\bschlachter realty\\b"
+  ],
+  "L100000402428": [
+   "\\bsealy power peaking facility\\b"
+  ],
+  "L100000407391": [
+   "\\bshell deer park\\b"
+  ],
+  "L100000402484": [
+   "\\bsignal hill generating\\b"
+  ],
+  "L100000401753": [
+   "\\bsilas ray\\b"
+  ],
+  "L100000402059": [
+   "\\bsim gideon\\b"
+  ],
+  "L100000409257": [
+   "\\bsky global power one\\b"
+  ],
+  "L100001047826": [
+   "\\bsky global west houston\\b"
+  ],
+  "L100001047778": [
+   "\\bsommervell county\\b"
+  ],
+  "L100001043009": [
+   "\\bspenser peaking\\b"
+  ],
+  "L100001047890": [
+   "\\bstone creek peaker plant\\b",
+   "\\bstone creek\\b"
+  ],
+  "L100000402070": [
+   "\\bstryker creek\\b"
+  ],
+  "L100000402450": [
+   "\\bsweeny cogeneration facility\\b"
+  ],
+  "L100000402148": [
+   "\\bt h wharton\\b"
+  ],
+  "L100000408057": [
+   "\\bteco chp\\-1\\b"
+  ],
+  "L100001083720": [
+   "\\btemple modular\\b"
+  ],
+  "L100000401622": [
+   "\\btenaska frontier generation station\\b",
+   "\\btenaska frontier\\b"
+  ],
+  "L100000401623": [
+   "\\btenaska gateway generating station\\b",
+   "\\btenaska gateway\\b"
+  ],
+  "L100000402499": [
+   "\\btexas city\\b"
+  ],
+  "L100001047866": [
+   "\\btexas critical data center\\b"
+  ],
+  "L100001047643": [
+   "\\btexas's data center\\b"
+  ],
+  "L100000401574": [
+   "\\bthomas c ferguson\\b"
+  ],
+  "L100000408883": [
+   "\\btimmerman\\b"
+  ],
+  "L100001080967": [
+   "\\btitus data center power park\\b"
+  ],
+  "L100000104215": [
+   "\\btolk station\\b"
+  ],
+  "L100000407376": [
+   "\\btopaz generating\\b"
+  ],
+  "L100001084848": [
+   "\\btract austin\\b"
+  ],
+  "L100000402071": [
+   "\\btrinidad\\b"
+  ],
+  "L100000401797": [
+   "\\bty cooke\\b"
+  ],
+  "L100001084757": [
+   "\\btyler rose generating station 1 \\& 2\\b"
+  ],
+  "L100000402432": [
+   "\\bunion valley energy center\\b",
+   "\\bunion valley\\b"
+  ],
+  "L100000401808": [
+   "\\bv h braunig\\b"
+  ],
+  "L100000402433": [
+   "\\bvan alstyne energy center\\b",
+   "\\bvan alstyne\\b"
+  ],
+  "L100000402434": [
+   "\\bvictoria city\\b"
+  ],
+  "L100000402435": [
+   "\\bvictoria port power ii station\\b",
+   "\\bvictoria port power ii\\b"
+  ],
+  "L100000401694": [
+   "\\bvictoria port\\b"
+  ],
+  "L100000402442": [
+   "\\bvictoria texas plant\\b",
+   "\\bvictoria texas\\b"
+  ],
+  "L100000402348": [
+   "\\bvictoria\\b"
+  ],
+  "L100001080800": [
+   "\\bvoltagrid sat\\-2\\b"
+  ],
+  "L100001047862": [
+   "\\bvoltagrid\\b"
+  ],
+  "L100000402200": [
+   "\\bw\\.a\\. parish carbon capture plant\\b",
+   "\\bw\\.a\\. parish carbon capture\\b"
+  ],
+  "L100001080782": [
+   "\\bwest royal energy center\\b",
+   "\\bwest royal\\b"
+  ],
+  "L100001047757": [
+   "\\bwheeler county\\b"
+  ],
+  "L100001047780": [
+   "\\bwilliamson county\\b"
+  ],
+  "L100000402060": [
+   "\\bwinchester power park\\b"
+  ],
+  "L100000402383": [
+   "\\bwise county\\b"
+  ],
+  "L100000402384": [
+   "\\bwolf hollow i\\b"
+  ],
+  "L100000401942": [
+   "\\bwolf hollow ii\\b"
+  ],
+  "L100001047825": [
+   "\\bwolf hollow iii\\b"
+  ],
+  "L100001083711": [
+   "\\bwoodrow data center\\b"
+  ],
+  "L100001080950": [
+   "\\bxenergy monahans 1\\b"
+  ]
+ }
+}

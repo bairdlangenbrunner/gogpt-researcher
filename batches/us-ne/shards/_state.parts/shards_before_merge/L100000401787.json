@@ -1,0 +1,141 @@
+{
+ "meta": {
+  "plant_id": "L100000401787",
+  "plant_name": "C W Burdick power station",
+  "state": "Nebraska",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T14:30:00-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402574",
+   "unit_name": "GT2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the Excel file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating. Plant 2241 C W Burdick, generator GT2 is a natural gas fired combustion turbine with nameplate 63.4 MW and operating year 2003. Status reads Operating. No retirement year, planned retirement year or change of owner is listed. I found no news of a retirement or mothballing."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.giud.com/page/gas-combustion-turbines"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.giud.com/page/gas-combustion-turbines",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The Grand Island Utilities page on its gas combustion turbines is at https://www.giud.com/page/gas-combustion-turbines. It says 'there are three natural gas combustion turbines with diesel fuel back up that are used for emergency and peaking power production.'\n\n- The turbines serve the city's own grid. The page does not describe backup for a single industrial site or data center, so Backup Power stays no.\n- Emergency here means the city can use them when purchased power is unavailable, as in the 2006 ice storm the page describes.\n- The page is a browser challenge page to a plain fetch. It loaded through the real browser route."
+    }
+   },
+   "not_found": [],
+   "notes": "Still operating in the EIA table for October 2026. Backup Power stays no. The city page calls the turbines emergency and peaking power for the city grid."
+  },
+  {
+   "gem_unit_id": "G100000402575",
+   "unit_name": "GT3",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the Excel file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating. Plant 2241 C W Burdick, generator GT3 is a natural gas fired combustion turbine with nameplate 63.4 MW and operating year 2003. Status reads Operating. No retirement year, planned retirement year or change of owner is listed. I found no news of a retirement or mothballing."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.giud.com/page/gas-combustion-turbines"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.giud.com/page/gas-combustion-turbines",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The Grand Island Utilities page on its gas combustion turbines is at https://www.giud.com/page/gas-combustion-turbines. It says 'there are three natural gas combustion turbines with diesel fuel back up that are used for emergency and peaking power production.'\n\n- The turbines serve the city's own grid. The page does not describe backup for a single industrial site or data center, so Backup Power stays no.\n- Emergency here means the city can use them when purchased power is unavailable, as in the 2006 ice storm the page describes.\n- The page is a browser challenge page to a plain fetch. It loaded through the real browser route."
+    }
+   },
+   "not_found": [],
+   "notes": "Still operating in the EIA table for October 2026. Backup Power stays no. The city page calls the turbines emergency and peaking power for the city grid."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402574",
+   "concern_type": "Capacity (MW)",
+   "question": "Is the three-turbine total on the city page a derated figure?",
+   "finding": "The city page says the three turbines 'can provide up to 81 MW of combined power'. GEM holds 63 MW for each of GT2 and GT3 and the EIA table shows 63.4 MW each.",
+   "recommendation": "Leave capacity as is. The EIA figure is nameplate and the city figure is probably a summer or net output.",
+   "note": "City page: https://www.giud.com/page/gas-combustion-turbines. EIA file: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 2241, generators GT2 and GT3.",
+   "refs": [
+    "https://www.giud.com/page/gas-combustion-turbines"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Excel file read from disk."
+  },
+  {
+   "url": "https://www.giud.com/page/gas-combustion-turbines",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Plain fetch gave a client challenge; the Chrome render route loaded it."
+  },
+  {
+   "url": "https://giud.com/about-us/electric-generation/c-w-burdick-station",
+   "used_for": [],
+   "outcome": "blocked",
+   "note": "Client challenge to a plain fetch; the same facts were read at the city page above."
+  }
+ ]
+}

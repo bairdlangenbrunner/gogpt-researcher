@@ -1,0 +1,504 @@
+[
+ {
+  "id": "tdec-air-viewer",
+  "role": "permit_record",
+  "name": "TDEC Division of Air Pollution Control: Air Pollution Control Permits and Inspections Data Viewer (the complete state air permit record: every permit, its application, calculations, emission summary, letters and public comments)",
+  "url": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=19031",
+  "what": "Use scopes/us-tn/work/permits/<plant_id>.md and _unmatched.md from scopes/us-tn/harvest_permits.py, which searches the viewer for TVA, every GEM plant, data center and generation words and downloads the newest documents of each matching permit (tdec_lib.py holds the reader). Search the viewer by name for every GEM plant and every lead. The viewer covers every county except Shelby, Knox, Hamilton and Davidson, whose local programs issue their own permits (next entries). A firewall limits a run to about one call every two seconds; a captcha answer means wait and rerun. Known on 2026-12-10: TVA Kingston Fossil Plant construction permit 981915 (facility 73-0013, issued 2024-11-15, sources 25 to 48, the gas plant, with a third party appeal filed 2024-12-16).",
+  "proof": {
+   "kind": "html",
+   "expect": "APC Permits"
+  },
+  "human_wall": "The viewer's firewall answers a captcha (HTTP 405) after about 40 calls in 20 minutes or after repeated page loads. A person opens https://dataviewers.tdec.tn.gov/dataviewers/f?p=19031 in Chrome, solves the check, waits a few minutes, and the harvester then earns a fresh cookie from that Chrome. No script solves a captcha."
+ },
+ {
+  "id": "tdec-air-notices",
+  "role": "permit_notices",
+  "name": "TDEC air notices and hearings (proposed permits, public meetings, draft rules)",
+  "url": "https://www.tn.gov/environment/ppo/air.html",
+  "what": "The notice PDFs of proposed permits (113 on 2026-12-10), parsed by harvest_permits.py into work/permits/_notices.md. A notice is a lead; open the permit in the viewer and cite it.",
+  "proof": {
+   "kind": "html",
+   "expect": "Air Notices"
+  }
+ },
+ {
+  "id": "schd-permit-record",
+  "role": "permit_record",
+  "name": "Shelby County Health Department Pollution Control: the air permit record for Memphis and all of Shelby County (TVA Allen, xAI Colossus 1 and the second xAI site, every Memphis plant)",
+  "url": "https://www.shelbytnhealth.com/310/Air-Pollution-Control-Public-Notices",
+  "what": "Shelby County issues its own air permits, so none of them is in the TDEC viewer. The department posts only current notices, with each draft permit and application evaluation as a DocumentCenter file; there is no permit search and no archive. Read the current page for every plant and lead, then ask for the permit files of Allen, Colossus 1 and every xAI permit (the July 2, 2025 permit for 15 Solar SMT-130 turbines, about 247 MW) by public records request.",
+  "proof": {
+   "kind": "html",
+   "expect": "Public Notices"
+  },
+  "human_wall": "A person sends a Tennessee Public Records Act request to the Shelby County Health Department Pollution Control Section (1826 Sycamore View Road, Memphis) for the air permit files, applications and application evaluations of the TVA Allen plant and every xAI or CTC Property LLC site, because the department posts no permit search or archive. No script can file a request."
+ },
+ {
+  "id": "schd-notices",
+  "role": "permit_notices",
+  "name": "Shelby County Health Department air pollution control public notices",
+  "url": "https://www.shelbytnhealth.com/310/Air-Pollution-Control-Public-Notices",
+  "what": "Current notices, draft permits and application evaluations (DocumentCenter/View files), read by harvest_permits.py into _notices.md.",
+  "proof": {
+   "kind": "html",
+   "expect": "Public Notices"
+  }
+ },
+ {
+  "id": "knox-air-permits",
+  "role": "permit_record",
+  "name": "Knox County Air Quality Management: air permits (Knoxville and Knox County issue their own)",
+  "url": "https://www.knoxcounty.org/airquality/title_v_operating_permit.php",
+  "what": "Construction permit, non-Title V, Title V and permit by rule pages. No permit search is posted; the page lists the program only. Search the notices for every plant and lead in Knox County.",
+  "proof": {
+   "kind": "html",
+   "expect": "Title V"
+  },
+  "human_wall": "A person sends a Tennessee Public Records Act request to Knox County Air Quality Management for any permit file in Knox County the research needs. Knox County holds no GEM plant today, so ask only if a lead appears."
+ },
+ {
+  "id": "knox-air-notices",
+  "role": "permit_notices",
+  "name": "Knox County Air Quality Management public notices",
+  "url": "https://www.knoxcounty.org/airquality/public_notices.php",
+  "what": "Board agendas and permit notices, read into _notices.md.",
+  "proof": {
+   "kind": "html",
+   "expect": "Public Notices"
+  }
+ },
+ {
+  "id": "apcb-permits",
+  "role": "permit_record",
+  "name": "Chattanooga-Hamilton County Air Pollution Control Bureau: air permits (it issues its own)",
+  "url": "https://apcb.org/businesses/",
+  "what": "Business permit pages; no permit search is posted. Hamilton County holds no GEM plant today. Searched by name for every GEM plant and every lead in the county.",
+  "proof": {
+   "kind": "html",
+   "expect": "Business"
+  },
+  "human_wall": "A person sends a Tennessee Public Records Act request to the Chattanooga-Hamilton County Air Pollution Control Bureau only if a Hamilton County lead appears. No script can file a request."
+ },
+ {
+  "id": "apcb-notices",
+  "role": "permit_notices",
+  "name": "Chattanooga-Hamilton County Air Pollution Control Bureau public notices",
+  "url": "https://apcb.org/public-notice-announcements/",
+  "what": "Notices of public comment periods for proposed permits, read into _notices.md.",
+  "proof": {
+   "kind": "html",
+   "expect": "Notice"
+  }
+ },
+ {
+  "id": "nashville-air-permits",
+  "role": "permit_record",
+  "name": "Metro Nashville Public Health Department Pollution Control: air permits (Davidson County issues its own)",
+  "url": "https://www.nashville.gov/departments/health/environmental-health/air-pollution-control",
+  "what": "Program page and downloads; permits are noticed as Metro Public Health news posts titled Public Notice (Part 70 permits and construction permits). Davidson County holds no GEM plant today. Searched by name for every GEM plant and every lead in the county.",
+  "proof": {
+   "kind": "html",
+   "expect": "Air Pollution"
+  },
+  "human_wall": "A person sends a Tennessee Public Records Act request to Metro Public Health Pollution Control (2500 Charlotte Avenue, Nashville) only if a Davidson County lead appears."
+ },
+ {
+  "id": "nashville-air-notices",
+  "role": "permit_notices",
+  "name": "Metro Nashville Public Health public notices for air permits",
+  "url": "https://www.nashville.gov/departments/health/news",
+  "what": "Posts titled Public Notice, read into _notices.md.",
+  "proof": {
+   "kind": "html",
+   "expect": "Public Notice"
+  }
+ },
+ {
+  "id": "tva-nepa",
+  "name": "TVA environmental reviews (National Environmental Policy Act record): notice of intent, scoping, draft and final environmental impact statements and assessments, records of decision for every new gas project",
+  "url": "https://www.tva.com/environment/environmental-stewardship/environmental-reviews",
+  "what": "Use batches/us-tn/harvest/psc_dockets.md from scopes/us-tn/harvest_psc.py (built on scopes/us-tn/tva_lib.py, shared with Alabama, Mississippi and Kentucky). The list page holds 301 reviews. Read every generation review: Kingston Reservation Operations (combined cycle, aeroderivatives, 2026 supplement that keeps all nine coal units), Cumberland Reservation Operations (combined cycle, 2026 supplement keeps both coal units), Cheatham County Generation Site (900 MW), Allen aeroderivatives (about 200 MW, record of decision 2025), Johnsonville aeroderivatives and units 1 to 10, Memphis Regional Megasite power supply, and any new review. Download each record of decision and final statement and cite it with the page and section.",
+  "proof": {
+   "kind": "html",
+   "expect": "Environmental Reviews"
+  }
+ },
+ {
+  "id": "tva-irp-final",
+  "name": "TVA Final 2026 Integrated Resource Plan (approved by the Board in August 2026: 11 to 32 GW of new capacity needed through 2040, gas and storage first)",
+  "url": "https://www.tva.com/environment/final-2026-integrated-resource-plan",
+  "what": "Use scopes/us-tn/irp_plans.json: volume 1 (the plan), volume 2 (the environmental impact statement), the executive summary, the overview and the incremental and total capacity tables. Read every alternative portfolio and name every gas build and retirement. GEM holds four placeholder stations for this plan (TVA 2026 IRP power station 1 to 4).",
+  "proof": {
+   "kind": "html",
+   "expect": "Integrated Resource Plan"
+  }
+ },
+ {
+  "id": "tva-irp-draft",
+  "name": "TVA Draft 2025 Integrated Resource Plan and the preliminary 2026 plan (the earlier drafts the plan page links)",
+  "url": "https://www.tva.com/environment/integrated-resource-plan",
+  "what": "Read the draft volumes and the Preliminary Final 2026 plan only to see what changed before the Board approved the final plan; the US IRPs tab still describes the 2025 plan as never finalized.",
+  "proof": {
+   "kind": "html",
+   "expect": "Integrated Resource Plan"
+  }
+ },
+ {
+  "id": "tva-board",
+  "name": "TVA Board of Directors meetings: agendas, presentations, minutes, board actions",
+  "url": "https://www.tva.com/about-tva/our-leadership/board-of-directors",
+  "what": "The Board page and its dated meeting archive pages (May 21, 2026 affirmed 3,770 MW of new capacity under construction; August 20, 2026 adopted the budget with about 4,120 MW of new TVA generation and approved the IRP; November 10, 2026 in Knoxville). harvest_psc.py reads the newest meetings; read every presentation slide that names a plant.",
+  "proof": {
+   "kind": "html",
+   "expect": "Board of Directors"
+  }
+ },
+ {
+  "id": "tva-newsroom",
+  "name": "TVA newsroom and investor relations (news releases, 10-K and 10-Q generation project tables)",
+  "url": "https://www.tva.com/newsroom",
+  "what": "Read every release since 2024 on a new gas plant, aeroderivative turbines, coal retirement reversal, data center supply deals (the xAI approval of up to 300 MW in February 2026) and large load policy. The quarterly reports at tva.q4ir.com carry the generation project table with cost and in-service years.",
+  "proof": {
+   "kind": "html",
+   "expect": "Newsroom"
+  }
+ },
+ {
+  "id": "tva-sec",
+  "name": "TVA filings with the SEC (10-K, 10-Q, 8-K: construction in progress and new generation project tables)",
+  "url": "https://data.sec.gov/submissions/CIK0001376986.json",
+  "what": "Open the newest 10-K and 10-Q through fetch.py (it sends SEC's declared identity). Read the Properties, Capital Expenditures and Generation sections for every combustion turbine, combined cycle and engine project with its capacity and expected in-service date.",
+  "proof": {
+   "kind": "json",
+   "expect": "Tennessee Valley Authority"
+  }
+ },
+ {
+  "id": "tva-queue-lbnl",
+  "name": "TVA generator interconnection queue, as read from the Berkeley Lab Queued Up file (the TVA queue itself sits behind an OATI sign-in)",
+  "url": "https://emp.lbl.gov/queues",
+  "what": "pull_queues.py --state TN reads tab 03 of the newest Queued Up workbook for entity TVA (settings in scopes/us-tn/queues.json, lbnl_entities TVA to TVA). The file runs about a year behind, so newer requests come from the TVA environmental review for the generator interconnection programmatic statement, TVA board slides and a person with an OASIS login (next entry). Answer every live gas, oil or fuel-blank request at 50 MW or of unknown size under queues, key market TVA.",
+  "proof": {
+   "kind": "html",
+   "expect": "Queued Up"
+  }
+ },
+ {
+  "id": "tva-oasis",
+  "name": "TVA OASIS (OATI): generator interconnection queue and study reports",
+  "url": "https://www.oasis.oati.com/TVA/",
+  "what": "The OASIS home page answers with a stub; the generator interconnection queue is read from the Berkeley Lab file and TVA's published queue lists (the January 2025 list WPLN posted is a public copy). TVA moved to cluster-based interconnection studies in 2026 (Federal Register notice 2026-14605).",
+  "proof": {
+   "kind": "html"
+  },
+  "human_wall": "A person with a TVA OASIS login (or a request to TVA Transmission Planning) exports the current generator interconnection queue table (queue number, MW, fuel, point of interconnection, county, status) so that requests filed after the Berkeley Lab file's cutoff can be answered. No script signs in."
+ },
+ {
+  "id": "tva-gi-peis",
+  "name": "TVA generator interconnection programmatic environmental impact statement (how TVA studies the queue)",
+  "url": "https://www.tva.com/environment/environmental-stewardship/environmental-reviews/nepa-detail/generator-interconnection-programmatic-environmental-impact-statement",
+  "what": "Read the notice of intent and any draft for the queue process and the volume of requests it describes.",
+  "proof": {
+   "kind": "html",
+   "expect": "Interconnection"
+  }
+ },
+ {
+  "id": "irp-plans",
+  "name": "Tennessee resource plans: TVA (the only planning utility for the 17 plants), Memphis Light, Gas and Water's own supply plan, and what the local power companies publish",
+  "url": "https://www.mlgw.com/images/content/files/pdf/MLGW-IRP-Final-Report_Siemens-PTI_R108-20.pdf",
+  "what": "Use scopes/us-tn/irp_plans.json. TVA's plan (above) is the plan record for every TVA plant. MLGW buys all its power from TVA but published its own 2020 integrated resource plan (Siemens PTI report R108-20) and a self-generation study; read it in full and look for a newer one. Knoxville Utilities Board, Nashville Electric Service, EPB, Middle Tennessee Electric and the other 150 local power companies are wires companies under the TVA wholesale contract; none was found to file a generation plan, and the search is recorded in the list.",
+  "proof": {
+   "kind": "pdf",
+   "expect": "Integrated Resource Plan"
+  }
+ },
+ {
+  "id": "mlgw-board",
+  "name": "Memphis Light, Gas and Water board and supply materials (the xAI power supply position, local generation)",
+  "url": "https://www.mlgw.com/about",
+  "what": "MLGW's own pages (about, board and supply). MLGW states it does not supply Colossus 2. The old IRP page address returns an error page; the 2020 plan PDF is under irp-plans. Look for board packets, the solar program, local generation and large load contracts.",
+  "proof": {
+   "kind": "html",
+   "expect": "MLGW"
+  }
+ },
+ {
+  "id": "local-records",
+  "role": "local_records",
+  "name": "City, county and township planning records (agendas, packets, minutes, rezonings, special use permits, development agreements, tax abatements, industrial development boards)",
+  "url": "https://www.memphistn.gov/city-council-meeting-agenda",
+  "what": "Use batches/us-tn/harvest/local_records.md from scopes/us-tn/harvest_local.py: Metro Nashville (Legistar API), the Memphis City Council agendas and its planning and zoning committee packets (which carry the Land Use Control Board recommendations), and the commission or council pages of Haywood and Brownsville, Cheatham, Weakley, Hawkins, Humphreys, Roane, Bradley and Cleveland, Hamilton, Knox, Sumner and Gallatin, and Anderson. Open them for every lead and every in-development plant: Shelby (xAI sites, Allen), Haywood (Lagoon Creek, the Memphis Regional Megasite), Cheatham, Stewart (Cumberland), Roane (Kingston), Humphreys (Johnsonville), Bradley and Cleveland (Project River), Warren (the 25 MW McMinnville data center campus) and any county a lead names.",
+  "proof": {
+   "kind": "html",
+   "expect": "Agenda"
+  },
+  "human_wall": "Stewart County and Cumberland City, Haywood County, Chattanooga and Hamilton County planning, Warren County and the smaller industrial development boards post no agendas a script could reach (the county sites did not connect on 2026-12-10). A person asks each clerk or industrial development board for the 2025 and 2026 agendas and any data center or power plant application, using the draft in drafts_for_baird.md."
+ },
+ {
+  "id": "nashville-legistar",
+  "role": "local_records",
+  "name": "Metro Nashville Legistar web API (council, planning commission and zoning appeals meetings with agenda and minutes files)",
+  "url": "https://webapi.legistar.com/v1/nashville/bodies",
+  "what": "Read by harvest_local.py. Opened for every lead and every in-development plant in its county.",
+  "proof": {
+   "kind": "json",
+   "expect": "BodyId",
+   "headers": {
+    "Accept": "application/json"
+   }
+  }
+ },
+ {
+  "id": "shelby-agenda-center",
+  "role": "local_records",
+  "name": "Shelby County government Agenda Center (county commission and committees)",
+  "url": "https://www.shelbycountytn.gov/AgendaCenter",
+  "what": "Shelby County government Agenda Center page. The page loads but lists no categories and no meeting files to a script, and the county's Legistar refuses scripts, so the commission and committee agendas are read by a person (the human wall on local-records). Opened for every lead and every in-development plant in its county.",
+  "proof": {
+   "kind": "html",
+   "expect": "Agenda Center"
+  }
+ },
+ {
+  "id": "local-memphis-council",
+  "role": "local_records",
+  "name": "Memphis City Council agendas and documents (planning and zoning committee packets carry the Land Use Control Board recommendations)",
+  "url": "https://www.memphistn.gov/city-council-meeting-agenda",
+  "what": "Read by harvest_local.py (index page, then the agenda, packet and minutes lists it links). Opened for every lead and every in-development plant in its county.",
+  "proof": {
+   "kind": "html",
+   "expect": "City Council"
+  }
+ },
+ {
+  "id": "local-brownsville",
+  "role": "local_records",
+  "name": "City of Brownsville (Lagoon Creek, Brownsville Peaking, Memphis Regional Megasite)",
+  "url": "https://www.brownsvilletn.gov/",
+  "what": "Read by harvest_local.py (index page, then the agenda, packet and minutes lists it links). Opened for every lead and every in-development plant in its county.",
+  "proof": {
+   "kind": "html",
+   "expect": "Brownsville"
+  }
+ },
+ {
+  "id": "local-cheatham",
+  "role": "local_records",
+  "name": "Cheatham County government (Cheatham County Generation Site)",
+  "url": "https://www.cheathamcountytn.gov/",
+  "what": "Read by harvest_local.py (index page, then the agenda, packet and minutes lists it links). Opened for every lead and every in-development plant in its county.",
+  "proof": {
+   "kind": "html",
+   "expect": "Cheatham"
+  }
+ },
+ {
+  "id": "local-weakley",
+  "role": "local_records",
+  "name": "Weakley County (Gleason)",
+  "url": "https://www.weakleycountytn.gov/",
+  "what": "Read by harvest_local.py (index page, then the agenda, packet and minutes lists it links). Opened for every lead and every in-development plant in its county.",
+  "proof": {
+   "kind": "html",
+   "expect": "Weakley"
+  }
+ },
+ {
+  "id": "local-hawkins",
+  "role": "local_records",
+  "name": "Hawkins County (John Sevier)",
+  "url": "https://www.hawkinscountytn.gov/",
+  "what": "Read by harvest_local.py (index page, then the agenda, packet and minutes lists it links). Opened for every lead and every in-development plant in its county.",
+  "proof": {
+   "kind": "html",
+   "expect": "Hawkins"
+  }
+ },
+ {
+  "id": "local-humphreys",
+  "role": "local_records",
+  "name": "Humphreys County (Johnsonville)",
+  "url": "https://www.humphreyscountytn.gov/",
+  "what": "Read by harvest_local.py (index page, then the agenda, packet and minutes lists it links). Opened for every lead and every in-development plant in its county.",
+  "proof": {
+   "kind": "html",
+   "expect": "Humphreys"
+  }
+ },
+ {
+  "id": "local-roane",
+  "role": "local_records",
+  "name": "Roane County (Kingston)",
+  "url": "https://www.roanecountytn.gov/",
+  "what": "Read by harvest_local.py (index page, then the agenda, packet and minutes lists it links). Opened for every lead and every in-development plant in its county.",
+  "proof": {
+   "kind": "html",
+   "expect": "Roane"
+  }
+ },
+ {
+  "id": "local-bradley",
+  "role": "local_records",
+  "name": "Bradley County (Project River)",
+  "url": "https://www.bradleycountytn.gov/",
+  "what": "Read by harvest_local.py (index page, then the agenda, packet and minutes lists it links). Opened for every lead and every in-development plant in its county.",
+  "proof": {
+   "kind": "html",
+   "expect": "Bradley"
+  }
+ },
+ {
+  "id": "local-cleveland",
+  "role": "local_records",
+  "name": "City of Cleveland (Project River)",
+  "url": "https://www.clevelandtn.gov/",
+  "what": "Read by harvest_local.py (index page, then the agenda, packet and minutes lists it links). Opened for every lead and every in-development plant in its county.",
+  "proof": {
+   "kind": "html",
+   "expect": "Cleveland"
+  }
+ },
+ {
+  "id": "local-hamilton",
+  "role": "local_records",
+  "name": "Hamilton County government",
+  "url": "https://www.hamiltontn.gov/",
+  "what": "Read by harvest_local.py (index page, then the agenda, packet and minutes lists it links). Opened for every lead and every in-development plant in its county.",
+  "proof": {
+   "kind": "html",
+   "expect": "Hamilton"
+  }
+ },
+ {
+  "id": "local-knox-commission",
+  "role": "local_records",
+  "name": "Knox County Commission",
+  "url": "https://www.knoxcounty.org/commission/",
+  "what": "Read by harvest_local.py (index page, then the agenda, packet and minutes lists it links). Opened for every lead and every in-development plant in its county.",
+  "proof": {
+   "kind": "html",
+   "expect": "Commission"
+  }
+ },
+ {
+  "id": "local-sumner",
+  "role": "local_records",
+  "name": "Sumner County (Gallatin)",
+  "url": "https://www.sumnercountytn.gov/",
+  "what": "Read by harvest_local.py (index page, then the agenda, packet and minutes lists it links). Opened for every lead and every in-development plant in its county.",
+  "proof": {
+   "kind": "html",
+   "expect": "Sumner"
+  }
+ },
+ {
+  "id": "local-gallatin",
+  "role": "local_records",
+  "name": "City of Gallatin (Gallatin)",
+  "url": "https://www.gallatintn.gov/",
+  "what": "Read by harvest_local.py (index page, then the agenda, packet and minutes lists it links). Opened for every lead and every in-development plant in its county.",
+  "proof": {
+   "kind": "html",
+   "expect": "Gallatin"
+  }
+ },
+ {
+  "id": "local-anderson",
+  "role": "local_records",
+  "name": "Anderson County (Bull Run site)",
+  "url": "https://www.andersoncountytn.gov/",
+  "what": "Read by harvest_local.py (index page, then the agenda, packet and minutes lists it links). Opened for every lead and every in-development plant in its county.",
+  "proof": {
+   "kind": "html",
+   "expect": "Anderson"
+  }
+ },
+ {
+  "id": "tn-sos",
+  "name": "Tennessee Secretary of State business search (owners of new project companies)",
+  "url": "https://tncab.tnsos.gov/business-entity-search",
+  "what": "Entity search for each new owner or project company (xAI affiliates such as MZX Tech and CTC Property LLC, Project River).",
+  "proof": {
+   "kind": "html",
+   "expect": "Business"
+  }
+ },
+ {
+  "id": "epa-echo",
+  "name": "EPA ECHO air facility search (SIC 4911, 4931, 7374 in Tennessee)",
+  "url": "https://echodata.epa.gov/echo/air_rest_services.get_facilities?output=JSON&p_st=TN&p_sic=4911",
+  "what": "Cross-check of permitted electric generation and data processing sites. A lead list only.",
+  "proof": {
+   "kind": "json",
+   "expect": "Results"
+  }
+ },
+ {
+  "id": "epa-region4-title5",
+  "name": "EPA Region 4 Tennessee Clean Air Act permitting page and proposed Title V permits under review",
+  "url": "https://www.epa.gov/caa-permitting/clean-air-act-permitting-tennessee",
+  "what": "The list of Tennessee state and local proposed Title V permits (Shelby County Health Department drafts appear here months before a local notice archive would).",
+  "proof": {
+   "kind": "html",
+   "expect": "Tennessee"
+  }
+ },
+ {
+  "id": "eia-860m",
+  "name": "EIA-860M newest monthly generator file",
+  "url": "https://www.eia.gov/electricity/data/eia860m/",
+  "what": "Read the Operating, Planned, Retired and Canceled or Postponed sheets for Tennessee in the newest file (work/eia/) and account for every gas or oil plant of 50 MW or more that GEM lacks.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "data-centers",
+  "name": "Tennessee data center gas generation and backup fleets (xAI Colossus 1 and 2, the Southaven plant, the 2026 self-generation law, other large load sites)",
+  "url": "https://tennesseelookout.com/2026/04/28/tennessee-bill-gives-data-centers-ability-to-self-power-with-limited-regulation/",
+  "what": "Use work/permits/_data_centers.md from data_center_fleets.py --state Tennessee, then settle: xAI Colossus 1 (Shelby County Health Department permit of July 2, 2025 for 15 Solar SMT-130 turbines, appealed), the 35 turbines reported on site, Colossus 2 at 5420 Tulane Road, Memphis, powered from the Southaven, Mississippi plant (MDEQ permit of March 10, 2026 for 41 turbines to MZX Tech, appealed; Mississippi scope), TVA's February 2026 deal letting xAI buy up to 300 MW, and every large load site the TVA board slides or local agendas name. The 2026 Tennessee law lets data centers self-generate with limited state or local review, so a site may have no TDEC permit at all.",
+  "proof": {
+   "kind": "html",
+   "expect": "Tennessee"
+  }
+ },
+ {
+  "id": "captive-lng-sheet",
+  "name": "Captive LNG workbook rows for Tennessee",
+  "url": "https://www.eia.gov/",
+  "what": "Use work/captive_us-tennessee.json from captive_lng.py --state Tennessee.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "industrial-cogeneration",
+  "name": "Industrial cogeneration and captive plants in Tennessee (paper mills, chemical plants, Eastman Kingsport, universities)",
+  "url": "https://www.eia.gov/electricity/data/eia860m/",
+  "what": "From the EIA-860M operating sheet and the TDEC Title V permits, list every site with gas or oil generators at 50 MW summed nameplate that GEM lacks (the unfiltered export keeps the retired Bowater Calhoun units and the Counce mill).",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "xai-record",
+  "name": "xAI Memphis records held by advocacy groups and courts (permit documents, appeals, notices of intent to sue)",
+  "url": "https://www.selc.org/press-releases/mississippi-regulators-rubber-stamp-air-permit-for-xai-power-plant-ignoring-overwhelming-public-pushback/",
+  "what": "SELC, Earthjustice and NAACP post the xAI permit documents, comments and appeal filings. A lead; cite the permit itself, not the group.",
+  "proof": {
+   "kind": "html",
+   "expect": "xAI"
+  }
+ },
+ {
+  "id": "tn-news",
+  "name": "Tennessee news for power plant and data center announcements (Tennessee Lookout, WPLN, Daily Memphian, Commercial Appeal, Knox News, Times Free Press, Utility Dive, Power Engineering)",
+  "url": "https://tennesseelookout.com/?s=gas+turbines",
+  "what": "Search each for gas plant, turbines, combined cycle, data center and TVA since 2024-01-01, and chase every story to the primary document.",
+  "proof": {
+   "kind": "html"
+  }
+ }
+]

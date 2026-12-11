@@ -1,0 +1,96 @@
+{
+ "meta": {
+  "plant_id": "L100000409231",
+  "plant_name": "Moberly power station",
+  "state": "Missouri",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T09:41:39-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000414075",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Is it still operating?\n\n- Source: the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating.\n- Row: Plant 6651, generator 1, status Operating, nameplate 60.6 MW, operating year 1978.\n- The Planned, Retired and Canceled or Postponed sheets hold no row for this plant, so no retirement, planned retirement or mothballing is on file.\n- No owner change was found. The table lists the utility as Union Electric Co - (MO)."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://dnr.mo.gov/sites/dnr/files/vfc/2024/11/main/ameren-missouri-moberly-op112024-004.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2024/11/main/ameren-missouri-moberly-op112024-004.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup Power for unit 1.\n\nWhere to find it:\n- the Missouri Department of Natural Resources Part 70 operating permit OP112024-004 issued November 15, 2024"
+    }
+   },
+   "not_found": [],
+   "notes": "Re-checked as operating. Backup Power is no, from the state air permit. No other field was researched, as the brief asked."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000414075",
+   "concern_type": "Planned retire",
+   "question": "Should Moberly power station get a planned retirement year of 2032 from Ameren's 2026 plan?",
+   "finding": "Ameren's 2026 plan, chapter 4 table 4.4 on page 14, lists this unit at 54 MW, oil, with a retirement time frame of 12/31/2032. GEM shows no planned retirement.",
+   "recommendation": "Add a planned retirement of 2032 as a new scheduled event, citing chapter 4 page 14 of the 2026 plan.",
+   "note": "Open chapter 4 of Ameren Missouri's 2026 resource plan at https://www.ameren.com/-/media/files/our-company/irp/2026/ch4.ashx.\n\nWhere to find it:\n- Page 13 names Fairgrounds, Mexico, Moberly and Moreau as older oil units that retire.\n- Table 4.4 on page 14 is a picture table. It was rendered and read. The row for Moberly gives a retirement time frame of '12/31/2032'.\n\nThe plan treats the date as a planning assumption that depends on a review of the unit's condition. GEM has no planned retirement for this unit. A planned retirement is added as a new scheduled event, Event Year 2032, Source Year 2026.",
+   "refs": [
+    "https://www.ameren.com/-/media/files/our-company/irp/2026/ch4.ashx"
+   ],
+   "proposed_value": {
+    "Planned retire": "2032"
+   },
+   "irp": true
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026, Operating sheet row read directly."
+  },
+  {
+   "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2024/11/main/ameren-missouri-moberly-op112024-004.pdf",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "State air permit read with pdftotext; verifier passed on 'peaking'."
+  }
+ ]
+}

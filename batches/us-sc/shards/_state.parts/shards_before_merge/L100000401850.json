@@ -1,0 +1,112 @@
+{
+ "meta": {
+  "plant_id": "L100000401850",
+  "plant_name": "Jasper power station",
+  "state": "South Carolina",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T14:05:00-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401983",
+   "unit_name": "JASP",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx , sheet 'Operating'. Plant ID 55927, generators CT1 212.8 MW, CT2 198.9 MW, CT3 212.8 MW and ST1 443.7 MW, unit code JASP, all operating since 2004. The status is '(OP) Operating', so the unit is still operating.\n- The 2026 plan table also still lists it as an existing resource."
+    },
+    "Planned retire": {
+     "value": 2044,
+     "refs": [
+      "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb"
+     ],
+     "verifications": [
+      {
+       "url": "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Planned retirement:\n- The same Table 7 gives a probable retirement date of 2044 for the Jasper Combined Cycle at Jasper, SC. That matches GEM's 2044.\n- It is a planning date, not an announced retirement. I found no 2026 report of a retirement, mothballing or owner change."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb"
+     ],
+     "verifications": [
+      {
+       "url": "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup Power:\n- The 2026 Dominion Energy South Carolina integrated resource plan at https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb , PDF page 32, Table 7 'DESC's Existing Supply-Side Resources', lists the Jasper Combined Cycle at Jasper, SC as part of the utility's own system fleet, in service 2004, with a probable retirement date of 2044.\n- It is a system resource that serves customers, so Backup Power stays no. Footnote 4 on PDF page 33 says all simple cycle and combined cycle turbines can run on gas or ultra low sulfur fuel oil."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Operator(s)",
+    "Latest Activity"
+   ],
+   "notes": "The unit is still operating. EIA nameplate totals 1068.2 MW, matching GEM's 1068 MW. The 2044 planned retirement matches the 2026 plan."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401983",
+   "concern_type": "existence",
+   "question": "Do two gas queue entries at the Jasper 230 kV substation add units?",
+   "finding": "The Berkeley Lab queue file at https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx lists Dominion entries 20211104001 (158 MW) and 20230829006 (76 MW), both gas and active, connecting at Jasper 230 kV. I could not tie them to a named new unit. Withdrawn entries for 360 MW at Yemassee and 620 MW Santee Cooper entries are not new units.",
+   "recommendation": "Do not add anything yet. Ask the project manager whether these are uprates or interconnection changes at the existing combined cycle.",
+   "note": "The 2026 plan table lists no new unit at Jasper. The queue file was not run through the verifier, so it is a lead only. The Beaufort and Jasper County council documents in the batch harvest did not name a gas unit at the plant.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Excel file loads. Plant ID 55927, generators CT1 212.8 MW, CT2 198.9 MW, CT3 212.8 MW and ST1 443.7 MW, unit code JASP, all operating since 2004"
+  },
+  {
+   "url": "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb",
+   "used_for": [
+    "Planned retire",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "2026 Dominion plan Table 7, PDF page 32"
+  }
+ ]
+}

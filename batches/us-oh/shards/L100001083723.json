@@ -1,0 +1,113 @@
+{
+ "meta": {
+  "plant_id": "L100001083723",
+  "plant_name": "Oregon Energy Park power station",
+  "state": "Ohio",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:00:00-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001094866",
+   "unit_name": "Phase 1",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://oregonohio.org/wp-content/uploads/2026/02/Capacity-QA-Letter-Feb-27-2026.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://oregonohio.org/wp-content/uploads/2026/02/Capacity-QA-Letter-Feb-27-2026.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup power.\n- Open the developer's letter to the Mayor of Oregon, dated February 27, 2026, at https://oregonohio.org/wp-content/uploads/2026/02/Capacity-QA-Letter-Feb-27-2026.pdf and go to the section headed Energy, the paragraph headed Duration and limits of on-site power generation.\n- It says onsite natural gas generation is meant to be a bridging solution that eventually becomes either backup facilities or dispatchable assets for the utility in the future.\n- So today the onsite gas supplies routine power, and Backup Power stays no."
+    }
+   },
+   "not_found": [
+    "Turbine/Engine Technology",
+    "Equipment Manufacturer/Model",
+    "Latest Activity",
+    "CHP",
+    "Operator(s)"
+   ],
+   "notes": "Phase 1: the developer's site at https://capacityinfrastructure.com/oregon-oh/ says up to 450 MW onsite gas by Q2 2027, matching GEM's capacity and start year. No turbine design or maker is named in the developer's page, its February 2026 letter, or the Ohio EPA permit index. The Ohio EPA permits found for Oregon belong to a different plant, the Oregon Clean Energy Center. Newest report found is February 2026, under a year old, so Latest Activity is left alone."
+  },
+  {
+   "gem_unit_id": "G100001094868",
+   "unit_name": "Phase 2",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://oregonohio.org/wp-content/uploads/2026/02/Capacity-QA-Letter-Feb-27-2026.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://oregonohio.org/wp-content/uploads/2026/02/Capacity-QA-Letter-Feb-27-2026.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup power.\n- Open the developer's letter to the Mayor of Oregon, dated February 27, 2026, at https://oregonohio.org/wp-content/uploads/2026/02/Capacity-QA-Letter-Feb-27-2026.pdf and go to the section headed Energy, the paragraph headed Duration and limits of on-site power generation.\n- It says onsite natural gas generation is meant to be a bridging solution that eventually becomes either backup facilities or dispatchable assets for the utility in the future.\n- So today the onsite gas supplies routine power, and Backup Power stays no."
+    }
+   },
+   "not_found": [
+    "Turbine/Engine Technology",
+    "Equipment Manufacturer/Model",
+    "Latest Activity",
+    "CHP",
+    "Operator(s)"
+   ],
+   "notes": "Phase 2: the developer's site at https://capacityinfrastructure.com/oregon-oh/ says up to 378 MW onsite gas by Q1 2028, matching GEM's capacity and start year. No turbine design or maker is named in the developer's page, its February 2026 letter, or the Ohio EPA permit index. The Ohio EPA permits found for Oregon belong to a different plant, the Oregon Clean Energy Center. Newest report found is February 2026, under a year old, so Latest Activity is left alone."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001094866",
+   "concern_type": "existence",
+   "question": "Should the Ohio EPA permits for the Oregon Clean Energy Center be ignored for Oregon Energy Park?",
+   "finding": "The permit harvest matched Ohio EPA facility 0448020102, Oregon Clean Energy Center, and its 2026 permit P0140869 names Siemens SCC6-8000H combined cycle turbines. That facility is the existing Oregon Clean Energy Center in Lucas County, not the Capacity Infrastructure site, and the developer's page names no turbine or air permit.",
+   "recommendation": "Leave technology as unknown and the maker as not found. Check the Ohio EPA portal again once Capacity files an air permit application for the site.",
+   "note": "The developer page is at https://capacityinfrastructure.com/oregon-oh/ and says Capacity LLC is coordinating energy vendors to run a gas pipeline to the property to generate up to 450 MW by Q2-2027 plus 378 MW by Q1-2028. No Power Siting Board case or air permit under the developer's name was found in the harvest. The Ohio EPA harvest index is for facility 0448020102 only, which I did not use.",
+   "refs": [
+    "https://capacityinfrastructure.com/oregon-oh/"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://capacityinfrastructure.com/oregon-oh/",
+   "used_for": [
+    "Capacity (MW)",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Developer page says up to 450 MW by Q2-2027 plus 378 MW by Q1-2028."
+  },
+  {
+   "url": "https://oregonohio.org/wp-content/uploads/2026/02/Capacity-QA-Letter-Feb-27-2026.pdf",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Developer letter of February 27, 2026. The fetch tool returned a blank page, so the PDF was downloaded with curl and read with pdftotext."
+  }
+ ]
+}

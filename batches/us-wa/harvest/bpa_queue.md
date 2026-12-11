@@ -1,0 +1,108 @@
+# BPA interconnection queue, WA, 2026-12-10
+
+Source: https://www.bpa.gov/-/media/Aep/transmission-media-documents/InterconnectionQueueOutput.xlsx (page https://www.bpa.gov/energy-and-services/transmission/interconnection). 1475 requests in the file. A request is a lead, not proof of a plant. Gas, oil, biofuel, other and fuel-not-shown generator requests, then line and load requests of 100 MW or more that are not withdrawn.
+
+## Generators (71)
+
+- G1008 River Road Generating Plant, Clark Public Utilities, Clark County, Natural Gas Combined Cycle, 286 MW, ENERGIZED, requested 2023-11-17, in service 2026-07-14, point Alcoa 115kV Substation
+- G0976 , , Cowlitz County, Biofuel Reciprocating Engine, 8.8 MW, WITHDRAWN, requested 2023-10-17, in service 2025-06-01, point Lexington 115kV
+- G0822 , , Benton County, Solar, Battery, Natural Gas Photovoltaic, Energy Storage, Combined Cycle, 4115.1 MW, STUDY, requested 2022-11-14, in service 2026-12-01, point Ashe Substation at 500 kV
+- G0760 , , Grant County, Battery, Natural Gas Energy Storage, Combustion Turbine, 990 MW, WITHDRAWN, requested 2022-06-16, in service 2027-01-01, point Vantage 500 kV Substation
+- G0757 , , Cowlitz County, Solar, Battery, Natural Gas Photovoltaic, Energy Storage, Combustion Turbine, 3800 MW, WITHDRAWN, requested 2022-06-16, in service 2025-12-31, point Allston Substation 500 kV
+- G0659 Qualco Project, Public Utility District No. 1 of Snohomish County, Snohomish County, Biofuel Reciprocating Engine, 3 MW, ENERGIZED, requested 2020-10-07, in service 2022-07-31, point 12.47 kV Snohomish distribution (Woods Creek Substation)/115 kV BPA-Snohomish Substation
+- G0622 Grays Harbor Project, Grays Harbor Energy LLC, Grays Harbor County, Other Other, 39 MW, ENERGIZED, requested 2019-04-12, in service 2021-05-31, point Satsop 230 kV Substation
+- G0575 , , Grays Harbor County, Natural Gas Gas Turbine, 51 MW, WITHDRAWN, requested 2017-09-01, in service 2018-05-01, point Satsop 230 kV Substation
+- G0504 Nippon Biomass, Nippon Paper Industries USA Co., Ltd., Clallam County, Biofuel Reciprocating Engine, 5 MW, ENERGIZED, requested 2014-12-15, in service 2017-01-06, point BPA Port Angeles 230kV/69kV Substation
+- G0495 , , Clark County, Natural Gas Gas Turbine, 60 MW, WITHDRAWN, requested 2013-12-09, in service 2016-01-01, point Troutdale, OR or Camas, WA
+- G0483 , , Skamania County, Biofuel Reciprocating Engine, 2 MW, WITHDRAWN, requested 2013-05-01, in service 2020-01-01, point Trout Creek Field @ Wind River Business Park, Hemlock WA
+- G0471 , , Klickitat County, Natural Gas Gas Turbine, 590 MW, WITHDRAWN, requested 2012-04-11, in service 2016-03-01, point Harvalum 230 kV Substation
+- G0464 , , Clark County, Biofuel Reciprocating Engine, 5 MW, WITHDRAWN, requested 2011-09-02, in service 2013-09-12, point CPUD feeder connected to CPUD's King Station and closest BPA point of receipt is BPA's Ross Substation.
+- G0456 , , Jefferson County, Biofuel Reciprocating Engine, 25 MW, WITHDRAWN, requested 2011-06-08, in service 2013-12-31, point At existing interconnection facilities in BPA's Fairmount Substation.
+- G0444 , , Cowlitz County, Biofuel Reciprocating Engine, 35 MW, WITHDRAWN, requested 2010-09-10, in service 2011-10-01, point Cowlitz 115
+- G0426 , , Mason County, Biofuel Reciprocating Engine, 31 MW, WITHDRAWN, requested 2010-04-23, in service 2013-06-01, point BPA's transmission facilities in or near Shelton substation.
+- G0419 Nippon Biomass, Nippon Paper Industries USA Co., Ltd., Clallam County, Biofuel Reciprocating Engine, 20 MW, ENERGIZED, requested 2010-04-01, in service 2013-04-01, point At the 69kV bus in BPA's Port Angeles Substation.
+- G0378 , , Mason County, Biofuel Reciprocating Engine, 65 MW, WITHDRAWN, requested 2009-08-27, in service 2012-12-31, point BPA’s Substation at Shelton, Wash.
+- G0371 , , Grays Harbor County, Biofuel Reciprocating Engine, 65 MW, WITHDRAWN, requested 2009-06-03, in service 2012-12-31, point TBA
+- G0364 , , Kittitas County, Biofuel Reciprocating Engine, 50 MW, WITHDRAWN, requested 2009-04-24, in service 2011-12-31, point TBD
+- G0321 , , Grays Harbor County, Natural Gas Gas Turbine, 290 MW, WITHDRAWN, requested 2008-03-27, in service 2010-06-01, point Satsop 230 kV
+- G0335 , , Klickitat County, Biofuel Reciprocating Engine, 17 MW, DECOMMISSIONED, requested 2008-03-20, in service 2010-09-01, point Roosevelt 115 kV
+- G0289 , , Grays Harbor County, Natural Gas Gas Turbine, 628 MW, WITHDRAWN, requested 2007-08-29, in service 2015-03-01, point Satsop 230 kV Substation
+- G0281 , , Walla Walla County, Natural Gas Gas Turbine, 760 MW, WITHDRAWN, requested 2007-07-17, in service 2013-06-01, point Lower Monumental-McNary 500kV line in vicinity of Wallula, WA.
+- G0258 , , Cowlitz County, Natural Gas Gas Turbine, 320 MW, WITHDRAWN, requested 2007-02-02, in service 2012-01-01, point Longview Substation
+- G0213 , , Cowlitz County, Natural Gas Gas Turbine, 600 MW, WITHDRAWN, requested 2005-12-21, in service 2012-01-01, point Longview Substation 230kV
+- G0205 Grays Harbor 1, Grays Harbor Energy LLC, Grays Harbor County, Natural Gas Gas Turbine, 659 MW, ENERGIZED, requested 2005-06-16, in service 2006-12-31, point Satsop Substation
+- G129 River Road Generating Plant, Clark Public Utilities, Clark County, Natural Gas Combined Cycle, 240 MW, ENERGIZED, requested 2004-03-15, in service 2005-07-01, point Interconnect between River Road Gen and BPA's Alcoa Sub
+- G92 Plymouth Energy, Plymouth Energy, LLC, Benton County, Natural Gas Gas Turbine, 306 MW, WITHDRAWN, requested 2002-01-04, in service 2004-04-27, point BPA’s McNary - John Day 500kV Line in the vicinity of Plymouth, WA.
+- G89 Enron Power Marketing, Enron Power Marketing, Inc., King County, Natural Gas Gas Turbine, 300 MW, WITHDRAWN, requested 2001-11-23, in service 2004-01-01, point Maple Valley 230 kV Substation
+- G72 AES Pacific Inc, AES Pacific Inc, Walla Walla County, Natural Gas Gas Turbine, 300 MW, WITHDRAWN, requested 2001-08-20, in service 2002-06-01, point BPA's Proposed Wallula 500 kV Substation
+- G71-01 GNA Energy, GNA Energy, LLC, Klickitat County, Natural Gas Gas Turbine, 100 MW, WITHDRAWN, requested 2001-08-20, in service 2003-01-15, point BPA's Harvalum 230 kV Substation in Goldendal WA.
+- G70-01 01 37MW Connell, Effective Energy Corporation, Franklin County, Natural Gas Gas Turbine, 37 MW, WITHDRAWN, requested 2001-08-14, in service 2002-06-01, point BPA's Connell Substation
+- G70-02 02 37MW Franklin PUD,Franklin Riverview, Effective Energy Corporation, Franklin County, Natural Gas Gas Turbine, 37 MW, WITHDRAWN, requested 2001-08-14, in service 2002-06-01, point Franklin PUD's Oregon Street Substation
+- G70 Frederickson Power LP, Frederickson Power, LP, Pierce County, Natural Gas Gas Turbine, 300 MW, WITHDRAWN, requested 2001-07-24, in service 2002-10-01, point South Tacoma Substation.
+- G65 310MW Cardwell, Cogentrix Energy, Inc., Cowlitz County, Natural Gas Gas Turbine, 310 MW, WITHDRAWN, requested 2001-06-22, in service 2003-06-01, point Cardwell Substation
+- G64 US Elect Power Corp, US Electric Power Corporation, Whatcom County, Natural Gas Gas Turbine, 349 MW, WITHDRAWN, requested 2001-06-21, in service 2004-03-01, point Interconnection at 230 kV Customer Substation
+- G59 700MW Sickler-Schultz, Calpine Energy Services, L.P., Benton County, Natural Gas Gas Turbine, 700 MW, WITHDRAWN, requested 2001-05-31, in service 2005-06-01, point Sickler-Schultz 500 kV
+- G60 1300MW Sickler-Schultz, Calpine Energy Services, L.P., Benton County, Natural Gas Gas Turbine, 1300 MW, WITHDRAWN, requested 2001-05-31, in service 2005-06-01, point Sickler-Schultz 500 kV
+- G56 GNA Energy, GNA Energy, LLC, Klickitat County, Natural Gas Gas Turbine, 45 MW, WITHDRAWN, requested 2001-05-11, in service 2002-02-01, point Harvalum 230 kV Substation
+- G55 Cedar Hills Energy LLC, Cedar Hills Energy LLC, King County, Natural Gas Gas Turbine, 300 MW, WITHDRAWN, requested 2001-05-11, in service 2004-01-01, point Maple Valley 230 kV Substation
+- G53 Tacoma Power TC-PSE, City of Tacoma, Department of Public Utilities, Light Division, Skagit County, Natural Gas Gas Turbine, 83 MW, WITHDRAWN, requested 2001-05-04, in service 2002-01-01, point 230 kV Sedro Wooley-Bellingham line
+- G52 Pierce County Project No 2, Duke Energy North America, LLC, Pierce County, Natural Gas Gas Turbine, 170 MW, WITHDRAWN, requested 2001-05-03, in service 2003-01-01, point South Tacoma 230 kV Substation
+- G51 Pierce County Project No 1, Duke Energy North America, LLC, Pierce County, Natural Gas Gas Turbine, 170 MW, WITHDRAWN, requested 2001-05-03, in service 2003-01-01, point South Tacoma 230 kV Substation
+- G46-03 100MW Cowlitz-Cardwell, Avista Power, LLC, Cowlitz County, Natural Gas Gas Turbine, 100 MW, WITHDRAWN, requested 2001-04-18, in service 2001-12-01, point Cowlitz-Cardwell 115 kV line
+- G46-01 Clark Public Utilities, Clark Public Utilities, Clark County, Natural Gas Gas Turbine, 250 MW, WITHDRAWN, requested 2001-04-17, in service 2002-07-01, point 115 kV bus at BPA Alcoa Substation
+- G44 100MW Longview 1, Avista Power, LLC, Cowlitz County, Natural Gas Gas Turbine, 100 MW, WITHDRAWN, requested 2001-04-11, in service 2001-12-01, point BPA's Longview Substation
+- G45 100MW Longview 2, Avista Power, LLC, Cowlitz County, Natural Gas Gas Turbine, 100 MW, WITHDRAWN, requested 2001-04-11, in service 2001-12-01, point BPA's Longview Substation
+- G42 50MW Alcoa, Calpine Energy Services, L.P., Clark County, Natural Gas Gas Turbine, 50 MW, WITHDRAWN, requested 2001-04-06, in service 2001-10-31, point Alcoa Substation 230 kV in the vicinity of Vancouver, WA
+- G40 250MW Covington-Chehalis,Tacoma-Olympia, Calpine Energy Services, L.P., Pierce County, Natural Gas Gas Turbine, 250 MW, WITHDRAWN, requested 2001-04-06, in service 2001-05-01, point 230 kV Covington-Chehalis and/or Tacoma-Olympia lines
+- G39 Grant Generation, Grant Generation, LLC, Grant County, Natural Gas Gas Turbine, 1300 MW, WITHDRAWN, requested 2001-04-04, in service 2005-02-01, point Vantage-Hanford 500 kV line
+- G46-02 100MW Cowlitz PUD BHP at Kalama, Avista Power, LLC, Cowlitz County, Natural Gas Gas Turbine, 100 MW, WITHDRAWN, requested 2001-04-01, in service 2001-12-01, point Cowlitz PUD BHP at Kalama 115 kV line
+- G38 600 MW Monroe-Custer, Calpine Energy Services, L.P., Skagit County, Natural Gas Gas Turbine, 600 MW, WITHDRAWN, requested 2001-03-22, in service 2005-06-01, point Monroe-Custer 500 kV line near Sedro Wooley
+- G37 Nordic Energy Barge 1, Nordic Energy Barge #1, LLC, Cowlitz County, Natural Gas Gas Turbine, 100 MW, WITHDRAWN, requested 2001-03-20, in service 2001-08-01, point Cowlitz Substation
+- G35 Grant Generation, Grant Generation, LLC, Grant County, Natural Gas Gas Turbine, 1300 MW, WITHDRAWN, requested 2001-03-06, in service 2005-06-01, point Grand Coulee-Schultz 500 kV line
+- G34 Competitive Power Venture, Newport Northwest, LLC, Whatcom County, Natural Gas Gas Turbine, 1300 MW, WITHDRAWN, requested 2001-03-06, in service 2005-06-01, point Intalco 500 kV Substation
+- G32 Kootenai Generation, Kootenai Electric Cooperative, Inc., Kootenai County, Natural Gas Gas Turbine, 1300 MW, WITHDRAWN, requested 2001-03-05, in service 2005-06-01, point BPA's Taft-Bell 500 kV line
+- G28 N/A, Clark Public Utilities, Clark County, Natural Gas Gas Turbine, 100 MW, WITHDRAWN, requested 2001-02-22, in service 2001-01-01, point Alcoa Substation
+- G27-01 Cherry Point Refinery, BP Energy Company, Whatcom County, Natural Gas Gas Turbine, 1000 MW, WITHDRAWN, requested 2001-02-20, in service 2004-01-01, point Custer Substation
+- G22 50MW Alcoa-St Johns, Calpine Energy Services, L.P., Clark County, Natural Gas Gas Turbine, 50 MW, WITHDRAWN, requested 2001-02-16, in service 2001-11-01, point Tap of Alcoa-St. Johns 115 kV line
+- G27 Benton PUD, Public Utility District No. 1 of Benton County, Benton County, Natural Gas Gas Turbine, 25 MW, WITHDRAWN, requested 2001-02-15, in service 2001-08-01, point Unocal Finley Substation
+- G24 500MW Custer-[Intalco,Portal Way] 1, Calpine Energy Services, L.P., Whatcom County, Natural Gas Gas Turbine, 500 MW, WITHDRAWN, requested 2001-02-15, in service 2005-06-01, point Custer-Intalco/Portal Way 230 kV transmission line
+- G25 500MW Custer-[Intalco,Portal Way] 2, Calpine Energy Services, L.P., Whatcom County, Natural Gas Gas Turbine, 500 MW, WITHDRAWN, requested 2001-02-15, in service 2004-06-01, point Custer-Inalco/Portal Way 230 kV transmission line
+- G23 500MW St Johns-Ross, Calpine Energy Services, L.P., Clark County, Natural Gas Gas Turbine, 500 MW, WITHDRAWN, requested 2001-02-15, in service 2005-06-01, point St. Johns-Ross 230 kV line
+- G20 Centralia Generation Addition, TransAlta Utilities Cooperative, Lewis County, Natural Gas Gas Turbine, 248 MW, DECOMMISSIONED, requested 2001-02-05, in service 2002-01-01, point Tap of the Centralia-Paul 500 kV line
+- G19 500MW Snohomish, FPL Energy Power Marketing Inc, Snohomish County, Natural Gas Gas Turbine, 500 MW, WITHDRAWN, requested 2001-01-18, in service 2002-09-01, point At 115 kV and 230 kV Snohomish Substation
+- G18 250MW Snohomish, FPL Energy Power Marketing Inc, Snohomish County, Natural Gas Gas Turbine, 250 MW, WITHDRAWN, requested 2001-01-10, in service 2002-09-01, point Snohomish 115 kV Substation
+- G13 Centralia Generation, TransAlta Utilities Cooperative, Lewis County, Natural Gas Gas Turbine, 50 MW, DECOMMISSIONED, requested 2000-10-31, in service 2001-06-01, point C.W. Paul 500 kV Substation
+- G9 1100MW Paul, Cogentrix Energy, Inc., Lewis County, Natural Gas Gas Turbine, 1100 MW, WITHDRAWN, requested 2000-08-28, in service 2004-07-01, point Paul 500 kV Substation
+- G4 Mint Farm Energy Center, Puget Sound Energy, Inc., Cowlitz County, Natural Gas Gas Turbine, 320 MW, ENERGIZED, requested 2000-07-28, in service 2007-11-28, point Longview 230 kV Substation
+- G3 Enron Power Marketing, Enron Power Marketing, Inc., Cowlitz County, Natural Gas Gas Turbine, 600 MW, WITHDRAWN, requested 2000-07-28, in service 2003-06-01, point Longview 230 kV Substation
+
+## Large line and load requests (28)
+
+- L0673 DOE Data Center, US Department of Energy - Hanford Field Office, Benton County, 2750 MW, STUDY, requested 2025-11-12, point Ashe 500 kV Substation
+- L0621 West Richland Data Center Campus, Benton Rural Electric Association, Benton County, 1344 MW, STUDY, requested 2024-09-06, point Ashe-Slatt No 1 500 kV line; Ashe-Marion No 2 500 kV line
+- L0664 Dallesport Server Farm, Public Utility District No. 1 of Klickitat County, Klickitat County, 1000 MW, STUDY, requested 2025-08-25, point Big Eddy Substation or Big Eddy-Chenowith No. 2 230 kV line
+- L0545 Stack IPI Data Center, Public Utility District No. 1 of Klickitat County, Klickitat County, 958 MW, STUDY, requested 2022-12-07, point RKCR-JDAY-1 or MCNY-ROSS-2 near Harvalum Substation
+- L0703 Plymouth 950 MW, Benton Rural Electric Association, Benton County, 950 MW, RECEIVED, requested 2026-07-06, point McNary-John Day No. 2 500 kV line or McNary-Ross No. 1 345 k V line or McNary-Horse Heaven No. 1 230 kV
+- L0550 Roza, Public Utility District No. 1 of Kittitas County, Kittitas County, 630 MW, STUDY COMPLETED, requested 2022-12-29, point BPA's Moxee Substation
+- L0201 Juan de Fuca HVDC (Port Angeles), Olympic Converter, LP - Don'T Use, Clallam County, 550 MW, STUDY COMPLETED, requested 2005-04-04, point Port Angeles 230 kV
+- L0202 Juan de Fuca HVDC (Fairmount), Olympic Converter, LP - Don'T Use, Jefferson County, 550 MW, STUDY COMPLETED, requested 2005-04-04, point Fairmount 230 kV
+- L0674 Starbuck 500 MW, Columbia Rural Electric Association, Columbia County, 500 MW, STUDY, requested 2025-11-18, point Central Ferry-Lower Monumental No. 1 500 kV line
+- L0436 Harvalum, Public Utility District No. 1 of Klickitat County, Klickitat County, 400 MW, CONST AGRMT EXE, requested 2018-02-23, point Harvalum Substation
+- L0417 Boundary Substation, Teck Metals, Ltd., Pend Oreille County, 370 MW, STUDY, requested 2017-07-26, point Boundary Substation
+- L0534 Atlas Agro Data Center, LLC, City of Richland, Washington, Benton County, 350 MW, STUDY, requested 2022-08-15, point Benton-White Bluffs No 1 line or White Bluffs-Richland No 1 line
+- L0657 Atlas Agro Data Server Facility, Phase 2, City of Richland, Washington, Benton County, 300 MW, STUDY, requested 2025-07-10, point Benton-White Bluffs No 1 line or White Bluffs-Richland No 1 line
+- L0647 Atlas Agro Data Center, LLC (Phase 2), City of Richland, Washington, Benton County, 300 MW, STUDY, requested 2025-03-18, point Benton-White Bluffs No 1 line or White Bluffs-Richland No 1 line
+- L0630 Data Storage Facility, Columbia Rural Electric Association, Walla Walla County, 300 MW, STUDY, requested 2024-10-02, point Lower Monumental-McNary No. 1 500 kV line
+- L0603 Getchell Substation, Public Utility District No. 1 of Snohomish County, Snohomish County, 300 MW, STUDY, requested 2024-04-10, point Snohomish-Murray 230kV line
+- L0494 Ponderary Renewable Fiber and Blockchain Project, Pend Oreille County PUD No. 1, Pend Oreille County, 300 MW, ENERGIZED, requested 2021-07-12, point Usk Substation
+- L0420 Wallula Area Expansion, Columbia Rural Electric Association, Walla Walla County, 300 MW, BPA COMPLETED, requested 2017-10-18, point Lower Monumental-McNary 500 kV line or Sacajawea Substation
+- L0610 PW1 & PW2 PARS, Clatskanie People's Utility District, Columbia County, 250 MW, STUDY, requested 2024-05-20, point Allston Substation
+- L0693 230 kV Feed from Longview Substation to Alcoa, Public Utility District No. 1 of Cowlitz County, Cowlitz, County, 240 MW, STUDY, requested 2026-04-30, point Cowlitz Substation
+- L0677 TC KERR Data Center, Public Utility District No. 1 of Cowlitz County, Cowlitz County, 240 MW, STUDY, requested 2025-12-11, point Longview Substation
+- L0644 225 MW at Usk Substation, Pend Oreille County PUD No. 1, Pend Oreille County, 225 MW, STUDY, requested 2025-02-12, point Usk Substation
+- L0497 Energizer Data Center Expanded Capacity, Public Utility District No. 1 of Klickitat County, Klickitat County, 200 MW, STUDY COMPLETED, requested 2021-07-29, point KPUD Energizer Substation
+- L0611 Kitsap Peninsula Load, Puget Sound Energy, Inc., Kitsap County, 150 MW, STUDY, requested 2024-06-12, point Kitsap Substation
+- L0637 125 MW 115 kV Sacajawea Tap, Columbia Rural Electric Association, Walla Walla County, 125 MW, ENERGIZED, requested 2024-12-11, point not shown
+- L0609 Rainier PARS, Clatskanie People's Utility District, Columbia County, 105 MW, STUDY, requested 2024-05-20, point Allston Substation
+- L0551 CREA-Central Ferry, Columbia Rural Electric Association, Garfield County, 100 MW, STUDY, requested 2023-01-10, point Central Ferry Substation
+- L0338 Worden Substation, Columbia Rural Electric Association, Franklin County, 100 MW, ENERGIZED, requested 2011-10-26, point BPA's Franklin-Walla Walla 115kV Line 13/6

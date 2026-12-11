@@ -37,7 +37,7 @@
   "role": "permit_record",
   "name": "WV DEP ESS public query (applications by applicant name)",
   "url": "https://apps.dep.wv.gov/webapp/_dep/securearea/public_query/publicLogin.cfm",
-  "what": "A cookie from publicLogin.cfm, then a POST to ApQuery.cfm with the applicant name. It holds general permits, emergency generators and registrations that the NSR sheet does not. The harvester searches it for every owner and lead name.",
+  "what": "A cookie from publicLogin.cfm, then a POST to ApQuery.cfm with the applicant name. It holds general permits, emergency generators and registrations that the NSR sheet does not. scopes/us-wv/harvest_permits.py searches it by name for every GEM plant owner and every lead.",
   "proof": {
    "kind": "html",
    "warm": "https://apps.dep.wv.gov/webapp/_dep/securearea/public_query/publicLogin.cfm",

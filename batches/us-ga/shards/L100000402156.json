@@ -1,0 +1,120 @@
+{
+ "meta": {
+  "plant_id": "L100000402156",
+  "plant_name": "Chattahoochee energy facility",
+  "state": "Georgia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T23:46:48-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402185",
+   "unit_name": "2224",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet 'Operating', plant 7917, generators 1, 2 and 3 (unit code 2224): status OP, combined cycle, operating since February 2003, no planned retirement. The Georgia air permit of September 2026 covers a combined-cycle block upgrade, so no retirement is planned. No owner change was found.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2003,
+       "period": "February",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "EIA operating month 2, year 2003"
+      }
+     ]
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://epd.georgia.gov/document/document/tv-634172-narrative/download",
+      "https://www.gridinfo.com/plant/chattahoochee-energy-facility/7917"
+     ],
+     "verifications": [
+      {
+       "url": "https://epd.georgia.gov/document/document/tv-634172-narrative/download",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.gridinfo.com/plant/chattahoochee-energy-facility/7917",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup Power:\n- Open the Georgia air permit review at https://epd.georgia.gov/document/document/tv-634172-narrative/download. It describes the facility as a combined-cycle plant for power generation, which is routine duty.\n- GridInfo at https://www.gridinfo.com/plant/chattahoochee-energy-facility/7917 shows 4.0 TWh generated in the latest twelve months for 540 MW of nameplate. That is baseload operation, not backup."
+    }
+   },
+   "not_found": [
+    "Planned retire"
+   ],
+   "notes": "Still operating. Backup Power is no, from the permit review and generation history."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read directly."
+  },
+  {
+   "url": "https://epd.georgia.gov/document/document/tv-634172-narrative/download",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Via fetch.py."
+  },
+  {
+   "url": "https://www.gridinfo.com/plant/chattahoochee-energy-facility/7917",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Repeats EIA data."
+  },
+  {
+   "url": "https://opc.com/where-power-originates",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "No duty description."
+  },
+  {
+   "url": "https://rd.usda.gov/environmentalstudy/chattahoochee-energy-facility-combustion-turbine-upgrades-project",
+   "used_for": [],
+   "outcome": "failed",
+   "note": "Expected phrase not on page."
+  }
+ ]
+}

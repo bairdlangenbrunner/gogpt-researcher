@@ -1,0 +1,231 @@
+[
+  {
+    "id": "daq-aapa-active",
+    "role": "permit_record",
+    "name": "NC DEQ Division of Air Quality, list of every active permitted facility (AAPA all_permitted workbook, 1,625 facilities with Facility ID, permit number, permit type and status)",
+    "url": "https://files.nc.gov/deq/Air%20Quality/permits/aapa_reports/all_permitted.xlsx",
+    "what": "Use scopes/us-nc/work/permits/<plant_id>.md and _unmatched.md from scopes/us-nc/harvest_permits.py. It matches every GEM plant to its DAQ Facility ID and lists every power plant or data center site in the workbook that GEM lacks. Searched by name for every GEM plant and every lead, never only the notice feed.",
+    "proof": {
+      "kind": "html"
+    }
+  },
+  {
+    "id": "daq-aapa-pending",
+    "role": "permit_record",
+    "name": "NC DEQ Division of Air Quality, applications under review (aapa workbook, about 360 applications received and not yet issued)",
+    "url": "https://files.nc.gov/deq/Air%20Quality/permits/aapa_reports/aapa.xlsx",
+    "what": "scopes/us-nc/harvest_permits.py reads the pending list in the same run as the active list, so a data center or plant with an application under review shows before a permit exists.",
+    "proof": {
+      "kind": "html"
+    }
+  },
+  {
+    "id": "daq-edocs",
+    "role": "permit_record",
+    "name": "NC DEQ Air Quality Laserfiche WebLink: every permit, application review, public participation file and inspection by Facility ID (edocs.deq.nc.gov/AirQuality)",
+    "url": "https://edocs.deq.nc.gov/AirQuality/Welcome.aspx?dbid=0&repo=AirQuality",
+    "what": "harvest_permits.py gets the session cookie, searches by Facility ID (Document Group Permitting and Public Participation) and by facility name with a wildcard, and downloads the newest permit, application review and notice PDFs into scopes/us-nc/work/daq/. Every equipment list is read for engines and turbines.",
+    "proof": {
+      "sample": "https://edocs.deq.nc.gov/AirQuality/SearchService.aspx/GetSearchListing",
+      "method": "POST",
+      "warm": "https://edocs.deq.nc.gov/AirQuality/Welcome.aspx?dbid=0&repo=AirQuality",
+      "headers": {
+        "Content-Type": "application/json",
+        "X-Lf-Suppress-Login-Redirect": "1"
+      },
+      "json": {
+        "repoName": "AirQuality",
+        "searchSyn": "{[]:[Facility ID]=\"7300029\", [Document Group]=\"Permitting\"}",
+        "searchUuid": "",
+        "sortColumn": "",
+        "startIdx": 0,
+        "endIdx": 5,
+        "getNewListing": true,
+        "sortOrder": 0,
+        "displayInGridView": true
+      },
+      "kind": "json",
+      "expect": "hitCount"
+    }
+  },
+  {
+    "id": "daq-notices",
+    "role": "permit_notices",
+    "name": "NC DEQ air quality public notices and hearings (event cards, newest first)",
+    "url": "https://www.deq.nc.gov/public-notices-hearings?field_agency_department_target_id=122&title=",
+    "what": "harvest_permits.py reads the notice cards page by page into _notices.md. The notice feed lists only permits that went to public notice, so it is a lead list and the two records above are the record.",
+    "proof": {
+      "kind": "html",
+      "expect": "Public"
+    }
+  },
+  {
+    "id": "ncuc-dockets",
+    "role": "docket",
+    "name": "North Carolina Utilities Commission eDockets: every certificate (CPCN, E-2, E-7, EC-67, E-34 and E-100 dockets), the plan dockets and the documents filed in each",
+    "url": "https://starw1.ncuc.gov/NCUC/page/Dockets/portal.aspx",
+    "what": "harvest_psc.py reads the seed dockets and a docket search by company and prefix, then every document in each docket. The site sits behind a Cloudflare challenge: fetch.py earns the clearance cookie through Chrome, and nc_lib.NCUC replays it from curl_cffi, which opens docket pages, document lists and ViewFile PDFs. Outputs are batches/us-nc/harvest/psc_dockets.json and .md.",
+    "proof": {
+      "kind": "html",
+      "expect": "Docket"
+    }
+  },
+  {
+    "id": "ncuc-viewfile",
+    "name": "An NCUC filed document (Duke E-100 Sub 207 order of November 16, 2026, opened as a PDF)",
+    "url": "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=1cf27c90-9edb-42e4-a59e-e70f1782b717",
+    "what": "Proof that a filed PDF downloads through the cleared cookie.",
+    "proof": {
+      "kind": "pdf"
+    }
+  },
+  {
+    "id": "duke-crp",
+    "role": "irp_plan",
+    "name": "Duke Energy Carolinas Resource Plan page (2025 plan: summary, chapters, appendices A to M, attachments)",
+    "url": "https://www.duke-energy.com/our-company/about-us/irp-carolinas/2025-crp",
+    "what": "irp_plans.py downloads every document listed in scopes/us-nc/irp_plans.json; scopes/us-nc/duke_lib.py lists the page's PDFs so a newer plan shows.",
+    "proof": {
+      "kind": "html",
+      "expect": "Resource Plan"
+    }
+  },
+  {
+    "id": "dominion-irp",
+    "role": "irp_plan",
+    "name": "Dominion Energy integrated resource plan page (joint Virginia and North Carolina plans)",
+    "url": "https://www.dominionenergy.com/about/our-company/irp",
+    "what": "North Carolina plan is E-100 Sub 220 (2026) and Sub 214 (2025 update); the NCUC copy is listed in irp_plans.json.",
+    "proof": {
+      "kind": "html"
+    }
+  },
+  {
+    "id": "ncuc-ceps-plans",
+    "role": "irp_plan",
+    "name": "NCUC compliance plan dockets for cooperatives and municipal suppliers (E-100 Sub 210 and Sub 217: NCEMC, NCEMPA, NCMPA1, Fayetteville PWC, EnergyUnited, Carolina Power Partners, TVA)",
+    "url": "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=75784975-5c56-4f5f-9388-cc484fb9c4f5",
+    "what": "The only plans these utilities file with the commission. No NCEMC, ElectriCities, Fayetteville PWC or Greenville Utilities resource plan was found in a docket or web search (December 10, 2026).",
+    "proof": {
+      "kind": "pdf"
+    }
+  },
+  {
+    "id": "lbnl-queued-up",
+    "role": "queue",
+    "name": "Berkeley Lab Queued Up interconnection queue workbook (Duke, PJM for Dominion and TVA requests in North Carolina)",
+    "url": "https://emp.lbl.gov/queues",
+    "what": "pull_queues.py --state NC reads Duke's 409 North Carolina requests from the workbook (settings in scopes/us-nc/queues.json). Duke's own queue is on OASIS.",
+    "proof": {
+      "kind": "html",
+      "expect": "Queued Up"
+    }
+  },
+  {
+    "id": "duke-oasis",
+    "role": "queue",
+    "name": "Duke Energy OASIS (oasis.oati.com/DUK) interconnection queue",
+    "url": "https://www.oasis.oati.com/DUK/index.html",
+    "what": "Answers only a small stub page with the certificate unverified; the queue lists are inside a signed-in OASIS session.",
+    "proof": {
+      "kind": "html",
+      "insecure": true
+    },
+    "human_wall": "A person with an OASIS login (a free guest registration at oasis.oati.com/DUK) opens Duke's generation interconnection queue list for North Carolina and exports it. The Berkeley Lab workbook stands in until then, and its Duke rows are read by pull_queues.py."
+  },
+  {
+    "id": "pjm-queue",
+    "role": "queue",
+    "name": "PJM new services queue (Dominion North Carolina and Duke zone requests in PJM)",
+    "url": "https://www.pjm.com/planning/service-requests/services-request-status",
+    "what": "pull_queues.py reads PJM's queue for state NC.",
+    "proof": {
+      "kind": "html"
+    }
+  },
+  {
+    "id": "local-records",
+    "role": "local_records",
+    "name": "City, county and town planning records for every plant, in-development project and data center lead (agendas, packets, minutes, rezonings, special use permits, development agreements)",
+    "url": "https://rowancountync.api.civicclerk.com/v1/Events?$top=1",
+    "what": "Use batches/us-nc/harvest/local_records.md from scopes/us-nc/harvest_local.py: CivicClerk (Rowan, Davie, Brunswick, Caldwell, Lenoir, Cumberland), Legistar (Gaston County, Wake County), Person County Laserfiche, and agenda index pages (Richmond, Lincoln, Davidson, Kings Mountain, Tarboro, Edgecombe, Rockingham, Fayetteville). Bodies it cannot read are listed with what was tried. Opened for every lead and every in-development plant.",
+    "proof": {
+      "kind": "json"
+    },
+    "human_wall": "Catawba County, Cleveland County, Gastonia city, Hamlet and Anson County, Halifax and Roanoke Rapids, Greenville, New Hanover and Wayne County and Goldsboro post agendas in viewers or pages that refuse a script (what was tried is in harvest_local.py NOT_SCRIPTED). A person opens each and searches the last two years of agendas for a plant, data center, generator, turbine or battery-gas hybrid."
+  },
+  {
+    "id": "eia-860m",
+    "name": "EIA-860M newest monthly generator file",
+    "url": "https://www.eia.gov/electricity/data/eia860m/",
+    "what": "Read the Operating, Planned, Retired and Canceled sheets for North Carolina in the newest file (work/eia/) and account for every gas or oil plant of 50 MW or more that GEM lacks.",
+    "proof": {
+      "kind": "html"
+    }
+  },
+  {
+    "id": "echo",
+    "name": "EPA ECHO facility search (air emission sources by state and SIC)",
+    "url": "https://echo.epa.gov/facilities/facility-search",
+    "what": "Cross check of DAQ Facility IDs and engine fleets; a lead source only.",
+    "proof": {
+      "kind": "html"
+    }
+  },
+  {
+    "id": "data-centers",
+    "name": "North Carolina data center projects (Amazon Hamlet, Apple Maiden, Microsoft Catawba, Google Lenoir, T5 Kings Mountain, Compass, CyrusOne, others)",
+    "url": "https://www.deq.nc.gov/public-notices-hearings?field_agency_department_target_id=122&title=data+center",
+    "what": "data_center_fleets.py --state 'North Carolina' reads facilities.json from the DAQ harvest and writes _data_centers.md. Every site at the threshold or with generators and unknown capacity is answered under data_centers.",
+    "proof": {
+      "kind": "html"
+    }
+  },
+  {
+    "id": "captive-lng-sheet",
+    "name": "Captive LNG workbook and LNG tracker download (lead list)",
+    "url": "https://docs.google.com/spreadsheets/",
+    "what": "captive_lng.py --state 'North Carolina' reads them through the work gws profile.",
+    "proof": {
+      "kind": "html"
+    },
+    "human_wall": "Opened only through the work Google profile (captive_lng.py); no script signs in as a person. If it fails, a person shares the workbook rows for North Carolina."
+  },
+  {
+    "id": "business-registry",
+    "name": "North Carolina Secretary of State business entity search (owner names behind project LLCs)",
+    "url": "https://www.sosnc.gov/online_services/search/by_title/_Business_Registration",
+    "what": "Look up the LLC behind each lead for officers and parent.",
+    "proof": {
+      "kind": "html"
+    },
+    "human_wall": "The search sits behind a Cloudflare Turnstile check that no script passes. A person searches the project LLC names listed in the batch's leads and copies the registered agent and parent."
+  },
+  {
+    "id": "state-news",
+    "name": "North Carolina news for gas plant, data center and generator announcements (WRAL, News and Observer, Charlotte Observer, Charlotte Business Journal, Utility Dive, Canary Media, Inside Climate News, NC Newsline)",
+    "url": "https://ncnewsline.com/?s=data+center+gas",
+    "what": "Search each for gas plant, combined cycle, peaker, generators and data center since 2024-01-01 and chase each story to a primary document.",
+    "proof": {
+      "kind": "html"
+    }
+  },
+  {
+    "id": "duke-nc-projects",
+    "name": "Duke Energy North Carolina grid and generation projects page (Roxboro, Marshall, Buck, Sherwood Smith, Person and Davie county plants)",
+    "url": "https://www.duke-energy.com/our-company/grid-infrastructure/north-carolina",
+    "what": "Duke's own page for the plants it is building; a lead, to be confirmed in NCUC dockets.",
+    "proof": {
+      "kind": "html"
+    }
+  },
+  {
+    "id": "ncuc-longrange",
+    "name": "NCUC annual long-range report on electric supply (every utility's capacity and planned units)",
+    "url": "https://www.ncuc.gov/reports/longrange25.pdf",
+    "what": "The commission's own list of planned generation by utility, including cooperatives and municipal suppliers.",
+    "proof": {
+      "kind": "pdf"
+    }
+  }
+]

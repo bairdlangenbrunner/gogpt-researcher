@@ -1,0 +1,127 @@
+{
+ "meta": {
+  "plant_id": "L100000401553",
+  "plant_name": "Harrison County power project",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T10:55:15-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401964",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026, released November 24, 2026, at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists this unit as operating. Plant 55664, generators GT-1 (170.0 MW), GT-2 (170.0 MW) and ST-1 (230.0 MW), all status OP, total 570.0 MW, operating June 2003. The same table shows no planned retirement month or year. I found no retirement, mothballing or sale for this unit.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2003,
+       "period": "June",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "The operating month and year for this unit in the table."
+      }
+     ]
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The same EIA-860M table lists this plant under the sector Electric Utility, which means it sells to the grid. No document I found calls the unit emergency or backup power, so the current value of no stands. The table does not state backup status in words, so this source only implies the value."
+    }
+   },
+   "not_found": [
+    "Planned retire",
+    "Retired year"
+   ],
+   "notes": "Operating per EIA-860M October 2026. The three EIA generators add up to 570.0 MW, which matches GEM. I did not open the four Public Utility Commission dockets in the brief."
+  }
+ ],
+ "plant_findings": {
+  "Notes": {
+   "value": "RN101061927",
+   "refs": [
+    "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN101061927"
+   ],
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN101061927",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "This is the TCEQ regulated entity number for the plant, for the Notes box.\n\nWhere it was read:\n- Open https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN101061927. The record reads 'reg_ent_name: HARRISON COUNTY POWER PROJECT', county HARRISON, address 12039 STATE HIGHWAY 43 S in Marshall, and 'A COMBINED CYCLE ELECTRIC POWER GENERATING FACILIT'.\n- Active air permits include PSDTX977, 45360 and Title V HH0242C."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100000401964",
+   "concern_type": "Owner(s)",
+   "question": "Is the TCEQ record that also lists NRG Texas Power the same site as this plant?",
+   "finding": "The Central Registry lists RN101061927 as Harrison County Power Project in Marshall, with principal North Texas Electric Cooperative Inc and a combined cycle description. The harvest index also lists NRG Texas Power LLC as a customer, which does not match GEM's owners.",
+   "recommendation": "Add RN101061927 to Notes. Leave the owners as they are, since EIA-860M names Northeast Texas Electric Cooperative as the entity.",
+   "note": "Open https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN101061927. The record reads 'reg_ent_name: HARRISON COUNTY POWER PROJECT', address 12039 STATE HIGHWAY 43 S, Marshall. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists Entity Name 'Northeast Texas Elec Coop, Inc' for plant 55664. I did not read the SPP queue entries GEN-2024-377 and GEN-2024-343 in the brief, which point to the Pirkey and LeBrock substations and look like other projects.",
+   "refs": [
+    "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN101061927",
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Read the Operating sheet of the downloaded file and matched the plant code."
+  },
+  {
+   "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN101061927",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "verified",
+   "note": "Central Registry open data on data.texas.gov. The TCEQ sites were down on 2026-12-10, so this was the route used."
+  }
+ ]
+}

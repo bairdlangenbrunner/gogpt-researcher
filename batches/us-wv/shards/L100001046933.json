@@ -1,0 +1,261 @@
+{
+ "meta": {
+  "plant_id": "L100001046933",
+  "plant_name": "Ridgeline Facility power station",
+  "state": "West Virginia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T08:20:36-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001053257",
+   "unit_name": "1",
+   "findings": {
+    "Status Detail": {
+     "value": "Mar 18, 2025: Fundamental Data LLC filed its air permit application for the Ridgeline Facility with the West Virginia Department of Environmental Protection. The application was stamped received that day, which dates the pre-construction step.",
+     "refs": [
+      "https://westvirginiawatch.com/wp-content/uploads/2025/05/FD-air-permit-app.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://westvirginiawatch.com/wp-content/uploads/2025/05/FD-air-permit-app.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2025,
+       "period": "March",
+       "sources": [
+        "https://westvirginiawatch.com/wp-content/uploads/2025/05/FD-air-permit-app.pdf"
+       ],
+       "note": "The air permit application was stamped received on March 18, 2025 by the Division of Air Quality."
+      }
+     ],
+     "note": "This adds a date to the pre-construction step that had none.\n\nWhere to find it:\n- Open the permit application at https://westvirginiawatch.com/wp-content/uploads/2025/05/FD-air-permit-app.pdf and go to page 1. The stamp at the top reads 'Received March 18, 2025 WV DEP/Div of Air Quality'.\n- Attachment G, the process description, says 'FUNDAMENTAL DATA LLC (FUNDAMENTAL) is constructing the RIDGELINE FACILITY in Tucker County'.\n\nThe permit itself was issued later, so the step is dated by the application, not the approval."
+    },
+    "Status": {
+     "value": "pre-construction",
+     "refs": [
+      "https://westvirginiawatch.com/wp-content/uploads/2025/05/FD-air-permit-app.pdf",
+      "https://www.wvhighlands.org/2026/03/11/air-quality-permit-fight-continues-against-proposed-ridgeline-power-plant-and-data-center/",
+      "https://web.archive.org/web/20260110031038/https://dep.wv.gov/daq/permitting/Documents/Fundamental%20Data%20LLC;%20Ridgeline%20Facility/093-00034_DETERM_13-3713.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://westvirginiawatch.com/wp-content/uploads/2025/05/FD-air-permit-app.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.wvhighlands.org/2026/03/11/air-quality-permit-fight-continues-against-proposed-ridgeline-power-plant-and-data-center/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": false
+      },
+      {
+       "url": "https://web.archive.org/web/20260110031038/https://dep.wv.gov/daq/permitting/Documents/Fundamental%20Data%20LLC;%20Ridgeline%20Facility/093-00034_DETERM_13-3713.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Saved copy of the Division of Air Quality's final determination for permit R13-3713, signed August 13, 2025. It says the application was received March 18, 2025 and describes the combustion turbine facility off US-48. The verifier passed on Ridgeline and R13-3713."
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The status stays pre-construction. This finding adds working sources, because two older Department of Environmental Protection links in the Status Data Source box no longer open.\n\nWhere to find it:\n- Open https://www.wvhighlands.org/2026/03/11/air-quality-permit-fight-continues-against-proposed-ridgeline-power-plant-and-data-center/ . It says the groups filed a Notice of Appeal on March 6 against the Air Quality Board's decision, so the permit is still contested and no construction is reported.\n- Two links already in the box are gone from the Department's site. fetch.py got its not found page for both on December 9, 2026.\n- The permit determination is saved in the Wayback Machine under the Department's older address. The saved copy at https://web.archive.org/web/20260110031038/https://dep.wv.gov/daq/permitting/Documents/Fundamental%20Data%20LLC;%20Ridgeline%20Facility/093-00034_DETERM_13-3713.pdf is added here.\n- The Air Quality Board final order of February 5, 2026 has only not found captures in the Wayback Machine. Power magazine at https://www.powermag.com/contested-5-gw-ridgeline-gas-solar-and-data-center-complex-in-west-virginia-clears-site-control-question/ reports that the board upheld the permit in that order.\n- Both old links are kept in the box, as the manual asks."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://westvirginiawatch.com/wp-content/uploads/2025/05/FD-air-permit-app.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://westvirginiawatch.com/wp-content/uploads/2025/05/FD-air-permit-app.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The permit application lists no emergency generator engines.\n\nWhere to find it:\n- Open https://westvirginiawatch.com/wp-content/uploads/2025/05/FD-air-permit-app.pdf and read Attachment G on the process description page. It lists seven turbines, three 10,000,000 gallon diesel tanks and says 'A diesel fire pump may be installed'. The turbines may burn diesel as 'a backup fuel source'.\n- This is a backup fuel for the turbines, not a separate backup engine fleet, so the box stays no.\n- The database note says backup diesel generators below 50 MW. I did not find that in the application. The application text I read does not mention it, so this is only implied and rated medium."
+    },
+    "Capacity (MW)": {
+     "value": "785",
+     "refs": [
+      "https://www.wvhighlands.org/?p=13668",
+      "https://www.powermag.com/contested-5-gw-ridgeline-gas-solar-and-data-center-complex-in-west-virginia-clears-site-control-question/",
+      "https://wvpublic.org/wp-content/uploads/2025/08/081525-DEP-Ridgeline-Facility-Construction-Permit.pdf",
+      "https://web.archive.org/web/20260118231329/https://dep.wv.gov/daq/permitting/Documents/Fundamental%20Data%20LLC;%20Ridgeline%20Facility/093-00034_EVAL_13-3713.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.wvhighlands.org/?p=13668",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "West Virginia Highlands Conservancy page on the permit appeal. It says the permit authorizes 'a 785-megawatt natural-gas-fired power plant with diesel backup generators'. The verifier passed on 785."
+      },
+      {
+       "url": "https://www.powermag.com/contested-5-gw-ridgeline-gas-solar-and-data-center-complex-in-west-virginia-clears-site-control-question/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Power magazine, August 18, 2026. It says the first phase is 'intended to include roughly 800 MW of gas generation' and a second phase of 3.1 GW has no permit."
+      },
+      {
+       "url": "https://wvpublic.org/wp-content/uploads/2025/08/081525-DEP-Ridgeline-Facility-Construction-Permit.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Construction permit R13-3713 of August 15, 2025, a copy posted by West Virginia Public Broadcasting. Table 1.0 on page 4 gives the turbines' total heat input, 5,649.6 million British thermal units an hour on gas, and no megawatt figure."
+      },
+      {
+       "url": "https://web.archive.org/web/20260118231329/https://dep.wv.gov/daq/permitting/Documents/Fundamental%20Data%20LLC;%20Ridgeline%20Facility/093-00034_EVAL_13-3713.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Saved copy of the Department's engineering evaluation. It says 'Permit Application R13-3713 did not include a data center' and gives no turbine count or megawatt figure."
+      }
+     ],
+     "tier": "medium",
+     "independent": true,
+     "note": "The capacity changes from 1,656 MW to 785 MW. The two sources disagree slightly, 785 MW against roughly 800 MW, so it is marked as a value a person should check.\n\nWhere to find it:\n- https://www.wvhighlands.org/?p=13668: the permit 'authorizes a 785-megawatt natural-gas-fired power plant'.\n- https://www.powermag.com/contested-5-gw-ridgeline-gas-solar-and-data-center-complex-in-west-virginia-clears-site-control-question/: 'roughly 800 MW of gas generation' in the first phase.\n- The permit at https://wvpublic.org/wp-content/uploads/2025/08/081525-DEP-Ridgeline-Facility-Construction-Permit.pdf, table 1.0 on page 4, gives only the total heat input of 5,649.6 million British thermal units an hour on gas.\n\nWhy 1,656 MW is wrong: 5,649.6 divided by 3.412, the British thermal units in a watt hour, is 1,655.8. GEM's 1,656 MW is the heat input written as megawatts, a thermal figure. The manual records electric nameplate only.\nThe value was set by Natalia Fretz in May 2026. No document gives 1,656 MW of electric output."
+    }
+   },
+   "not_found": [
+    "Major area (prefecture, district)",
+    "Equipment Manufacturer/Model",
+    "Latest Activity (not needed, project is moving)"
+   ],
+   "notes": "Status is unchanged. The air permit application is dated March 18, 2025 and the permit was issued in August 2025. No turbine make or model was found in the application text. The application lists seven turbines with heat recovery steam generators, but the sizes are redacted in the public copy I read."
+  }
+ ],
+ "plant_findings": {
+  "City": {
+   "value": "Thomas",
+   "refs": [
+    "https://westvirginiawatch.com/wp-content/uploads/2025/05/FD-air-permit-app.pdf",
+    "https://www.google.com/maps/search/?api=1&query=39.15364,-79.46641"
+   ],
+   "verifications": [
+    {
+     "url": "https://westvirginiawatch.com/wp-content/uploads/2025/05/FD-air-permit-app.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "The application places the plant next to the city of Thomas.\n\nWhere to find it:\n- Open https://westvirginiawatch.com/wp-content/uploads/2025/05/FD-air-permit-app.pdf . The location form on page 1 says 'Off of US-48, near the City of Thomas, in Tucker County' and the access road section says the road is 'approximately 0.5 miles east of the City of Thomas'.\n- Pin link: https://www.google.com/maps/search/?api=1&query=39.15364,-79.46641"
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100001053257",
+   "concern_type": "Capacity (MW)",
+   "question": "Is 785 MW, not 1,656 MW, the right electric capacity for the Ridgeline Facility?",
+   "finding": "GEM's 1,656 MW equals the permit's total turbine heat input of 5,649.6 million British thermal units an hour turned into megawatts, a thermal figure. The permit gives no megawatt rating or turbine count, the Highlands Conservancy says it authorizes a 785 MW gas plant, and Power magazine says roughly 800 MW for the first phase, with a 3.1 GW second phase that has no permit.",
+   "recommendation": "Accept the change to 785 MW, marked as a value to check, and replace it with the turbine rating if a later filing or the turbine order names one.",
+   "note": "Permit at https://wvpublic.org/wp-content/uploads/2025/08/081525-DEP-Ridgeline-Facility-Construction-Permit.pdf, table 1.0 on page 4. Engineering evaluation, a saved copy, at https://web.archive.org/web/20260118231329/https://dep.wv.gov/daq/permitting/Documents/Fundamental%20Data%20LLC;%20Ridgeline%20Facility/093-00034_EVAL_13-3713.pdf. Highlands Conservancy at https://www.wvhighlands.org/?p=13668. Power magazine at https://www.powermag.com/contested-5-gw-ridgeline-gas-solar-and-data-center-complex-in-west-virginia-clears-site-control-question/. The application keeps the turbine setup confidential, so no public document names the turbine count or model. Section 4.1.5 of the permit limits turbine hours to 61,320 a year, which equals seven turbines every hour of the year. The permit also names heat recovery boilers but no steam turbine, so the technology may be gas turbine rather than combined cycle; no document settles that.",
+   "refs": [
+    "https://wvpublic.org/wp-content/uploads/2025/08/081525-DEP-Ridgeline-Facility-Construction-Permit.pdf",
+    "https://web.archive.org/web/20260118231329/https://dep.wv.gov/daq/permitting/Documents/Fundamental%20Data%20LLC;%20Ridgeline%20Facility/093-00034_EVAL_13-3713.pdf",
+    "https://www.wvhighlands.org/?p=13668",
+    "https://www.powermag.com/contested-5-gw-ridgeline-gas-solar-and-data-center-complex-in-west-virginia-clears-site-control-question/"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://westvirginiawatch.com/wp-content/uploads/2025/05/FD-air-permit-app.pdf",
+   "used_for": [
+    "Status Detail",
+    "Backup Power",
+    "City"
+   ],
+   "outcome": "verified",
+   "note": "Read in full with fetch.py. Page 1 stamp, Attachment G."
+  },
+  {
+   "url": "https://www.wvhighlands.org/2026/03/11/air-quality-permit-fight-continues-against-proposed-ridgeline-power-plant-and-data-center/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Appeal filed March 6."
+  },
+  {
+   "url": "https://www.powermag.com/contested-5-gw-ridgeline-gas-solar-and-data-center-complex-in-west-virginia-clears-site-control-question/",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier on 'roughly 800 MW' and Ridgeline in a later run; cited for capacity."
+  },
+  {
+   "url": "https://dep.wv.gov/daq/permitting/Documents/Fundamental%20Data%20LLC;%20Ridgeline%20Facility/093-00034_EVAL_13-3713.pdf",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "dead",
+   "note": "fetch.py got the Department's not found page. The Wayback lookup found a snapshot of January 18, 2026, https://web.archive.org/web/20260118231329/https://dep.wv.gov/daq/permitting/Documents/Fundamental%20Data%20LLC;%20Ridgeline%20Facility/093-00034_EVAL_13-3713.pdf, which passed the verifier and is cited."
+  },
+  {
+   "url": "https://apps.dep.wv.gov/Documents/DAQ/NSRPermits/093-00034/Final/093-00034_DETERM_13-3713.pdf",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "dead",
+   "note": "fetch.py got the Department's not found page. The Wayback lookup for this exact address has only a 404 capture of October 15, 2026. The same document is saved under the older dep.wv.gov address, https://web.archive.org/web/20260110031038/https://dep.wv.gov/daq/permitting/Documents/Fundamental%20Data%20LLC;%20Ridgeline%20Facility/093-00034_DETERM_13-3713.pdf, which passed the verifier and is cited."
+  },
+  {
+   "url": "https://web.archive.org/web/20260110031038/https://dep.wv.gov/daq/permitting/Documents/Fundamental%20Data%20LLC;%20Ridgeline%20Facility/093-00034_DETERM_13-3713.pdf",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy of the permit determination."
+  },
+  {
+   "url": "https://web.archive.org/web/20260118231329/https://dep.wv.gov/daq/permitting/Documents/Fundamental%20Data%20LLC;%20Ridgeline%20Facility/093-00034_EVAL_13-3713.pdf",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy of the engineering evaluation."
+  },
+  {
+   "url": "https://www.wvhighlands.org/?p=13668",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "785 MW."
+  },
+  {
+   "url": "https://wvpublic.org/wp-content/uploads/2025/08/081525-DEP-Ridgeline-Facility-Construction-Permit.pdf",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Permit R13-3713, heat input only."
+  }
+ ]
+}

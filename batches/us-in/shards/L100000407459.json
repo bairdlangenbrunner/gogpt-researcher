@@ -1,0 +1,63 @@
+{
+ "meta": {
+  "plant_id": "L100000407459",
+  "plant_name": "Gary Works power station",
+  "state": "Indiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T22:50:40-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000409574",
+   "unit_name": "STG1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 50733, generator STG1, status OP, nameplate 161.0 MW, operating year 1997. The unit is still listed as operating, with no planned retirement year. This re-checks the current status and changes nothing."
+    }
+   },
+   "not_found": [],
+   "notes": "Still operating in the EIA table. U.S. Steel's sustainability page at https://sustainability.ussteel.com/planet/energy says blast furnace gas powers a steam turbine generator. No retirement or owner change was found. The PJM queue entry Y3-063 is withdrawn and was not treated as a unit."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "row read from the file"
+  },
+  {
+   "url": "https://sustainability.ussteel.com/planet/energy",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Passes for steam turbine generator."
+  }
+ ]
+}

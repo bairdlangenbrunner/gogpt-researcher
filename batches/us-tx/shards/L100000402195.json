@@ -1,0 +1,138 @@
+{
+ "meta": {
+  "plant_id": "L100000402195",
+  "plant_name": "Paris energy center",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T11:05:14-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401700",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status.\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating. Plant 50109, generators GEN1, GEN2 and GEN3, status OP, nameplate 87.8, 87.8 and 90.0 MW, operating year 1989, owner entity Paris Generation LP, sector IPP Non-CHP.\n- No retirement, planned retirement or mothballing is listed for this plant. This confirms the current status of operating.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 1989,
+       "period": "December",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "GEN1 and GEN2 began in July 1989 and GEN3 in December 1989 in the EIA table."
+      }
+     ]
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup power.\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists this plant in the sector column as an independent power producer, not as an emergency or backup plant. Plant 50109, generators GEN1, GEN2 and GEN3, status OP, nameplate 87.8, 87.8 and 90.0 MW, operating year 1989, owner entity Paris Generation LP, sector IPP Non-CHP.\n- No document states backup power in so many words. The value 'no' is read from the plant type, so this is not fully proven."
+    },
+    "Notes": {
+     "value": "RN100216555",
+     "refs": [
+      "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100216555&program_code=AIROP"
+     ],
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100216555&program_code=AIROP",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "TCEQ regulated entity number.\n- TCEQ was down on December 10, 2026, so the number was read from the Central Registry open data on data.texas.gov at https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100216555&program_code=AIROP. The row has ref_num_txt RN100216555 and reg_ent_name PARIS GENERATION, Paris, Lamar County, customer PARIS GENERATION LP, with air operating permit O94 and several active air permits.\n- Add the number as a new line above the existing Notes text, which is blank."
+    }
+   },
+   "not_found": [],
+   "notes": "Still listed as operating. The Environmental Integrity Project listing as proposed looks wrong, see the question."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401700",
+   "concern_type": "Status",
+   "question": "Is the Environmental Integrity Project wrong that Paris Energy Center is only proposed?",
+   "finding": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists Paris Energy Center, plant 50109, as operating, with all three generators in service since 1989. The Texas registry at https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100216555&program_code=AIROP shows an active federal operating permit O94 for Paris Generation LP. I found no document about a new plant by this name.",
+   "recommendation": "Keep the status as operating. Tell the project manager that the Environmental Integrity Project entry at https://oilandgaswatch.org/facility/rec_d3dtq3o7l7g4fps53c0g is probably a data error or a mix-up with a nearby project.",
+   "note": "That page is drawn by scripts and the fetch returned an empty shell, so I could not read its source documents. The 66 MW ERCOT entry 23INR0486 called Lamar Unit 1 Repower belongs to the Lamar Power Project of La Frontera Holdings, a different plant at https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933. The Public Utility Commission dockets 52997 and 55146 for Paris Generation LP and the Paris Farm Solar dockets were matched by name only and were not read.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100216555&program_code=AIROP"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Read plant 50109 with python."
+  },
+  {
+   "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100216555&program_code=AIROP",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://oilandgaswatch.org/facility/rec_d3dtq3o7l7g4fps53c0g",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "blocked",
+   "note": "fetch.py returned the empty page shell; the data load by script and was not found."
+  },
+  {
+   "url": "https://www.tceq.texas.gov/assets/public/permitting/air/publicnotice/38945sob.pdf",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "failed",
+   "note": "Verifier got HTTP 404 and no Wayback snapshot; TCEQ was in a cyber incident."
+  }
+ ]
+}

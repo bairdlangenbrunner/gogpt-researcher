@@ -1,0 +1,56 @@
+{
+ "meta": {
+  "plant_id": "L100000104108",
+  "plant_name": "Hamilton Municipal Electric Plant",
+  "state": "Ohio",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:30:00-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001017979",
+   "unit_name": "Unit 9, timepoint 2",
+   "findings": {},
+   "not_found": [
+    "Backup Power: no document states it; the EIA table lists unit 9 as a steam turbine for a city utility with no backup role",
+    "Conversion/replacement?: no document found that states the coal to gas conversion. A 2014 Dayton Daily News article on PressReader (https://www.pressreader.com/usa/dayton-daily-news/20140309/282295318133489) was returned by search, but the page text could not be read by the repo fetcher and failed verification, so it is not cited"
+   ],
+   "notes": "The October 2026 EIA-860M Retired sheet at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists Hamilton plant 2917, generator 9, 50.6 MW, natural gas, retired September 2021. That agrees with the current retired status and 2021 retired year. It does not state the conversion or backup power."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Retired year"
+   ],
+   "outcome": "verified",
+   "note": "Retired sheet row for generator 9."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/july_generator2021.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Existing source loads."
+  },
+  {
+   "url": "https://www.pressreader.com/usa/dayton-daily-news/20140309/282295318133489",
+   "used_for": [
+    "Conversion/replacement?"
+   ],
+   "outcome": "failed",
+   "note": "Page text unreadable via fetch.py; verifier failed on expected words."
+  }
+ ]
+}

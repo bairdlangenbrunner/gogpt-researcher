@@ -1,0 +1,92 @@
+{
+ "meta": {
+  "plant_id": "L100000407369",
+  "plant_name": "SpaceX power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T11:13:54-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000409435",
+   "unit_name": "1",
+   "findings": {
+    "Cancellation year": {
+     "value": "2022",
+     "refs": [
+      "https://www.faa.gov/sites/faa.gov/files/2022-06/Final_PEA_Executive_Summary.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.faa.gov/sites/faa.gov/files/2022-06/Final_PEA_Executive_Summary.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Federal Aviation Administration final environmental assessment executive summary, June 2022, at https://www.faa.gov/sites/faa.gov/files/2022-06/Final_PEA_Executive_Summary.pdf says SpaceX 'Removed construction and operation of the desalination plant, natural gas pretreatment system, liquefier, and power plant.' This matches the 2022 cancellation GEM already shows."
+    }
+   },
+   "not_found": [
+    "Turbine/Engine Technology",
+    "Backup Power",
+    "Equipment Manufacturer/Model"
+   ],
+   "notes": "The 2021 TechCrunch article at https://techcrunch.com/2021/10/08/the-mystery-of-elon-musks-missing-gas/ describes only a 250-megawatt gas-fired power station and names no turbine type. The final federal assessment dropped the plant, so no later document names the technology. Backup Power has no source either."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000409435",
+   "concern_type": "Turbine/Engine Technology",
+   "checks": [
+    7
+   ],
+   "question": "Should the SpaceX Boca Chica plant keep technology unknown?",
+   "finding": "No document names the technology. The draft 2021 assessment gave only 250 MW and a gas-fired plant, and SpaceX dropped it in the 2022 final assessment.",
+   "recommendation": "Leave technology as unknown and Backup Power as no. Do not change the location, because the project was cancelled.",
+   "note": "Where I looked: https://techcrunch.com/2021/10/08/the-mystery-of-elon-musks-missing-gas/ (250-megawatt gas-fired power station, no turbine type), https://www.faa.gov/sites/faa.gov/files/2022-06/Final_PEA_Executive_Summary.pdf (page 'Removed ... power plant'), and web searches for turbine and engine details. A separate 2026 Starbase supercomputing campus gas proposal exists, but it is a new project that GEM may need to treat separately. The ERCOT queue entries 27INR0084 and 29INR0410, 29INR0415, 29INR0416 in the brief were not matched to this plant by name or site, so I did not use them.",
+   "refs": [
+    "https://techcrunch.com/2021/10/08/the-mystery-of-elon-musks-missing-gas/",
+    "https://www.faa.gov/sites/faa.gov/files/2022-06/Final_PEA_Executive_Summary.pdf"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.faa.gov/sites/faa.gov/files/2022-06/Final_PEA_Executive_Summary.pdf",
+   "used_for": [
+    "Cancellation year",
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://techcrunch.com/2021/10/08/the-mystery-of-elon-musks-missing-gas/",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Mentions 250-megawatt gas-fired plant."
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2022-05-19/spacex-scrubs-plan-to-build-mini-lng-plant-at-texas-launch-site",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Loaded via browser impersonation."
+  }
+ ]
+}

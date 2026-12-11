@@ -1,0 +1,57 @@
+{
+ "meta": {
+  "plant_id": "L100000402446",
+  "plant_name": "Axiall Natrium Plant",
+  "state": "West Virginia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T08:20:36-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403879",
+   "unit_name": "GEN7",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The unit is still operating, and no retirement, mothballing or owner change turned up.\n\nWhere to find it:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx , sheet Operating, plant 50491, generator GEN7. The row reads 'Axiall Natrium Plant, GEN7, 82.0 MW, Natural Gas Steam Turbine, NG, 1966, (OP) Operating', owner 'Westlake Chemical Natrium Plant'.\n- A 2026 web search found no retirement or sale news."
+    }
+   },
+   "not_found": [
+    "Backup Power (no document found that states it)"
+   ],
+   "notes": "Still operating per the October 2026 EIA table. The same plant has GEN6 at 26 MW operating and GEN4 at 7.5 MW out of service. Those are not in this brief."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Plant 50491 GEN7 row read in python."
+  }
+ ]
+}

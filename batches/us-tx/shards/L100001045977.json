@@ -1,0 +1,302 @@
+{
+ "meta": {
+  "plant_id": "L100001045977",
+  "plant_name": "Bell County Power Plant",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T15:08:41-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001051842",
+   "unit_name": "1",
+   "findings": {
+    "Owner(s)": {
+     "value": "Fort Worth Power Core LLC [100%]",
+     "refs": [
+      "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112127360"
+     ],
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112127360",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Texas Central Registry open data lists this plant.\n\nWhere to find it:\n- Open https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112127360 and read the single row.\n- The row names the site 'BELL COUNTY POWER PLANT' at '10865 STALLION RD', city 'TEMPLE', customer 'FORT WORTH POWER CORE LLC', program 'AIRNSR' and permit number '178987'.\n- The company has been linked to that permit since January 28, 2025.\n\nWhat it supports:\n- It names the owner already in the database and places the plant in Temple, Bell County.\n- It does not state capacity, fuel, technology or start year."
+    },
+    "Status": {
+     "value": "pre-construction",
+     "refs": [
+      "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112127360"
+     ],
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112127360",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Status stays pre-construction.\n\nWhere to find it:\n- The registry row at https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112127360 shows an air permit number 178987 linked to Fort Worth Power Core LLC since January 28, 2025, and no sign of construction.\n- No document that says construction began was found.\n- The registry only implies the status, so this is a medium confidence source.",
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2025,
+       "period": "January",
+       "sources": [
+        "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112127360"
+       ],
+       "note": "The registry links Fort Worth Power Core LLC to air permit 178987 on January 28, 2025. The application date itself was not found because the agency's sites are down. A person should replace this with the application date."
+      }
+     ]
+    },
+    "Status Detail": {
+     "value": "Air permit 178987 was linked to Fort Worth Power Core LLC in the state registry on January 28, 2025.\n\nhttps://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112127360",
+     "refs": [
+      "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112127360"
+     ],
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112127360",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "This is a new line to place above the existing text 'start of construction estimated December 2025'.\n\nWhere to find it:\n- Open https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112127360. The field 'affil_begin_dt' reads 2025-01-28 for program AIRNSR, additional id 178987.\n- This date marks when the company joined the permit record. It is the best date available for reaching the pre-construction step. The permit application file itself could not be opened.",
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2025,
+       "period": "January",
+       "sources": [
+        "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112127360"
+       ],
+       "note": "The registry links Fort Worth Power Core LLC to air permit 178987 on January 28, 2025. The application date itself was not found because the agency's sites are down. A person should replace this with the application date."
+      }
+     ]
+    },
+    "Notes": {
+     "value": "permit 178987\nRN112127360",
+     "refs": [
+      "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112127360"
+     ],
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112127360",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Add the line 'permit 178987' above the existing line 'RN112127360'. The existing RN stays as it is.\n\nWhere to find it:\n- The row at https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112127360 gives regulated entity number 'RN112127360' for 'BELL COUNTY POWER PLANT' in Temple and additional id '178987' under program AIRNSR.\n- The RN already in Notes matches this row."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Equipment Manufacturer/Model",
+    "Latest Activity",
+    "Capacity (MW)",
+    "Fuel",
+    "Turbine/Engine Technology",
+    "Start year"
+   ],
+   "notes": "The Texas Central Registry confirms the owner and the permit. I could not read any document that states capacity, fuel, technology or start year, because the TCEQ records site was down on December 10, 2026 and there is no saved copy. Backup Power: no document found that says whether this plant has backup engines. Start year 2026 looks old, since the status detail expected construction to start in December 2025 and no report of construction was found."
+  },
+  {
+   "gem_unit_id": "G100001051843",
+   "unit_name": "2",
+   "findings": {
+    "Owner(s)": {
+     "value": "Fort Worth Power Core LLC [100%]",
+     "refs": [
+      "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112127360"
+     ],
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112127360",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Texas Central Registry open data lists this plant.\n\nWhere to find it:\n- Open https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112127360 and read the single row.\n- The row names the site 'BELL COUNTY POWER PLANT' at '10865 STALLION RD', city 'TEMPLE', customer 'FORT WORTH POWER CORE LLC', program 'AIRNSR' and permit number '178987'.\n- The company has been linked to that permit since January 28, 2025.\n\nWhat it supports:\n- It names the owner already in the database and places the plant in Temple, Bell County.\n- It does not state capacity, fuel, technology or start year."
+    },
+    "Status": {
+     "value": "pre-construction",
+     "refs": [
+      "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112127360"
+     ],
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112127360",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Status stays pre-construction.\n\nWhere to find it:\n- The registry row at https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112127360 shows an air permit number 178987 linked to Fort Worth Power Core LLC since January 28, 2025, and no sign of construction.\n- No document that says construction began was found.\n- The registry only implies the status, so this is a medium confidence source.",
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2025,
+       "period": "January",
+       "sources": [
+        "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112127360"
+       ],
+       "note": "The registry links Fort Worth Power Core LLC to air permit 178987 on January 28, 2025. The application date itself was not found because the agency's sites are down. A person should replace this with the application date."
+      }
+     ]
+    },
+    "Status Detail": {
+     "value": "Air permit 178987 was linked to Fort Worth Power Core LLC in the state registry on January 28, 2025.\n\nhttps://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112127360",
+     "refs": [
+      "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112127360"
+     ],
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112127360",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "This is a new line to place above the existing text 'start of construction estimated December 2025'.\n\nWhere to find it:\n- Open https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112127360. The field 'affil_begin_dt' reads 2025-01-28 for program AIRNSR, additional id 178987.\n- This date marks when the company joined the permit record. It is the best date available for reaching the pre-construction step. The permit application file itself could not be opened.",
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2025,
+       "period": "January",
+       "sources": [
+        "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112127360"
+       ],
+       "note": "The registry links Fort Worth Power Core LLC to air permit 178987 on January 28, 2025. The application date itself was not found because the agency's sites are down. A person should replace this with the application date."
+      }
+     ]
+    },
+    "Notes": {
+     "value": "permit 178987\nRN112127360",
+     "refs": [
+      "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112127360"
+     ],
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112127360",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Add the line 'permit 178987' above the existing line 'RN112127360'. The existing RN stays as it is.\n\nWhere to find it:\n- The row at https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112127360 gives regulated entity number 'RN112127360' for 'BELL COUNTY POWER PLANT' in Temple and additional id '178987' under program AIRNSR.\n- The RN already in Notes matches this row."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Equipment Manufacturer/Model",
+    "Latest Activity",
+    "Capacity (MW)",
+    "Fuel",
+    "Turbine/Engine Technology",
+    "Start year"
+   ],
+   "notes": "The Texas Central Registry confirms the owner and the permit. I could not read any document that states capacity, fuel, technology or start year, because the TCEQ records site was down on December 10, 2026 and there is no saved copy. Backup Power: no document found that says whether this plant has backup engines. Start year 2026 looks old, since the status detail expected construction to start in December 2025 and no report of construction was found."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001051842",
+   "concern_type": "identity",
+   "question": "Do the two ERCOT queue requests at Temple Switch belong to the Bell County Power Plant?",
+   "finding": "ERCOT lists request 28INR0508 for 1139.69 MW and request 29INR0206 for 636.9 MW at the Temple Switch to Tower Switch 345 kV line, both in Bell County. GEM has two units of 223 MW each, so the sizes do not match. Cleanview names request 28INR0508 'TempleCloud Gas' at https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/28INR0508/templecloud-gas and does not name the owner.",
+   "recommendation": "Leave the units as they are. Ask the project manager to open the ERCOT queue report at https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933 and check whether the owner of request 28INR0508 is Fort Worth Power Core LLC. If it is, update capacity and start year.",
+   "note": "I opened the Cleanview page for 28INR0508 and found 1,140 MW, expected October 2029, developer hidden behind a paid plan. I could not tie it to the plant. If the queue entries are a separate data center project, they may be new plants to add.",
+   "refs": [
+    "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/28INR0508/templecloud-gas"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "Fort Worth Power Core LLC",
+   "role": "owner",
+   "lookup_result": "Name already in GEM as the current owner of these units. Not looked up again because no new owner is proposed."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112127360",
+   "used_for": [
+    "Owner(s)",
+    "Status",
+    "Status Detail",
+    "Notes"
+   ],
+   "outcome": "verified",
+   "note": "Texas Central Registry open data, Central Texas dataset."
+  },
+  {
+   "url": "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/28INR0508/templecloud-gas",
+   "used_for": [
+    "qa"
+   ],
+   "outcome": "verified",
+   "note": "Page names TempleCloud Gas, 1,140 MW, October 2029."
+  },
+  {
+   "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8510531&Rendition=Web",
+   "used_for": [
+    "Fuel",
+    "Capacity (MW)",
+    "Status",
+    "Turbine/Engine Technology",
+    "Start year",
+    "Owner(s)",
+    "Location accuracy"
+   ],
+   "outcome": "blocked",
+   "note": "Agency site down on December 10, 2026. Tried fetch.py and Wayback lookup with no copy. Not dead. A records request for permit 178987 would open it."
+  },
+  {
+   "url": "https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/178987-nori-english.pdf",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "blocked",
+   "note": "Live address returns 404 during the agency outage and the Wayback availability lookup shows no snapshot."
+  },
+  {
+   "url": "https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933",
+   "used_for": [
+    "qa"
+   ],
+   "outcome": "not relevant",
+   "note": "Queue report named in the brief. Entries read from the brief only."
+  }
+ ]
+}

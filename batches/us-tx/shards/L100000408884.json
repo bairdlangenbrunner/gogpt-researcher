@@ -1,0 +1,169 @@
+{
+ "meta": {
+  "plant_id": "L100000408884",
+  "plant_name": "NET Power La Porte power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T11:03:36-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000413033",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.sec.gov/Archives/edgar/data/1845437/000184543726000031/ex991-pressreleasedatedaug.htm",
+      "https://www.sec.gov/Archives/edgar/data/1845437/000110465926107045/tm2625288d1_8k.htm"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/1845437/000184543726000031/ex991-pressreleasedatedaug.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/1845437/000110465926107045/tm2625288d1_8k.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Status stays operating. I found no announcement that the La Porte test plant has been retired or decommissioned.\n\nWhat the filings say:\n- Open the Net Power second quarter 2026 press release at https://www.sec.gov/Archives/edgar/data/1845437/000184543726000031/ex991-pressreleasedatedaug.htm and read the forward-looking statements section. It lists risks around 'the timing and cost of decommissioning' the La Porte Demonstration Facility. That is a risk, not a decision.\n- Open the Net Power report on Form 8-K dated September 2026 at https://www.sec.gov/Archives/edgar/data/1845437/000110465926107045/tm2625288d1_8k.htm . The summary says the agreements 'terminate specified access and exclusivity rights related to the La Porte Demonstration Facility' for Baker Hughes and suspend utility-scale oxy-combustion development.\n- The earlier release for the third quarter of 2025 at https://www.sec.gov/Archives/edgar/data/1845437/000184543725000060/ex991-pressreleasedatednov.htm said testing there would continue.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2021,
+       "period": "",
+       "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1845437/000184543726000031/ex991-pressreleasedatedaug.htm"
+       ],
+       "note": "start year already in GEM; I did not re-date it"
+      }
+     ]
+    },
+    "Status Detail": {
+     "value": "September 2026: Net Power ended Baker Hughes' access and exclusivity rights at the La Porte test plant and suspended utility-scale oxy-combustion development. The company has not announced a retirement. Source: https://www.sec.gov/Archives/edgar/data/1845437/000110465926107045/tm2625288d1_8k.htm",
+     "refs": [
+      "https://www.sec.gov/Archives/edgar/data/1845437/000110465926107045/tm2625288d1_8k.htm"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/1845437/000110465926107045/tm2625288d1_8k.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Form 8-K summary paragraph says the agreements 'terminate specified access and exclusivity rights related to the La Porte Demonstration Facility'. The page does not say the plant stopped running."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Fuel replacement source",
+    "Retirement date"
+   ],
+   "notes": "Backup Power: no document found that states it. The old netpower.com La Porte page in the Data Source boxes is gone and its saved copy does not show Fuel or Status; replacement links for those were not found within the budget. The test plant has no stated retirement date."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000413033",
+   "concern_type": "Other IDs (location)",
+   "question": "Is the EIA plant code 7268 on this plant wrong?",
+   "finding": "The October 2026 EIA-860M workbook at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists plant 7268 as a City of Holland plant in Michigan on the Operating sheet. NET Power La Porte Station is plant 60910 on the Canceled or Postponed sheet, 25.5 MW, generator NPLPS, entity NET Power, LLC.",
+   "recommendation": "Replace EIA 7268 with EIA 60910 in Other IDs (location). Keep the status as operating, because the test plant is a 50 MW thermal demonstration that EIA does not list as running.",
+   "note": "The 25.5 MW EIA figure and the 25.5 MW ERCOT request 26INR0345 look like the same project, not a second unit.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {
+    "Other IDs (location)": "EIA: 60910"
+   }
+  },
+  {
+   "gem_unit_id": "G100000413033",
+   "concern_type": "Status",
+   "question": "Should this test plant move to retired once Net Power decommissions it?",
+   "finding": "Net Power wrote the La Porte facility down to zero in the second quarter of 2026 and ended Baker Hughes' rights in September 2026, but has announced no shutdown date.",
+   "recommendation": "Leave the status as operating and recheck after Net Power's fourth quarter 2026 results in March 2027.",
+   "note": "Sources are the two Form 8-K documents linked in the Status finding.",
+   "refs": [
+    "https://www.sec.gov/Archives/edgar/data/1845437/000184543726000031/ex991-pressreleasedatedaug.htm",
+    "https://www.sec.gov/Archives/edgar/data/1845437/000110465926107045/tm2625288d1_8k.htm"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [
+  {
+   "gem_unit_id": "G100000413033",
+   "monitor_kind": "existing_plant",
+   "monitor_reason": "A decommissioning of the La Porte test plant is a stated risk but not yet a decision.",
+   "recheck_by": "2027-03",
+   "watch_case": "other",
+   "capacity_mw": 50,
+   "note": "See the Status finding for links.",
+   "refs": [
+    "https://www.sec.gov/Archives/edgar/data/1845437/000184543726000031/ex991-pressreleasedatedaug.htm"
+   ]
+  }
+ ],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "qa Other IDs"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026, plants 7268 and 60910."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1845437/000184543726000031/ex991-pressreleasedatedaug.htm",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Second quarter 2026 press release."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1845437/000110465926107045/tm2625288d1_8k.htm",
+   "used_for": [
+    "Status",
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "September 2026 Form 8-K."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1845437/000184543725000060/ex991-pressreleasedatednov.htm",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Third quarter 2025 release."
+  },
+  {
+   "url": "https://netpower.com/la-porte-test-facility/",
+   "used_for": [
+    "Fuel",
+    "Status"
+   ],
+   "outcome": "dead",
+   "note": "Existing link already reported gone; not re-tried beyond the brief's saved-copy check."
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "meta": {
+  "plant_id": "L100000409225",
+  "plant_name": "M Street Jet power station",
+  "state": "Massachusetts",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T15:55:10-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000414069",
+   "unit_name": "NO.6",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (released November 24, 2026) at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, lists this unit as operating. Row: Plant 10176, generator NO.6, status OP, KER, nameplate 69.0 MW, operating 5/1979, Massachusetts Bay Trans Auth. No planned retirement year is shown."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Still operating in the October 2026 EIA table. No retirement or owner change found. Web results describe it as an MBTA peaking and emergency traction power turbine, which is grid and transit use, not data center backup. Backup Power: I searched the web for a document that states whether this unit is backup power and found none that does, so the value no is left as it stands. The plant-wide tasks about Waters River, MMWEC Simple Cycle Gas Turbine and Exelon Medway LLC power stations concern other plants. The ISO New England queue shows only batteries, which are not tracked."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read plant 10176 row."
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "meta": {
+  "plant_id": "L100000401748",
+  "plant_name": "Jack County power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T10:57:29-05:00",
+  "done": true,
+  "urls_attempted": 6,
+  "urls_verified": 5
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401855",
+   "unit_name": "CC01",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power. Open the EIA-860M file for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 55230, generators CT1, CT2 and ST1, unit code CC01, 170 plus 170 plus 300 MW, operating, natural gas fired combined cycle, owner Jack County Power, LLC. The sector column reads \"Electric Utility\", which means the unit sells or supplies power routinely and is not listed as an emergency or standby set. No document states the word backup either way, so this only implies the value no."
+    }
+   },
+   "not_found": [
+    "Retired year",
+    "Planned retire",
+    "Latest Activity"
+   ],
+   "notes": "The EIA-860M file for October 2026 lists this block as operating. No retirement was found. See the question about the owner."
+  },
+  {
+   "gem_unit_id": "G100000401856",
+   "unit_name": "CC02",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power. Open the EIA-860M file for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 55230, generators CT3, CT4 and ST2, unit code CC02, 170 plus 170 plus 300 MW, operating, natural gas fired combined cycle, owner Jack County Power, LLC. The sector column reads \"Electric Utility\", which means the unit sells or supplies power routinely and is not listed as an emergency or standby set. No document states the word backup either way, so this only implies the value no."
+    }
+   },
+   "not_found": [
+    "Retired year",
+    "Planned retire",
+    "Latest Activity"
+   ],
+   "notes": "The EIA-860M file for October 2026 lists this block as operating. No retirement was found. See the question about the owner."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401855",
+   "concern_type": "Owner(s)",
+   "question": "Should the owner of Jack County power station change from LS Power to an NRG company?",
+   "finding": "A Power Engineering article dated November 9, 2026 says NRG is selling six gas plants back to LS Power, less than a year after NRG bought them from LS Power. Utility Dive on November 16, 2026 lists the 1.2 GW Jack County plant among them. The sale back is expected to close in the second quarter of 2027.",
+   "recommendation": "Change the owner to the NRG company that holds the plant once its legal name is confirmed, and keep LS Power as the owner until then. Add a line to Notes about the pending sale back to LS Power for the possible-updates sheet.",
+   "note": "Sources: https://www.power-eng.com/business/nrg-energy-gas-generation-ls-power-sale/ (the paragraph that says NRG is selling six plants it bought from LS Power) and https://www.utilitydive.com/news/nrg-energy-gas-plants-ls-power-4b/874761/ (the Electric Reliability Council of Texas list naming Jack County). An NRG press release at https://www.barchart.com/press-releases/37327225/nrg-energy-completes-acquisition-of-13-gw-of-power-generation-and-ci-vpp-portfolio-from-ls-power says the LS Power portfolio purchase was completed. A web search reported a closing date of January 30, 2026, but I did not see that date on the page. A prospectus names Jack County Power Development, LLC as an acquired entity, which I did not open. The entity lookup found no NRG entry locally.",
+   "refs": [
+    "https://www.power-eng.com/business/nrg-energy-gas-generation-ls-power-sale/",
+    "https://www.utilitydive.com/news/nrg-energy-gas-plants-ls-power-4b/874761/"
+   ],
+   "proposed_value": {
+    "Owner(s)": "NRG Energy [100%]"
+   }
+  },
+  {
+   "gem_unit_id": "G100000401855",
+   "concern_type": "identity",
+   "question": "Is TCEQ site RN100221985 in Jacksboro the same plant as the Bridgeport point?",
+   "finding": "The TCEQ open data lists Jack County Generation Facility in Jacksboro, Jack County, run by Brazos Electric Power Cooperative with air permits since 2002. GEM and EIA place plant 55230 near Bridgeport in Wise County. Another site, RN112104658, is Jack County Power Plant for Fort Worth Power Core LLC, permit 178649, since December 2024.",
+   "recommendation": "Do not add an RN to Notes yet. Ask the project manager to confirm the site when TCEQ is back, then add the right RN.",
+   "note": "Both entries came from the harvest file scopes/us-tx/work/permits/L100000401748.md. The TCEQ pages could not be opened because TCEQ was down after its December 10, 2026 cyber incident. The Power Engineering photo caption calls it the Jack County Generation Plant near Jacksboro.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026 loads; rows read with python."
+  },
+  {
+   "url": "https://www.power-eng.com/business/nrg-energy-gas-generation-ls-power-sale/",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.utilitydive.com/news/nrg-energy-gas-plants-ls-power-4b/874761/",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www15.tceq.texas.gov/crpub/index.cfm",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "blocked",
+   "note": "TCEQ was down after its December 10, 2026 cyber incident. The page fetch gave HTTP 000 and no Wayback copy exists for the exact address. A person can file a TCEQ records request or retry when the site returns."
+  }
+ ]
+}

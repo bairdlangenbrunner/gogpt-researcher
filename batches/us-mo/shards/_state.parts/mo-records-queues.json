@@ -1,0 +1,1826 @@
+{
+ "meta": {
+  "task": "mo-records-queues",
+  "model": "claude-sonnet-5-5",
+  "generated": "2026-12-10T09:53:15",
+  "done": true,
+  "urls_attempted": 26,
+  "urls_verified": 25,
+  "searched": [
+   "Read the contract, the queue harvest (37 requests to answer plus 8 unmatched) and downloaded the MISO JSON and SPP CSV again to check the rows.",
+   "Read the EIA-860M October 2026 file rows for the eight plants GEM lacks and searched for the turbine details of each.",
+   "Read the permit to construct for the Marshall Energy Center and the Missouri Public Utility Alliance page for Marshall, Fulton and Hannibal.",
+   "Read the 57 commission generation cases that match no GEM plant by title and the filings of the gas related ones (EA-2027-0113, EA-2026-0155, EA-2026-0343, EA-2025-0344, EA-2026-0018).",
+   "Read Ameren Missouri's 2026 resource plan chapter 10 for the gas additions and sites.",
+   "Read local_records.md and searched Johnson County commission agendas and the sites of five other counties."
+  ]
+ },
+ "newplants": [
+  {
+   "plant_name": "Marshall Energy Center",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Missouri",
+    "Local area (taluk, county)": "Saline",
+    "City": "Marshall",
+    "Other Name(s)": "MEC Marshall Peaking Plant",
+    "Latitude": "39.12358",
+    "Longitude": "-93.20592",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Missouri Joint Municipal Electric Utility Commission [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=39.12358,-93.20592"
+    ],
+    "Owners Data Source": [
+     "https://dnr.mo.gov/sites/dnr/files/vfc/2025/06/main/marshall-energy-center-062025-009.pdf"
+    ],
+    "links": [
+     "https://dnr.mo.gov/sites/dnr/files/vfc/2025/06/main/marshall-energy-center-062025-009.pdf",
+     "https://www.mpua.org/page/buildingmopower"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.google.com/maps?q=39.12358,-93.20592",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Google Maps pin at 39.12358, -93.20592, the EIA-860M latitude and longitude for Marshall Energy Center. The permit gives the address 308 N. Grant Avenue, Marshall, Saline County."
+    },
+    {
+     "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2025/06/main/marshall-energy-center-062025-009.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Missouri Department of Natural Resources permit to construct 062025-009, issued June 26, 2025, installation 195-0059. The permit page says: two nominal 22 MW (each) and two nominal 35 MW (each) dual fuel fired simple cycle combustion turbine generators; owner Missouri Joint Municipal Electric Utility Commission d/b/a Missouri Electric Commission; project description says Titan T-250 for phase 1 and Titan T-350 for phase 2, natural gas with ultra-low sulfur diesel as backup."
+    },
+    {
+     "url": "https://www.mpua.org/page/buildingmopower",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "MPUA Building MO Power page. Marshall Energy Center is four dual-fueled natural gas turbines; groundbreaking July 2025; first two units early 2027 and second two December 2028; December 2026 update says phase 1 startup and commissioning are underway."
+    }
+   ],
+   "tier": "high",
+   "checks": [],
+   "irp": false,
+   "milestones": [],
+   "not_found": {},
+   "researcher_notes": "Marshall Energy Center is a four turbine peaking plant that the Missouri Joint Municipal Electric Utility Commission, also called the Missouri Electric Commission, is building in Marshall, Saline County. The state air permit (issued June 26, 2025) and the Municipal Power Alliance page both name four simple cycle turbines, two of about 22 MW and two of about 35 MW. The Southwest Power Pool active list shows two Evergy requests at the Marshall Miami substation that fit it: ASGI-2024-007, 48 MW, and ASGI-2024-008, 86 MW, both gas thermal (SPP active request list, rows for those numbers). The sum, 134 MW, matches the 134 MW winter output the MPUA page gives. The plant is not in GEM. Each turbine is under 50 MW, so this is staged under the rule that a set of gas turbines at one plant is summed; the plant total is about 122 MW nameplate. Location is the EIA latitude and longitude, so accuracy is approximate.",
+   "action": "Create the Marshall Energy Center plant in Saline County, Missouri, with the four unit rows below.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas, fossil liquids: diesel",
+      "Status": "construction",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "23.1",
+      "Equipment Manufacturer/Model": "Solar Turbines Titan 250",
+      "Start year": "2027"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2025/06/main/marshall-energy-center-062025-009.pdf"
+      ],
+      "Status Data Source": [
+       "https://www.mpua.org/page/buildingmopower"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2025/06/main/marshall-energy-center-062025-009.pdf"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2025/06/main/marshall-energy-center-062025-009.pdf"
+      ],
+      "Start Year Data Source": [
+       "https://www.mpua.org/page/buildingmopower"
+      ]
+     },
+     "milestones": [
+      {
+       "status": "construction",
+       "year": "2025",
+       "period": "July",
+       "sources": [
+        "https://www.mpua.org/page/buildingmopower"
+       ]
+      }
+     ],
+     "verifications": [
+      {
+       "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2025/06/main/marshall-energy-center-062025-009.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Missouri Department of Natural Resources permit to construct 062025-009, issued June 26, 2025, installation 195-0059. The permit page says: two nominal 22 MW (each) and two nominal 35 MW (each) dual fuel fired simple cycle combustion turbine generators; owner Missouri Joint Municipal Electric Utility Commission d/b/a Missouri Electric Commission; project description says Titan T-250 for phase 1 and Titan T-350 for phase 2, natural gas with ultra-low sulfur diesel as backup."
+      },
+      {
+       "url": "https://www.mpua.org/page/buildingmopower",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "MPUA Building MO Power page. Marshall Energy Center is four dual-fueled natural gas turbines; groundbreaking July 2025; first two units early 2027 and second two December 2028; December 2026 update says phase 1 startup and commissioning are underway."
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "EIA-860M file for October 2026, sheet Planned, plant ID 69890 Marshall Energy Center: UNIT1 and UNIT2 23.1 MW each, under construction and more than 50 percent complete, planned 2026; UNIT3 and UNIT4 38 MW each, regulatory approvals received and not under construction, planned 2028; natural gas fired combustion turbine."
+      }
+     ],
+     "researcher_notes": "Unit 1 is one of the four turbines at Marshall. Capacity 23.1 MW is the EIA-860M nameplate on the Planned sheet, row for generator UNIT1; the permit gives a nominal figure of 22 MW for the same turbine. Fuel and technology are in the permit description: dual fuel simple cycle turbines, natural gas with ultra-low sulfur diesel as backup. Start year 2027 is from the MPUA page: the first two units go into service in early 2027."
+    },
+    {
+     "unit_name": "2",
+     "fields": {
+      "Fuel": "fossil gas: natural gas, fossil liquids: diesel",
+      "Status": "construction",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "23.1",
+      "Equipment Manufacturer/Model": "Solar Turbines Titan 250",
+      "Start year": "2027"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2025/06/main/marshall-energy-center-062025-009.pdf"
+      ],
+      "Status Data Source": [
+       "https://www.mpua.org/page/buildingmopower"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2025/06/main/marshall-energy-center-062025-009.pdf"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2025/06/main/marshall-energy-center-062025-009.pdf"
+      ],
+      "Start Year Data Source": [
+       "https://www.mpua.org/page/buildingmopower"
+      ]
+     },
+     "milestones": [
+      {
+       "status": "construction",
+       "year": "2025",
+       "period": "July",
+       "sources": [
+        "https://www.mpua.org/page/buildingmopower"
+       ]
+      }
+     ],
+     "verifications": [
+      {
+       "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2025/06/main/marshall-energy-center-062025-009.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Missouri Department of Natural Resources permit to construct 062025-009, issued June 26, 2025, installation 195-0059. The permit page says: two nominal 22 MW (each) and two nominal 35 MW (each) dual fuel fired simple cycle combustion turbine generators; owner Missouri Joint Municipal Electric Utility Commission d/b/a Missouri Electric Commission; project description says Titan T-250 for phase 1 and Titan T-350 for phase 2, natural gas with ultra-low sulfur diesel as backup."
+      },
+      {
+       "url": "https://www.mpua.org/page/buildingmopower",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "MPUA Building MO Power page. Marshall Energy Center is four dual-fueled natural gas turbines; groundbreaking July 2025; first two units early 2027 and second two December 2028; December 2026 update says phase 1 startup and commissioning are underway."
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "EIA-860M file for October 2026, sheet Planned, plant ID 69890 Marshall Energy Center: UNIT1 and UNIT2 23.1 MW each, under construction and more than 50 percent complete, planned 2026; UNIT3 and UNIT4 38 MW each, regulatory approvals received and not under construction, planned 2028; natural gas fired combustion turbine."
+      }
+     ],
+     "researcher_notes": "Unit 2 is one of the four turbines at Marshall. Capacity 23.1 MW is the EIA-860M nameplate on the Planned sheet, row for generator UNIT2; the permit gives a nominal figure of 22 MW for the same turbine. Fuel and technology are in the permit description: dual fuel simple cycle turbines, natural gas with ultra-low sulfur diesel as backup. Start year 2027 is from the MPUA page: the first two units go into service in early 2027."
+    },
+    {
+     "unit_name": "3",
+     "fields": {
+      "Fuel": "fossil gas: natural gas, fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "38.0",
+      "Equipment Manufacturer/Model": "Solar Turbines Titan 350",
+      "Start year": "2028"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2025/06/main/marshall-energy-center-062025-009.pdf"
+      ],
+      "Status Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2025/06/main/marshall-energy-center-062025-009.pdf",
+       "https://www.mpua.org/page/buildingmopower"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2025/06/main/marshall-energy-center-062025-009.pdf"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2025/06/main/marshall-energy-center-062025-009.pdf"
+      ],
+      "Start Year Data Source": [
+       "https://www.mpua.org/page/buildingmopower"
+      ]
+     },
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2025",
+       "period": "June",
+       "sources": [
+        "https://dnr.mo.gov/sites/dnr/files/vfc/2025/06/main/marshall-energy-center-062025-009.pdf"
+       ]
+      }
+     ],
+     "verifications": [
+      {
+       "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2025/06/main/marshall-energy-center-062025-009.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Missouri Department of Natural Resources permit to construct 062025-009, issued June 26, 2025, installation 195-0059. The permit page says: two nominal 22 MW (each) and two nominal 35 MW (each) dual fuel fired simple cycle combustion turbine generators; owner Missouri Joint Municipal Electric Utility Commission d/b/a Missouri Electric Commission; project description says Titan T-250 for phase 1 and Titan T-350 for phase 2, natural gas with ultra-low sulfur diesel as backup."
+      },
+      {
+       "url": "https://www.mpua.org/page/buildingmopower",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "MPUA Building MO Power page. Marshall Energy Center is four dual-fueled natural gas turbines; groundbreaking July 2025; first two units early 2027 and second two December 2028; December 2026 update says phase 1 startup and commissioning are underway."
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "EIA-860M file for October 2026, sheet Planned, plant ID 69890 Marshall Energy Center: UNIT1 and UNIT2 23.1 MW each, under construction and more than 50 percent complete, planned 2026; UNIT3 and UNIT4 38 MW each, regulatory approvals received and not under construction, planned 2028; natural gas fired combustion turbine."
+      }
+     ],
+     "researcher_notes": "Unit 3 is one of the four turbines at Marshall. Capacity 38.0 MW is the EIA-860M nameplate on the Planned sheet, row for generator UNIT3; the permit gives a nominal figure of 35 MW for the same turbine. Fuel and technology are in the permit description: dual fuel simple cycle turbines, natural gas with ultra-low sulfur diesel as backup. Start year 2028 is from the MPUA page: the second two units are expected in December 2028."
+    },
+    {
+     "unit_name": "4",
+     "fields": {
+      "Fuel": "fossil gas: natural gas, fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "38.0",
+      "Equipment Manufacturer/Model": "Solar Turbines Titan 350",
+      "Start year": "2028"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2025/06/main/marshall-energy-center-062025-009.pdf"
+      ],
+      "Status Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2025/06/main/marshall-energy-center-062025-009.pdf",
+       "https://www.mpua.org/page/buildingmopower"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2025/06/main/marshall-energy-center-062025-009.pdf"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2025/06/main/marshall-energy-center-062025-009.pdf"
+      ],
+      "Start Year Data Source": [
+       "https://www.mpua.org/page/buildingmopower"
+      ]
+     },
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2025",
+       "period": "June",
+       "sources": [
+        "https://dnr.mo.gov/sites/dnr/files/vfc/2025/06/main/marshall-energy-center-062025-009.pdf"
+       ]
+      }
+     ],
+     "verifications": [
+      {
+       "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2025/06/main/marshall-energy-center-062025-009.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Missouri Department of Natural Resources permit to construct 062025-009, issued June 26, 2025, installation 195-0059. The permit page says: two nominal 22 MW (each) and two nominal 35 MW (each) dual fuel fired simple cycle combustion turbine generators; owner Missouri Joint Municipal Electric Utility Commission d/b/a Missouri Electric Commission; project description says Titan T-250 for phase 1 and Titan T-350 for phase 2, natural gas with ultra-low sulfur diesel as backup."
+      },
+      {
+       "url": "https://www.mpua.org/page/buildingmopower",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "MPUA Building MO Power page. Marshall Energy Center is four dual-fueled natural gas turbines; groundbreaking July 2025; first two units early 2027 and second two December 2028; December 2026 update says phase 1 startup and commissioning are underway."
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "EIA-860M file for October 2026, sheet Planned, plant ID 69890 Marshall Energy Center: UNIT1 and UNIT2 23.1 MW each, under construction and more than 50 percent complete, planned 2026; UNIT3 and UNIT4 38 MW each, regulatory approvals received and not under construction, planned 2028; natural gas fired combustion turbine."
+      }
+     ],
+     "researcher_notes": "Unit 4 is one of the four turbines at Marshall. Capacity 38.0 MW is the EIA-860M nameplate on the Planned sheet, row for generator UNIT4; the permit gives a nominal figure of 35 MW for the same turbine. Fuel and technology are in the permit description: dual fuel simple cycle turbines, natural gas with ultra-low sulfur diesel as backup. Start year 2028 is from the MPUA page: the second two units are expected in December 2028."
+    }
+   ],
+   "record_id": "us-mo:new:marshall-energy-center"
+  },
+  {
+   "plant_name": "Hannibal Energy Center",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Missouri",
+    "Local area (taluk, county)": "Marion",
+    "City": "Hannibal",
+    "Latitude": "39.70965",
+    "Longitude": "-91.44026",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Missouri Joint Municipal Electric Utility Commission [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=39.70965,-91.44026"
+    ],
+    "Owners Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "links": [
+     "https://www.mpua.org/page/buildingmopower"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.google.com/maps?q=39.70965,-91.44026",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Google Maps pin at 39.70965, -91.44026, the EIA-860M latitude and longitude for Hannibal Energy Center."
+    },
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "EIA-860M file for October 2026, sheet Planned, plant ID 69869 Hannibal Energy Center, Marion County: UNIT1 and UNIT2, 38 MW each, natural gas fired combustion turbine, planned for installation but regulatory approvals not initiated, planned 2029, owner Missouri Jnt Muni.Pwr Elec. Ut. Comm."
+    },
+    {
+     "url": "https://www.mpua.org/page/buildingmopower",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "MPUA Building MO Power page. The Northeast Project has a Fulton energy center with one Titan 130 and a Hannibal energy center with four Titan 350 generators. The December 2026 update for Hannibal says: Land acquisition is complete, and the onsite construction schedule and commercial-operation target remain contingent on the power-generation-module decision."
+    }
+   ],
+   "tier": "medium",
+   "checks": [],
+   "irp": false,
+   "milestones": [],
+   "not_found": {},
+   "researcher_notes": "The Missouri Joint Municipal Electric Utility Commission has bought the land for a gas turbine peaking plant in Hannibal, Marion County, the second site of its Northeast Project with Fulton (MPUA Building MO Power page, section on the Northeast Project and the December 2026 progress update). The page says four Titan 350 generators, about 152 MW. The EIA-860M file lists two 38 MW units planned for 2029, and the MISO queue request E0060 (86 MW, Marion County, April 2029) and the newer DPP-2026 request J4253 (86 MW, Ameren Missouri, April 1, 2029) point to the smaller size. No air permit for the plant was found among the Department of Natural Resources permits since 2023. The plant is staged at four units because the owner's own page says four; the reviewer can cut it to two. Status is pre-construction because land is acquired.",
+   "action": "Create the Hannibal Energy Center plant in Marion County, Missouri, with the four unit rows below.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "38.0",
+      "Equipment Manufacturer/Model": "Solar Turbines Titan 350",
+      "Start year": "2029"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.mpua.org/page/buildingmopower"
+      ],
+      "Capacity Data Source": [
+       "https://www.solarturbines.com/en_US/products/power-generation-packages/titan-350-38mw.html",
+       "https://www.mpua.org/page/buildingmopower"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.mpua.org/page/buildingmopower"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://www.mpua.org/page/buildingmopower"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "December",
+       "sources": [
+        "https://www.mpua.org/page/buildingmopower"
+       ]
+      }
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "EIA-860M file for October 2026, sheet Planned, plant ID 69869 Hannibal Energy Center, Marion County: UNIT1 and UNIT2, 38 MW each, natural gas fired combustion turbine, planned for installation but regulatory approvals not initiated, planned 2029, owner Missouri Jnt Muni.Pwr Elec. Ut. Comm."
+      },
+      {
+       "url": "https://www.mpua.org/page/buildingmopower",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "MPUA Building MO Power page. The Northeast Project has a Fulton energy center with one Titan 130 and a Hannibal energy center with four Titan 350 generators. The December 2026 update for Hannibal says: Land acquisition is complete, and the onsite construction schedule and commercial-operation target remain contingent on the power-generation-module decision."
+      },
+      {
+       "url": "https://www.solarturbines.com/en_US/products/power-generation-packages/titan-350-38mw.html",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Solar Turbines product page for the Titan 350 power generation package, which is rated 38 MW."
+      }
+     ],
+     "researcher_notes": "Unit 1 is one of four Titan 350 generators the MPUA page says the Hannibal Energy Center will have. A Titan 350 is rated 38 MW (Solar Turbines page). The EIA-860M file lists only two 38 MW units (UNIT1 and UNIT2, planned 2029, Planned sheet, plant 69869), and the page says the design depends on a pending decision on the power generation module, so the unit count may change."
+    },
+    {
+     "unit_name": "2",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "38.0",
+      "Equipment Manufacturer/Model": "Solar Turbines Titan 350",
+      "Start year": "2029"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.mpua.org/page/buildingmopower"
+      ],
+      "Capacity Data Source": [
+       "https://www.solarturbines.com/en_US/products/power-generation-packages/titan-350-38mw.html",
+       "https://www.mpua.org/page/buildingmopower"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.mpua.org/page/buildingmopower"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://www.mpua.org/page/buildingmopower"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "December",
+       "sources": [
+        "https://www.mpua.org/page/buildingmopower"
+       ]
+      }
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "EIA-860M file for October 2026, sheet Planned, plant ID 69869 Hannibal Energy Center, Marion County: UNIT1 and UNIT2, 38 MW each, natural gas fired combustion turbine, planned for installation but regulatory approvals not initiated, planned 2029, owner Missouri Jnt Muni.Pwr Elec. Ut. Comm."
+      },
+      {
+       "url": "https://www.mpua.org/page/buildingmopower",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "MPUA Building MO Power page. The Northeast Project has a Fulton energy center with one Titan 130 and a Hannibal energy center with four Titan 350 generators. The December 2026 update for Hannibal says: Land acquisition is complete, and the onsite construction schedule and commercial-operation target remain contingent on the power-generation-module decision."
+      },
+      {
+       "url": "https://www.solarturbines.com/en_US/products/power-generation-packages/titan-350-38mw.html",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Solar Turbines product page for the Titan 350 power generation package, which is rated 38 MW."
+      }
+     ],
+     "researcher_notes": "Unit 2 is one of four Titan 350 generators the MPUA page says the Hannibal Energy Center will have. A Titan 350 is rated 38 MW (Solar Turbines page). The EIA-860M file lists only two 38 MW units (UNIT1 and UNIT2, planned 2029, Planned sheet, plant 69869), and the page says the design depends on a pending decision on the power generation module, so the unit count may change."
+    },
+    {
+     "unit_name": "3",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "38.0",
+      "Equipment Manufacturer/Model": "Solar Turbines Titan 350"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.mpua.org/page/buildingmopower"
+      ],
+      "Capacity Data Source": [
+       "https://www.solarturbines.com/en_US/products/power-generation-packages/titan-350-38mw.html",
+       "https://www.mpua.org/page/buildingmopower"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.mpua.org/page/buildingmopower"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://www.mpua.org/page/buildingmopower"
+      ]
+     },
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "December",
+       "sources": [
+        "https://www.mpua.org/page/buildingmopower"
+       ]
+      }
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "EIA-860M file for October 2026, sheet Planned, plant ID 69869 Hannibal Energy Center, Marion County: UNIT1 and UNIT2, 38 MW each, natural gas fired combustion turbine, planned for installation but regulatory approvals not initiated, planned 2029, owner Missouri Jnt Muni.Pwr Elec. Ut. Comm."
+      },
+      {
+       "url": "https://www.mpua.org/page/buildingmopower",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "MPUA Building MO Power page. The Northeast Project has a Fulton energy center with one Titan 130 and a Hannibal energy center with four Titan 350 generators. The December 2026 update for Hannibal says: Land acquisition is complete, and the onsite construction schedule and commercial-operation target remain contingent on the power-generation-module decision."
+      },
+      {
+       "url": "https://www.solarturbines.com/en_US/products/power-generation-packages/titan-350-38mw.html",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Solar Turbines product page for the Titan 350 power generation package, which is rated 38 MW."
+      }
+     ],
+     "not_found": {
+      "Start year": "Searched the MPUA page, the EIA-860M file and the MISO queue listing; only units 1 and 2 have a planned year (2029, EIA) and none gives a year for this unit."
+     },
+     "researcher_notes": "Unit 3 is one of four Titan 350 generators the MPUA page says the Hannibal Energy Center will have. A Titan 350 is rated 38 MW (Solar Turbines page). The EIA-860M file lists only two 38 MW units (UNIT1 and UNIT2, planned 2029, Planned sheet, plant 69869), and the page says the design depends on a pending decision on the power generation module, so the unit count may change."
+    },
+    {
+     "unit_name": "4",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "38.0",
+      "Equipment Manufacturer/Model": "Solar Turbines Titan 350"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.mpua.org/page/buildingmopower"
+      ],
+      "Capacity Data Source": [
+       "https://www.solarturbines.com/en_US/products/power-generation-packages/titan-350-38mw.html",
+       "https://www.mpua.org/page/buildingmopower"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.mpua.org/page/buildingmopower"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://www.mpua.org/page/buildingmopower"
+      ]
+     },
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "December",
+       "sources": [
+        "https://www.mpua.org/page/buildingmopower"
+       ]
+      }
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "EIA-860M file for October 2026, sheet Planned, plant ID 69869 Hannibal Energy Center, Marion County: UNIT1 and UNIT2, 38 MW each, natural gas fired combustion turbine, planned for installation but regulatory approvals not initiated, planned 2029, owner Missouri Jnt Muni.Pwr Elec. Ut. Comm."
+      },
+      {
+       "url": "https://www.mpua.org/page/buildingmopower",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "MPUA Building MO Power page. The Northeast Project has a Fulton energy center with one Titan 130 and a Hannibal energy center with four Titan 350 generators. The December 2026 update for Hannibal says: Land acquisition is complete, and the onsite construction schedule and commercial-operation target remain contingent on the power-generation-module decision."
+      },
+      {
+       "url": "https://www.solarturbines.com/en_US/products/power-generation-packages/titan-350-38mw.html",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Solar Turbines product page for the Titan 350 power generation package, which is rated 38 MW."
+      }
+     ],
+     "not_found": {
+      "Start year": "Searched the MPUA page, the EIA-860M file and the MISO queue listing; only units 1 and 2 have a planned year (2029, EIA) and none gives a year for this unit."
+     },
+     "researcher_notes": "Unit 4 is one of four Titan 350 generators the MPUA page says the Hannibal Energy Center will have. A Titan 350 is rated 38 MW (Solar Turbines page). The EIA-860M file lists only two 38 MW units (UNIT1 and UNIT2, planned 2029, Planned sheet, plant 69869), and the page says the design depends on a pending decision on the power generation module, so the unit count may change."
+    }
+   ],
+   "record_id": "us-mo:new:hannibal-energy-center"
+  },
+  {
+   "plant_name": "Columbia Energy Center",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Missouri",
+    "Local area (taluk, county)": "Boone",
+    "City": "Columbia",
+    "Latitude": "39.0192",
+    "Longitude": "-92.2629",
+    "Location accuracy": "approximate",
+    "Owner(s)": "City of Columbia [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=39.0192,-92.2629"
+    ],
+    "Owners Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "links": [
+     "https://www.como.gov/Council/Minutes/documents/2009_sep18_worksession_presentation2.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.google.com/maps?q=39.0192,-92.2629",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Google Maps pin at 39.0192, -92.2629, the EIA-860M latitude and longitude for Columbia Energy Center (4902 Peabody Road area)."
+    },
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "EIA-860M file for October 2026, sheet Operating, plant ID 55447 Columbia Energy Center, Boone County, owner City of Columbia: generators CT01, CT02, CT03 and CT04, 40.7 MW nameplate each, natural gas fired combustion turbine, operating, operating since June or July 2001."
+    },
+    {
+     "url": "https://www.como.gov/Council/Minutes/documents/2009_sep18_worksession_presentation2.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "City of Columbia council work session presentation of September 18, 2009: Columbia Energy Center consists of four simple cycle combustion turbines, 144 MW net, located within Columbia city limits, run only about 400 hours since installation in 2001."
+    }
+   ],
+   "tier": "medium",
+   "checks": [],
+   "irp": false,
+   "milestones": [],
+   "not_found": {},
+   "researcher_notes": "Columbia Energy Center is a four turbine gas peaking plant owned by the City of Columbia (Columbia Water and Light) that GEM does not hold. The EIA-860M file lists four 40.7 MW turbines, 162.8 MW in all, operating since 2001, and a 2009 city presentation describes four simple cycle turbines of 144 MW net. Each turbine is under 50 MW, so this is staged under the rule that a set of gas turbines at one plant is summed. The 2009 presentation says Ameren Missouri then owned the plant and the city bought it in steps; EIA now names the City of Columbia as owner. The Department of Natural Resources lists an operating permit application for site 019-0105 pending since August 2025. The turbine model was not found.",
+   "action": "Create the Columbia Energy Center plant in Boone County, Missouri, with the four unit rows below.",
+   "units": [
+    {
+     "unit_name": "CT01",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "40.7",
+      "Start year": "2001"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.como.gov/Council/Minutes/documents/2009_sep18_worksession_presentation2.pdf"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2001",
+       "period": "July",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "EIA-860M file for October 2026, sheet Operating, plant ID 55447 Columbia Energy Center, Boone County, owner City of Columbia: generators CT01, CT02, CT03 and CT04, 40.7 MW nameplate each, natural gas fired combustion turbine, operating, operating since June or July 2001."
+      },
+      {
+       "url": "https://www.como.gov/Council/Minutes/documents/2009_sep18_worksession_presentation2.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "City of Columbia council work session presentation of September 18, 2009: Columbia Energy Center consists of four simple cycle combustion turbines, 144 MW net, located within Columbia city limits, run only about 400 hours since installation in 2001."
+      }
+     ],
+     "researcher_notes": "Operating combustion turbine CT01. Capacity and start year are the EIA-860M nameplate and operating date on the Operating sheet, row for generator CT01. The 2009 city presentation says the plant is four simple cycle combustion turbines."
+    },
+    {
+     "unit_name": "CT02",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "40.7",
+      "Start year": "2001"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.como.gov/Council/Minutes/documents/2009_sep18_worksession_presentation2.pdf"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2001",
+       "period": "July",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "EIA-860M file for October 2026, sheet Operating, plant ID 55447 Columbia Energy Center, Boone County, owner City of Columbia: generators CT01, CT02, CT03 and CT04, 40.7 MW nameplate each, natural gas fired combustion turbine, operating, operating since June or July 2001."
+      },
+      {
+       "url": "https://www.como.gov/Council/Minutes/documents/2009_sep18_worksession_presentation2.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "City of Columbia council work session presentation of September 18, 2009: Columbia Energy Center consists of four simple cycle combustion turbines, 144 MW net, located within Columbia city limits, run only about 400 hours since installation in 2001."
+      }
+     ],
+     "researcher_notes": "Operating combustion turbine CT02. Capacity and start year are the EIA-860M nameplate and operating date on the Operating sheet, row for generator CT02. The 2009 city presentation says the plant is four simple cycle combustion turbines."
+    },
+    {
+     "unit_name": "CT03",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "40.7",
+      "Start year": "2001"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.como.gov/Council/Minutes/documents/2009_sep18_worksession_presentation2.pdf"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2001",
+       "period": "June",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "EIA-860M file for October 2026, sheet Operating, plant ID 55447 Columbia Energy Center, Boone County, owner City of Columbia: generators CT01, CT02, CT03 and CT04, 40.7 MW nameplate each, natural gas fired combustion turbine, operating, operating since June or July 2001."
+      },
+      {
+       "url": "https://www.como.gov/Council/Minutes/documents/2009_sep18_worksession_presentation2.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "City of Columbia council work session presentation of September 18, 2009: Columbia Energy Center consists of four simple cycle combustion turbines, 144 MW net, located within Columbia city limits, run only about 400 hours since installation in 2001."
+      }
+     ],
+     "researcher_notes": "Operating combustion turbine CT03. Capacity and start year are the EIA-860M nameplate and operating date on the Operating sheet, row for generator CT03. The 2009 city presentation says the plant is four simple cycle combustion turbines."
+    },
+    {
+     "unit_name": "CT04",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "40.7",
+      "Start year": "2001"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.como.gov/Council/Minutes/documents/2009_sep18_worksession_presentation2.pdf"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2001",
+       "period": "July",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "EIA-860M file for October 2026, sheet Operating, plant ID 55447 Columbia Energy Center, Boone County, owner City of Columbia: generators CT01, CT02, CT03 and CT04, 40.7 MW nameplate each, natural gas fired combustion turbine, operating, operating since June or July 2001."
+      },
+      {
+       "url": "https://www.como.gov/Council/Minutes/documents/2009_sep18_worksession_presentation2.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "City of Columbia council work session presentation of September 18, 2009: Columbia Energy Center consists of four simple cycle combustion turbines, 144 MW net, located within Columbia city limits, run only about 400 hours since installation in 2001."
+      }
+     ],
+     "researcher_notes": "Operating combustion turbine CT04. Capacity and start year are the EIA-860M nameplate and operating date on the Operating sheet, row for generator CT04. The 2009 city presentation says the plant is four simple cycle combustion turbines."
+    }
+   ],
+   "record_id": "us-mo:new:columbia-energy-center"
+  },
+  {
+   "plant_name": "Chillicothe power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Missouri",
+    "Local area (taluk, county)": "Livingston",
+    "City": "Chillicothe",
+    "Latitude": "39.783388",
+    "Longitude": "-93.56411",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Chillicothe Municipal Utilities [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=39.783388,-93.56411"
+    ],
+    "Owners Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "links": [
+     "https://www.publicpower.org/periodical/article/missouris-chillicothe-municipal-utilities-brings-twin-turbine-electric-generating-unit-back-online"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.google.com/maps?q=39.783388,-93.56411",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Google Maps pin at 39.783388, -93.56411, the EIA-860M latitude and longitude for the Chillicothe plant (1611 Waterworks Road)."
+    },
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "EIA-860M file for October 2026, sheet Operating, plant ID 2122 Chillicothe, Livingston County, owner Chillicothe Municipal Utils (MO): generators GT1 and GT2, 40 MW each, natural gas fired combustion turbine, operating since June 1986. Also five 2 MW oil engines D1 to D5, 2003."
+    },
+    {
+     "url": "https://www.publicpower.org/periodical/article/missouris-chillicothe-municipal-utilities-brings-twin-turbine-electric-generating-unit-back-online",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "American Public Power Association article on Chillicothe Municipal Utilities returning a 40 megawatt gas-fired dual fuel twin turbine generating unit to service."
+    }
+   ],
+   "tier": "medium",
+   "checks": [],
+   "irp": false,
+   "milestones": [],
+   "not_found": {},
+   "researcher_notes": "Chillicothe Municipal Utilities runs two 40 MW gas turbines, 80 MW in all, operating since 1986 (EIA-860M Operating sheet, plant 2122, rows GT1 and GT2), plus five 2 MW oil engines from 2003 that are left out because they add only 10 MW. The American Public Power Association article describes the twin turbine unit as dual fuel. Each turbine is under 50 MW, so this is staged under the rule that a set of gas turbines at one plant is summed. The plant is not in GEM. The turbine model was not found.",
+   "action": "Create the Chillicothe power station plant in Livingston County, Missouri, with the two unit rows below.",
+   "units": [
+    {
+     "unit_name": "GT1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "40.0",
+      "Start year": "1986"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "1986",
+       "period": "June",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "EIA-860M file for October 2026, sheet Operating, plant ID 2122 Chillicothe, Livingston County, owner Chillicothe Municipal Utils (MO): generators GT1 and GT2, 40 MW each, natural gas fired combustion turbine, operating since June 1986. Also five 2 MW oil engines D1 to D5, 2003."
+      }
+     ],
+     "researcher_notes": "Operating gas turbine GT1. Capacity, fuel and start year are on the EIA-860M Operating sheet, row for generator GT1, plant 2122. The American Public Power Association article calls the pair a dual fuel twin turbine unit, but names no second fuel."
+    },
+    {
+     "unit_name": "GT2",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "40.0",
+      "Start year": "1986"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "1986",
+       "period": "June",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "EIA-860M file for October 2026, sheet Operating, plant ID 2122 Chillicothe, Livingston County, owner Chillicothe Municipal Utils (MO): generators GT1 and GT2, 40 MW each, natural gas fired combustion turbine, operating since June 1986. Also five 2 MW oil engines D1 to D5, 2003."
+      }
+     ],
+     "researcher_notes": "Operating gas turbine GT2. Capacity, fuel and start year are on the EIA-860M Operating sheet, row for generator GT2, plant 2122. The American Public Power Association article calls the pair a dual fuel twin turbine unit, but names no second fuel."
+    }
+   ],
+   "record_id": "us-mo:new:chillicothe-power-station"
+  },
+  {
+   "plant_name": "Unionville power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Missouri",
+    "Local area (taluk, county)": "Putnam",
+    "City": "Unionville",
+    "Latitude": "40.459344",
+    "Longitude": "-93.02183",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Associated Electric Cooperative Inc [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=40.459344,-93.02183"
+    ],
+    "Owners Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "links": [
+     "https://www.gridinfo.com/plant/unionville/6563"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.google.com/maps?q=40.459344,-93.02183",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Google Maps pin at 40.459344, -93.02183, the EIA-860M latitude and longitude for the Unionville plant."
+    },
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "EIA-860M file for October 2026, sheet Operating, plant ID 6563 Unionville, Putnam County, owner Associated Electric Coop, Inc: generators 1 and 2, 26.6 MW nameplate each, petroleum liquids (distillate fuel oil), prime mover gas turbine, operating since June 1976."
+    },
+    {
+     "url": "https://www.gridinfo.com/plant/unionville/6563",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "GridInfo plant page for Unionville, Putnam County, owner Associated Electric Cooperative, two generators, petroleum liquids combustion turbine, address 18895 State Highway 5. A lead site that repeats the EIA data."
+    }
+   ],
+   "tier": "medium",
+   "checks": [],
+   "irp": false,
+   "milestones": [],
+   "not_found": {},
+   "researcher_notes": "Associated Electric Cooperative operates two oil-fired gas turbines of 26.6 MW each, 53.2 MW in all, at Unionville in Putnam County, operating since 1976 (EIA-860M Operating sheet, plant 6563, rows 1 and 2). The utility's Part 70 operating permit application for site 171-0015 has been pending since June 2026 at the Department of Natural Resources. Each turbine is under 50 MW, so this is staged under the rule that a set of gas turbines at one plant is summed, and the total only just clears the bar. The plant is not in GEM and runs only a few hours a year. The EIA name is Associated Electric Coop, Inc, which is the existing entity Associated Electric Cooperative Inc.",
+   "action": "Create the Unionville power station plant in Putnam County, Missouri, with the two unit rows below.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil liquids: fuel oil",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "26.6",
+      "Start year": "1976"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "1976",
+       "period": "June",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "EIA-860M file for October 2026, sheet Operating, plant ID 6563 Unionville, Putnam County, owner Associated Electric Coop, Inc: generators 1 and 2, 26.6 MW nameplate each, petroleum liquids (distillate fuel oil), prime mover gas turbine, operating since June 1976."
+      }
+     ],
+     "researcher_notes": "Operating oil-fired gas turbine 1. Capacity, fuel (distillate fuel oil, energy source code DFO), technology (prime mover GT) and start year are on the EIA-860M Operating sheet, row for generator 1, plant 6563."
+    },
+    {
+     "unit_name": "2",
+     "fields": {
+      "Fuel": "fossil liquids: fuel oil",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "26.6",
+      "Start year": "1976"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "1976",
+       "period": "June",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "EIA-860M file for October 2026, sheet Operating, plant ID 6563 Unionville, Putnam County, owner Associated Electric Coop, Inc: generators 1 and 2, 26.6 MW nameplate each, petroleum liquids (distillate fuel oil), prime mover gas turbine, operating since June 1976."
+      }
+     ],
+     "researcher_notes": "Operating oil-fired gas turbine 2. Capacity, fuel (distillate fuel oil, energy source code DFO), technology (prime mover GT) and start year are on the EIA-860M Operating sheet, row for generator 2, plant 6563."
+    }
+   ],
+   "record_id": "us-mo:new:unionville-power-station"
+  }
+ ],
+ "newunits": [],
+ "monitor": [],
+ "qa": [
+  {
+   "gem_plant_id": "",
+   "plant_name": "Columbia Energy Center",
+   "concern_type": "threshold",
+   "question": "Should GEM add the small gas turbine plants at Columbia Energy Center, Chillicothe, Unionville, Marshall and Hannibal when every turbine is under 50 MW but the plant sums to 50 MW or more?",
+   "finding": "The five staged plants have turbines of 23 to 40.7 MW each and plant totals of 53.2 to 162.8 MW. The discovery rules sum engine and aeroderivative sets, and other batches have added sets of Solar Titan turbines on that basis, but the manual's bar is 50 MW per unit.",
+   "recommendation": "If the plants should be added only when one unit reaches 50 MW, drop the five new plant records and keep the answers under the identification follow-up list as below threshold.",
+   "researcher_notes": "EIA plant IDs 55447, 2122, 6563, 69890 and 69869. Each record's notes name the EIA-860M rows with the turbine sizes. Higginsville (2131), Columbia (2123) and the University of Missouri plant (50969) have one turbine or mixed small units and were not staged.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "EIA-860M file for October 2026, Operating and Planned sheets; rows for plants 55447, 2122, 6563, 69890 and 69869 give the turbine sizes."
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "sources": {
+   "efis-cases": {
+    "status": "searched",
+    "how": "Read the harvested case list (88 electric cases since 2023 plus seeds) in psc_dockets.json and the saved filings under scopes/us-mo/work/psc, then opened EFIS case pages and documents through the fetch ladder (cf_clearance cookie works).",
+    "found": "All 57 generation cases that match no GEM plant were settled. Fuel cell case EA-2027-0113 (notice of intended filing, 500 MW of Ameren fuel cells in the plan) is out of scope as fuel cells do not burn the gas. Evergy Missouri West gas notice EA-2026-0155 closed June 23, 2026 with no application and its gas plant is Mullin Creek under EA-2026-0154. The rest are renewable and battery certificates, transmission, resource plan updates, special planning issue cases, decommissioning and large load tariff cases with no gas plant. Buchanan Bluffs unit 2 is settled as already in GEM: EA-2026-0343 asks for a certificate for a 710 MW combined cycle unit 2 in Buchanan County.",
+    "read": [
+     "batches/us-mo/harvest/psc_dockets.json",
+     "https://efis.psc.mo.gov/Document/Display/892454",
+     "https://efis.psc.mo.gov/Document/Display/893992",
+     "https://efis.psc.mo.gov/Document/Display/860798",
+     "https://efis.psc.mo.gov/Document/Display/863072"
+    ],
+    "date": "2026-12-10"
+   },
+   "efis-docket": {
+    "status": "searched",
+    "how": "Opened docket sheets and filing pages for EA-2027-0113, EA-2026-0155, EA-2026-0343, EA-2025-0344 and EO-2027-0098 through the fetch ladder.",
+    "found": "Docket sheet pages load with the clearance cookie and list each filing with its document address.",
+    "read": [
+     "https://efis.psc.mo.gov/Case/Display/109873",
+     "https://efis.psc.mo.gov/Case/Display/109559"
+    ],
+    "date": "2026-12-10"
+   },
+   "efis-filed-pdf": {
+    "status": "searched",
+    "how": "Opened filed documents 860798, 863072, 880163, 891848, 892454 and 893992 as text.",
+    "found": "Public attachments open as text through the fetch ladder; none needed a sign-in.",
+    "read": [
+     "https://efis.psc.mo.gov/Document/Display/891848",
+     "https://efis.psc.mo.gov/Document/Display/892454"
+    ],
+    "date": "2026-12-10"
+   },
+   "queues-miso": {
+    "status": "searched",
+    "how": "Downloaded the MISO open JSON (4,124 requests) again and read the harvest queues.json; checked each of the 26 Missouri requests that show no fuel against the MISO row, the interconnection.fyi page, Ameren's 2026 resource plan and the commission cases.",
+    "found": "Of 26 hidden-fuel and gas requests: J4253 is the Hannibal plant (add), J3996 and J4241 are West Alton, R1047 is Castle Bluff, J4335 and J4366 are in Minnesota, S1086 is the Ringer Solar plant, and 18 stay fuel not published with the reason on each.",
+    "read": [
+     "https://www.misoenergy.org/api/giqueue/getprojects",
+     "batches/us-mo/harvest/queues.json",
+     "https://www.interconnection.fyi/project/miso-e0060"
+    ],
+    "date": "2026-12-10"
+   },
+   "queues-spp": {
+    "status": "searched",
+    "how": "Downloaded the SPP active request CSV (updated December 9, 2026) again and read the harvest queues.json for all gas, thermal and fuel-not-shown Missouri rows.",
+    "found": "15 gas or thermal rows: Blue Valley, McCartney, State Line, Empire energy center and Mullin Creek rows are already in GEM; the two ASGI rows at the Marshall Miami substation are the Marshall Energy Center (add); three rows under 50 MW are below threshold.",
+    "read": [
+     "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+     "batches/us-mo/harvest/queues.json"
+    ],
+    "date": "2026-12-10"
+   },
+   "local-planning-records": {
+    "status": "searched",
+    "how": "Read batches/us-mo/harvest/local_records.md in full and searched it for power plant words; opened Johnson County's CivicPlus Agenda Center and searched 222 commission agendas for turbine, power plant, generating station, data center, Evergy and natural gas; looked for the official sites of Clinton, Audrain, Dunklin, Nodaway and Pike counties.",
+    "found": "No local record names a gas plant GEM lacks. The Joplin leads named Facebook are the social media link in the page footer, not a company. The St. Charles tour of the Sioux plant is the West Alton lead GEM holds. Johnson County agendas mention Holden only as a street name. Clinton County's real site is clintoncomo.org, which posts no agendas or minutes; Audrain and Dunklin post none either; Nodaway and Pike sites are economic development pages.",
+    "read": [
+     "batches/us-mo/harvest/local_records.md",
+     "https://jocomo.gov/agendacenter",
+     "https://clintoncomo.org/government/courthouse/commissioners/",
+     "https://audraincounty.org/county-commission",
+     "https://dunklincounty.gov/commission/"
+    ],
+    "date": "2026-12-10",
+    "access": "Stoddard, Randolph, Montgomery and Nodaway county commission records and the St. Louis Board of Aldermen have no posted agendas that opened; a person must ask each clerk. Routes tried are in the access ledger."
+   },
+   "local-legistar-api": {
+    "status": "searched",
+    "how": "Read the harvested Legistar results (Kansas City, Lee's Summit, Jackson County) in local_records.md.",
+    "found": "No power plant lead beyond the plants GEM already holds; data center items belong to the data center task.",
+    "read": [
+     "batches/us-mo/harvest/local_records.md"
+    ],
+    "date": "2026-12-10"
+   },
+   "local-civicclerk-api": {
+    "status": "searched",
+    "how": "Read the harvested Springfield CivicClerk results in local_records.md.",
+    "found": "Springfield council items are about its data center ordinance; no new power plant.",
+    "read": [
+     "batches/us-mo/harvest/local_records.md"
+    ],
+    "date": "2026-12-10"
+   },
+   "local-agenda-center": {
+    "status": "searched",
+    "how": "Read the harvested Agenda Center results (St. Charles, Jefferson, St. Joseph, Cass, Cole) in local_records.md and opened Johnson County's Agenda Center the same way.",
+    "found": "No power plant lead beyond the plants GEM holds. St. Charles County passed a temporary data center moratorium in July 2026.",
+    "read": [
+     "batches/us-mo/harvest/local_records.md",
+     "https://jocomo.gov/agendacenter"
+    ],
+    "date": "2026-12-10"
+   },
+   "jeffco-data-center": {
+    "status": "searched",
+    "how": "Read the harvested Jefferson County pages in local_records.md.",
+    "found": "Four meetings read; Big Hollow is already in GEM. Data center items belong to the data center task.",
+    "read": [
+     "batches/us-mo/harvest/local_records.md"
+    ],
+    "date": "2026-12-10"
+   },
+   "mpua-building-mo-power": {
+    "status": "searched",
+    "how": "Fetched the page through the fetch ladder and read it in full.",
+    "found": "Marshall Energy Center (four turbines, under construction), the Fulton Energy Center (one Titan 130, about 16.5 MW, groundbreaking June 10, 2026, under the bar and not on the EIA list) and the Hannibal Energy Center (four Titan 350, land bought) are described. Marshall and Hannibal are staged as adds; the City Utilities and Kelson Central Missouri items are for the plans task.",
+    "read": [
+     "https://www.mpua.org/page/buildingmopower"
+    ],
+    "date": "2026-12-10"
+   },
+   "aeci-new-gas": {
+    "status": "searched",
+    "how": "Read the searches and the Associated Electric pages named in the access ledger; Turney is already in GEM as Turney Energy Center power station.",
+    "found": "Turney is held. AECI's Unionville oil turbines (EIA plant 6563) are staged as an add.",
+    "read": [
+     "https://www.aeci.org/new-gas-generation",
+     "https://www.aeci.org/turneyenergycenter"
+    ],
+    "date": "2026-12-10"
+   },
+   "mjmeuc-site": {
+    "status": "blocked",
+    "how": "Tried mjmeuc.com and the Missouri Public Utility Alliance mirror pages.",
+    "found": "mjmeuc.com does not resolve; the MPUA Building MO Power page carries the same projects and was used instead.",
+    "read": [
+     "https://www.mpua.org/page/buildingmopower"
+    ],
+    "date": "2026-12-10",
+    "access": "mjmeuc.com gave no DNS answer on either spelling; Wayback holds no copy; the MPUA page and the Department of Natural Resources permit for the Marshall plant carry the same facts."
+   }
+  },
+  "queues": {
+   "MISO S1197": {
+    "decision": "fuel_not_published",
+    "evidence": "Surplus-type request in Scott County at the Bullion 161 kV substation, queued October 28, 2026, no size shown, in service January 2028 (MISO download, row S1197). The MISO queue download shows this request with no fuel and no study details. Ameren Missouri's 2026 resource plan (chapter 10, strategy selection) adds gas turbines and combined cycle plants but names no site that fits this request, and no Missouri Public Service Commission case or air permit names it. It cannot be tied to a gas or oil project.",
+    "urls": [
+     "https://www.misoenergy.org/api/giqueue/getprojects",
+     "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+    ]
+   },
+   "MISO S1198": {
+    "decision": "fuel_not_published",
+    "evidence": "Surplus-type request in Scott County at the Bullion 161 kV substation, queued October 5, 2026, no size shown, in service January 2028 (MISO download, row S1198). The MISO queue download shows this request with no fuel and no study details. Ameren Missouri's 2026 resource plan (chapter 10, strategy selection) adds gas turbines and combined cycle plants but names no site that fits this request, and no Missouri Public Service Commission case or air permit names it. It cannot be tied to a gas or oil project.",
+    "urls": [
+     "https://www.misoenergy.org/api/giqueue/getprojects",
+     "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+    ]
+   },
+   "MISO S1186": {
+    "decision": "fuel_not_published",
+    "evidence": "Request queued May 27, 2026 with no county, size or point shown, in service January 2028 (row S1186). The MISO queue download shows this request with no fuel and no study details. Ameren Missouri's 2026 resource plan (chapter 10, strategy selection) adds gas turbines and combined cycle plants but names no site that fits this request, and no Missouri Public Service Commission case or air permit names it. It cannot be tied to a gas or oil project.",
+    "urls": [
+     "https://www.misoenergy.org/api/giqueue/getprojects",
+     "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+    ]
+   },
+   "MISO S1189": {
+    "decision": "fuel_not_published",
+    "evidence": "Request queued June 2, 2026 with no county, size or point shown, in service November 2028 (row S1189). The MISO queue download shows this request with no fuel and no study details. Ameren Missouri's 2026 resource plan (chapter 10, strategy selection) adds gas turbines and combined cycle plants but names no site that fits this request, and no Missouri Public Service Commission case or air permit names it. It cannot be tied to a gas or oil project.",
+    "urls": [
+     "https://www.misoenergy.org/api/giqueue/getprojects",
+     "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+    ]
+   },
+   "MISO S1191": {
+    "decision": "fuel_not_published",
+    "evidence": "Request queued July 10, 2026 with no county, size or point shown, in service October 2029 (row S1191). The MISO queue download shows this request with no fuel and no study details. Ameren Missouri's 2026 resource plan (chapter 10, strategy selection) adds gas turbines and combined cycle plants but names no site that fits this request, and no Missouri Public Service Commission case or air permit names it. It cannot be tied to a gas or oil project.",
+    "urls": [
+     "https://www.misoenergy.org/api/giqueue/getprojects",
+     "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+    ]
+   },
+   "MISO S1152": {
+    "decision": "fuel_not_published",
+    "evidence": "Request queued April 15, 2026 with no county, size or point shown, in service July 2028 (row S1152). The MISO queue download shows this request with no fuel and no study details. Ameren Missouri's 2026 resource plan (chapter 10, strategy selection) adds gas turbines and combined cycle plants but names no site that fits this request, and no Missouri Public Service Commission case or air permit names it. It cannot be tied to a gas or oil project.",
+    "urls": [
+     "https://www.misoenergy.org/api/giqueue/getprojects",
+     "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+    ]
+   },
+   "MISO S1091": {
+    "decision": "fuel_not_published",
+    "evidence": "Request in Cape Girardeau County at the Adna 345 kV substation, queued February 19, 2025, no size shown, in service June 2026 (row S1091). The MISO queue download shows this request with no fuel and no study details. Ameren Missouri's 2026 resource plan (chapter 10, strategy selection) adds gas turbines and combined cycle plants but names no site that fits this request, and no Missouri Public Service Commission case or air permit names it. It cannot be tied to a gas or oil project.",
+    "urls": [
+     "https://www.misoenergy.org/api/giqueue/getprojects",
+     "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+    ]
+   },
+   "MISO J4497": {
+    "decision": "fuel_not_published",
+    "evidence": "300 MW request in Sullivan County, queued September 8, 2026, in service July 1, 2029, study cycle DPP-2026 (row J4497). The plan's 300 MW simple cycle turbine addition for 2029 has no site yet, so this could be it, but nothing says so. The MISO queue download shows this request with no fuel and no study details. Ameren Missouri's 2026 resource plan (chapter 10, strategy selection) adds gas turbines and combined cycle plants but names no site that fits this request, and no Missouri Public Service Commission case or air permit names it. It cannot be tied to a gas or oil project.",
+    "urls": [
+     "https://www.misoenergy.org/api/giqueue/getprojects",
+     "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+    ]
+   },
+   "MISO J4488": {
+    "decision": "fuel_not_published",
+    "evidence": "500 MW request queued September 10, 2026, in service June 2030, study cycle DPP-2026 (row J4488). The MISO queue download shows this request with no fuel and no study details. Ameren Missouri's 2026 resource plan (chapter 10, strategy selection) adds gas turbines and combined cycle plants but names no site that fits this request, and no Missouri Public Service Commission case or air permit names it. It cannot be tied to a gas or oil project.",
+    "urls": [
+     "https://www.misoenergy.org/api/giqueue/getprojects",
+     "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+    ]
+   },
+   "MISO J4464": {
+    "decision": "fuel_not_published",
+    "evidence": "600 MW request queued September 9, 2026, in service May 31, 2029, study cycle DPP-2026 (row J4464). The interconnection.fyi page for it also shows no fuel. The MISO queue download shows this request with no fuel and no study details. Ameren Missouri's 2026 resource plan (chapter 10, strategy selection) adds gas turbines and combined cycle plants but names no site that fits this request, and no Missouri Public Service Commission case or air permit names it. It cannot be tied to a gas or oil project.",
+    "urls": [
+     "https://www.misoenergy.org/api/giqueue/getprojects",
+     "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+    ]
+   },
+   "MISO J4264": {
+    "decision": "fuel_not_published",
+    "evidence": "1,000 MW request queued August 20, 2026, in service June 2031, study cycle DPP-2026 (row J4264). The MISO queue download shows this request with no fuel and no study details. Ameren Missouri's 2026 resource plan (chapter 10, strategy selection) adds gas turbines and combined cycle plants but names no site that fits this request, and no Missouri Public Service Commission case or air permit names it. It cannot be tied to a gas or oil project.",
+    "urls": [
+     "https://www.misoenergy.org/api/giqueue/getprojects",
+     "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+    ]
+   },
+   "MISO J4487": {
+    "decision": "fuel_not_published",
+    "evidence": "300 MW request queued September 12, 2026, in service August 2031, study cycle DPP-2026 (row J4487). The MISO queue download shows this request with no fuel and no study details. Ameren Missouri's 2026 resource plan (chapter 10, strategy selection) adds gas turbines and combined cycle plants but names no site that fits this request, and no Missouri Public Service Commission case or air permit names it. It cannot be tied to a gas or oil project.",
+    "urls": [
+     "https://www.misoenergy.org/api/giqueue/getprojects",
+     "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+    ]
+   },
+   "MISO S1155": {
+    "decision": "fuel_not_published",
+    "evidence": "200 MW request queued March 13, 2026, in service May 2028, state Missouri, no point shown (row S1155). The MISO queue download shows this request with no fuel and no study details. Ameren Missouri's 2026 resource plan (chapter 10, strategy selection) adds gas turbines and combined cycle plants but names no site that fits this request, and no Missouri Public Service Commission case or air permit names it. It cannot be tied to a gas or oil project.",
+    "urls": [
+     "https://www.misoenergy.org/api/giqueue/getprojects",
+     "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+    ]
+   },
+   "MISO J4469": {
+    "decision": "fuel_not_published",
+    "evidence": "89 MW request queued September 8, 2026 with an in service date of December 19, 1984, which is a data error (row J4469). The MISO queue download shows this request with no fuel and no study details. Ameren Missouri's 2026 resource plan (chapter 10, strategy selection) adds gas turbines and combined cycle plants but names no site that fits this request, and no Missouri Public Service Commission case or air permit names it. It cannot be tied to a gas or oil project.",
+    "urls": [
+     "https://www.misoenergy.org/api/giqueue/getprojects",
+     "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+    ]
+   },
+   "MISO J1488": {
+    "decision": "fuel_not_published",
+    "evidence": "500 MW request at a tap on the McCredie to Montgomery 345 kV line in Randolph County, study cycle DPP-2019, status Done, in service March 2024 (row J1488). The harvest matched it to the Amazon New Florence plant only because of the word Montgomery in the line name; a backup diesel fleet needs no 345 kV generator request, and the point is in Randolph County, not Montgomery County. The MISO queue download shows this request with no fuel and no study details. Ameren Missouri's 2026 resource plan (chapter 10, strategy selection) adds gas turbines and combined cycle plants but names no site that fits this request, and no Missouri Public Service Commission case or air permit names it. It cannot be tied to a gas or oil project.",
+    "urls": [
+     "https://www.misoenergy.org/api/giqueue/getprojects",
+     "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+    ]
+   },
+   "MISO J1490": {
+    "decision": "fuel_not_published",
+    "evidence": "1,000 MW request at a tap on the McCredie to Montgomery 345 kV line in Randolph County, study cycle DPP-2019, status Done, in service March 2024 (row J1490). The harvest matched it to the Amazon New Florence plant only because of the word Montgomery in the line name; it is not that site. The MISO queue download shows this request with no fuel and no study details. Ameren Missouri's 2026 resource plan (chapter 10, strategy selection) adds gas turbines and combined cycle plants but names no site that fits this request, and no Missouri Public Service Commission case or air permit names it. It cannot be tied to a gas or oil project.",
+    "urls": [
+     "https://www.misoenergy.org/api/giqueue/getprojects",
+     "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+    ]
+   },
+   "MISO R1057": {
+    "decision": "fuel_not_published",
+    "evidence": "Replacement request at the Rush Island 345 kV switchyard in Jefferson County, status Done, no size (row R1057). Ameren's plan says Big Hollow, the 800 MW simple cycle plant GEM holds as Big Hollow Energy Center, is built on the former Rush Island site, so this is probably an old-plant connection change, but the queue gives no fuel or size. The MISO queue download shows this request with no fuel and no study details. Ameren Missouri's 2026 resource plan (chapter 10, strategy selection) adds gas turbines and combined cycle plants but names no site that fits this request, and no Missouri Public Service Commission case or air permit names it. It cannot be tied to a gas or oil project.",
+    "urls": [
+     "https://www.misoenergy.org/api/giqueue/getprojects",
+     "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+    ]
+   },
+   "MISO R1058": {
+    "decision": "fuel_not_published",
+    "evidence": "Replacement request at the Rush Island 345 kV switchyard in Jefferson County, status Done, no size (row R1058). Ameren's plan says Big Hollow is built on the former Rush Island site, so this is probably an old-plant connection change. The MISO queue download shows this request with no fuel and no study details. Ameren Missouri's 2026 resource plan (chapter 10, strategy selection) adds gas turbines and combined cycle plants but names no site that fits this request, and no Missouri Public Service Commission case or air permit names it. It cannot be tied to a gas or oil project.",
+    "urls": [
+     "https://www.misoenergy.org/api/giqueue/getprojects",
+     "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+    ]
+   },
+   "MISO R1059": {
+    "decision": "fuel_not_published",
+    "evidence": "98.8 MW replacement request at the Meramec 138 kV switchyard in St. Louis County, status Done, in service December 31, 2025 (row R1059). It sits at the Castle Bluff site, but no document ties this 98.8 MW to a gas unit. The MISO queue download shows this request with no fuel and no study details. Ameren Missouri's 2026 resource plan (chapter 10, strategy selection) adds gas turbines and combined cycle plants but names no site that fits this request, and no Missouri Public Service Commission case or air permit names it. It cannot be tied to a gas or oil project.",
+    "urls": [
+     "https://www.misoenergy.org/api/giqueue/getprojects",
+     "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+    ]
+   },
+   "MISO R1047": {
+    "decision": "already_in_gem",
+    "evidence": "824 MW replacement request at the Meramec 138 kV substation, status Done, in service December 31, 2025 (MISO row R1047). Ameren's 2026 plan, chapter 10, says the 800 MW dual fuel simple cycle plant at Castle Bluff, the site of the former Meramec coal plant, is under construction. GEM holds it as Castle Bluff Energy Center, four units of 848 MW in all.",
+    "urls": [
+     "https://www.misoenergy.org/api/giqueue/getprojects",
+     "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+    ],
+    "plant_id": "L100001023661"
+   },
+   "MISO J4241": {
+    "decision": "already_in_gem",
+    "evidence": "2,220 MW request in St. Charles County at the Sioux 345 kV point, queued May 28, 2026, study cycle DPP-2026 (row J4241). It repeats the size and point of J3996, the 2,220 MW gas combined cycle request for Ameren's West Alton plant, so it is most likely the same project entered again. Ameren's plan, chapter 10, puts 2,100 MW of combined cycle at West Alton, which GEM holds as West Alton Energy Center.",
+    "urls": [
+     "https://www.misoenergy.org/api/giqueue/getprojects",
+     "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+    ],
+    "plant_id": "L100001047876"
+   },
+   "MISO J3996": {
+    "decision": "already_in_gem",
+    "evidence": "2,220 MW gas combined cycle request in St. Charles County at the Sioux point, study cycle DPP-2025, in service January 2030 (MISO row J3996, fuel shown as gas, combined cycle). This is the West Alton combined cycle plant Ameren describes in chapter 10 of its 2026 plan; GEM holds it as West Alton Energy Center, 2,100 MW.",
+    "urls": [
+     "https://www.misoenergy.org/api/giqueue/getprojects",
+     "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+    ],
+    "plant_id": "L100001047876"
+   },
+   "MISO J4335": {
+    "decision": "other_state",
+    "evidence": "343 MW request at the Alexandria to Bison 345 kV point in Clay County, owner Missouri River Energy Services, queued September 3, 2026 (MISO row J4335). Alexandria to Bison is a Minnesota and North Dakota line, Clay County here is Clay County, Minnesota, and the owner is a Minnesota and Dakotas agency. It is not in Missouri.",
+    "urls": [
+     "https://www.misoenergy.org/api/giqueue/getprojects"
+    ]
+   },
+   "MISO J4366": {
+    "decision": "other_state",
+    "evidence": "343 MW request at the Alexandria to Bison 345 kV point in Clay County, owner Missouri River Energy Services, queued September 12, 2026 (MISO row J4366). Alexandria to Bison is a Minnesota and North Dakota line and Clay County here is Clay County, Minnesota. It is not in Missouri.",
+    "urls": [
+     "https://www.misoenergy.org/api/giqueue/getprojects"
+    ]
+   },
+   "MISO S1086": {
+    "decision": "not_gas_or_oil",
+    "evidence": "225 MW surplus request in Stoddard County on the Stoddard to Morley 161 kV line, in service December 2026 (MISO row S1086). Ameren Missouri's certificate application for the Vanduser switching station says the Ringer Solar project, MISO J1034, is a 225 MW solar plant in Stoddard County connecting on the Morley to Stoddard line (application, paragraphs 8 and 9). The size and place match, so this is solar.",
+    "urls": [
+     "https://www.misoenergy.org/api/giqueue/getprojects",
+     "https://efis.psc.mo.gov/Document/Display/863072"
+    ]
+   },
+   "SPP GEN-2025-SR18": {
+    "decision": "already_in_gem",
+    "evidence": "50 MW surplus thermal request by Independence Power and Light at the Blue Valley 161 kV substation, interconnection agreement signed, in service November 2029 (SPP active list, row GEN-2025-SR18). It is an added output at the Blue Valley plant, which GEM holds as Blue Valley Power Plant.",
+    "urls": [
+     "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+    ],
+    "plant_id": "L100000104014"
+   },
+   "SPP GEN-2024-207": {
+    "decision": "already_in_gem",
+    "evidence": "778.6 MW gas request by the City of Independence at the Blue Valley to Blumil 161 kV line, in service May 2029 (row GEN-2024-207). It matches the 850 MW phase II unit GEM holds at Blue Valley Power Plant; the two figures differ by the summer and winter rating.",
+    "urls": [
+     "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+    ],
+    "plant_id": "L100000104014"
+   },
+   "SPP GEN-2024-206": {
+    "decision": "already_in_gem",
+    "evidence": "226.3 MW gas request by the City of Independence at Blue Valley 161 kV, in service May 2026 (row GEN-2024-206). It matches phase I, the 267 MW unit GEM holds at Blue Valley Power Plant; the figures differ by rating.",
+    "urls": [
+     "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+    ],
+    "plant_id": "L100000104014"
+   },
+   "SPP GEN-2024-088": {
+    "decision": "already_in_gem",
+    "evidence": "145 MW gas request by Springfield City Utilities at McCartney 161 kV, in service December 2026 (row GEN-2024-088). It is McCartney unit MGS3, 146.7 MW under construction in GEM.",
+    "urls": [
+     "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+    ],
+    "plant_id": "L100000401817"
+   },
+   "SPP GEN-2020-064": {
+    "decision": "already_in_gem",
+    "evidence": "64 MW thermal request by Liberty (EDE) at the Stateline CC 161 kV substation in Joplin, interconnection agreement signed, in service October 2020 (row GEN-2020-064, fuel CT). The point is the State Line combined cycle plant, which GEM holds as State Line Combined Cycle power station. It is a 2020 addition at that plant. No document was found that names a separate new unit.",
+    "urls": [
+     "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+    ],
+    "plant_id": "L100000401555"
+   },
+   "SPP GEN-2001-040": {
+    "decision": "already_in_gem",
+    "evidence": "50 MW combustion turbine request by Liberty at the LaRussell Energy Center 161 kV, commercial operation April 2003 (row GEN-2001-040). The LaRussell Energy Center is the Empire energy center in Jasper County, held in GEM with units 1 to 4.",
+    "urls": [
+     "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+    ],
+    "plant_id": "L100000401905"
+   },
+   "SPP GEN-2001-030": {
+    "decision": "already_in_gem",
+    "evidence": "50 MW combustion turbine request by Liberty at the LaRussell Energy Center 161 kV, commercial operation April 2003 (row GEN-2001-030). It is the second of the two 2003 turbines at the Empire energy center, which GEM holds.",
+    "urls": [
+     "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+    ],
+    "plant_id": "L100000401905"
+   },
+   "SPP ERAS-2025-034": {
+    "decision": "already_in_gem",
+    "evidence": "250 MW combustion turbine request by Liberty at State Line 161 kV, expedited study, in service December 2029 (row ERAS-2025-034). It matches unit 3, 250 MW pre-construction, at State Line Combined Cycle power station in GEM.",
+    "urls": [
+     "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+    ],
+    "plant_id": "L100000401555"
+   },
+   "SPP ERAS-2025-013": {
+    "decision": "already_in_gem",
+    "evidence": "460.2 MW combustion turbine request by Evergy at the Mullin Creek 345 kV substation, expedited study, in service April 2029 (row ERAS-2025-013). It is one of the two Mullin Creek turbines GEM holds at 443 MW each.",
+    "urls": [
+     "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+    ],
+    "plant_id": "L100001042998"
+   },
+   "SPP ERAS-2025-007": {
+    "decision": "already_in_gem",
+    "evidence": "460.2 MW combustion turbine request by Evergy at the Mullin Creek 345 kV substation, expedited study, in service January 2030 (row ERAS-2025-007). It is the second Mullin Creek turbine GEM holds at 443 MW.",
+    "urls": [
+     "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+    ],
+    "plant_id": "L100001042998"
+   },
+   "SPP ASGI-2024-008": {
+    "decision": "add",
+    "evidence": "86 MW gas request by Evergy at the Marshall Miami 161 kV substation, in service April 2028 (row ASGI-2024-008, town shown as Coloumbia, which is the Columbia address of the Missouri Electric Commission). It is phase 2 of Marshall Energy Center, two Titan 350 turbines of 38 MW each (86 MW winter), staged as a new plant.",
+    "urls": [
+     "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+    ],
+    "record_id": "us-mo:new:marshall-energy-center"
+   },
+   "SPP ASGI-2024-007": {
+    "decision": "add",
+    "evidence": "48 MW gas request by Evergy at the Marshall Miami 13.2 kV substation, in service April 2026, Saline County (row ASGI-2024-007). It is phase 1 of Marshall Energy Center, two Titan 250 turbines of 23.1 MW each, staged as a new plant.",
+    "urls": [
+     "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+    ],
+    "record_id": "us-mo:new:marshall-energy-center"
+   },
+   "SPP GEN-2020-061": {
+    "decision": "below_threshold",
+    "evidence": "29 MW gas request by Evergy Missouri West at the Pleasant Hill 345 kV substation, in service 2021 (row GEN-2020-061). It is 29 MW, under the 50 MW bar, and its point is the Pleasant Hill substation near the Dogwood plant.",
+    "urls": [
+     "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+    ]
+   },
+   "SPP GEN-2016-014": {
+    "decision": "below_threshold",
+    "evidence": "10 MW combustion turbine request at the LaRussell Energy Center 161 kV, operating since 2003 (row GEN-2016-014). Under 50 MW and an addition at the Empire energy center GEM already holds.",
+    "urls": [
+     "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+    ]
+   },
+   "SPP GEN-2016-013": {
+    "decision": "below_threshold",
+    "evidence": "10 MW combustion turbine request at the LaRussell Energy Center 161 kV, operating since 2003 (row GEN-2016-013). Under 50 MW and an addition at the Empire energy center GEM already holds.",
+    "urls": [
+     "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+    ]
+   },
+   "MISO J4253": {
+    "decision": "add",
+    "evidence": "86 MW request queued July 30, 2026, in service April 1, 2029, Ameren Missouri as transmission owner, study cycle DPP-2026 (MISO row J4253). The size and date match MISO request E0060, MJMEUC Combustion Turbines, 86 MW at the Hannibal MJMEUC point in Marion County, April 1, 2029 (interconnection.fyi). That is the Missouri Joint Municipal Electric Utility Commission's Hannibal Energy Center, staged as a new plant.",
+    "urls": [
+     "https://www.misoenergy.org/api/giqueue/getprojects",
+     "https://www.interconnection.fyi/project/miso-e0060"
+    ],
+    "record_id": "us-mo:new:hannibal-energy-center"
+   }
+  },
+  "ids_followup": {
+   "2122": {
+    "decision": "add",
+    "evidence": "Two 40 MW gas turbines operating since 1986, 80 MW in all (EIA-860M October 2026, Operating sheet, plant 2122, rows GT1 and GT2). Staged as the new plant Chillicothe power station, record us-mo:new:chillicothe-power-station. The five 2 MW oil engines add only 10 MW and are left out.",
+    "gem_plant_id": ""
+   },
+   "2123": {
+    "decision": "below_threshold",
+    "evidence": "EIA-860M October 2026, Operating sheet, plant 2123 Columbia (MO), the city's Peabody-area municipal plant: one 12.5 MW gas turbine from 1963, one 35 MW gas steam turbine from 1970, and small oil and landfill gas engines of 1 to 2 MW. No unit reaches 50 MW and the mixed units are not a matching set.",
+    "gem_plant_id": ""
+   },
+   "2131": {
+    "decision": "below_threshold",
+    "evidence": "EIA-860M October 2026, Operating sheet, plant 2131 Higginsville: one 40 MW gas turbine from 1996 and small oil engines of 0.8 to 5.5 MW, most out of service. The one turbine is under 50 MW and there is no second gas turbine to sum with it.",
+    "gem_plant_id": ""
+   },
+   "50969": {
+    "decision": "below_threshold",
+    "evidence": "EIA-860M October 2026, plant 50969, the University of Missouri combined heat and power plant: steam turbines of 12.5, 19.8 and 14.5 MW, two 17.3 MW gas turbines, a 9 MW steam turbine under construction for 2027 and small standby oil engines. No unit nears 50 MW and the units are mixed steam and gas turbines, not one set.",
+    "gem_plant_id": ""
+   },
+   "55447": {
+    "decision": "add",
+    "evidence": "Four 40.7 MW gas turbines operating since 2001, 162.8 MW in all (EIA-860M October 2026, Operating sheet, plant 55447, rows CT01 to CT04; 2009 City of Columbia presentation: four simple cycle combustion turbines). Staged as the new plant Columbia Energy Center, record us-mo:new:columbia-energy-center.",
+    "gem_plant_id": ""
+   },
+   "6563": {
+    "decision": "add",
+    "evidence": "Two 26.6 MW oil-fired gas turbines operating since 1976, 53.2 MW in all (EIA-860M October 2026, Operating sheet, plant 6563, rows 1 and 2). Staged as the new plant Unionville power station, record us-mo:new:unionville-power-station.",
+    "gem_plant_id": ""
+   },
+   "69869": {
+    "decision": "add",
+    "evidence": "Four Titan 350 generators planned (Missouri Public Utility Alliance Building MO Power page, December 2026 update; EIA-860M lists two 38 MW units for 2029). Land is bought. Staged as the new plant Hannibal Energy Center, record us-mo:new:hannibal-energy-center.",
+    "gem_plant_id": ""
+   },
+   "69890": {
+    "decision": "add",
+    "evidence": "Four dual fuel Solar Titan turbines, two of about 22 MW and two of about 35 MW, permitted June 26, 2025 and under construction (Department of Natural Resources permit 062025-009; EIA-860M plant 69890). Staged as the new plant Marshall Energy Center, record us-mo:new:marshall-energy-center.",
+    "gem_plant_id": ""
+   }
+  },
+  "data_centers": {},
+  "irp_plans": {},
+  "dedup": {
+   "us-mo:new:marshall-energy-center": {
+    "decision": "not_a_duplicate",
+    "evidence": "No GEM plant in Saline County. The only GEM plant with Marshall Energy Center in a name is the Michigan plants MEC North and MEC South, which are in another state. The nearest Missouri gas plants (Audrain, Nodaway) are over 60 miles away. No other batch record in Saline County."
+   },
+   "us-mo:new:hannibal-energy-center": {
+    "decision": "not_a_duplicate",
+    "evidence": "No GEM plant in Marion County. The nearest GEM plants are in Pike County (Peno Creek, 40 km south) and Audrain. No other batch record in Marion County."
+   },
+   "us-mo:new:columbia-energy-center": {
+    "decision": "not_a_duplicate",
+    "evidence": "No GEM plant in Boone County in the unfiltered export. Nearest are Moreau and Fairgrounds in Cole County, about 50 km away, and Audrain generating station in Audrain County. The EIA plant 2123 Columbia (MO) municipal plant is a different site (EIA coordinates 38.96, -92.32)."
+   },
+   "us-mo:new:chillicothe-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "No GEM plant in Livingston County. Nearest GEM plants are Nodaway power station and Holden, both over 100 km away."
+   },
+   "us-mo:new:unionville-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "No GEM plant in Putnam County. Nearest GEM plants are in Nodaway and Audrain counties, over 100 km away."
+   }
+  }
+ },
+ "source_log": [
+  {
+   "url": "https://www.mpua.org/page/buildingmopower",
+   "used_for": [
+    "Marshall",
+    "Hannibal",
+    "Fulton"
+   ],
+   "outcome": "verified",
+   "note": "Opened through the impersonation step of the fetch ladder."
+  },
+  {
+   "url": "https://efis.psc.mo.gov/Document/Display/892454",
+   "used_for": [
+    "Buchanan Bluffs unit 2"
+   ],
+   "outcome": "verified",
+   "note": "Opened with the clearance cookie."
+  },
+  {
+   "url": "http://mjmeuc.com/",
+   "used_for": [
+    "mjmeuc-site"
+   ],
+   "outcome": "blocked",
+   "note": "No DNS answer on either spelling; see the access ledger."
+  }
+ ]
+}

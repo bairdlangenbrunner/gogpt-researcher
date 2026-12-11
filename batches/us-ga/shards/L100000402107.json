@@ -1,0 +1,91 @@
+{
+ "meta": {
+  "plant_id": "L100000402107",
+  "plant_name": "Wansley Unit 9 power station",
+  "state": "Georgia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T23:48:11-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402187",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 7946, generators CT1 and CT2 (183.6 MW each) and ST1 (226.9 MW), unit code CC1, operating June 2004. All show status Operating and no planned retirement year. So the unit is still operating, and the status is unchanged.\n\nRetirement, mothballing or owner change:\n- None found in that workbook or in the Georgia permit notices read."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://epd.georgia.gov/document/document/pa0923-1a/download"
+     ],
+     "verifications": [
+      {
+       "url": "https://epd.georgia.gov/document/document/pa0923-1a/download",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Open the Georgia Environmental Protection Division public advisory at https://epd.georgia.gov/document/document/pa0923-1a/download. Under Heard County, the entry for Municipal Electric Authority of Georgia, Wansley, application 669109, gives the description of operation as 'Peak Power Generation'.\n\nWhat this means:\n- Peak power is routine grid service at high demand, not standby for an on-site load, so Backup Power stays no.\n- The permit narrative at https://epd.georgia.gov/document/document/tv-669109-narrative/download calls it one combined cycle power block, Power Block Number 9."
+    }
+   },
+   "not_found": [],
+   "notes": "Operating in the EIA table, with no retirement planned. Backup Power stays no."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026, Operating sheet."
+  },
+  {
+   "url": "https://epd.georgia.gov/document/document/pa0923-1a/download",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Georgia EPD notice, Peak Power Generation."
+  },
+  {
+   "url": "https://epd.georgia.gov/document/document/tv-669109-narrative/download",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Title V permit narrative, power block 9."
+  }
+ ]
+}

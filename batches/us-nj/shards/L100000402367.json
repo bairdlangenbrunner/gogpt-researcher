@@ -1,0 +1,110 @@
+{
+ "meta": {
+  "plant_id": "L100000402367",
+  "plant_name": "West Deptford Energy Station",
+  "state": "New Jersey",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T15:59:17-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 5
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402036",
+   "unit_name": "700",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This confirms the unit is still operating.\n\nSource:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx. On the Operating sheet, plant 56963, generators E101, E102 and STG1 each show status '(OP) Operating' and no planned retirement year.\n\nWhat was not found:\n- No retirement, mothballing or deactivation notice. The PJM list of queue entries in the brief shows no deactivation for this plant."
+    },
+    "Capacity (MW)": {
+     "value": "755.0",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The newest EIA table agrees with the current capacity.\n\nSource:\n- EIA-860M October 2026, Operating sheet, plant 56963. E101 shows 225.3 MW, E102 shows 225.3 MW and STG1 shows 304.0 MW. These add to 754.6 MW, which rounds to 755 MW."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Latest Activity"
+   ],
+   "notes": "The unit is operating and nothing suggests a retirement. Backup Power: no document found that states it. The EIA table lists no backup role and the owner pages say nothing on it."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402036",
+   "concern_type": "existence",
+   "question": "Should GEM hold the two terminated West Deptford combined cycle projects, CC2 and CC3?",
+   "finding": "I could not identify what the two terminated rows are. The PJM queue file lists many withdrawn natural gas requests at the Mickleton substation, from 235 MW to 803 MW, but none is 340 MW or 422 MW.",
+   "recommendation": "Leave the tracker as it is. A project cancelled before 2020 is not tracked, and no document shows a live proposal at this site.",
+   "note": "Searches done:\n- The PJM queue file at https://www.pjm.com/pjmfiles/pub/planning/downloads/xml/PlanningQueues.xml , filtered to Gloucester County gas projects. Entries A13, H11, P13, S107, T123 and W4-016 are all withdrawn.\n- A web search for the plant found only the financing news at https://www.lspower.com/news/ls-power-completes-financing-west-deptford-energy-station/ , which describes one 738 MW plant.\n- The Sierra Club list is a reference only and is not cited.",
+   "refs": [
+    "https://www.pjm.com/pjmfiles/pub/planning/downloads/xml/PlanningQueues.xml"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "West Deptford Energy LLC",
+   "role": "owner",
+   "lookup_result": "Existing owner already in the brief at 100 percent. The EIA-860M table lists it as the entity for plant 56963. No change proposed, so no new entity lookup was needed."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Read plant 56963 rows from the downloaded workbook."
+  },
+  {
+   "url": "https://www.pjm.com/pjmfiles/pub/planning/downloads/xml/PlanningQueues.xml",
+   "used_for": [
+    "qa"
+   ],
+   "outcome": "verified",
+   "note": "Queue file searched for Gloucester County gas entries."
+  },
+  {
+   "url": "https://www.lspower.com/news/ls-power-completes-financing-west-deptford-energy-station/",
+   "used_for": [
+    "qa"
+   ],
+   "outcome": "verified",
+   "note": "Financing news, 738 MW nominal."
+  }
+ ]
+}

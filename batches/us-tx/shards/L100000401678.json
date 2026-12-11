@@ -1,0 +1,141 @@
+{
+ "meta": {
+  "plant_id": "L100000401678",
+  "plant_name": "Pasadena cogenerationeration power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T11:01:44-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401782",
+   "unit_name": "P1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Last check on an operating unit.\n\nStatus:\n- Open the EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and the Operating sheet, plant 55047.\n- CTG1 (175 MW) and STG1 (85 MW) are listed with status '(OP) Operating' and no planned retirement month or year.\n- No retirement, mothballing or owner change was found."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://web.archive.org/web/20240913084555/https://www.calpine.com/Pasadena-Power-Plant"
+     ],
+     "verifications": [
+      {
+       "url": "https://web.archive.org/web/20240913084555/https://www.calpine.com/Pasadena-Power-Plant",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power:\n- Document: https://web.archive.org/web/20240913084555/https://www.calpine.com/Pasadena-Power-Plant (a saved copy from September 2024)\n- The page says the Pasadena Power Plant is 'a highly efficient natural gas-fired cogeneration facility' and 'one of the nation's first merchant plants'. That describes grid and steam supply, not backup power.\n- No document says the unit is an emergency backup unit, so the value stays no.\n- The live Calpine page returns an error, so this is the saved copy."
+    }
+   },
+   "not_found": [],
+   "notes": "The unit is still listed as operating. Capacity 260.0 MW matches the EIA rows."
+  },
+  {
+   "gem_unit_id": "G100000401783",
+   "unit_name": "P2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Last check on an operating unit.\n\nStatus:\n- Open the EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and the Operating sheet, plant 55047.\n- CTG2, CTG3 and STG2 (185 MW each) are listed with status '(OP) Operating' and no planned retirement month or year.\n- No retirement, mothballing or owner change was found."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://web.archive.org/web/20240913084555/https://www.calpine.com/Pasadena-Power-Plant"
+     ],
+     "verifications": [
+      {
+       "url": "https://web.archive.org/web/20240913084555/https://www.calpine.com/Pasadena-Power-Plant",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power:\n- Document: https://web.archive.org/web/20240913084555/https://www.calpine.com/Pasadena-Power-Plant (a saved copy from September 2024)\n- The page says the Pasadena Power Plant is 'a highly efficient natural gas-fired cogeneration facility' and 'one of the nation's first merchant plants'. That describes grid and steam supply, not backup power.\n- No document says the unit is an emergency backup unit, so the value stays no.\n- The live Calpine page returns an error, so this is the saved copy."
+    }
+   },
+   "not_found": [],
+   "notes": "The unit is still listed as operating. Capacity 555.0 MW matches the EIA rows."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401782",
+   "concern_type": "Owner(s)",
+   "question": "Is Pasadena Statutory Trust still the right owner for Pasadena Cogeneration?",
+   "finding": "GEM shows Pasadena Statutory Trust at 100 percent, from an EIA file of December 2018. The EIA-860M workbook for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 55047) lists the owner entity as Pasadena Cogeneration LP.",
+   "recommendation": "Leave the owner as it is until a dated ownership document is found, then change it only on a closed transaction.",
+   "note": "I did not search for ownership filings because the task was an operating check only. Calpine's saved page at https://web.archive.org/web/20240913084555/https://www.calpine.com/Pasadena-Power-Plant calls the plant a Calpine facility, which does not settle who holds the title.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "The EIA-860M file for October 2026 loads and was read directly."
+  },
+  {
+   "url": "https://web.archive.org/web/20240913084555/https://www.calpine.com/Pasadena-Power-Plant",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "The live Calpine page returns 404. The September 2024 saved copy loads and passes."
+  },
+  {
+   "url": "https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "The three ERCOT queue entries in the brief name a 138 kV interconnection point and 11 to 30 MW. They do not match this 815 MW plant, so they were not used."
+  }
+ ]
+}

@@ -1,0 +1,211 @@
+{
+ "meta": {
+  "plant_id": "L100000409264",
+  "plant_name": "Pearsall power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T11:01:44-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000414213",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Last check on an operating unit.\n\nStatus:\n- Open the EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 3630.\n- Generators 1A to 24A show '(OP) Operating', 8.4 MW each, 24 units, which is 201.6 MW. None has a planned retirement.\n- No retirement, mothballing or owner change was found."
+    },
+    "Fuel": {
+     "value": "fossil gas: natural gas",
+     "refs": [
+      "https://www.wartsila.com/aus/home/14-01-2008-wartsila-to-deliver-203-mwe-gas-power-plant-near-san-antonio-texas-to-south-texas-electric-cooperative"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.wartsila.com/aus/home/14-01-2008-wartsila-to-deliver-203-mwe-gas-power-plant-near-san-antonio-texas-to-south-texas-electric-cooperative",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Fuel:\n- Open the Wartsila press release of January 2008 at https://www.wartsila.com/aus/home/14-01-2008-wartsila-to-deliver-203-mwe-gas-power-plant-near-san-antonio-texas-to-south-texas-electric-cooperative.\n- The first paragraph says 'The contract for the 202.5 MWe gas-fired power plant' and the text calls it 'natural gas fueled technology'.\n- This matches the value already in GEM."
+    },
+    "Equipment Manufacturer/Model": {
+     "value": "Wartsila 20V34SG",
+     "refs": [
+      "https://www.wartsila.com/aus/home/14-01-2008-wartsila-to-deliver-203-mwe-gas-power-plant-near-san-antonio-texas-to-south-texas-electric-cooperative"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.wartsila.com/aus/home/14-01-2008-wartsila-to-deliver-203-mwe-gas-power-plant-near-san-antonio-texas-to-south-texas-electric-cooperative",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Equipment:\n- The same Wartsila press release says the plant 'will be equipped with twenty-four Wartsila 20V34SG engines'.\n- The 2008 release was written before construction. A later Wartsila page at https://www.wartsila.com/energy/learn-more/references/utilities/pearsall-station-texas-usa says 24 Wartsila 34SG engines, so the model family agrees."
+    },
+    "Capacity Per Engine": {
+     "value": "8.4",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Capacity per engine:\n- The EIA-860M workbook for October 2026, Operating sheet, plant 3630, lists each of generators 1A to 24A at 8.4 MW."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.wartsila.com/aus/home/14-01-2008-wartsila-to-deliver-203-mwe-gas-power-plant-near-san-antonio-texas-to-south-texas-electric-cooperative"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.wartsila.com/aus/home/14-01-2008-wartsila-to-deliver-203-mwe-gas-power-plant-near-san-antonio-texas-to-south-texas-electric-cooperative",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power:\n- Document: https://www.wartsila.com/aus/home/14-01-2008-wartsila-to-deliver-203-mwe-gas-power-plant-near-san-antonio-texas-to-south-texas-electric-cooperative\n- The release says the plant will 'supply power and Ancillary Services' to the cooperative's members on the ERCOT grid and 'run about 4000 hours per year'. That is routine grid service, not emergency backup.\n- No document says the unit is an emergency backup unit, so the value stays no."
+    }
+   },
+   "not_found": [
+    "Operator(s)"
+   ],
+   "notes": "Still operating per the October 2026 EIA table. The operator is not stated in the sources I opened."
+  }
+ ],
+ "plant_findings": {
+  "City": {
+   "value": "Pearsall",
+   "refs": [
+    "https://www.wartsila.com/aus/home/14-01-2008-wartsila-to-deliver-203-mwe-gas-power-plant-near-san-antonio-texas-to-south-texas-electric-cooperative"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.wartsila.com/aus/home/14-01-2008-wartsila-to-deliver-203-mwe-gas-power-plant-near-san-antonio-texas-to-south-texas-electric-cooperative",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "City:\n- The Wartsila press release at https://www.wartsila.com/aus/home/14-01-2008-wartsila-to-deliver-203-mwe-gas-power-plant-near-san-antonio-texas-to-south-texas-electric-cooperative says the plant 'will be located about fifty miles Southwest of San Antonio in Pearsall, Texas'.\n- The EIA-860M plant name is Pearsall and GEM's point is in Frio County."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100000414213",
+   "concern_type": "attribution",
+   "question": "Does TCEQ registry entry RN100217488 belong to the South Texas Electric Cooperative plant?",
+   "finding": "The Texas environmental agency's registry open data lists RN100217488 as 'PEARSALL POWER PLANT' in Frio County, but names Medina Electric Cooperative Inc as the company, with permits 84824 and PSDTX1133. GEM's owner is South Texas Electric Cooperative Inc.",
+   "recommendation": "Do not add the number to Notes yet. When the agency's sites return after its December 2026 outage, open the registry page for RN100217488 and check the owner and address.",
+   "note": "The agency's own pages were down on 2026-12-10, so I could not open the registry entry or any permit. The finding comes from the harvested registry list in scopes/us-tx/work/permits/L100000409264.md.",
+   "refs": [],
+   "proposed_value": {}
+  },
+  {
+   "gem_unit_id": "G100000414213",
+   "concern_type": "Major area (prefecture, district)",
+   "question": "Should Major area stay blank for Pearsall?",
+   "finding": "No source I opened names a district or similar area for Pearsall. Local area is Frio and the city is Pearsall.",
+   "recommendation": "Leave Major area blank.",
+   "note": "The brief asks for the field but a Texas site has no obvious district.",
+   "refs": [],
+   "proposed_value": {}
+  },
+  {
+   "gem_unit_id": "G100000414213",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Which document can be the Fuel Data Source for Pearsall unit 1?",
+   "finding": "I looked at the Wartsila press release on the contract with South Texas Electric Cooperative. It calls the plant a 202.5 MWe gas-fired plant and describes natural gas fueled technology. That matches the natural gas value already in GEM.",
+   "recommendation": "Add the Wartsila press release link to the Fuel Data Source for unit 1 and keep the fuel as fossil gas: natural gas.",
+   "note": "The press release is at https://www.wartsila.com/aus/home/14-01-2008-wartsila-to-deliver-203-mwe-gas-power-plant-near-san-antonio-texas-to-south-texas-electric-cooperative. It sits in the first paragraph and the text on the engine technology. The same document is staged on the Fuel finding for this unit.",
+   "refs": [
+    "https://www.wartsila.com/aus/home/14-01-2008-wartsila-to-deliver-203-mwe-gas-power-plant-near-san-antonio-texas-to-south-texas-electric-cooperative"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "The EIA-860M file for October 2026 loads and was read directly."
+  },
+  {
+   "url": "https://www.wartsila.com/aus/home/14-01-2008-wartsila-to-deliver-203-mwe-gas-power-plant-near-san-antonio-texas-to-south-texas-electric-cooperative",
+   "used_for": [
+    "Fuel",
+    "Equipment Manufacturer/Model",
+    "Backup Power",
+    "City"
+   ],
+   "outcome": "verified",
+   "note": "Passes for Pearsall and gas."
+  },
+  {
+   "url": "https://www.wartsila.com/energy/references/north-am-caribbean/pearsall-station-texas-usa",
+   "used_for": [
+    "Equipment Manufacturer/Model"
+   ],
+   "outcome": "verified",
+   "note": "Redirects to the current Wartsila page; passes."
+  },
+  {
+   "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN100217488",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "blocked",
+   "note": "TCEQ was down on 2026-12-10 and no Wayback copy exists. Not marked dead."
+  },
+  {
+   "url": "https://comptroller.texas.gov/economy/development/prop-tax/ch313/agreement-docs-details.php?id=1716",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "The three Chapter 313 leads are solar projects (Morrow Lake Solar, Elara, Horizon Solar) and do not concern this gas plant."
+  }
+ ]
+}

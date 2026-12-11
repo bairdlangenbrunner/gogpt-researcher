@@ -1,0 +1,71 @@
+{
+ "meta": {
+  "plant_id": "L100000402533",
+  "plant_name": "Central Utility Plant - Texas A&M power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T10:50:24-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402059",
+   "unit_name": "UES1",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The EIA-860M workbook for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx) lists plant 58151, generators GTG01 and STG02, unit code UES1, status operating, sector Commercial CHP. Open the Operating sheet and find that row. Its Sector column reads as a grid-supplying sector, and nothing marks the unit as an emergency or backup set. The workbook has no backup power column, so this is implied by the sector and not stated. The value stays no."
+    }
+   },
+   "not_found": [],
+   "notes": "The unit is still operating. The EIA-860M workbook for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), Operating sheet, shows: Plant 58151, unit code UES1: GTG01 34.1 MW and STG02 11.0 MW, both status (OP) Operating, operating year 2011. Generator STG03 (5.0 MW) is on the Planned sheet for December 2027. Generator STG04 (5.0 MW) retired April 2021. No retirement, mothballing or owner change was found there. I searched no other source for this check, since the Texas Commission on Environmental Quality sites were down."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402059",
+   "concern_type": "Capacity (MW)",
+   "question": "Is the Texas A&M unit capacity of 50 MW right when EIA lists 45.1 MW operating?",
+   "finding": "The EIA-860M workbook for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx) lists GTG01 at 34.1 MW and STG02 at 11.0 MW, which is 45.1 MW. It also lists a planned 5.0 MW steam generator, STG03, for December 2027, which would bring the total to 50.1 MW.",
+   "recommendation": "Leave the capacity at 50 MW if the team counts the planned STG03. Otherwise change it to 45.1 MW until STG03 operates.",
+   "note": "Open the workbook, Operating sheet, plant 58151, rows GTG01 and STG02, column Nameplate Capacity (MW). Then the Planned sheet, row STG03, status reads Planned for installation, but regulatory approvals not initiated. I found no second publisher. I did not chase the unrelated Public Utility Commission dockets the harvest listed, because the case titles are other utilities and not this campus plant. The ERCOT queue entry 28INR0530 at 1022.08 MW is a large gas project at Jack Creek Station and nothing links it to this plant.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {
+    "Capacity (MW)": "45.1"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Read the file on disk; matched the plant by EIA plant code."
+  }
+ ]
+}

@@ -1,0 +1,1195 @@
+{
+ "meta": {
+  "task": "tx-permits",
+  "model": "claude-sonnet-5-5",
+  "generated": "2026-12-11T11:38:11",
+  "done": true,
+  "urls_attempted": 60,
+  "urls_verified": 60,
+  "searched": [
+   "Read all 756 unmatched facility rows in _unmatched.md, then _applications.md, _leads.md, _epa.md and _owners.md.",
+   "A first sort by name judged 215 rows oil and gas field sites, pipeline stations and gas treating plants (not generation), 33 retail fuel stations, 26 concrete, crusher and aggregate plants, 36 chemical or refinery sites with no separate generator named, 37 small backup or standby generator sites, 38 EPA list rows and 10 Title V list rows.",
+   "The other 361 rows were read one by one: about 58 are data center or crypto mining sites handled by the data center step, and the rest are utility plants, new generation sites and oddities, each checked against the GEM Texas export and the October 2026 EIA-860M workbook.",
+   "Checked all Texas gas and oil plants in the October 2026 EIA-860M workbook (363 plants, sheets Operating and Planned) against the GEM export by plant code and name; only Frontera, Union Carbide Seadrift, JCO Oxides Olefins, NAFTA Region Olefins and Ascend Performance Materials were missing from GEM. Permian Basin is in GEM as Permian Power power station and Copper, Power Lane and ExxonMobil Baytown are in GEM under other names.",
+   "Existing GEM plants appearing under another name in the permit list include Pin Oak Creek (Freestone), Thad Hill (Bosque County Peaking), Lost Pines 1, Tyler Rose, SL Energy Power Plant I (Sandow Lakes), Permian Basin (Permian Power), Odessa-Ector, NRG Tolar, Barney Davis, PH Robinson (Bacliff), Lamar, Perseus, Tejas Power (Friendswood), Pasadena Cogeneration and Brazos Valley (Jack Fusco). Gas steam plants absent from the workbook (Eagle Mountain, Collin, Parkdale, North Lake, Valley, North Main, Tradinghouse, Paint Creek, Fort Phantom, Lake Pauline, Vernon, San Angelo, Oak Creek, Presidio, La Palma, Bates) are closed or small and were not added.",
+   "Oilfield power sites are each under 50 MW: RPC Merchant and Conduit sites are 10 MW each in the workbook, HEN Infrastructure sites 9.9 MW, ET Genco sites about 10 MW (Greywolf has four 3520 engines), Diamondback Drago and Fasken generator sites, ProPetro PROPWR sites and Moser Engine Service sites are single small fleets. Not added.",
+   "Opened the Wayback copies of the Greywolf draft federal operating permit and the Mi Vida Power Generation application. Searched the web for 20 new site names; most had no public document."
+  ]
+ },
+ "newplants": [
+  {
+   "plant_name": "Frontera Energy Center",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Hidalgo",
+    "City": "Mission",
+    "Latitude": "26.208",
+    "Longitude": "-98.3992",
+    "Location accuracy": "approximate",
+    "Owner(s)": "New Frontera Holdings [100%]",
+    "Notes": "RN102344645\nEIA plant code 55098"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=26.208,-98.3992"
+    ],
+    "Owners Data Source": [
+     "https://www.powermag.com/investment-group-acquires-530-mw-gas-fired-power-plant-in-texas/"
+    ],
+    "links": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "EIA-860M October 2026 workbook, sheet Operating, plant code 55098 Frontera Energy Center, owner Frontera Generation Limited Partnership, Hidalgo County. Rows GEN1 172.0 MW and GEN2 172.0 MW (combined cycle unit code CC1), GEN3 185.0 MW; all Natural Gas Fired Combined Cycle, fuel NG, operating, first generators June and July 1999, third May 2000."
+    },
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Same workbook, same rows; the owner name column reads Frontera Generation Limited Partnership."
+    },
+    {
+     "url": "https://www.powermag.com/investment-group-acquires-530-mw-gas-fired-power-plant-in-texas/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Power magazine article of May 7, 2026: a global investment firm acquired a majority of the equity in New Frontera Holdings, which includes a 530-MW natural gas-fired combined-cycle generation station in Mission, Texas. Operator is the plant's own partnership."
+    },
+    {
+     "url": "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN102344645",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas open data Central Registry row, Border and Permian Basin set: regulated entity RN102344645, name FRONTERA GENERATION, city Mission, county Hidalgo."
+    },
+    {
+     "url": "https://www.google.com/maps?q=26.208,-98.3992",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Google Maps pin at 26.208, -98.3992, the latitude and longitude the EIA-860M workbook gives for plant 55098 (columns Latitude and Longitude)."
+    }
+   ],
+   "tier": "high",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "1999",
+     "period": "June",
+     "sources": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ]
+    }
+   ],
+   "not_found": {},
+   "researcher_notes": "This gas combined cycle plant at Mission in Hidalgo County runs today and GEM has no record of it. The October 2026 workbook from the Energy Information Administration lists plant code 55098, Frontera Energy Center, with three generators on one combined cycle block, 172.0, 172.0 and 185.0 MW, 529.0 MW in all. It is on the Operating sheet, owner column Frontera Generation Limited Partnership. A Power magazine article of May 7, 2026 says Strategic Value Partners bought a majority of New Frontera Holdings, which holds the 530-MW station, so the owner is staged as New Frontera Holdings. The share is not stated, so 100 percent is a placeholder for the reviewer. The entity lookup found no entity named New Frontera Holdings, and an entity named Frontera Generation does exist, so the reviewer picks which to use. The Texas open data Central Registry gives the site number RN102344645 under the name FRONTERA GENERATION. The map point is the workbook's coordinate and is not checked in imagery, so accuracy is approximate. Nothing found gives a state permit number because the commission's permit search is down.",
+   "action": "Create the plant Frontera Energy Center in Hidalgo County, Texas, with one combined cycle unit of 529.0 MW and add the RN line to Notes.",
+   "units": [
+    {
+     "unit_name": "CC1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Capacity (MW)": "529.0",
+      "Turbine/Engine Technology": "combined cycle",
+      "Start year": "1999",
+      "Other IDs (unit)": ""
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "EIA-860M October 2026 workbook, sheet Operating, plant code 55098 Frontera Energy Center, owner Frontera Generation Limited Partnership, Hidalgo County. Rows GEN1 172.0 MW and GEN2 172.0 MW (combined cycle unit code CC1), GEN3 185.0 MW; all Natural Gas Fired Combined Cycle, fuel NG, operating, first generators June and July 1999, third May 2000."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "1999",
+       "period": "June",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "EIA-860M October 2026, sheet Operating, plant code 55098: generators GEN1 and GEN2 at 172.0 MW and GEN3 at 185.0 MW share unit code CC1 and are listed as Natural Gas Fired Combined Cycle, so they are staged as one block of 529.0 MW. GEN1 started June 1999, GEN2 July 1999, GEN3 May 2000. Start year is the first generator."
+    }
+   ],
+   "record_id": "us-tx:new:frontera-energy-center",
+   "dedup": {
+    "decision": "not_a_duplicate",
+    "evidence": "Searched the GEM Texas export by name, owner, city and county. The nearest plants are Hidalgo energy center (Calpine, Edinburg), Magic Valley generating station (Edinburg) and Red Gate Power Plant, all different sites in Hidalgo County. No plant named Frontera or owned by Frontera Generation or New Frontera Holdings exists in Texas. The only other Frontera-named plants are La Frontera Holdings plants in Kaufman, Lamar and Ector counties."
+   }
+  },
+  {
+   "plant_name": "Union Carbide Seadrift cogeneration power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Calhoun",
+    "City": "Seadrift",
+    "Other Name(s)": "Union Carbide Seadrift Cogen",
+    "Latitude": "28.5105",
+    "Longitude": "-96.7706",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Union Carbide [100%]",
+    "Notes": "RN102181526\nEIA plant code 50150"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=28.5105,-96.7706"
+    ],
+    "Owners Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "links": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "EIA-860M October 2026 workbook, sheet Operating, plant code 50150 Union Carbide Seadrift Cogen, Calhoun County, sector Industrial CHP, eight generators sharing unit code G621: GE11, GEN6 and GEN8 gas combustion turbines of 35.0 MW each, IGT 12.0 MW, steam turbines GE10, GEN5 and GEN9 of 15.0 MW each, and GEN7 of 6.0 MW out of service."
+    },
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Same rows; the owner column reads Union Carbide Corp-Seadrift."
+    },
+    {
+     "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN102181526",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas open data Central Registry row, Coastal and East Texas set: regulated entity RN102181526, name UCC SEADRIFT OPERATIONS, county Calhoun, principal Union Carbide Corporation."
+    },
+    {
+     "url": "https://www.google.com/maps?q=28.5105,-96.7706",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Google Maps pin at 28.5105, -96.7706, the latitude and longitude the EIA-860M workbook gives for plant 50150."
+    }
+   ],
+   "tier": "high",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "1964",
+     "period": "January",
+     "sources": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ]
+    }
+   ],
+   "not_found": {},
+   "researcher_notes": "This gas fired cogeneration plant at the Union Carbide Seadrift chemical site in Calhoun County runs today and GEM has no record of it. The October 2026 workbook from the Energy Information Administration lists plant code 50150, Union Carbide Seadrift Cogen, sector Industrial combined heat and power, with eight generators under one unit code, G621. Three gas turbines of 35.0 MW, one of 12.0 MW, three steam turbines of 15.0 MW and one 6.0 MW steam turbine marked out of service and not expected back. The operating total is 162.0 MW and the out of service 6.0 MW is left out. The owner column reads Union Carbide Corp-Seadrift and the entity Union Carbide already exists. The Central Registry row for the Seadrift site is RN102181526 under the name UCC SEADRIFT OPERATIONS. The map point is the workbook's coordinate and is not checked in imagery. Individual machines are under 50 MW, but they share one unit code, so they are staged as one block; the reviewer should confirm that is the right way to count them.",
+   "action": "Create the plant Union Carbide Seadrift cogeneration power station in Calhoun County, Texas, with one unit of 162.0 MW and add the RN line to Notes.",
+   "units": [
+    {
+     "unit_name": "G621",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Capacity (MW)": "162.0",
+      "Turbine/Engine Technology": "combined cycle",
+      "Start year": "1964",
+      "CHP": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "CHP Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "EIA-860M October 2026 workbook, sheet Operating, plant code 50150 Union Carbide Seadrift Cogen, Calhoun County, sector Industrial CHP, eight generators sharing unit code G621: GE11, GEN6 and GEN8 gas combustion turbines of 35.0 MW each, IGT 12.0 MW, steam turbines GE10, GEN5 and GEN9 of 15.0 MW each, and GEN7 of 6.0 MW out of service."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "1964",
+       "period": "January",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "EIA-860M October 2026, sheet Operating, plant code 50150: all eight generators share unit code G621 and sector Industrial CHP. Operating nameplate adds to 162.0 MW (35.0 x3, 12.0, 15.0 x3); GEN7 6.0 MW is out of service and not expected back, so it is excluded. The oldest generator, GE10, started January 1964. The workbook lists the machines as gas combustion turbines and gas steam turbines, so combined cycle is the closest dropdown value; the reviewer may prefer to split them."
+    }
+   ],
+   "record_id": "us-tx:new:union-carbide-seadrift-cogeneration-power-station",
+   "dedup": {
+    "decision": "not_a_duplicate",
+    "evidence": "Searched the GEM Texas export by name, owner, city and county. Calhoun County holds CFB power plant and Formosa Utility Venture power station (Formosa, Point Comfort) and Port Comfort power station (NRG, Point Comfort); none is at Seadrift or owned by Union Carbide or Dow. No Texas plant is named Seadrift."
+   }
+  }
+ ],
+ "newunits": [],
+ "monitor": [
+  {
+   "plant_name": "Hivolt Power generation stations in Upton, Crane, Winkler and Loving counties",
+   "gem_plant_id": "",
+   "watch_case": "unverified",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Hivolt Power",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN111875936",
+     "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN111897567",
+     "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112036876",
+     "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112183520",
+     "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112226410",
+     "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112474374"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN111875936",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas open data Central Registry row for Megatron Generation Station: regulated entity RN111875936, county Upton, Crane, Winkler and Loving counties, company Hivolt Power."
+    },
+    {
+     "url": "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN111897567",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas open data Central Registry row for Optimus Prime: regulated entity RN111897567, county Upton, Crane, Winkler and Loving counties, company Hivolt Power."
+    },
+    {
+     "url": "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112036876",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas open data Central Registry row for Supercharge Generation Station: regulated entity RN112036876, county Upton, Crane, Winkler and Loving counties, company Hivolt Power."
+    },
+    {
+     "url": "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112183520",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas open data Central Registry row for Bumblebee Generation Station: regulated entity RN112183520, county Upton, Crane, Winkler and Loving counties, company Hivolt Power."
+    },
+    {
+     "url": "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112226410",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas open data Central Registry row for Livewire Generation Station: regulated entity RN112226410, county Upton, Crane, Winkler and Loving counties, company Hivolt Power."
+    },
+    {
+     "url": "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112474374",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas open data Central Registry row for Arrowhead Generation Station: regulated entity RN112474374, county Upton, Crane, Winkler and Loving counties, company Hivolt Power."
+    }
+   ],
+   "researcher_notes": "Six registered sites named Megatron (RN111875936, permit 175054), Optimus Prime (RN111897567, permit 175269), Supercharge, Bumblebee, Livewire and Arrowhead belong to Hivolt Power II, III, IV and V. Hivolt Power V filed a Title V application received November 18, 2026. A separate Hivolt project at Midland is described in trade press as natural gas engines for a data center. No document found gives the engines, fuel or megawatts at the six sites. The commission's permit documents are down and the Wayback Machine had no copy of the Hivolt permit files. Add the sites once a permit document or a Texas Energy Fund filing gives a capacity. Where it was read: the Texas open data Central Registry rows linked here. The commission's own permit search and Records Online were down when this was read."
+  },
+  {
+   "plant_name": "Integra Mission Critical generation plants Heron, Newt, Gecko and Badger",
+   "gem_plant_id": "",
+   "watch_case": "unverified",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Integra Mission Critical",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112562277",
+     "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112562285",
+     "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112562301",
+     "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112566310"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112562277",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas open data Central Registry row for Heron Generation Plant: regulated entity RN112562277, county El Paso and Reeves counties, company Integra Mission Critical."
+    },
+    {
+     "url": "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112562285",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas open data Central Registry row for Newt Generation Plant: regulated entity RN112562285, county El Paso and Reeves counties, company Integra Mission Critical."
+    },
+    {
+     "url": "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112562301",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas open data Central Registry row for Gecko Generation Plant: regulated entity RN112562301, county El Paso and Reeves counties, company Integra Mission Critical."
+    },
+    {
+     "url": "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112566310",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas open data Central Registry row for Badger Generation Plant: regulated entity RN112566310, county El Paso and Reeves counties, company Integra Mission Critical."
+    }
+   ],
+   "researcher_notes": "Four newly registered sites in El Paso and Reeves counties (RN112562277, RN112562285, RN112562301, RN112566310). Integra builds modular data centers and power systems. A web search found nothing that names these plants, their fuel or their size. Where it was read: the Texas open data Central Registry rows linked here. The commission's own permit search and Records Online were down when this was read."
+  },
+  {
+   "plant_name": "Black Pearl Generation Center",
+   "gem_plant_id": "",
+   "watch_case": "unverified",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Black Pearl Power",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112571377"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112571377",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas open data Central Registry row for Black Pearl Generation Center: regulated entity RN112571377, county Winkler County, company Black Pearl Power."
+    }
+   ],
+   "researcher_notes": "Registered site RN112571377 in Winkler County. A web search found no document naming the project, its fuel or size. Where it was read: the Texas open data Central Registry rows linked here. The commission's own permit search and Records Online were down when this was read."
+  },
+  {
+   "plant_name": "Steadfast Energy Center I",
+   "gem_plant_id": "",
+   "watch_case": "unverified",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Steadfast Energy Center I",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112505763"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112505763",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas open data Central Registry row for Steadfast Energy Center I: regulated entity RN112505763, county Ector County, company Steadfast Energy Center I."
+    }
+   ],
+   "researcher_notes": "Registered site RN112505763. A project database lists Steadfast Energy Center as a natural gas reciprocating engine project in Odessa developed by Thunderhead Energy Solutions, about five percent built. No size was found in a primary document. Where it was read: the Texas open data Central Registry rows linked here. The commission's own permit search and Records Online were down when this was read."
+  },
+  {
+   "plant_name": "Hill Valley Energy Center",
+   "gem_plant_id": "",
+   "watch_case": "unverified",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Hill Valley EC",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112503206"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112503206",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas open data Central Registry row for Hill Valley Energy Center: regulated entity RN112503206, county Hill County, company Hill Valley EC."
+    }
+   ],
+   "researcher_notes": "Registered site RN112503206 under Hill Valley EC LLC. A project database names Pacifico Energy as developer of a natural gas Hill Valley Energy Center near Woodrow on about 1,052 acres. No size found. GEM has other Pacifico plants (Spunky, GW Ranch). Where it was read: the Texas open data Central Registry rows linked here. The commission's own permit search and Records Online were down when this was read."
+  },
+  {
+   "plant_name": "Vector Lightning Energy Center",
+   "gem_plant_id": "",
+   "watch_case": "unverified",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Vector Lightning Energy",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN112547492"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN112547492",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas open data Central Registry row for Vector Lightning Energy Center: regulated entity RN112547492, county Navarro County, company Vector Lightning Energy."
+    }
+   ],
+   "researcher_notes": "Registered site RN112547492. A web search found no document naming the project. Where it was read: the Texas open data Central Registry rows linked here. The commission's own permit search and Records Online were down when this was read."
+  },
+  {
+   "plant_name": "Campus generating facilities in Armstrong, Mitchell and Scurry counties",
+   "gem_plant_id": "",
+   "watch_case": "unverified",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Mitchell Holdco, Mitchell Solar, Scurry Solar and Atlas Energy Solutions",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://data.texas.gov/resource/5eqq-7nad.json?ref_num_txt=RN112565155",
+     "https://data.texas.gov/resource/5eqq-7nad.json?ref_num_txt=RN112565437",
+     "https://data.texas.gov/resource/5eqq-7nad.json?ref_num_txt=RN112568662",
+     "https://data.texas.gov/resource/5eqq-7nad.json?ref_num_txt=RN112563812"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/5eqq-7nad.json?ref_num_txt=RN112565155",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas open data Central Registry row for Armstrong Campus Generating Facility: regulated entity RN112565155, county Armstrong, Mitchell and Scurry counties, company Mitchell Holdco, Mitchell Solar, Scurry Solar and Atlas Energy Solutions."
+    },
+    {
+     "url": "https://data.texas.gov/resource/5eqq-7nad.json?ref_num_txt=RN112565437",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas open data Central Registry row for Mitchell Campus Generating Facility: regulated entity RN112565437, county Armstrong, Mitchell and Scurry counties, company Mitchell Holdco, Mitchell Solar, Scurry Solar and Atlas Energy Solutions."
+    },
+    {
+     "url": "https://data.texas.gov/resource/5eqq-7nad.json?ref_num_txt=RN112568662",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas open data Central Registry row for Scurry Campus Generating Facility: regulated entity RN112568662, county Armstrong, Mitchell and Scurry counties, company Mitchell Holdco, Mitchell Solar, Scurry Solar and Atlas Energy Solutions."
+    },
+    {
+     "url": "https://data.texas.gov/resource/5eqq-7nad.json?ref_num_txt=RN112563812",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas open data Central Registry row for Mitchell Power Facility Plant: regulated entity RN112563812, county Armstrong, Mitchell and Scurry counties, company Mitchell Holdco, Mitchell Solar, Scurry Solar and Atlas Energy Solutions."
+    }
+   ],
+   "researcher_notes": "Four newly registered sites with generating facility in the name (RN112565155, RN112565437, RN112568662, RN112563812), registered to companies with solar or sand names. No document found says what they burn or how large they are. They look like campus power for data centers. Where it was read: the Texas open data Central Registry rows linked here. The commission's own permit search and Records Online were down when this was read."
+  },
+  {
+   "plant_name": "AIUS Texas Gas 1",
+   "gem_plant_id": "",
+   "watch_case": "unverified",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "AIUS TX Gas",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://data.texas.gov/resource/5eqq-7nad.json?ref_num_txt=RN112543061"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/5eqq-7nad.json?ref_num_txt=RN112543061",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas open data Central Registry row for Aius Texas Gas 1: regulated entity RN112543061, county Cottle County, company AIUS TX Gas."
+    }
+   ],
+   "researcher_notes": "Registered site RN112543061 in Cottle County. No document found. Where it was read: the Texas open data Central Registry rows linked here. The commission's own permit search and Records Online were down when this was read."
+  },
+  {
+   "plant_name": "Gibtown Energy Facility",
+   "gem_plant_id": "",
+   "watch_case": "unverified",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Gibtown Power",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://data.texas.gov/resource/5eqq-7nad.json?ref_num_txt=RN112562848"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/5eqq-7nad.json?ref_num_txt=RN112562848",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas open data Central Registry row for Gibtown Energy Facility: regulated entity RN112562848, county Jack County, company Gibtown Power."
+    }
+   ],
+   "researcher_notes": "Registered site RN112562848 in Jack County. No document found. Where it was read: the Texas open data Central Registry rows linked here. The commission's own permit search and Records Online were down when this was read."
+  },
+  {
+   "plant_name": "NET Power Sigma 7 and Aurora 7 generating facilities",
+   "gem_plant_id": "",
+   "watch_case": "unverified",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "NET Power",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://data.texas.gov/resource/5eqq-7nad.json?ref_num_txt=RN112562731",
+     "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112566542"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/5eqq-7nad.json?ref_num_txt=RN112562731",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas open data Central Registry row for Sigma 7 Generating Facility: regulated entity RN112562731, county Young and Martin counties, company NET Power."
+    },
+    {
+     "url": "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112566542",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas open data Central Registry row for Aurora 7 Generating Facility: regulated entity RN112566542, county Young and Martin counties, company NET Power."
+    }
+   ],
+   "researcher_notes": "Two newly registered sites (RN112562731 in Young County, RN112566542 in Martin County) held by NET Power project companies. NET Power builds gas plants that capture carbon dioxide. No document found gives their size. GEM already has Project Permian and the La Porte demonstration plant. Where it was read: the Texas open data Central Registry rows linked here. The commission's own permit search and Records Online were down when this was read."
+  },
+  {
+   "plant_name": "Temple B2 Energy Generation Facility",
+   "gem_plant_id": "",
+   "watch_case": "unverified",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Temple B2 Power Solutions",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112523717"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112523717",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas open data Central Registry row for Temple B2 Energy Generation Facility: regulated entity RN112523717, county Bell County, company Temple B2 Power Solutions."
+    }
+   ],
+   "researcher_notes": "Registered site RN112523717 in Bell County. Trade listings show a Meta data center building named Temple Building 2 of 99 MW in Bell County, but none ties it to this generation site. No size found for the generation. Where it was read: the Texas open data Central Registry rows linked here. The commission's own permit search and Records Online were down when this was read."
+  },
+  {
+   "plant_name": "Caldwell Power Generation Plant",
+   "gem_plant_id": "",
+   "watch_case": "unverified",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "EDC Austin",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112546361"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112546361",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas open data Central Registry row for Caldwell Power Generation Plant: regulated entity RN112546361, county Caldwell County, company EDC Austin."
+    }
+   ],
+   "researcher_notes": "Registered site RN112546361 held by EDC Austin LLC. ERCOT queue entries in Caldwell County are handled in the queue part. No document found for this site. Where it was read: the Texas open data Central Registry rows linked here. The commission's own permit search and Records Online were down when this was read."
+  },
+  {
+   "plant_name": "Manta Ray Electric Generating Facility",
+   "gem_plant_id": "",
+   "watch_case": "unverified",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "First Global Technology",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112567649"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112567649",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas open data Central Registry row for Manta Ray Electric Generating Facility: regulated entity RN112567649, county Bastrop County, company First Global Technology."
+    }
+   ],
+   "researcher_notes": "Registered site RN112567649 in Bastrop County. No document found. Where it was read: the Texas open data Central Registry rows linked here. The commission's own permit search and Records Online were down when this was read."
+  },
+  {
+   "plant_name": "Wild Horse Ranch Energy Center",
+   "gem_plant_id": "",
+   "watch_case": "unverified",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Ascendant Energy",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112505235"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112505235",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas open data Central Registry row for Wild Horse Ranch Energy Center: regulated entity RN112505235, county Kerr County, company Ascendant Energy."
+    }
+   ],
+   "researcher_notes": "Registered site RN112505235 in Kerr County with one active permit. No document found. Where it was read: the Texas open data Central Registry rows linked here. The commission's own permit search and Records Online were down when this was read."
+  },
+  {
+   "plant_name": "Atticus Power Opco 1",
+   "gem_plant_id": "",
+   "watch_case": "unverified",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Atticus Power Opco 1",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN112471560"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN112471560",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas open data Central Registry row for Atticus Power Opco 1: regulated entity RN112471560, county Bee County, company Atticus Power Opco 1."
+    }
+   ],
+   "researcher_notes": "Registered site RN112471560 at Pawnee. A project database lists three parts for Atticus Power Opco 1: gas reciprocating engines, a Bloom fuel cell field and storage, targeted late 2027. No size found in a primary document. Where it was read: the Texas open data Central Registry rows linked here. The commission's own permit search and Records Online were down when this was read."
+  },
+  {
+   "plant_name": "Barupon Power Center",
+   "gem_plant_id": "",
+   "watch_case": "unverified",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Barupon",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN112414438"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN112414438",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas open data Central Registry row for Barupon Power Center: regulated entity RN112414438, county Liberty County, company Barupon."
+    }
+   ],
+   "researcher_notes": "Registered site RN112414438 with one active permit. No document found. Where it was read: the Texas open data Central Registry rows linked here. The commission's own permit search and Records Online were down when this was read."
+  },
+  {
+   "plant_name": "Goldeneye (Montera Infrastructure II)",
+   "gem_plant_id": "",
+   "watch_case": "unverified",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Montera Infrastructure II",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN112456926"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN112456926",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas open data Central Registry row for Goldeneye: regulated entity RN112456926, county Harris County, company Montera Infrastructure II."
+    }
+   ],
+   "researcher_notes": "Registered site RN112456926 held by Montera Infrastructure II, a data center developer. No document found naming generation there. Where it was read: the Texas open data Central Registry rows linked here. The commission's own permit search and Records Online were down when this was read."
+  },
+  {
+   "plant_name": "Anchor Twin Sisters",
+   "gem_plant_id": "",
+   "watch_case": "unverified",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Anchor Twin Sisters I",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN112564737"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN112564737",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas open data Central Registry row for Anchor Twin Sisters: regulated entity RN112564737, county Harris County, company Anchor Twin Sisters I."
+    }
+   ],
+   "researcher_notes": "Registered site RN112564737. No document found. Where it was read: the Texas open data Central Registry rows linked here. The commission's own permit search and Records Online were down when this was read."
+  },
+  {
+   "plant_name": "VDI-Conroe-1 Power Generation Facility",
+   "gem_plant_id": "",
+   "watch_case": "unverified",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "VDI-Conroe-1",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN112561980"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN112561980",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas open data Central Registry row for Vdi-Conroe-1: regulated entity RN112561980, county Montgomery County, company VDI-Conroe-1."
+    }
+   ],
+   "researcher_notes": "Registered site RN112561980 in Montgomery County. No document found. Where it was read: the Texas open data Central Registry rows linked here. The commission's own permit search and Records Online were down when this was read."
+  },
+  {
+   "plant_name": "Karpower Valley",
+   "gem_plant_id": "",
+   "watch_case": "unverified",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Karpower Valley",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN102805090"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN102805090",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas open data Central Registry row for Karpower Valley: regulated entity RN102805090, county Cameron County, company Karpower Valley."
+    }
+   ],
+   "researcher_notes": "Registered site RN102805090 at Brownsville with twelve active air permits, so it is a real operating site. It is not in the Energy Information Administration workbook. Fuel and size not found. Where it was read: the Texas open data Central Registry rows linked here. The commission's own permit search and Records Online were down when this was read."
+  },
+  {
+   "plant_name": "Mineral Wells Power Station",
+   "gem_plant_id": "",
+   "watch_case": "unverified",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "MP2 Energy",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN106508468"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN106508468",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas open data Central Registry row for Mineral Wells Power Station: regulated entity RN106508468, county Palo Pinto County, company MP2 Energy."
+    }
+   ],
+   "researcher_notes": "Registered site RN106508468 with four active permits, held by MP2 Energy. It is not in the Energy Information Administration workbook, so it may be a retail energy office or closed. Nothing found. Where it was read: the Texas open data Central Registry rows linked here. The commission's own permit search and Records Online were down when this was read."
+  },
+  {
+   "plant_name": "Tenaska Brownsville Power Generating Station",
+   "gem_plant_id": "",
+   "watch_case": "unverified",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Tenaska Brownsville Partners",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN106579600"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN106579600",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas open data Central Registry row for Tenaska Brownsville: regulated entity RN106579600, county Cameron County, company Tenaska Brownsville Partners."
+    }
+   ],
+   "researcher_notes": "Registered site RN106579600 with no active permits. GEM has no Tenaska Brownsville plant and the workbook has none. It is probably an old cancelled project. Where it was read: the Texas open data Central Registry rows linked here. The commission's own permit search and Records Online were down when this was read."
+  },
+  {
+   "plant_name": "Digital Doodle MIP Ranch Power 1",
+   "gem_plant_id": "",
+   "watch_case": "unverified",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Digital Doodle",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112568738"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112568738",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas open data Central Registry row for Mip Ranch Power 1: regulated entity RN112568738, county Stanton and Martin counties, company Digital Doodle."
+    }
+   ],
+   "researcher_notes": "Registered site RN112568738. No document found. Where it was read: the Texas open data Central Registry rows linked here. The commission's own permit search and Records Online were down when this was read."
+  },
+  {
+   "plant_name": "Liberty Power Innovations Monahans Power Generation and Speed North",
+   "gem_plant_id": "",
+   "watch_case": "under_threshold",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Liberty Power Innovations",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112373501",
+     "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112566435"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112373501",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas open data Central Registry row for Monahans Power Generation: regulated entity RN112373501, county Ward and Andrews counties, company Liberty Power Innovations."
+    },
+    {
+     "url": "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112566435",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas open data Central Registry row for Speed North: regulated entity RN112566435, county Ward and Andrews counties, company Liberty Power Innovations."
+    }
+   ],
+   "researcher_notes": "Two sites (RN112373501 permit active, RN112566435). ERCOT queue request 26INR0724 Monahans Power Gas is 18.2 MW. GEM has other Liberty Power Innovations plants. Size at Speed North not found. Where it was read: the Texas open data Central Registry rows linked here. The commission's own permit search and Records Online were down when this was read."
+  }
+ ],
+ "qa": [
+  {
+   "gem_plant_id": "",
+   "plant_name": "JCO Oxides Olefins Plant, NAFTA Region Olefins Complex cogeneration and Ascend Performance Materials Texas",
+   "concern_type": "capacity_threshold",
+   "question": "Should three Texas chemical plant cogeneration plants be added when each plant adds up to 50 MW or more but no single machine reaches 50 MW?",
+   "finding": "The October 2026 Energy Information Administration workbook lists JCO Oxides Olefins Plant (Indorama, Port Neches) as two gas turbines of 36.9 MW, the NAFTA Region Olefins Complex cogeneration (BASF, Port Arthur) as two gas turbines of 41.6 MW, and Ascend Performance Materials Texas (Alvin) as gas steam turbines of 46.1 and 6.0 MW. GEM has none of them. GEM's Texas plants of this kind carry single units of 78 MW or more.",
+   "recommendation": "If the project rule is 50 MW per unit, leave all three out. If a plant total of 50 MW counts, add JCO at 73.8 MW, NAFTA at 83.2 MW and Ascend at 52.1 MW using the EIA workbook rows named here.",
+   "researcher_notes": "Workbook sheet Operating, plant codes 54637, 55122 and 10418, all operating, sector Industrial combined heat and power. Coordinates JCO 29.9635, -93.9297, NAFTA 29.9543, -93.8836, Ascend 29.2558, -95.2103. The Central Registry shows Port Neches Operations RN100219252 (Indorama Ventures Propylene Oxides), BASF Total Fina NAFTA Region Olefins Complex RN100216977, and Ascend Performance Materials Chocolate Bayou Plant RN100238682 and Chocolate Bayou Complex RN100210574. Valero Refinery Corpus Christi West (plant code 50121, 57.2 MW) burns petroleum coke and was not treated as an oil or gas plant.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100216977",
+    "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100219252",
+    "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100238682"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "EIA-860M October 2026, sheet Operating, row for JCO Oxides Olefins Plant, plant code 54637, two generators of 36.9 MW."
+    },
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Same sheet, plant code 55122, two generators of 41.6 MW."
+    },
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Same sheet, plant code 10418, generators of 6.0 and 46.1 MW."
+    },
+    {
+     "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100216977",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Central Registry row for the BASF NAFTA olefins site in Jefferson County."
+    },
+    {
+     "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100219252",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Central Registry row for Port Neches Operations, Jefferson County."
+    },
+    {
+     "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100238682",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Central Registry row for the Ascend Chocolate Bayou plant, Brazoria County."
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "sources": {
+   "tceq-registry-open-data": {
+    "status": "searched",
+    "how": "Read the harvest of the Texas open data Central Registry (five regional sets on data.texas.gov) and looked up every candidate's regulated entity number by equality query to read its name, county, company and permits.",
+    "found": "Registry rows confirmed the name, county, company and regulated entity number of 47 candidate sites. The registry gives no capacity or fuel, so capacity came from the Energy Information Administration workbook or stayed blank.",
+    "read": [
+     "scopes/us-tx/work/permits/_unmatched.md",
+     "scopes/us-tx/work/permits/_leads.md",
+     "scopes/us-tx/work/permits/_owners.md",
+     "https://data.texas.gov/resource/9iad-hrn8.json",
+     "https://data.texas.gov/resource/tzyg-j7q4.json",
+     "https://data.texas.gov/resource/msah-s2rv.json",
+     "https://data.texas.gov/resource/5eqq-7nad.json",
+     "https://data.texas.gov/resource/t34q-qzi3.json"
+    ],
+    "date": "2026-12-11"
+   },
+   "tceq-central-registry": {
+    "status": "blocked",
+    "how": "One check: the web address for a pending application file on www.tceq.texas.gov (41157-ac.pdf) through scripts/fetch.py answered 404 from the temporary homepage. Then the open data copy of the registry, which answered every time.",
+    "found": "The commission's own registry search stayed down. The open data copy gave all registry facts used.",
+    "read": [
+     "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/41157-ac.pdf",
+     "https://data.texas.gov/resource/9iad-hrn8.json"
+    ],
+    "date": "2026-12-11",
+    "human_wall": "A person can search the Central Registry by regulated entity number once the commission's site is back, or call 512-239-1000. Nothing in this part depends on it."
+   },
+   "tceq-records-online": {
+    "status": "blocked",
+    "how": "Not opened: the plan of 2026-12-10 records that records.tceq.texas.gov times out. Tried instead the Wayback Machine for permit files the search tool returned, and found copies of a Greywolf federal operating permit draft and a Mi Vida application. For the Hivolt, Integra and other new sites the Wayback Machine had no copy.",
+    "found": "Wayback copies of two Energy Transfer permit files were read. No Records Online document was read for any other candidate.",
+    "read": [
+     "https://web.archive.org/web/20260614101556/https://www.tceq.texas.gov/assets/public/permitting/air/publicnotice/38984sop.pdf",
+     "https://web.archive.org/web/20261130081908/https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/40631-ac.pdf"
+    ],
+    "date": "2026-12-11",
+    "human_wall": "A person with the commission's Records Online sign-in or the regional office must pull the permit application for each regulated entity number listed as a watch item. Rerun harvest_permits.py when the site is back."
+   },
+   "tceq-air-permits-online": {
+    "status": "blocked",
+    "how": "Not opened beyond the one fetch check above. The permit numbers came from the open data registry rows instead.",
+    "found": "Permit numbers only, no equipment lists.",
+    "read": [
+     "https://data.texas.gov/resource/9iad-hrn8.json"
+    ],
+    "date": "2026-12-11",
+    "human_wall": "The equipment list for each new permit (engine or turbine count and size) sits only in the permit review in Air Permits Online or Records Online."
+   },
+   "tceq-pending-permits": {
+    "status": "searched",
+    "how": "Read the harvest file of pending applications, taken from the Wayback copy of the commission list.",
+    "found": "Pending Title V rows for Hivolt Power V, Sjrr Power, South Houston Green Power, Sweeny Cogeneration, Pasadena Cogeneration, Golden Spread and Luminant. All but Hivolt Power V are existing plants GEM already has.",
+    "read": [
+     "scopes/us-tx/work/permits/_applications.md"
+    ],
+    "date": "2026-12-11"
+   },
+   "tceq-titlev-pending": {
+    "status": "searched",
+    "how": "Read the Title V section of the same harvest. Opened the Wayback copy of the Mi Vida Power Generation application (project 40631) and the Greywolf draft permit (project 38984).",
+    "found": "ET Genco sites such as Greywolf have four Caterpillar G3520 engines, about 10 MW, so the eight ET Genco power sites are each under 50 MW. Hivolt Power V Title V application 41157, received 2026-11-18, has no readable copy.",
+    "read": [
+     "scopes/us-tx/work/permits/_applications.md",
+     "https://web.archive.org/web/20260614101556/https://www.tceq.texas.gov/assets/public/permitting/air/publicnotice/38984sop.pdf",
+     "https://web.archive.org/web/20261130081908/https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/40631-ac.pdf"
+    ],
+    "date": "2026-12-11"
+   },
+   "tceq-nsr-pending": {
+    "status": "searched",
+    "how": "Read the New Source Review part of the harvest from the Wayback copy.",
+    "found": "No new gas or oil plant of 50 MW or more was found that is missing from GEM beyond the watch items.",
+    "read": [
+     "scopes/us-tx/work/permits/_applications.md"
+    ],
+    "date": "2026-12-11"
+   },
+   "tceq-public-notices": {
+    "status": "searched",
+    "how": "Read the Wayback copy path through the search tool: public notice files for Greywolf (38984) and a Luminant notice 178462 for two new simple cycle turbines at the Permian Basin plant.",
+    "found": "Luminant notice 178462 covers new units at the plant GEM already holds as Permian Power power station. No other new plant notice found.",
+    "read": [
+     "https://web.archive.org/web/20260614101556/https://www.tceq.texas.gov/assets/public/permitting/air/publicnotice/38984sop.pdf"
+    ],
+    "date": "2026-12-11"
+   },
+   "epa-echo": {
+    "status": "searched",
+    "how": "Read the harvest list of 38 Texas power-like facilities from EPA ECHO and matched each to the GEM export and the EIA workbook.",
+    "found": "Every ECHO plant of 50 MW or more is already in GEM by another name or is not an oil or gas electric plant, except the Frontera and Seadrift plants staged as adds and three chemical plant cogeneration plants raised as a question. Coal, nuclear and biomass rows (Twin Oaks, Longview Generating, Comanche Peak, Nacogdoches) are out of scope.",
+    "read": [
+     "scopes/us-tx/work/permits/_epa.md"
+    ],
+    "date": "2026-12-11"
+   }
+  },
+  "queues": {},
+  "ids_followup": {},
+  "data_centers": {},
+  "irp_plans": {}
+ },
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Frontera",
+    "Union Carbide Seadrift",
+    "JCO",
+    "NAFTA",
+    "Ascend"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026, sheets Operating and Planned"
+  },
+  {
+   "url": "https://data.texas.gov/resource/9iad-hrn8.json",
+   "used_for": [
+    "registry rows"
+   ],
+   "outcome": "verified",
+   "note": "Central Registry open data, five regional sets"
+  },
+  {
+   "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/41157-ac.pdf",
+   "used_for": [
+    "Hivolt Power V Title V"
+   ],
+   "outcome": "blocked",
+   "note": "404 from the commission's temporary site; no Wayback copy"
+  },
+  {
+   "url": "https://web.archive.org/web/20260614101556/https://www.tceq.texas.gov/assets/public/permitting/air/publicnotice/38984sop.pdf",
+   "used_for": [
+    "ET Genco Greywolf"
+   ],
+   "outcome": "verified",
+   "note": "Draft federal operating permit, four Caterpillar G3520 engines ENG-1 to ENG-4"
+  }
+ ]
+}
