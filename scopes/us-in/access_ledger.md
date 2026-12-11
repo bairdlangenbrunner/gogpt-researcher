@@ -1,6 +1,6 @@
 # Access ledger: us-in
 
-Written 2026-12-10 23:48:23. 39 sources are on the scope's list. 38 opened, 0 opened only in part, 9 could not be opened (0 of those still lack a route). 0 other cited pages load.
+Written 2026-12-10 23:50:03. 39 sources are on the scope's list. 38 opened, 0 opened only in part, 9 could not be opened (0 of those still lack a route). 0 other cited pages load.
 
 ## Opened
 
@@ -34,7 +34,7 @@ Address: https://vfc.idem.in.gov/
 
 Read: 2134 saved documents, 5 items listed as read in the run's answers, a test read of 27,478 bytes. Saved copy: scopes/us-in/work/access/idem-vfc.txt.
 Worked through: a harvester script (2134 documents saved; access_check: access proof sample).
-Routes tried: the fetch ladder worked on 2026-12-10 (redirects to ecm.idem.in.gov/cs/idcplg, Oracle WebCenter Content, opens with a plain GET); the fetch ladder worked on 2026-12-10 (route direct_get, warm_cookie); the site's own data call worked on 2026-12-10 (IsJson=1 returns search rows as JSON; 18,006 permit documents since 2025-01-01, read in monthly windows because a query is capped at 10,000 hits); the site's own data call failed on 2026-12-10 (an empty SearchProviders value gives 'No instances were found with provider'; omit it and set SearchQueryFormat=UNIVERSAL); the site's own data call worked on 2026-12-10 (route direct_get, warm_cookie); a harvester script worked on 2026-12-10 (5 items listed as read in the run's answers); a harvester script worked on 2026-12-10 (scopes/us-in/harvest_permits.py searched by source id and read a draft permit (Project Maize 50515d.pdf, 66 generators of 3,490 kW)); a harvester script worked on 2026-12-10 (2134 documents saved; access_check: access proof sample).
+Routes tried: the fetch ladder worked on 2026-12-10 (redirects to ecm.idem.in.gov/cs/idcplg, Oracle WebCenter Content, opens with a plain GET); the fetch ladder worked on 2026-12-10 (route direct_get, warm_cookie); the site's own data call worked on 2026-12-10 (IsJson=1 returns search rows as JSON; 18,006 permit documents since 2025-01-01, read in monthly windows because a query is capped at 10,000 hits); the site's own data call failed on 2026-12-10 (an empty SearchProviders value gives 'No instances were found with provider'; omit it and set SearchQueryFormat=UNIVERSAL); the site's own data call worked on 2026-12-10 (route direct_get, warm_cookie); a harvester script worked on 2026-12-10 (scopes/us-in/harvest_permits.py searched by source id and read a draft permit (Project Maize 50515d.pdf, 66 generators of 3,490 kW)); a harvester script worked on 2026-12-10 (2134 documents saved; access_check: access proof sample).
 
 ### An IDEM Virtual File Cabinet permit PDF (a draft permit for a data center generator fleet)
 

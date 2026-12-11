@@ -1,6 +1,6 @@
 # Access ledger: us-il
 
-Written 2026-12-10 23:06:53. 18 sources are on the scope's list. 18 opened, 0 opened only in part, 1 could not be opened (0 of those still lack a route). 1 other cited pages load.
+Written 2026-12-10 23:50:03. 18 sources are on the scope's list. 18 opened, 0 opened only in part, 1 could not be opened (0 of those still lack a route). 1 other cited pages load.
 
 ## Opened
 
@@ -106,7 +106,7 @@ Address: https://news.google.com/search?q=Illinois%20gas%20power%20plant
 
 Read: 1 saved documents, 2 items listed as read in the run's answers, a test read of 129,357 bytes. Saved copy: scopes/us-il/work/access/owner-news.txt.
 Worked through: a harvester script (1 documents saved; access_check: access proof sample).
-Routes tried: the fetch ladder failed on 2026-12-10 (status 429); the fetch ladder worked on 2026-12-10 (route curl); a full Chrome page load failed on 2026-12-10 (status 429); a harvester script worked on 2026-10-21 (2 items listed as read in the run's answers); a harvester script worked on 2026-12-10 (1 documents saved; access_check: access proof sample).
+Routes tried: the fetch ladder failed on 2026-12-10 (status 429); the fetch ladder worked on 2026-12-10 (route curl); a full Chrome page load failed on 2026-12-10 (status 429); a harvester script worked on 2026-12-10 (1 documents saved; access_check: access proof sample).
 
 ### Possible updates sheet, Illinois rows
 

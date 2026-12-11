@@ -1,6 +1,6 @@
 # Access ledger: us-oh
 
-Written 2026-12-10 15:10:39. 20 sources are on the scope's list. 20 opened, 0 opened only in part, 2 could not be opened (0 of those still lack a route). 4 other cited pages load.
+Written 2026-12-10 23:50:02. 20 sources are on the scope's list. 20 opened, 0 opened only in part, 2 could not be opened (0 of those still lack a route). 4 other cited pages load.
 
 ## Opened
 

@@ -1,6 +1,6 @@
 # Access ledger: us-ky
 
-Written 2026-12-10 12:22:09. 49 sources are on the scope's list. 49 opened, 0 opened only in part, 3 could not be opened (0 of those still lack a route). 233 other cited pages load.
+Written 2026-12-10 23:50:29. 49 sources are on the scope's list. 49 opened, 0 opened only in part, 4 could not be opened (0 of those still lack a route). 233 other cited pages load.
 
 ## Opened
 
@@ -406,6 +406,16 @@ What a person must do: Lawrence, Casey, Mercer, Trimble, Muhlenberg, Hancock, Ho
 None.
 
 ## Could not open
+
+### cited page on bsbmt.gov
+
+Address: https://www.bsbmt.gov/AgendaCenter/ViewFile/Agenda/_12092026-5323
+
+Read: nothing counted.
+Routes tried: the fetch ladder failed on 2026-12-10 (status 404); a full Chrome page load does not apply on 2026-12-10 (Not a Kentucky source: a Butte-Silver Bow, Montana county agenda that another run's Montana harvester logged under the Kentucky tag on 2026-12-10. No Kentucky record needs it); another form of the address does not apply on 2026-12-10 (Not a Kentucky source: a Butte-Silver Bow, Montana county agenda that another run's Montana harvester logged under the Kentucky tag on 2026-12-10. No Kentucky record needs it); the site's own data call does not apply on 2026-12-10 (Not a Kentucky source: a Butte-Silver Bow, Montana county agenda that another run's Montana harvester logged under the Kentucky tag on 2026-12-10. No Kentucky record needs it); a harvester script failed on 2026-12-10 (status 404; local record); a Wayback copy does not apply on 2026-12-10 (Not a Kentucky source: a Butte-Silver Bow, Montana county agenda that another run's Montana harvester logged under the Kentucky tag on 2026-12-10. No Kentucky record needs it); archive.today does not apply on 2026-12-10 (Not a Kentucky source: a Butte-Silver Bow, Montana county agenda that another run's Montana harvester logged under the Kentucky tag on 2026-12-10. No Kentucky record needs it); another copy of the document does not apply on 2026-12-10 (Not a Kentucky source: a Butte-Silver Bow, Montana county agenda that another run's Montana harvester logged under the Kentucky tag on 2026-12-10. No Kentucky record needs it).
+Archives: a Wayback copy na (Not a Kentucky source: a Butte-Silver Bow, Montana county agenda that another run's Montana harvester logged under the Kentucky tag on 2026-12-10. No Kentucky record needs it.); archive.today na (Not a Kentucky source: a Butte-Silver Bow, Montana county agenda that another run's Montana harvester logged under the Kentucky tag on 2026-12-10. No Kentucky record needs it.).
+Other copies looked for: Not a Kentucky source: a Butte-Silver Bow, Montana county agenda that another run's Montana harvester logged under the Kentucky tag on 2026-12-10. No Kentucky record needs it..
+Every route that applies has been tried.
 
 ### cited page on mccrackencountyky.gov
 

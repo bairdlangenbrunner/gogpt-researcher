@@ -1,6 +1,6 @@
 # Access ledger: us-la
 
-Written 2026-12-10 13:46:18. 19 sources are on the scope's list. 18 opened, 1 opened only in part, 14 could not be opened (0 of those still lack a route). 3 other cited pages load.
+Written 2026-12-10 23:50:01. 19 sources are on the scope's list. 18 opened, 1 opened only in part, 14 could not be opened (0 of those still lack a route). 3 other cited pages load.
 
 ## Opened
 
@@ -76,7 +76,7 @@ Address: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-in
 
 Read: 4 saved documents, 2 items listed as read in the run's answers, a test read of 2,399,767 bytes. Saved copy: scopes/us-la/work/access/queues-miso.txt.
 Worked through: a harvester script (4 documents saved; access_check: access proof sample).
-Routes tried: the fetch ladder worked on 2026-12-10 (2 items listed as read in the run's answers); the fetch ladder worked on 2026-12-10 (route curl); a harvester script worked on 2026-12-10 (pull_queues.py read 4,124 rows, 405 for Louisiana); a harvester script worked on 2026-12-10 (4 documents saved; access_check: access proof sample).
+Routes tried: the fetch ladder worked on 2026-12-10 (2 items listed as read in the run's answers); the fetch ladder worked on 2026-12-10 (route curl); a harvester script worked on 2026-12-10 (4 documents saved; access_check: access proof sample).
 
 ### SPP generator interconnection active queue (SWEPCO and part of northwest Louisiana)
 
@@ -100,7 +100,7 @@ Address: https://www.opportunitylouisiana.gov/boards-reports-and-rules/louisiana
 
 Read: 4 saved documents, 2 items listed as read in the run's answers, a test read of 649,347 bytes. Saved copy: scopes/us-la/work/access/itep-board.txt.
 Worked through: a harvester script (4 documents saved; access_check: access proof sample).
-Routes tried: the fetch ladder worked on 2026-12-10 (route curl); a harvester script worked on 2026-12-10 (152 agenda and minutes links found; agendas download as PDFs); a harvester script worked on 2026-12-10 (4 documents saved; access_check: access proof sample).
+Routes tried: the fetch ladder worked on 2026-12-10 (route curl); a harvester script worked on 2026-12-10 (4 documents saved; access_check: access proof sample).
 
 ### Ascension Parish Council agendas and minutes (CivicClerk)
 
