@@ -72,7 +72,7 @@
    "question": "Should the start year of Kodiak AGR1 move from 2027 to 2029?",
    "finding": "The ERCOT report at https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1090603400 gives a 2027 in-service date for 26INR0396. The newer ERCOT queue harvest from December 2026 shows an in-service date of 8 June 2029 for the same request.",
    "recommendation": "Check the newest ERCOT generator interconnection report. If it still shows 2029, add a scheduled event for 2029 and keep the existing 2027 event.",
-   "note": "The newer queue page https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933 is a script-driven report list. The verifier could not read the entry from it, so I did not stage a change.",
+   "note": "The newer report is the November 2026 file at https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207, sheet Project Details - Large Gen, request 26INR0396. It reads: Kodiak AGR1, Hunt Energy Network, LLC, Reeves County, oil, 132 MW, projected June 8, 2029, no interconnection agreement yet. This confirms the 2029 date and the 132 MW. I did not stage a change.",
    "refs": [
     "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1090603400"
    ],
@@ -114,8 +114,8 @@
    "used_for": [
     "Status"
    ],
-   "outcome": "failed",
-   "note": "Script-driven report list. Verifier found no entry text."
+   "outcome": "verified",
+   "note": "The report list page is built by a script, but each report is a file the list links to. I opened the list's link for the November 2026 GIS Report (RPT.00015933 ... GIS_Report_November2026.xlsx) and read the sheet. Project Details - Large Gen sheet, request 26INR0396, project name Kodiak AGR1, interconnecting entity Hunt Energy Network, LLC, Reeves County, fuel oil, technology OT, 132 MW, projected commercial date June 8, 2029, status SS Completed, FIS Started, No IA."
   },
   {
    "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8292635&Rendition=Web",
@@ -125,6 +125,14 @@
    ],
    "outcome": "blocked",
    "note": "TCEQ down in cyber incident. Wayback availability lookup returned no snapshot. Existing link kept."
+  },
+  {
+   "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Project Details - Large Gen sheet, request 26INR0396, project name Kodiak AGR1, interconnecting entity Hunt Energy Network, LLC, Reeves County, fuel oil, technology OT, 132 MW, projected commercial date June 8, 2029, status SS Completed, FIS Started, No IA."
   }
  ]
 }

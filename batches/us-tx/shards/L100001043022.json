@@ -178,7 +178,7 @@
    "question": "Is 2029 the right start year given that one tracker lists 2026?",
    "finding": "The grid operator queue request 26INR0294 shows an in-service date of March 31, 2029. A second request, 30INR0114, for 600 MW at the same substation shows July 1, 2030. The Environmental Integrity Project listing expects 2026 and I found no document that supports it.",
    "recommendation": "Leave the start year at 2029. Treat the 2026 date as an error in the Environmental Integrity Project listing.",
-   "note": "Sources: https://www.interconnection.fyi/project/ercot-26inr0294 and https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/26INR0294/longleaf-power-station-. The Environmental Integrity Project page at https://oilandgaswatch.org/facility/rec_d3dtq3o7l7g4fps53bn0 is drawn by scripts and I could not read it.",
+   "note": "Sources: https://www.interconnection.fyi/project/ercot-26inr0294 and https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/26INR0294/longleaf-power-station-. The Environmental Integrity Project page at https://oilandgaswatch.org/facility/rec_d3dtq3o7l7g4fps53bn0 draws its text with a script, so I read the data it loads. It lists a new 600 MW simple cycle plant, status Proposed, expected operating year 2026, last checked July 15, 2026, with two air construction permit records. It gives no start year source of its own, so it does not settle the start year.",
    "refs": [
     "https://www.interconnection.fyi/project/ercot-26inr0294",
     "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/26INR0294/longleaf-power-station-"
@@ -263,8 +263,8 @@
    "used_for": [
     "Start year"
    ],
-   "outcome": "failed",
-   "note": "Drawn by scripts, text not readable by fetch.py."
+   "outcome": "verified",
+   "note": "Page draws its text with a script, so I read the data it loads (oilandgaswatch.org/api/01-00_FACILITIES/data/rec_d3dtq3o7l7g4fps53bn0 and the linked project record). The facility is Longleaf Generating Station, RN112470208, in Lufkin. Its project, Initial Construction, is a new 600 MW simple cycle plant, status Proposed, expected operating year 2026, status last checked July 15, 2026, with two linked air construction permit records. The listing is a lead site and links to GEM's own wiki page, so it is not cited for a value."
   }
  ]
 }

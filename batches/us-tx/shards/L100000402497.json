@@ -177,7 +177,7 @@
    "gem_unit_id": "G100001054458",
    "concern_type": "Capacity (MW)",
    "question": "Where does 552 MW for the Motiva Expansion unit come from?",
-   "finding": "The agency notice for permit 175017 at https://web.archive.org/web/2025/https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/175017-napd-english.pdf and its summary give no megawatt figure, fuel or turbine design. The ERCOT queue lead 30INR0020 at 1298 MW and two withdrawn MISO leads J3708 (735 MW) and J3587 (110 MW) could not be tied to this cogeneration unit.",
+   "finding": "The agency notice for permit 175017 at https://web.archive.org/web/2025/https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/175017-napd-english.pdf and its summary give no megawatt figure, fuel or turbine design. The ERCOT queue lead 30INR0020 at 1298 MW and two withdrawn MISO leads J3708 (735 MW) and J3587 (110 MW) could not be tied to this cogeneration unit. The MISO data service at https://www.misoenergy.org/api/giqueue/getprojects shows both MISO requests as withdrawn in September 2025, so neither is a live project.",
    "recommendation": "Leave 552 MW, combined cycle and 2028 as they are, and ask the researcher with permit records access to read application file for permit 175017 for turbines and megawatts.",
    "note": "Search covered the agency summary and notice, the wastewater application for Port Arthur Cogeneration LLC received October 9, 2024, and web searches. The queue pages are scripted and did not show the entries.",
    "refs": [
@@ -238,8 +238,8 @@
   {
    "url": "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
    "used_for": [],
-   "outcome": "failed",
-   "note": "Page is drawn by script and the verifier did not see the entry. Entries are leads only."
+   "outcome": "verified",
+   "note": "The interactive queue page loads its rows from the data service at https://www.misoenergy.org/api/giqueue/getprojects. I read it. Request J3708: Entergy Texas, Jefferson County, TX, gas, combined cycle steam plant, 735 MW summer net, point of interconnection LEGEND, queue date April 17, 2024, status Withdrawn on September 24, 2025. Request J3587: Entergy Texas, Jefferson County, TX, gas, co-gen, 110 MW, point of interconnection PORT ACRES BULK, queue date April 18, 2024, status Withdrawn on September 26, 2025."
   },
   {
    "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/368526-tc.pdf",
@@ -261,6 +261,14 @@
    ],
    "outcome": "verified",
    "note": "Saved copy of the notice of application, gives January 8, 2024"
+  },
+  {
+   "url": "https://www.misoenergy.org/api/giqueue/getprojects",
+   "used_for": [
+    "qa"
+   ],
+   "outcome": "verified",
+   "note": "The interactive queue page loads its rows from the data service at https://www.misoenergy.org/api/giqueue/getprojects. I read it. Request J3708: Entergy Texas, Jefferson County, TX, gas, combined cycle steam plant, 735 MW summer net, point of interconnection LEGEND, queue date April 17, 2024, status Withdrawn on September 24, 2025. Request J3587: Entergy Texas, Jefferson County, TX, gas, co-gen, 110 MW, point of interconnection PORT ACRES BULK, queue date April 18, 2024, status Withdrawn on September 26, 2025."
   }
  ]
 }

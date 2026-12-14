@@ -39,7 +39,7 @@
      ],
      "tier": "high",
      "independent": true,
-     "note": "Is the unit still operating?\n\nStatus:\n- Open the EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. The row for plant 3453, generator 6 reads: status (OP) Operating, nameplate 135.7 MW, operating February 1956. The Planned Retirement Year column is blank.\n- This confirms the current status. It is not a change.\n\nThe Environmental Integrity Project listing as proposed:\n- The Environmental Integrity Project data lists Mountain Creek Steam Electric Station as proposed. Its page at https://oilandgaswatch.org/facility/rec_d3dtq3o7l7g4fps53bq0 is drawn by script and shows no text to a fetch. The Dallas Observer article at https://www.dallasobserver.com/news/texas-ai-data-centers-could-drive-a-new-wave-of-air-pollution-22488449/ says, in the paragraph under 'Why This Matters for Dallas', that Mountain Creek is 'listed as a potential expansion that could add 737 megawatts'. So the proposed entry is the expansion, not the existing steam units. The existing units stay operating."
+     "note": "Is the unit still operating?\n\nStatus:\n- Open the EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. The row for plant 3453, generator 6 reads: status (OP) Operating, nameplate 135.7 MW, operating February 1956. The Planned Retirement Year column is blank.\n- This confirms the current status. It is not a change.\n\nThe Environmental Integrity Project listing as proposed:\n- The Environmental Integrity Project data lists Mountain Creek Steam Electric Station as proposed. Its page at https://oilandgaswatch.org/facility/rec_d3dtq3o7l7g4fps53bq0 draws its text with a script. The site's data address now answers Not found for that record, so the listing has been removed since the sheet was made. The Dallas Observer article at https://www.dallasobserver.com/news/texas-ai-data-centers-could-drive-a-new-wave-of-air-pollution-22488449/ says, in the paragraph under 'Why This Matters for Dallas', that Mountain Creek is 'listed as a potential expansion that could add 737 megawatts'. So the proposed entry is the expansion, not the existing steam units. The existing units stay operating."
     },
     "Notes": {
      "value": "ERCOT interconnection request: 26INR0085",
@@ -209,8 +209,8 @@
    "used_for": [
     "Status"
    ],
-   "outcome": "blocked",
-   "note": "fetch.py returned a script shell with no facility text; the name check failed. Read the Dallas Observer article that cites the same data instead."
+   "outcome": "failed",
+   "note": "The page loads the site's shell and then asks the site's data address for the record. That address answers Not found for this id, and a search of the site's facility and project tables by the name Mountain Creek finds nothing. The record the July 2026 Environmental Integrity Project sheet pointed to is no longer on the site. The Dallas Observer article was read instead."
   },
   {
    "url": "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/26INR0085/mountain-creek-thermal-expansion",

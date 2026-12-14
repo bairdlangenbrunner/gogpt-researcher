@@ -148,9 +148,10 @@
    "question": "Is there a dated pre-construction step for Guadalupe unit 1?",
    "finding": "I searched the EIA-860M table for October 2026, a Power Engineering article on Calpine's Texas plans, and a web search for the project. None gives a date when unit 1 reached pre-construction.",
    "recommendation": "Leave the status history as it is. Look in the ERCOT interconnection report for project 24INR0145 and in the TCEQ air permit record for RN100225820 once TCEQ pages are back.",
-   "note": "The Power Engineering article is at https://www.power-eng.com/gas/turbines/calpine-affirms-plan-to-build-more-natural-gas-plants-in-texas/. It says 'a 425 MW gas-fired plant near the Guadalupe Energy Center in Guadalupe County. Permitting and interconnection efforts are underway.' It gives no date. The EIP page at https://oilandgaswatch.org/facility/rec_d3dtq3o7l7g4fps53b30 is built by scripts and I could not read its status or 2027 date. The EIP on hold status, the 2027 start and the Sierra Club owner change flag were therefore not settled. TCEQ was down for a cyber incident on December 10, 2026, so I did not search its records. The RN number RN100225820 and ERCOT number 24INR0145 are the ones for the Notes line.",
+   "note": "The Power Engineering article is at https://www.power-eng.com/gas/turbines/calpine-affirms-plan-to-build-more-natural-gas-plants-in-texas/. It says 'a 425 MW gas-fired plant near the Guadalupe Energy Center in Guadalupe County. Permitting and interconnection efforts are underway.' It gives no date. The Environmental Integrity Project page at https://oilandgaswatch.org/facility/rec_d3dtq3o7l7g4fps53b30 draws its text with a script, so I read the data the page loads. It lists the Peaker Plant expansion (three simple cycle turbines, up to 450 MW) as On Hold, with 2027 as the expected operating year, last checked February 6, 2026. It is a lead site, so those two values are not cited. Its air permit record for the project says the 2013 construction permit was cancelled at Calpine's request in 2019. The cancellation letter is at https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2019_03_15_Guadalupe_Generating_Station_106011__PS_ddc3a890.pdf, page 1, which says the authorizations on the request form are no longer needed and have been cancelled. That old permit is not a sign of a live project, and nothing newer was found. The Sierra Club owner change flag was not settled. TCEQ was down for a cyber incident on December 10, 2026, so I did not search its records. The RN number RN100225820 and ERCOT number 24INR0145 are the ones for the Notes line.",
    "refs": [
-    "https://www.power-eng.com/gas/turbines/calpine-affirms-plan-to-build-more-natural-gas-plants-in-texas/"
+    "https://www.power-eng.com/gas/turbines/calpine-affirms-plan-to-build-more-natural-gas-plants-in-texas/",
+    "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2019_03_15_Guadalupe_Generating_Station_106011__PS_ddc3a890.pdf"
    ],
    "proposed_value": {}
   },
@@ -205,8 +206,8 @@
     "Status",
     "Start year"
    ],
-   "outcome": "blocked",
-   "note": "fetch.py loaded only an empty script-built page. Not tried further within budget."
+   "outcome": "verified",
+   "note": "Read through the site's own data address (oilandgaswatch.org/api/01-00_FACILITIES/data/rec_d3dtq3o7l7g4fps53b30 and the linked project record), the same data the page draws. The facility record is Guadalupe Generating Station, RN100225820. Its project, Guadalupe Generating Station - Peaker Plant, is a new gas-fired set of three simple cycle turbines of up to 450 MW, status On Hold, expected operating year 2027, status last checked February 6, 2026. The listing is a lead site and carries a link to GEM's own wiki page, so it is not cited for any value. Its linked air permit record points to the primary document used below."
   },
   {
    "url": "https://www.calpine.com/About-Us/News/CALPINE-AFFIRMS-AMBITIOUS-TEXAS-POWER-DEVELOPMENT-PROGRAM",
@@ -215,6 +216,22 @@
    ],
    "outcome": "dead",
    "note": "Listed as gone in the brief. Replaced by the EIA table; Power Engineering carries the same release content."
+  },
+  {
+   "url": "https://web.archive.org/web/20240909163012/https://www.calpine.com/About-Us/News/CALPINE-AFFIRMS-AMBITIOUS-TEXAS-POWER-DEVELOPMENT-PROGRAM",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy of the Calpine press release dated April 12, 2023, captured September 9, 2024. The release is gone from its live address. It lists a new 425 MW gas plant next to the Guadalupe Energy Center as a project under development. It is an old plan, so it does not change the current status, which rests on the EIA table."
+  },
+  {
+   "url": "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2019_03_15_Guadalupe_Generating_Station_106011__PS_ddc3a890.pdf",
+   "used_for": [
+    "qa"
+   ],
+   "outcome": "verified",
+   "note": "Texas Commission on Environmental Quality letter dated March 15, 2019, page 1, to Guadalupe Peaking Energy Center LLC (Calpine). It says the air authorizations on the request form are no longer needed and have been cancelled. The Oil & Gas Watch air permit record for the Peaker Plant calls this the void request for the 2013 permit (numbers 106011, PSDTX1310, GHGPSDTX60). The copy is held on the Oil & Gas Watch document store, not on the agency site."
   }
  ]
 }
