@@ -151,7 +151,7 @@
      ],
      "tier": "medium",
      "independent": false,
-     "note": "The queue summary at https://www.cleanview.co/power-projects/planned/natural-gas-power-plants/texas/28INR0086/west-royal-natural-gas-tef-due-diligence- says the project 'is expected to come online in June 2030' with 888 MW. The InfraSure queue page at https://www.infrasure.ai/project/ercot-28inr0086-west-royal-natural-gas-tef-due-diligence says 'Proposed COD Jun 2030'. Both repeat the grid operator's queue entry 28INR0086. This is a projected year, so the human adds a new scheduled event with Event Year 2030 and Source Year 2026. Both sites are lead sites, so this stays medium."
+     "note": "The queue summary at https://www.cleanview.co/power-projects/planned/natural-gas-power-plants/texas/28INR0086/west-royal-natural-gas-tef-due-diligence- says the project 'is expected to come online in June 2030' with 888 MW. The InfraSure queue page at https://www.infrasure.ai/project/ercot-28inr0086-west-royal-natural-gas-tef-due-diligence says 'Proposed COD Jun 2030'. Both repeat the grid operator's queue entry 28INR0086. This is a projected year, so the human adds a new scheduled event with Event Year 2030 and Source Year 2026. Both sites are lead sites, so this stays medium. The permit application, at https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/399766-ac.pdf, gave commercial operation as December 1, 2029 in October 2025. The newer 2030 queue date is kept."
     },
     "Owner(s)": {
      "value": "West Royal Energy Center LLC [100%]",
@@ -227,13 +227,46 @@
      "tier": "medium",
      "independent": false,
      "note": "Add the grid operator queue number on a new line above the existing line. The queue summary at https://www.cleanview.co/power-projects/planned/natural-gas-power-plants/texas/28INR0086/west-royal-natural-gas-tef-due-diligence- lists the project under queue ID 28INR0086 with 888 MW, Upton County. The Texas Commission on Environmental Quality number RN112307673 is already in Notes and was confirmed in the plain language summary at https://web.archive.org/web/20261129090215/https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/181944-pls-english.pdf (the line 'West Royal Energy Center LLC (RN112307673)')."
+    },
+    "Equipment Manufacturer/Model": {
+     "value": "GE Vernova: 7F.05",
+     "refs": [
+      "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/399766-ac.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/399766-ac.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the file at https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/399766-ac.pdf. It is a package of files. Open the attached file 1-399766-ac.pdf and go to PDF page 50. The text names 'four proposed General Electric (GE) model 7F.05 simple-cycle combustion turbines'."
+    },
+    "Number Of Engines": {
+     "value": "4",
+     "refs": [
+      "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/399766-ac.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/399766-ac.pdf",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the file at https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/399766-ac.pdf. It is a package of files. Open the attached file 1-399766-ac.pdf and go to PDF page 50. The text names four turbines."
     }
    },
    "not_found": [
-    "Equipment Manufacturer/Model",
     "Latest Activity"
    ],
-   "notes": "Status is unchanged. The air permit application was submitted on October 23, 2025 and is still under review. I could not confirm the GE Vernova 7F.05 model because the permit application PDF is a large portfolio file whose text did not read, and the agency site is offline. Latest Activity is left alone because the project is moving."
+   "notes": "Status is unchanged. The permit application loaded again on December 14, 2026 and names four GE 7F.05 turbines."
   }
  ],
  "plant_findings": {
@@ -337,10 +370,16 @@
   {
    "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/399766-ac.pdf",
    "used_for": [
-    "old source"
+    "Fuel",
+    "Capacity (MW)",
+    "Turbine/Engine Technology",
+    "Equipment Manufacturer/Model",
+    "Status",
+    "Owner(s)",
+    "Start year"
    ],
-   "outcome": "blocked",
-   "note": "Live link is 404 because TCEQ is offline. A saved copy from November 30, 2026 loads as a 27 MB portfolio PDF but its text could not be read."
+   "outcome": "verified",
+   "note": "It loads again on December 14, 2026. The attached application gives four GE 7F.05 turbines, 896 MW, gas with diesel backup, and commercial operation on December 1, 2029."
   },
   {
    "url": "https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933",

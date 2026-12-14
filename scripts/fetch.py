@@ -310,6 +310,37 @@ def _pdf_ocr(path: str, lang: str | None = None) -> str:
         return ""
 
 
+def _pdf_attachments_text(path: str) -> str:
+    """A PDF portfolio (TCEQ permit application packages) shows only a cover
+    page to pdftotext; the documents are embedded files. Text of every embedded
+    PDF and Office file, '' when there is none. Files are saved by number, never by the name
+    stored in the document."""
+    if not shutil.which("pdfdetach"):
+        return ""
+    try:
+        r = subprocess.run(["pdfdetach", "-list", path], capture_output=True, timeout=60)
+        head = r.stdout.decode("utf-8", errors="replace").split()
+        count = int(head[0]) if r.returncode == 0 and head and head[0].isdigit() else 0
+        chunks = []
+        with tempfile.TemporaryDirectory(prefix="pdf_att_") as tmpdir:
+            for k in range(1, min(count, 40) + 1):
+                out = os.path.join(tmpdir, f"att{k}")
+                subprocess.run(["pdfdetach", "-save", str(k), "-o", out, path],
+                               capture_output=True, timeout=120)
+                if not os.path.exists(out):
+                    continue
+                with open(out, "rb") as fh:
+                    magic = fh.read(4)
+                if magic == b"%PDF":
+                    chunks.append(_pdftotext(out))
+                elif magic == b"PK\x03\x04":
+                    chunks.append(office_text(out))
+                os.remove(out)
+        return "\n".join(c for c in chunks if c.strip())
+    except (subprocess.SubprocessError, OSError):
+        return ""
+
+
 def pdf_text(path: str) -> tuple[str, list[str]]:
     """Best-effort text of a PDF on disk: pdftotext -> pypdf -> OCR.
     Returns (text, notes)."""
@@ -323,6 +354,10 @@ def pdf_text(path: str) -> tuple[str, list[str]]:
         ocr = _pdf_ocr(path)
         if ocr.strip():
             text, _ = ocr, notes.append("pdf_ocr")
+    attached = _pdf_attachments_text(path)
+    if attached:
+        text = f"{text}\n{attached}"
+        notes.append("pdf_portfolio")
     return text, notes
 
 

@@ -202,14 +202,46 @@
      "tier": "high",
      "independent": false,
      "note": "Open the state air permit Notice of Receipt of Application and Intent at https://web.archive.org/web/20261129112657/https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/184454-nori-english.pdf (a saved copy). It is for 'Proposed Air Quality Permit Number 184454 and N334' by Schlachter Realty, Ltd. The first paragraph says 'hyperscale data center'."
+    },
+    "Fuel": {
+     "value": "fossil liquids: diesel",
+     "refs": [
+      "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/411231-ac.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/411231-ac.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the file at https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/411231-ac.pdf. It is a package of files. Open the attached file 1-411231-ac.pdf and go to PDF page 59. The text reads 'approximately 891 diesel-fired emergency generator sets, each rated at approximately 3 megawatts'. The database shows natural gas, which this replaces."
+    },
+    "Start year": {
+     "value": "2028",
+     "refs": [
+      "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/411231-ac.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/411231-ac.pdf",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the file at https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/411231-ac.pdf. It is a package of files. Open the attached permit workbook, sheet General. The row Projected Start of Operation reads January 1, 2028, and the planned start of construction is October 1, 2026."
     }
    },
    "not_found": [
-    "Start year: no document states it",
-    "Fuel: sources do not state it, see question",
     "Latitude and Longitude source: see question"
    ],
-   "notes": "This is the first permit document found for the fleet. The newest permit now matches the engine count and size already in GEM. Fuel is not stated and the engines look like diesel emergency units."
+   "notes": "The full permit application loaded on December 14, 2026. It settles the fuel as diesel and supports the 2028 start year."
   }
  ],
  "plant_findings": {
@@ -241,39 +273,14 @@
  "qa": [
   {
    "gem_unit_id": "G100001096294",
-   "concern_type": "Fuel",
-   "question": "Are the 891 Wilmer engines diesel rather than natural gas?",
-   "finding": "The state summary at https://web.archive.org/web/20261129051657/https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/184454-pls-english.pdf calls them '891 Caterpillar (CAT) 3516E emergency generators' with a standby rating of 3,000 kilowatt and urea injection, and does not name a fuel. Emergency generators of that make and model are normally diesel. GEM shows natural gas.",
-   "recommendation": "Look at the full application at https://www.tceq.texas.gov/permitting/air/airpermit-applications-notices when the state site is back up, and if it says diesel, change Fuel to 'fossil liquids: diesel'. Until then leave natural gas.",
-   "note": "I could not read the full application because the state site was down on December 10, 2026. No fuel statement was found in the notice at https://web.archive.org/web/20261129112657/https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/184454-nori-english.pdf either.",
-   "refs": [
-    "https://web.archive.org/web/20261129051657/https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/184454-pls-english.pdf",
-    "https://web.archive.org/web/20261129112657/https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/184454-nori-english.pdf"
-   ],
-   "proposed_value": {
-    "Fuel": "fossil liquids: diesel"
-   }
-  },
-  {
-   "gem_unit_id": "G100001096294",
    "concern_type": "location",
    "question": "Is GEM's point 1.5 km from the site the state notice maps?",
-   "finding": "The notice at https://web.archive.org/web/20261129112657/https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/184454-nori-english.pdf links a map marker at -96.694881, 32.572524 and says the site is 0.5 miles south of Belt Line Road and Sunrise Road, though its map is only a general location. GEM shows 32.5855039, -96.6955172 as exact. The two points are about 1.4 km apart.",
-   "recommendation": "Keep GEM's point and leave accuracy as is, or move to the notice's marker if a person confirms the parcel in satellite imagery.",
-   "note": "No satellite check was run because the notice gives only a general location. Location data source is still empty for this reason.",
+   "finding": "The state notice maps a marker at 32.572524, -96.694881. The registry form in the application gives 32.591000, -96.685000. The database shows 32.5855039, -96.6955172 as exact, between the two.",
+   "recommendation": "Keep the database point. Move it only if a person sees the parcel in satellite imagery.",
+   "note": "No satellite check was run because the notice gives only a general location. Location data source is still empty for this reason. Open the file at https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/411231-ac.pdf. It is a package of files. Open the attached file 1-411231-ac.pdf and go to PDF page 30. The registry form reads latitude 32 35 27.6 and longitude 96 41 06.0. The site covers several properties south of Belt Line Road.",
    "refs": [
-    "https://web.archive.org/web/20261129112657/https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/184454-nori-english.pdf"
-   ]
-  },
-  {
-   "gem_unit_id": "G100001096294",
-   "concern_type": "Start year",
-   "question": "What source supports a 2028 start year?",
-   "finding": "Neither the notice nor the summary gives an expected operation date. GEM shows 2028.",
-   "recommendation": "Leave 2028 as is and ask the researcher who entered it for the source.",
-   "note": "The data center developer's own pages and local planning records were not found in this session.",
-   "refs": [
-    "https://web.archive.org/web/20261129112657/https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/184454-nori-english.pdf"
+    "https://web.archive.org/web/20261129112657/https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/184454-nori-english.pdf",
+    "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/411231-ac.pdf"
    ]
   }
  ],
@@ -313,8 +320,23 @@
    "used_for": [
     "Fuel"
    ],
-   "outcome": "blocked",
-   "note": "State site down on 2026-12-10; the full application was not opened."
+   "outcome": "not relevant",
+   "note": "It loads again on December 14, 2026. It states nothing itself. It links to the pending permit list at https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/nsr-pending-permits.html, which links to the full application."
+  },
+  {
+   "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/411231-ac.pdf",
+   "used_for": [
+    "Fuel",
+    "Start year",
+    "Number Of Engines",
+    "Capacity Per Engine",
+    "Turbine/Engine Technology",
+    "Backup Power",
+    "Latitude",
+    "Longitude"
+   ],
+   "outcome": "verified",
+   "note": "It loads again on December 14, 2026. The full application says the 891 emergency generators burn diesel and gives a projected operation date of January 1, 2028."
   }
  ]
 }

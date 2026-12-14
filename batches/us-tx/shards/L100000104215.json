@@ -121,16 +121,65 @@
      "tier": "high",
      "independent": false,
      "note": "The saved copy of the notice names Southwestern Public Service Company as the applicant for the Tolk Station Power Plant. This is the missing owner source. It is the applicant, so it supports the current owner."
+    },
+    "Fuel": {
+     "value": "fossil gas: natural gas, fossil liquids: diesel",
+     "refs": [
+      "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/401086-ac.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/401086-ac.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the file at https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/401086-ac.pdf. It is a package of files. Open the attached file 1-401086-ac.pdf and go to PDF page 38. The line reads 'Five (5) dual fuel simple cycle combustion turbines (SCCTs) firing natural gas, with the ability to fire' diesel as backup. This matches the database."
+    },
+    "Equipment Manufacturer/Model": {
+     "value": "Siemens Energy: SGT6-5000F",
+     "refs": [
+      "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/401086-ac.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/401086-ac.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the file at https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/401086-ac.pdf. It is a package of files. Open the attached file 1-401086-ac.pdf and go to PDF page 363. The turbine maker's sheet reads 'Five (5) SGT6-5000F Gas Turbines on NG and ULSD in Simple Cycle Operation'. NG is natural gas and ULSD is ultra low sulfur diesel. This matches the database."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/401086-ac.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/401086-ac.pdf",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Open the file at https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/401086-ac.pdf. It is a package of files. Open the attached file 1-401086-ac.pdf and go to PDF page 171. The text says the five turbines will replace power now served to the electrical grid by the coal units, and may run in peaking or baseload conditions. They are not backup sets for a data center. The application does not use the words backup power."
     }
    },
    "not_found": [
-    "Backup Power",
-    "Fuel",
     "Capacity (MW)",
     "Start year",
     "Latest Activity"
    ],
-   "notes": "The project is moving: an air permit application was filed in November 2025 and Siemens Energy announced the turbine order in November 2026, so Latest Activity is left alone. Utility Dive reports New Mexico regulators let SPS delay the coal retirement to March 31, 2029, which may affect the 2028 start year. I found no document that states Backup Power, and no readable document that restates fuel or capacity because the Texas Commission on Environmental Quality sites were down on December 10, 2026."
+   "notes": "The project is moving: an air permit application was filed in November 2025 and Siemens Energy announced the turbine order in November 2026, so Latest Activity is left alone. Utility Dive reports New Mexico regulators let SPS delay the coal retirement to March 31, 2029, which may affect the 2028 start year. I found no document that states Backup Power, and no readable document that restates fuel or capacity because the Texas Commission on Environmental Quality sites were down on December 10, 2026. The permit application loaded again on December 14, 2026. It states no megawatt rating for the turbines."
   }
  ],
  "plant_findings": {
@@ -191,11 +240,12 @@
    "gem_unit_id": "G100001090678",
    "concern_type": "Capacity (MW)",
    "question": "Should Tolk GT capacity stay 1325 MW when Siemens says 928 MW?",
-   "finding": "A Siemens Energy press release from November 2026 says five SGT6-5000F turbines will deliver 928 megawatts at Tolk Station. The database shows five units of 265 MW, 1325 MW in total, from the air permit.",
-   "recommendation": "Leave 1325 MW until the permit's electrical nameplate is checked. If the permit shows the 928 MW figure, change the capacity and the per-engine value.",
-   "note": "Siemens Energy press release at https://www.siemens-energy.com/global/en/home/press-releases/Siemens-Energy-to-supply-ten-gas-turbines-to-Xcel-Energy.html says 'delivering 928 megawatts of backup energy'. Siemens may quote a site rating, not the nameplate. The permit application PDF could not be opened because the Texas Commission on Environmental Quality sites were down on December 10, 2026. A person can ask for the permit through a records request.",
+   "finding": "A Siemens Energy press release from November 2026 says five SGT6-5000F turbines will deliver 928 megawatts at Tolk Station. The permit application names the same five turbines and states no megawatt rating. The database shows five units of 265 MW, 1325 MW in total.",
+   "recommendation": "Leave 1325 MW. Ask the researcher who set 265 MW per unit in August 2026 where the permit states it.",
+   "note": "Siemens Energy press release at https://www.siemens-energy.com/global/en/home/press-releases/Siemens-Energy-to-supply-ten-gas-turbines-to-Xcel-Energy.html says 'delivering 928 megawatts of backup energy'. Siemens may quote a site rating, not the nameplate. Open the file at https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/401086-ac.pdf. It is a package of files. Open the attached file 1-401086-ac.pdf and go to PDF page 38. It lists the five turbines without a rating. The turbine maker's sheet on PDF page 363 gives a lowest load of 111 MW, which is not the rating. Some turbine data in the application is marked confidential and is not in this file.",
    "refs": [
-    "https://www.siemens-energy.com/global/en/home/press-releases/Siemens-Energy-to-supply-ten-gas-turbines-to-Xcel-Energy.html"
+    "https://www.siemens-energy.com/global/en/home/press-releases/Siemens-Energy-to-supply-ten-gas-turbines-to-Xcel-Energy.html",
+    "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/401086-ac.pdf"
    ],
    "proposed_value": {
     "Capacity (MW)": "928"
@@ -250,10 +300,15 @@
    "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/401086-ac.pdf",
    "used_for": [
     "Fuel",
-    "Capacity (MW)"
+    "Turbine/Engine Technology",
+    "Equipment Manufacturer/Model",
+    "Status",
+    "Conversion/replacement?",
+    "Owner(s)",
+    "Backup Power"
    ],
-   "outcome": "blocked",
-   "note": "Existing database link. The state sites were down on December 10, 2026 for a cyber incident. A person can file a records request for permit 182248."
+   "outcome": "verified",
+   "note": "It loads again on December 14, 2026. The attached application names five SGT6-5000F turbines. It states no megawatt rating."
   }
  ],
  "location": {

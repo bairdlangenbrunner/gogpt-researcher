@@ -121,10 +121,43 @@
        "note": "The Central Registry shows permit 181815 pending and linked to the site since 2025-10-10. The exact filing date of the application was not found, because TCEQ sites were down on 2026-12-10."
       }
      ]
+    },
+    "Equipment Manufacturer/Model": {
+     "value": "GE Vernova: 7F.05",
+     "refs": [
+      "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/399049-ac.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/399049-ac.pdf",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the file at https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/399049-ac.pdf. It is a package of files. Open the attached file 1-399049-ac.pdf and go to PDF page 375. The text on this page does not copy, so it was read with optical character recognition. It reads 'The two proposed General Electric (GE) model 7F.05 CTs'. CT means combustion turbine."
+    },
+    "Number Of Engines": {
+     "value": "2",
+     "refs": [
+      "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/399049-ac.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/399049-ac.pdf",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the file at https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/399049-ac.pdf. It is a package of files. Open the attached file 1-399049-ac.pdf and go to PDF page 375. The text on this page does not copy, so it was read with optical character recognition. It names two simple cycle turbines."
     }
    },
    "not_found": [
-    "Equipment Manufacturer/Model (source: the permit summary does not name a maker; existing GE Vernova 7F.05 value not re-verified)",
     "Start year (ERCOT queue and Cleanview lead give 2030 but no verified document)",
     "Backup Power (no source states it; the diesel is a backup fuel for the turbines, not a backup power plant)",
     "Latest Activity",
@@ -134,26 +167,29 @@
     "Captive industry type",
     "Captive non-industry use"
    ],
-   "notes": "The only document I could open was the saved copy of the air permit summary. The live TCEQ file is gone and TCEQ sites were down on 2026-12-10. Texas Notes already carry RN112300066, permit 181815 and 28INR0087."
+   "notes": "The permit application loaded again on December 14, 2026. Its pages were read by optical character recognition. It gives projected operation on July 1, 2029, while the newer queue date of 2030 is in the database, so the start year is left alone. Texas Notes already carry RN112300066, permit 181815 and 28INR0087."
   }
  ],
- "plant_findings": {},
- "qa": [
-  {
-   "gem_unit_id": "G100001090736",
-   "concern_type": "Owner(s)",
-   "question": "Is Invenergy LLC the right owner for North Royal Energy Center?",
-   "finding": "The permit summary names North Royal Energy Center LLC as the applicant. A project listing ties the ERCOT queue entry 28INR0087 to an Invenergy development company, but no document I opened says Invenergy holds the plant.",
-   "recommendation": "Leave Invenergy LLC as is only if a person can confirm the link. Otherwise change the owner to North Royal Energy Center LLC [100%] using the permit summary.",
-   "note": "Permit summary: https://web.archive.org/web/20261129184827/https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/181815-pls-english.pdf page 1, first paragraph after the title says 'North Royal Energy Center LLC (CN 606438505)'. Invenergy link: https://www.infrasure.ai/project/ercot-28inr0087-north-royal-thermal-tef--due-diligence, a lead site only.",
+ "plant_findings": {
+  "Owner(s)": {
+   "value": "Invenergy LLC [100%]",
    "refs": [
-    "https://web.archive.org/web/20261129184827/https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/181815-pls-english.pdf"
+    "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/399049-ac.pdf"
    ],
-   "proposed_value": {
-    "Owner(s)": "North Royal Energy Center LLC [100%]"
-   }
+   "verifications": [
+    {
+     "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/399049-ac.pdf",
+     "ok": true,
+     "contains_value": false,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "Open the file at https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/399049-ac.pdf. It is a package of files. Open the attached file 1-399049-ac.pdf and go to PDF page 376. The text on this page does not copy, so it was read with optical character recognition. The applicant contact reads 'Invenergy Thermal Development LLC' in care of 'Invenergy LLC'."
   }
- ],
+ },
+ "qa": [],
  "monitor": [],
  "newunits": [],
  "entities": [],
@@ -165,8 +201,8 @@
     "Capacity (MW)",
     "Status"
    ],
-   "outcome": "dead",
-   "note": "Live address returns 404 on 2026-12-10. fetch.py failed; Wayback snapshot from 2026-11-29 exists and was used."
+   "outcome": "verified",
+   "note": "It loads again on December 14, 2026. It gives the same facts as the saved copy, which stays as the link."
   },
   {
    "url": "https://web.archive.org/web/20261129184827/https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/181815-pls-english.pdf",
@@ -183,10 +219,14 @@
   {
    "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/399049-ac.pdf",
    "used_for": [
-    "existing source"
+    "Capacity (MW)",
+    "Owner(s)",
+    "Equipment Manufacturer/Model",
+    "Number Of Engines",
+    "Start year"
    ],
-   "outcome": "blocked",
-   "note": "Existing database link, not reopened; TCEQ down on 2026-12-10."
+   "outcome": "verified",
+   "note": "It loads again on December 14, 2026. The attached application is scanned in a way that does not copy as text. Pages were read by optical character recognition. It names two GE 7F.05 turbines and Invenergy."
   },
   {
    "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN112300066",
