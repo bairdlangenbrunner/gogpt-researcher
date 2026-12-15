@@ -62,7 +62,7 @@ gas-plant changes since then, not to backfill history before the tracker existed
 ## Retired year / planned retire year
 
 - **Retired Year** = the year the unit went offline, recorded as a retired milestone entry. **Mothballed units must not have a retired year**, since they have not been retired, only deactivated.
-- **Planned retire year**: when a source states a future retirement (often paired with a replacement unit coming online), record it as a scheduled event (status `retired`) with the projected year as the Event Year and the reported year as the Source Year. If the planned year changes, add a new scheduled event; never edit the existing one. Note any replacement context in Status Detail. There is no Planned checkbox.
+- **Planned retire year**: when a source states a future retirement (often paired with a replacement unit coming online), record it as a scheduled event (status `retired`) with the projected year as the Event Year and the reported year as the Source Year. If the planned year changes, add a new scheduled event; never edit the existing one. When a newer source drops the plan altogether (a resource plan that now keeps the unit running), tick the event's withdrawn checkbox and set its withdrawn year, with the newer source; never delete the event (the web form requires the withdrawn year; Baird 2026-12-15). Note any replacement context in Status Detail. There is no Planned checkbox.
 
 ## Cancellation year
 
@@ -95,7 +95,7 @@ entered is:
 | **Scheduled event** | a status the unit is projected to reach (planned operating year, planned construction start, planned retirement) | this year or later | status, event year, **source year** (when the schedule was reported), source |
 
 - Current status = the most recent milestone; **planned start year and planned retire year live in the scheduled timeline** as `operating` / `retired` scheduled events.
-- A pushed-back start year is a *new* scheduled `operating` event with the new year and the new source year; the old projection stays as history. A superseded scheduled event stays in place and the new status is recorded as a milestone.
+- A pushed-back start year is a *new* scheduled `operating` event with the new year and the new source year; the old projection stays as history. A superseded scheduled event stays in place and the new status is recorded as a milestone; a scheduled event whose plan is dropped is marked withdrawn with its withdrawn year, not deleted.
 - **Every scheduled event has an Event Year.** Never stage one without it.
 - One research finding often stages several entries (Case B in the training doc: a pre-construction milestone **plus** a scheduled `operating` 2029 event).
 - Every new timeline entry carries a datasource, inferred statuses included (see "Inferred statuses" above).
