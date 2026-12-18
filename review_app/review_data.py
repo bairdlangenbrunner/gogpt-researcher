@@ -201,6 +201,50 @@ def host_of(url):
     return h[4:] if h.startswith("www.") else h
 
 
+def refs_for_fields(fields, refs, current=None):
+    """({value column: [links]}, {value column: its Data Source column}) for a record's fields, so the
+    page can put each value's own sources beside it (source tags, Dan O'Beirne 2026-12-18). A
+    milestone row takes its own "<row> Data Source"; Status Detail carries its links in its text,
+    so a staged Status Detail with no refs entry gives the links its new text adds."""
+    by, cols = {}, {}
+    for c, v in (fields or {}).items():
+        rc = f"{c} Data Source" if c.startswith("Milestone: ") else ref_col_for(c)
+        raw = (refs or {}).get(rc)
+        urls = list(raw) if isinstance(raw, list) else split_urls(raw) if raw else []
+        if not urls and rc == c:
+            had = set(URL_RE.findall(str((current or {}).get(c) or "")))
+            urls = [u for u in URL_RE.findall(str(v or "")) if u not in had]
+        seen = []
+        for u in urls:
+            if u and u not in seen:
+                seen.append(u)
+        by[c], cols[c] = seen, rc
+    return by, cols
+
+
+def db_refs_of(rows):
+    """{GEM location ID: {link: {column: [unit ids]}}}: every link the database holds now for each
+    plant, from its export rows' Data Source cells and the links written into Status Detail and
+    Notes, so the page can say whether a proposed source is already in the database and where."""
+    out = {}
+    for uid, row in (rows or {}).items():
+        lid = str(row.get("GEM location ID") or "").strip()
+        if not lid:
+            continue
+        plant = out.setdefault(lid, {})
+        for col, cell in row.items():
+            if not cell or not (col.endswith("Data Source") or col in ("Status Detail", "Notes")):
+                continue
+            urls = URL_RE.findall(str(cell)) if col in ("Status Detail", "Notes") else split_urls(cell)
+            for u in urls:
+                if not u.lower().startswith("http"):
+                    continue
+                units = plant.setdefault(u, {}).setdefault(col, [])
+                if uid not in units:
+                    units.append(uid)
+    return out
+
+
 def load_lane(d, lane):
     p = Path(d) / f"staged_{lane}.json"
     if not p.exists():
@@ -503,6 +547,7 @@ def update_line(r, label, export_rows, us=True):
         if c not in current and row:
             current[c] = row.get(c, "")
     reverified = bool(r.get("reverified") or r.get("verdict") == "match")
+    refs_for, field_ref_cols = refs_for_fields(fields, refs, current)
     line = {
         "key": f"{label}::{r['record_id']}", "dir": label, "record_id": r["record_id"],
         "kind": kind, "reverified": reverified,
@@ -513,6 +558,7 @@ def update_line(r, label, export_rows, us=True):
         "current": current, "current_ref": current_ref,
         "remove_refs": [u for u in (r.get("remove_refs") or [])],
         "proposed_values": fields, "proposed_refs": proposed_refs,
+        "refs_for": refs_for, "field_ref_cols": field_ref_cols,
         "verifications": verification_map(r),
         "tier": tier_of(r), "independent": bool(r.get("independent")),
         "validation_errors": list(r.get("_validation_errors") or []),
@@ -568,8 +614,10 @@ def new_row_line(r, label, lane, us=True):
     refs = {**refs, **m_refs}
     for u in r.get("units") or []:
         uf, ur = milestone_rows(u)
-        units.append({"unit_name": u.get("unit_name") or "", "fields": {**(u.get("fields") or {}), **uf},
-                      "refs_by_col": {**_refs_by_col(u.get("refs")), **ur},
+        u_fields, u_refs = {**(u.get("fields") or {}), **uf}, {**_refs_by_col(u.get("refs")), **ur}
+        u_for, u_cols = refs_for_fields(u_fields, u_refs)
+        units.append({"unit_name": u.get("unit_name") or "", "fields": u_fields,
+                      "refs_by_col": u_refs, "refs_for": u_for, "field_ref_cols": u_cols,
                       "notes": notes_with_pointer(u), "action": u.get("action") or ""})
         verifications.update(verification_map(u))
     for rc, urls in list(refs.items()) + [kv for u in units for kv in u["refs_by_col"].items()]:
@@ -585,6 +633,7 @@ def new_row_line(r, label, lane, us=True):
         "current": {}, "current_ref": None,
         "proposed_values": fields, "proposed_refs": proposed_refs,
         "refs_by_col": _refs_by_col(refs), "units": units,
+        "refs_for": refs_for_fields(fields, refs)[0], "field_ref_cols": refs_for_fields(fields, refs)[1],
         "verifications": verifications,
         "tier": tier_of(r), "independent": bool(r.get("independent")),
         "source_language": r.get("source_language") or "",
@@ -679,6 +728,7 @@ def validation_fix_line(r, label, export_rows, us=True):
 def build(dirs, export_csv=None):
     plants = {}
     scope_rows = {}      # (country, state) -> (dir label, state name, export rows) of the first staging dir of that scope
+    db_refs = {}         # GEM location ID -> {link: {column: [unit ids]}}: what the database holds now (db_refs_of)
     labels, states, quarters, country = [], [], [], ""
     columns = []
     candidates = {}      # candidate slug -> the first watch item staged for it (for duplicate marks)
@@ -710,6 +760,12 @@ def build(dirs, export_csv=None):
         scope_country = scope.get("country") or ""
         scope_state = scope.get("state") or ""
         header, rows = load_export(csv_path, uids, scope_country, "" if scope_state == scope_country else scope_state)
+        for lid, links in db_refs_of(rows).items():
+            have_links = db_refs.setdefault(lid, {})
+            for u, cols in links.items():
+                for col, us_ in cols.items():
+                    keep = have_links.setdefault(u, {}).setdefault(col, [])
+                    keep.extend(x for x in us_ if x not in keep)
         if header and not columns:
             columns = header
         if rows and (scope_country, scope_state) not in scope_rows and "discovery" not in d.name:
@@ -860,6 +916,8 @@ def build(dirs, export_csv=None):
 
     out = []
     for p in plants.values():
+        if p.get("plant_pid") in db_refs:
+            p["db_refs"] = db_refs[p["plant_pid"]]
         for u in p["units"]:
             u["n"] = sum(1 for l in p["lines"] if l["gem_unit_id"] == u["gem_unit_id"])
         p["units"].sort(key=lambda u: (u["unit_name"], u["gem_unit_id"]))
