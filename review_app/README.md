@@ -99,7 +99,7 @@ Rules that came out of the first round (2026-10-05):
 - Filters survive a reload (2026-10-08). The route (filters plus the open plant) is kept in this browser's localStorage per scope (`review-route:<scope>`) and restored on load when the URL carries no route, because a published artifact's frame does not keep the hash. A link with a route in it still wins. Takes effect on the next build and publish.
 - The page is a snapshot. Calls already in the batch logs are laid over it at build time; a
   rebuild gets a fresh stamp and a publish of the new file to the same URL keeps the link.
-- A "push to log" button (shown once the page is synced; its info box links to the store spreadsheet) saves the viewer's calls and writes a request document to the `requests` collection (`requests/<viewer>~push`). It never writes the spreadsheet itself: a Claude Code session on the work profile then runs the sync-back recipe below, which appends the viewer's calls to the store `log` tab and the batch `review_log.jsonl`. The tab counts show "n shown" when a filter hides some of them.
+- A "decision log" menu (shown once the page is synced) holds "push my calls to the log" and "open the log" (the store spreadsheet). The push saves the viewer's calls and writes a request document to the `requests` collection (`requests/<viewer>~push`). It never writes the spreadsheet itself: a Claude Code session on the work profile then runs the sync-back recipe below, which appends the viewer's calls to the store `log` tab and the batch `review_log.jsonl`. The tab counts show "n shown" when a filter hides some of them.
 - Every call the page records carries a uuid `id` (`static_store.js`), the same `id` the store row and the sidecar record keep, so a page rebuilt from the logs recognizes its own calls and an import never appends one twice. Calls made on pages built before 2026-10-08 have no `id`; `import_log.py` derives one from the record's contents, the same every time, so those files import and re-import safely too.
 - The GEM database is never touched. The artifact holds only the proposed edits and the calls.
 
@@ -155,7 +155,7 @@ The import appends the records to each batch's `review_log.jsonl` and regenerate
   weak. Green defaults to accept, the rest to hold.
 - Keys: `j` / `k` next and previous change, `J` / `K` next and previous plant, `a` / `h` / `r`
   accept, hold, reject, `s` suggest, `u` undo, `o` open the first source link, `i` items,
-  `/` search, `?` help. The "how to" button explains the page in plain language.
+  `/` search, `?` help. The "help" menu holds the guide (the shared app's "how to"), methods, keyboard shortcuts and record issues; "display" holds light/dark and the color themes.
 - Checklist view (left pane): the nine QC/Country checklist groups, each a filter; every change
   and item carries a "checklist N" chip. Group 9 opens the close-out panel: a draft close-out
   note to copy, the sheets and docs to update with links, and on a United States page the IRP

@@ -88,9 +88,9 @@
    "gem_unit_id": "G100000401700",
    "concern_type": "Status",
    "question": "Is the Environmental Integrity Project wrong that Paris Energy Center is only proposed?",
-   "finding": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists Paris Energy Center, plant 50109, as operating, with all three generators in service since 1989. The Texas registry at https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100216555&program_code=AIROP shows an active federal operating permit O94 for Paris Generation LP. I found no document about a new plant by this name.",
-   "recommendation": "Keep the status as operating. Tell the project manager that the Environmental Integrity Project entry at https://oilandgaswatch.org/facility/rec_d3dtq3o7l7g4fps53c0g is probably a data error or a mix-up with a nearby project.",
-   "note": "That page is drawn by scripts and the fetch returned an empty shell, so I could not read its source documents. The 66 MW ERCOT entry 23INR0486 called Lamar Unit 1 Repower belongs to the Lamar Power Project of La Frontera Holdings, a different plant at https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933. The Public Utility Commission dockets 52997 and 55146 for Paris Generation LP and the Paris Farm Solar dockets were matched by name only and were not read.",
+   "finding": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists Paris Energy Center, plant 50109, as operating, with all three generators in service since 1989, and the Texas registry at https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100216555&program_code=AIROP shows an active federal operating permit O94 for Paris Generation LP. The Environmental Integrity Project entry turns out to describe a proposed 540 MW expansion named MPH Paris Peakers, not the existing plant. I found no public document for that expansion.",
+   "recommendation": "Keep the unit status as operating, since the Environmental Integrity Project entry is a separate proposed 540 MW expansion called MPH Paris Peakers. Look for a Texas Energy Fund notice of intent or Public Utility Commission record for it before adding a unit.",
+   "note": "That page draws its text with a script, so I read the data it loads. It lists the existing plant at 266 MW and one project, MPH Paris Peakers, an expansion of 540 MW with status Proposed and a flag that it is a Texas Energy Fund notice of intent only. The page gives no source document for it, and a web search found nothing independent that names MPH Paris Peakers. It stays a lead. The 66 MW ERCOT entry 23INR0486 called Lamar Unit 1 Repower belongs to the Lamar Power Project of La Frontera Holdings, a different plant at https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933. The Public Utility Commission dockets 52997 and 55146 for Paris Generation LP and the Paris Farm Solar dockets were matched by name only and were not read.",
    "refs": [
     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
     "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100216555&program_code=AIROP"
@@ -123,8 +123,8 @@
    "used_for": [
     "Status"
    ],
-   "outcome": "blocked",
-   "note": "fetch.py returned the empty page shell; the data load by script and was not found."
+   "outcome": "verified",
+   "note": "Page draws its text with a script, so I read the data it loads (oilandgaswatch.org/api/01-00_FACILITIES/data/rec_d3dtq3o7l7g4fps53c0g and the linked project record). The facility is Paris Energy Center, RN100216555, an existing 266 MW combined cycle plant in Lamar County. Its one project is MPH Paris Peakers, an expansion to add 540 MW, status Proposed, flagged as a Texas Energy Fund notice of intent only. The listing is a lead site and links to GEM's own wiki page, so it is not cited for a value."
   },
   {
    "url": "https://www.tceq.texas.gov/assets/public/permitting/air/publicnotice/38945sob.pdf",

@@ -299,9 +299,9 @@
    "gem_unit_id": "G100000411221",
    "concern_type": "Status",
    "question": "Is Mark One fully operating, as GEM shows, or partly operating as EIP shows?",
-   "finding": "The EIP Oil and Gas Watch page at https://oilandgaswatch.org/facility/rec_d3dtq3o7l7g4fps53bng is drawn by script and gave no text to the fetch tool. The EIA table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists all eight generators CTG-1 to CTG-8 as '(OP) Operating', with operating dates of November 2022 for six and October 2024 for two.",
+   "finding": "The EIP Oil and Gas Watch page at https://oilandgaswatch.org/facility/rec_d3dtq3o7l7g4fps53bng draws its text with a script. The data it loads lists the Mark One II project, four added simple cycle turbines of 242 MW, as Partially Operating with 2024 as the operating year. The EIA table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists all eight generators CTG-1 to CTG-8 as '(OP) Operating', with operating dates of November 2022 for six and October 2024 for two.",
    "recommendation": "Leave all eight units as operating. EIP's partly operating label most likely reflects the 2024 addition of the last two units.",
-   "note": "I could not read the EIP page, so I do not know EIP's reason. No retirement, mothballing or planned retirement appears in the EIA table for any unit.",
+   "note": "EIP's page gives no reason for Partially Operating and cites no document. EIP counts four added turbines while the EIA table lists two added in October 2024, so its label looks like a lag or a count difference. No retirement, mothballing or planned retirement appears in the EIA table for any unit.",
    "refs": [
     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
    ]
@@ -400,8 +400,8 @@
    "used_for": [
     "Status"
    ],
-   "outcome": "blocked",
-   "note": "Page is drawn by script; fetch.py returned only the empty shell. The underlying data call was not found within budget."
+   "outcome": "verified",
+   "note": "Page draws its text with a script, so I read the data it loads (oilandgaswatch.org/api/01-00_FACILITIES/data/rec_d3dtq3o7l7g4fps53bng and the linked project record). The facility is Mark One Power Station, RN111112082. Its one project, Mark One II, is the construction of four additional simple cycle turbines, 242 MW, status Partially Operating, operating year 2024. The listing is a lead site and links to GEM's own wiki page, so it is not cited for a value."
   },
   {
    "url": "https://www.power-eng.com/gas/cps-energy-to-acquire-1632-mw-gas-portfolio-for-1-38b-in-southeast-texas/",

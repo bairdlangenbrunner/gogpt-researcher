@@ -676,9 +676,9 @@
    "gem_unit_id": "G100000413032",
    "concern_type": "Status",
    "question": "Is Remy Jade fully operating, as EIA shows, not partly operating as EIP shows?",
-   "finding": "The EIA-860M table for October 2026 lists all eight units CTG-1 to CTG-8 as operating. WattBridge announced commissioning of all eight packages in September 2024. The EIP page loads only through scripts and I could not read its source documents.",
+   "finding": "The EIA-860M table for October 2026 lists all eight units CTG-1 to CTG-8 as operating, and WattBridge announced commissioning of all eight packages in September 2024. The EIP page draws its text with a script. The data it loads lists Remy Jade II as Partially Operating, with two turbines operating in 2024, and Remy Jade III as Proposed for 2028.",
    "recommendation": "Leave all eight units as operating.",
-   "note": "EIA table: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 66604. WattBridge release: https://www.prnewswire.com/news-releases/wattbridge-begins-commercial-operations-at-the-384-mw-remy-jade-facility-its-sixth-generating-station-in-4-years-302249578.html. EIP page tried: https://oilandgaswatch.org/facility/rec_d3dtq3o7l7g4fps53c4g, which returned an empty script shell. EIP likely reflects the two October 2024 units or a data lag.",
+   "note": "EIA table: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 66604. WattBridge release: https://www.prnewswire.com/news-releases/wattbridge-begins-commercial-operations-at-the-384-mw-remy-jade-facility-its-sixth-generating-station-in-4-years-302249578.html. EIP page: https://oilandgaswatch.org/facility/rec_d3dtq3o7l7g4fps53c4g, read through the data the page loads. EIP says only two of the six Remy Jade II turbines run, which does not match the EIA table or the WattBridge release, so it looks like a lag. EIP also still shows Remy Jade III as Proposed for 2028, while the Public Utility Commission letter below says the project was withdrawn from the Texas Energy Fund.",
    "refs": [
     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
     "https://www.prnewswire.com/news-releases/wattbridge-begins-commercial-operations-at-the-384-mw-remy-jade-facility-its-sixth-generating-station-in-4-years-302249578.html"
@@ -757,8 +757,8 @@
    "used_for": [
     "Status"
    ],
-   "outcome": "blocked",
-   "note": "fetch.py returned an empty script shell on the first route; not pursued further within budget."
+   "outcome": "verified",
+   "note": "Page draws its text with a script, so I read the data it loads (oilandgaswatch.org/api/01-00_FACILITIES/data/rec_d3dtq3o7l7g4fps53c4g and the linked project records). The facility is Remy Jade Power Station, RN111340964. Project Remy Jade II is six added simple cycle turbines of 300 MW, Partially Operating, two turbines operating in 2024. Project Remy Jade III is 102 MW, status Proposed, expected 2028. The listing is a lead site and links to GEM's own wiki page, so it is not cited for a value."
   },
   {
    "url": "https://www.infrasure.ai/project/ercot-24inr0382-remy-jade-iii-power-station",

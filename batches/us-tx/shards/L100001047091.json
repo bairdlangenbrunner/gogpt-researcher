@@ -83,17 +83,97 @@
        "note": "Thermal imagery captured in late March 2026 shows a turbine in operation. This is the latest date by which it was operating. A commercial operation date was not found."
       }
      ]
+    },
+    "Capacity (MW)": {
+     "value": "360.5",
+     "refs": [
+      "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/401169-ac.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/401169-ac.pdf",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the file at https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/401169-ac.pdf. It is a package of files. Open the attached file 1-401169-ac.pdf and go to PDF page 56. The table lists 5 Titan 350 turbines of 38 MW and 5 GE LM2500 turbines of 34 MW. PDF page 21 gives the LM2500 rating as 34.1 MW. Five times 38 and five times 34.1 is 360.5 MW, which matches the database."
+    },
+    "Equipment Manufacturer/Model": {
+     "value": "Solar Turbines: Titan 350, GE Vernova: LM2500",
+     "refs": [
+      "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/401169-ac.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/401169-ac.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the file at https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/401169-ac.pdf. It is a package of files. Open the attached file 1-401169-ac.pdf and go to PDF page 56. The table names the Titan 350 and GE LM2500 turbines."
+    },
+    "Turbine/Engine Technology": {
+     "value": "gas turbine",
+     "refs": [
+      "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/401169-ac.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/401169-ac.pdf",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the file at https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/401169-ac.pdf. It is a package of files. Open the attached file 1-401169-ac.pdf and go to PDF page 21. The turbines are described as simple cycle turbines."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/401169-ac.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/401169-ac.pdf",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Open the file at https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/401169-ac.pdf. It is a package of files. Open the attached file 1-401169-ac.pdf and go to PDF page 22. The text says the first five turbines are 'used for primary power'. PDF page 21 says all ten run on natural gas in the routine case."
+    },
+    "Owner(s)": {
+     "value": "Abilene Data Center Campus Master Association [100%]",
+     "refs": [
+      "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/401169-ac.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/401169-ac.pdf",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Open the file at https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/401169-ac.pdf. It is a package of files. Open the attached file 1-401169-ac.pdf and go to PDF page 21. The text says this association currently operates the Longhorn Data Center."
     }
    },
    "not_found": [
-    "Capacity (MW)",
-    "CHP",
-    "Equipment Manufacturer/Model",
-    "Turbine/Engine Technology",
-    "Backup Power",
-    "Owner(s)"
+    "CHP"
    ],
-   "notes": "Unit 1 is still operating. The dead TCEQ links could not be replaced for capacity 360.5 MW, CHP, equipment or owner. The TCEQ site was down on December 10, 2026, the saved copies of the application files do not show the values, and a Cleanview page that may hold them is drawn by scripts and could not be read. The Backup Power source is covered by a question."
+   "notes": "Unit 1 is still operating. The permit application loaded again on December 14, 2026 and states the capacity and turbine models. It says nothing on combined heat and power."
   },
   {
    "gem_unit_id": "G100001090766",
@@ -487,11 +567,12 @@
    "gem_unit_id": "G100001053478",
    "concern_type": "Backup Power",
    "question": "Should the Longhorn turbines be marked as backup power?",
-   "finding": "A Texas Tribune article from July 2026 says Crusoe told reporters the 10 existing turbines will only be used for backup power. They are permitted for continuous use. GEM shows Backup Power no for units 1 and 2.",
-   "recommendation": "Leave Backup Power as no for now, because the permits allow continuous use. Ask the project manager whether the owner's statement should change it.",
-   "note": "Source: Texas Tribune, July 9, 2026, at https://www.texastribune.org/2026/07/09/texas-data-centers-ai-power-plants-pollution-state-permits/. Find the paragraph that starts 'In 2024, Stargate's developers secured permission' and the sentence 'Crusoe, told Floodlight that the turbines will only be used for back up power'.",
+   "finding": "A Texas Tribune article from July 2026 says Crusoe told reporters the 10 existing turbines will only be used for backup power. The 2025 permit application says five are used for primary power and all ten run on natural gas in the routine case. The database shows Backup Power no.",
+   "recommendation": "Leave Backup Power as no. Ask the project manager whether the owner's later statement should change it.",
+   "note": "Source: Texas Tribune, July 9, 2026, at https://www.texastribune.org/2026/07/09/texas-data-centers-ai-power-plants-pollution-state-permits/. Find the paragraph that starts 'In 2024, Stargate's developers secured permission' and the sentence 'Crusoe, told Floodlight that the turbines will only be used for back up power'. Open the file at https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/401169-ac.pdf. It is a package of files. Open the attached file 1-401169-ac.pdf and go to PDF page 21. The heading is 'Routine operating scenario'.",
    "refs": [
-    "https://www.texastribune.org/2026/07/09/texas-data-centers-ai-power-plants-pollution-state-permits/"
+    "https://www.texastribune.org/2026/07/09/texas-data-centers-ai-power-plants-pollution-state-permits/",
+    "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/401169-ac.pdf"
    ],
    "proposed_value": {
     "Backup Power": "yes"
@@ -550,6 +631,17 @@
    "note": "RN112029061 is printed in the saved summary at https://web.archive.org/web/20261129101508/https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/182126-pls-english.pdf.",
    "refs": [
     "https://web.archive.org/web/20261129101508/https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/182126-pls-english.pdf"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001090788",
+   "concern_type": "status",
+   "question": "Are most of the Longhorn unit 3 backup engines already installed?",
+   "finding": "The 2025 permit application for the first turbines lists backup diesel engines already at the site and regularly tested. The database text for unit 3 marks 56 of its 68 engines as existing, 154.9 MW, yet shows the whole unit as pre-construction.",
+   "recommendation": "Ask the project manager to split the 56 existing engines into an operating unit and leave the 12 new ones as pre-construction.",
+   "note": "Open the file at https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/401169-ac.pdf. It is a package of files. Open the attached file 1-401169-ac.pdf and go to PDF page 22. The text reads 'There are also diesel emergency generators and belly tanks at the location used onsite for emergency purposes but are regularly tested/maintained.' PDF page 56 totals the emergency engine table. It includes 154.9 MW of backup engines and 15 MW of black start engines, the engines that restart the plant after an outage. The 154.9 MW is my sum of the groups marked existing in the database text.",
+   "refs": [
+    "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/401169-ac.pdf"
    ]
   }
  ],
@@ -615,23 +707,27 @@
     "Capacity (MW)"
    ],
    "outcome": "failed",
-   "note": "Page is drawn by scripts. fetch.py returned the shell without the text."
+   "note": "The page loads in full (read with a plain request). It is the sales page for a paid report on behind-the-meter data centers, and says the full report is for customers only. It names no Abilene capacity, so nothing was taken from it. The capacity rests on the state air permit summary listed above."
   },
   {
    "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/401169-ac.pdf",
    "used_for": [
-    "Capacity (MW)"
+    "Capacity (MW)",
+    "Turbine/Engine Technology",
+    "Equipment Manufacturer/Model",
+    "Owner(s)",
+    "Backup Power"
    ],
-   "outcome": "blocked",
-   "note": "404 live, Wayback copy lacks the values."
+   "outcome": "verified",
+   "note": "It loads again on December 14, 2026. The attached application gives five Titan 350 turbines of 38 MW and five GE LM2500 turbines of 34.1 MW."
   },
   {
    "url": "https://www.tceq.texas.gov/assets/public/permitting/air/publicnotice/37589sob.pdf",
    "used_for": [
     "Capacity (MW)"
    ],
-   "outcome": "blocked",
-   "note": "404 live, Wayback copy lacks the values."
+   "outcome": "not relevant",
+   "note": "It loads again on December 14, 2026. It is the draft basis for the operating permit. It describes the turbines and backup generators and states no megawatts."
   }
  ]
 }

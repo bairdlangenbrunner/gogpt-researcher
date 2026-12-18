@@ -1165,6 +1165,57 @@
    "tier": "medium",
    "independent": false,
    "note": "The Chevron release at https://www.chevron.com/newsroom/2026/q2/chevron-signs-20-year-power-agreement-with-microsoft-for-west-texas-data-center describes electricity going directly to the data center. It names no sale to the grid. The Midland story at https://www.mrt.com/news/article/pecos-tx-chevron-microsoft-data-center-22315597.php says Microsoft expects to connect to the grid over time, so this may change."
+  },
+  "Latitude": {
+   "value": "31.1342861",
+   "refs": [
+    "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/399548-ac.pdf"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/399548-ac.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "Open the file at https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/399548-ac.pdf. It is a package of files. Open the attached file 1-399548-ac.pdf and go to PDF page 113. The registry form in the application reads latitude 31.1342861 and longitude -103.438308334. This is the point the database already holds."
+  },
+  "Longitude": {
+   "value": "-103.4383083",
+   "refs": [
+    "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/399548-ac.pdf"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/399548-ac.pdf",
+     "ok": true,
+     "contains_value": false,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "Open the file at https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/399548-ac.pdf. It is a package of files. Open the attached file 1-399548-ac.pdf and go to PDF page 113. The registry form in the application reads latitude 31.1342861 and longitude -103.438308334. This is the point the database already holds."
+  },
+  "Location accuracy": {
+   "value": "exact",
+   "refs": [
+    "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/399548-ac.pdf"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/399548-ac.pdf",
+     "ok": true,
+     "contains_value": false,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "Open the file at https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/399548-ac.pdf. It is a package of files. Open the attached file 1-399548-ac.pdf and go to PDF page 113. The applicant states the coordinates of its own site, and they match the database point."
   }
  },
  "qa": [
@@ -1174,9 +1225,10 @@
    "question": "Should each combined cycle unit's capacity include its steam turbine?",
    "finding": "The draft permit gives 555.7 MW for each gas turbine only. It says each feeds a steam turbine in a 1x1x1 layout but gives no steam turbine rating.",
    "recommendation": "Leave 555.7 MW for now. Ask the project manager whether to add an estimate once the owner or the final permit gives the steam turbine output.",
-   "note": "Page 7, item 5.A of https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/181895_PSDTX1684_GHGPSDTX260_NAPD_4bffd450 says 'Each HRSG supplies steam to a single steam turbine that operates in a 1x1x1 configuration'. No steam turbine MW was found.",
+   "note": "Page 7, item 5.A of https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/181895_PSDTX1684_GHGPSDTX260_NAPD_4bffd450 says 'Each HRSG supplies steam to a single steam turbine that operates in a 1x1x1 configuration'. No steam turbine MW was found. Open the file at https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/399548-ac.pdf. It is a package of files. Open the attached file 1-399548-ac.pdf and go to PDF page 53. The original application gives only a site total of 2,595 MW net and does not split it by turbine.",
    "refs": [
-    "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/181895_PSDTX1684_GHGPSDTX260_NAPD_4bffd450"
+    "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/181895_PSDTX1684_GHGPSDTX260_NAPD_4bffd450",
+    "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/399548-ac.pdf"
    ],
    "proposed_value": {}
   },
@@ -1190,18 +1242,6 @@
    "refs": [
     "https://www.chevron.com/newsroom/2026/q2/chevron-signs-20-year-power-agreement-with-microsoft-for-west-texas-data-center",
     "https://worldoil.com/news/2025/11/12/chevron-selects-west-texas-for-first-ai-data-center-power-project/"
-   ],
-   "proposed_value": {}
-  },
-  {
-   "gem_unit_id": "G100001090626",
-   "concern_type": "location",
-   "question": "Is the Kilby site point exact?",
-   "finding": "The draft permit gives driving directions to the site near Pecos, not coordinates. The GEM point is marked exact and its old source, a state application PDF, is no longer reachable.",
-   "recommendation": "Keep the point. Confirm it later against the application's site map or a satellite look when the state's site is back.",
-   "note": "Searched the draft permit at https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/181895_PSDTX1684_GHGPSDTX260_NAPD_4bffd450 for coordinates and found none. The original application at https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/399548-ac.pdf returns 404 live and its Wayback copy at http://web.archive.org/web/20260206225526/https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/399548-ac.pdf is a one-page stub. No satellite look was run in this pass.",
-   "refs": [
-    "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/181895_PSDTX1684_GHGPSDTX260_NAPD_4bffd450"
    ],
    "proposed_value": {}
   }
@@ -1272,11 +1312,13 @@
    "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/399548-ac.pdf",
    "used_for": [
     "Fuel",
-    "Capacity (MW)",
-    "Status"
+    "Status",
+    "Turbine/Engine Technology",
+    "Equipment Manufacturer/Model",
+    "Location accuracy"
    ],
-   "outcome": "dead",
-   "note": "Live address returns 404. Wayback snapshot of February 6, 2026 is a one-page stub that says the real files are inside a portfolio. The draft permit above replaces it as a source."
+   "outcome": "verified",
+   "note": "It loads again on December 14, 2026. The attached application of October 2025 gives two combined cycle and fifteen simple cycle turbines and the site coordinates."
   },
   {
    "url": "http://web.archive.org/web/20261129024852/https://www.tceq.texas.gov/agency/decisions/hearings/events/public-meeting-energy-forge-one-llc-181895-psdtx1684-and-ghgpsdtx260",

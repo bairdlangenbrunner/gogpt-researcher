@@ -10,10 +10,10 @@
       "quarter": "q4-2026",
       "csv": "gem_export_gogpt.csv"
     },
-    "generated": "2026-12-11T14:35:40-05:00",
+    "generated": "2026-12-14T13:27:16-05:00",
     "mode": "update",
     "counts": {
-      "records": 8
+      "records": 9
     }
   },
   "records": [
@@ -540,6 +540,65 @@
       "researcher_notes": "Request 30INR0114, Longleaf II Power Station, applicant WattBridge Texas Holdings, LLC. ERCOT lists 600.0 MW, technology GT, projected commercial operation 2030-07-01, point of interconnection 3321 Redland 345 kV. Study phase: SS Completed, FIS Started, No IA. Status is announced because ERCOT shows no signed agreement yet, so the request alone makes it announced. The start year is ERCOT's projected date, not a built date. Longleaf II Power Station, request 600 MW at Redland 345 kV, the same point as request 26INR0294 that GEM holds for unit 1. Applicant WattBridge Texas Holdings, LLC; GEM lists ProEnergy Services as owner, so owner is not set here.",
       "country": "United States",
       "record_id": "L100001043022:new:2"
+    },
+    {
+      "gem_plant_id": "L100000402195",
+      "plant_name": "Paris energy center",
+      "unit_name": "PK1",
+      "fields": {
+        "Fuel": "fossil gas: unknown",
+        "Status": "shelved - inferred 2 y",
+        "Turbine/Engine Technology": "gas turbine",
+        "Capacity (MW)": "540.0"
+      },
+      "refs": {
+        "Fuel Data Source": [
+          "https://interchange.puc.texas.gov/Documents/56455_137_1399248.PDF"
+        ],
+        "Status Data Source": [
+          "https://interchange.puc.texas.gov/Documents/56455_137_1399248.PDF"
+        ],
+        "Turbine/Engine Technology Data Source": [
+          "https://interchange.puc.texas.gov/Documents/56455_137_1399248.PDF"
+        ],
+        "Capacity Data Source": [
+          "https://interchange.puc.texas.gov/Documents/56455_137_1399248.PDF"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://interchange.puc.texas.gov/Documents/56455_137_1399248.PDF",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Letter of May 31, 2024 from Hull Street Energy for MPH Paris Peakers: a 540 MW peaking facility at the existing Paris Energy Center site in Paris, Texas."
+        }
+      ],
+      "milestones": [
+        {
+          "status": "announced",
+          "year": "2024",
+          "sources": [
+            "https://interchange.puc.texas.gov/Documents/56455_137_1399248.PDF"
+          ],
+          "period": "May"
+        },
+        {
+          "status": "shelved - inferred 2 y",
+          "year": "2026",
+          "sources": [
+            "https://interchange.puc.texas.gov/Documents/56455_137_1399248.PDF"
+          ],
+          "period": "May"
+        }
+      ],
+      "not_found": {
+        "Start year": "The letter gives no start year."
+      },
+      "researcher_notes": "Hull Street Energy's letter of May 31, 2024 asks for a Texas Energy Fund loan for a 540 MW peaking facility at the existing Paris Energy Center. Peaking is entered as gas turbine. The letter names no fuel, so gas is entered as unknown gas because the site is a gas plant. No report after May 2024 was found in Lamar County minutes or web searches, so the two year rule makes it shelved by inference.",
+      "tier": "medium",
+      "country": "United States",
+      "record_id": "L100000402195:new:pk1"
     }
   ]
 }

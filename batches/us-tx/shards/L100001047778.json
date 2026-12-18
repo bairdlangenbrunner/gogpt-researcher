@@ -396,7 +396,7 @@
    "question": "Should the unit capacity be 247.65 MW rather than 247.5 MW?",
    "finding": "The queue entry 27INR0497 is 495.3 MW for two blocks, so each is 247.65 MW. The database holds 247.5 MW.",
    "recommendation": "Leave as is. The difference is 0.15 MW and the split is a colleague's choice.",
-   "note": "Queue figure is from the pre-sweep harvest of the ERCOT queue page https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933, which I could not open as a cited page.",
+   "note": "The queue figure is in the grid operator's November 2026 report at https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207, sheet Project Details - Large Gen, request 27INR0497: Black Mountain Somervell Gas Combined, Fort Worth Power Core LLC, Somervell County, combined cycle, 495.3 MW, projected September 28, 2029.",
    "refs": []
   }
  ],
@@ -460,8 +460,17 @@
    "used_for": [
     "Capacity (MW)"
    ],
-   "outcome": "blocked",
-   "note": "Queue page is drawn by script. Used only as the harvest lead."
+   "outcome": "verified",
+   "note": "The report list page is built by a script, but each report is a file the list links to. I opened the list's link for the November 2026 GIS Report (RPT.00015933 ... GIS_Report_November2026.xlsx) and read the sheet. Project Details - Large Gen sheet, request 27INR0497, project name Black Mountain Somervell Gas Combined, interconnecting entity Fort Worth Power Core LLC, Somervell County, gas, combined cycle, 495.3 MW, projected commercial date September 28, 2029, point of interconnection Dinosaur Switch."
+  },
+  {
+   "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+   "used_for": [
+    "Capacity (MW)",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Project Details - Large Gen sheet, request 27INR0497, project name Black Mountain Somervell Gas Combined, interconnecting entity Fort Worth Power Core LLC, Somervell County, gas, combined cycle, 495.3 MW, projected commercial date September 28, 2029, point of interconnection Dinosaur Switch."
   }
  ]
 }

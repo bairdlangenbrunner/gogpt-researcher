@@ -187,7 +187,7 @@
      ],
      "tier": "low",
      "independent": false,
-     "note": "The value stays 2029, but the evidence conflicts.\n\nStart year:\n- The application at https://assets.comptroller.texas.gov/open-data/jeti/J0021/J0021-stonecreek-damonisd-app.pdf projects commercial operation in 2028.\n- The grid queue entry 26INR0408 gives an in service date of February 1, 2029.\n- The Oil and Gas Watch page expects 2027. I could not open it.\n- A projected year is a scheduled event. The human adds a new entry and never changes an existing one."
+     "note": "The value stays 2029, but the evidence conflicts.\n\nStart year:\n- The application at https://assets.comptroller.texas.gov/open-data/jeti/J0021/J0021-stonecreek-damonisd-app.pdf projects commercial operation in 2028.\n- The grid queue entry 26INR0408 gives an in service date of February 1, 2029.\n- The Oil and Gas Watch listing expects 2027 for a 202 MW simple cycle plant, last checked December 11, 2025. It is a lead site and names no source document, so the 2027 year is not cited.\n- A projected year is a scheduled event. The human adds a new entry and never changes an existing one."
     }
    },
    "not_found": [
@@ -207,7 +207,7 @@
    "question": "Is the Stone Creek start year 2028, 2029, or 2027?",
    "finding": "The October 2025 tax application projects operation in 2028. The grid queue entry 26INR0408 says February 1, 2029, matching the database. Oil and Gas Watch is said to expect 2027.",
    "recommendation": "Keep 2029 for now. Ask the project manager to add a scheduled event for 2028 with source year 2025 if the application is judged the newest company statement.",
-   "note": "Open https://assets.comptroller.texas.gov/open-data/jeti/J0021/J0021-stonecreek-damonisd-app.pdf and look at 'Projected commencement year of commercial operations'. The ERCOT queue page https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933 is drawn by script, so I could not open it as a cited page. The Oil and Gas Watch page https://oilandgaswatch.org/facility/rec_d3dtq3o7l7g4fps53c90 returned no readable text.",
+   "note": "Open https://assets.comptroller.texas.gov/open-data/jeti/J0021/J0021-stonecreek-damonisd-app.pdf and look at 'Projected commencement year of commercial operations'. The grid operator's November 2026 report at https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207, sheet Project Details - Large Gen, request 26INR0408 reads: Liatris Flexible Gas, Stone Creek Peaker LLC, Brazoria County, gas turbine, 204.71 MW, projected February 1, 2029, with an interconnection agreement signed. The Oil and Gas Watch page https://oilandgaswatch.org/facility/rec_d3dtq3o7l7g4fps53c90 draws its text with a script; the data it loads says 202 MW, expected 2027, last checked December 11, 2025, and names no source document.",
    "refs": [
     "https://assets.comptroller.texas.gov/open-data/jeti/J0021/J0021-stonecreek-damonisd-app.pdf"
    ],
@@ -275,16 +275,16 @@
    "used_for": [
     "Start year"
    ],
-   "outcome": "failed",
-   "note": "No readable text and name not found."
+   "outcome": "verified",
+   "note": "Page draws its text with a script, so I read the data it loads (oilandgaswatch.org/api/01-00_FACILITIES/data/rec_d3dtq3o7l7g4fps53c90 and the linked project record). Stone Creek Peaker Plant, RN111966826, Damon, Brazoria County. Its project is a new 202 MW simple cycle plant, status Proposed, expected operating year 2027, last checked December 11, 2025, with one air construction permit record. The listing is a lead site, so it is not cited for the start year."
   },
   {
    "url": "https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933",
    "used_for": [
     "Start year"
    ],
-   "outcome": "blocked",
-   "note": "Script drawn page."
+   "outcome": "verified",
+   "note": "The report list page is built by a script, but each report is a file the list links to. I opened the list's link for the November 2026 GIS Report (RPT.00015933 ... GIS_Report_November2026.xlsx) and read the sheet. Project Details - Large Gen sheet, request 26INR0408, project name Liatris Flexible Gas, interconnecting entity Stone Creek Peaker LLC, Brazoria County, gas turbine, 204.71 MW, projected commercial date February 1, 2029, interconnection agreement signed. Requests 27INR0095 and 30INR0073 are Bulldog Power and Bulldog Power II, Bulldog Power LLC, Brazoria County, 311 MW each, at the TNMP FM524 substation."
   },
   {
    "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=7923908&Rendition=Web",
@@ -295,6 +295,14 @@
    ],
    "outcome": "blocked",
    "note": "Agency sites were down December 10, 2026."
+  },
+  {
+   "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Project Details - Large Gen sheet, request 26INR0408, project name Liatris Flexible Gas, interconnecting entity Stone Creek Peaker LLC, Brazoria County, gas turbine, 204.71 MW, projected commercial date February 1, 2029, interconnection agreement signed. Requests 27INR0095 and 30INR0073 are Bulldog Power and Bulldog Power II, Bulldog Power LLC, Brazoria County, 311 MW each, at the TNMP FM524 substation."
   }
  ]
 }

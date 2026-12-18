@@ -1,0 +1,4317 @@
+{
+ "scope": "us-tx",
+ "generated": "2026-12-14T10:57:58",
+ "sources_listed": 20,
+ "summary": {
+  "opened": 17,
+  "partial": 12,
+  "could_not_open": 7,
+  "incomplete_give_ups": 0,
+  "other_cited_pages_that_load": 17
+ },
+ "opened": [
+  {
+   "source_id": "tceq-registry-open-data",
+   "source_name": "TCEQ Central Registry files on data.texas.gov (five regional datasets, Socrata JSON, RN to air permit number)",
+   "address": "https://data.texas.gov/resource/msah-s2rv.json?$limit=5",
+   "role": "permit_record",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 4,
+    "bytes_saved": 16000,
+    "items_listed_as_read": 8,
+    "proof_bytes": 4760,
+    "saved_copy": "scopes/us-tx/work/access/tceq-registry-open-data.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://data.texas.gov/resource/msah-s2rv.json?$limit=5",
+     "date": "2026-12-11",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "8 items listed as read in the run's answers",
+     "origin": "coverage",
+     "source_id": "tceq-registry-open-data"
+    },
+    {
+     "url": "https://data.texas.gov/resource/msah-s2rv.json",
+     "date": "2026-12-10T09:10:00-05:00",
+     "route": "site_api",
+     "result": "ok",
+     "detail": "Socrata JSON answered; five regional datasets hold RN, site, county, customer and air permit numbers (programs AIRNSR and AIROP).",
+     "origin": "attempt:stage-a us-tx",
+     "source_id": "tceq-registry-open-data"
+    },
+    {
+     "url": "data.texas.gov/resource/msah-s2rv.json?$limit=5",
+     "date": "2026-12-10T15:00:10",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "4 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "tceq-registry-open-data"
+    },
+    {
+     "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.texas.gov&q=air",
+     "date": "2026-12-10T09:10:30-05:00",
+     "route": "search",
+     "result": "partial",
+     "detail": "The Socrata catalog lists the five Central Registry datasets but no air permit, pending permit or standard permit registration dataset.",
+     "origin": "attempt:stage-a us-tx",
+     "source_id": "tceq-registry-open-data"
+    }
+   ],
+   "worked_via": "the fetch ladder (8 items listed as read in the run's answers)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-11"
+  },
+  {
+   "source_id": "tceq-pending-permits",
+   "source_name": "TCEQ pending permits datatable (every application on public notice with links to the notice, application and draft permit)",
+   "address": "https://www.tceq.texas.gov/assets/public/comm_exec/permits/permit-datatables.html",
+   "role": "permit_notices",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 4,
+    "bytes_saved": 16000,
+    "items_listed_as_read": 1,
+    "proof_bytes": 117178,
+    "saved_copy": "scopes/us-tx/work/access/tceq-pending-permits.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.tceq.texas.gov/assets/public/comm_exec/permits/permit-datatables.html",
+     "date": "2026-12-10T09:11:00-05:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "404 from the curl, browser fingerprint and Chrome render routes; www.tceq.texas.gov shows a temporary homepage because of a cyber incident.",
+     "origin": "attempt:stage-a us-tx",
+     "source_id": "tceq-pending-permits"
+    },
+    {
+     "url": "https://web.archive.org/web/20251223155008id_/https://www.tceq.texas.gov/assets/public/comm_exec/permits/permit-datatables.html",
+     "date": "2026-12-10T15:02:12",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route rate_limit_wait",
+     "origin": "access_proof",
+     "source_id": "tceq-pending-permits"
+    },
+    {
+     "url": "https://www.tceq.texas.gov/assets/public/comm_exec/permits/permit-datatables.html",
+     "date": "2026-12-10T09:11:30-05:00",
+     "route": "render",
+     "result": "fail",
+     "detail": "Chrome render also returned 404 Not Found.",
+     "origin": "attempt:stage-a us-tx",
+     "source_id": "tceq-pending-permits"
+    },
+    {
+     "url": "https://www.tceq.texas.gov/assets/public/comm_exec/permits/permit-datatables.html",
+     "date": "2026-12-11",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "1 items listed as read in the run's answers",
+     "origin": "coverage",
+     "source_id": "tceq-pending-permits"
+    },
+    {
+     "url": "https://web.archive.org/web/20251223155008id_/https://www.tceq.texas.gov/assets/public/comm_exec/permits/permit-datatables.html",
+     "date": "2026-12-10T09:12:00-05:00",
+     "route": "wayback",
+     "result": "ok",
+     "detail": "The 2025-12-23 Wayback copy loaded (117 KB, 277 rows; air rows read 'Air Quality Permit Number N').",
+     "origin": "attempt:stage-a us-tx",
+     "source_id": "tceq-pending-permits"
+    },
+    {
+     "url": "https://www.tceq.texas.gov/downloads/agency/decisions/hearings/notices/2025/2025-11-10-mph-bastrop-peakers-178585-etc-pm.pdf",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: dead: Live address returns 404. The Wayback snapshot of 2026-11-30 loads and is cited.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.tceq.texas.gov/downloads/agency/decisions/agendas/soah/2025-0521-wr-taba.pdf",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: Live address returned 404 during the TCEQ outage. A Wayback copy exists but was not cited.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.tceq.texas.gov",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: The commission's sites were down after the December 10, 2026 cyber incident. I used the open data copy on data.texas.gov instead. A person can request the registry page later.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/178987-nori-english.pdf",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: Live address returns 404 during the agency outage and the Wayback availability lookup shows no snapshot.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/179777-nori-english.pdf",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: dead: Live address returned 404. The agency's sites were in a cyber incident on December 10, 2026. A Wayback copy is cited instead.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/180810-pls-english.pdf",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: dead: 404 via fetch.py; no Wayback snapshot in the availability API.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/181815-pls-english.pdf",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: dead: Live address returns 404 on 2026-12-10. fetch.py failed; Wayback snapshot from 2026-11-29 exists and was used.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/182795-nori-english.pdf",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: Live copy 404 during the outage. Saved copy cited.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/182880-nori-english.pdf",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: 404 while TCEQ is down; Wayback availability API timed out and the CDX API reported the Internet Archive offline.",
+     "origin": "shard",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "a harvester script (1 items listed as read in the run's answers)",
+   "archive": {
+    "wayback": {
+     "result": "ok",
+     "date": "2026-12-10T09:12:00-05:00",
+     "detail": "The 2025-12-23 Wayback copy loaded (117 KB, 277 rows; air rows read 'Air Quality Permit Number N')."
+    }
+   },
+   "other_copies": [],
+   "human_wall": "TCEQ announced a cyber incident (its temporary homepage, checked 2026-12-10) and this host timed out or answered 404 from every route tried (fetch ladder, Chrome render, host variants, Wayback). The harvester reads the newest Wayback copy and the Central Registry open data on data.texas.gov instead. When TCEQ restores the system, rerun scopes/us-tx/harvest_permits.py; until then a person with the TCEQ Central Registry or Records Online open (or a call to the regional office, 512-239-1000) checks any plant whose air permit is only on this system.",
+   "depends_on": [],
+   "date": "2026-12-11"
+  },
+  {
+   "source_id": "tceq-titlev-pending",
+   "source_name": "TCEQ Title V pending applications list",
+   "address": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/titlev-pending-permits.html",
+   "role": "permit_notices",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 4,
+    "bytes_saved": 16000,
+    "items_listed_as_read": 3,
+    "proof_bytes": 102078,
+    "saved_copy": "scopes/us-tx/work/access/tceq-titlev-pending.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://web.archive.org/web/20250524225222id_/https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/titlev-pending-permits.html",
+     "date": "2026-12-10T15:03:09",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "tceq-titlev-pending"
+    },
+    {
+     "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/titlev-pending-permits.html",
+     "date": "2026-12-11",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "3 items listed as read in the run's answers",
+     "origin": "coverage",
+     "source_id": "tceq-titlev-pending"
+    },
+    {
+     "url": "web.archive.org/web/20250524225222id_/https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/titlev-pending-permits.html",
+     "date": "2026-12-10T15:03:12",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "4 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "tceq-titlev-pending"
+    },
+    {
+     "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/titlev-pending-permits.html",
+     "date": "2026-12-10T09:12:30-05:00",
+     "route": "wayback",
+     "result": "ok",
+     "detail": "A 2025-05-24 Wayback copy loaded with 350 rows of applicant, area, permit number and received date.",
+     "origin": "attempt:stage-a us-tx",
+     "source_id": "tceq-titlev-pending"
+    },
+    {
+     "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/401086-ac.pdf",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: Existing database link. The state sites were down on December 10, 2026 for a cyber incident. A person can file a records request for permit 182248.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/368526-tc.pdf",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: Agency site down on December 10, 2026. Not dead.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/379025-tc.pdf",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: dead: Live address returns 404. The Wayback copy at 20250915161852 is a corrupt one-page PDF that cannot be read. Replaced by the 2025-1310 permit backup saved copy.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/391582-ac.pdf",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: Same agency outage. The environmental assessment replaces it for the values.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/385412-ac.pdf",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: dead: Live address returns 404 (TCEQ down December 10, 2026). A 2025 saved copy is a one page portfolio cover with no readable text.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/401169-ac.pdf",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: 404 live, Wayback copy lacks the values.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.tceq.texas.gov/assets/public/permitting/air/publicnotice/37589sob.pdf",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: 404 live, Wayback copy lacks the values.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/392980-ac.pdf",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: dead: Existing link. Live fetch failed; the Wayback copy above shows the values, so it is kept.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/369521-tc.pdf",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: dead: Live address returns 404 and TCEQ sites were down. A saved copy exists on the Wayback Machine at web.archive.org/web/20250805184957/ but is about 100 MB and was not searched. A replacement source for these values was not found.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/389396-ac.pdf",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: Live site down on December 10, 2026. The saved copy loads but is a portfolio with no readable text. Not dead. A records request can get it.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/389654-tc.pdf",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: Agency sites were down on December 10, 2026 and no snapshot shows the value.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/399548-ac.pdf",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: dead: Live address returns 404. Wayback snapshot of February 6, 2026 is a one-page stub that says the real files are inside a portfolio. The draft permit above replaces it as a source.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/399766-ac.pdf",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: Live link is 404 because TCEQ is offline. A saved copy from November 30, 2026 loads as a 27 MB portfolio PDF but its text could not be read.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/399049-ac.pdf",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: Existing database link, not reopened; TCEQ down on 2026-12-10.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/403938-ac.pdf",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: Live address 404. Wayback snapshots exist but do not show Big Hill or Doosan. Not marked dead.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/407249-ac.pdf",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: Commission site down on December 10, 2026 after a cyber incident. The old link is kept. The state registry data is used in its place. A person can request the record.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/41157-ac.pdf",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: 404 from the commission's temporary site; no Wayback copy",
+     "origin": "shard",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "the fetch ladder (3 items listed as read in the run's answers)",
+   "archive": {
+    "wayback": {
+     "result": "ok",
+     "date": "2026-12-10T09:12:30-05:00",
+     "detail": "A 2025-05-24 Wayback copy loaded with 350 rows of applicant, area, permit number and received date."
+    }
+   },
+   "other_copies": [],
+   "human_wall": "TCEQ announced a cyber incident (its temporary homepage, checked 2026-12-10) and this host timed out or answered 404 from every route tried (fetch ladder, Chrome render, host variants, Wayback). The harvester reads the newest Wayback copy and the Central Registry open data on data.texas.gov instead. When TCEQ restores the system, rerun scopes/us-tx/harvest_permits.py; until then a person with the TCEQ Central Registry or Records Online open (or a call to the regional office, 512-239-1000) checks any plant whose air permit is only on this system.",
+   "depends_on": [],
+   "date": "2026-12-11"
+  },
+  {
+   "source_id": "tceq-nsr-pending",
+   "source_name": "TCEQ NSR pending applications list",
+   "address": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/nsr-pending-permits.html",
+   "role": "permit_notices",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 4,
+    "bytes_saved": 16000,
+    "items_listed_as_read": 1,
+    "proof_bytes": 215846,
+    "saved_copy": "scopes/us-tx/work/access/tceq-nsr-pending.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/nsr-pending-permits.html",
+     "date": "2026-12-10T09:13:30-05:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "404 live while the TCEQ site is on its temporary homepage.",
+     "origin": "attempt:stage-a us-tx",
+     "source_id": "tceq-nsr-pending"
+    },
+    {
+     "url": "https://web.archive.org/web/20260107075632id_/https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/nsr-pending-permits.html",
+     "date": "2026-12-10T15:03:12",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route rate_limit_wait",
+     "origin": "access_proof",
+     "source_id": "tceq-nsr-pending"
+    },
+    {
+     "url": "web.archive.org/web/20260107075632id_/https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/nsr-pending-permits.html",
+     "date": "2026-12-10T15:03:26",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "4 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "tceq-nsr-pending"
+    },
+    {
+     "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/nsr-pending-permits.html",
+     "date": "2026-12-11",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "1 items listed as read in the run's answers",
+     "origin": "coverage",
+     "source_id": "tceq-nsr-pending"
+    },
+    {
+     "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/nsr-pending-permits.html",
+     "date": "2026-12-10T09:13:00-05:00",
+     "route": "wayback",
+     "result": "ok",
+     "detail": "A 2026-01-07 Wayback copy loaded.",
+     "origin": "attempt:stage-a us-tx",
+     "source_id": "tceq-nsr-pending"
+    }
+   ],
+   "worked_via": "a harvester script (1 items listed as read in the run's answers)",
+   "archive": {
+    "wayback": {
+     "result": "ok",
+     "date": "2026-12-10T09:13:00-05:00",
+     "detail": "A 2026-01-07 Wayback copy loaded."
+    }
+   },
+   "other_copies": [],
+   "human_wall": "TCEQ announced a cyber incident (its temporary homepage, checked 2026-12-10) and this host timed out or answered 404 from every route tried (fetch ladder, Chrome render, host variants, Wayback). The harvester reads the newest Wayback copy and the Central Registry open data on data.texas.gov instead. When TCEQ restores the system, rerun scopes/us-tx/harvest_permits.py; until then a person with the TCEQ Central Registry or Records Online open (or a call to the regional office, 512-239-1000) checks any plant whose air permit is only on this system.",
+   "depends_on": [],
+   "date": "2026-12-11"
+  },
+  {
+   "source_id": "tceq-public-notices",
+   "source_name": "TCEQ public notice search (eNotice) and the Commissioners' agenda for contested permits",
+   "address": "https://www14.tceq.texas.gov/epic/eNotice/index.cfm?fuseaction=main.PublicNoticeShortResults",
+   "role": "permit_notices",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 1,
+    "proof_bytes": 0,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://www14.tceq.texas.gov/epic/eNotice/index.cfm",
+     "date": "2026-12-10T09:16:30-05:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "Connection failed on 2026-12-10.",
+     "origin": "attempt:stage-a us-tx",
+     "source_id": "tceq-public-notices"
+    },
+    {
+     "url": "https://www14.tceq.texas.gov/epic/eNotice/index.cfm?fuseaction=main.PublicNoticeShortResults",
+     "date": "2026-12-11",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "1 items listed as read in the run's answers",
+     "origin": "coverage",
+     "source_id": "tceq-public-notices"
+    }
+   ],
+   "worked_via": "the fetch ladder (1 items listed as read in the run's answers)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "TCEQ announced a cyber incident (its temporary homepage, checked 2026-12-10) and this host timed out or answered 404 from every route tried (fetch ladder, Chrome render, host variants, Wayback). The harvester reads the newest Wayback copy and the Central Registry open data on data.texas.gov instead. When TCEQ restores the system, rerun scopes/us-tx/harvest_permits.py; until then a person with the TCEQ Central Registry or Records Online open (or a call to the regional office, 512-239-1000) checks any plant whose air permit is only on this system.",
+   "depends_on": [],
+   "date": "2026-12-11"
+  },
+  {
+   "source_id": "tceq-egu-standard-permit",
+   "source_name": "TCEQ air quality standard permit for natural gas electric generating units (permit 6005) program page",
+   "address": "https://www.tceq.texas.gov/permitting/air/newsourcereview/combustion/ng-egu-sp",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 6,
+    "proof_bytes": 236,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.tceq.texas.gov/permitting/air/newsourcereview/combustion/ng-egu-sp",
+     "date": "2026-12-11",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "6 items listed as read in the run's answers",
+     "origin": "coverage",
+     "source_id": "tceq-egu-standard-permit"
+    },
+    {
+     "url": "https://www.tceq.texas.gov/permitting/air/airpermit-applications-notices",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: State site down on 2026-12-10; the full application was not opened.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.tceq.texas.gov/permitting/air/newsourcereview/combustion/ng-egu-sp",
+     "date": "2026-12-10T09:17:00-05:00",
+     "route": "search",
+     "result": "partial",
+     "detail": "A web search returns this page and many Records Online packets under standard permit 6005; the live page answers 404 during the outage.",
+     "origin": "attempt:stage-a us-tx",
+     "source_id": "tceq-egu-standard-permit"
+    }
+   ],
+   "worked_via": "the fetch ladder (6 items listed as read in the run's answers)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "TCEQ announced a cyber incident (its temporary homepage, checked 2026-12-10) and this host timed out or answered 404 from every route tried (fetch ladder, Chrome render, host variants, Wayback). The harvester reads the newest Wayback copy and the Central Registry open data on data.texas.gov instead. When TCEQ restores the system, rerun scopes/us-tx/harvest_permits.py; until then a person with the TCEQ Central Registry or Records Online open (or a call to the regional office, 512-239-1000) checks any plant whose air permit is only on this system.",
+   "depends_on": [],
+   "date": "2026-12-11"
+  },
+  {
+   "source_id": "epa-echo",
+   "source_name": "EPA ECHO air facility search (SIC 4911, 4931, 7374 in Texas)",
+   "address": "https://echodata.epa.gov/echo/air_rest_services.get_facilities?output=JSON&p_st=TX&p_sic=4911",
+   "role": "",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 4,
+    "bytes_saved": 1051,
+    "items_listed_as_read": 1,
+    "proof_bytes": 263,
+    "saved_copy": "scopes/us-tx/work/access/epa-echo.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://echodata.epa.gov/echo/air_rest_services.get_facilities?output=JSON&p_st=TX&p_sic=4911",
+     "date": "2026-12-10T15:05:26",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "epa-echo"
+    },
+    {
+     "url": "https://echodata.epa.gov/echo/air_rest_services.get_facilities?output=JSON&p_st=TX&p_sic=4911",
+     "date": "2026-12-11",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "1 items listed as read in the run's answers",
+     "origin": "coverage",
+     "source_id": "epa-echo"
+    }
+   ],
+   "worked_via": "a harvester script (1 items listed as read in the run's answers)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-11"
+  },
+  {
+   "source_id": "puc-interchange",
+   "source_name": "Public Utility Commission of Texas Interchange (cases, filings, documents)",
+   "address": "https://interchange.puc.texas.gov/search/filings/?UtilityType=A&ControlNumber=55826&ItemMatch=Equal&DocumentType=ALL&SortOrder=Ascending",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 4,
+    "bytes_saved": 16000,
+    "items_listed_as_read": 8,
+    "proof_bytes": 42097,
+    "saved_copy": "scopes/us-tx/work/access/puc-interchange.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://interchange.puc.texas.gov/search/filings/?UtilityType=A&ControlNumber=55826&ItemMatch=Equal&DocumentType=ALL&SortOrder=Ascending",
+     "date": "2026-12-11",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "8 items listed as read in the run's answers",
+     "origin": "coverage",
+     "source_id": "puc-interchange"
+    },
+    {
+     "url": "https://interchange.puc.texas.gov/search/search/",
+     "date": "2026-12-10T09:18:00-05:00",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "GET form works with Description, UtilityName and DateFiledFrom; returns control number, filing count, utility and case style.",
+     "origin": "attempt:stage-a us-tx",
+     "source_id": "puc-interchange"
+    },
+    {
+     "url": "https://interchange.puc.texas.gov/search/filings/?ControlNumber=55826&UtilityType=A&ItemMatch=Equal&DocumentType=ALL",
+     "date": "2026-12-10T09:18:30-05:00",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "Filing list of the Texas Energy Fund loan program case loaded; documents listed at /search/documents/ and downloaded as PDFs.",
+     "origin": "attempt:stage-a us-tx",
+     "source_id": "puc-interchange"
+    },
+    {
+     "url": "interchange.puc.texas.gov/search/filings/?utilitytype=a&controlnumber=55826&itemmatch=equal&documenttype=all&sortorder=ascending",
+     "date": "2026-12-10T15:05:27",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "4 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "puc-interchange"
+    }
+   ],
+   "worked_via": "the fetch ladder (8 items listed as read in the run's answers)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-11"
+  },
+  {
+   "source_id": "puc-interchange-document",
+   "source_name": "PUC Interchange filed document (PDF)",
+   "address": "https://interchange.puc.texas.gov/Documents/55826_50_1427514.PDF",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 469,
+    "bytes_saved": 2067389403,
+    "items_listed_as_read": 3,
+    "proof_bytes": 577673,
+    "saved_copy": "scopes/us-tx/work/access/puc-interchange-document.pdf"
+   },
+   "routes_tried": [
+    {
+     "url": "https://interchange.puc.texas.gov/Documents/55826_50_1427514.PDF",
+     "date": "2026-12-10T15:05:27",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "puc-interchange-document"
+    },
+    {
+     "url": "https://interchange.puc.texas.gov/Documents/55826_50_1427514.PDF",
+     "date": "2026-12-11",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "3 items listed as read in the run's answers",
+     "origin": "coverage",
+     "source_id": "puc-interchange-document"
+    }
+   ],
+   "worked_via": "a harvester script (3 items listed as read in the run's answers)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-11"
+  },
+  {
+   "source_id": "comptroller-ch313",
+   "source_name": "Texas Comptroller Chapter 313 school district value limitation agreements (all applications since 2002)",
+   "address": "https://comptroller.texas.gov/economy/development/prop-tax/ch313/agreement-docs.php",
+   "role": "local_records",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 4,
+    "bytes_saved": 16008,
+    "items_listed_as_read": 8,
+    "proof_bytes": 301196,
+    "saved_copy": "scopes/us-tx/work/access/comptroller-ch313.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://comptroller.texas.gov/economy/development/prop-tax/ch313/agreement-docs.php",
+     "date": "2026-12-11",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "8 items listed as read in the run's answers",
+     "origin": "coverage",
+     "source_id": "comptroller-ch313"
+    },
+    {
+     "url": "comptroller.texas.gov/economy/development/prop-tax/ch313/agreement-docs.php",
+     "date": "2026-12-10T15:05:28",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "4 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "comptroller-ch313"
+    }
+   ],
+   "worked_via": "the fetch ladder (8 items listed as read in the run's answers)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-11"
+  },
+  {
+   "source_id": "comptroller-jeti",
+   "source_name": "Texas Comptroller JETI (Jobs, Energy, Technology and Innovation Act) agreements",
+   "address": "https://comptroller.texas.gov/economy/development/prop-tax/jeti/current-agreements.php",
+   "role": "local_records",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 4,
+    "bytes_saved": 16008,
+    "items_listed_as_read": 6,
+    "proof_bytes": 90009,
+    "saved_copy": "scopes/us-tx/work/access/comptroller-jeti.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://comptroller.texas.gov/economy/development/prop-tax/jeti/current-agreements.php",
+     "date": "2026-12-11",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "6 items listed as read in the run's answers",
+     "origin": "coverage",
+     "source_id": "comptroller-jeti"
+    },
+    {
+     "url": "comptroller.texas.gov/economy/development/prop-tax/jeti/current-agreements.php",
+     "date": "2026-12-10T15:05:28",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "4 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "comptroller-jeti"
+    }
+   ],
+   "worked_via": "the fetch ladder (6 items listed as read in the run's answers)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-11"
+  },
+  {
+   "source_id": "local-county-agendas",
+   "source_name": "County commissioners court agenda centers (Ector, Taylor, Cameron and the counties listed in harvest_local.py NOT_POSTED)",
+   "address": "https://www.ectorcountytx.gov/AgendaCenter",
+   "role": "local_records",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 160,
+    "bytes_saved": 46061853,
+    "items_listed_as_read": 36,
+    "proof_bytes": 193070,
+    "saved_copy": "scopes/us-tx/work/access/local-county-agendas.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.reevescounty.org/",
+     "date": "2026-12-10T09:22:00-05:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "403 to a plain request; not yet tried with Chrome render.",
+     "origin": "attempt:stage-a us-tx",
+     "source_id": "local-county-agendas"
+    },
+    {
+     "url": "https://www.ectorcountytx.gov/AgendaCenter",
+     "date": "2026-12-11",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "36 items listed as read in the run's answers",
+     "origin": "coverage",
+     "source_id": "local-county-agendas"
+    },
+    {
+     "url": "https://webapi.legistar.com/v1/bexar/events",
+     "date": "2026-12-10T09:22:30-05:00",
+     "route": "site_api",
+     "result": "fail",
+     "detail": "Legistar web API answers Access Denied to a plain request for every county client tried (bexar, hays, williamson, travis, harris, dallas).",
+     "origin": "attempt:stage-a us-tx",
+     "source_id": "local-county-agendas"
+    },
+    {
+     "url": "https://www.taylorcounty.texas.gov/AgendaCenter",
+     "date": "2026-12-10T09:20:30-05:00",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "12 files listed since 2024; scanned files read by OCR.",
+     "origin": "attempt:stage-a us-tx",
+     "source_id": "local-county-agendas"
+    },
+    {
+     "url": "https://www.cameroncountytx.gov/commissioners-court-agendas/",
+     "date": "2026-12-10T09:21:00-05:00",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "78 agenda and minutes PDFs listed since 2024.",
+     "origin": "attempt:stage-a us-tx",
+     "source_id": "local-county-agendas"
+    },
+    {
+     "url": "https://www.co.pecos.tx.us/commissioners-court/",
+     "date": "2026-12-10T09:21:30-05:00",
+     "route": "harvester",
+     "result": "partial",
+     "detail": "Agendas are web pages per meeting, not PDFs, so the file reader found none; listed for a person.",
+     "origin": "attempt:stage-a us-tx",
+     "source_id": "local-county-agendas"
+    },
+    {
+     "url": "ectorcountytx.gov/agendacenter",
+     "date": "2026-12-10T15:05:29",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "160 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "local-county-agendas"
+    }
+   ],
+   "worked_via": "the fetch ladder (36 items listed as read in the run's answers)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-11"
+  },
+  {
+   "source_id": "queues-ercot",
+   "source_name": "ERCOT Generator Interconnection Status (GIS) monthly report",
+   "address": "https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 4,
+    "bytes_saved": 16000,
+    "items_listed_as_read": 3,
+    "proof_bytes": 105925,
+    "saved_copy": "scopes/us-tx/work/access/queues-ercot.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.ercot.com/gridinfo/resource",
+     "date": "2026-12-10T09:24:00-05:00",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "Page loaded (141 KB); the monthly GIS report listing is at misapp/GetReports.do?reportTypeId=15933 and is read by the ERCOT reader in pull_queues.py.",
+     "origin": "attempt:stage-a us-tx",
+     "source_id": "queues-ercot"
+    },
+    {
+     "url": "https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933",
+     "date": "2026-12-11T15:04:49",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "OK",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "ercot.com/misapp/getreports.do?reporttypeid=15933",
+     "date": "2026-12-10T15:05:37",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "4 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "queues-ercot"
+    }
+   ],
+   "worked_via": "the fetch ladder (OK)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-11T15:04:49"
+  },
+  {
+   "source_id": "queues-spp",
+   "source_name": "SPP generator interconnection active queue (Texas panhandle, Southwestern Public Service)",
+   "address": "https://opsportal.spp.org/Studies/GIActive",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 4,
+    "bytes_saved": 16000,
+    "items_listed_as_read": 3,
+    "proof_bytes": 772992,
+    "saved_copy": "scopes/us-tx/work/access/queues-spp.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://opsportal.spp.org/Studies/GIActive",
+     "date": "2026-12-11T15:04:49",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "OK",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "opsportal.spp.org/studies/giactive",
+     "date": "2026-12-10T15:05:38",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "4 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "queues-spp"
+    }
+   ],
+   "worked_via": "the fetch ladder (OK)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-11T15:04:49"
+  },
+  {
+   "source_id": "queues-miso",
+   "source_name": "MISO generator interconnection queue (Entergy Texas, southeast Texas)",
+   "address": "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+   "role": "",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 4,
+    "bytes_saved": 16000,
+    "items_listed_as_read": 1,
+    "proof_bytes": 2399767,
+    "saved_copy": "scopes/us-tx/work/access/queues-miso.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.misoenergy.org/api/giqueue/getprojects",
+     "date": "2026-12-10T15:05:38",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "queues-miso"
+    },
+    {
+     "url": "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+     "date": "2026-12-11",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "1 items listed as read in the run's answers",
+     "origin": "coverage",
+     "source_id": "queues-miso"
+    },
+    {
+     "url": "misoenergy.org/api/giqueue/getprojects",
+     "date": "2026-12-10T15:05:40",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "4 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "queues-miso"
+    }
+   ],
+   "worked_via": "the fetch ladder (1 items listed as read in the run's answers)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-11"
+  },
+  {
+   "source_id": "queues-epe",
+   "source_name": "El Paso Electric active generator interconnection queue (PDF, no reader)",
+   "address": "https://www.epelectric.com/el-paso-electric/uploads/epes-interconnection-queue-active.pdf",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 6,
+    "bytes_saved": 1105569,
+    "items_listed_as_read": 1,
+    "proof_bytes": 204701,
+    "saved_copy": "scopes/us-tx/work/access/queues-epe.pdf"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.epelectric.com/el-paso-electric/uploads/epes-interconnection-queue-active.pdf",
+     "date": "2026-12-11",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "1 items listed as read in the run's answers",
+     "origin": "coverage",
+     "source_id": "queues-epe"
+    },
+    {
+     "url": "https://www.epelectric.com/el-paso-electric/uploads/epes-interconnection-queue-active.pdf",
+     "date": "2026-12-10T09:23:30-05:00",
+     "route": "host_variant",
+     "result": "ok",
+     "detail": "Found on epelectric.com/company/generator-interconnection; PDF downloaded, lists gas requests Q26-LG-3-26-4, Q26-LG-3-30 and Q26-LG-3-31.",
+     "origin": "attempt:stage-a us-tx",
+     "source_id": "queues-epe"
+    },
+    {
+     "url": "epelectric.com/el-paso-electric/uploads/epes-interconnection-queue-active.pdf",
+     "date": "2026-12-10T15:05:40",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "6 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "queues-epe"
+    },
+    {
+     "url": "https://www.epelectric.com/el-paso-electric/uploads/epe-interconnection-queue_active.pdf",
+     "date": "2026-12-10T09:23:00-05:00",
+     "route": "search",
+     "result": "fail",
+     "detail": "The address a web search returned answers 404.",
+     "origin": "attempt:stage-a us-tx",
+     "source_id": "queues-epe"
+    }
+   ],
+   "worked_via": "the fetch ladder (1 items listed as read in the run's answers)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-11"
+  },
+  {
+   "source_id": "irp-plans",
+   "source_name": "Resource plans and system assessments of Texas planners",
+   "address": "https://www.ercot.com/gridinfo/resource",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 4,
+    "bytes_saved": 16000,
+    "items_listed_as_read": 4,
+    "proof_bytes": 141347,
+    "saved_copy": "scopes/us-tx/work/access/irp-plans.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.ercot.com/gridinfo/resource",
+     "date": "2026-12-10T15:05:40",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "irp-plans"
+    },
+    {
+     "url": "https://www.ercot.com/gridinfo/resource",
+     "date": "2026-12-11",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "4 items listed as read in the run's answers",
+     "origin": "coverage",
+     "source_id": "irp-plans"
+    }
+   ],
+   "worked_via": "a harvester script (4 items listed as read in the run's answers)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-11"
+  }
+ ],
+ "partial": [
+  {
+   "source_id": "tceq-central-registry",
+   "source_name": "TCEQ Central Registry public search (RN and customer number, www15.tceq.texas.gov/crpub)",
+   "address": "https://www15.tceq.texas.gov/crpub/",
+   "role": "permit_record",
+   "portal": true,
+   "section": "partial",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 2,
+    "proof_bytes": 0,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/",
+     "date": "2026-12-10T15:00:11",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "status 000",
+     "origin": "fetch_failures",
+     "source_id": ""
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/",
+     "date": "2026-12-14",
+     "route": "render",
+     "result": "fail",
+     "detail": "Loaded in a real Chrome on 2026-12-12 or 12-14: the browser showed only its own connection error page, no status.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": "tceq-central-registry"
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/",
+     "date": "2026-12-14",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "https gave no answer, http gave 522, bare tceq.texas.gov gave no answer or redirected to the dead https address.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": "tceq-central-registry"
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/",
+     "date": "2026-12-14",
+     "route": "site_api",
+     "result": "partial",
+     "detail": "The search page itself did not answer (fuseaction=regent.main, no response). The publisher's open data JSON on data.texas.gov (dataset msah-s2rv) answered with registry rows: RN, site, county, customer, program number.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": "tceq-central-registry"
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/",
+     "date": "2026-12-14",
+     "route": "harvester",
+     "result": "partial",
+     "detail": "scopes/us-tx/harvest_permits.py reads the Central Registry open data instead of this search; its 2026-12-10 run wrote the RN table. The portal itself was not read.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": "tceq-central-registry"
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/",
+     "date": "2026-12-14",
+     "route": "wayback",
+     "result": "partial",
+     "detail": "Wayback copy of 2026-12-01 00:04 loads and passes url_verifier: https://web.archive.org/web/20261201000449/https://www15.tceq.texas.gov/crpub/ . It is citable but is only the search form, not any entity record.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": "tceq-central-registry"
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/",
+     "date": "2026-12-14",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.ph/newest/ for this address returned a CAPTCHA page on 2026-12-12 (same 59 KB page for every address tried), so no saved copy could be looked up.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": "tceq-central-registry"
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/",
+     "date": "2026-12-14",
+     "route": "other_copy",
+     "result": "partial",
+     "detail": "data.texas.gov Central Registry open data answers with the same registry fields; it is not the search page or its detail records.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": "tceq-central-registry"
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN100220276",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: TCEQ down; fetch and verifier failed, no Wayback copy.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/index.cfm",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: TCEQ was down after its December 10, 2026 cyber incident. The page fetch gave HTTP 000 and no Wayback copy exists for the exact address. A person can file a TCEQ records request or retry when the site returns.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN109784165",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: Verifier got no response and no Wayback copy; TCEQ down since the December 10, 2026 cyber incident. Record request route: TCEQ Central Registry.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN102033891",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: No response during the TCEQ incident; verifier found no Wayback copy.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN101611556",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: TCEQ down after the 2026-12-10 cyber incident, no Wayback copy. Open data used.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&ref_no=RN100214766",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: TCEQ site down after the December 10, 2026 cyber incident. No Wayback snapshot found. The registry open data was used instead. A person can retry the TCEQ page after the site returns.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN102545142",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: Agency site down after the cyber incident; no Wayback copy found.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN105295927",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: TCEQ was down after its December 10, 2026 cyber incident. The fetch ladder returned HTTP 000 and no Wayback copy exists. The harvest names RN105295927 by name and county match for East Texas Electric Cooperative; not confirmed, so not staged in Notes.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN108779729",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: TCEQ down after cyber incident 2026-12-10; no Wayback copy found. Open data used.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN102038486",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: TCEQ cyber incident; fetch.py gave no page and no Wayback copy exists. Records request can be filed with TCEQ.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN105377352",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: TCEQ site down after the December 10, 2026 cyber incident. Direct fetch failed and no Wayback snapshot exists. Not marked dead; the open data covers the same record.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN102285848",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: TCEQ down since the December 10 cyber incident. Verifier got no connection and no Wayback snapshot. A person can open it later.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&ref_no=RN101621449",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: TCEQ site down after the December 10, 2026 cyber incident. No Wayback snapshot found. The registry open data was used instead. A person can retry the TCEQ page after the site returns.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN100226109",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: TCEQ sites were down after the cyber incident of 2026-12-10. Open data used instead.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN109001842",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: TCEQ down after the cyber incident; fetch.py and the verifier both failed and no Wayback copy exists.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN108462102",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: TCEQ was down on 2026-12-10 and no Wayback copy exists. Not marked dead.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN100542596",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: TCEQ down after the December 10, 2026 cyber incident; no Wayback copy. Not dead. Used open data instead.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN102584844",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: TCEQ site down December 10, 2026; no Wayback snapshot. Open data used.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN100219195",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: TCEQ down after cyber incident 2026-12-10; fetch ladder and Wayback lookup found no copy. Open data used instead. A person can read this page once TCEQ is back.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN107394942",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: TCEQ down after cyber incident 2026-12-10; no Wayback copy found. Open data used.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN107670341",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: HTTP 000, TCEQ down after cyber incident, no Wayback copy. Not marked dead.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN107948754",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: HTTP 000, TCEQ down after cyber incident, no Wayback copy. Not marked dead.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN110650066",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: TCEQ down after cyber incident",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN107425340",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: TCEQ site down after the 2026-12-10 cyber incident. Fetch ladder returned no response and Wayback has no snapshot. Not marked dead. State open data used instead.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN110947363",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: TCEQ site down after the 2026-12-10 cyber incident; no Wayback copy; used open data instead.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN100215896",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: The Texas Commission on Environmental Quality site was down after its December 10, 2026 incident and no Wayback copy exists. Not marked dead. The same record was read from the open data copy on data.texas.gov instead.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN110696283",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: TCEQ down after the December 10, 2026 incident; verifier found no Wayback copy; used the open data instead.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN110565843",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: TCEQ site down after the December 10, 2026 cyber incident; fetch ladder failed and no Wayback snapshot exists. Used the open data copy instead. Not marked dead.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN111170924",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: TCEQ down after cyber incident; no Wayback snapshot found by the verifier.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN107585721",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: TCEQ cyber incident; no Wayback copy.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN106534407",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: Agency sites down after the December 10, 2026 incident. Fetch ladder failed with HTTP 000 and the Wayback lookup found no copy. Not dead; the open data was used instead.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN100217488",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: TCEQ was down on 2026-12-10 and no Wayback copy exists. Not marked dead.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN112104302",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: Agency site down December 10, 2026. No Wayback copy. Used open data.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN111976080",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: No response (HTTP 000) and no saved copy. The agency's sites were down.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN112306667",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: TCEQ sites down after the 10 December 2026 cyber incident; open data used instead.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN112127402",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: TCEQ down on 2026-12-10, fetch ladder returned no response and no Wayback copy.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN112134531",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: No response on December 10, 2026 during the TCEQ outage. Tried fetch.py and the Wayback lookup. No saved copy.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN112202940",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: HTTP 000, agency site down, no Wayback copy.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN112300066",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: fetch.py returned status 000; harvested permit index gives the 2025-10-10 date.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN111836409",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: No response on 10 December 2026 through fetch.py.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&ref_no=RN112450002",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: TCEQ down on 2026-12-10. Wayback availability lookup returned no snapshot. Not marked dead.",
+     "origin": "shard",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "partial",
+     "date": "2026-12-14",
+     "detail": "Wayback copy of 2026-12-01 00:04 loads and passes url_verifier: https://web.archive.org/web/20261201000449/https://www15.tceq.texas.gov/crpub/ . It is citable but is only the search form, not any entity record."
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-14",
+     "detail": "archive.ph/newest/ for this address returned a CAPTCHA page on 2026-12-12 (same 59 KB page for every address tried), so no saved copy could be looked up."
+    }
+   },
+   "other_copies": [
+    {
+     "url": "https://www15.tceq.texas.gov/crpub/",
+     "date": "2026-12-14",
+     "route": "other_copy",
+     "result": "partial",
+     "detail": "data.texas.gov Central Registry open data answers with the same registry fields; it is not the search page or its detail records.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": "tceq-central-registry"
+    }
+   ],
+   "human_wall": "TCEQ announced a cyber incident (its temporary homepage, checked 2026-12-10) and this host timed out or answered 404 from every route tried (fetch ladder, Chrome render, host variants, Wayback). The harvester reads the newest Wayback copy and the Central Registry open data on data.texas.gov instead. When TCEQ restores the system, rerun scopes/us-tx/harvest_permits.py; until then a person with the TCEQ Central Registry or Records Online open (or a call to the regional office, 512-239-1000) checks any plant whose air permit is only on this system.",
+   "depends_on": [],
+   "date": "2026-12-14"
+  },
+  {
+   "source_id": "tceq-records-online",
+   "source_name": "TCEQ Records Online (document images by RN, permit number or name)",
+   "address": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_SEARCH",
+   "role": "permit_record",
+   "portal": true,
+   "section": "partial",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 2,
+    "proof_bytes": 0,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_SEARCH",
+     "date": "2026-12-10T15:02:11",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "status 000",
+     "origin": "fetch_failures",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: Records Online is down in the cyber incident.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_PERFORM_SEARCH&ftx=RN100825371",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: TCEQ sites were down after the 10 December 2026 cyber incident. No saved copy exists. Not marked dead. A person can retry or file a records request.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=7300684&Rendition=Web",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: Agency site down after a cyber incident on December 10, 2026. A records request would be needed.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_PERFORM_SEARCH",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: TCEQ sites down on 2026-12-10 per the brief. Not opened.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_APD_SEARCH_GET_FILE&xAPDParent=8234886&SearchID=18023199&searchType=External",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: The agency's Records Online site was down after a cyber incident on December 10, 2026. Not dead. A person can file a records request later.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8073083&Rendition=Web",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: The Commission's records site was down on December 10, 2026 after a cyber incident. The link is kept. A person can request the record. A saved copy is already staged.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8510531&Rendition=Web",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: Agency site down on December 10, 2026. Tried fetch.py and Wayback lookup with no copy. Not dead. A records request for permit 178987 would open it.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8062182&Rendition=Web",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: TCEQ down December 10, 2026. No Wayback copy found. Kept in the database.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8143798&Rendition=Web",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: Texas environmental agency sites were down on December 10, 2026.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8298327&Rendition=Web",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: State records site down on December 10, 2026 and no saved copy exists.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_PERFORM_SEARCH&ftx=RN102190139",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: TCEQ down December 10, 2026. Replaced with commission letters.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=9958811&Rendition=Web&SearchID=18007517&searchType=External",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: Same outage and no saved copy found. A records request can be filed for document ID 9958811.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=7922453&Rendition=Web&SearchID=15358040&searchType=External",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: No response from the live site, and the web archive had no snapshot of the address.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8510526&Rendition=Web",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: Agency site down; no Wayback snapshot via the availability API",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=9182079&Rendition=Web&SearchID=15358061&searchType=External",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: Agency records site down December 10, 2026. No saved copy.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8056846&Rendition=Web",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: dead: Live page gone. The state's sites were down on December 10, 2026. The saved copy is cited instead.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=5254181&Rendition=Web",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: Agency records site down on December 10, 2026. Kept in the database. Replaced by the permit copy above.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8605396&Rendition=Web",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: TCEQ down; Wayback availability check returned no snapshot.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8646063&Rendition=Web",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: Same.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8292635&Rendition=Web",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: TCEQ down in cyber incident. Wayback availability lookup returned no snapshot. Existing link kept.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8350415&Rendition=Web",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: TCEQ sites down after the December 10, 2026 cyber incident; no Wayback copy was tried beyond the verifier lookup",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8073085&Rendition=Web",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: TCEQ was down after its December 10, 2026 cyber incident. No Wayback copy of this exact address was checked beyond the verifier's fallback. A person can request the document from TCEQ with a records request.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8708577&Rendition=Web",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: The agency's records site was down on December 10, 2026. No saved copy and no replacement found. A person can search the agency records for RN112163985.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8853535&Rendition=Web",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: agency offline; Wayback lookup returned no snapshot; verifier run did not finish",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8671772&Rendition=Web",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: Texas environmental agency sites were down in a declared cyber incident on December 10, 2026. No saved copy exists. The link is kept in the database.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8638715&Rendition=Web",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: Existing link not reached because TCEQ was down; not marked dead.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=7929692&Rendition=Web",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: State records site was down on 2026-12-10. The live supabase copy of the same permit review was used instead.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8262364&Rendition=Web",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: The agency sites were down on December 10, 2026.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=9815134&Rendition=Web&SearchID=18376707&searchType=External",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: The investigation report cited by the notice; no response and no Wayback snapshot.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8874332&Rendition=Web",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: No response during the TCEQ outage. No Wayback snapshot. Other dID links gave the same result in the Wayback lookup.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8462075&Rendition=Web",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: The agency's records site was down on December 10, 2026. The replacement sources above carry the values. The location source and the 2027 start year are covered by the news sources; location was not reopened.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=7923908&Rendition=Web",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: Agency sites were down December 10, 2026.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8914934&Rendition=Web&SearchID=15668880&searchType=External",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: Texas agency sites were down on 10 December 2026. Not marked dead. A records request by a person is the route.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_GET_FILE&dID=8281235",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: Texas Commission on Environmental Quality was down on December 10, 2026. Not retried through Wayback within budget. Replaced by the application links.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8541464&Rendition=Web",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: The Texas environmental agency's own sites were down on December 10, 2026 after a reported cyber incident, and the verifier run on this address did not return. The address is kept in the database and is not dropped. A saved copy was already attached in the earlier staging, and a person can file a records request with the agency for the document.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_APD_SEARCH_GET_FILE&xAPDParent=8514962&SearchID=18018304&searchType=External",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: The state records system was down on December 10, 2026 after a cyber incident. Not marked dead. A person can request the withdrawal letter from the state.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8911877&Rendition=Web",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: The agency site was down on December 10, 2026 after a cyber incident. Not marked dead. A person can file a records request.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8911879&Rendition=Web",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: Wayback availability lookup returned no snapshot; site down December 10, 2026.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8773415&Rendition=Web",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: The Texas environmental agency's own sites were down on December 10, 2026 after a reported cyber incident, and the verifier run on this address did not return. The address is kept in the database and is not dropped. A saved copy was already attached in the earlier staging, and a person can file a records request with the agency for the document.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8772040&Rendition=Web",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: The Texas environmental agency's own sites were down on December 10, 2026 after a reported cyber incident, and the verifier run on this address did not return. The address is kept in the database and is not dropped. A saved copy was already attached in the earlier staging, and a person can file a records request with the agency for the document.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8711478&Rendition=Web",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: Agency records site was down. Kept in the database.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8718226&Rendition=Web",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: Not read. Agency records site down. Kept in the database.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8718222&Rendition=Web",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: Not read. Agency records site down. Kept in the database.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8585909&Rendition=Web",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: No response and no Wayback snapshot through the verifier on December 10, 2026; the agency sites were down.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8964143&Rendition=Web",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: TCEQ down on December 10, 2026. fetch.py and the verifier timed out. Wayback availability returned no snapshot. Retry when TCEQ returns.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8964144&Rendition=Web",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: Same as above.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8967697&Rendition=Web",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: The Texas environmental agency's own sites were down on December 10, 2026 after a reported cyber incident, and the verifier run on this address did not return. The address is kept in the database and is not dropped. A saved copy was already attached in the earlier staging, and a person can file a records request with the agency for the document.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8982732&Rendition=Web",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: No Wayback copy; TCEQ down on 2026-12-10.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8983248&Rendition=Web",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: Records Online timed out because of the Commission's December 10, 2026 cyber incident; no Wayback copy; replacement sources given above. Not marked dead.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=9259338&Rendition=Web&SearchID=15110880&searchType=External",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: The Commission's own site was down on December 10, 2026 after a cyber incident. The public storage copy of the same letter at the permit file address above is cited instead and is a saved copy. A person can request the record from the Commission.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_APD_SEARCH_GET_FILE&xAPDParent=8069891&SearchID=15228583&searchType=External",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: Agency site down December 10, 2026. No Wayback copy.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_APD_SEARCH_GET_FILE&xAPDParent=8350931&SearchID=17988431&searchType=External",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: State site down because of the December 10, 2026 cyber incident. Not retried; replaced by the public copy of the draft permit.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=9207929&Rendition=Web&SearchID=15238976&searchType=External",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: TCEQ down on 2026-12-10. Wayback availability lookup returned no snapshot.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=9209881&Rendition=Web&SearchID=15238976&searchType=External",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: TCEQ down on 2026-12-10. Wayback availability lookup returned no snapshot.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=9239174&Rendition=Web&SearchID=15239251&searchType=External",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: The agency sites were down on December 10, 2026.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=9204307&Rendition=Web&SearchID=15241708&searchType=External",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: Agency records site down December 10, 2026. No saved copy found. Replacements given.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=9257856&Rendition=Web&SearchID=15341060&searchType=External",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: The TCEQ Records Online links in the database all returned no response on 10 December 2026, the day TCEQ reported a cyber incident. The Internet Archive was also offline for the snapshot lookup, so no saved copy was reached.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=9450980&Rendition=Web&SearchID=15448584&searchType=External",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: The agency's records site was down in a cyber incident on December 10, 2026. Not marked dead. The same review is cited at a public storage copy above.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=9333279&Rendition=Web&SearchID=17992015&searchType=External",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: TCEQ sites were down in a cyber incident on December 10, 2026. A replacement mirror was cited instead.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_GET_FILE&dID=8289666",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: Agency site down December 10, 2026 after a cyber incident. Not marked dead.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_GET_FILE&dID=8289719",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: The agency's sites were down on December 10, 2026 after a cyber incident. A web archive lookup was not run for this address. A person can request the file when the site returns.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_GET_FILE&dID=8293136",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: The Commission's records site was down on December 10, 2026 after a cyber incident. The link is kept. No saved copy exists in the Wayback Machine for this address, checked through the availability index. A person can request the record from the Commission.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_GET_FILE&dID=8319264",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: Agency site down December 10, 2026. Not marked dead.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=9624459&Rendition=Web&SearchID=17993184&searchType=External",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: State records site down on 2026-12-10. The same review is read from the supabase copy.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=10060262&Rendition=Web&searchType=External",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: No response; no Wayback snapshot via the verifier; the agency sites were down on December 10, 2026.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=10060263&Rendition=Web&searchType=External",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: Same as above.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=9517989&Rendition=Web",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: Tried fetch.py, which returned HTTP 000, and a Wayback lookup, which has no snapshot. TCEQ Records Online is down in the cyber incident. A person opens it when it returns.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=10110007&Rendition=Web",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: fetch.py returned status 000 once; also tried 10110009; no Wayback snapshot for either address.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8623566&Rendition=Web",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: fetch.py returned status 000 once; also tried 8664904; no Wayback snapshot for either address.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=GET_FILE&allowInterrupt=1&dDocName=8505933&dID=9998708",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: Records Online down; fetch.py status 000 and the verifier found no Wayback copy. One check only.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&Rendition=Web&dID=8953325",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: Timed out; Wayback lookup returned 429 and the CDX had no entry. Human wall.",
+     "origin": "shard",
+     "source_id": ""
+    },
+    {
+     "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&Rendition=Web&dID=10261261&searchType=External",
+     "date": "2026-12-10T09:17:30-05:00",
+     "route": "search",
+     "result": "partial",
+     "detail": "A web search returns stable dID document addresses for standard permit registrations; opening them needs the site back.",
+     "origin": "attempt:stage-a us-tx",
+     "source_id": "tceq-records-online"
+    }
+   ],
+   "worked_via": "",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "TCEQ announced a cyber incident (its temporary homepage, checked 2026-12-10) and this host timed out or answered 404 from every route tried (fetch ladder, Chrome render, host variants, Wayback). The harvester reads the newest Wayback copy and the Central Registry open data on data.texas.gov instead. When TCEQ restores the system, rerun scopes/us-tx/harvest_permits.py; until then a person with the TCEQ Central Registry or Records Online open (or a call to the regional office, 512-239-1000) checks any plant whose air permit is only on this system.",
+   "depends_on": [],
+   "date": "2026-12-10T15:02:11"
+  },
+  {
+   "source_id": "tceq-air-permits-online",
+   "source_name": "TCEQ Air Permits online (NSR permit and standard permit search, www2.tceq.texas.gov/airperm)",
+   "address": "https://www2.tceq.texas.gov/airperm/index.cfm",
+   "role": "permit_record",
+   "portal": true,
+   "section": "partial",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 1,
+    "proof_bytes": 0,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://www2.tceq.texas.gov/airperm/index.cfm",
+     "date": "2026-12-10T15:02:12",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "status 000",
+     "origin": "fetch_failures",
+     "source_id": ""
+    },
+    {
+     "url": "https://www2.tceq.texas.gov/airperm/index.cfm",
+     "date": "2026-12-14",
+     "route": "render",
+     "result": "fail",
+     "detail": "Loaded in a real Chrome on 2026-12-12 or 12-14: the browser showed only its own connection error page, no status.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": "tceq-air-permits-online"
+    },
+    {
+     "url": "https://www2.tceq.texas.gov/airperm/index.cfm",
+     "date": "2026-12-14",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "https gave no answer, http gave 522, bare tceq.texas.gov gave no answer or redirected to the dead https address.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": "tceq-air-permits-online"
+    },
+    {
+     "url": "https://www2.tceq.texas.gov/airperm/index.cfm",
+     "date": "2026-12-14",
+     "route": "site_api",
+     "result": "fail",
+     "detail": "fuseaction=airpermits.project_report gave no response. The open data JSON on data.texas.gov carries air permit numbers and status (program AIRNSR) but not this portal's project records.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": "tceq-air-permits-online"
+    },
+    {
+     "url": "https://www2.tceq.texas.gov/airperm/index.cfm",
+     "date": "2026-12-14",
+     "route": "harvester",
+     "result": "partial",
+     "detail": "scopes/us-tx/harvest_permits.py takes permit numbers from the open data and saved copies of the pending lists; it cannot search this portal while it is down.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": "tceq-air-permits-online"
+    },
+    {
+     "url": "https://www2.tceq.texas.gov/airperm/index.cfm",
+     "date": "2026-12-14",
+     "route": "wayback",
+     "result": "partial",
+     "detail": "Wayback copy of 2026-11-29 03:39 loads and passes url_verifier: https://web.archive.org/web/20261129033903/https://www2.tceq.texas.gov/airperm/index.cfm . Citable, but only the search form.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": "tceq-air-permits-online"
+    },
+    {
+     "url": "https://www2.tceq.texas.gov/airperm/index.cfm",
+     "date": "2026-12-14",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.ph/newest/ for this address returned a CAPTCHA page on 2026-12-12 (same 59 KB page for every address tried), so no saved copy could be looked up.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": "tceq-air-permits-online"
+    },
+    {
+     "url": "https://www2.tceq.texas.gov/airperm/index.cfm",
+     "date": "2026-12-14",
+     "route": "other_copy",
+     "result": "partial",
+     "detail": "data.texas.gov Central Registry open data lists AIRNSR permit numbers and their status; no permit documents or project records.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": "tceq-air-permits-online"
+    },
+    {
+     "url": "https://www2.tceq.texas.gov/airperm/index.cfm?fuseaction=airpermits.project_report&proj_id=416298",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: Fetch ladder status 000; Wayback has no copy.",
+     "origin": "shard",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "partial",
+     "date": "2026-12-14",
+     "detail": "Wayback copy of 2026-11-29 03:39 loads and passes url_verifier: https://web.archive.org/web/20261129033903/https://www2.tceq.texas.gov/airperm/index.cfm . Citable, but only the search form."
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-14",
+     "detail": "archive.ph/newest/ for this address returned a CAPTCHA page on 2026-12-12 (same 59 KB page for every address tried), so no saved copy could be looked up."
+    }
+   },
+   "other_copies": [
+    {
+     "url": "https://www2.tceq.texas.gov/airperm/index.cfm",
+     "date": "2026-12-14",
+     "route": "other_copy",
+     "result": "partial",
+     "detail": "data.texas.gov Central Registry open data lists AIRNSR permit numbers and their status; no permit documents or project records.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": "tceq-air-permits-online"
+    }
+   ],
+   "human_wall": "TCEQ announced a cyber incident (its temporary homepage, checked 2026-12-10) and this host timed out or answered 404 from every route tried (fetch ladder, Chrome render, host variants, Wayback). The harvester reads the newest Wayback copy and the Central Registry open data on data.texas.gov instead. When TCEQ restores the system, rerun scopes/us-tx/harvest_permits.py; until then a person with the TCEQ Central Registry or Records Online open (or a call to the regional office, 512-239-1000) checks any plant whose air permit is only on this system.",
+   "depends_on": [],
+   "date": "2026-12-14"
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on en.wikipedia.org",
+   "address": "https://en.wikipedia.org/wiki/Sand_Hill_Energy_Center",
+   "role": "",
+   "portal": false,
+   "section": "partial",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Sand_Hill_Energy_Center",
+     "date": "2026-12-11T15:04:49",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 404",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Sand_Hill_Energy_Center",
+     "date": "2026-12-14",
+     "route": "render",
+     "result": "fail",
+     "detail": "Loaded in a real Chrome on 2026-12-12 or 12-14: 404, no article of that name.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Sand_Hill_Energy_Center",
+     "date": "2026-12-14",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "en.wikipedia.org gave 404 on http and https; www.en.wikipedia.org does not connect.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Sand_Hill_Energy_Center",
+     "date": "2026-12-14",
+     "route": "site_api",
+     "result": "fail",
+     "detail": "Wikipedia's search API answered but lists no Sand Hill Energy Center article; it mentions the plant inside the Austin Energy article. The summary API gave 404.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Sand_Hill_Energy_Center",
+     "date": "2026-12-11T15:04:49",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "no saved copy",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Sand_Hill_Energy_Center",
+     "date": "2026-12-14",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.ph/newest/ for this address returned a CAPTCHA page on 2026-12-12 (same 59 KB page for every address tried), so no saved copy could be looked up.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Sand_Hill_Energy_Center",
+     "date": "2026-12-14",
+     "route": "other_copy",
+     "result": "partial",
+     "detail": "Different document naming the plant: https://www.austinenergy.com/about/company-profile/electric-system/power-plants passes url_verifier for Sand Hill.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Sand_Hill_Energy_Center",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: dead: Guessed address, 404; not relied on.",
+     "origin": "shard",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "fail",
+     "date": "2026-12-11T15:04:49",
+     "detail": "no saved copy"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-14",
+     "detail": "archive.ph/newest/ for this address returned a CAPTCHA page on 2026-12-12 (same 59 KB page for every address tried), so no saved copy could be looked up."
+    }
+   },
+   "other_copies": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Sand_Hill_Energy_Center",
+     "date": "2026-12-14",
+     "route": "other_copy",
+     "result": "partial",
+     "detail": "Different document naming the plant: https://www.austinenergy.com/about/company-profile/electric-system/power-plants passes url_verifier for Sand Hill.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    }
+   ],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-14"
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on energyabundance.com",
+   "address": "https://www.energyabundance.com/data-city",
+   "role": "",
+   "portal": false,
+   "section": "partial",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.energyabundance.com/data-city",
+     "date": "2026-12-11T15:04:49",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 404",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.energyabundance.com/data-city",
+     "date": "2026-12-14",
+     "route": "render",
+     "result": "fail",
+     "detail": "Loaded in a real Chrome on 2026-12-12 or 12-14: 404 Energy Abundance.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.energyabundance.com/data-city",
+     "date": "2026-12-14",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "http, https, with and without www all gave 404.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.energyabundance.com/data-city",
+     "date": "2026-12-14",
+     "route": "site_api",
+     "result": "fail",
+     "detail": "sitemap.xml and the WordPress page API both gave 404.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.energyabundance.com/data-city",
+     "date": "2026-12-11T15:04:49",
+     "route": "wayback",
+     "result": "ok",
+     "detail": "3 saved copies",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.energyabundance.com/data-city",
+     "date": "2026-12-14",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.ph/newest/ for this address returned a CAPTCHA page on 2026-12-12 (same 59 KB page for every address tried), so no saved copy could be looked up.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.energyabundance.com/data-city",
+     "date": "2026-12-14",
+     "route": "other_copy",
+     "result": "partial",
+     "detail": "Not the same page. Press coverage of the Data City project opens: https://www.bisnow.com/news/national/data-center/hydrogen-powered-data-city-ai-megacampus-planned-in-texas-128626 (passes url_verifier for Data City and Laredo).",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.energyabundance.com/data-city",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: dead: The live address no longer opens. The saved copy from July 2025 was read and is listed below.",
+     "origin": "shard",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "ok",
+     "date": "2026-12-11T15:04:49",
+     "detail": "3 saved copies"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-14",
+     "detail": "archive.ph/newest/ for this address returned a CAPTCHA page on 2026-12-12 (same 59 KB page for every address tried), so no saved copy could be looked up."
+    }
+   },
+   "other_copies": [
+    {
+     "url": "https://www.energyabundance.com/data-city",
+     "date": "2026-12-14",
+     "route": "other_copy",
+     "result": "partial",
+     "detail": "Not the same page. Press coverage of the Data City project opens: https://www.bisnow.com/news/national/data-center/hydrogen-powered-data-city-ai-megacampus-planned-in-texas-128626 (passes url_verifier for Data City and Laredo).",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    }
+   ],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-14"
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on georgetown.org",
+   "address": "https://georgetown.org/agendas/",
+   "role": "",
+   "portal": false,
+   "section": "partial",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://georgetown.org/agendas/",
+     "date": "2026-12-11T15:04:49",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 404",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://georgetown.org/agendas/",
+     "date": "2026-12-14",
+     "route": "render",
+     "result": "fail",
+     "detail": "Loaded in a real Chrome on 2026-12-12 or 12-14: Chrome showed a privacy (certificate) error page.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://georgetown.org/agendas/",
+     "date": "2026-12-14",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "https gave no answer; http gave 404, with and without www.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://georgetown.org/agendas/",
+     "date": "2026-12-14",
+     "route": "site_api",
+     "result": "fail",
+     "detail": "Page API and sitemap.xml gave no answer.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://georgetown.org/agendas/",
+     "date": "2026-12-11T15:04:49",
+     "route": "wayback",
+     "result": "ok",
+     "detail": "116 saved copies",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://georgetown.org/agendas/",
+     "date": "2026-12-14",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.ph/newest/ for this address returned a CAPTCHA page on 2026-12-12 (same 59 KB page for every address tried), so no saved copy could be looked up.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://georgetown.org/agendas/",
+     "date": "2026-12-14",
+     "route": "other_copy",
+     "result": "partial",
+     "detail": "Different page: https://georgetowntx.new.swagit.com/views/129 answers 200 (city meeting video index, not the agendas page).",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://georgetown.org/agendas/",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: dead: The old address no longer opens. A saved copy and the city's current meeting list are listed below.",
+     "origin": "shard",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "ok",
+     "date": "2026-12-11T15:04:49",
+     "detail": "116 saved copies"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-14",
+     "detail": "archive.ph/newest/ for this address returned a CAPTCHA page on 2026-12-12 (same 59 KB page for every address tried), so no saved copy could be looked up."
+    }
+   },
+   "other_copies": [
+    {
+     "url": "https://georgetown.org/agendas/",
+     "date": "2026-12-14",
+     "route": "other_copy",
+     "result": "partial",
+     "detail": "Different page: https://georgetowntx.new.swagit.com/views/129 answers 200 (city meeting video index, not the agendas page).",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    }
+   ],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-14"
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on mmexresources.com",
+   "address": "https://mmexresources.com/projects/low-carbon-natural-gas-power-generation-permian-basin-tx/",
+   "role": "",
+   "portal": false,
+   "section": "partial",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://mmexresources.com/projects/low-carbon-natural-gas-power-generation-permian-basin-tx/",
+     "date": "2026-12-11T15:04:49",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 404",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://mmexresources.com/projects/low-carbon-natural-gas-power-generation-permian-basin-tx/",
+     "date": "2026-12-14",
+     "route": "render",
+     "result": "fail",
+     "detail": "Loaded in a real Chrome on 2026-12-12 or 12-14: 404 Page Not Found - MMEX Resources.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://mmexresources.com/projects/low-carbon-natural-gas-power-generation-permian-basin-tx/",
+     "date": "2026-12-14",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "http, https, with and without www all gave 404.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://mmexresources.com/projects/low-carbon-natural-gas-power-generation-permian-basin-tx/",
+     "date": "2026-12-14",
+     "route": "site_api",
+     "result": "fail",
+     "detail": "WordPress page API for the slug was empty; the sitemap lists a different page, projects/trans-permian-energy.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://mmexresources.com/projects/low-carbon-natural-gas-power-generation-permian-basin-tx/",
+     "date": "2026-12-11T15:04:49",
+     "route": "wayback",
+     "result": "ok",
+     "detail": "8 saved copies",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://mmexresources.com/projects/low-carbon-natural-gas-power-generation-permian-basin-tx/",
+     "date": "2026-12-14",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.ph/newest/ for this address returned a CAPTCHA page on 2026-12-12 (same 59 KB page for every address tried), so no saved copy could be looked up.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://mmexresources.com/projects/low-carbon-natural-gas-power-generation-permian-basin-tx/",
+     "date": "2026-12-14",
+     "route": "other_copy",
+     "result": "partial",
+     "detail": "Different document on the company's project: the SEC 10-Q https://www.sec.gov/Archives/edgar/data/1440799/000147793225001722/mmex_10q.htm opens and names Pecos.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://mmexresources.com/projects/low-carbon-natural-gas-power-generation-permian-basin-tx/",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: dead: Live page returns 404 on fetch.py. A Wayback snapshot exists and is cited.",
+     "origin": "shard",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "ok",
+     "date": "2026-12-11T15:04:49",
+     "detail": "8 saved copies"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-14",
+     "detail": "archive.ph/newest/ for this address returned a CAPTCHA page on 2026-12-12 (same 59 KB page for every address tried), so no saved copy could be looked up."
+    }
+   },
+   "other_copies": [
+    {
+     "url": "https://mmexresources.com/projects/low-carbon-natural-gas-power-generation-permian-basin-tx/",
+     "date": "2026-12-14",
+     "route": "other_copy",
+     "result": "partial",
+     "detail": "Different document on the company's project: the SEC 10-Q https://www.sec.gov/Archives/edgar/data/1440799/000147793225001722/mmex_10q.htm opens and names Pecos.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    }
+   ],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-14"
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on netpower.com",
+   "address": "https://netpower.com/la-porte-test-facility/",
+   "role": "",
+   "portal": false,
+   "section": "partial",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://netpower.com/la-porte-test-facility/",
+     "date": "2026-12-11T15:04:49",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 404",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://netpower.com/la-porte-test-facility/",
+     "date": "2026-12-14",
+     "route": "render",
+     "result": "fail",
+     "detail": "Loaded in a real Chrome on 2026-12-12 or 12-14: 404 Page not found - Net Power.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://netpower.com/la-porte-test-facility/",
+     "date": "2026-12-14",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "http, https, with and without www all gave 404.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://netpower.com/la-porte-test-facility/",
+     "date": "2026-12-14",
+     "route": "site_api",
+     "result": "fail",
+     "detail": "WordPress page API for the slug was empty; sitemaps list no La Porte page.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://netpower.com/la-porte-test-facility/",
+     "date": "2026-12-11T15:04:49",
+     "route": "wayback",
+     "result": "ok",
+     "detail": "24 saved copies",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://netpower.com/la-porte-test-facility/",
+     "date": "2026-12-14",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.ph/newest/ for this address returned a CAPTCHA page on 2026-12-12 (same 59 KB page for every address tried), so no saved copy could be looked up.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://netpower.com/la-porte-test-facility/",
+     "date": "2026-12-14",
+     "route": "other_copy",
+     "result": "partial",
+     "detail": "Not the facility page. NET Power's own release on PR Newswire opens and passes url_verifier for La Porte: https://www.prnewswire.com/news-releases/net-power-delivers-electricity-to-grid-in-major-technological-breakthrough-301425894.html",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://netpower.com/la-porte-test-facility/",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: dead: The live address no longer opens. The saved copy from March 2023 was read and is listed below. It shows the facility running but does not name the fuel.",
+     "origin": "shard",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "ok",
+     "date": "2026-12-11T15:04:49",
+     "detail": "24 saved copies"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-14",
+     "detail": "archive.ph/newest/ for this address returned a CAPTCHA page on 2026-12-12 (same 59 KB page for every address tried), so no saved copy could be looked up."
+    }
+   },
+   "other_copies": [
+    {
+     "url": "https://netpower.com/la-porte-test-facility/",
+     "date": "2026-12-14",
+     "route": "other_copy",
+     "result": "partial",
+     "detail": "Not the facility page. NET Power's own release on PR Newswire opens and passes url_verifier for La Porte: https://www.prnewswire.com/news-releases/net-power-delivers-electricity-to-grid-in-major-technological-breakthrough-301425894.html",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    }
+   ],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-14"
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on nuecesco.com",
+   "address": "https://www.nuecesco.com/county-government/commissioners-court/agendas",
+   "role": "",
+   "portal": false,
+   "section": "partial",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.nuecesco.com/county-government/commissioners-court/agendas",
+     "date": "2026-12-11T15:04:49",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 404",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.nuecesco.com/county-government/commissioners-court/agendas",
+     "date": "2026-12-14",
+     "route": "render",
+     "result": "fail",
+     "detail": "Loaded in a real Chrome on 2026-12-12 or 12-14: 404 page titled Nueces County, TX.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.nuecesco.com/county-government/commissioners-court/agendas",
+     "date": "2026-12-14",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "403 to curl on every host and scheme form.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.nuecesco.com/county-government/commissioners-court/agendas",
+     "date": "2026-12-14",
+     "route": "site_api",
+     "result": "fail",
+     "detail": "sitemap.xml and wp-json gave 403.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.nuecesco.com/county-government/commissioners-court/agendas",
+     "date": "2026-12-14",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "Availability and CDX lookups for the exact address found no saved copy.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.nuecesco.com/county-government/commissioners-court/agendas",
+     "date": "2026-12-14",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.ph/newest/ for this address returned a CAPTCHA page on 2026-12-12 (same 59 KB page for every address tried), so no saved copy could be looked up.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.nuecesco.com/county-government/commissioners-court/agendas",
+     "date": "2026-12-14",
+     "route": "other_copy",
+     "result": "partial",
+     "detail": "Different document: https://www.kristv.com/news/local-news/in-your-neighborhood/corpus-christi/calallen/beacon-point-ai-massive-data-center-planned-for-nueces-county opens. No copy of the agenda list found.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.nuecesco.com/county-government/commissioners-court/agendas",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: 404 on the address, 403 on the site; one ladder run with browser impersonation.",
+     "origin": "shard",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "fail",
+     "date": "2026-12-14",
+     "detail": "Availability and CDX lookups for the exact address found no saved copy."
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-14",
+     "detail": "archive.ph/newest/ for this address returned a CAPTCHA page on 2026-12-12 (same 59 KB page for every address tried), so no saved copy could be looked up."
+    }
+   },
+   "other_copies": [
+    {
+     "url": "https://www.nuecesco.com/county-government/commissioners-court/agendas",
+     "date": "2026-12-14",
+     "route": "other_copy",
+     "result": "partial",
+     "detail": "Different document: https://www.kristv.com/news/local-news/in-your-neighborhood/corpus-christi/calallen/beacon-point-ai-massive-data-center-planned-for-nueces-county opens. No copy of the agenda list found.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    }
+   ],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-14"
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on poolside.ai",
+   "address": "https://poolside.ai/blog/announcing-project-horizon",
+   "role": "",
+   "portal": false,
+   "section": "partial",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://poolside.ai/blog/announcing-project-horizon",
+     "date": "2026-12-11T15:04:49",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 404",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://poolside.ai/blog/announcing-project-horizon",
+     "date": "2026-12-14",
+     "route": "render",
+     "result": "fail",
+     "detail": "Loaded in a real Chrome on 2026-12-12 or 12-14: 404 Not found - Poolside.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://poolside.ai/blog/announcing-project-horizon",
+     "date": "2026-12-14",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "http, https, with and without www all gave 404.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://poolside.ai/blog/announcing-project-horizon",
+     "date": "2026-12-14",
+     "route": "site_api",
+     "result": "fail",
+     "detail": "The sitemap lists no Project Horizon post; blog RSS gave 404.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://poolside.ai/blog/announcing-project-horizon",
+     "date": "2026-12-11T15:04:49",
+     "route": "wayback",
+     "result": "ok",
+     "detail": "16 saved copies",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://poolside.ai/blog/announcing-project-horizon",
+     "date": "2026-12-14",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.ph/newest/ for this address returned a CAPTCHA page on 2026-12-12 (same 59 KB page for every address tried), so no saved copy could be looked up.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://poolside.ai/blog/announcing-project-horizon",
+     "date": "2026-12-14",
+     "route": "other_copy",
+     "result": "partial",
+     "detail": "A trade newsletter's account of the announcement opens: https://press.airstreet.com/p/poolside-launches-project-horizon-ai-compute (passes url_verifier for Horizon and Texas). Not the Poolside text.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://poolside.ai/blog/announcing-project-horizon",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: dead: Live page does not open. A Wayback snapshot exists and was used instead.",
+     "origin": "shard",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "ok",
+     "date": "2026-12-11T15:04:49",
+     "detail": "16 saved copies"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-14",
+     "detail": "archive.ph/newest/ for this address returned a CAPTCHA page on 2026-12-12 (same 59 KB page for every address tried), so no saved copy could be looked up."
+    }
+   },
+   "other_copies": [
+    {
+     "url": "https://poolside.ai/blog/announcing-project-horizon",
+     "date": "2026-12-14",
+     "route": "other_copy",
+     "result": "partial",
+     "detail": "A trade newsletter's account of the announcement opens: https://press.airstreet.com/p/poolside-launches-project-horizon-ai-compute (passes url_verifier for Horizon and Texas). Not the Poolside text.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    }
+   ],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-14"
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on tceq.texas.gov",
+   "address": "https://tceq.texas.gov/",
+   "role": "",
+   "portal": false,
+   "section": "partial",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.tceq.texas.gov/",
+     "date": "2026-12-10T09:14:00-05:00",
+     "route": "fetch_ladder",
+     "result": "partial",
+     "detail": "Answers 200 but the page is a temporary homepage about a cyber incident; no permit pages are linked.",
+     "origin": "attempt:stage-a us-tx",
+     "source_id": "tceq-home"
+    },
+    {
+     "url": "https://tceq.texas.gov/",
+     "date": "2026-12-14",
+     "route": "render",
+     "result": "partial",
+     "detail": "Loaded in a real Chrome on 2026-12-12 or 12-14: 200, TCEQ temporary homepage about the cyber incident.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://tceq.texas.gov/",
+     "date": "2026-12-10T09:14:30-05:00",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "Bare host did not connect.",
+     "origin": "attempt:stage-a us-tx",
+     "source_id": "tceq-home"
+    },
+    {
+     "url": "https://tceq.texas.gov/",
+     "date": "2026-12-14",
+     "route": "site_api",
+     "result": "fail",
+     "detail": "tceq.texas.gov/rss gave 404.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://tceq.texas.gov/",
+     "date": "2026-12-14",
+     "route": "wayback",
+     "result": "partial",
+     "detail": "Wayback copy of 2026-12-11 19:34 loads and passes url_verifier: https://web.archive.org/web/20261211193409/https://www.tceq.texas.gov/ . It shows the same temporary homepage.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://tceq.texas.gov/",
+     "date": "2026-12-14",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.ph/newest/ for this address returned a CAPTCHA page on 2026-12-12 (same 59 KB page for every address tried), so no saved copy could be looked up.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://tceq.texas.gov/",
+     "date": "2026-12-14",
+     "route": "other_copy",
+     "result": "partial",
+     "detail": "https://www.tceq.texas.gov/ answers 200 with the temporary incident homepage; no permit pages.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "partial",
+     "date": "2026-12-14",
+     "detail": "Wayback copy of 2026-12-11 19:34 loads and passes url_verifier: https://web.archive.org/web/20261211193409/https://www.tceq.texas.gov/ . It shows the same temporary homepage."
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-14",
+     "detail": "archive.ph/newest/ for this address returned a CAPTCHA page on 2026-12-12 (same 59 KB page for every address tried), so no saved copy could be looked up."
+    }
+   },
+   "other_copies": [
+    {
+     "url": "https://tceq.texas.gov/",
+     "date": "2026-12-14",
+     "route": "other_copy",
+     "result": "partial",
+     "detail": "https://www.tceq.texas.gov/ answers 200 with the temporary incident homepage; no permit pages.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    }
+   ],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-14"
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on webapi.legistar.com",
+   "address": "https://webapi.legistar.com/v1/bexar/matters",
+   "role": "",
+   "portal": false,
+   "section": "partial",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://webapi.legistar.com/v1/bexar/matters",
+     "date": "2026-12-11T15:04:49",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 403",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://webapi.legistar.com/v1/bexar/matters",
+     "date": "2026-12-14",
+     "route": "render",
+     "result": "fail",
+     "detail": "Loaded in a real Chrome on 2026-12-12 or 12-14: 403 Access Denied.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://webapi.legistar.com/v1/bexar/matters",
+     "date": "2026-12-14",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "403 on http and https; the www form does not connect or only redirects.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://webapi.legistar.com/v1/bexar/matters",
+     "date": "2026-12-14",
+     "route": "site_api",
+     "result": "fail",
+     "detail": "The events API on the same service also gave 403; bexar.legistar.com/Calendar.aspx says Invalid parameters.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://webapi.legistar.com/v1/bexar/matters",
+     "date": "2026-12-14",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "Availability and CDX lookups for the exact address found no saved copy.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://webapi.legistar.com/v1/bexar/matters",
+     "date": "2026-12-14",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.ph/newest/ for this address returned a CAPTCHA page on 2026-12-12 (same 59 KB page for every address tried), so no saved copy could be looked up.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://webapi.legistar.com/v1/bexar/matters",
+     "date": "2026-12-14",
+     "route": "other_copy",
+     "result": "partial",
+     "detail": "The county posts agendas on its own site, https://www.bexar.org/AgendaCenter , which answers 200. It is not the Legistar matters list.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://webapi.legistar.com/v1/bexar/matters",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: 403 Access Denied to curl and to the browser ladder; the Calendar address returns the text Invalid parameters; the same for Midland, Fort Worth, Denton and Georgetown city sites.",
+     "origin": "shard",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "fail",
+     "date": "2026-12-14",
+     "detail": "Availability and CDX lookups for the exact address found no saved copy."
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-14",
+     "detail": "archive.ph/newest/ for this address returned a CAPTCHA page on 2026-12-12 (same 59 KB page for every address tried), so no saved copy could be looked up."
+    }
+   },
+   "other_copies": [
+    {
+     "url": "https://webapi.legistar.com/v1/bexar/matters",
+     "date": "2026-12-14",
+     "route": "other_copy",
+     "result": "partial",
+     "detail": "The county posts agendas on its own site, https://www.bexar.org/AgendaCenter , which answers 200. It is not the Legistar matters list.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    }
+   ],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-14"
+  }
+ ],
+ "could_not_open": [
+  {
+   "source_id": "",
+   "source_name": "cited page on calpine.com",
+   "address": "https://www.calpine.com/hidalgo-energy-center",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.calpine.com/hidalgo-energy-center",
+     "date": "2026-12-11T15:04:49",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 404",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.calpine.com/hidalgo-energy-center",
+     "date": "2026-12-14",
+     "route": "render",
+     "result": "fail",
+     "detail": "Loaded in a real Chrome on 2026-12-12 or 12-14: 404 Page not found - Calpine.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.calpine.com/hidalgo-energy-center",
+     "date": "2026-12-14",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "http, https, with and without www all gave 404.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.calpine.com/hidalgo-energy-center",
+     "date": "2026-12-14",
+     "route": "site_api",
+     "result": "fail",
+     "detail": "None of Calpine's sitemaps lists a Hidalgo page.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.calpine.com/hidalgo-energy-center",
+     "date": "2026-12-11T15:04:49",
+     "route": "wayback",
+     "result": "ok",
+     "detail": "81 saved copies",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.calpine.com/hidalgo-energy-center",
+     "date": "2026-12-14",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.ph/newest/ for this address returned a CAPTCHA page on 2026-12-12 (same 59 KB page for every address tried), so no saved copy could be looked up.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.calpine.com/hidalgo-energy-center",
+     "date": "2026-12-14",
+     "route": "other_copy",
+     "result": "fail",
+     "detail": "Web search found no second copy of Calpine's plant page; the mirror host dnnt93026-sandbox2.evoqondemand.com answered 503. Third party profiles in the results are different documents.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.calpine.com/hidalgo-energy-center",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: dead: Live page returns 404; Wayback copy exists at web.archive.org/web/20240805032136/https://www.calpine.com/hidalgo-energy-center.",
+     "origin": "shard",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "ok",
+     "date": "2026-12-11T15:04:49",
+     "detail": "81 saved copies"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-14",
+     "detail": "archive.ph/newest/ for this address returned a CAPTCHA page on 2026-12-12 (same 59 KB page for every address tried), so no saved copy could be looked up."
+    }
+   },
+   "other_copies": [
+    {
+     "url": "https://www.calpine.com/hidalgo-energy-center",
+     "date": "2026-12-14",
+     "route": "other_copy",
+     "result": "fail",
+     "detail": "Web search found no second copy of Calpine's plant page; the mirror host dnnt93026-sandbox2.evoqondemand.com answered 503. Third party profiles in the results are different documents.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    }
+   ],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-14",
+   "missing_routes": [],
+   "complete": true
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on calpine.com",
+   "address": "https://www.calpine.com/operations/power-operations/plant-locations/CorpusChristi",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.calpine.com/operations/power-operations/plant-locations/CorpusChristi",
+     "date": "2026-12-11T15:04:49",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 404",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.calpine.com/operations/power-operations/plant-locations/CorpusChristi",
+     "date": "2026-12-14",
+     "route": "render",
+     "result": "fail",
+     "detail": "Loaded in a real Chrome on 2026-12-12 or 12-14: 404 Page not found - Calpine.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.calpine.com/operations/power-operations/plant-locations/CorpusChristi",
+     "date": "2026-12-14",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "http, https, with and without www all gave 404.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.calpine.com/operations/power-operations/plant-locations/CorpusChristi",
+     "date": "2026-12-14",
+     "route": "site_api",
+     "result": "fail",
+     "detail": "None of Calpine's sitemaps lists a Corpus Christi page.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.calpine.com/operations/power-operations/plant-locations/CorpusChristi",
+     "date": "2026-12-11T15:04:49",
+     "route": "wayback",
+     "result": "ok",
+     "detail": "68 saved copies",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.calpine.com/operations/power-operations/plant-locations/CorpusChristi",
+     "date": "2026-12-14",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.ph/newest/ for this address returned a CAPTCHA page on 2026-12-12 (same 59 KB page for every address tried), so no saved copy could be looked up.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.calpine.com/operations/power-operations/plant-locations/CorpusChristi",
+     "date": "2026-12-14",
+     "route": "other_copy",
+     "result": "fail",
+     "detail": "Web search found no second copy of Calpine's plant page; the mirror host dnnt93026-sandbox2.evoqondemand.com answered 503. Third party profiles in the results are different documents.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.calpine.com/operations/power-operations/plant-locations/CorpusChristi",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: dead: Live page returns 404. Saved copy from July 2024 loads and names the plant.",
+     "origin": "shard",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "ok",
+     "date": "2026-12-11T15:04:49",
+     "detail": "68 saved copies"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-14",
+     "detail": "archive.ph/newest/ for this address returned a CAPTCHA page on 2026-12-12 (same 59 KB page for every address tried), so no saved copy could be looked up."
+    }
+   },
+   "other_copies": [
+    {
+     "url": "https://www.calpine.com/operations/power-operations/plant-locations/CorpusChristi",
+     "date": "2026-12-14",
+     "route": "other_copy",
+     "result": "fail",
+     "detail": "Web search found no second copy of Calpine's plant page; the mirror host dnnt93026-sandbox2.evoqondemand.com answered 503. Third party profiles in the results are different documents.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    }
+   ],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-14",
+   "missing_routes": [],
+   "complete": true
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on ci.pecos.tx.us",
+   "address": "https://www.ci.pecos.tx.us/",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.ci.pecos.tx.us/",
+     "date": "2026-12-11T15:04:49",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 000",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.ci.pecos.tx.us/",
+     "date": "2026-12-14",
+     "route": "render",
+     "result": "fail",
+     "detail": "Loaded in a real Chrome on 2026-12-12 or 12-14: the browser showed only its own connection error page, no status.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.ci.pecos.tx.us/",
+     "date": "2026-12-14",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "ci.pecos.tx.us with and without www, http and https, gave no answer.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.ci.pecos.tx.us/",
+     "date": "2026-12-14",
+     "route": "site_api",
+     "result": "fail",
+     "detail": "sitemap.xml gave no answer.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.ci.pecos.tx.us/",
+     "date": "2026-12-14",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "Availability and CDX lookups for the exact address found no saved copy.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.ci.pecos.tx.us/",
+     "date": "2026-12-14",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.ph/newest/ for this address returned a CAPTCHA page on 2026-12-12 (same 59 KB page for every address tried), so no saved copy could be looked up.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.ci.pecos.tx.us/",
+     "date": "2026-12-14",
+     "route": "other_copy",
+     "result": "fail",
+     "detail": "Web search found no copy of the city home page; the news and summary pages it listed are different documents.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.ci.pecos.tx.us/",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: No connection from the ladder.",
+     "origin": "shard",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "fail",
+     "date": "2026-12-14",
+     "detail": "Availability and CDX lookups for the exact address found no saved copy."
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-14",
+     "detail": "archive.ph/newest/ for this address returned a CAPTCHA page on 2026-12-12 (same 59 KB page for every address tried), so no saved copy could be looked up."
+    }
+   },
+   "other_copies": [
+    {
+     "url": "https://www.ci.pecos.tx.us/",
+     "date": "2026-12-14",
+     "route": "other_copy",
+     "result": "fail",
+     "detail": "Web search found no copy of the city home page; the news and summary pages it listed are different documents.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    }
+   ],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-14",
+   "missing_routes": [],
+   "complete": true
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on cleco.com",
+   "address": "https://www.cleco.com/about/generation-assets/unregulated-facilities/cottonwood",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.cleco.com/about/generation-assets/unregulated-facilities/cottonwood",
+     "date": "2026-12-11T15:04:49",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 404",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.cleco.com/about/generation-assets/unregulated-facilities/cottonwood",
+     "date": "2026-12-14",
+     "route": "render",
+     "result": "fail",
+     "detail": "Loaded in a real Chrome on 2026-12-12 or 12-14: the fetch ladder ended at a 404 Page for this address.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.cleco.com/about/generation-assets/unregulated-facilities/cottonwood",
+     "date": "2026-12-14",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "curl got 403 on http and https, with and without www; bare host redirected to the home page.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.cleco.com/about/generation-assets/unregulated-facilities/cottonwood",
+     "date": "2026-12-14",
+     "route": "site_api",
+     "result": "fail",
+     "detail": "sitemap.xml gave 403 to curl.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.cleco.com/about/generation-assets/unregulated-facilities/cottonwood",
+     "date": "2026-12-11T15:04:49",
+     "route": "wayback",
+     "result": "ok",
+     "detail": "7 saved copies",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.cleco.com/about/generation-assets/unregulated-facilities/cottonwood",
+     "date": "2026-12-14",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.ph/newest/ for this address returned a CAPTCHA page on 2026-12-12 (same 59 KB page for every address tried), so no saved copy could be looked up.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.cleco.com/about/generation-assets/unregulated-facilities/cottonwood",
+     "date": "2026-12-14",
+     "route": "other_copy",
+     "result": "fail",
+     "detail": "Web search also lists a regulated-facilities/cottonwood address; it gave 404 too. The April 2024 Wayback copy already recorded is the copy that exists.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.cleco.com/about/generation-assets/unregulated-facilities/cottonwood",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: dead: Live page returns 404 after the fetch ladder. The Wayback copy from April 2024 shows the ownership sentence.",
+     "origin": "shard",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "ok",
+     "date": "2026-12-11T15:04:49",
+     "detail": "7 saved copies"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-14",
+     "detail": "archive.ph/newest/ for this address returned a CAPTCHA page on 2026-12-12 (same 59 KB page for every address tried), so no saved copy could be looked up."
+    }
+   },
+   "other_copies": [
+    {
+     "url": "https://www.cleco.com/about/generation-assets/unregulated-facilities/cottonwood",
+     "date": "2026-12-14",
+     "route": "other_copy",
+     "result": "fail",
+     "detail": "Web search also lists a regulated-facilities/cottonwood address; it gave 404 too. The April 2024 Wayback copy already recorded is the copy that exists.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    }
+   ],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-14",
+   "missing_routes": [],
+   "complete": true
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on gisweb.tceq.texas.gov",
+   "address": "https://gisweb.tceq.texas.gov/LocationMapper/?marker=-97.082333,32.251225&level=13",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://gisweb.tceq.texas.gov/LocationMapper/?marker=-97.082333,32.251225&level=13",
+     "date": "2026-12-14",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "fetch.py ended with status 522, TCEQ connection timed out.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://gisweb.tceq.texas.gov/LocationMapper/?marker=-97.082333,32.251225&level=13",
+     "date": "2026-12-14",
+     "route": "render",
+     "result": "fail",
+     "detail": "Loaded in a real Chrome on 2026-12-12 or 12-14: the browser load timed out, nothing shown.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://gisweb.tceq.texas.gov/LocationMapper/?marker=-97.082333,32.251225&level=13",
+     "date": "2026-12-14",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "gisweb.tceq.texas.gov with and without www, http and https, gave no answer.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://gisweb.tceq.texas.gov/LocationMapper/?marker=-97.082333,32.251225&level=13",
+     "date": "2026-12-14",
+     "route": "site_api",
+     "result": "fail",
+     "detail": "The map server's ArcGIS services address gave no response.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://gisweb.tceq.texas.gov/LocationMapper/?marker=-97.082333,32.251225&level=13",
+     "date": "2026-12-14",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "Availability lookup for the exact address found no saved copy.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://gisweb.tceq.texas.gov/LocationMapper/?marker=-97.082333,32.251225&level=13",
+     "date": "2026-12-14",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.ph/newest/ for this address returned a CAPTCHA page on 2026-12-12 (same 59 KB page for every address tried), so no saved copy could be looked up.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://gisweb.tceq.texas.gov/LocationMapper/?marker=-97.082333,32.251225&level=13",
+     "date": "2026-12-14",
+     "route": "other_copy",
+     "result": "fail",
+     "detail": "The Grandview public hearing notice on noticeregistry.com opens but does not print these coordinates; no other copy found.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://gisweb.tceq.texas.gov/LocationMapper/?marker=-97.082333,32.251225&level=13",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: Commission site down on December 10, 2026.",
+     "origin": "shard",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "fail",
+     "date": "2026-12-14",
+     "detail": "Availability lookup for the exact address found no saved copy."
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-14",
+     "detail": "archive.ph/newest/ for this address returned a CAPTCHA page on 2026-12-12 (same 59 KB page for every address tried), so no saved copy could be looked up."
+    }
+   },
+   "other_copies": [
+    {
+     "url": "https://gisweb.tceq.texas.gov/LocationMapper/?marker=-97.082333,32.251225&level=13",
+     "date": "2026-12-14",
+     "route": "other_copy",
+     "result": "fail",
+     "detail": "The Grandview public hearing notice on noticeregistry.com opens but does not print these coordinates; no other copy found.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    }
+   ],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-14",
+   "missing_routes": [],
+   "complete": true
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on lspower.com",
+   "address": "https://www.lspower.com/?p=19263",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.lspower.com/?p=19263",
+     "date": "2026-12-11T15:04:49",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 404",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.lspower.com/?p=19263",
+     "date": "2026-12-14",
+     "route": "render",
+     "result": "fail",
+     "detail": "Loaded in a real Chrome on 2026-12-12 or 12-14: 404 Page not found - LS Power.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.lspower.com/?p=19263",
+     "date": "2026-12-14",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "http, https, with and without www all gave 404.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.lspower.com/?p=19263",
+     "date": "2026-12-14",
+     "route": "site_api",
+     "result": "fail",
+     "detail": "WordPress post API for id 19263 gave 404; the feed address returns an ordinary HTML page.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.lspower.com/?p=19263",
+     "date": "2026-12-11T15:04:49",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "no saved copy",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.lspower.com/?p=19263",
+     "date": "2026-12-14",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.ph/newest/ for this address returned a CAPTCHA page on 2026-12-12 (same 59 KB page for every address tried), so no saved copy could be looked up.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.lspower.com/?p=19263",
+     "date": "2026-12-14",
+     "route": "other_copy",
+     "result": "fail",
+     "detail": "Web search cannot tell what page 19263 was; no copy identified.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.lspower.com/?p=19263",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: dead: HTTP 404 on fetch.py and verifier, no Wayback snapshot found by verifier.",
+     "origin": "shard",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "fail",
+     "date": "2026-12-11T15:04:49",
+     "detail": "no saved copy"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-14",
+     "detail": "archive.ph/newest/ for this address returned a CAPTCHA page on 2026-12-12 (same 59 KB page for every address tried), so no saved copy could be looked up."
+    }
+   },
+   "other_copies": [
+    {
+     "url": "https://www.lspower.com/?p=19263",
+     "date": "2026-12-14",
+     "route": "other_copy",
+     "result": "fail",
+     "detail": "Web search cannot tell what page 19263 was; no copy identified.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    }
+   ],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-14",
+   "missing_routes": [],
+   "complete": true
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on pampadatacenter.com",
+   "address": "https://pampadatacenter.com/",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://pampadatacenter.com/",
+     "date": "2026-12-11T15:04:49",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 000",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://pampadatacenter.com/",
+     "date": "2026-12-14",
+     "route": "render",
+     "result": "fail",
+     "detail": "Loaded in a real Chrome on 2026-12-12 or 12-14: the browser showed only its own connection error page, no status.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://pampadatacenter.com/",
+     "date": "2026-12-14",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "with and without www, http and https, no answer.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://pampadatacenter.com/",
+     "date": "2026-12-14",
+     "route": "site_api",
+     "result": "fail",
+     "detail": "sitemap.xml gave no answer.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://pampadatacenter.com/",
+     "date": "2026-12-11T15:04:49",
+     "route": "wayback",
+     "result": "ok",
+     "detail": "16 saved copies",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://pampadatacenter.com/",
+     "date": "2026-12-14",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.ph/newest/ for this address returned a CAPTCHA page on 2026-12-12 (same 59 KB page for every address tried), so no saved copy could be looked up.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://pampadatacenter.com/",
+     "date": "2026-12-14",
+     "route": "other_copy",
+     "result": "fail",
+     "detail": "Web search found no copy of this site elsewhere. The Wayback copy already recorded is the one that exists.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://pampadatacenter.com/",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: dead: Live page returned no connection; the verifier found the Wayback copy.",
+     "origin": "shard",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "ok",
+     "date": "2026-12-11T15:04:49",
+     "detail": "16 saved copies"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-14",
+     "detail": "archive.ph/newest/ for this address returned a CAPTCHA page on 2026-12-12 (same 59 KB page for every address tried), so no saved copy could be looked up."
+    }
+   },
+   "other_copies": [
+    {
+     "url": "https://pampadatacenter.com/",
+     "date": "2026-12-14",
+     "route": "other_copy",
+     "result": "fail",
+     "detail": "Web search found no copy of this site elsewhere. The Wayback copy already recorded is the one that exists.",
+     "origin": "attempt:stage-a us-tx chase",
+     "source_id": ""
+    }
+   ],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-14",
+   "missing_routes": [],
+   "complete": true
+  }
+ ],
+ "staging_newest": "2026-12-14T10:54:49"
+}

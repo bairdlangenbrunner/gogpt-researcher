@@ -58,7 +58,7 @@
    "question": "Is NRG the holder of Wharton County Generation LLC?",
    "finding": "The October 2026 EIA-860M row at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx names the entity Wharton County Generation LLC, not NRG. GEM lists NRG Energy Inc at 100 percent from an NRG first quarter 2025 results page.",
    "recommendation": "Leave the owner as is unless a sale or ownership document names the holding company, then name that company.",
-   "note": "A web search for the plant found no source tying it to NRG's new TH Wharton units, which are in Harris County. The ERCOT request 24INR0605 (16.1 MW, synchronized February 2025) in the brief may be a new unit at this site, which I could not confirm.",
+   "note": "A web search for the plant found no source tying it to NRG's new TH Wharton units, which are in Harris County. The ERCOT request 24INR0605 is in the grid operator's November 2026 report at https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207, sheet Project Details - Large Gen. It reads: project TEXAS GULF SULPHUR REPOWER, interconnecting entity Wharton County Generation, LLC, Wharton County, gas turbine, 16.1 MW, synchronization approved February 17, 2025. The name and county fit the Newgulf site, which was a Texas Gulf Sulphur plant, but the report gives no plant name, so the link to this plant is likely and not confirmed.",
    "refs": [
     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
    ],
@@ -82,8 +82,16 @@
    "used_for": [
     "qa"
    ],
-   "outcome": "blocked",
-   "note": "ERCOT report list not opened this run."
+   "outcome": "verified",
+   "note": "The report list page is built by a script, but each report is a file the list links to. I opened the list's link for the November 2026 GIS Report (RPT.00015933 ... GIS_Report_November2026.xlsx) and read the sheet. Project Details - Large Gen sheet, request 24INR0605, project name TEXAS GULF SULPHUR REPOWER, interconnecting entity Wharton County Generation, LLC, Wharton County, gas, gas turbine, 16.1 MW, projected commercial date March 27, 2025, synchronization approved February 17, 2025."
+  },
+  {
+   "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+   "used_for": [
+    "qa"
+   ],
+   "outcome": "verified",
+   "note": "Project Details - Large Gen sheet, request 24INR0605, project name TEXAS GULF SULPHUR REPOWER, interconnecting entity Wharton County Generation, LLC, Wharton County, gas, gas turbine, 16.1 MW, projected commercial date March 27, 2025, synchronization approved February 17, 2025."
   }
  ]
 }

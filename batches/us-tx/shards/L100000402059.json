@@ -144,7 +144,8 @@
       "refs": [
         "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN102038486",
         "https://www.interconnection.fyi/project/ercot-30inr0051",
-        "https://www.interconnection.fyi/project/ercot-31inr0011"
+        "https://www.interconnection.fyi/project/ercot-31inr0011",
+        "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
       ],
       "verifications": [
         {
@@ -164,11 +165,18 @@
           "ok": true,
           "contains_value": true,
           "name_found": true
+        },
+        {
+          "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "ERCOT November 2026 GIS Report, Project Details - Large Gen sheet, rows 30INR0051 (Sim Gideon Combined Cycle, LCRA, 880 MW) and 31INR0011 (SIM GIDEON GAS RICE, LCRA, 226.03 MW)."
         }
       ],
       "tier": "medium",
       "independent": false,
-      "note": "This adds the Texas regulated entity number and the two ERCOT request numbers found for new projects at this plant.\n\nTCEQ number:\n- Open https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN102038486. The row reads reg_ent_name 'LCRA SIM GIDEON POWER PLANT', ref_num_txt RN102038486, county BASTROP, principal LOWER COLORADO RIVER AUTHORITY, address 257 POWER PLANT RD. The TCEQ site itself was down on December 10, 2026, so this is the state open data copy of the Central Registry.\n\nERCOT numbers:\n- 30INR0051 is the Sim Gideon Combined Cycle, 880 MW, at https://www.interconnection.fyi/project/ercot-30inr0051.\n- 31INR0011 is SIM GIDEON GAS RICE, 226.03 MW, at https://www.interconnection.fyi/project/ercot-31inr0011.\n- Notes was blank, so nothing is displaced."
+      "note": "This adds the Texas regulated entity number and the two ERCOT request numbers found for new projects at this plant.\n\nTCEQ number:\n- Open https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN102038486. The row reads reg_ent_name 'LCRA SIM GIDEON POWER PLANT', ref_num_txt RN102038486, county BASTROP, principal LOWER COLORADO RIVER AUTHORITY, address 257 POWER PLANT RD. The TCEQ site itself was down on December 10, 2026, so this is the state open data copy of the Central Registry.\n\nERCOT numbers, read in the grid operator's November 2026 report at https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207, sheet Project Details - Large Gen:\n- 30INR0051 is the Sim Gideon Combined Cycle, LCRA, 880 MW, projected December 15, 2030.\n- Lead site copy: https://www.interconnection.fyi/project/ercot-30inr0051.\n- 31INR0011 is SIM GIDEON GAS RICE, LCRA, 226.03 MW, projected May 10, 2031. Lead site copy: https://www.interconnection.fyi/project/ercot-31inr0011.\n- Notes was blank, so nothing is displaced."
     }
   },
   "qa": [
@@ -216,8 +224,8 @@
       "used_for": [
         "Notes"
       ],
-      "outcome": "failed",
-      "note": "Page is drawn by script; name not in text."
+      "outcome": "verified",
+      "note": "The report page draws its text with a script, so I read the data behind it from the EPA service at echodata.epa.gov/echo/dfr_rest_services.get_dfr?output=JSON&p_id=110035784112. The registry record is LCRA SIM GIDEON POWER PLANT, 257 Power Plant Rd, Bastrop, Bastrop County, with a Clean Air Act major emissions permit record. Nothing was staged from it."
     },
     {
       "url": "https://interchange.puc.texas.gov/Documents/55999_46_1406879.PDF",
@@ -236,8 +244,16 @@
     {
       "url": "https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933",
       "used_for": [],
-      "outcome": "failed",
-      "note": "Report list page; numbers not in text."
+      "outcome": "verified",
+      "note": "The report list page is built by a script, but each report is a file the list links to. I opened the list's link for the November 2026 GIS Report and read the sheet. Project Details - Large Gen sheet. Request 30INR0051, Sim Gideon Combined Cycle, interconnecting entity LCRA, Bastrop County, gas, combined cycle, 880 MW, projected commercial date December 15, 2030, interconnection agreement signed. Request 31INR0011, SIM GIDEON GAS RICE, LCRA, Bastrop County, gas, internal combustion, 226.03 MW, projected May 10, 2031, interconnection agreement signed."
+    },
+    {
+      "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+      "used_for": [
+        "Notes"
+      ],
+      "outcome": "verified",
+      "note": "Project Details - Large Gen sheet. Request 30INR0051, Sim Gideon Combined Cycle, interconnecting entity LCRA, Bastrop County, gas, combined cycle, 880 MW, projected commercial date December 15, 2030, interconnection agreement signed. Request 31INR0011, SIM GIDEON GAS RICE, LCRA, Bastrop County, gas, internal combustion, 226.03 MW, projected May 10, 2031, interconnection agreement signed."
     }
   ]
 }

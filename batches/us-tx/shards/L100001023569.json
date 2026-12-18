@@ -182,7 +182,7 @@
     "Operator(s)",
     "Latest Activity not needed"
    ],
-   "notes": "Unit 1 is now reported as under construction on one news article. EIA still shows it as planned. Capacity of 645 MW per block is the EIA nameplate; the permit gives 620.1 gross MW per turbine only."
+   "notes": "Unit 1 is now reported as under construction on one news article. EIA still shows it as planned. Capacity of 645 MW per block is the EIA nameplate; the permit gives 620.1 gross MW per block, gas and steam turbine together."
   },
   {
    "gem_unit_id": "G100001051884",
@@ -355,7 +355,7 @@
     "Operator(s)",
     "Latest Activity not needed"
    ],
-   "notes": "Unit 2 is now reported as under construction on one news article. EIA still shows it as planned. Capacity of 645 MW per block is the EIA nameplate; the permit gives 620.1 gross MW per turbine only."
+   "notes": "Unit 2 is now reported as under construction on one news article. EIA still shows it as planned. Capacity of 645 MW per block is the EIA nameplate; the permit gives 620.1 gross MW per block, gas and steam turbine together."
   }
  ],
  "plant_findings": {},
@@ -363,12 +363,13 @@
   {
    "gem_unit_id": "G100001028160",
    "concern_type": "Capacity (MW)",
-   "question": "Should each block be 645 MW when the permit rates each turbine at 620.1 gross MW?",
-   "finding": "The EIA planned table lists 645.0 MW nameplate for each of SLES1 and SLES2. The saved copy of the air permit backup at https://web.archive.org/web/20261130040643/https://www.tceq.texas.gov/downloads/agency/decisions/agendas/backup/2025/2025-1310-air-info.pdf/ lists each Siemens SGT6-9000HL turbine at 620.1 gross MW before the steam turbine. The press release at https://www.prnewswire.com/news-releases/sandow-lakes-energy-company-llc-announces-agreement-to-construct-a-1200-net-megawatt-combined-cycle-power-plant-at-sandow-lakes-ranch-in-the-texas-triangle-302059619.html gives 1200 net MW for the plant.",
-   "recommendation": "Leave 645.0 MW on each unit, since it matches the EIA nameplate and the plant total.",
-   "note": "The permit figure is a combustion turbine rating only and is not the combined cycle block total.",
+   "question": "Should each block be 645 MW when the permit gives 620.1 gross MW?",
+   "finding": "The federal planned generator table lists 645.0 MW nameplate for each block. The permit application says two SGT6-9000HL turbines with two steam turbines will produce 1,240.2 MW, so its 620.1 gross MW is one block including the steam turbine. An earlier developer press release gives 1,200 net MW for the plant.",
+   "recommendation": "Leave 645.0 MW on each unit, since it matches the federal nameplate.",
+   "note": "Open the file at https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/379025-tc.pdf. It is a package of files. Open the attached file 1-379025-tc.pdf and go to PDF page 1134. The text reads 'two Siemens SST6-5000 steam turbines driving two Siemens SGEN-3000W generators to produce 1,240.2 MW of electricity'. The federal table is at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Planned, units SLES1 and SLES2. The press release is at https://www.prnewswire.com/news-releases/sandow-lakes-energy-company-llc-announces-agreement-to-construct-a-1200-net-megawatt-combined-cycle-power-plant-at-sandow-lakes-ranch-in-the-texas-triangle-302059619.html.",
    "refs": [
-    "https://web.archive.org/web/20261130040643/https://www.tceq.texas.gov/downloads/agency/decisions/agendas/backup/2025/2025-1310-air-info.pdf/"
+    "https://web.archive.org/web/20261130040643/https://www.tceq.texas.gov/downloads/agency/decisions/agendas/backup/2025/2025-1310-air-info.pdf/",
+    "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/379025-tc.pdf"
    ]
   }
  ],
@@ -412,10 +413,14 @@
   {
    "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/379025-tc.pdf",
    "used_for": [
-    "Status"
+    "Status",
+    "Fuel",
+    "Capacity (MW)",
+    "Turbine/Engine Technology",
+    "Equipment Manufacturer/Model"
    ],
-   "outcome": "dead",
-   "note": "Live address returns 404. The Wayback copy at 20250915161852 is a corrupt one-page PDF that cannot be read. Replaced by the 2025-1310 permit backup saved copy."
+   "outcome": "verified",
+   "note": "It loads again on December 14, 2026. The attached application gives two SGT6-9000HL turbines, two steam turbines and 1,240.2 MW."
   },
   {
    "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_PERFORM_SEARCH",

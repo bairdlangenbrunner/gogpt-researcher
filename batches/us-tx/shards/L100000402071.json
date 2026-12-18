@@ -82,8 +82,8 @@
    "gem_unit_id": "G100000403143",
    "concern_type": "existence",
    "question": "Is ERCOT request 18INR0009 a new gas plant at the Trinidad site that GEM lacks?",
-   "finding": "The harvest shows ERCOT request 18INR0009 for 1,173.5 MW of gas, active, in service October 2028, tapping the Stryker to Trinidad 345 kV line. I could not open the ERCOT report page to read the row, so I do not know the developer or whether it is at the retired plant site.",
-   "recommendation": "Open the ERCOT generation interconnection report at https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933, read the row for 18INR0009, and add it as a new plant if the project is in Henderson County.",
+   "finding": "The grid operator's November 2026 report at https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207 lists request 18INR0009 as Eagle Pines Gas, FGE Power, Cherokee County, 1,173.5 MW combined cycle, projected October 30, 2028. It only taps the Stryker to Trinidad line. It is the FGE Eagle Pines project in Cherokee County, not a plant in Henderson County.",
+   "recommendation": "Do not add a plant at Trinidad for this request. It belongs to the Eagle Pines project, which GEM already tracks as a separate plant.",
    "note": "The plant list for Henderson County should also be checked for a possible duplicate before adding.",
    "refs": []
   }
@@ -129,8 +129,16 @@
    "used_for": [
     "queue"
    ],
-   "outcome": "failed",
-   "note": "The page loaded without the request number; the report list is script driven."
+   "outcome": "verified",
+   "note": "The report list page is built by a script, but each report is a file the list links to. I opened the list's link for the November 2026 GIS Report (RPT.00015933 ... GIS_Report_November2026.xlsx) and read the sheet. Project Details - Large Gen sheet, request 18INR0009, project name Eagle Pines Gas, interconnecting entity FGE Power, Cherokee County, gas, combined cycle, 1,173.5 MW, projected commercial date October 30, 2028, point of interconnection a tap of the 345 kV line from Stryker to Trinidad."
+  },
+  {
+   "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+   "used_for": [
+    "queue"
+   ],
+   "outcome": "verified",
+   "note": "Project Details - Large Gen sheet, request 18INR0009, project name Eagle Pines Gas, interconnecting entity FGE Power, Cherokee County, gas, combined cycle, 1,173.5 MW, projected commercial date October 30, 2028, point of interconnection a tap of the 345 kV line from Stryker to Trinidad."
   }
  ]
 }

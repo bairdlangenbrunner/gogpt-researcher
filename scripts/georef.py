@@ -43,7 +43,7 @@ from PIL import Image, ImageDraw
 import geo
 from paths import REPO_ROOT, work_dir
 
-PDFTOPPM_FALLBACK = "/Users/baird/miniconda3/bin/pdftoppm"
+PDFTOPPM_FALLBACK = str(Path.home() / "miniconda3" / "bin" / "pdftoppm")
 MAX_SIDE = 1600
 MAX_BYTES = 300 * 1024
 

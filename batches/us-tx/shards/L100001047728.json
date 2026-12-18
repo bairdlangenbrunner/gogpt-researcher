@@ -677,12 +677,13 @@
   {
    "gem_unit_id": "G100001054409",
    "concern_type": "Capacity (MW)",
-   "question": "Should each Jewett unit be 818 MW or about 589 MW?",
-   "finding": "The TCEQ air permit application says the four combined cycle units together give about 2,356 MW of net baseload capacity, which is 589 MW each. GEM shows 818 MW for each unit.",
-   "recommendation": "Ask the project manager whether 818 MW came from an equipment nameplate source. If not, change each unit to 589 MW and cite the application.",
-   "note": "Open the saved copy at https://web.archive.org/web/20260914031759/https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/392980-ac.pdf and read the attached file 1-392980-ac.pdf, Introduction, page 32: 'The project baseload net generation capacity for the four new combined cycle units ... will be approximately 2,356 MW.' This is net output at 59 degrees Fahrenheit, not nameplate with duct burners, so 818 MW could still be right. The ERCOT queue entry 29INR0150 lists 1,274 MW, a different figure again. I found no source for 818 MW.",
+   "question": "Should each Jewett unit be 589 MW instead of 818 MW?",
+   "finding": "The permit application gives four combined cycle units about 2,356 MW net together, 589 MW each. Its 229 MW steam turbine is part of that 589, since four units of 818 MW would make 3,272 MW. The database shows 818 MW.",
+   "recommendation": "Change each unit to 589 MW and tell the researcher who entered 818 MW that it counted the steam turbine twice.",
+   "note": "Open the file at https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/392980-ac.pdf. It is a package of files. Open the attached file 1-392980-ac.pdf and go to PDF page 32. The text reads 'will be approximately 2,356 MW'. PDF page 40 reads 'a nominal base-load electric power net output of approximately 589 MW at ISO conditions in the combined cycle configuration' and then says the steam turbine produces 'up to an additional 229 MW'. The database note adds 589 and 229 to get 818. The 589 MW is a net figure at standard conditions, so a nameplate could be somewhat higher. The ERCOT queue entry 29INR0150 lists 1,274 MW.",
    "refs": [
-    "https://web.archive.org/web/20260914031759/https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/392980-ac.pdf"
+    "https://web.archive.org/web/20260914031759/https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/392980-ac.pdf",
+    "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/392980-ac.pdf"
    ],
    "proposed_value": {
     "Capacity (MW)": "589"
@@ -719,10 +720,13 @@
    "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/392980-ac.pdf",
    "used_for": [
     "Fuel",
-    "Status"
+    "Status",
+    "Turbine/Engine Technology",
+    "Equipment Manufacturer/Model",
+    "Capacity (MW)"
    ],
-   "outcome": "dead",
-   "note": "Existing link. Live fetch failed; the Wayback copy above shows the values, so it is kept."
+   "outcome": "verified",
+   "note": "It loads again on December 14, 2026. It gives the same values as the saved copy, which stays as the link."
   },
   {
    "url": "https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933",
