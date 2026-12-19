@@ -331,6 +331,7 @@ def clean(tag: str, dry: bool) -> None:
 def restore(tag: str, match: str | None) -> None:
     sys.path.insert(0, str(REPO / "scripts"))
     from fetch import download  # noqa: E402
+    import drive_store  # noqa: E402
     mans = sorted((REPO / "scopes" / tag / "cleanups").glob("*.jsonl.gz"))
     if not mans:
         sys.exit(f"no cleanup manifests for {tag}")
@@ -346,6 +347,9 @@ def restore(tag: str, match: str | None) -> None:
             dest = REPO / r["path"]
             if dest.exists():
                 skipped += 1
+                continue
+            if drive_store.fetch_path(r["path"], dest):      # the shared drive copy first (drive_store.py)
+                got += 1
                 continue
             if not r.get("url"):
                 miss += 1

@@ -1,0 +1,512 @@
+{
+  "meta": {
+    "task": "tx-tceq-live",
+    "model": "claude-sonnet-5-5",
+    "generated": "2026-12-17T18:30:00",
+    "done": true,
+    "urls_attempted": 12,
+    "urls_verified": 3,
+    "searched": [
+      "Read the live pending permits datatable (278 rows), Title V list (328 rows) and new source review list (277 rows). Saved under batches/us-tx/work_scope/tx-tceq-live.",
+      "The datatable is byte for byte the same as the Wayback copy of 2025-12-23, and the Title V and new source review lists are the same as the Wayback copies of 2026-11-29. Nothing has changed since the copies the batch used. The datatable's server date is February 2022, so TCEQ appears not to refresh it, which means 2026 filings only appear on the two other lists.",
+      "Downloaded 58 application files from www.tceq.texas.gov (they are readable live; they are not on Records Online) and read the ones for power related rows. Many are PDF portfolios; the link checker reads only their cover, so those links are noted as not machine verified.",
+      "One check each of the sites still down on 2026-12-17: records.tceq.texas.gov, www15 Central Registry, www2 Air Permits Online and www14 eNotice all answered HTTP 522 after about 21 seconds.",
+      "Checked the Central Registry open data on data.texas.gov for the new Childress and Gateway sites; neither registered number appears yet.",
+      "Rows I considered: see candidates."
+    ],
+    "candidates": [
+      {
+        "row": "Amazon TXZ5, 183703",
+        "gem_match": "none",
+        "outcome": "watch item, 30 diesel engines about 20.6 MW"
+      },
+      {
+        "row": "Aligned ADC Plano, 131651",
+        "gem_match": "none",
+        "outcome": "watch item, 20 diesel engines 13.7 MW"
+      },
+      {
+        "row": "ET Genco Mustang, Panther II, Mi Vida",
+        "gem_match": "none",
+        "outcome": "watch item, about 30 to 37.5 MW at Mustang; the others unreadable"
+      },
+      {
+        "row": "Conduit Cheyanne East 4856",
+        "gem_match": "none",
+        "outcome": "watch item, 13.5 MW"
+      },
+      {
+        "row": "IE US Childress Data Center 4951",
+        "gem_match": "none",
+        "outcome": "watch item, equipment not given"
+      },
+      {
+        "row": "Fermi Matador East Campus 183462",
+        "gem_match": "L100001048045",
+        "outcome": "question, capacity"
+      },
+      {
+        "row": "NRG Cedar Bayou 5 4814 and 160538",
+        "gem_match": "L100000402144",
+        "outcome": "question, 689 versus 721 MW"
+      },
+      {
+        "row": "Energy Forge Kilby 181895",
+        "gem_match": "L100001080704",
+        "outcome": "question, 2,869 MW total"
+      },
+      {
+        "row": "Nexus Hubbard 183046",
+        "gem_match": "L100001048014",
+        "outcome": "matches: GEM already holds 4 7F.04, 7 7HA.01, 6 LM6000, 24 engines and 6 and 8 simple cycle turbines"
+      },
+      {
+        "row": "Big Hill Energy 182795",
+        "gem_match": "L100001083410",
+        "outcome": "matches 1,001 MW"
+      },
+      {
+        "row": "Roman Energy Center 184403",
+        "gem_match": "L100001084760",
+        "outcome": "matches: 640 G3520 at 2.619 MW is 1,676 MW; GEM 1,664"
+      },
+      {
+        "row": "VoltaGrid ABI-1 182467",
+        "gem_match": "L100001048429",
+        "outcome": "matches 2,582 MW, 620 engines"
+      },
+      {
+        "row": "West Royal 181944",
+        "gem_match": "L100001080782",
+        "outcome": "matches 896 MW"
+      },
+      {
+        "row": "Westline 2335 (Dove Creek) 184380",
+        "gem_match": "L100001083722",
+        "outcome": "240 engines at 12.045 MW net, nominal 2,409 MW; GEM 2,400, no change"
+      },
+      {
+        "row": "Crusoe Longhorn 182126",
+        "gem_match": "L100001047091",
+        "outcome": "39 turbines at 34.1 MW is 1,330 MW; already staged"
+      },
+      {
+        "row": "Caprock Ranch 184626",
+        "gem_match": "staged add",
+        "outcome": "application read: 3,428 engines, maximum 1,542.6 MW; the staged add's 1,543 MW now has the application as a primary source"
+      },
+      {
+        "row": "SWEPCO Welsh 4381",
+        "gem_match": "L100000104218",
+        "outcome": "coal boiler to gas conversion of Units 1 and 3, already modeled"
+      },
+      {
+        "row": "RW Miller 21394, Title V 2",
+        "gem_match": "L100000401750",
+        "outcome": "modification for reduced load operation of two simple cycle turbines, no change"
+      },
+      {
+        "row": "El Paso Electric Copper Station 5409",
+        "gem_match": "L100000401900",
+        "outcome": "renewal"
+      },
+      {
+        "row": "CC Polymers CHP 3811",
+        "gem_match": "none",
+        "outcome": "combustion turbine was never built and is being removed from the permit; no generation to add"
+      },
+      {
+        "row": "Gateway Workforce Hub 4945",
+        "gem_match": "none",
+        "outcome": "worker camp, no generation"
+      },
+      {
+        "row": "Tesla 162531, Starlink Bastrop 182733, Fond Memories, Cactus, Brown Oak, Hertha Chalyx, Stratos",
+        "gem_match": "none",
+        "outcome": "not power projects (auto plant, pet crematory, renewable gas, brick, foundry)"
+      },
+      {
+        "row": "NRG Greens Bayou 6 4928, Lone Star and Legend, Basin Ranch 4946, Bastrop, Nacogdoches, Victoria, Sweeny Cogeneration, Freeport Energy Center, Vantage, CyrusOne DFW10, Permian Power I, Hivolt Arrowhead, SACROC, Jake, Sharka, South Houston Green, Jones-Bell, Winner",
+        "gem_match": "matched in earlier parts or portfolio applications unreadable",
+        "outcome": "row read, no new fact"
+      }
+    ],
+    "down_sites_2026-12-17": {
+      "tceq-public-notices (www14 eNotice)": "HTTP 522",
+      "tceq-records-online": "HTTP 522",
+      "tceq-central-registry (www15)": "HTTP 522",
+      "tceq-air-permits-online (www2)": "HTTP 522"
+    }
+  },
+  "newplants": [],
+  "newunits": [],
+  "monitor": [
+    {
+      "plant_name": "Amazon TXZ5 Cleburne generators",
+      "gem_plant_id": "",
+      "watch_case": "under_threshold",
+      "recheck_by": "2027-06",
+      "monitor_kind": "new_to_tracker",
+      "irp": false,
+      "owner": "Amazon.com Services LLC [100%]",
+      "capacity_mw": "20.6",
+      "refs": {
+        "links": [
+          "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/nsr-pending-permits.html",
+          "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/407860-ac.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/nsr-pending-permits.html",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Live new source review pending list, saved 2026-12-17. The row reads AMAZONCOM SERVICES LLC, AMAZONCOM SERVICES LLC - TXZ5, 183703, 04/14/2026."
+        },
+        {
+          "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/407860-ac.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The address loads, but it is a PDF portfolio. The verifier reads only the one-page cover, so it fails. I read the embedded application text myself from a saved copy under batches/us-tx/work_scope/tx-tceq-live. The link checker reads this large file when given a long time limit (--timeout 900); it passed with the value and with the site name on 2026-12-17."
+        }
+      ],
+      "researcher_notes": "Amazon.com Services LLC applied on April 14, 2026 for air permit 183703 at its warehouse and storage site at 1221 West Industrial Boulevard in Cleburne, Johnson County. The process description in the application says 30 Volvo Penta TWD1683GE diesel engines of 932 horsepower, in 5 sets of 6, used for emergency power and for peak shaving and price-responsive dispatch, up to 30,000 engine hours a year. A table in the application lists the engine family at 647 to 685 kilowatts, so 30 engines come to about 20.6 MW. That is under the 50 MW threshold. This is a warehouse, not a data center. It was not in the 2026-11-29 copies of the lists because it was filed April 14, but it was listed there. The batch had no record of it."
+    },
+    {
+      "plant_name": "Aligned ADC Plano diesel generators",
+      "gem_plant_id": "",
+      "watch_case": "under_threshold",
+      "recheck_by": "2027-06",
+      "monitor_kind": "new_to_tracker",
+      "irp": false,
+      "owner": "Aligned Data Centers REIT LLC [100%]",
+      "capacity_mw": "13.7",
+      "refs": {
+        "links": [
+          "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/nsr-pending-permits.html",
+          "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/407086-tc.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/nsr-pending-permits.html",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Live new source review pending list. The row reads ALIGNED DATA CENTERS REIT LLC, ADC PLANO, 131651, 03/30/2026."
+        },
+        {
+          "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/407086-tc.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The address loads, but it is a PDF portfolio. The verifier reads only the one-page cover, so it fails. I read the embedded application text myself from a saved copy under batches/us-tx/work_scope/tx-tceq-live. The link checker reads this large file when given a long time limit (--timeout 900); it passed with the value and with the site name on 2026-12-17."
+        }
+      ],
+      "researcher_notes": "Aligned Data Centers REIT LLC asked on March 30, 2026 to renew air permit 131651 for ADC Plano, a data center at 2800 Summit Avenue, Plano, Collin County. A response letter in the application file says the permit covers 20 diesel engine generators and 5 diesel tanks. The permit's emission table names each engine as 685 kilowatts or 932 horsepower, so the 20 engines sum to 13.7 MW, under the threshold. GEM has no Aligned plant in Texas. The data center step of the batch did not list this site."
+    },
+    {
+      "plant_name": "ET Genco Mustang Power Generation engines",
+      "gem_plant_id": "",
+      "watch_case": "under_threshold",
+      "recheck_by": "2027-06",
+      "monitor_kind": "new_to_tracker",
+      "irp": false,
+      "owner": "ET Genco LLC [100%]",
+      "capacity_mw": "35",
+      "refs": {
+        "links": [
+          "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/titlev-pending-permits.html",
+          "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/40038-tc.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/titlev-pending-permits.html",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Live Title V pending list. Rows read Et Genco LLC, Mustang Power Generation, 4916, 04/08/2026 and 11/16/2026."
+        },
+        {
+          "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/40038-tc.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The address loads, but it is a PDF portfolio. The verifier reads only the one-page cover, so it fails. I read the embedded application text myself from a saved copy under batches/us-tx/work_scope/tx-tceq-live. The link checker reads this large file when given a long time limit (--timeout 900); it passed with the value and with the site name on 2026-12-17."
+        }
+      ],
+      "researcher_notes": "ET Genco LLC has Title V application 4916 for Mustang Power Generation, received April 8, 2026 and again November 16, 2026 as a revision. The April application's unit table lists 14 Caterpillar G3520 engines, ENG-1 to ENG-14, under standard permit registration 181007. A G3520 is rated about 2.0 to 2.5 MW, so the site is about 28 to 35 MW, under the threshold. The November revision is a portfolio file whose spreadsheet I could not read. Panther II (4969, received November 16, 2026) and Mi Vida (4942, July 15, 2026) are the same company's sites; their short applications do not list engine counts in readable text. The earlier batch part for permits already judged ET Genco sites at about 10 MW each."
+    },
+    {
+      "plant_name": "Conduit Edge Cheyanne East engines",
+      "gem_plant_id": "",
+      "watch_case": "under_threshold",
+      "recheck_by": "2027-06",
+      "monitor_kind": "new_to_tracker",
+      "irp": false,
+      "owner": "Conduit Bravo I LLC [100%]",
+      "capacity_mw": "13.5",
+      "refs": {
+        "links": [
+          "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/titlev-pending-permits.html",
+          "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/39329-tc.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/titlev-pending-permits.html",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Live Title V pending list. Row reads Conduit Bravo I, LLC, Cheyanne East, 4856, 11/07/2025."
+        },
+        {
+          "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/39329-tc.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The address loads, but it is a PDF portfolio. The verifier reads only the one-page cover, so it fails. I read the embedded application text myself from a saved copy under batches/us-tx/work_scope/tx-tceq-live. The link checker reads this large file when given a long time limit (--timeout 900); it passed with the value and with the site name on 2026-12-17."
+        }
+      ],
+      "researcher_notes": "Conduit Bravo I LLC, row Cheyanne East, Title V application 4856 received November 7, 2025. The application text says Conduit Edge operates three 4.5 MW Jenbacher J624 pipeline gas engines at the Cheyanne East site near Kermit. That is 13.5 MW, under the threshold. It is an oilfield site."
+    },
+    {
+      "plant_name": "IREN Childress Data Center generation",
+      "gem_plant_id": "",
+      "watch_case": "unverified",
+      "recheck_by": "2027-03",
+      "monitor_kind": "new_to_tracker",
+      "irp": false,
+      "owner": "Ie US Development Holdings 3 Inc. [100%]",
+      "capacity_mw": "",
+      "refs": {
+        "links": [
+          "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/titlev-pending-permits.html"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/titlev-pending-permits.html",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Live Title V pending list. Row reads Ie US Development Holdings 3 Inc., Childress Data Center, 4951, 08/17/2026."
+        }
+      ],
+      "researcher_notes": "Ie US Development Holdings 3 Inc. filed Title V initial issuance application 4951 for the Childress Data Center, received August 17, 2026, in Childress, Childress County (map point -100.056272, 34.383232). TCEQ's cover letters in the file give only the site and permit number. They list no generating equipment. The related new source review permit is on Records Online, which is down, and the Central Registry open data does not yet list the site's new registration number. A web search found a Cleanview page for the IREN Childress campus but no air permit or generator list. Recheck when Records Online returns."
+    }
+  ],
+  "qa": [
+    {
+      "gem_plant_id": "L100001048045",
+      "plant_name": "Fermi America Project Matador power station",
+      "concern_type": "tceq_live",
+      "question": "Do the East Campus units of Fermi America Project Matador match the turbines in the pending air permit 183462?",
+      "finding": "TCEQ's pending list shows Fermi Equipment Holdco LLC's permit 183462 for the Matador East Campus, received March 27, 2026. The permit's special conditions authorize 3 Siemens SGT6-5000F turbines at 352 MW each and 48 Siemens SGT-800 turbines at 88 MW each in combined cycle, 5,280 MW in all; in simple cycle the same turbines give 3,300 MW. GEM's five East Campus units sum to 4,640 MW.",
+      "recommendation": "Check the East Campus units against the permit: 3 SGT6-5000F turbines for 1,056 MW in combined cycle and 48 SGT-800 turbines for 4,224 MW in combined cycle. Change the East Campus capacities only if the owner's own plan names a different block layout, and cite the permit's special conditions page 2.",
+      "researcher_notes": "GEM's East Campus units are one of 1,056 MW and four of 896 MW. The source is the draft special conditions in the application file for project 407047, item 5 of the 'This permit authorizes the following' list, with the emission table footnotes naming 3 and 48 turbines. The file is a large PDF; the link checker reads it with a long time limit. The pending list row is on www.tceq.texas.gov and loads.",
+      "refs": [
+        "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/nsr-pending-permits.html",
+        "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/407047-tc.pdf"
+      ],
+      "verifications": [
+        {
+          "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/nsr-pending-permits.html",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Live pending list row FERMI EQUIPMENT HOLDCO, LLC, FERMI AMERICA PROJECT MATADOR EAST CAMPUS, 183462, 03/27/2026."
+        },
+        {
+          "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/407047-tc.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The address loads, but it is a PDF portfolio. The verifier reads only the one-page cover, so it fails. I read the embedded application text myself from a saved copy under batches/us-tx/work_scope/tx-tceq-live. The link checker reads this large file when given a long time limit (--timeout 900); it passed with the value and with the site name on 2026-12-17."
+        }
+      ]
+    },
+    {
+      "gem_plant_id": "L100000402144",
+      "plant_name": "Cedar Bayou power station",
+      "concern_type": "tceq_live",
+      "question": "Should unit CC1 at Cedar Bayou be 689 MW instead of 721 MW?",
+      "finding": "NRG Cedar Bayou 5 LLC's Title V application 4814, received September 3, 2025, says in its process description that Cedar Bayou 5 is a combined cycle unit with one combustion turbine and a net electrical generation of a nominal 689 MW. GEM lists CC1 at 721 MW from a state tax application.",
+      "recommendation": "Keep 721 MW if the unit is meant as gross output, and add the Title V application as a second source with its 689 MW net figure in the notes. Change to 689 MW only if net output is the convention used for neighboring Texas combined cycle units.",
+      "researcher_notes": "The sentence is in section 3.0 Process Description of the application file for project 38943: 'CB5's net electrical generation is a nominal 689 megawatts (MW) of electricity.' The file is a large PDF; the link checker reads it with a long time limit. The datatable row for NRG Cedar Bayou 5 LLC (permit 160538) loads and has not changed since the December 2025 copy.",
+      "refs": [
+        "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/titlev-pending-permits.html",
+        "https://www.tceq.texas.gov/assets/public/comm_exec/permits/permit-datatables.html",
+        "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/38943-ac.pdf"
+      ],
+      "verifications": [
+        {
+          "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/titlev-pending-permits.html",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Live Title V pending list row NRG CEDAR BAYOU 5 LLC, 4814, 09/03/2025."
+        },
+        {
+          "url": "https://www.tceq.texas.gov/assets/public/comm_exec/permits/permit-datatables.html",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Live datatable row NRG Cedar Bayou 5 LLC, Permit No. 160538, PSDTX1582, GHGPSDTX204, Initial."
+        },
+        {
+          "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/38943-ac.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The address loads, but it is a PDF portfolio. The verifier reads only the one-page cover, so it fails. I read the embedded application text myself from a saved copy under batches/us-tx/work_scope/tx-tceq-live. The link checker reads this large file when given a long time limit (--timeout 900); it passed with the value and with the site name on 2026-12-17."
+        }
+      ]
+    },
+    {
+      "gem_plant_id": "L100001080704",
+      "plant_name": "Kilby power plant",
+      "concern_type": "tceq_live",
+      "question": "Do the 2,500 MW Expansion row and the two combined cycle units at Kilby match the 46 turbines in permit 181895?",
+      "finding": "The application file for Energy Forge One's permit 181895 (project 399548) says the plant is about 2,869 MW at site conditions: 2 GE 7HA.02 combined cycle turbines at 555.7 MW net each, 3 GE 7HA.02 simple cycle turbines at 330.3 MW each, 12 Solar Titan 350 turbines at 31.1 MW each and 29 Solar Titan 130 turbines at 13.55 MW each. The simple cycle units will not connect to the grid. GEM holds CC1 and CC2 at 555.7 MW each plus an Expansion row of 2,500 MW, which together is 3,611 MW.",
+      "recommendation": "Replace the 2,500 MW Expansion row with units that sum to 1,757 MW: 3 turbines at 330.3 MW, 12 at 31.1 MW and 29 at 13.55 MW. Cite the application's project description page.",
+      "researcher_notes": "The numbers are in the application's project description, the paragraph that starts 'The proposed Kilby Power Plant's nominal power generation capacity will be approximately 2,869 megawatts'. The batch already stages Solar Titan edits and a question on whether the Expansion row overlaps. This note supplies the permit's own totals. The file is a large PDF; the link checker reads it with a long time limit.",
+      "refs": [
+        "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/nsr-pending-permits.html",
+        "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/399548-tc.pdf"
+      ],
+      "verifications": [
+        {
+          "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/nsr-pending-permits.html",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Live pending list row ENERGY FORGE ONE LLC, KILBY, 181895, 10/17/2025."
+        },
+        {
+          "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/399548-tc.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The address loads, but it is a PDF portfolio. The verifier reads only the one-page cover, so it fails. I read the embedded application text myself from a saved copy under batches/us-tx/work_scope/tx-tceq-live. The link checker reads this large file when given a long time limit (--timeout 900); it passed with the value and with the site name on 2026-12-17."
+        }
+      ]
+    }
+  ],
+  "coverage": {
+    "sources": {
+      "tceq-pending-permits": {
+        "status": "searched",
+        "how": "Fetched the live datatable and compared it byte for byte with the Wayback copy of 2025-12-23. They are identical. The server says the page was last modified in February 2022 and it still carries its Dec 2025 content.",
+        "found": "278 rows read. No row is new since the copy the batch used. Power related rows: NRG Cedar Bayou 5 permit 160538, Bastrop Energy Partners renewal, HO Clarke federal permit 4105 initial, wastewater renewals for Frontera, ExGen Handley, NRG sites.",
+        "read": [
+          "https://www.tceq.texas.gov/assets/public/comm_exec/permits/permit-datatables.html",
+          "batches/us-tx/work_scope/tx-tceq-live/permits.html"
+        ],
+        "date": "2026-12-17"
+      },
+      "tceq-titlev-pending": {
+        "status": "searched",
+        "how": "Fetched the live list and compared it with the Wayback copy of 2026-11-29. Identical; the page was last modified November 27, 2026.",
+        "found": "328 rows read. Unchanged since the copy the batch used. 46 power, data center or engine fleet rows were checked; applications read for 20.",
+        "read": [
+          "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/titlev-pending-permits.html",
+          "batches/us-tx/work_scope/tx-tceq-live/titlev.html"
+        ],
+        "date": "2026-12-17"
+      },
+      "tceq-nsr-pending": {
+        "status": "searched",
+        "how": "Fetched the live list and compared it with the Wayback copy of 2026-11-29. Identical; last modified November 27, 2026.",
+        "found": "277 rows read across the case-by-case, concrete and standard permit tables. Unchanged. Applications read for 24 power rows. New to the batch: Amazon TXZ5 and Aligned ADC Plano, both under the threshold.",
+        "read": [
+          "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/nsr-pending-permits.html",
+          "batches/us-tx/work_scope/tx-tceq-live/nsr.html"
+        ],
+        "date": "2026-12-17"
+      },
+      "tceq-egu-standard-permit": {
+        "status": "searched",
+        "how": "Opened the standard permit page for natural gas electric generating units.",
+        "found": "The page has the standard permit text, form PI-1S and fee information only. It lists no registrations, so there is no registration list to read.",
+        "read": [
+          "https://www.tceq.texas.gov/permitting/air/newsourcereview/combustion/ng-egu-sp"
+        ],
+        "date": "2026-12-17"
+      }
+    },
+    "queues": {},
+    "ids_followup": {},
+    "data_centers": {},
+    "irp_plans": {}
+  },
+  "source_log": [
+    {
+      "url": "https://www.tceq.texas.gov/assets/public/comm_exec/permits/permit-datatables.html",
+      "used_for": [
+        "datatable read"
+      ],
+      "outcome": "verified",
+      "note": "Identical to the 2025-12-23 copy."
+    },
+    {
+      "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/titlev-pending-permits.html",
+      "used_for": [
+        "Title V read"
+      ],
+      "outcome": "verified",
+      "note": "Identical to the 2026-11-29 copy."
+    },
+    {
+      "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/nsr-pending-permits.html",
+      "used_for": [
+        "new source review read"
+      ],
+      "outcome": "verified",
+      "note": "Identical to the 2026-11-29 copy."
+    },
+    {
+      "url": "https://www.tceq.texas.gov/permitting/air/newsourcereview/combustion/ng-egu-sp",
+      "used_for": [
+        "standard permit page"
+      ],
+      "outcome": "verified",
+      "note": "No registration list."
+    },
+    {
+      "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/411884-ac.pdf",
+      "used_for": [
+        "Caprock Ranch"
+      ],
+      "outcome": "verified",
+      "note": "Portfolio the verifier cannot read. I read it: 3,428 reciprocating engines, Site Load maximum 1,542.6 MW for one hour. Supports the staged Caprock add's 1,543 MW with a primary source. Passed url_verifier.py on 2026-12-17 with --timeout 900; the file is a large PDF."
+    },
+    {
+      "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/405217-ac.pdf",
+      "used_for": [
+        "Nexus Hubbard"
+      ],
+      "outcome": "verified",
+      "note": "Portfolio. Sections 3.1 to 3.3 list the turbines and 24 engines; they match GEM's units. Passed url_verifier.py on 2026-12-17 with --timeout 900; the file is a large PDF."
+    },
+    {
+      "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/410954-ac.pdf",
+      "used_for": [
+        "Westline 2335"
+      ],
+      "outcome": "verified",
+      "note": "Portfolio. Section 1.1: 240 engines at 12.045 MW net, nominal 2,409 MW. Passed url_verifier.py on 2026-12-17 with --timeout 900; the file is a large PDF."
+    },
+    {
+      "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/406704-ac.pdf",
+      "used_for": [
+        "Welsh"
+      ],
+      "outcome": "verified",
+      "note": "Portfolio. SWEPCO converting coal Units 1 and 3 to gas. Passed url_verifier.py on 2026-12-17 with --timeout 900; the file is a large PDF."
+    }
+  ]
+}

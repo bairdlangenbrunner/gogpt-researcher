@@ -75584,71 +75584,6 @@
      "checks": []
     }
    ]
-  },
-  {
-   "plant_id": "L100001047669",
-   "plant_name": "Orange Mill power station",
-   "brief_path": "batches/us-tx/briefs/L100001047669.md",
-   "unit_ids": [
-    "G100001054305"
-   ],
-   "n_units": 1,
-   "max_priority": null,
-   "wiki_url": "https://www.gem.wiki/Orange_Mill_power_station",
-   "n_tasks": 5,
-   "fields": [
-    "Status",
-    "Turbine/Engine Technology",
-    "Retired year",
-    "Status Detail",
-    "Backup Power"
-   ],
-   "tasks": {
-    "G100001054305": [
-     {
-      "text": "This unit is mothballed. Is it still mothballed, back in operation, or retired? A status change needs two independent publishers. Never fill a retired year while the status stays mothballed.",
-      "fields": [
-       "Status",
-       "Status Detail",
-       "Retired year"
-      ],
-      "checks": []
-     },
-     {
-      "text": "Turbine/Engine Technology is unknown. Find the technology.",
-      "fields": [
-       "Turbine/Engine Technology"
-      ],
-      "checks": [
-       17
-      ]
-     },
-     {
-      "text": "Turbine/Engine Technology (currently unknown): the value is present but Turbine/Engine Technology Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
-      "fields": [
-       "Turbine/Engine Technology"
-      ],
-      "checks": []
-     },
-     {
-      "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
-      "fields": [
-       "Backup Power"
-      ],
-      "checks": []
-     },
-     {
-      "text": "The unit's status history has a \"mothballed\" step with no date. Find the year, and the month if a document gives it, when the unit reached that step. Stage it as an edit to Status Detail (a new line on top that gives the date and says what happened, with the document's link), and put the same date in the finding's milestones list with its source.",
-      "fields": [
-       "Status Detail"
-      ],
-      "checks": [
-       7
-      ]
-     }
-    ]
-   },
-   "plant_tasks": []
   }
  ],
  "not_tasked": [],
@@ -76842,5 +76777,16 @@
   "queues-miso",
   "queues-epe",
   "irp-plans"
+ ],
+ "left_scope": [
+  {
+   "plant_id": "L100001047669",
+   "plant_name": "Orange Mill power station",
+   "unit_ids": [
+    "G100001054305"
+   ],
+   "date": "2026-12-17",
+   "reason": "The plant's only unit is now under the bioenergy tracker (trackerSearch GBPT), so the plant left the GOGPT scoped export and the validation report. Its findings were removed from staging."
+  }
  ]
 }

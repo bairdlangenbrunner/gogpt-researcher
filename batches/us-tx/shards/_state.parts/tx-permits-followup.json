@@ -1,0 +1,662 @@
+{
+ "meta": {
+  "task": "tx-permits-followup",
+  "model": "claude-sonnet-5-5",
+  "generated": "2026-12-18T12:54:25",
+  "done": true,
+  "urls_attempted": 23,
+  "urls_verified": 22,
+  "searched": [
+   "Listed every 2025 and 2026 PDF capture in the Wayback list of TCEQ Records Online that the earlier agent had not saved: 382 captures, 313 distinct documents. Tried the 92 with the highest document numbers, one request at a time, newest first. 67 downloaded; the rest answered 404 from the Wayback replay although the capture list says 200 and the availability service reports the snapshot exists. I stopped there because the remaining 221 are older documents (low document numbers, issued 2022 and earlier) that Wayback only captured in 2025, and the rate had fallen to about 2 documents a minute.",
+   "Of the saved documents, the useful one is a March 2025 standard permit application for Fort Worth Power Core's Parker plant (five 15 MW turbines, matches GEM). Others: a 2024 technical review for Kodiak AGR1 (40 diesel engines, already in GEM), a 2023 email, and 2013 to 2021 Galveston Bay Energy, Eco Services and water lab papers of no use. Some saved PDFs have no text layer (scans) and were not read.",
+   "Downloaded the saved GET_RELATED_CONTENT pages for the 39 documents that match a GEM plant by regulated entity number. All 39 that loaded were the archived 'Content Server Error' page of the same size, so they hold no metadata.",
+   "Read the Environmental Integrity Project notice of intent of July 22, 2026 about the Vantage and VoltaGrid San Antonio campuses in full (65,000 characters) and its press release, and matched each plant to GEM and to the staged adds.",
+   "Queried the TCEQ Central Registry open data sets for every unresolved add, and the turbine list (version 2026.10.7) rows for the permits of tasks 3 and 4.",
+   "Ran web searches for Prime Data Centers (Caldwell and Culberson counties), Prometheus Hyperscale Kaufman, Nscale Ward County, Recycled Resources Bishop, Generate Lockhart, VoltaGrid Fort Stockton and Temple, Bluestem, Tachyon9, MARA Pecos, St Lawrence Glasscock, Nexus 8 South, Frontiergen, ProPetro and Accelerated Mobile Power. Found a generator type for Prometheus Kaufman only; the rest found no document with a fuel and generating capacity.",
+   "Tried the TCEQ static notice files for permits 185180 (both notice types) and 179297; they answered 404 and Wayback has no copy. Did not open texaspublicnotices.com.",
+   "Checked the Wayback availability API for one failing capture (dID 9562388): it reports the snapshot exists but the replay address answers 404 in id_, plain and http forms."
+  ]
+ },
+ "newplants": [],
+ "newunits": [],
+ "qa": [
+  {
+   "gem_plant_id": "",
+   "plant_name": "Briscoe County Power Plant",
+   "concern_type": "duplicate_check",
+   "question": "Are the Briscoe County Power Plant add (permit 185180) and the Black Mountain Briscoe power station add (ERCOT request 29INR0397) one project?",
+   "finding": "They are very likely one project. Both are six-turbine style combined cycle gas plants in Briscoe County; the air permit was received August 27, 2026 and the grid request was queued three weeks later, on September 18, 2026. The registry names Fort Worth Power Core LLC for the permit, and the same company's other permits show 446 MW while its grid requests show about 495 to 506 MW, the same gap seen here.",
+   "recommendation": "Merge them into one plant named Briscoe County Power Plant, owner Fort Worth Power Core LLC [100%], one unit at 446.0 MW from the permit, with ERCOT 29INR0397 and RN112518303 in Notes; drop the Black Mountain Briscoe add unless a reviewer finds a document that gives Black Mountain Power LLC a separate site.",
+   "researcher_notes": "What matches: county (Briscoe), technology (combined cycle in both the turbine list and the ERCOT row), timing, and the Central Registry row at https://data.texas.gov/resource/5eqq-7nad.json?$where=additional_id_text=%27185180%27 that names Fort Worth Power Core LLC. Other Fort Worth Power Core plants show the same size gap: Somervell County is 446 MW in the permit and 495.3 MW in ERCOT request 27INR0497, and Bastrop County is 446 MW in the permit and 506.38 MW in request 26INR0560. What differs: the grid operator's applicant is Black Mountain Power LLC, not Fort Worth Power Core LLC, and the megawatts are 495.32 against 446. What was not found: any document that states both names for one project, or a coordinate for either. The grid request's point is the Tule Canyon 345 kV substation in Briscoe County and the permit site is about 5 to 6 road miles west of Silverton on TX-86, so the two may be close but this was not measured. Lead sites call a Black Mountain Hale and a Black Mountain Somervell project by Fort Worth Power Core as developer, which supports the link but is not independent evidence.",
+   "refs": [
+    "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx",
+    "https://data.texas.gov/resource/5eqq-7nad.json?$where=additional_id_text=%27185180%27",
+    "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/29INR0397/black-mountain-briscoe-gas"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Sheet Pending Turbine Air Permits, row for permit 185180: Briscoe County Power Plant, Silverton, Briscoe, 6 Siemens SGT-800 turbines, 62 MW each, 446 MW site wide, SCR, combined cycle, received 2026-08-27, pending."
+    },
+    {
+     "url": "https://data.texas.gov/resource/5eqq-7nad.json?$where=additional_id_text=%27185180%27",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "RN112518303, BRISCOE COUNTY POWER PLANT, principal Fort Worth Power Core LLC, permit 185180."
+    },
+    {
+     "url": "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/29INR0397/black-mountain-briscoe-gas",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Lead site: Black Mountain Briscoe Gas, planned, 495 MW, Briscoe County, ERCOT balancing authority."
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "",
+   "plant_name": "Starlink Factory Bastrop power station",
+   "concern_type": "duplicate_check",
+   "question": "Are the Starlink Factory Bastrop add and the SpaceX Bastrop add the same project under permit 185366?",
+   "finding": "Yes. Both rest on air permit 185366, applicant Space Exploration Technologies Corp, Bastrop County. The commission's turbine list gives four GE LM2500 turbines of 37.16 MW, 149 MW, pending since September 16, 2026.",
+   "recommendation": "Keep one add named Starlink Factory Bastrop power station with 149.0 MW, four turbines of 37.16 MW, and RN111897583 in Notes, and drop the SpaceX Bastrop add.",
+   "researcher_notes": "The Central Registry row for permit 185366 names the site STARLINK FACTORY BASTROP, RN111897583, with principals Space Exploration Technologies Corp. and Waterfleet, LLC. The tx-other-copies add has 149.0 MW from the turbine list row; the tx-newspaper-notices add has capacity blank, so the merged record takes the listed size.",
+   "refs": [
+    "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx",
+    "https://data.texas.gov/resource/msah-s2rv.json?$where=additional_id_text=%27185366%27"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Sheet Pending Turbine Air Permits, row for permit 185366: Space Exploration Technologies Corp, Bastrop, 4 GE LM2500 turbines of 37.16 MW, 149 MW, simple cycle, received 2026-09-16."
+    },
+    {
+     "url": "https://data.texas.gov/resource/msah-s2rv.json?$where=additional_id_text=%27185366%27",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "RN111897583, STARLINK FACTORY BASTROP, Bastrop County, Space Exploration Technologies Corp."
+    }
+   ]
+  }
+ ],
+ "monitor": [
+  {
+   "plant_name": "ProPetro PWRPLANT N01 Power Site",
+   "gem_plant_id": "",
+   "watch_case": "unverified",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Propetro Energy Solutions, LLC [100%]",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://data.texas.gov/resource/msah-s2rv.json?$where=additional_id_text=%27186096%27"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/msah-s2rv.json?$where=additional_id_text=%27186096%27",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "TCEQ Central Registry open data row RN112568803 for permit 186096: site PROPWR PWRPLANT N01 POWER SITE near Georgetown, industry 221112 Fossil Fuel Electric Power Generation, pending, affiliated since 2026-11-20"
+    }
+   ],
+   "researcher_notes": "The registry lists ProPetro PWRPLANT N01 Power Site in Williamson County for Propetro Energy Solutions, LLC under permit 186096, a pending or active air permit. The registry's industry code is power generation. It gives no fuel, equipment or megawatts, and the turbine list does not carry it, so there is no source for a fuel or a size yet. The company says its PROPWR fleet is about 70 percent natural gas engines and 30 percent modular turbines, but no document ties that to this site. Recheck when the permit notice or the turbine list shows it."
+  },
+  {
+   "plant_name": "ProPetro PWRPLANT F01 Power Site",
+   "gem_plant_id": "",
+   "watch_case": "unverified",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Propetro Energy Solutions, LLC [100%]",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://data.texas.gov/resource/9iad-hrn8.json?$where=additional_id_text=%27186054%27"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/9iad-hrn8.json?$where=additional_id_text=%27186054%27",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "TCEQ Central Registry open data row RN112567557 for permit 186054: site PROPWR PWRPLANT F01 POWER SITE, affiliated since 2026-11-19"
+    }
+   ],
+   "researcher_notes": "The registry lists ProPetro PWRPLANT F01 Power Site in Cameron County for Propetro Energy Solutions, LLC under permit 186054, a pending or active air permit. The registry's industry code is power generation. It gives no fuel, equipment or megawatts, and the turbine list does not carry it, so there is no source for a fuel or a size yet. The company says its PROPWR fleet is about 70 percent natural gas engines and 30 percent modular turbines, but no document ties that to this site. Recheck when the permit notice or the turbine list shows it."
+  },
+  {
+   "plant_name": "ProPetro PWRPLANT F02 Power Site",
+   "gem_plant_id": "",
+   "watch_case": "unverified",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Propetro Energy Solutions, LLC [100%]",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://data.texas.gov/resource/9iad-hrn8.json?$where=additional_id_text=%27186053%27"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/9iad-hrn8.json?$where=additional_id_text=%27186053%27",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "TCEQ Central Registry open data row RN112567540 for permit 186053: site PROPWR PWRPLANT F02 POWER SITE, affiliated since 2026-11-19"
+    }
+   ],
+   "researcher_notes": "The registry lists ProPetro PWRPLANT F02 Power Site in Cameron County for Propetro Energy Solutions, LLC under permit 186053, a pending or active air permit. The registry's industry code is power generation. It gives no fuel, equipment or megawatts, and the turbine list does not carry it, so there is no source for a fuel or a size yet. The company says its PROPWR fleet is about 70 percent natural gas engines and 30 percent modular turbines, but no document ties that to this site. Recheck when the permit notice or the turbine list shows it."
+  },
+  {
+   "plant_name": "ProPetro RM Power Site",
+   "gem_plant_id": "",
+   "watch_case": "unverified",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Propetro Energy Solutions, LLC [100%]",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://data.texas.gov/resource/9iad-hrn8.json?$where=additional_id_text=%27181188%27"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/9iad-hrn8.json?$where=additional_id_text=%27181188%27",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "TCEQ Central Registry open data row RN112267158 for permit 181188: site PROPWR RM POWER SITE, affiliated since 2025-08-18"
+    }
+   ],
+   "researcher_notes": "The registry lists ProPetro RM Power Site in Martin County for Propetro Energy Solutions, LLC under permit 181188, a pending or active air permit. The registry's industry code is power generation. It gives no fuel, equipment or megawatts, and the turbine list does not carry it, so there is no source for a fuel or a size yet. The company says its PROPWR fleet is about 70 percent natural gas engines and 30 percent modular turbines, but no document ties that to this site. Recheck when the permit notice or the turbine list shows it."
+  }
+ ],
+ "plant_findings": [
+  {
+   "gem_plant_id": "L100001047862",
+   "plant_name": "VoltaGrid power plant",
+   "unit_name": "",
+   "field": "Capacity (MW)",
+   "value": "264.8 (80 Jenbacher J620 gas engines of 3,310 kWe each)",
+   "gem_value": "264.0 (80 engines at 3.3 MW)",
+   "url": "https://environmentalintegrity.org/wp-content/uploads/2026/07/2026-07-22-Vantage-Voltagrid-NOI_final.pdf",
+   "where": "Page 12, first table headed VoltaGrid's minor source permits, Omicron Drive campus: (80) Jenbacher J620 GS-J715 3,310 kWe natural gas generating engines. Footnotes 23 and 22 name Standard Permit Registration 177637, Project 380452, authorized October 10, 2024.",
+   "doc": "Environmental Integrity Project, Sierra Club and Public Citizen notice of intent to sue Vantage and VoltaGrid, July 22, 2026",
+   "verification": {
+    "url": "https://environmentalintegrity.org/wp-content/uploads/2026/07/2026-07-22-Vantage-Voltagrid-NOI_final.pdf",
+    "ok": true,
+    "contains_value": true,
+    "name_found": true,
+    "note": "The notice's table on page 12 lists 80 Jenbacher J620 engines at 3,310 kWe each for the Omicron Drive campus under registration 177637. The plant in the export already has 80 engines, so the unit count agrees and only the per-engine figure is rounded."
+   }
+  },
+  {
+   "gem_plant_id": "L100001047862",
+   "plant_name": "VoltaGrid power plant",
+   "unit_name": "",
+   "field": "Status",
+   "value": "construction or operating in part",
+   "gem_value": "pre-construction",
+   "url": "https://environmentalintegrity.org/wp-content/uploads/2026/07/2026-07-22-Vantage-Voltagrid-NOI_final.pdf",
+   "where": "Page 17, footnote 31: As of January 12, 2026, VoltaGrid had constructed 20 J620 engines, ten of which were operational, citing TCEQ Investigation Report 2122581. Page 17 body text: the power plant and data center are at least partially constructed and operational.",
+   "doc": "The same notice of intent",
+   "verification": {
+    "url": "https://environmentalintegrity.org/wp-content/uploads/2026/07/2026-07-22-Vantage-Voltagrid-NOI_final.pdf",
+    "ok": true,
+    "contains_value": true,
+    "name_found": true,
+    "note": "Footnote 31 on page 17 says ten of twenty built engines were running on January 12, 2026. The export still shows pre-construction. The plant agent already asked this as a question; this is the quoted sentence that answers it."
+   }
+  },
+  {
+   "gem_plant_id": "L100001047862",
+   "plant_name": "VoltaGrid power plant",
+   "unit_name": "",
+   "field": "Equipment change pending",
+   "value": "TCEQ received an application on June 24, 2026 (Project 411374) to replace several engines with larger ones and add two black-start diesel generators; not approved as of July 21, 2026",
+   "gem_value": "80 J620 engines",
+   "url": "https://environmentalintegrity.org/wp-content/uploads/2026/07/2026-07-22-Vantage-Voltagrid-NOI_final.pdf",
+   "where": "Page 5, footnote 2, and page 12, text after the equipment tables.",
+   "doc": "The same notice of intent",
+   "verification": {
+    "url": "https://environmentalintegrity.org/wp-content/uploads/2026/07/2026-07-22-Vantage-Voltagrid-NOI_final.pdf",
+    "ok": true,
+    "contains_value": true,
+    "name_found": true,
+    "note": "Page 12 says the application proposes to replace several generating engines in the original plan with larger engines and to authorize two black-start diesel generators. It was pending on July 21, 2026. The notice states 423 MW for both campuses, while its own tables sum to 264.8 plus 149.2, about 414 MW, so the notice's figure may already count the larger engines."
+   }
+  },
+  {
+   "gem_plant_id": "L100001080800",
+   "plant_name": "VoltaGrid SAT-2 Power Plant",
+   "unit_name": "",
+   "field": "Capacity (MW)",
+   "value": "149.2 (16 Jenbacher J620 at 3,310 kWe and 20 Jenbacher J624 at 4,810 kWe)",
+   "gem_value": "149.2",
+   "url": "https://environmentalintegrity.org/wp-content/uploads/2026/07/2026-07-22-Vantage-Voltagrid-NOI_final.pdf",
+   "where": "Page 12, table for the Rogers Road campus: (16) Jenbacher J620 GS-J715 3,310 kWe and (20) Jenbacher J624-L3785 4,810 kWe natural gas generating engines. Footnote 24 names Standard Permit Registration 181707, Project 398729. Sum is 52.96 plus 96.2, 149.16 MW.",
+   "doc": "The same notice of intent",
+   "verification": {
+    "url": "https://environmentalintegrity.org/wp-content/uploads/2026/07/2026-07-22-Vantage-Voltagrid-NOI_final.pdf",
+    "ok": true,
+    "contains_value": true,
+    "name_found": true,
+    "note": "The two engine rows on page 12 sum to 149.16 MW, which matches the export value of 149.2."
+   }
+  },
+  {
+   "gem_plant_id": "L100001080800",
+   "plant_name": "VoltaGrid SAT-2 Power Plant",
+   "unit_name": "",
+   "field": "Status",
+   "value": "pre-construction (not yet operating as of July 2026)",
+   "gem_value": "pre-construction",
+   "url": "https://environmentalintegrity.org/wp-content/uploads/2026/07/2026-07-22-Vantage-Voltagrid-NOI_final.pdf",
+   "where": "Page 18 and page 19: VoltaGrid told TCEQ the Rogers Road power plant was not operational in 2025 and would be built in 2026, and it had not filed the required notice that the engines are operating.",
+   "doc": "The same notice of intent",
+   "verification": {
+    "url": "https://environmentalintegrity.org/wp-content/uploads/2026/07/2026-07-22-Vantage-Voltagrid-NOI_final.pdf",
+    "ok": true,
+    "contains_value": true,
+    "name_found": true,
+    "note": "The notice says the Vantage diesel generators ran as primary power at Rogers Road in 2025 before the gas plant was built, and VoltaGrid had not yet notified TCEQ the gas engines were operating. The status stays pre-construction or construction until a later document shows operation."
+   }
+  },
+  {
+   "gem_plant_id": "",
+   "plant_name": "Vantage Omicron Drive Data Center power station (staged add us-tx:new:vantage-omicron-drive-data-center-power-station)",
+   "unit_name": "",
+   "field": "Number Of Engines / Capacity Per Engine",
+   "value": "86 MTU 20V400G74S DS2800 diesel generators at 3,010 kWe each; 64 added May 9, 2025 to 22 original",
+   "gem_value": "86 at 3.01 MW",
+   "url": "https://environmentalintegrity.org/wp-content/uploads/2026/07/2026-07-22-Vantage-Voltagrid-NOI_final.pdf",
+   "where": "Page 11, table headed Omicron Drive campus; page 10 text on the May 9, 2025 revision. Footnote 17: permit by rule registration 175523, Project 391320. Construction of the data center began December 15, 2023 (page 14).",
+   "doc": "The same notice of intent",
+   "verification": {
+    "url": "https://environmentalintegrity.org/wp-content/uploads/2026/07/2026-07-22-Vantage-Voltagrid-NOI_final.pdf",
+    "ok": true,
+    "contains_value": true,
+    "name_found": true,
+    "note": "Page 11 lists (86) MTU generators of 3,010 kWe. The add already carries 86 engines and 3.01 MW; this confirms them and the construction date."
+   }
+  },
+  {
+   "gem_plant_id": "",
+   "plant_name": "Vantage Rogers Road Data Center power station (staged add us-tx:new:vantage-rogers-road-data-center-power-station)",
+   "unit_name": "",
+   "field": "Number Of Engines / Capacity Per Engine",
+   "value": "65 MTU diesel generators at 3,014 kWe each; 33 original plus 32 added July 22, 2025",
+   "gem_value": "65 at 3.014 MW",
+   "url": "https://environmentalintegrity.org/wp-content/uploads/2026/07/2026-07-22-Vantage-Voltagrid-NOI_final.pdf",
+   "where": "Page 11 table headed Rogers Road campus; footnote 19: registration 175524, Project 394863. Page 18: at the May 28, 2026 hearing Vantage said the generators are partially operational. Construction began December 11, 2023.",
+   "doc": "The same notice of intent",
+   "verification": {
+    "url": "https://environmentalintegrity.org/wp-content/uploads/2026/07/2026-07-22-Vantage-Voltagrid-NOI_final.pdf",
+    "ok": true,
+    "contains_value": true,
+    "name_found": true,
+    "note": "The add already carries 65 engines. The notice also gives 454 MW of diesel backup across both campuses, which equals 86 times 3.01 plus 65 times 3.014, about 454.8 MW."
+   }
+  },
+  {
+   "gem_plant_id": "",
+   "plant_name": "Briscoe County Power Plant (staged add us-tx:new:briscoe-county-power-plant)",
+   "unit_name": "",
+   "field": "Owner(s)",
+   "value": "Fort Worth Power Core LLC",
+   "gem_value": "blank",
+   "url": "https://data.texas.gov/resource/5eqq-7nad.json?$where=additional_id_text=%27185180%27",
+   "where": "Central Registry open data row: RN112518303, BRISCOE COUNTY POWER PLANT, Briscoe County, principal Fort Worth Power Core LLC, customer CN606278281, air permit 185180 active since 2026-08-27, power generation. Site description: in Silverton, follow TX-86 west 2.5 miles, about 3.0 miles on turn left onto County Road 10, then right 0.7 mile.",
+   "doc": "TCEQ Central Registry open data, regulated entity affiliated with permit 185180",
+   "verification": {
+    "url": "https://data.texas.gov/resource/5eqq-7nad.json?$where=additional_id_text=%27185180%27",
+    "ok": true,
+    "contains_value": true,
+    "name_found": true,
+    "note": "The registry row names Fort Worth Power Core LLC as the company for permit 185180 and gives RN112518303. The same company holds 446 MW six-turbine permits for Bastrop, Bowie, Cherokee and Fannin counties."
+   },
+   "permit": "185180"
+  },
+  {
+   "gem_plant_id": "",
+   "plant_name": "Briscoe County Power Plant (staged add us-tx:new:briscoe-county-power-plant)",
+   "unit_name": "",
+   "field": "Local area / site",
+   "value": "Briscoe County, about 5 to 6 road miles west of Silverton on TX-86 and County Road 10",
+   "gem_value": "Silverton point",
+   "url": "https://data.texas.gov/resource/5eqq-7nad.json?$where=additional_id_text=%27185180%27",
+   "where": "Same row, location description field.",
+   "doc": "TCEQ Central Registry open data",
+   "verification": {
+    "url": "https://data.texas.gov/resource/5eqq-7nad.json?$where=additional_id_text=%27185180%27",
+    "ok": true,
+    "contains_value": true,
+    "name_found": true,
+    "note": "The description is a road narrative, not a coordinate; the add's Silverton point stays approximate."
+   },
+   "permit": "185180"
+  },
+  {
+   "gem_plant_id": "",
+   "plant_name": "ProPetro Tarzan power station (staged add us-tx:new:propetro-tarzan-power-station)",
+   "unit_name": "",
+   "field": "Notes / Regulated entity",
+   "value": "RN112486774, site named PROPWR GLASS RANCH POWER SITE, Martin County; owner Propetro Energy Solutions, LLC; permit 184641 active since 2026-07-10",
+   "gem_value": "blank",
+   "url": "https://data.texas.gov/resource/9iad-hrn8.json?$where=additional_id_text=%27184641%27",
+   "where": "Central Registry open data row: RN112486774, PROPWR GLASS RANCH POWER SITE, Martin County, principal Propetro Energy Solutions, LLC. Directions: from Midland north on TX-349 for 12.4 miles, right on County Road 3200 for 7.1 miles, right on FM 1212 south 2.5 miles, right on County Road 2950, 1 mile.",
+   "doc": "TCEQ Central Registry open data",
+   "verification": {
+    "url": "https://data.texas.gov/resource/9iad-hrn8.json?$where=additional_id_text=%27184641%27",
+    "ok": true,
+    "contains_value": true,
+    "name_found": true,
+    "note": "The commission's turbine list calls the plant Tarzan; the registry calls the site Glass Ranch Power Site. Both carry permit 184641, so the plant name should list both names. The list shows 14 Taurus 60-7901S turbines of 4.44 MW, 62.22 MW, standard permit, simple cycle, issued July 24, 2026."
+   },
+   "permit": "184641"
+  },
+  {
+   "gem_plant_id": "",
+   "plant_name": "East Pembrook Mobile Power Station (staged add us-tx:new:east-pembrook-mobile-power-station)",
+   "unit_name": "",
+   "field": "Notes / Regulated entity",
+   "value": "RN112219878; owner Accelerated Mobile Power, LLC, 1780 Hughes Landing Boulevard Suite 130, The Woodlands; application received May 27, 2025; permit issued October 30, 2025 per the turbine list",
+   "gem_value": "blank",
+   "url": "https://data.texas.gov/resource/5eqq-7nad.json?$where=additional_id_text=%27180294%27",
+   "where": "Central Registry open data row: RN112219878, EAST PEMBROOK MOBILE POWER STATION, Reagan County, from FM 101 and Water Station Road, west on FM 101 3.1 miles, south 1.1 miles on dirt road, west 1.5 miles to the station.",
+   "doc": "TCEQ Central Registry open data",
+   "verification": {
+    "url": "https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/180294-napd-english.pdf",
+    "ok": true,
+    "contains_value": true,
+    "name_found": true,
+    "note": "The commission's notice of application and preliminary decision for proposed air quality permit 180294 says Accelerated Mobile Power, LLC applied for a permit for the East Pembrook Mobile Power Station near Midkiff, Reagan County, received May 27, 2025. Page 1, first paragraph."
+   },
+   "permit": "180294"
+  },
+  {
+   "gem_plant_id": "",
+   "plant_name": "Frontiergen George West power station (staged add us-tx:new:frontiergen-george-west-power-station)",
+   "unit_name": "",
+   "field": "Notes / Regulated entity",
+   "value": "RN112520135, site named GEORGE WEST PLANT, Live Oak County; owner Frontiergen Texas, LLC; permit 185197 pending since 2026-08-31",
+   "gem_value": "blank",
+   "url": "https://data.texas.gov/resource/tzyg-j7q4.json?$where=additional_id_text=%27185197%27",
+   "where": "Central Registry open data row: RN112520135, GEORGE WEST PLANT, Live Oak County, principal Frontiergen Texas, LLC, status pending. Directions: at Houston Street and Highway 281 in George West, left heading north, about 6.9 miles, left onto FM 1042 for about 1.7 miles.",
+   "doc": "TCEQ Central Registry open data",
+   "verification": {
+    "url": "https://data.texas.gov/resource/tzyg-j7q4.json?$where=additional_id_text=%27185197%27",
+    "ok": true,
+    "contains_value": true,
+    "name_found": true,
+    "note": "The turbine list sheet of pending permits gives 10 LM 6000 turbines of 50 MW, 500 MW, simple cycle. Web searches found no company page or news item for Frontiergen; the only sources are the turbine list and the registry."
+   },
+   "permit": "185197"
+  },
+  {
+   "gem_plant_id": "",
+   "plant_name": "Fort Worth Power Core Tarrant County power plant (staged add us-tx:new:fort-worth-power-core-tarrant-county-power-plant)",
+   "unit_name": "",
+   "field": "Notes / Regulated entity",
+   "value": "RN111998852, registry site name SIEMENS SGT-800; owner Fort Worth Power Core LLC; permit 176759",
+   "gem_value": "blank",
+   "url": "https://data.texas.gov/resource/t34q-qzi3.json?$where=additional_id_text=%27176759%27",
+   "where": "Central Registry open data row for permit 176759: RN111998852, SIEMENS SGT-800, Tarrant County, principal Fort Worth Power Core LLC, active.",
+   "doc": "TCEQ Central Registry open data",
+   "verification": {
+    "url": "https://data.texas.gov/resource/t34q-qzi3.json?$where=additional_id_text=%27176759%27",
+    "ok": true,
+    "contains_value": true,
+    "name_found": true,
+    "note": "The turbine list row for the same permit: 1 Siemens SGT-800 of 62 MW, combined cycle, issued 2024-07-15. The registry lists the site by turbine name only, with no street address for 177232 and 177533; the first (176759) gives 'from the intersection of Maribella Ln and John Day Rd, travel 0.40 mile east along John Day Rd, entrance will be to the west'."
+   },
+   "permit": "176759"
+  },
+  {
+   "gem_plant_id": "",
+   "plant_name": "Fort Worth Power Core Tarrant County power plant (staged add us-tx:new:fort-worth-power-core-tarrant-county-power-plant)",
+   "unit_name": "",
+   "field": "Notes / Regulated entity",
+   "value": "RN112028394, registry site name SIEMENS SGT-800 NO 2; owner Fort Worth Power Core LLC; permit 177232",
+   "gem_value": "blank",
+   "url": "https://data.texas.gov/resource/t34q-qzi3.json?$where=additional_id_text=%27177232%27",
+   "where": "Central Registry open data row for permit 177232: RN112028394, SIEMENS SGT-800 NO 2, Tarrant County, principal Fort Worth Power Core LLC, active.",
+   "doc": "TCEQ Central Registry open data",
+   "verification": {
+    "url": "https://data.texas.gov/resource/t34q-qzi3.json?$where=additional_id_text=%27177232%27",
+    "ok": true,
+    "contains_value": true,
+    "name_found": true,
+    "note": "The turbine list row for the same permit: 1 SGT-800 of 62 MW, simple cycle, issued 2024-08-19. The registry lists the site by turbine name only, with no street address for 177232 and 177533; the first (176759) gives 'from the intersection of Maribella Ln and John Day Rd, travel 0.40 mile east along John Day Rd, entrance will be to the west'."
+   },
+   "permit": "177232"
+  },
+  {
+   "gem_plant_id": "",
+   "plant_name": "Fort Worth Power Core Tarrant County power plant (staged add us-tx:new:fort-worth-power-core-tarrant-county-power-plant)",
+   "unit_name": "",
+   "field": "Notes / Regulated entity",
+   "value": "RN112045877, registry site name SIEMENS SGT-800 NO 3; owner Fort Worth Power Core LLC; permit 177533",
+   "gem_value": "blank",
+   "url": "https://data.texas.gov/resource/t34q-qzi3.json?$where=additional_id_text=%27177533%27",
+   "where": "Central Registry open data row for permit 177533: RN112045877, SIEMENS SGT-800 NO 3, Tarrant County, principal Fort Worth Power Core LLC, active.",
+   "doc": "TCEQ Central Registry open data",
+   "verification": {
+    "url": "https://data.texas.gov/resource/t34q-qzi3.json?$where=additional_id_text=%27177533%27",
+    "ok": true,
+    "contains_value": true,
+    "name_found": true,
+    "note": "The turbine list row for the same permit: 1 SGT-800 of 62 MW, simple cycle, issued 2024-09-19. The registry lists the site by turbine name only, with no street address for 177232 and 177533; the first (176759) gives 'from the intersection of Maribella Ln and John Day Rd, travel 0.40 mile east along John Day Rd, entrance will be to the west'."
+   },
+   "permit": "177533"
+  },
+  {
+   "gem_plant_id": "",
+   "plant_name": "Prometheus Hyperscale Sowers power station (staged add us-tx:new:prometheus-hyperscale-sowers-power-station)",
+   "unit_name": "",
+   "field": "Turbine/Engine Technology",
+   "value": "internal combustion (Jenbacher J620 natural gas engines)",
+   "gem_value": "unknown",
+   "url": "https://www.greenvillechronicle.com/s/4925/Prometheus-Hyperscale-Plans-200MW-AI-Data-Center-Campus-in-Kaufman-County",
+   "where": "Paragraph 3 of the article: Prometheus said the site will use behind-the-meter power generation through Jenbacher J620 natural gas engines and will connect to a nearby battery energy storage system operated by Engie North America. Paragraph 2: about 500 acres west of Dallas between Talty and Post Oak Bend City in Kaufman County, up to 200 megawatts of utility load, four large buildings.",
+   "doc": "A Greenville Chronicle article on Prometheus Hyperscale's Kaufman County campus",
+   "verification": {
+    "url": "https://www.greenvillechronicle.com/s/4925/Prometheus-Hyperscale-Plans-200MW-AI-Data-Center-Campus-in-Kaufman-County",
+    "ok": true,
+    "contains_value": true,
+    "name_found": true,
+    "note": "The article names the engine type but gives the campus load (200 MW), not the generating capacity, so capacity stays blank. It says the first facility should start operating in 2026, and it names Conduit Power as the on-site power partner, with roughly 300 MW of Jenbacher-powered gas generation planned across its Texas and Wyoming sites."
+   },
+   "permit": "186106; 186108"
+  },
+  {
+   "gem_plant_id": "",
+   "plant_name": "Starlink Factory Bastrop power station (staged add us-tx:new:starlink-factory-bastrop-power-station)",
+   "unit_name": "",
+   "field": "Capacity (MW)",
+   "value": "149.0 (4 GE LM2500 turbines of 37.16 MW each, simple cycle, standard permit)",
+   "gem_value": "blank",
+   "url": "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx",
+   "where": "Sheet Pending Turbine Air Permits, row for permit 185366: Space Exploration Technologies Corp, Bastrop, Bastrop County, GE Veronova LM2500, 4 turbines, 37.16 MW each, 149 MW site wide, SCR with oxidation catalyst, simple cycle, received 2026-09-16, pending.",
+   "doc": "TCEQ list of issued and pending air permits for gas turbines of 20 MW or more, version 2026.10.7",
+   "verification": {
+    "url": "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx",
+    "ok": true,
+    "contains_value": true,
+    "name_found": true,
+    "note": "This is the same permit as the add named SpaceX Bastrop power station from the tx-other-copies part, which already carries 149.0 MW. The two adds describe one project and should be merged into one record. The registry row for permit 185366 is RN111897583, STARLINK FACTORY BASTROP, so that is the better plant name. The Central Registry open data row for permit 185366 names the site STARLINK FACTORY BASTROP with principals Space Exploration Technologies Corp. and Waterfleet, LLC."
+   },
+   "permit": "185366"
+  },
+  {
+   "gem_plant_id": "",
+   "plant_name": "Compal USA Technology Taylor power station (staged add us-tx:new:compal-usa-technology-taylor-power-station)",
+   "unit_name": "",
+   "field": "Capacity (MW)",
+   "value": "not found",
+   "gem_value": "blank",
+   "url": "https://data.texas.gov/resource/msah-s2rv.json?$where=additional_id_text=%27185221%27",
+   "where": "Central Registry open data row: RN112521133, COMPAL USA TECHNOLOGY, Williamson County, Taylor, principal Compal USA Technology Inc., permit 185221 active since 2026-09-01.",
+   "doc": "TCEQ Central Registry open data",
+   "verification": {
+    "url": "https://data.texas.gov/resource/msah-s2rv.json?$where=additional_id_text=%27185221%27",
+    "ok": true,
+    "contains_value": true,
+    "name_found": true,
+    "note": "The registry confirms the applicant and site but not equipment or megawatts. The permit does not appear on the turbine list, so it is probably engines or turbines under 20 MW each. No county or city document was found that states a size."
+   },
+   "permit": "185221"
+  },
+  {
+   "gem_plant_id": "",
+   "plant_name": "Bluestem Technology Park power station (staged add us-tx:new:bluestem-technology-park-power-station)",
+   "unit_name": "",
+   "field": "Owner(s)",
+   "value": "developer listed as Kairo Development",
+   "gem_value": "Bluestem Technology Park LLC",
+   "url": "https://cleanview.co/data-centers/texas/bluestem-technology-park-data-center-3238",
+   "where": "Page text: Bluestem Technology Park Data Center is a data center campus planned in Bell County, Texas, by Kairo Development. Power details sit behind the site's paywall.",
+   "doc": "A Cleanview data center page (lead site)",
+   "verification": {
+    "url": "https://cleanview.co/data-centers/texas/bluestem-technology-park-data-center-3238",
+    "ok": true,
+    "contains_value": true,
+    "name_found": true,
+    "note": "Lead site only. No document ties the campus to a gas plant size. Not changed; named here so a reviewer can look at the developer."
+   },
+   "permit": "184984"
+  },
+  {
+   "gem_plant_id": "",
+   "plant_name": "St Lawrence Data Center power station (staged add us-tx:new:st-lawrence-data-center-power-station)",
+   "unit_name": "",
+   "field": "Possible same project",
+   "value": "Pace Lone Star Project, Glasscock County, 100 MW first phase, behind-the-meter gas",
+   "gem_value": "not stated",
+   "url": "https://baxtel.com/news/pace-to-develop-100mw-data-center-in-glasscock-county-texas",
+   "where": "Article text: a Texas-first data center with an initial 100 MW is planned in Glasscock County by the new developer Pace; Pace's co-founder describes substantial behind-the-meter gas positioning.",
+   "doc": "A Baxtel news article (lead site)",
+   "verification": {
+    "url": "https://baxtel.com/news/pace-to-develop-100mw-data-center-in-glasscock-county-texas",
+    "ok": true,
+    "contains_value": true,
+    "name_found": true,
+    "note": "The permit applicant is Terra Solis Gas & Oil LLC and no source ties it to Pace. Same county and same kind of project, so it is a possible match to check, not a finding. No capacity is stated for the generators."
+   },
+   "permit": "186016"
+  },
+  {
+   "gem_plant_id": "L100001048154",
+   "plant_name": "Parker power plant",
+   "unit_name": "",
+   "field": "Capacity (MW)",
+   "value": "75.0 (5 simple cycle turbines of 15 MW each, backup and bridge power for a new data center)",
+   "gem_value": "75.0",
+   "url": "https://web.archive.org/web/20260316213637/https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8773415&Rendition=Web",
+   "where": "Page 1 of the application text, process description paragraph: five new simple cycle natural gas turbines near Weatherford, Parker County; rated at 15 MW each for a total of 75 MW; they will provide backup and bridge power for a new data center.",
+   "doc": "Westward Environmental application dated March 11, 2025 for a standard permit registration for Fort Worth Power Core LLC, Parker Plant, saved copy",
+   "verification": {
+    "url": "https://web.archive.org/web/20260316213637/https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8773415&Rendition=Web",
+    "ok": true,
+    "contains_value": true,
+    "name_found": true,
+    "note": "A saved copy of the application. The verifier read it by text recognition and found Parker and 75 MW. Process description: five new simple cycle natural gas turbines, 15 MW each, 75 MW total, backup and bridge power for a new data center."
+   }
+  }
+ ],
+ "coverage": {
+  "sources": {
+   "eip_noi_vantage_voltagrid": {
+    "status": "searched",
+    "how": "Read the notice of intent PDF in full and the Environmental Integrity Project press release.",
+    "found": "Equipment tables for both campuses, permit numbers, construction dates, 423 MW claim, June 24, 2026 revision application.",
+    "read": [
+     "https://environmentalintegrity.org/wp-content/uploads/2026/07/2026-07-22-Vantage-Voltagrid-NOI_final.pdf",
+     "https://environmentalintegrity.org/news/environmental-groups-take-legal-action-against-illegal-data-center-and-power-plant-projects-in-san-antonio/"
+    ],
+    "date": "2026-12-18"
+   },
+   "tceq_registry_open_data_followup": {
+    "status": "searched",
+    "how": "Queried the five Central Registry data sets by permit number and by owner name.",
+    "found": "RN numbers for Briscoe County Power Plant, ProPetro Glass Ranch, Frontiergen George West, East Pembrook, three Fort Worth Power Core Tarrant sites; four new ProPetro permits.",
+    "read": [
+     "https://data.texas.gov/resource/5eqq-7nad.json",
+     "https://data.texas.gov/resource/9iad-hrn8.json",
+     "https://data.texas.gov/resource/tzyg-j7q4.json",
+     "https://data.texas.gov/resource/t34q-qzi3.json",
+     "https://data.texas.gov/resource/msah-s2rv.json"
+    ],
+    "date": "2026-12-18"
+   },
+   "wayback_records_unread_2025_2026": {
+    "status": "searched",
+    "how": "Downloaded the unread 2025 and 2026 Records Online PDF captures through fetch.py, newest first.",
+    "found": "See meta.searched; most replay addresses answer 404.",
+    "read": [
+     "https://web.archive.org/web/20260316213637/https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8773415&Rendition=Web"
+    ],
+    "date": "2026-12-18"
+   }
+  },
+  "dedup": {
+   "ProPetro PWRPLANT N01 Power Site": {
+    "decision": "not_a_duplicate",
+    "evidence": "No Williamson County GEM plant is owned by Propetro; the Williamson plant in GEM is Williamson County Power Plant, Fort Worth Power Core LLC."
+   }
+  }
+ },
+ "source_log": [
+  {
+   "url": "https://environmentalintegrity.org/wp-content/uploads/2026/07/2026-07-22-Vantage-Voltagrid-NOI_final.pdf",
+   "used_for": [
+    "task 2"
+   ],
+   "outcome": "verified",
+   "note": "Read in full."
+  },
+  {
+   "url": "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx",
+   "used_for": [
+    "task 3",
+    "task 4"
+   ],
+   "outcome": "verified",
+   "note": "Version 2026.10.7, rows read for each permit."
+  },
+  {
+   "url": "https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/185180-napd-english.pdf",
+   "used_for": [
+    "task 4"
+   ],
+   "outcome": "dead",
+   "note": "404 live; nori also 404; no Wayback copy."
+  },
+  {
+   "url": "https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/179297-napd-english.pdf",
+   "used_for": [
+    "task 4"
+   ],
+   "outcome": "dead",
+   "note": "404 live and in Wayback."
+  }
+ ]
+}

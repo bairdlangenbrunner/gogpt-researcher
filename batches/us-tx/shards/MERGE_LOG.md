@@ -122,3 +122,49 @@ Run: `python state_gate.py --batch ../batches/us-tx`. Result: FAILED on headers,
 ### Advisory
 
 lead-only (107; Cleanview status links on queue adds stay yellow), watch-case (34; unverified items whose registry row passed the link checker), milestones (396), notes (76), independence (16), location-notes (12, plant checks; location review still to run), monitor-fields (4).
+
+## December 18 permit pass
+
+Four parts from 2026-12-18 were merged: `tx-wayback-records` (saved copies of commission documents), `tx-newspaper-notices` (Texas Press Association notice search), `tx-other-copies` (the commission's turbine list, EPA's clearinghouse and permit hub, commission agendas, EPA's national air facility file) and `tx-permits-followup` (registry rows and the Environmental Integrity Project notice). Staging still held 63 records from 2026-12-16 that are not in the shards, so the batch was not reassembled in place. The merged records went into the shards and `shards/_state.json`, a copy was assembled under `work_scope/merge-20261218/B/`, and only the new or changed records were carried into staging by record id. All 63 hand records and every older record id are unchanged, apart from the changes listed here. Backups of the earlier staging, shards, state file, coverage, duplicate check and validation report are in `staging/_backup_20261218/`.
+
+### Adds kept (10)
+
+- Microsoft SAT14 data center power station, Bexar County: 86.2 MW of diesel backup engines from a saved copy of the commission's technical review, permit 168779. Owner written as the existing entity Microsoft Corp.
+- ProPetro Tarzan power station, Martin County: 14 Solar Taurus 60 turbines, 62.22 MW, permit 184641, from the turbine list. Other Name(s) PROPWR Glass Ranch Power Site; RN112486774 in Notes. New entity Propetro Energy Solutions LLC.
+- East Pembrook Mobile Power Station, Reagan County: 4 Solar Titan 130 turbines, 60 MW, permit 180294, owner the existing entity Accelerated Mobile Power LLC, milestone May 2025.
+- Frontiergen George West power station, Live Oak County, and Frontiergen Mathis power station, San Patricio County: each 10 LM6000 turbines, 500 MW, permits 185197 and 185198, received August 31, 2026. The other-copies part said Mathis was already in GEM; it is not, so it was added. New entity Frontiergen Texas LLC.
+- Starlink Factory Bastrop power station: one record for the SpaceX Bastrop and Starlink Factory Bastrop leads, which are the same permit, 185366. 149.0 MW, four GE LM2500 turbines of 37.16 MW, RN111897583, point from the 858 FM 1209 address.
+- Fort Worth Power Core John Day Road, Harmon Road and Lon Stevenson Road power plants, Tarrant County: the "Tarrant County" lead is three single-turbine permits (176759, 177232, 177533) at three addresses with three registry numbers, so three plants, each one Siemens SGT-800 of 62 MW, pre-construction from 2024. A question asks whether any was built.
+- Prometheus Hyperscale Kaufman County power station: the only newspaper-part lead whose fuel is stated in a document (a Greenville Chronicle article names Jenbacher J620 natural gas engines). Permits 186106 and 186108, capacity blank, captive data center, Backup Power no.
+
+### Adds dropped or joined
+
+- The other 15 newspaper-part adds rest on a registry row, an electric generating unit standard permit and a tracker, with the fuel inferred from the permit type. They became watch items, unverified, recheck by 2027-03, except Generate Caldwell (possible duplicate of Tract Austin Power Plant) and St Lawrence (possible duplicate of the Pace Lone Star project, Lone Star Data Center Power Plant).
+- Atticus Pawnee power station, an earlier add: the saved technical review shows only 33.84 MW of gas engines; the other 248 MW is fuel cells. Moved to the watch list as under threshold.
+- Briscoe County Power Plant (permit 185180) was joined into Black Mountain Briscoe power station, same record id. Owner Fort Worth Power Core LLC from the registry, Other Name(s) adds Briscoe County Power Plant, Notes adds RN112518303 and permit 185180, status pre-construction from August 2026, equipment Siemens SGT-800. Capacity stays at ERCOT's 495.32 MW, as GEM did for Somervell County. Both duplicate questions were dropped.
+
+### Updates (32 new records, 17 changed)
+
+- Equipment filled from saved permit copies: Cedar Bayou CC1, Midlothian STK1 to STK6, Hays U1 to U4, Wise County CC1, Rayburn CC1, Elk ELK1 to ELK4, Altura CC1 (with the turbine list), Freestone 5 and 6 (EPA clearinghouse).
+- Capacity: Nexus Hubbard unit 2 to 152.8 MW. Saved copies added as sources where they match GEM: SAT-2, Featherwood, Longhorn 1, Carson 1 and 2, Lone Star, Kerrville, Parker, Misae Wilson and Dunamis.
+- Status Detail entries, newest on top unless the existing staged entry is newer: Lone Star, Elk ELK4, Jack County Generation 3, Fermi Blocks A to F, Wolf Bone CC1 and CC2, Wolf Hollow III, Motiva Expansion, Legend, Crusoe-Blue. Crusoe-Blue Notes gets RN112531975 and permit 185394.
+- VoltaGrid power plant, Omicron Drive: construction now rests on two publishers (the notice of intent and a News 4 San Antonio report of August 12, 2026), so it is high.
+- SpaceX Starbase data center add: turbine models from the saved registration letter.
+- Kept GEM's figure with no record where the permit gives a nominal or net figure: NRG THW, Greens Bayou, Cedar Bayou, Midlothian, Hays, Wise, Rayburn, Granbury, Pacifico Spunky, Galaxy Helios, LPI Palmer, Kilby. Sandow Lakes is already asked.
+
+### Questions (12 new) and watch items (35 new)
+
+- Questions: Roman and Google permit 185289, Data City, Wolf Hollow III status, Graphic Packaging Waco scope, PowerSecure diesel sites, Fermi Block F model (GE 6B in the issued permit), GW Ranch 5,000 MW, Jack County Generation 3 at 540.6 MW, whether the three Fort Worth turbines were built, Big Watt permits at Taylor and at Caldwell County, and Lone Star's county (Liberty, not San Jacinto; a question because the plant was not in the location step).
+- Dropped: the SpaceX permit 185386 question (it is a 31 MW watch item) and the two duplicate questions.
+- Watch items: 15 converted adds, the newspaper part's 11, the records part's 4, the follow-up part's 4 ProPetro sites, and Atticus Pawnee. City and county records were opened for every one on 2026-12-18 (`work_scope/merge-20261218/local_records_*.json`); none names generators, fuel or megawatts.
+
+### Coverage
+
+- Four sources added to `scopes/us-tx/coverage.json` and proven: texas-newspaper-notices, epa-rblc, epa-region6-permits, soah-dockets. EPA's air facility file folded into epa-echo; the follow-up part's three ids folded into tceq-records-online, tceq-registry-open-data and tceq-public-notices.
+- Data center answers: Microsoft SAT14 add, Prometheus add, the converted sites answered nothing found with the local records sentence, Atticus Pawnee below threshold. Duplicate answers for every add, including RWE Blue Kite against Frontiergen Mathis.
+
+### Gate, December 18, 2026
+
+The validation report was rerun (read-only) because it was 1.1 days old. Result: FAILED on queues only, `harvest/queues.json` from 2026-12-10, which predates this merge. Every other hard gate passes. Advisory: milestones 396, lead-only 108, notes 100 (road names such as Edna Lane read as "lane"), watch-case 26 (registry rows pass the link checker but do not state a fuel), independence 20, location-notes 12.
+
+Deliverables: `gogpt_batch_20261218_1959_ET_us-tx_update_actions.xlsx` and `_evidence.md`.

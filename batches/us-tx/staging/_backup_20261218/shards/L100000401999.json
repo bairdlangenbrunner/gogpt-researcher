@@ -1,0 +1,84 @@
+{
+ "meta": {
+  "plant_id": "L100000401999",
+  "plant_name": "Hays Energy Project",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T10:54:18-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402982",
+   "unit_name": "U1",
+   "findings": {},
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The EIA-860M table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), Operating sheet, lists this unit as operating: plant 55144, generator U1, status OP, nameplate 241.7 MW, operating year 2002, no planned retirement. No retirement, planned retirement, mothballing or ownership change appears for it. I found no document that states whether it is a backup power unit, so Backup Power is left as it is. "
+  },
+  {
+   "gem_unit_id": "G100000402983",
+   "unit_name": "U2",
+   "findings": {},
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The EIA-860M table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), Operating sheet, lists this unit as operating: plant 55144, generator U2, status OP, nameplate 241.7 MW, operating year 2002, no planned retirement. No retirement, planned retirement, mothballing or ownership change appears for it. I found no document that states whether it is a backup power unit, so Backup Power is left as it is. "
+  },
+  {
+   "gem_unit_id": "G100000402984",
+   "unit_name": "U3",
+   "findings": {},
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The EIA-860M table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), Operating sheet, lists this unit as operating: plant 55144, generator U3, status OP, nameplate 252.8 MW, operating year 2002, no planned retirement. No retirement, planned retirement, mothballing or ownership change appears for it. I found no document that states whether it is a backup power unit, so Backup Power is left as it is. "
+  },
+  {
+   "gem_unit_id": "G100000402985",
+   "unit_name": "U4",
+   "findings": {},
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The EIA-860M table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), Operating sheet, lists this unit as operating: plant 55144, generator U4, status OP, nameplate 252.8 MW, operating year 2002, no planned retirement. No retirement, planned retirement, mothballing or ownership change appears for it. I found no document that states whether it is a backup power unit, so Backup Power is left as it is. "
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402982",
+   "concern_type": "existence",
+   "question": "Do the four 18 MW gas queue entries at Hays Energy describe new units?",
+   "finding": "The ERCOT interconnection queue lists entries 21INR0527, 22INR0586, 25INR0694 and 25INR0695 as gas, 18.0 MW each, active, in service July 2028, connecting at the Hays 345 kV station. The queue page is https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933.",
+   "recommendation": "Leave the plant as it is. Ask the project manager to check whether these are small additions or uprates at the existing plant before any unit is added.",
+   "note": "The queue entries are only leads. I did not find a permit, filing or press report that says what equipment they cover, and the capacity is under the 50 MW threshold if they are separate small units. The Texas Commission on Environmental Quality sites were down on December 10, 2026, so air permit records were not read. No regulated entity number was matched for this plant in the permit harvest table, so no Notes line was added.",
+   "refs": [],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Loaded; rows read from the file for plant 55144."
+  },
+  {
+   "url": "https://www.gridinfo.com/plant/hays-energy-project/55144",
+   "used_for": [],
+   "outcome": "verified",
+   "note": "Lead site, not cited."
+  }
+ ]
+}

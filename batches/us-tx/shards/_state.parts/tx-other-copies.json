@@ -1,0 +1,1111 @@
+{
+ "meta": {
+  "task": "tx-other-copies",
+  "model": "claude-sonnet-5-5",
+  "generated": "2026-12-18T11:56:22",
+  "done": true,
+  "urls_attempted": 44,
+  "urls_verified": 43,
+  "searched": [
+   "Read the TCEQ turbine list (version 2026.10.7) in full and checked every row since 2024 against the GEM Texas export and the batch files; found six unlisted projects and one question.",
+   "Opened the TCEQ site's static files, which load today although Records Online, the registry and the request form answer error 522: the turbine list, 20 commission agendas, agenda backup files, pending permit notices and one application file.",
+   "Searched the EPA RACT/BACT/LAER Clearinghouse for Texas turbines and engines; read seven records in detail.",
+   "Read the EPA permit hub, the Title V timeline for Texas, and the ECHO ICIS-Air national file for Texas.",
+   "Common Crawl index for the commission's air permit sites: answered 504 three times for the airperm path and no captures for the registry path. Not readable.",
+   "State Office of Administrative Hearings case search goes to a court records site that answers 403 to plain downloads and is a script-driven page. Used the commission's agenda backup instead.",
+   "Information request portal: the commission's records page is https://www.tceq.texas.gov/agency/data/records-services/reqinfo.html. Its online form button goes to https://www2.tceq.texas.gov/pircs/index.cfm, which answers error 522 today, so the portal is down. A person can send a written request by email to openrecs@tceq.texas.gov, by fax to 512-239-6736, by mail to Public Information Officer, MC 197, TCEQ, P.O. Box 13087, Austin, Texas 78711-3087, or by hand to Public Information Officer, TCEQ, 12100 Park 35 Circle, Building A, Austin, Texas 78753. The commission is not required to answer requests sent any other way. Nothing was submitted.",
+   "Air Permits Division contacts from the saved contact page: email airperm@tceq.texas.gov, phone 512-239-1250, fax 512-239-1400, mail Air Permits Division MC-163, TCEQ, PO Box 13087, Austin, Texas 78711-3087.",
+   "Ran web searches for the Graphic Packaging Waco mill turbine and for Frontiergen and George West; found no turbine rating or company page."
+  ]
+ },
+ "newplants": [
+  {
+   "plant_name": "ProPetro Tarzan power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Martin",
+    "City": "Tarzan",
+    "Latitude": "32.31",
+    "Longitude": "-101.93",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Propetro Energy Solutions LLC [100%]",
+    "Notes": "TCEQ air permit 184641 (standard permit). Regulated entity number not found."
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=32.31,-101.93"
+    ],
+    "Owners Data Source": [
+     "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+    ],
+    "links": [
+     "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The commission's list of issued and pending air permits for gas turbines of 20 megawatts or more, version 2026.10.7, sheet Issued Turbine Air Permits, row for permit 184641: Propetro Energy Solutions LLC, Tarzan, Martin County, 14 Taurus 60-7901S turbines, 62.22 MW project, simple cycle."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=32.31,-101.93",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A Google Maps pin link at 32.31,-101.93. It marks the town named in the permit list, not a seen site, so accuracy is approximate."
+    }
+   ],
+   "tier": "high",
+   "checks": [],
+   "irp": false,
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "62.2",
+      "Number Of Engines": "14",
+      "Capacity Per Engine": "4.44"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The commission's list of issued and pending air permits for gas turbines of 20 megawatts or more, version 2026.10.7, sheet Issued Turbine Air Permits, row for permit 184641: Propetro Energy Solutions LLC, Tarzan, Martin County, 14 Taurus 60-7901S turbines at 4.44 MW each, 62.22 MW, simple cycle, received July 10, 2026, issued July 24, 2026."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "July",
+       "sources": [
+        "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+       ]
+      }
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the commission's turbine list and the web. No source gives a start year.",
+    "Captive industry use": "The list does not say what the power serves. ProPetro is an oilfield services company, but no document found says the power is for its own use.",
+    "Operator(s)": "No document names an operator."
+   },
+   "researcher_notes": "The commission's list of gas turbine permits has a row for permit 184641 on the sheet of issued permits: Propetro Energy Solutions LLC, Tarzan, Martin County, 14 Taurus 60-7901S turbines of 4.44 MW each, 62.22 MW in all, simple cycle, received July 10, 2026 and issued July 24, 2026. The list covers natural gas fired turbines. The earlier Texas permit sweep set aside ProPetro sites as small fleets, but this one is above the 50 MW threshold. No other GEM plant or batch record has this permit number or a ProPetro plant in Martin County. The entity lookup found no ProPetro company, so the applicant name is entered as the owner and a person should check whether an entity exists. The point is the town of Tarzan, approximate.",
+   "action": "Create the ProPetro Tarzan power station with the unit row below. Check the owner entity; none was found.",
+   "record_id": "us-tx:new:propetro-tarzan-power-station"
+  },
+  {
+   "plant_name": "East Pembrook Mobile Power Station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Reagan",
+    "City": "Midkiff",
+    "Latitude": "31.58",
+    "Longitude": "-101.87",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Accelerated Mobile Power LLC [100%]",
+    "Notes": "TCEQ air permit 180294. Regulated entity number not found."
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=31.58,-101.87",
+     "https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/180294-napd-english.pdf"
+    ],
+    "Owners Data Source": [
+     "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+    ],
+    "links": [
+     "https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/180294-napd-english.pdf",
+     "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/180294-napd-english.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The commission's notice of application and preliminary decision for permit 180294: Accelerated Mobile Power, LLC has applied for an air permit to construct the East Pembrook Mobile Power Station near FM 101 and Water Station Road, Midkiff, Reagan County, submitted May 27, 2025."
+    },
+    {
+     "url": "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The commission's list of issued and pending air permits for gas turbines of 20 megawatts or more, version 2026.10.7, sheet Issued Turbine Air Permits, row for permit 180294: Accelerated Mobile Power, LLC, Midkiff, Reagan County, 4 Solar Titan 130 turbines of 15 MW, 60 MW, simple cycle, issued October 30, 2025."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=31.58,-101.87",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A Google Maps pin link at 31.58,-101.87. It marks the town named in the permit list, not a seen site, so accuracy is approximate."
+    }
+   ],
+   "tier": "high",
+   "checks": [],
+   "irp": false,
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "60.0",
+      "Number Of Engines": "4",
+      "Capacity Per Engine": "15"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx",
+       "https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/180294-napd-english.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The commission's list of issued and pending air permits for gas turbines of 20 megawatts or more, version 2026.10.7, sheet Issued Turbine Air Permits, row for permit 180294: Accelerated Mobile Power, LLC, Midkiff, Reagan County, 4 Solar Titan 130-23001S Radial turbines at 15 MW each, 60 MW, simple cycle, received May 27, 2025, issued October 30, 2025."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2025",
+       "period": "October",
+       "sources": [
+        "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+       ]
+      }
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "No source gives a start year.",
+    "Operator(s)": "No document names an operator."
+   },
+   "researcher_notes": "The commission's notice of application and preliminary decision for permit 180294 names the East Pembrook Mobile Power Station, built by Accelerated Mobile Power, LLC near FM 101 and Water Station Road in Midkiff, Reagan County, and says the application came in on May 27, 2025. The turbine list gives four Solar Titan 130 turbines of 15 MW each, 60 MW, simple cycle, issued October 30, 2025. This is a different site and permit from GEM's Pembrook Gas Plant Mobile Power Station, which is in Upton County under permit 179297. The unit is entered at pre-construction because the permit is issued and no source shows work started. The point is the town of Midkiff, approximate.",
+   "action": "Create the East Pembrook Mobile Power Station with the unit row below.",
+   "record_id": "us-tx:new:east-pembrook-mobile-power-station"
+  },
+  {
+   "plant_name": "Frontiergen George West power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Live Oak",
+    "City": "George West",
+    "Latitude": "28.33",
+    "Longitude": "-98.12",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Frontiergen Texas LLC [100%]",
+    "Notes": "TCEQ air permit 185197 pending. Regulated entity number not found."
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=28.33,-98.12"
+    ],
+    "Owners Data Source": [
+     "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+    ],
+    "links": [
+     "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The commission's list of issued and pending air permits for gas turbines of 20 megawatts or more, version 2026.10.7, sheet Pending Turbine Air Permits, row for permit 185197: Frontiergen Texas LLC, George West, Live Oak County, 10 LM 6000 turbines of 50 MW each, 500 MW, simple cycle, received August 31, 2026, no issue date yet."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=28.33,-98.12",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A Google Maps pin link at 28.33,-98.12. It marks the town named in the permit list, not a seen site, so accuracy is approximate."
+    }
+   ],
+   "tier": "high",
+   "checks": [],
+   "irp": false,
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "500.0",
+      "Number Of Engines": "10",
+      "Capacity Per Engine": "50"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The commission's list of issued and pending air permits for gas turbines of 20 megawatts or more, version 2026.10.7, sheet Pending Turbine Air Permits, row for permit 185197: Frontiergen Texas LLC, George West, Live Oak County, 10 LM 6000 turbines of 50 MW each, 500 MW, simple cycle, received August 31, 2026, pending."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "August",
+       "sources": [
+        "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+       ]
+      }
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "A web search for Frontiergen and George West found nothing beyond the commission's list.",
+    "Operator(s)": "No document names an operator."
+   },
+   "researcher_notes": "The commission's turbine list, sheet of pending permits, has permit 185197: Frontiergen Texas LLC, George West, Live Oak County, 10 LM 6000 turbines of 50 MW each, 500 MW, simple cycle, received August 31, 2026, not yet issued. A sister permit 185198 for Mathis in San Patricio County is already in GEM. A web search found no news or company page for Frontiergen, and the entity lookup found no company of that name. The status is pre-construction because a permit application is filed. The point is the town of George West, approximate.",
+   "action": "Create the Frontiergen George West power station with the unit row below. Check the owner entity; none was found.",
+   "record_id": "us-tx:new:frontiergen-george-west-power-station"
+  },
+  {
+   "plant_name": "Briscoe County Power Plant",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Briscoe",
+    "City": "Silverton",
+    "Latitude": "34.47",
+    "Longitude": "-101.30",
+    "Location accuracy": "approximate",
+    "Owner(s)": "",
+    "Notes": "TCEQ air permit 185180 pending. Regulated entity number not found."
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=34.47,-101.30"
+    ],
+    "links": [
+     "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The commission's list of issued and pending air permits for gas turbines of 20 megawatts or more, version 2026.10.7, sheet Pending Turbine Air Permits, row for permit 185180: Briscoe County Power Plant, Silverton, Briscoe County, 6 Siemens SGT-800 turbines, 446 MW project, combined cycle, received August 27, 2026, pending."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=34.47,-101.30",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A Google Maps pin link at 34.47,-101.30. It marks the town named in the permit list, not a seen site, so accuracy is approximate."
+    }
+   ],
+   "tier": "high",
+   "checks": [],
+   "irp": false,
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "446.0",
+      "Number Of Engines": "6",
+      "Capacity Per Engine": "62"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The commission's list of issued and pending air permits for gas turbines of 20 megawatts or more, version 2026.10.7, sheet Pending Turbine Air Permits, row for permit 185180: Briscoe County Power Plant, Silverton, Briscoe County, 6 Siemens SGT-800 turbines of 62 MW each, 446 MW, combined cycle, received August 27, 2026, pending."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "August",
+       "sources": [
+        "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+       ]
+      }
+     ]
+    }
+   ],
+   "not_found": {
+    "Owner(s)": "The list gives only the plant name as the company. Other 446 MW county plants with six SGT-800 turbines in GEM (Bastrop, Bowie, Cherokee, Fannin) are owned by Fort Worth Power Core LLC, but no document found ties this one to that company.",
+    "Start year": "No source gives a start year."
+   },
+   "researcher_notes": "The commission's turbine list, sheet of pending permits, has permit 185180: Briscoe County Power Plant, Silverton, Briscoe County, six Siemens SGT-800 turbines of 62 MW each, 446 MW, combined cycle, received August 27, 2026. The batch already holds Black Mountain Briscoe power station, a 495 MW combined cycle request in the same county found in the grid queue, and this may be the same project under another name. The sizes and company differ, so the two are kept apart until a person confirms. The point is the town of Silverton, approximate.",
+   "action": "Create the Briscoe County Power Plant with the unit row below, after checking it against Black Mountain Briscoe power station.",
+   "record_id": "us-tx:new:briscoe-county-power-plant"
+  },
+  {
+   "plant_name": "SpaceX Bastrop power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Bastrop",
+    "City": "Bastrop",
+    "Latitude": "30.11",
+    "Longitude": "-97.32",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Space Exploration Technologies Corp [100%]",
+    "Notes": "TCEQ air permit 185366 pending. Regulated entity number not found."
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=30.11,-97.32"
+    ],
+    "Owners Data Source": [
+     "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+    ],
+    "links": [
+     "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The commission's list of issued and pending air permits for gas turbines of 20 megawatts or more, version 2026.10.7, sheet Pending Turbine Air Permits, row for permit 185366: Space Exploration Technologies Corp, Bastrop, Bastrop County, 4 GE Veronova LM2500 turbines, 149 MW project, simple cycle, received September 16, 2026, pending."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=30.11,-97.32",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A Google Maps pin link at 30.11,-97.32. It marks the town named in the permit list, not a seen site, so accuracy is approximate."
+    }
+   ],
+   "tier": "high",
+   "checks": [],
+   "irp": false,
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "149.0",
+      "Number Of Engines": "4",
+      "Capacity Per Engine": "37.16"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The commission's list of issued and pending air permits for gas turbines of 20 megawatts or more, version 2026.10.7, sheet Pending Turbine Air Permits, row for permit 185366: Space Exploration Technologies Corp, Bastrop, Bastrop County, 4 GE Veronova LM2500 turbines of 37.16 MW each, 149 MW, simple cycle, received September 16, 2026, pending."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "September",
+       "sources": [
+        "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+       ]
+      }
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "No source gives a start year.",
+    "Captive industry use": "The list does not say what the power serves, so the captive fields are left blank."
+   },
+   "researcher_notes": "The commission's turbine list, sheet of pending permits, has permit 185366: Space Exploration Technologies Corp, Bastrop, Bastrop County, four GE Veronova LM2500 turbines of 37.16 MW each, 149 MW, simple cycle, received September 16, 2026. GEM has SpaceX power station Cameron (cancelled) and the batch has the Brownsville Starbase plant, but no Bastrop plant. The entity exists in the entity system. The point is the city of Bastrop, approximate.",
+   "action": "Create the SpaceX Bastrop power station with the unit row below.",
+   "record_id": "us-tx:new:spacex-bastrop-power-station"
+  },
+  {
+   "plant_name": "Fort Worth Power Core Tarrant County power plant",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Tarrant",
+    "City": "Fort Worth",
+    "Latitude": "32.76",
+    "Longitude": "-97.33",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Fort Worth Power Core LLC [100%]",
+    "Notes": "TCEQ air permits 176759, 177232 and 177533."
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=32.76,-97.33"
+    ],
+    "Owners Data Source": [
+     "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+    ],
+    "links": [
+     "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The commission's list of issued and pending air permits for gas turbines of 20 megawatts or more, version 2026.10.7, sheet Issued Turbine Air Permits, row for permit 176759: Fort Worth Power Core LLC, Fort Worth, Tarrant County, 1 Siemens SGT-800 turbine of 62 MW, issued July 15, 2024."
+    },
+    {
+     "url": "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The commission's list of issued and pending air permits for gas turbines of 20 megawatts or more, version 2026.10.7, sheet Issued Turbine Air Permits, row for permit 177232: Fort Worth Power Core LLC, Fort Worth, Tarrant County, 1 SGT-800 turbine of 62 MW, issued August 19, 2024."
+    },
+    {
+     "url": "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The commission's list of issued and pending air permits for gas turbines of 20 megawatts or more, version 2026.10.7, sheet Issued Turbine Air Permits, row for permit 177533: Fort Worth Power Core LLC, Fort Worth, Tarrant County, 1 SGT-800 turbine of 62 MW, issued September 19, 2024."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=32.76,-97.33",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A Google Maps pin link at 32.76,-97.33. It marks the town named in the permit list, not a seen site, so accuracy is approximate."
+    }
+   ],
+   "tier": "high",
+   "checks": [],
+   "irp": false,
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "62.0",
+      "Number Of Engines": "1",
+      "Capacity Per Engine": "62"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The commission's list of issued and pending air permits for gas turbines of 20 megawatts or more, version 2026.10.7, sheet Issued Turbine Air Permits, row for permit 176759: Fort Worth Power Core LLC, Fort Worth, Tarrant County, 1 Siemens SGT-800 turbine of 62 MW, combined cycle, received June 25, 2024, issued July 15, 2024."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2024",
+       "period": "July",
+       "sources": [
+        "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+       ]
+      }
+     ]
+    },
+    {
+     "unit_name": "2",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "62.0",
+      "Number Of Engines": "1",
+      "Capacity Per Engine": "62"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The commission's list of issued and pending air permits for gas turbines of 20 megawatts or more, version 2026.10.7, sheet Issued Turbine Air Permits, row for permit 177232: Fort Worth Power Core LLC, Fort Worth, Tarrant County, 1 SGT-800 turbine of 62 MW, simple cycle, received August 15, 2024, issued August 19, 2024."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2024",
+       "period": "August",
+       "sources": [
+        "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+       ]
+      }
+     ]
+    },
+    {
+     "unit_name": "3",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "62.0",
+      "Number Of Engines": "1",
+      "Capacity Per Engine": "62"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The commission's list of issued and pending air permits for gas turbines of 20 megawatts or more, version 2026.10.7, sheet Issued Turbine Air Permits, row for permit 177533: Fort Worth Power Core LLC, Fort Worth, Tarrant County, 1 SGT-800 turbine of 62 MW, simple cycle, received September 13, 2024, issued September 19, 2024."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2024",
+       "period": "September",
+       "sources": [
+        "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+       ]
+      }
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "No source gives a start year.",
+    "Location accuracy": "Only the city is named, so the point is approximate."
+   },
+   "researcher_notes": "The commission's turbine list, sheet of issued permits, has three permits for Fort Worth Power Core LLC at Fort Worth in Tarrant County, each for one Siemens SGT-800 turbine of 62 MW: 176759 (combined cycle, issued July 15, 2024), 177232 (simple cycle, issued August 19, 2024) and 177533 (simple cycle, issued September 19, 2024). The list does not say whether the three turbines share one site, so they are entered as three units of one plant, 186 MW in all. GEM has other Fort Worth Power Core county plants (Bastrop, Bell, Hale, Jack and others) but none in Tarrant County. The permits are from 2024 and no source shows whether the units were built, so a person should look for a built plant. The point is the city of Fort Worth, approximate.",
+   "action": "Create the Fort Worth Power Core Tarrant County power plant with the three unit rows below after checking whether the turbines were built.",
+   "record_id": "us-tx:new:fort-worth-power-core-tarrant-county-power-plant"
+  }
+ ],
+ "newunits": [],
+ "monitor": [],
+ "qa": [
+  {
+   "gem_plant_id": "L100001047825",
+   "plant_name": "Wolf Hollow III power station",
+   "concern_type": "Status",
+   "question": "Is Wolf Hollow III still alive, given a permit issued in December 2025 after the owner reportedly withdrew in March 2025?",
+   "finding": "TCEQ's agenda backup shows the contested case record for permit 175173 reached the State Office of Administrative Hearings in April 2025, and the turbine list shows the permit issued on December 19, 2025. The plant brief cites a March 2025 Public Utility Commission letter saying Constellation withdrew the project.",
+   "recommendation": "Keep the status as it is and add the permit issue date to Status Detail. Ask the project manager whether Wolf Hollow II Power LLC still plans to build, and change status only if a second document agrees.",
+   "researcher_notes": "The agenda backup is at https://www.tceq.texas.gov/downloads/agency/decisions/agendas/soah/2024-1918-air-tabc.pdf. The turbine list row for permit 175173 is on the sheet of issued permits.",
+   "refs": [
+    "https://www.tceq.texas.gov/downloads/agency/decisions/agendas/soah/2024-1918-air-tabc.pdf",
+    "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.tceq.texas.gov/downloads/agency/decisions/agendas/soah/2024-1918-air-tabc.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The agenda backup names Wolf Hollow II Power, LLC, permit 175173 and SOAH docket 582-25-15485."
+    },
+    {
+     "url": "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The commission's list of issued and pending air permits for gas turbines of 20 megawatts or more, version 2026.10.7, sheet Issued Turbine Air Permits, row for permit 175173: Wolf Hollow II Power, LLC, 8 GE Model 6B turbines, 352 MW, issued December 19, 2025."
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "",
+   "plant_name": "Graphic Packaging International Waco Mill",
+   "concern_type": "new_plant_scope",
+   "question": "Does the gas turbine at the Graphic Packaging Waco paperboard mill belong in the tracker, and what is its electric size?",
+   "finding": "The commission's turbine list shows permit 171518 issued July 27, 2023 to Graphic Packaging International at Waco for one GE LM6PC Sprint turbine in combined cycle with a listed output of 129.3 MW, which is too high for that turbine. The company says its Waco mill, which first made paperboard in October 2025, uses a gas turbine to make its own electricity and steam.",
+   "recommendation": "Find the turbine's electric rating in the mill's air permit or a company release, then add the cogeneration unit as operating if it is at least 50 MW, or leave it out if it is smaller.",
+   "researcher_notes": "The turbine list row is on the sheet of issued permits. GEM has only the Graphic Packaging Texarkana mill plant. The turbine list figure was not accepted as capacity.",
+   "refs": [
+    "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The commission's list of issued and pending air permits for gas turbines of 20 megawatts or more, version 2026.10.7, sheet Issued Turbine Air Permits, row for permit 171518: Graphic Packaging International, Waco, McLennan County, 1 GE LM6PC Sprint turbine, combined cycle, 129.3 MW listed, issued July 27, 2023."
+    }
+   ]
+  }
+ ],
+ "plant_findings": [
+  {
+   "gem_plant_id": "L100001048153",
+   "plant_name": "Lone Star Power Station - San Jacinto",
+   "unit_name": "",
+   "field": "Local area (taluk, county)",
+   "value": "Liberty",
+   "gem_value": "San Jacinto",
+   "url": "https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/177473-napd-english.pdf",
+   "where": "Page 1, first paragraph of the notice: the station is 0.5 miles east of U.S. 59 North and Sylvester Road, Cleveland, Liberty County, Texas 77327.",
+   "doc": "TCEQ notice of application and preliminary decision for permits 177473 and N316, Entergy Texas, Inc.",
+   "verification": {
+    "url": "https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/177473-napd-english.pdf",
+    "ok": true,
+    "contains_value": true,
+    "name_found": true,
+    "note": "The commission's notice says the Lone Star Power Station is at Cleveland, Liberty County, Texas 77327, application submitted September 9, 2024."
+   }
+  },
+  {
+   "gem_plant_id": "L100001048153",
+   "plant_name": "Lone Star Power Station - San Jacinto",
+   "unit_name": "1",
+   "field": "Status Detail",
+   "value": "TCEQ issued air permit 177473 and nonattainment permit N316 to Entergy Texas on March 17, 2025 for one Mitsubishi 501JAC simple cycle turbine of 460 MW at Cleveland, Liberty County.",
+   "gem_value": "",
+   "url": "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx",
+   "where": "Sheet of issued permits, row for permit 177473: Entergy Texas, Inc., Cleveland, Liberty, Mitsubishi MHI 501JAC, 1 turbine, 460 MW, simple cycle, N316, received September 9, 2024, issued March 17, 2025.",
+   "doc": "TCEQ list of issued gas turbine air permits, version 2026.10.7",
+   "verification": {
+    "url": "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx",
+    "ok": true,
+    "contains_value": true,
+    "name_found": true,
+    "note": "The turbine list row for permit 177473 shows Entergy Texas, Inc., Cleveland, Liberty County, one Mitsubishi MHI 501JAC turbine of 460 MW, issued March 17, 2025."
+   }
+  },
+  {
+   "gem_plant_id": "L100000401982",
+   "plant_name": "Elk Station power plant",
+   "unit_name": "ELK4",
+   "field": "Status Detail",
+   "value": "TCEQ issued permit 109148 with its PSD and greenhouse gas amendments to Golden Spread Electric Cooperative on August 14, 2025, authorizing a new gas turbine, Unit 4, at the Antelope Elk Energy Center in Hale County.",
+   "gem_value": "",
+   "url": "https://cdxoarapps.epa.gov/oar-rblc/api/rblc/ed416bdc-3b9a-f011-b4cb-001dd80ea8c8",
+   "where": "The record for Antelope Elk Energy Center lists permit 109148, PSD1358M2, GHG41M2, issued 8/14/2025, and describes the project as a new gas turbine (Unit 4).",
+   "doc": "EPA RACT/BACT/LAER Clearinghouse record for Antelope Elk Energy Center",
+   "verification": {
+    "url": "https://cdxoarapps.epa.gov/oar-rblc/api/rblc/ed416bdc-3b9a-f011-b4cb-001dd80ea8c8",
+    "ok": true,
+    "contains_value": true,
+    "name_found": true,
+    "note": "The Clearinghouse record for Antelope Elk Energy Center shows permit 109148, PSD1358M2, GHG41M2, issued 8/14/2025, for a new gas turbine, Unit 4."
+   }
+  },
+  {
+   "gem_plant_id": "L100001043024",
+   "plant_name": "Jack County Generation 3 power station",
+   "unit_name": "1",
+   "field": "Capacity (MW)",
+   "value": "540.6",
+   "gem_value": "660.0",
+   "url": "https://cdxoarapps.epa.gov/oar-rblc/api/rblc/567d13af-3b9a-f011-b4cb-001dd803ce1e",
+   "where": "The record for Jack County Generation Facility lists three Siemens V84.3a simple cycle turbines of 180.2 MW each, issued 12/27/2024, with a limit of 2,500 hours a year.",
+   "doc": "EPA RACT/BACT/LAER Clearinghouse record for Jack County Generation Facility",
+   "verification": {
+    "url": "https://cdxoarapps.epa.gov/oar-rblc/api/rblc/567d13af-3b9a-f011-b4cb-001dd803ce1e",
+    "ok": true,
+    "contains_value": true,
+    "name_found": true,
+    "note": "The Clearinghouse record shows three Siemens V84.3a turbines at 180.2 MW each (540.6 MW) issued 12/27/2024 for Jack County Power LLC."
+   }
+  },
+  {
+   "gem_plant_id": "L100001043024",
+   "plant_name": "Jack County Generation 3 power station",
+   "unit_name": "1",
+   "field": "Status Detail",
+   "value": "TCEQ issued permit PSDTX1640 and greenhouse gas permit GHGPSDTX240 on December 27, 2024 for three Siemens V84.3a simple cycle turbines of 180.2 MW each near Bridgeport.",
+   "gem_value": "",
+   "url": "https://cdxoarapps.epa.gov/oar-rblc/api/rblc/567d13af-3b9a-f011-b4cb-001dd803ce1e",
+   "where": "Same record: permit numbers PSDTX1640 and GHGPSDTX240, issuance date 12/27/2024, owner Jack County Power LLC.",
+   "doc": "EPA RACT/BACT/LAER Clearinghouse record for Jack County Generation Facility",
+   "verification": {
+    "url": "https://cdxoarapps.epa.gov/oar-rblc/api/rblc/567d13af-3b9a-f011-b4cb-001dd803ce1e",
+    "ok": true,
+    "contains_value": true,
+    "name_found": true,
+    "note": "The Clearinghouse record shows permits PSDTX1640 and GHGPSDTX240 issued 12/27/2024."
+   }
+  },
+  {
+   "gem_plant_id": "L100000401560",
+   "plant_name": "Freestone energy center",
+   "unit_name": "5",
+   "field": "Equipment Manufacturer/Model",
+   "value": "GE Vernova: 7FA.05",
+   "gem_value": "not found",
+   "url": "https://cdxoarapps.epa.gov/oar-rblc/api/rblc/464ff8f1-3a9a-f011-b4cb-001dd803cc1e",
+   "where": "The record for Freestone Peakers Plant lists permit 173582, PSDTX1626, GHGPSDTX233 issued 6/13/2024 for two General Electric 7FA.05 simple cycle turbines of 221 MW each.",
+   "doc": "EPA RACT/BACT/LAER Clearinghouse record for Freestone Peakers Plant",
+   "verification": {
+    "url": "https://cdxoarapps.epa.gov/oar-rblc/api/rblc/464ff8f1-3a9a-f011-b4cb-001dd803cc1e",
+    "ok": true,
+    "contains_value": true,
+    "name_found": true,
+    "note": "The Clearinghouse record shows two General Electric 7FA.05 simple cycle turbines at the Freestone Peakers Plant, permit 173582."
+   }
+  },
+  {
+   "gem_plant_id": "L100000401560",
+   "plant_name": "Freestone energy center",
+   "unit_name": "6",
+   "field": "Equipment Manufacturer/Model",
+   "value": "GE Vernova: 7FA.05",
+   "gem_value": "not found",
+   "url": "https://cdxoarapps.epa.gov/oar-rblc/api/rblc/464ff8f1-3a9a-f011-b4cb-001dd803cc1e",
+   "where": "The record for Freestone Peakers Plant lists permit 173582, PSDTX1626, GHGPSDTX233 issued 6/13/2024 for two General Electric 7FA.05 simple cycle turbines of 221 MW each.",
+   "doc": "EPA RACT/BACT/LAER Clearinghouse record for Freestone Peakers Plant",
+   "verification": {
+    "url": "https://cdxoarapps.epa.gov/oar-rblc/api/rblc/464ff8f1-3a9a-f011-b4cb-001dd803cc1e",
+    "ok": true,
+    "contains_value": true,
+    "name_found": true,
+    "note": "The Clearinghouse record shows two General Electric 7FA.05 simple cycle turbines at the Freestone Peakers Plant, permit 173582."
+   }
+  },
+  {
+   "gem_plant_id": "L100000402145",
+   "plant_name": "Greens Bayou power station",
+   "unit_name": "1",
+   "field": "Capacity (MW)",
+   "value": "435",
+   "gem_value": "456.0",
+   "url": "https://cdxoarapps.epa.gov/oar-rblc/api/rblc/4faef313-3c9a-f011-b4cb-001dd803ca8e",
+   "where": "The record for Greens Bayou Electric Generating Station lists permit N308, PSDTX1616, GHGTXPSD230 issued 6/22/2023 for NRG Greens Bayou 6 LLC and a capacity of 435.0 MW.",
+   "doc": "EPA RACT/BACT/LAER Clearinghouse record for Greens Bayou Electric Generating Station",
+   "verification": {
+    "url": "https://cdxoarapps.epa.gov/oar-rblc/api/rblc/4faef313-3c9a-f011-b4cb-001dd803ca8e",
+    "ok": true,
+    "contains_value": true,
+    "name_found": true,
+    "note": "The Clearinghouse record shows NRG Greens Bayou 6 LLC, 435.0 MW, permits N308 and PSDTX1616 issued 6/22/2023."
+   }
+  },
+  {
+   "gem_plant_id": "L100001048045",
+   "plant_name": "Fermi America Project Matador power station",
+   "unit_name": "",
+   "field": "Status Detail",
+   "value": "On February 25, 2026 the TCEQ commissioners denied all hearing requests and voted to issue air permit 181009, PSDTX1670 and GHGPSDTX254 to Fermi Equipment Holdco for the natural gas fired power plant serving the data center campus northeast of Amarillo in Carson County.",
+   "gem_value": "",
+   "url": "https://www.tceq.texas.gov/downloads/agency/decisions/agendas/2026/260225-mrk.pdf",
+   "where": "Item 3, Docket No. 2025-1898-AIR: deny all hearing requests and requests for reconsideration, issue Permit Nos. 181009, PSDTX1670, and GHGPSDTX254 to Fermi Equipment Holdco, LLC; BP/CG, all agree.",
+   "doc": "TCEQ commissioners' agenda of February 25, 2026",
+   "verification": {
+    "url": "https://www.tceq.texas.gov/downloads/agency/decisions/agendas/2026/260225-mrk.pdf",
+    "ok": true,
+    "contains_value": true,
+    "name_found": true,
+    "note": "The commission's agenda of February 25, 2026, Item 3, records the vote to issue permits 181009, PSDTX1670 and GHGPSDTX254 to Fermi Equipment Holdco, LLC."
+   }
+  },
+  {
+   "gem_plant_id": "L100001080706",
+   "plant_name": "NRG Wolf Bone Energy Center",
+   "unit_name": "",
+   "field": "Status Detail",
+   "value": "The TCEQ turbine list shows air permit 181059 issued to NRG for the Wolf Bone Energy Center at Pecos, Reeves County, on August 5, 2026 (two GE 7HA.02 turbines, 1,180 MW). EPA's permit hub lists the PSD permit PSDTX1676 and greenhouse gas permit GHGPSDTX257 as submitted to EPA on August 6, 2026.",
+   "gem_value": "",
+   "url": "https://permitsearch.epa.gov/oms-permit-hub/api/permitDetails/1faf2398-9691-f111-ab0e-001dd808b46c",
+   "where": "The permit hub record gives permit numbers 181059, PSDTX1676 and GHGPSDTX257, facility NRG Wolf Bone Energy Center, submittal date 8/6/2026; the turbine list row for 181059 gives the issue date.",
+   "doc": "EPA permit hub record for NRG Wolf Bone Energy Center, and the TCEQ turbine list",
+   "verification": {
+    "url": "https://permitsearch.epa.gov/oms-permit-hub/api/permitDetails/1faf2398-9691-f111-ab0e-001dd808b46c",
+    "ok": true,
+    "contains_value": true,
+    "name_found": true,
+    "note": "The permit hub record names NRG Wolf Bone Energy Center with permits 181059, PSDTX1676 and GHGPSDTX257, submitted August 6, 2026."
+   }
+  },
+  {
+   "gem_plant_id": "L100001047825",
+   "plant_name": "Wolf Hollow III power station",
+   "unit_name": "1",
+   "field": "Status Detail",
+   "value": "TCEQ's list shows air permit 175173 issued on December 19, 2025 to Wolf Hollow II Power LLC for eight GE 6B turbines, 352 MW, after a contested case at the State Office of Administrative Hearings (docket 582-25-15485, record sent April 17, 2025).",
+   "gem_value": "",
+   "url": "https://www.tceq.texas.gov/downloads/agency/decisions/agendas/soah/2024-1918-air-tabc.pdf",
+   "where": "The agenda backup for docket 2024-1918-AIR names Wolf Hollow II Power, LLC, permits 175173 and PSDTX1636, SOAH docket 582-25-15485; the turbine list row for 175173 gives the issue date.",
+   "doc": "TCEQ commissioners' agenda backup for docket 2024-1918-AIR and the TCEQ turbine list",
+   "verification": {
+    "url": "https://www.tceq.texas.gov/downloads/agency/decisions/agendas/soah/2024-1918-air-tabc.pdf",
+    "ok": true,
+    "contains_value": true,
+    "name_found": true,
+    "note": "The agenda backup names Wolf Hollow II Power, LLC, permit 175173, SOAH docket 582-25-15485."
+   }
+  },
+  {
+   "gem_plant_id": "L100000402497",
+   "plant_name": "Motiva Enterprises Port Arthur Refinery power station",
+   "unit_name": "Expansion",
+   "field": "Status Detail",
+   "value": "On June 3, 2026 the TCEQ commissioners denied all hearing requests and voted to issue air permit 175017, PSDTX1632 and GHGPSDTX236 to Motiva Enterprises for a new natural gas turbine cogeneration unit at the Port Arthur Refinery.",
+   "gem_value": "",
+   "url": "https://www.tceq.texas.gov/downloads/agency/decisions/agendas/2026/260603-mrk.pdf",
+   "where": "Item 3, Docket No. 2026-0468-AIR: deny all hearing requests, adopt the response to comments, issue the permit to Motiva Enterprises LLC; BP/CG all agree.",
+   "doc": "TCEQ commissioners' agenda of June 3, 2026",
+   "verification": {
+    "url": "https://www.tceq.texas.gov/downloads/agency/decisions/agendas/2026/260603-mrk.pdf",
+    "ok": true,
+    "contains_value": true,
+    "name_found": true,
+    "note": "The agenda of June 3, 2026, Item 3, records the vote to issue permits 175017, PSDTX1632 and GHGPSDTX236 to Motiva Enterprises LLC for a cogeneration unit of natural gas turbines at Port Arthur."
+   }
+  },
+  {
+   "gem_plant_id": "L100001023653",
+   "plant_name": "Legend power station",
+   "unit_name": "1",
+   "field": "Status Detail",
+   "value": "TCEQ's list shows air permit 176191 (PSDTX1638, GHGPSDTX239) issued to Entergy Texas on April 24, 2025 for one Mitsubishi 501JAC combined cycle turbine of 750 MW at Port Arthur.",
+   "gem_value": "",
+   "url": "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx",
+   "where": "Sheet of issued permits, row for permit 176191: Entergy Texas, Inc., Port Arthur, Jefferson, Mitsubishi MHI501JAC, 1 turbine, 750 MW, combined cycle, issued April 24, 2025.",
+   "doc": "TCEQ list of issued gas turbine air permits, version 2026.10.7",
+   "verification": {
+    "url": "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx",
+    "ok": true,
+    "contains_value": true,
+    "name_found": true,
+    "note": "The turbine list row for permit 176191 shows Entergy Texas, Inc., Port Arthur, one Mitsubishi MHI501JAC of 750 MW, combined cycle, issued April 24, 2025."
+   }
+  }
+ ],
+ "coverage": {
+  "sources": {
+   "epa-rblc": {
+    "status": "searched",
+    "how": "The old Clearinghouse address is gone. Found the current Clearinghouse at cdxoarapps.epa.gov/oar-rblc, read its Angular program files to find the search service, and searched Texas for every large turbine code (15.xxx), engine code (17.xxx), 19.700 and 19.800, saving each result.",
+    "found": "Seven Texas turbine entries since 2022, all TCEQ permits: Antelope Elk, Lone Star, Jack County, Freestone Peakers, Greens Bayou, Orange County and the Port Arthur LNG export turbines (mechanical drive, excluded). Engine codes gave only emergency generators and a Dallas turbine test cell. Used for 6 plant findings. No new plants.",
+    "read": [
+     "https://cdxoarapps.epa.gov/oar-rblc/",
+     "https://cdxoarapps.epa.gov/oar-rblc/api/rblc/search"
+    ],
+    "date": "2026-12-18"
+   },
+   "epa-region6-permits": {
+    "status": "searched",
+    "how": "Read EPA's permit hub service, the operating permit timeline for Texas, and ran web searches for Region 6 PSD comment letters, regulations.gov and Federal Register notices for Texas gas plants.",
+    "found": "The permit hub holds one Texas permit, the NRG Wolf Bone Energy Center. The Title V timeline lists first-time operating permits for Lone Star (O4888), Legend (O4887), Kerrville Rock Island (O4911) and Mustang Power Generation (O4916). No Region 6 comment letters found for gas or data center plants. An Environmental Integrity Project notice of intent from July 2026 on Vantage and VoltaGrid data center gas plants in San Antonio is an unread lead.",
+    "read": [
+     "https://permitsearch.epa.gov/oms-permit-hub/api/permitDetails/1faf2398-9691-f111-ab0e-001dd808b46c",
+     "https://www.epa.gov/caa-permitting/operating-permit-timeline-texas"
+    ],
+    "date": "2026-12-18"
+   },
+   "soah-dockets": {
+    "status": "searched",
+    "how": "The State Office of Administrative Hearings search hands off to a court records site that refused plain downloads (error 403). Read instead the TCEQ commissioners' agenda backup and all 20 live 2026 agendas through June (static files on the commission's site, which opened today).",
+    "found": "Wolf Hollow II (SOAH 582-25-15485), SL Energy Lexington (2025-1310-AIR), the Fermi permit vote on February 25, 2026 and the Motiva cogeneration vote on June 3, 2026. Used for 3 plant findings and 1 question.",
+    "read": [
+     "https://www.tceq.texas.gov/downloads/agency/decisions/agendas/2026/260225-mrk.pdf",
+     "https://www.tceq.texas.gov/downloads/agency/decisions/agendas/2026/260603-mrk.pdf",
+     "https://www.tceq.texas.gov/downloads/agency/decisions/agendas/soah/2024-1918-air-tabc.pdf"
+    ],
+    "date": "2026-12-18"
+   },
+   "epa-echo-air": {
+    "status": "searched",
+    "how": "Downloaded the Clearinghouse's national air facility file (ICIS-Air) and read the Texas power rows. The ECHO search service answers with an error for searches that match nothing.",
+    "found": "429 Texas power facilities, all marked operating or closed. The file has no planned or under construction status and no permit numbers, and the closed flags are unreliable. No findings.",
+    "read": [
+     "https://echo.epa.gov/files/echodownloads/ICIS-AIR_downloads.zip"
+    ],
+    "date": "2026-12-18"
+   }
+  },
+  "queues": {},
+  "ids_followup": {},
+  "data_centers": {},
+  "irp_plans": {},
+  "dedup": {
+   "us-tx:new:propetro-tarzan-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Checked the export for GEM plants in Martin County and for a ProPetro owner. None found. No batch record has permit 184641."
+   },
+   "us-tx:new:east-pembrook-mobile-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Checked GEM plants in Reagan County and the Accelerated Mobile Power plant in Upton County, Pembrook Gas Plant Mobile Power Station (L100001048093, permit 179297). That plant is a different permit in a different county. No batch record has permit 180294."
+   },
+   "us-tx:new:frontiergen-george-west-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Checked GEM plants in Live Oak County and for a Frontiergen owner. None. The sister permit 185198 at Mathis in San Patricio County is a different site already in GEM."
+   },
+   "us-tx:new:briscoe-county-power-plant": {
+    "decision": "not_a_duplicate",
+    "evidence": "Checked GEM plants in Briscoe County (none) and the batch records: Black Mountain Briscoe power station (staged add, 495 MW combined cycle, ERCOT request 29INR0397) may be the same project but sizes and company differ. Kept as a separate add for a person to confirm."
+   },
+   "us-tx:new:spacex-bastrop-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Checked GEM plants in Bastrop County: Bastrop energy center, Bastrop County Power Plant and Pacifico CCK Energy 1 belong to other owners and sites. SpaceX plants in GEM and the batch are in Cameron County and Brownsville."
+   },
+   "us-tx:new:fort-worth-power-core-tarrant-county-power-plant": {
+    "decision": "not_a_duplicate",
+    "evidence": "Checked GEM plants in Tarrant County (Handley only, a different owner and site) and the batch records by permit number 176759, 177232 and 177533. None found."
+   }
+  }
+ },
+ "source_log": [
+  {
+   "url": "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx",
+   "used_for": [
+    "research"
+   ],
+   "outcome": "verified",
+   "note": "Static file, readable today."
+  },
+  {
+   "url": "https://www2.tceq.texas.gov/pircs/index.cfm",
+   "used_for": [
+    "information request"
+   ],
+   "outcome": "failed",
+   "note": "Answered error 522 on December 18, 2026."
+  },
+  {
+   "url": "https://www.epa.gov/caa-permitting/operating-permit-timeline-texas",
+   "used_for": [
+    "research"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy read."
+  }
+ ]
+}

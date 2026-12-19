@@ -1,0 +1,185 @@
+{
+ "meta": {
+  "plant_id": "L100001023653",
+  "plant_name": "Legend power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T10:49:04-05:00",
+  "done": true,
+  "urls_attempted": 6,
+  "urls_verified": 5
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001028303",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "construction",
+     "refs": [
+      "https://www.entergy.com/news/entergy-texas-breaks-ground-legend-and-lone-star",
+      "https://gov.texas.gov/news/post/governor-abbott-celebrates-groundbreaking-of-two-new-power-stations-in-southeast-texas"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.entergy.com/news/entergy-texas-breaks-ground-legend-and-lone-star",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://gov.texas.gov/news/post/governor-abbott-celebrates-groundbreaking-of-two-new-power-stations-in-southeast-texas",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Status:\n- The Entergy release at https://www.entergy.com/news/entergy-texas-breaks-ground-legend-and-lone-star (April 9, 2026) says leaders 'joined Texas Governor Greg Abbott ... to break ground on Legend and Lone Star power stations' and that both are expected to begin serving customers in 2028.\n- The Governor's release at https://gov.texas.gov/news/post/governor-abbott-celebrates-groundbreaking-of-two-new-power-stations-in-southeast-texas (April 9, 2026) says he 'celebrated the groundbreaking of the Entergy Legend and Lone Star power stations'. These are two separate publishers.\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx still shows generator LEG on the Planned sheet with status 'Regulatory approvals pending. Not under construction' and a July 2028 start. That table is likely behind the news. The Sierra Club list was not used.\n- The status stays construction. This also replaces the dead Texas Commission on Environmental Quality link in the Status Data Source box.",
+     "milestones": [
+      {
+       "status": "construction",
+       "year": 2026,
+       "period": "April",
+       "sources": [
+        "https://www.entergy.com/news/entergy-texas-breaks-ground-legend-and-lone-star",
+        "https://gov.texas.gov/news/post/governor-abbott-celebrates-groundbreaking-of-two-new-power-stations-in-southeast-texas"
+       ],
+       "note": "Entergy release and Governor's release, both dated April 9, 2026, report the groundbreaking for Legend and Lone Star in Port Arthur."
+      }
+     ]
+    },
+    "Status Detail": {
+     "value": "April 9, 2026: Entergy Texas broke ground on the Legend power station in Port Arthur with Governor Greg Abbott. Operation is expected in 2028.",
+     "refs": [
+      "https://www.entergy.com/news/entergy-texas-breaks-ground-legend-and-lone-star",
+      "https://gov.texas.gov/news/post/governor-abbott-celebrates-groundbreaking-of-two-new-power-stations-in-southeast-texas"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.entergy.com/news/entergy-texas-breaks-ground-legend-and-lone-star",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://gov.texas.gov/news/post/governor-abbott-celebrates-groundbreaking-of-two-new-power-stations-in-southeast-texas",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status Detail line:\n- Sources are the Entergy release at https://www.entergy.com/news/entergy-texas-breaks-ground-legend-and-lone-star and the Governor's release at https://gov.texas.gov/news/post/governor-abbott-celebrates-groundbreaking-of-two-new-power-stations-in-southeast-texas, both dated April 9, 2026.\n- This clears the undated construction step in the validation report."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.entergytexas.com/stepahead/dispatchable-power"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.entergytexas.com/stepahead/dispatchable-power",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power:\n- The Entergy Texas page at https://www.entergytexas.com/stepahead/dispatchable-power calls Legend and Lone Star '24/7 dispatchable power generation resources' and Legend 'a 754-megawatt combined cycle combustion turbine facility'.\n- That implies grid power and not backup use, but does not state it, so confidence is medium."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model replacement link"
+   ],
+   "notes": "The Mitsubishi M501JAC model in GEM could not be sourced again. No public page I found names the turbine for Legend. The old Texas Commission on Environmental Quality link is gone with no saved copy."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001028303",
+   "concern_type": "Capacity (MW)",
+   "question": "Should Legend capacity change from 750 MW to 754 MW?",
+   "finding": "Entergy says Legend is a '754-megawatt combined cycle combustion turbine facility' and the EIA-860M table for October 2026 lists generator LEG at 754.0 MW nameplate. GEM shows 750.0 MW.",
+   "recommendation": "Change capacity to 754 MW and cite the Entergy page.",
+   "note": "Entergy source: https://www.entergynewsroom.com/news/entergy-texas-proposes-new-power-plants-support-rapid-growth-in-southeast-texas/ and https://www.entergytexas.com/stepahead/dispatchable-power, sentence starting 'The Legend Power Station is a 754-megawatt'. EIA source: the Planned sheet of https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, plant 68053, generator LEG.",
+   "refs": [
+    "https://www.entergynewsroom.com/news/entergy-texas-proposes-new-power-plants-support-rapid-growth-in-southeast-texas/",
+    "https://www.entergytexas.com/stepahead/dispatchable-power",
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {
+    "Capacity (MW)": "754"
+   }
+  },
+  {
+   "gem_unit_id": "G100001028303",
+   "concern_type": "Equipment Manufacturer/Model",
+   "question": "Can anyone find a page that names Legend's turbine as the Mitsubishi M501JAC?",
+   "finding": "GEM shows Mitsubishi Heavy Industries 501JAC. The only source in the Status and Equipment boxes is a dead Texas Commission on Environmental Quality link with no saved copy. Entergy pages say 'hydrogen-capable combustion turbine' without a model.",
+   "recommendation": "Keep the value. Look for the air permit application on the commission records site when it returns after its December 10, 2026 cyber incident.",
+   "note": "I searched Entergy releases, the Mitsubishi July 2026 partnership release at https://www.mhi.com/news/26071502.html (it names M501JAC for Entergy in general, not for Legend), and trade press. The Orange County plant uses M501JAC but that does not prove Legend does.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.entergy.com/news/entergy-texas-breaks-ground-legend-and-lone-star",
+   "used_for": [
+    "Status",
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://gov.texas.gov/news/post/governor-abbott-celebrates-groundbreaking-of-two-new-power-stations-in-southeast-texas",
+   "used_for": [
+    "Status",
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.entergytexas.com/stepahead/dispatchable-power",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.entergynewsroom.com/news/entergy-texas-proposes-new-power-plants-support-rapid-growth-in-southeast-texas/",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Excel file. Plant 68053, generator LEG, Planned sheet, status L, planned 7/2028, 754.0 MW."
+  },
+  {
+   "url": "https://www.mhi.com/news/26071502.html",
+   "used_for": [
+    "Equipment Manufacturer/Model"
+   ],
+   "outcome": "not relevant",
+   "note": "Names M501JAC for Entergy generally, not Legend."
+  }
+ ]
+}

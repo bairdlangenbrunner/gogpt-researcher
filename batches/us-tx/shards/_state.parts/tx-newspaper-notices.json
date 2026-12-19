@@ -1,0 +1,2927 @@
+{
+ "meta": {
+  "task": "tx-newspaper-notices",
+  "model": "claude-sonnet-5-5",
+  "generated": "2026-12-18T15:00:00",
+  "done": true,
+  "urls_attempted": 0,
+  "urls_verified": 0,
+  "searched": [
+   "Searched the Texas Press Association public notice site by script for TCEQ air permit notices, 2025-01-01 to 2026-12-18.",
+   "Read a third-party tracker of Texas power plant air permits and compared every permit with the batch.",
+   "Read the nine gap dossiers for group A.",
+   "Searched the GEM export for Texas plants in Caldwell, Culberson, Hunt, Kaufman, Williamson and Ward counties and by owner and name.",
+   "Searched staged adds, watch items, plant shards and part files by permit number, owner and name.",
+   "Read the Central Registry open data rows on data.texas.gov for each registry number.",
+   "Read the tracker page txdatacenterwatch.com/power-plants.",
+   "Web searches for Prime, Prometheus Hyperscale, Nexus 8 and Nscale; the permit notice PDFs for these permits have no Wayback copy and the commission host is down.",
+   "Tried the PermitPulse permit pages by permit number; they returned a server error.",
+   "Read the PermitPulse page for Recycled Resources and the Austin.io overview.",
+   "Queried the five TCEQ Central Registry open data datasets on data.texas.gov for each applicant and permit number.",
+   "Ran web searches for the Kingsville Record, Caller-Times, King Ranch, county and SpaceX coverage of Recycled Resources; found only posts on X.",
+   "Checked Wayback for TCEQ notice PDFs for all permit numbers; no copies exist.",
+   "Read the Texas export, the permit harvest files and the Blue Energy shard.",
+   "Read the group C dossiers and the Texas Data Center Watch page.",
+   "Checked the GEM Texas export and the staged newplants, monitor and shard files by owner, county and permit number.",
+   "Tried TCEQ notice PDFs (nori, napd, pls) for seven permits live and in the Wayback Machine; none available.",
+   "Read the Caldwell County December 10, 2026 packet and the Aterio entry for Generate Caldwell.",
+   "Web searches on Entergy Legacy, American Energy II, Walker Ranch, TX Power Data, Solaris Midlothian and Green Hydrogen International.",
+   "Read the group D dossier of 13 listings and matched each by permit number, owner, county and site against staged records, part files and the export.",
+   "Queried the five Central Registry open data sets on data.texas.gov by permit number for every listing.",
+   "Searched the web for each applicant and site; found sizes only for the SpaceX permits.",
+   "Checked the Wayback Machine for TCEQ notice letters of nine permits; none archived."
+  ]
+ },
+ "newplants": [
+  {
+   "plant_name": "Prime Data Centers Caldwell County power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Caldwell",
+    "City": "Martindale",
+    "Other Name(s)": "AUS02 Facility; Prime Data Center AUS02",
+    "Latitude": "29.8433",
+    "Longitude": "-97.8433",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Prime Data Centers [100%]",
+    "Notes": "RN112504253\npermit 184914"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=29.8433,-97.8433"
+    ],
+    "Owners Data Source": [
+     "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112504253"
+    ],
+    "links": [
+     "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112504253"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112504253",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas Commission on Environmental Quality Central Registry open data, Central Registry row for RN112504253, regulated entity AUS02 FACILITY, county CALDWELL, location description from the intersection of TX-80 and TX-142 in Martindale, northwest on TX-80 for 2 miles, then FM 1984 for 1.3 miles; principal PRIME DATA CENTERS LLC; air permit 184914 listed as active from 2026-08-06; industry 221112 Fossil Fuel Electric Power Generation."
+    },
+    {
+     "url": "https://www.google.com/maps?q=29.8433,-97.8433",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Google Maps point at 29.8433, -97.8433, the center of Martindale; an approximate point, not the site."
+    },
+    {
+     "url": "https://txdatacenterwatch.com/power-plants/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Tracker page listing the new Texas power plant air permits; it carries this applicant and permit number. A lead site."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "August",
+     "sources": [
+      "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112504253"
+     ]
+    }
+   ],
+   "not_found": {
+    "Capacity (MW)": "Searched the registry row, the tracker page and press coverage; none gives megawatts.",
+    "Start year": "Searched the registry row, the tracker page and press coverage; none gives a start year."
+   },
+   "researcher_notes": "Central Registry row for RN112504253, regulated entity AUS02 FACILITY, county CALDWELL, location description from the intersection of TX-80 and TX-142 in Martindale, northwest on TX-80 for 2 miles, then FM 1984 for 1.3 miles; principal PRIME DATA CENTERS LLC; air permit 184914 listed as active from 2026-08-06; industry 221112 Fossil Fuel Electric Power Generation. The tracker txdatacenterwatch.com says permit 184914 is a standard permit for electric generating units, filed August 6, 2026 and issued November 20, 2026, and ties it to the Prime AUS01/AUS02 campus at 1395 Bob White Road, Lockhart, which a Texas Department of Licensing and Regulation project record names as the Prime Data Center AUS01 and AUS02 campus. Edged Energy has a separate staged plant near Martindale registered by EDC Austin LLC under permit 185697; Prime is a different company with its own registry number and location text, so they are treated as two sites. Permit 184914 is an issued air permit for the units (tracker) and the registry shows it active; no source says work has begun, so the status is pre-construction. The filing month is the month the registry says the applicant was affiliated with the site, which matches the tracker's filing date. Owner is the applicant the registry names; no parent company is named. Entity lookup found no existing entity for this exact applicant name unless noted. Capacity is blank because no source gives it.",
+   "action": "Create Prime Data Centers Caldwell County power station in Texas with the unit rows below. Add the Notes lines. Tick Captive Unit on each unit first, then choose data center and power use, because the project serves a data center.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "unknown",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112504253"
+      ],
+      "Status Data Source": [
+       "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112504253"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112504253"
+      ],
+      "Captive Data Source": [
+       "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112504253"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112504253",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Texas Commission on Environmental Quality Central Registry open data, Central Registry row for RN112504253, regulated entity AUS02 FACILITY, county CALDWELL, location description from the intersection of TX-80 and TX-142 in Martindale, northwest on TX-80 for 2 miles, then FM 1984 for 1.3 miles; principal PRIME DATA CENTERS LLC; air permit 184914 listed as active from 2026-08-06; industry 221112 Fossil Fuel Electric Power Generation."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "August",
+       "sources": [
+        "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112504253"
+       ]
+      }
+     ],
+     "not_found": {
+      "Capacity (MW)": "Searched the registry row, the tracker page and press coverage; none gives a generator count or megawatts for this permit.",
+      "Turbine/Engine Technology": "Searched the registry row, the tracker page and press coverage; none says whether the units are engines or turbines.",
+      "Start year": "Searched the registry row, the tracker page and press coverage; none gives a start year."
+     },
+     "researcher_notes": "The permit is a standard permit for electric generating units, permit 184914. The registry row says industry 221112, fossil fuel electric power generation, and the tracker names the applicant as a data center project. Fuel is entered as natural gas because the permit type covers gas fired units, but no document says the fuel outright, so a reviewer should confirm it. Capacity, engine type and start year are blank. The permit documents are only on the commission's Records Online system, which was down; that is a human wall."
+    }
+   ],
+   "record_id": "us-tx:new:prime-data-centers-caldwell-county-power-station"
+  },
+  {
+   "plant_name": "Prime Data Centers Culberson County power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Culberson",
+    "City": "Orla",
+    "Other Name(s)": "West of Pecos Facility",
+    "Latitude": "31.8226",
+    "Longitude": "-103.9174",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Prime Data Centers [100%]",
+    "Notes": "RN112563093\npermit 185945"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=31.8226,-103.9174"
+    ],
+    "Owners Data Source": [
+     "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112563093"
+    ],
+    "links": [
+     "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112563093"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112563093",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas Commission on Environmental Quality Central Registry open data, Central Registry row for RN112563093, regulated entity WEST OF PECOS FACILITY, county CULBERSON, from Orla west on RM 652 about 18.6 miles to FM 3541, south 3.9 miles, then FM 2185, west side of the road; principal PRIME DATA CENTERS LLC; air permit 185945 pending from 2026-11-16; industry 221112."
+    },
+    {
+     "url": "https://www.google.com/maps?q=31.8226,-103.9174",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Google Maps point at 31.8226, -103.9174, the center of Orla; an approximate point, not the site."
+    },
+    {
+     "url": "https://txdatacenterwatch.com/power-plants/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Tracker page listing the new Texas power plant air permits; it carries this applicant and permit number. A lead site."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "November",
+     "sources": [
+      "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112563093"
+     ]
+    }
+   ],
+   "not_found": {
+    "Capacity (MW)": "Searched the registry row, the tracker page and press coverage; none gives megawatts.",
+    "Start year": "Searched the registry row, the tracker page and press coverage; none gives a start year."
+   },
+   "researcher_notes": "Central Registry row for RN112563093, regulated entity WEST OF PECOS FACILITY, county CULBERSON, from Orla west on RM 652 about 18.6 miles to FM 3541, south 3.9 miles, then FM 2185, west side of the road; principal PRIME DATA CENTERS LLC; air permit 185945 pending from 2026-11-16; industry 221112. The point is the town of Orla, not the site, which is about 20 miles to the west and south. The search of GEM found a pair of Pecos plants in Reeves County that the harvest matched by name only; they are a different owner and county. Permit application filed November 16, 2026 and still pending. The filing month is the month the registry says the applicant was affiliated with the site, which matches the tracker's filing date. Owner is the applicant the registry names; no parent company is named. Entity lookup found no existing entity for this exact applicant name unless noted. Capacity is blank because no source gives it.",
+   "action": "Create Prime Data Centers Culberson County power station in Texas with the unit rows below. Add the Notes lines. Tick Captive Unit on each unit first, then choose data center and power use, because the project serves a data center.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "unknown",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112563093"
+      ],
+      "Status Data Source": [
+       "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112563093"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112563093"
+      ],
+      "Captive Data Source": [
+       "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112563093"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112563093",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Texas Commission on Environmental Quality Central Registry open data, Central Registry row for RN112563093, regulated entity WEST OF PECOS FACILITY, county CULBERSON, from Orla west on RM 652 about 18.6 miles to FM 3541, south 3.9 miles, then FM 2185, west side of the road; principal PRIME DATA CENTERS LLC; air permit 185945 pending from 2026-11-16; industry 221112."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "November",
+       "sources": [
+        "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112563093"
+       ]
+      }
+     ],
+     "not_found": {
+      "Capacity (MW)": "Searched the registry row, the tracker page and press coverage; none gives a generator count or megawatts for this permit.",
+      "Turbine/Engine Technology": "Searched the registry row, the tracker page and press coverage; none says whether the units are engines or turbines.",
+      "Start year": "Searched the registry row, the tracker page and press coverage; none gives a start year."
+     },
+     "researcher_notes": "The permit is a standard permit for electric generating units, permit 185945. The registry row says industry 221112, fossil fuel electric power generation, and the tracker names the applicant as a data center project. Fuel is entered as natural gas because the permit type covers gas fired units, but no document says the fuel outright, so a reviewer should confirm it. Capacity, engine type and start year are blank. The permit documents are only on the commission's Records Online system, which was down; that is a human wall."
+    }
+   ],
+   "record_id": "us-tx:new:prime-data-centers-culberson-county-power-station"
+  },
+  {
+   "plant_name": "Prime Data Centers DFW02 Royse City power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Hunt",
+    "City": "Royse City",
+    "Other Name(s)": "DFW02 Facility",
+    "Latitude": "32.9751",
+    "Longitude": "-96.3327",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Prime Data Centers [100%]",
+    "Notes": "RN112568753\npermit 186093"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=32.9751,-96.3327"
+    ],
+    "Owners Data Source": [
+     "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN112568753"
+    ],
+    "links": [
+     "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN112568753"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN112568753",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas Commission on Environmental Quality Central Registry open data, Central Registry row for RN112568753, regulated entity DFW02 FACILITY at 8466 FM 1565, Royse City, county HUNT; principal PRIME DATA CENTERS LLC; air permit 186093 pending from 2026-11-20; industry 221112."
+    },
+    {
+     "url": "https://www.google.com/maps?q=32.9751,-96.3327",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Google Maps point at 32.9751, -96.3327, the center of Royse City; an approximate point, not the site."
+    },
+    {
+     "url": "https://txdatacenterwatch.com/power-plants/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Tracker page listing the new Texas power plant air permits; it carries this applicant and permit number. A lead site."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "November",
+     "sources": [
+      "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN112568753"
+     ]
+    }
+   ],
+   "not_found": {
+    "Capacity (MW)": "Searched the registry row, the tracker page and press coverage; none gives megawatts.",
+    "Start year": "Searched the registry row, the tracker page and press coverage; none gives a start year."
+   },
+   "researcher_notes": "Central Registry row for RN112568753, regulated entity DFW02 FACILITY at 8466 FM 1565, Royse City, county HUNT; principal PRIME DATA CENTERS LLC; air permit 186093 pending from 2026-11-20; industry 221112. The point is the center of Royse City. GEM has no Hunt County plant from Prime; Power Lane Steam Plant in Greenville is a municipal utility plant. Permit application filed November 20, 2026 and still pending. The filing month is the month the registry says the applicant was affiliated with the site, which matches the tracker's filing date. Owner is the applicant the registry names; no parent company is named. Entity lookup found no existing entity for this exact applicant name unless noted. Capacity is blank because no source gives it.",
+   "action": "Create Prime Data Centers DFW02 Royse City power station in Texas with the unit rows below. Add the Notes lines. Tick Captive Unit on each unit first, then choose data center and power use, because the project serves a data center.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "unknown",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN112568753"
+      ],
+      "Status Data Source": [
+       "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN112568753"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN112568753"
+      ],
+      "Captive Data Source": [
+       "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN112568753"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN112568753",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Texas Commission on Environmental Quality Central Registry open data, Central Registry row for RN112568753, regulated entity DFW02 FACILITY at 8466 FM 1565, Royse City, county HUNT; principal PRIME DATA CENTERS LLC; air permit 186093 pending from 2026-11-20; industry 221112."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "November",
+       "sources": [
+        "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN112568753"
+       ]
+      }
+     ],
+     "not_found": {
+      "Capacity (MW)": "Searched the registry row, the tracker page and press coverage; none gives a generator count or megawatts for this permit.",
+      "Turbine/Engine Technology": "Searched the registry row, the tracker page and press coverage; none says whether the units are engines or turbines.",
+      "Start year": "Searched the registry row, the tracker page and press coverage; none gives a start year."
+     },
+     "researcher_notes": "The permit is a standard permit for electric generating units, permit 186093. The registry row says industry 221112, fossil fuel electric power generation, and the tracker names the applicant as a data center project. Fuel is entered as natural gas because the permit type covers gas fired units, but no document says the fuel outright, so a reviewer should confirm it. Capacity, engine type and start year are blank. The permit documents are only on the commission's Records Online system, which was down; that is a human wall."
+    }
+   ],
+   "record_id": "us-tx:new:prime-data-centers-dfw02-royse-city-power-station"
+  },
+  {
+   "plant_name": "Prometheus Hyperscale Sowers power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Kaufman",
+    "City": "Terrell",
+    "Other Name(s)": "Sowers I; Sowers II; Prometheus Hyperscale Kaufman County campus",
+    "Latitude": "32.7357",
+    "Longitude": "-96.2753",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Prometheus Hyperscale [100%]",
+    "Notes": "RN112569249; RN112569389\npermit 186106; 186108"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=32.7357,-96.2753"
+    ],
+    "Owners Data Source": [
+     "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN112569249"
+    ],
+    "links": [
+     "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN112569249"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN112569249",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas Commission on Environmental Quality Central Registry open data, Central Registry rows for RN112569249 (SOWERS I, permit 186106) and RN112569389 (SOWERS II, permit 186108), county KAUFMAN, both at the same location text: from TX-34 in Terrell take FM 2578 southwest 4.2 miles, then County Road 273 right 0.5 miles; principal PROMETHEUS HYPERSCALE; both permits pending from 2026-11-23."
+    },
+    {
+     "url": "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN112569389",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas Commission on Environmental Quality Central Registry open data, Central Registry rows for RN112569249 (SOWERS I, permit 186106) and RN112569389 (SOWERS II, permit 186108), county KAUFMAN, both at the same location text: from TX-34 in Terrell take FM 2578 southwest 4.2 miles, then County Road 273 right 0.5 miles; principal PROMETHEUS HYPERSCALE; both permits pending from 2026-11-23."
+    },
+    {
+     "url": "https://www.google.com/maps?q=32.7357,-96.2753",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Google Maps point at 32.7357, -96.2753, the center of Terrell; an approximate point, not the site."
+    },
+    {
+     "url": "https://txdatacenterwatch.com/power-plants/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Tracker page listing the new Texas power plant air permits; it carries this applicant and permit number. A lead site."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "November",
+     "sources": [
+      "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN112569249"
+     ]
+    }
+   ],
+   "not_found": {
+    "Capacity (MW)": "Searched the registry row, the tracker page and press coverage; none gives megawatts.",
+    "Start year": "Searched the registry row, the tracker page and press coverage; none gives a start year."
+   },
+   "researcher_notes": "Central Registry rows for RN112569249 (SOWERS I, permit 186106) and RN112569389 (SOWERS II, permit 186108), county KAUFMAN, both at the same location text: from TX-34 in Terrell take FM 2578 southwest 4.2 miles, then County Road 273 right 0.5 miles; principal PROMETHEUS HYPERSCALE; both permits pending from 2026-11-23. Two units, one per registered permit, at the same site. Press coverage of Prometheus Hyperscale says its Kaufman County campus of about 200 MW uses behind-the-meter natural gas engines of a Jenbacher type, but no document found ties that campus to these two permits, so engine type and capacity are not filled. The point is the center of Terrell, not the site. Both permit applications were filed November 23, 2026 and are pending. The filing month is the month the registry says the applicant was affiliated with the site, which matches the tracker's filing date. Owner is the applicant the registry names; no parent company is named. Entity lookup found no existing entity for this exact applicant name unless noted. Capacity is blank because no source gives it. The entity Prometheus Hyperscale already exists in the entity system (entity id 100002015999), so its exact name is used.",
+   "action": "Create Prometheus Hyperscale Sowers power station in Texas with the unit rows below. Add the Notes lines. Tick Captive Unit on each unit first, then choose data center and power use, because the project serves a data center.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "unknown",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN112569249"
+      ],
+      "Status Data Source": [
+       "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN112569249"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN112569249"
+      ],
+      "Captive Data Source": [
+       "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN112569249"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN112569249",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Texas Commission on Environmental Quality Central Registry open data, Central Registry rows for RN112569249 (SOWERS I, permit 186106) and RN112569389 (SOWERS II, permit 186108), county KAUFMAN, both at the same location text: from TX-34 in Terrell take FM 2578 southwest 4.2 miles, then County Road 273 right 0.5 miles; principal PROMETHEUS HYPERSCALE; both permits pending from 2026-11-23."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "November",
+       "sources": [
+        "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN112569249"
+       ]
+      }
+     ],
+     "not_found": {
+      "Capacity (MW)": "Searched the registry row, the tracker page and press coverage; none gives a generator count or megawatts for this permit.",
+      "Turbine/Engine Technology": "Searched the registry row, the tracker page and press coverage; none says whether the units are engines or turbines.",
+      "Start year": "Searched the registry row, the tracker page and press coverage; none gives a start year."
+     },
+     "researcher_notes": "The permit is a standard permit for electric generating units, permit 186106. The registry row says industry 221112, fossil fuel electric power generation, and the tracker names the applicant as a data center project. Fuel is entered as natural gas because the permit type covers gas fired units, but no document says the fuel outright, so a reviewer should confirm it. Capacity, engine type and start year are blank. The permit documents are only on the commission's Records Online system, which was down; that is a human wall."
+    },
+    {
+     "unit_name": "2",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "unknown",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN112569389"
+      ],
+      "Status Data Source": [
+       "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN112569389"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN112569389"
+      ],
+      "Captive Data Source": [
+       "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN112569389"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN112569389",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Texas Commission on Environmental Quality Central Registry open data, Central Registry rows for RN112569249 (SOWERS I, permit 186106) and RN112569389 (SOWERS II, permit 186108), county KAUFMAN, both at the same location text: from TX-34 in Terrell take FM 2578 southwest 4.2 miles, then County Road 273 right 0.5 miles; principal PROMETHEUS HYPERSCALE; both permits pending from 2026-11-23."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "November",
+       "sources": [
+        "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN112569389"
+       ]
+      }
+     ],
+     "not_found": {
+      "Capacity (MW)": "Searched the registry row, the tracker page and press coverage; none gives a generator count or megawatts for this permit.",
+      "Turbine/Engine Technology": "Searched the registry row, the tracker page and press coverage; none says whether the units are engines or turbines.",
+      "Start year": "Searched the registry row, the tracker page and press coverage; none gives a start year."
+     },
+     "researcher_notes": "The permit is a standard permit for electric generating units, permit 186108. The registry row says industry 221112, fossil fuel electric power generation, and the tracker names the applicant as a data center project. Fuel is entered as natural gas because the permit type covers gas fired units, but no document says the fuel outright, so a reviewer should confirm it. Capacity, engine type and start year are blank. The permit documents are only on the commission's Records Online system, which was down; that is a human wall."
+    }
+   ],
+   "record_id": "us-tx:new:prometheus-hyperscale-sowers-power-station"
+  },
+  {
+   "plant_name": "Nexus 8 South Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Williamson",
+    "City": "Florence",
+    "Other Name(s)": "N8P Holdings; Nexus 8 South",
+    "Latitude": "30.8335",
+    "Longitude": "-97.1105",
+    "Location accuracy": "approximate",
+    "Owner(s)": "N8P Holdings LLC [100%]",
+    "Notes": "permit 186194"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=30.8335,-97.1105"
+    ],
+    "Owners Data Source": [
+     "https://txdatacenterwatch.com/power-plants/"
+    ],
+    "links": [
+     "https://txdatacenterwatch.com/power-plants/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://txdatacenterwatch.com/power-plants/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "the tracker page txdatacenterwatch.com/power-plants lists applicant N8p Holdings LLC, standard permit for electric generating units 186194, filed with the Texas Commission on Environmental Quality November 30, 2026, technical name Nexus 8 South Data Center, on TX-195 about 3.2 miles southeast of County Road 970, Florence."
+    },
+    {
+     "url": "https://www.google.com/maps?q=30.8335,-97.1105",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Google Maps point at 30.8335, -97.1105, the center of Florence; an approximate point, not the site."
+    }
+   ],
+   "tier": "low",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "November",
+     "sources": [
+      "https://txdatacenterwatch.com/power-plants/"
+     ]
+    }
+   ],
+   "not_found": {
+    "Capacity (MW)": "Searched the registry row, the tracker page and press coverage; none gives megawatts.",
+    "Start year": "Searched the registry row, the tracker page and press coverage; none gives a start year."
+   },
+   "researcher_notes": "The tracker page txdatacenterwatch.com/power-plants lists applicant N8p Holdings LLC, standard permit for electric generating units 186194, filed with the Texas Commission on Environmental Quality November 30, 2026, technical name Nexus 8 South Data Center, on TX-195 about 3.2 miles southeast of County Road 970, Florence. Only the tracker names this project. The state open data had no row for it yet, so no regulated entity number is known; it was searched by the name Nexus 8 and by N8P in all five Central Registry datasets. Nexus Data Centers is the developer of the Hubbard campus in Hill County, but no document found says N8P Holdings belongs to it, so the owner is the applicant only. The point is the center of Florence. Permit application filed November 30, 2026 per the tracker. The filing month is the month the registry says the applicant was affiliated with the site, which matches the tracker's filing date. Owner is the applicant the registry names; no parent company is named. Entity lookup found no existing entity for this exact applicant name unless noted. Capacity is blank because no source gives it.",
+   "action": "Create Nexus 8 South Data Center power station in Texas with the unit rows below. Add the Notes lines. Tick Captive Unit on each unit first, then choose data center and power use, because the project serves a data center.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "unknown",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://txdatacenterwatch.com/power-plants/"
+      ],
+      "Status Data Source": [
+       "https://txdatacenterwatch.com/power-plants/"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://txdatacenterwatch.com/power-plants/"
+      ],
+      "Captive Data Source": [
+       "https://txdatacenterwatch.com/power-plants/"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://txdatacenterwatch.com/power-plants/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "the tracker page txdatacenterwatch.com/power-plants lists applicant N8p Holdings LLC, standard permit for electric generating units 186194, filed with the Texas Commission on Environmental Quality November 30, 2026, technical name Nexus 8 South Data Center, on TX-195 about 3.2 miles southeast of County Road 970, Florence."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "November",
+       "sources": [
+        "https://txdatacenterwatch.com/power-plants/"
+       ]
+      }
+     ],
+     "not_found": {
+      "Capacity (MW)": "Searched the registry row, the tracker page and press coverage; none gives a generator count or megawatts for this permit.",
+      "Turbine/Engine Technology": "Searched the registry row, the tracker page and press coverage; none says whether the units are engines or turbines.",
+      "Start year": "Searched the registry row, the tracker page and press coverage; none gives a start year."
+     },
+     "researcher_notes": "The permit is a standard permit for electric generating units, permit 186194. The registry row says industry 221112, fossil fuel electric power generation, and the tracker names the applicant as a data center project. Fuel is entered as natural gas because the permit type covers gas fired units, but no document says the fuel outright, so a reviewer should confirm it. Capacity, engine type and start year are blank. The permit documents are only on the commission's Records Online system, which was down; that is a human wall."
+    }
+   ],
+   "record_id": "us-tx:new:nexus-8-south-data-center-power-station"
+  },
+  {
+   "plant_name": "Nscale Ward County II power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Ward",
+    "City": "Barstow",
+    "Other Name(s)": "Nscale Ward County II",
+    "Latitude": "31.4613",
+    "Longitude": "-103.3996",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Nscale Ward County II LLC [100%]",
+    "Notes": "RN112501291\npermit 184871"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=31.4613,-103.3996"
+    ],
+    "Owners Data Source": [
+     "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112501291"
+    ],
+    "links": [
+     "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112501291"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112501291",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas Commission on Environmental Quality Central Registry open data, Central Registry row for RN112501291, regulated entity NSCALE WARD COUNTY II, county WARD, from the intersection of Interstate 20 and Mackey Avenue toward County Road 463 for 5.4 miles, left on Collie Road 2.5 miles, left on the Interstate 20 service road 3.7 miles, site on the right; principal NSCALE WARD COUNTY II LLC; air permit 184871 pending from 2026-08-03; industry 221112."
+    },
+    {
+     "url": "https://www.google.com/maps?q=31.4613,-103.3996",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Google Maps point at 31.4613, -103.3996, the center of Barstow; an approximate point, not the site."
+    },
+    {
+     "url": "https://txdatacenterwatch.com/power-plants/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Tracker page listing the new Texas power plant air permits; it carries this applicant and permit number. A lead site."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "August",
+     "sources": [
+      "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112501291"
+     ]
+    }
+   ],
+   "not_found": {
+    "Capacity (MW)": "Searched the registry row, the tracker page and press coverage; none gives megawatts.",
+    "Start year": "Searched the registry row, the tracker page and press coverage; none gives a start year."
+   },
+   "researcher_notes": "Central Registry row for RN112501291, regulated entity NSCALE WARD COUNTY II, county WARD, from the intersection of Interstate 20 and Mackey Avenue toward County Road 463 for 5.4 miles, left on Collie Road 2.5 miles, left on the Interstate 20 service road 3.7 miles, site on the right; principal NSCALE WARD COUNTY II LLC; air permit 184871 pending from 2026-08-03; industry 221112. Nscale is an AI data center operator that leases the Cedarvale site in Ward County; no document found says this permit is for that site, so that tie is not stated. GEM has no Nscale plant in Ward County. The point is the center of Barstow. Permit application filed August 3, 2026 and still pending. The filing month is the month the registry says the applicant was affiliated with the site, which matches the tracker's filing date. Owner is the applicant the registry names; no parent company is named. Entity lookup found no existing entity for this exact applicant name unless noted. Capacity is blank because no source gives it.",
+   "action": "Create Nscale Ward County II power station in Texas with the unit rows below. Add the Notes lines. Tick Captive Unit on each unit first, then choose data center and power use, because the project serves a data center.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "unknown",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112501291"
+      ],
+      "Status Data Source": [
+       "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112501291"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112501291"
+      ],
+      "Captive Data Source": [
+       "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112501291"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112501291",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Texas Commission on Environmental Quality Central Registry open data, Central Registry row for RN112501291, regulated entity NSCALE WARD COUNTY II, county WARD, from the intersection of Interstate 20 and Mackey Avenue toward County Road 463 for 5.4 miles, left on Collie Road 2.5 miles, left on the Interstate 20 service road 3.7 miles, site on the right; principal NSCALE WARD COUNTY II LLC; air permit 184871 pending from 2026-08-03; industry 221112."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "August",
+       "sources": [
+        "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112501291"
+       ]
+      }
+     ],
+     "not_found": {
+      "Capacity (MW)": "Searched the registry row, the tracker page and press coverage; none gives a generator count or megawatts for this permit.",
+      "Turbine/Engine Technology": "Searched the registry row, the tracker page and press coverage; none says whether the units are engines or turbines.",
+      "Start year": "Searched the registry row, the tracker page and press coverage; none gives a start year."
+     },
+     "researcher_notes": "The permit is a standard permit for electric generating units, permit 184871. The registry row says industry 221112, fossil fuel electric power generation, and the tracker names the applicant as a data center project. Fuel is entered as natural gas because the permit type covers gas fired units, but no document says the fuel outright, so a reviewer should confirm it. Capacity, engine type and start year are blank. The permit documents are only on the commission's Records Online system, which was down; that is a human wall."
+    }
+   ],
+   "record_id": "us-tx:new:nscale-ward-county-ii-power-station"
+  },
+  {
+   "plant_name": "Recycled Resources Bishop power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Kleberg",
+    "City": "Bishop",
+    "Other Name(s)": "Logistics Facility",
+    "Owner(s)": "Recycled Resources LLC [100%]",
+    "Location accuracy": "approximate",
+    "Notes": "RN112526959\nair permit 186015L001, PSDTX1728, GHGPSDTX281 (application 185339L001 was cancelled)"
+   },
+   "refs": {
+    "Owners Data Source": [
+     "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN112526959"
+    ],
+    "Location Data Source": [
+     "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN112526959"
+    ],
+    "links": [
+     "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN112526959",
+     "https://www.gopermitpulse.com/permits/d53ed33b-703d-4c8d-a9fb-aca23987b3fd"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN112526959",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "TCEQ Central Registry open data, dataset tzyg-j7q4, rows for RN112526959: regulated entity LOGISTICS FACILITY, owner RECYCLED RESOURCES LLC, county KLEBERG, air permit 186015L001 and PSDTX1728 and GHGPSDTX281 pending, location text from Bishop on FM 70 to the King Ranch gin."
+    },
+    {
+     "url": "https://www.gopermitpulse.com/permits/d53ed33b-703d-4c8d-a9fb-aca23987b3fd",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "PermitPulse page, a lead site that copies TCEQ data: permit 185339L001, project 417362, received Nov 13, 2026, pending, Kleberg County near Bishop, NAICS 221112 fossil fuel electric power generation, RN112526959. This application is marked cancelled in the open data, replaced by 186015L001."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "November",
+     "sources": [
+      "https://www.gopermitpulse.com/permits/d53ed33b-703d-4c8d-a9fb-aca23987b3fd",
+      "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN112526959"
+     ]
+    }
+   ],
+   "not_found": {
+    "Latitude": "Searched the TCEQ open data, the PermitPulse page and the notice text found; the only location is a road description from Bishop east on FM 70 and south on a gated private road to the King Ranch gin. The TCEQ notice with a map point sits on tceq.texas.gov, which is down, and Wayback has no copy of it, so coordinates are blank.",
+    "Longitude": "Same search as Latitude; no map point found.",
+    "Capacity (MW)": "See the unit; only unverified posts on X give a size."
+   },
+   "researcher_notes": "Recycled Resources LLC filed air permit application 185339L001 with TCEQ on Nov 13, 2026 for a site called Logistics Facility in Kleberg County, 8.7 miles south of FM 70 east of Bishop on King Ranch land (PermitPulse page and TCEQ open data). The open data marks that application cancelled and lists 186015L001, plus federal Prevention of Significant Deterioration permit PSDTX1728 and greenhouse gas permit GHGPSDTX281, as pending, all since Sep 11, 2026. A Kingsville Record notice of Dec 10, 2026 on the Texas Press Association site names the same three permits; its detail page could not be read. Posts on X, repeated by the Austin.io overview, say up to 129 temporary gas turbines, about 3,500 MW, a SpaceX link and a King Ranch lease option dated Aug 28, 2026. I found no news story, county record or company statement that confirms any of that, so SpaceX is not named as owner and capacity is blank. A web search of the Kingsville Record, the Caller-Times, King Ranch and SpaceX coverage returned nothing on this site. The reviewer should check the air permit application on TCEQ Records Online when it is back: it lists the equipment.",
+   "action": "Create the plant Recycled Resources Bishop power station with the unit row below. Capacity stays blank until the permit application is read.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "gas turbine"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://austinio.com/texas-gas-generation-buildout.html"
+      ],
+      "Status Data Source": [
+       "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN112526959"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://austinio.com/texas-gas-generation-buildout.html"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://austinio.com/texas-gas-generation-buildout.html",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Austin.io overview article of Texas gas buildout, a lead site that repeats posts on X: says the Recycled Resources LLC project near Bishop is reported at up to 129 temporary gas turbines, about 3,500 MW. Not an independent source for capacity."
+      },
+      {
+       "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN112526959",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "TCEQ Central Registry open data, dataset tzyg-j7q4, rows for RN112526959: regulated entity LOGISTICS FACILITY, owner RECYCLED RESOURCES LLC, county KLEBERG, air permit 186015L001 and PSDTX1728 and GHGPSDTX281 pending, location text from Bishop on FM 70 to the King Ranch gin."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "November",
+       "sources": [
+        "https://www.gopermitpulse.com/permits/d53ed33b-703d-4c8d-a9fb-aca23987b3fd",
+        "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN112526959"
+       ]
+      }
+     ],
+     "not_found": {
+      "Capacity (MW)": "Searched the PermitPulse page, the TCEQ open data, the Austin.io article, a web search for the Kingsville Record, the Caller-Times, King Ranch, county commissioners and SpaceX coverage; only unverified posts on X give about 3,500 MW from up to 129 temporary turbines, so capacity is left blank.",
+      "Start year": "Searched the same sources; none gives a start year."
+     },
+     "researcher_notes": "Unit 1 is the whole project. Fuel and turbine type rest only on the Austin.io article, which repeats posts on X about up to 129 temporary gas turbines. The permit record itself (open data, dataset tzyg-j7q4) shows only electric power generation, NAICS 221112. The reviewer should confirm gas turbines against the air permit application when TCEQ is back."
+    }
+   ],
+   "record_id": "us-tx:new:recycled-resources-bishop-power-station"
+  },
+  {
+   "plant_name": "Generate Caldwell power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Caldwell",
+    "City": "Lockhart",
+    "Other Name(s)": "Generate Caldwell Facility; Generate Lockhart",
+    "Latitude": "29.8849",
+    "Longitude": "-97.67",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Generate Lockhart LLC [100%]",
+    "Notes": "RN112482799\n184585 is the TCEQ standard permit number"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://caldwellcounty.texas.gov/files/public-documents/agendas/2026/docs/agenda-packets/12.10.26%20Agenda%20Packet.pdf"
+    ],
+    "Owners Data Source": [
+     "https://caldwellcounty.texas.gov/files/public-documents/agendas/2026/docs/agenda-packets/12.10.26%20Agenda%20Packet.pdf"
+    ],
+    "links": [
+     "https://txdatacenterwatch.com/power-plants/",
+     "https://www.aterio.io/insights/us-power-generation/ep/caldwell-valley-btm--91267"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://txdatacenterwatch.com/power-plants/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas Data Center Watch power plants page, card 'Generate Caldwell Facility (Generate Lockhart LLC)': applicant Generate Lockhart LLC, standard permit for electric generating units 184585, filed Jul 1, 2026, issued Jul 30, 2026. This is a tracker, so it is a lead."
+    },
+    {
+     "url": "https://caldwellcounty.texas.gov/files/public-documents/agendas/2026/docs/agenda-packets/12.10.26%20Agenda%20Packet.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Caldwell County commissioners court packet for December 10, 2026, agenda item I.8, development agreement between the county, Lockhart II Property LLC and Generate Lockhart LLC for about 89 acres at Bob White Road and FM 2720; the agreement says the developer will build 'a power generation facility'."
+    },
+    {
+     "url": "https://www.aterio.io/insights/us-power-generation/ep/caldwell-valley-btm--91267",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Aterio page, plant entry 'Generate Caldwell Facility', Lockhart: Natural Gas, Technology Reciprocating Engine, Phase 1, activation about Mar 31 2028 (public estimate), customer Tract, equipment provider Jenbacher, nameplate not in dataset. A data aggregator, so a lead."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "July",
+     "sources": [
+      "https://txdatacenterwatch.com/power-plants/"
+     ]
+    }
+   ],
+   "not_found": {
+    "Capacity (MW)": "Searched the Texas Data Center Watch card, the Caldwell County development agreement packet and the Aterio page; none gives a nameplate or an engine count. The TCEQ notice for permit 184585 could not be opened because the agency site is down and the Wayback Machine has no copy.",
+    "Start year": "Searched the same three pages; Aterio gives only a public estimate of March 2028 for activation, with no named document behind it.",
+    "Latitude": "The point is the center of Lockhart. The county agreement places the 89 acres at Bob White Road and FM 2720 but gives no coordinates, and the TCEQ notice map link could not be opened."
+   },
+   "researcher_notes": "This is a gas engine project on about 89 acres at Bob White Road and FM 2720, west of Lockhart. The Caldwell County packet for December 10, 2026, item I.8, names Generate Lockhart LLC as the developer of a power generation facility on that land (page 280 of the packet). Texas Data Center Watch lists a standard permit for electric generating units, number 184585, received July 1, 2026 and issued July 30, 2026. Aterio lists the plant as natural gas reciprocating engines supplying Tract, with Jenbacher equipment. The fuel and engine type rest only on Aterio, so they are a lead. It may serve the same Tract data center campus as GEM's Tract Austin Power Plant, but the owner, the permit and the site are separate, so it is staged as its own plant. The TCEQ regulated entity number RN112482799 comes from the Central Registry open data harvest for permit 184585.",
+   "action": "Create the plant Generate Caldwell power station with unit 1 below. Add RN112482799 to Notes. Check at review whether it is the on-site generation for Tract Austin Power Plant.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.aterio.io/insights/us-power-generation/ep/caldwell-valley-btm--91267"
+      ],
+      "Status Data Source": [
+       "https://txdatacenterwatch.com/power-plants/"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.aterio.io/insights/us-power-generation/ep/caldwell-valley-btm--91267"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://txdatacenterwatch.com/power-plants/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Texas Data Center Watch power plants page, card 'Generate Caldwell Facility (Generate Lockhart LLC)': applicant Generate Lockhart LLC, standard permit for electric generating units 184585, filed Jul 1, 2026, issued Jul 30, 2026. This is a tracker, so it is a lead."
+      },
+      {
+       "url": "https://www.aterio.io/insights/us-power-generation/ep/caldwell-valley-btm--91267",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Aterio page, plant entry 'Generate Caldwell Facility', Lockhart: Natural Gas, Technology Reciprocating Engine, Phase 1, activation about Mar 31 2028 (public estimate), customer Tract, equipment provider Jenbacher, nameplate not in dataset. A data aggregator, so a lead."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "July",
+       "sources": [
+        "https://txdatacenterwatch.com/power-plants/"
+       ]
+      }
+     ],
+     "researcher_notes": "Fuel and engine type are on the Aterio plant entry (Natural Gas, Reciprocating Engine). Status is pre-construction because a TCEQ air permit application was received July 1, 2026 and the permit was issued July 30, 2026, shown on the Texas Data Center Watch card. No source shows work has begun."
+    }
+   ],
+   "record_id": "us-tx:new:generate-caldwell-power-station"
+  },
+  {
+   "plant_name": "Compal USA Technology Taylor power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Williamson",
+    "City": "Taylor",
+    "Other Name(s)": "Compal Taylor electric generating units",
+    "Latitude": "30.53958",
+    "Longitude": "-97.48553",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Compal USA Technology Inc [100%]",
+    "Notes": "RN112521133\npermit 185221"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=30.53958,-97.48553"
+    ],
+    "Owners Data Source": [
+     "https://data.texas.gov/resource/msah-s2rv.json?additional_id_text=185221"
+    ],
+    "links": [
+     "https://data.texas.gov/resource/msah-s2rv.json?additional_id_text=185221"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/msah-s2rv.json?additional_id_text=185221",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas Central Registry open data row for permit 185221: regulated entity RN112521133, COMPAL USA TECHNOLOGY, county WILLIAMSON, applicant, status and affiliation date. The JSON row holds the permit number."
+    },
+    {
+     "url": "https://txdatacenterwatch.com/power-plants/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Tracker page 'Texas power plants: new permits and proposals', entry for this registration, standard permit for electric generating units 185221, filed September 1, 2026; size not stated."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=30.53958,-97.48553",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Google Maps pin at 30.53958,-97.48553. The address 1069 FM 3349, Taylor, matched by the US Census geocoder (tiger line, address match)."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "September",
+     "sources": [
+      "https://data.texas.gov/resource/msah-s2rv.json?additional_id_text=185221"
+     ]
+    }
+   ],
+   "not_found": {
+    "Capacity (MW)": "Searched the Central Registry open data, the tracker, news and developer sites; none states a generator count or megawatts, and the permit file is on TCEQ's Records Online, which is down.",
+    "Turbine/Engine Technology": "Searched the same sources; none names the engine type, and the permit file could not be opened.",
+    "Start year": "Searched the same sources; none gives a start year.",
+    "Latitude/Longitude exact point": "No document with a map or address was found; the point is rough."
+   },
+   "researcher_notes": "A tracker (a lead site) and the Texas Central Registry open data list a standard permit registration for electric generating units, number 185221, filed September 1, 2026 by Compal USA Technology Inc. Issued November 18, 2026 per the tracker. The regulated entity number is RN112521133. The tracker lists the use as undisclosed. The record states no equipment. No document found gives the size. The permit file itself is on TCEQ Records Online, which is down, so this is a human wall. Owner name taken from the registry row; an entity lookup found no existing entity for it, except Tachyon9 Corporation, which is used for the Tachyon9 add. Location: The address 1069 FM 3349, Taylor, matched by the US Census geocoder (tiger line, address match).",
+   "action": "Create the plant with the unit row below. Put RN112521133 and permit 185221 in Notes on separate lines. Leave capacity blank.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "unknown"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://data.texas.gov/resource/msah-s2rv.json?additional_id_text=185221"
+      ],
+      "Status Data Source": [
+       "https://data.texas.gov/resource/msah-s2rv.json?additional_id_text=185221"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://data.texas.gov/resource/msah-s2rv.json?additional_id_text=185221"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/msah-s2rv.json?additional_id_text=185221",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Texas Central Registry open data row for permit 185221: regulated entity RN112521133, COMPAL USA TECHNOLOGY, county WILLIAMSON, applicant, status and affiliation date. The JSON row holds the permit number."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "September",
+       "sources": [
+        "https://data.texas.gov/resource/msah-s2rv.json?additional_id_text=185221"
+       ]
+      }
+     ],
+     "researcher_notes": "The registry row for permit 185221 lists the site and the applicant. The standard permit for electric generating units covers gas-fired generating units, so the fuel is recorded as natural gas; no document names the fuel or engines. Capacity and engine type are blank."
+    }
+   ],
+   "record_id": "us-tx:new:compal-usa-technology-taylor-power-station"
+  },
+  {
+   "plant_name": "Starlink Factory Bastrop power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Bastrop",
+    "City": "Bastrop",
+    "Other Name(s)": "SpaceX Starlink Factory Bastrop EGU",
+    "Latitude": "30.15673",
+    "Longitude": "-97.40369",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Space Exploration Technologies Corp [100%]",
+    "Notes": "RN111897583\npermit 185366"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=30.15673,-97.40369"
+    ],
+    "Owners Data Source": [
+     "https://data.texas.gov/resource/msah-s2rv.json?additional_id_text=185366"
+    ],
+    "links": [
+     "https://data.texas.gov/resource/msah-s2rv.json?additional_id_text=185366"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/msah-s2rv.json?additional_id_text=185366",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas Central Registry open data row for permit 185366: regulated entity RN111897583, STARLINK FACTORY BASTROP, county BASTROP, applicant, status and affiliation date. The JSON row holds the permit number."
+    },
+    {
+     "url": "https://txdatacenterwatch.com/power-plants/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Tracker page 'Texas power plants: new permits and proposals', entry for this registration, standard permit for electric generating units 185366, filed September 16, 2026; size not stated."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=30.15673,-97.40369",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Google Maps pin at 30.15673,-97.40369. The address 858 FM 1209, Bastrop, matched by the US Census geocoder."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "September",
+     "sources": [
+      "https://data.texas.gov/resource/msah-s2rv.json?additional_id_text=185366"
+     ]
+    }
+   ],
+   "not_found": {
+    "Capacity (MW)": "Searched the Central Registry open data, the tracker, news and developer sites; none states a generator count or megawatts, and the permit file is on TCEQ's Records Online, which is down.",
+    "Turbine/Engine Technology": "Searched the same sources; none names the engine type, and the permit file could not be opened.",
+    "Start year": "Searched the same sources; none gives a start year.",
+    "Latitude/Longitude exact point": "No document with a map or address was found; the point is rough."
+   },
+   "researcher_notes": "A tracker (a lead site) and the Texas Central Registry open data list a standard permit registration for electric generating units, number 185366, filed September 16, 2026 by Space Exploration Technologies Corp. Issued November 16, 2026 per the tracker. The regulated entity number is RN111897583. The tracker lists it as industrial power for the Starlink factory. The open data row shows the site affiliation starting in 2024, so the registration date of September 2026 rests on the tracker alone. No document found gives the size. The permit file itself is on TCEQ Records Online, which is down, so this is a human wall. Owner name taken from the registry row; an entity lookup found no existing entity for it, except Tachyon9 Corporation, which is used for the Tachyon9 add. Location: The address 858 FM 1209, Bastrop, matched by the US Census geocoder.",
+   "action": "Create the plant with the unit row below. Put RN111897583 and permit 185366 in Notes on separate lines. Leave capacity blank.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "unknown"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://data.texas.gov/resource/msah-s2rv.json?additional_id_text=185366"
+      ],
+      "Status Data Source": [
+       "https://data.texas.gov/resource/msah-s2rv.json?additional_id_text=185366"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://data.texas.gov/resource/msah-s2rv.json?additional_id_text=185366"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/msah-s2rv.json?additional_id_text=185366",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Texas Central Registry open data row for permit 185366: regulated entity RN111897583, STARLINK FACTORY BASTROP, county BASTROP, applicant, status and affiliation date. The JSON row holds the permit number."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "September",
+       "sources": [
+        "https://data.texas.gov/resource/msah-s2rv.json?additional_id_text=185366"
+       ]
+      }
+     ],
+     "researcher_notes": "The registry row for permit 185366 lists the site and the applicant. The standard permit for electric generating units covers gas-fired generating units, so the fuel is recorded as natural gas; no document names the fuel or engines. Capacity and engine type are blank."
+    }
+   ],
+   "record_id": "us-tx:new:starlink-factory-bastrop-power-station"
+  },
+  {
+   "plant_name": "VoltaGrid Temple TMP-1 power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Bell",
+    "City": "Temple",
+    "Other Name(s)": "TMP-1 EGU",
+    "Latitude": "31.0982",
+    "Longitude": "-97.3428",
+    "Location accuracy": "approximate",
+    "Owner(s)": "VoltaGrid LLC [100%]",
+    "Notes": "RN112571443\npermit 186177"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=31.0982,-97.3428"
+    ],
+    "Owners Data Source": [
+     "https://data.texas.gov/resource/msah-s2rv.json?additional_id_text=186177"
+    ],
+    "links": [
+     "https://data.texas.gov/resource/msah-s2rv.json?additional_id_text=186177"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/msah-s2rv.json?additional_id_text=186177",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas Central Registry open data row for permit 186177: regulated entity RN112571443, TMP-1 EGU, county BELL, applicant, status and affiliation date. The JSON row holds the permit number."
+    },
+    {
+     "url": "https://txdatacenterwatch.com/power-plants/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Tracker page 'Texas power plants: new permits and proposals', entry for this registration, standard permit for electric generating units 186177, filed November 26, 2026; size not stated."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=31.0982,-97.3428",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Google Maps pin at 31.0982,-97.3428. Temple city center used as a rough point. The registry gives the site as 0.3 miles east of US-190 and FM 3117 in Bell County."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "November",
+     "sources": [
+      "https://data.texas.gov/resource/msah-s2rv.json?additional_id_text=186177"
+     ]
+    }
+   ],
+   "not_found": {
+    "Capacity (MW)": "Searched the Central Registry open data, the tracker, news and developer sites; none states a generator count or megawatts, and the permit file is on TCEQ's Records Online, which is down.",
+    "Turbine/Engine Technology": "Searched the same sources; none names the engine type, and the permit file could not be opened.",
+    "Start year": "Searched the same sources; none gives a start year.",
+    "Latitude/Longitude exact point": "No document with a map or address was found; the point is rough."
+   },
+   "researcher_notes": "A tracker (a lead site) and the Texas Central Registry open data list a standard permit registration for electric generating units, number 186177, filed November 26, 2026 by VoltaGrid LLC. Pending, expedited, per the tracker. The regulated entity number is RN112571443. Customer and size are not stated. No document found gives the size. The permit file itself is on TCEQ Records Online, which is down, so this is a human wall. Owner name taken from the registry row; an entity lookup found no existing entity for it, except Tachyon9 Corporation, which is used for the Tachyon9 add. Location: Temple city center used as a rough point. The registry gives the site as 0.3 miles east of US-190 and FM 3117 in Bell County.",
+   "action": "Create the plant with the unit row below. Put RN112571443 and permit 186177 in Notes on separate lines. Leave capacity blank.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "unknown"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://data.texas.gov/resource/msah-s2rv.json?additional_id_text=186177"
+      ],
+      "Status Data Source": [
+       "https://data.texas.gov/resource/msah-s2rv.json?additional_id_text=186177"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://data.texas.gov/resource/msah-s2rv.json?additional_id_text=186177"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/msah-s2rv.json?additional_id_text=186177",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Texas Central Registry open data row for permit 186177: regulated entity RN112571443, TMP-1 EGU, county BELL, applicant, status and affiliation date. The JSON row holds the permit number."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "November",
+       "sources": [
+        "https://data.texas.gov/resource/msah-s2rv.json?additional_id_text=186177"
+       ]
+      }
+     ],
+     "researcher_notes": "The registry row for permit 186177 lists the site and the applicant. The standard permit for electric generating units covers gas-fired generating units, so the fuel is recorded as natural gas; no document names the fuel or engines. Capacity and engine type are blank."
+    }
+   ],
+   "record_id": "us-tx:new:voltagrid-temple-tmp-1-power-station"
+  },
+  {
+   "plant_name": "VoltaGrid Fort Stockton FST-2 power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Pecos",
+    "City": "Fort Stockton",
+    "Other Name(s)": "FST-2 EGU",
+    "Latitude": "30.8938",
+    "Longitude": "-102.8793",
+    "Location accuracy": "approximate",
+    "Owner(s)": "VoltaGrid LLC [100%]",
+    "Notes": "RN112565627\npermit 186001"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=30.8938,-102.8793"
+    ],
+    "Owners Data Source": [
+     "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=186001"
+    ],
+    "links": [
+     "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=186001"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=186001",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas Central Registry open data row for permit 186001: regulated entity RN112565627, FST-2 EGU, county PECOS, applicant, status and affiliation date. The JSON row holds the permit number."
+    },
+    {
+     "url": "https://txdatacenterwatch.com/power-plants/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Tracker page 'Texas power plants: new permits and proposals', entry for this registration, standard permit for electric generating units 186001, filed November 18, 2026; size not stated."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=30.8938,-102.8793",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Google Maps pin at 30.8938,-102.8793. Fort Stockton town center used as a rough point. The registry gives the site as about 5 miles south on TX-18 from FM 1450."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "November",
+     "sources": [
+      "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=186001"
+     ]
+    }
+   ],
+   "not_found": {
+    "Capacity (MW)": "Searched the Central Registry open data, the tracker, news and developer sites; none states a generator count or megawatts, and the permit file is on TCEQ's Records Online, which is down.",
+    "Turbine/Engine Technology": "Searched the same sources; none names the engine type, and the permit file could not be opened.",
+    "Start year": "Searched the same sources; none gives a start year.",
+    "Latitude/Longitude exact point": "No document with a map or address was found; the point is rough."
+   },
+   "researcher_notes": "A tracker (a lead site) and the Texas Central Registry open data list a standard permit registration for electric generating units, number 186001, filed November 18, 2026 by VoltaGrid LLC. Pending per the registry. The regulated entity number is RN112565627. Customer and size are not stated. Sister registrations FST-1 (185943) and FST-3 (186111) sit on the same road and may be one campus. No document found gives the size. The permit file itself is on TCEQ Records Online, which is down, so this is a human wall. Owner name taken from the registry row; an entity lookup found no existing entity for it, except Tachyon9 Corporation, which is used for the Tachyon9 add. Location: Fort Stockton town center used as a rough point. The registry gives the site as about 5 miles south on TX-18 from FM 1450.",
+   "action": "Create the plant with the unit row below. Put RN112565627 and permit 186001 in Notes on separate lines. Leave capacity blank.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "unknown"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=186001"
+      ],
+      "Status Data Source": [
+       "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=186001"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=186001"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=186001",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Texas Central Registry open data row for permit 186001: regulated entity RN112565627, FST-2 EGU, county PECOS, applicant, status and affiliation date. The JSON row holds the permit number."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "November",
+       "sources": [
+        "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=186001"
+       ]
+      }
+     ],
+     "researcher_notes": "The registry row for permit 186001 lists the site and the applicant. The standard permit for electric generating units covers gas-fired generating units, so the fuel is recorded as natural gas; no document names the fuel or engines. Capacity and engine type are blank."
+    }
+   ],
+   "record_id": "us-tx:new:voltagrid-fort-stockton-fst-2-power-station"
+  },
+  {
+   "plant_name": "VoltaGrid Fort Stockton FST-3 power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Pecos",
+    "City": "Fort Stockton",
+    "Other Name(s)": "FST-3 EGU",
+    "Latitude": "30.8938",
+    "Longitude": "-102.8793",
+    "Location accuracy": "approximate",
+    "Owner(s)": "VoltaGrid LLC [100%]",
+    "Notes": "RN112569470\npermit 186111"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=30.8938,-102.8793"
+    ],
+    "Owners Data Source": [
+     "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=186111"
+    ],
+    "links": [
+     "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=186111"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=186111",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas Central Registry open data row for permit 186111: regulated entity RN112569470, FST-3 EGU, county PECOS, applicant, status and affiliation date. The JSON row holds the permit number."
+    },
+    {
+     "url": "https://txdatacenterwatch.com/power-plants/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Tracker page 'Texas power plants: new permits and proposals', entry for this registration, standard permit for electric generating units 186111, filed November 23, 2026; size not stated."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=30.8938,-102.8793",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Google Maps pin at 30.8938,-102.8793. Fort Stockton town center used as a rough point. The registry gives the site as about 4.6 miles south on TX-18 from FM 1450."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "November",
+     "sources": [
+      "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=186111"
+     ]
+    }
+   ],
+   "not_found": {
+    "Capacity (MW)": "Searched the Central Registry open data, the tracker, news and developer sites; none states a generator count or megawatts, and the permit file is on TCEQ's Records Online, which is down.",
+    "Turbine/Engine Technology": "Searched the same sources; none names the engine type, and the permit file could not be opened.",
+    "Start year": "Searched the same sources; none gives a start year.",
+    "Latitude/Longitude exact point": "No document with a map or address was found; the point is rough."
+   },
+   "researcher_notes": "A tracker (a lead site) and the Texas Central Registry open data list a standard permit registration for electric generating units, number 186111, filed November 23, 2026 by VoltaGrid LLC. Pending per the registry. The regulated entity number is RN112569470. Customer and size are not stated. Sister registrations FST-1 (185943) and FST-2 (186001) sit on the same road and may be one campus. No document found gives the size. The permit file itself is on TCEQ Records Online, which is down, so this is a human wall. Owner name taken from the registry row; an entity lookup found no existing entity for it, except Tachyon9 Corporation, which is used for the Tachyon9 add. Location: Fort Stockton town center used as a rough point. The registry gives the site as about 4.6 miles south on TX-18 from FM 1450.",
+   "action": "Create the plant with the unit row below. Put RN112569470 and permit 186111 in Notes on separate lines. Leave capacity blank.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "unknown"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=186111"
+      ],
+      "Status Data Source": [
+       "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=186111"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=186111"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=186111",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Texas Central Registry open data row for permit 186111: regulated entity RN112569470, FST-3 EGU, county PECOS, applicant, status and affiliation date. The JSON row holds the permit number."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "November",
+       "sources": [
+        "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=186111"
+       ]
+      }
+     ],
+     "researcher_notes": "The registry row for permit 186111 lists the site and the applicant. The standard permit for electric generating units covers gas-fired generating units, so the fuel is recorded as natural gas; no document names the fuel or engines. Capacity and engine type are blank."
+    }
+   ],
+   "record_id": "us-tx:new:voltagrid-fort-stockton-fst-3-power-station"
+  },
+  {
+   "plant_name": "MARA Pecos Upland power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Reeves",
+    "City": "Pecos",
+    "Other Name(s)": "Pecos Upland Facility",
+    "Latitude": "31.4229",
+    "Longitude": "-103.4932",
+    "Location accuracy": "approximate",
+    "Owner(s)": "MARA-NGON Joint Venture LLC [100%]",
+    "Notes": "RN112539747\npermit 185543"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=31.4229,-103.4932"
+    ],
+    "Owners Data Source": [
+     "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=185543"
+    ],
+    "links": [
+     "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=185543"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=185543",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas Central Registry open data row for permit 185543: regulated entity RN112539747, PECOS UPLAND FACILITY, county REEVES, applicant, status and affiliation date. The JSON row holds the permit number."
+    },
+    {
+     "url": "https://txdatacenterwatch.com/power-plants/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Tracker page 'Texas power plants: new permits and proposals', entry for this registration, standard permit for electric generating units 185543, filed September 30, 2026; size not stated."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=31.4229,-103.4932",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Google Maps pin at 31.4229,-103.4932. Pecos town center used as a rough point. The registry gives the site as southwest of Pecos off CO RD 204 and Ojinaga St."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "September",
+     "sources": [
+      "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=185543"
+     ]
+    }
+   ],
+   "not_found": {
+    "Capacity (MW)": "Searched the Central Registry open data, the tracker, news and developer sites; none states a generator count or megawatts, and the permit file is on TCEQ's Records Online, which is down.",
+    "Turbine/Engine Technology": "Searched the same sources; none names the engine type, and the permit file could not be opened.",
+    "Start year": "Searched the same sources; none gives a start year.",
+    "Latitude/Longitude exact point": "No document with a map or address was found; the point is rough."
+   },
+   "researcher_notes": "A tracker (a lead site) and the Texas Central Registry open data list a standard permit registration for electric generating units, number 185543, filed September 30, 2026 by MARA-NGON Joint Venture LLC. Active, issued November 18, 2026 per the tracker. The regulated entity number is RN112539747. The applicant is a joint venture of MARA, a bitcoin miner. MARA's own posts describe the venture's mining units as run by onsite generators on oilfield gas. No document found gives the size. The permit file itself is on TCEQ Records Online, which is down, so this is a human wall. Owner name taken from the registry row; an entity lookup found no existing entity for it, except Tachyon9 Corporation, which is used for the Tachyon9 add. Location: Pecos town center used as a rough point. The registry gives the site as southwest of Pecos off CO RD 204 and Ojinaga St.",
+   "action": "Create the plant with the unit row below. Put RN112539747 and permit 185543 in Notes on separate lines. Leave capacity blank.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "unknown"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=185543"
+      ],
+      "Status Data Source": [
+       "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=185543"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=185543"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=185543",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Texas Central Registry open data row for permit 185543: regulated entity RN112539747, PECOS UPLAND FACILITY, county REEVES, applicant, status and affiliation date. The JSON row holds the permit number."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "September",
+       "sources": [
+        "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=185543"
+       ]
+      }
+     ],
+     "researcher_notes": "The registry row for permit 185543 lists the site and the applicant. The standard permit for electric generating units covers gas-fired generating units, so the fuel is recorded as natural gas; no document names the fuel or engines. Capacity and engine type are blank."
+    }
+   ],
+   "record_id": "us-tx:new:mara-pecos-upland-power-station"
+  },
+  {
+   "plant_name": "Bluestem Technology Park power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Bell",
+    "City": "Rogers",
+    "Other Name(s)": "Bluestem Technology Park EGU",
+    "Latitude": "30.93158",
+    "Longitude": "-97.22672",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Bluestem Technology Park LLC [100%]",
+    "Notes": "RN112507637\npermit 184984"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=30.93158,-97.22672"
+    ],
+    "Owners Data Source": [
+     "https://data.texas.gov/resource/msah-s2rv.json?additional_id_text=184984"
+    ],
+    "links": [
+     "https://data.texas.gov/resource/msah-s2rv.json?additional_id_text=184984"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/msah-s2rv.json?additional_id_text=184984",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas Central Registry open data row for permit 184984: regulated entity RN112507637, BLUESTEM TECHNOLOGY PARK, county BELL, applicant, status and affiliation date. The JSON row holds the permit number."
+    },
+    {
+     "url": "https://txdatacenterwatch.com/power-plants/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Tracker page 'Texas power plants: new permits and proposals', entry for this registration, standard permit for electric generating units 184984, filed August 12, 2026; size not stated."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=30.93158,-97.22672",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Google Maps pin at 30.93158,-97.22672. Rogers town center used as a rough point. The registry gives the site as 1.4 miles southeast of US 190 and FM 2184 in Rogers."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "August",
+     "sources": [
+      "https://data.texas.gov/resource/msah-s2rv.json?additional_id_text=184984"
+     ]
+    }
+   ],
+   "not_found": {
+    "Capacity (MW)": "Searched the Central Registry open data, the tracker, news and developer sites; none states a generator count or megawatts, and the permit file is on TCEQ's Records Online, which is down.",
+    "Turbine/Engine Technology": "Searched the same sources; none names the engine type, and the permit file could not be opened.",
+    "Start year": "Searched the same sources; none gives a start year.",
+    "Latitude/Longitude exact point": "No document with a map or address was found; the point is rough."
+   },
+   "researcher_notes": "A tracker (a lead site) and the Texas Central Registry open data list a standard permit registration for electric generating units, number 184984, filed August 12, 2026 by Bluestem Technology Park LLC. Pending per the registry. The regulated entity number is RN112507637. The registry classes the site as a data center (code 518210). Cleanview, a lead site, names Kairo Development as developer. No document found gives the size. The permit file itself is on TCEQ Records Online, which is down, so this is a human wall. Owner name taken from the registry row; an entity lookup found no existing entity for it, except Tachyon9 Corporation, which is used for the Tachyon9 add. Location: Rogers town center used as a rough point. The registry gives the site as 1.4 miles southeast of US 190 and FM 2184 in Rogers.",
+   "action": "Create the plant with the unit row below. Put RN112507637 and permit 184984 in Notes on separate lines. Leave capacity blank.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "unknown",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://data.texas.gov/resource/msah-s2rv.json?additional_id_text=184984"
+      ],
+      "Status Data Source": [
+       "https://data.texas.gov/resource/msah-s2rv.json?additional_id_text=184984"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://data.texas.gov/resource/msah-s2rv.json?additional_id_text=184984"
+      ],
+      "Captive Data Source": [
+       "https://txdatacenterwatch.com/power-plants/"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/msah-s2rv.json?additional_id_text=184984",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Texas Central Registry open data row for permit 184984: regulated entity RN112507637, BLUESTEM TECHNOLOGY PARK, county BELL, applicant, status and affiliation date. The JSON row holds the permit number."
+      },
+      {
+       "url": "https://txdatacenterwatch.com/power-plants/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Tracker page 'Texas power plants: new permits and proposals', entry for this registration, standard permit for electric generating units 184984, filed August 12, 2026; size not stated."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "August",
+       "sources": [
+        "https://data.texas.gov/resource/msah-s2rv.json?additional_id_text=184984"
+       ]
+      }
+     ],
+     "researcher_notes": "The registry row for permit 184984 lists the site and the applicant. The standard permit for electric generating units covers gas-fired generating units, so the fuel is recorded as natural gas; no document names the fuel or engines. Capacity and engine type are blank."
+    }
+   ],
+   "record_id": "us-tx:new:bluestem-technology-park-power-station"
+  },
+  {
+   "plant_name": "St Lawrence Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Glasscock",
+    "City": "Garden City",
+    "Other Name(s)": "St Lawrence Data Center EGU",
+    "Latitude": "31.831345",
+    "Longitude": "-101.675343",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Terra Solis Gas & Oil LLC [100%]",
+    "Notes": "RN112565445\npermit 186016"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=31.831345,-101.675343"
+    ],
+    "Owners Data Source": [
+     "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=186016"
+    ],
+    "links": [
+     "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=186016"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=186016",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas Central Registry open data row for permit 186016: regulated entity RN112565445, ST LAWRENCE DATA CENTER, county GLASSCOCK, applicant, status and affiliation date. The JSON row holds the permit number."
+    },
+    {
+     "url": "https://txdatacenterwatch.com/power-plants/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Tracker page 'Texas power plants: new permits and proposals', entry for this registration, standard permit for electric generating units 186016, filed November 17, 2026; size not stated."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=31.831345,-101.675343",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Google Maps pin at 31.831345,-101.675343. The registry's own site description gives 31.831345 N, 101.675343 W, north of an unnamed access track, 0.92 mile east-northeast of SH 137."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "November",
+     "sources": [
+      "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=186016"
+     ]
+    }
+   ],
+   "not_found": {
+    "Capacity (MW)": "Searched the Central Registry open data, the tracker, news and developer sites; none states a generator count or megawatts, and the permit file is on TCEQ's Records Online, which is down.",
+    "Turbine/Engine Technology": "Searched the same sources; none names the engine type, and the permit file could not be opened.",
+    "Start year": "Searched the same sources; none gives a start year.",
+    "Latitude/Longitude exact point": "No document with a map or address was found; the point is rough."
+   },
+   "researcher_notes": "A tracker (a lead site) and the Texas Central Registry open data list a standard permit registration for electric generating units, number 186016, filed November 17, 2026 by Terra Solis Gas & Oil LLC. Pending per the registry. The regulated entity number is RN112565445. Another research part found the site is a cryptocurrency mining data center. Registration 186014 for the same site shows as cancelled. No document found gives the size. The permit file itself is on TCEQ Records Online, which is down, so this is a human wall. Owner name taken from the registry row; an entity lookup found no existing entity for it, except Tachyon9 Corporation, which is used for the Tachyon9 add. Location: The registry's own site description gives 31.831345 N, 101.675343 W, north of an unnamed access track, 0.92 mile east-northeast of SH 137.",
+   "action": "Create the plant with the unit row below. Put RN112565445 and permit 186016 in Notes on separate lines. Leave capacity blank.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "unknown",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=186016"
+      ],
+      "Status Data Source": [
+       "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=186016"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=186016"
+      ],
+      "Captive Data Source": [
+       "https://txdatacenterwatch.com/power-plants/"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=186016",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Texas Central Registry open data row for permit 186016: regulated entity RN112565445, ST LAWRENCE DATA CENTER, county GLASSCOCK, applicant, status and affiliation date. The JSON row holds the permit number."
+      },
+      {
+       "url": "https://txdatacenterwatch.com/power-plants/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Tracker page 'Texas power plants: new permits and proposals', entry for this registration, standard permit for electric generating units 186016, filed November 17, 2026; size not stated."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "November",
+       "sources": [
+        "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=186016"
+       ]
+      }
+     ],
+     "researcher_notes": "The registry row for permit 186016 lists the site and the applicant. The standard permit for electric generating units covers gas-fired generating units, so the fuel is recorded as natural gas; no document names the fuel or engines. Capacity and engine type are blank."
+    }
+   ],
+   "record_id": "us-tx:new:st-lawrence-data-center-power-station"
+  },
+  {
+   "plant_name": "Tachyon9 Pecos Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Reeves",
+    "City": "Pecos",
+    "Other Name(s)": "Project Frontier Tachyon9 Pecos Data Center Campus",
+    "Latitude": "31.4229",
+    "Longitude": "-103.4932",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Tachyon9 Corporation [100%]",
+    "Notes": "RN112570130\npermit 186122"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=31.4229,-103.4932"
+    ],
+    "Owners Data Source": [
+     "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=186122"
+    ],
+    "links": [
+     "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=186122"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=186122",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas Central Registry open data row for permit 186122: regulated entity RN112570130, PROJECT FRONTIER TACHYON9 PECOS DATA CENTER CAMPUS, county REEVES, applicant, status and affiliation date. The JSON row holds the permit number."
+    },
+    {
+     "url": "https://txdatacenterwatch.com/power-plants/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Tracker page 'Texas power plants: new permits and proposals', entry for this registration, standard permit for electric generating units 186122, filed November 24, 2026; size not stated."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=31.4229,-103.4932",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Google Maps pin at 31.4229,-103.4932. Pecos town center used as a rough point. The tracker gives the site as south of Pecos off TX-17 and RR 1934."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "November",
+     "sources": [
+      "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=186122"
+     ]
+    }
+   ],
+   "not_found": {
+    "Capacity (MW)": "Searched the Central Registry open data, the tracker, news and developer sites; none states a generator count or megawatts, and the permit file is on TCEQ's Records Online, which is down.",
+    "Turbine/Engine Technology": "Searched the same sources; none names the engine type, and the permit file could not be opened.",
+    "Start year": "Searched the same sources; none gives a start year.",
+    "Latitude/Longitude exact point": "No document with a map or address was found; the point is rough."
+   },
+   "researcher_notes": "A tracker (a lead site) and the Texas Central Registry open data list a standard permit registration for electric generating units, number 186122, filed November 24, 2026 by Tachyon9 Corporation. Pending per the registry. The regulated entity number is RN112570130. This is not the Vantage Project Frontier campus in Shackelford County. The tracker lists the project twice with the same permit. No document found gives the size. The permit file itself is on TCEQ Records Online, which is down, so this is a human wall. Owner name taken from the registry row; an entity lookup found no existing entity for it, except Tachyon9 Corporation, which is used for the Tachyon9 add. Location: Pecos town center used as a rough point. The tracker gives the site as south of Pecos off TX-17 and RR 1934.",
+   "action": "Create the plant with the unit row below. Put RN112570130 and permit 186122 in Notes on separate lines. Leave capacity blank.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "unknown",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=186122"
+      ],
+      "Status Data Source": [
+       "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=186122"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=186122"
+      ],
+      "Captive Data Source": [
+       "https://txdatacenterwatch.com/power-plants/"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=186122",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Texas Central Registry open data row for permit 186122: regulated entity RN112570130, PROJECT FRONTIER TACHYON9 PECOS DATA CENTER CAMPUS, county REEVES, applicant, status and affiliation date. The JSON row holds the permit number."
+      },
+      {
+       "url": "https://txdatacenterwatch.com/power-plants/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Tracker page 'Texas power plants: new permits and proposals', entry for this registration, standard permit for electric generating units 186122, filed November 24, 2026; size not stated."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "November",
+       "sources": [
+        "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=186122"
+       ]
+      }
+     ],
+     "researcher_notes": "The registry row for permit 186122 lists the site and the applicant. The standard permit for electric generating units covers gas-fired generating units, so the fuel is recorded as natural gas; no document names the fuel or engines. Capacity and engine type are blank."
+    }
+   ],
+   "record_id": "us-tx:new:tachyon9-pecos-data-center-power-station"
+  }
+ ],
+ "newunits": [],
+ "monitor": [
+  {
+   "plant_name": "IPP 1 near Pecos",
+   "gem_plant_id": "",
+   "watch_case": "no_generation",
+   "recheck_by": "2027-02",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Istmo Development Holdings LLC",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112568936"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112568936",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "TCEQ open data, dataset 9iad-hrn8, RN112568936: IPP 1, Istmo Development Holdings LLC, Reeves County, air permit 186100 pending since Nov 20, 2026."
+    }
+   ],
+   "researcher_notes": "Istmo Development Holdings LLC applied on Nov 20, 2026 for a standard permit for electric generating units, 186100, at a site off County Road 408 and 404 north of Interstate 20 near Pecos (RN112568936). No fuel, unit count or size is stated in the open data or the tracker. The same company has a storm water permit for a Pecos Data Center Campus Phase 1 at RN112567763 and the open data shows no tie between the two. Searched the open data and a web search for the permit number; nothing names the generators. Check the permit application when TCEQ is back."
+  },
+  {
+   "plant_name": "Prairie Hound Ranch power units near Crane",
+   "gem_plant_id": "",
+   "watch_case": "no_generation",
+   "recheck_by": "2027-02",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Prairie Hound Ranch LLC",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112570809"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112570809",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "TCEQ open data, dataset 9iad-hrn8, RN112570809: PRAIRIE HOUND RANCH, Prairie Hound Ranch LLC, Upton County, air permit 186151 pending since Nov 24, 2026, point 31.443821 N, 102.230894 W."
+    }
+   ],
+   "researcher_notes": "Prairie Hound Ranch LLC applied on Nov 24, 2026 for a standard permit for electric generating units, 186151, about 6 miles east of Crane on State Highway 329 then 3 miles northeast, point 31.443821 N, 102.230894 W (open data location text). No fuel, unit count or size is stated. A web search found no other record. Check the application when TCEQ is back."
+  },
+  {
+   "plant_name": "Caldwell Valley Propco 2 power units near Uhland",
+   "gem_plant_id": "",
+   "watch_case": "no_generation",
+   "recheck_by": "2027-02",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Caldwell Valley Propco 2 LLC",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112570858"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112570858",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "TCEQ open data, dataset msah-s2rv, RN112570858: CALDWELL VALLEY PROPCO 2, Caldwell Valley Propco 2 LLC, Caldwell County, air permit 186154 pending since Nov 24, 2026, south of FM 2720 and east of Farmers Road in Uhland."
+    }
+   ],
+   "researcher_notes": "Caldwell Valley Propco 2 LLC applied on Nov 24, 2026 for a standard permit for electric generating units, 186154, south of FM 2720 and east of Farmers Road in Uhland (open data). No fuel, unit count or size is stated, and no developer or data center is named. The name matches Caldwell Valley Technology Park but no document ties them. Check the application when TCEQ is back."
+  },
+  {
+   "plant_name": "Legacy Power Station (Entergy Texas, Sour Lake)",
+   "gem_plant_id": "",
+   "watch_case": "no_generation",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Entergy Texas Inc [100%]",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://txdatacenterwatch.com/power-plants/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://txdatacenterwatch.com/power-plants/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas Data Center Watch power plants page, card for Legacy Power Station (Entergy Texas, Sour Lake): applicant Entergy Texas, Inc., permit 186013, filed Nov 18, 2026, pending. A tracker, so a lead."
+    }
+   ],
+   "researcher_notes": "Entergy Texas Inc filed a case-by-case air permit application with federal greenhouse gas review on Nov 18, 2026, permit 186013 with PSDTX1732 and GHGPSDTX283, for a site off Texas 105 about 2.7 miles east of Sour Lake in Hardin County. The tracker card gives no size, fuel or equipment. The permit type applies to large combustion plants. Searches of Entergy's news releases, its Public Utility Commission dockets and general news found only Legend, Lone Star and Orange County power stations and no Legacy plant. It is not Hardin County Peaking Facility, which sits near Kountze. The Central Registry name is Legacy Power Station, RN112565932. The TCEQ notice could not be opened because the agency site is down and the Wayback Machine has no copy. Look again when the notice or an Entergy filing is available."
+  },
+  {
+   "plant_name": "Freestone Energy Center (American Energy II)",
+   "gem_plant_id": "",
+   "watch_case": "no_generation",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "American Energy II LLC [100%]",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://txdatacenterwatch.com/power-plants/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://txdatacenterwatch.com/power-plants/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas Data Center Watch power plants page, card for Freestone Energy Center (American Energy II): applicant American Energy II LLC, permit 185939, filed Nov 13, 2026, pending. A tracker, so a lead."
+    }
+   ],
+   "researcher_notes": "American Energy II LLC filed a case-by-case air permit application with federal greenhouse gas review on Nov 13, 2026, permit 185939 with PSDTX1730 and GHGPSDTX282, near Fairfield in Freestone County. The Central Registry name is Freestone Energy Center, RN112562913. The tracker card gives no size, fuel or equipment, and no ERCOT interconnection request matches. Web searches found no page naming American Energy II. It is not the Calpine Freestone plant GEM lists, which has a different owner, and not the CleanAI Three Canes or NRG Jewett records in the same county. The TCEQ notice could not be opened because the agency site is down and the Wayback Machine has no copy."
+  },
+  {
+   "plant_name": "Graham Prime Power Facility Building 1 (Walker Ranch Development II)",
+   "gem_plant_id": "",
+   "watch_case": "no_generation",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Walker Ranch Development II LLC [100%]",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://txdatacenterwatch.com/power-plants/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://txdatacenterwatch.com/power-plants/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas Data Center Watch power plants page, card for Graham Prime Power Facility Building 1 (Walker Ranch Development II): applicant Walker Ranch Development II LLC, permit 186113, filed Nov 23, 2026, pending. A tracker, so a lead."
+    }
+   ],
+   "researcher_notes": "Walker Ranch Development II LLC filed a standard permit for electric generating units, number 186113, on Nov 23, 2026, for a site about 3 miles west of Graham on FM 209 in Young County. The Central Registry name is Graham Prime Power Facility Building 1, RN112569587. The tracker card gives no size, fuel or equipment. A search for the company and for Prime Power found no page connecting them to this site. It is not the Luminant Graham power station. The tracker says it found no link to Project Saltworks. The TCEQ notice could not be opened because the agency site is down and the Wayback Machine has no copy."
+  },
+  {
+   "plant_name": "Bastrop 1 (Orchard Rd)",
+   "gem_plant_id": "",
+   "watch_case": "no_generation",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "TX Power Data Opco LLC [100%]",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://txdatacenterwatch.com/power-plants/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://txdatacenterwatch.com/power-plants/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas Data Center Watch power plants page, card for Bastrop 1 (Orchard Rd): applicant TX Power Data Opco LLC, permit 185558, filed Oct 1, 2026, pending. A tracker, so a lead."
+    }
+   ],
+   "researcher_notes": "TX Power Data Opco LLC filed a standard permit for electric generating units, number 185558, on Oct 1, 2026, on Orchard Road at Cedar Creek in Bastrop County. The Central Registry name is Bastrop 1, RN112540380. The tracker card gives no size, fuel or equipment and names no data center. Web searches for the company and the road found nothing. It is a different company and a different registry number from GEM's Burr Computer Environments Energy Center and Bastrop County Power Plant at Cedar Creek. The TCEQ notice could not be opened because the agency site is down and the Wayback Machine has no copy."
+  },
+  {
+   "plant_name": "Solaris Power Solutions power units (Midlothian)",
+   "gem_plant_id": "",
+   "watch_case": "no_generation",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Solaris Power Solutions LLC [100%]",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://txdatacenterwatch.com/power-plants/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://txdatacenterwatch.com/power-plants/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas Data Center Watch power plants page, card for Solaris Power Solutions power units (Midlothian): applicant Solaris Power Solutions LLC, permit 185326, filed Sep 10, 2026, issued Nov 16, 2026. A tracker, so a lead."
+    }
+   ],
+   "researcher_notes": "Solaris Power Solutions LLC filed a standard permit for electric generating units, number 185326, on Sep 10, 2026, and it was issued Nov 16, 2026, near Midlothian in Ellis County. The tracker card gives no size, fuel or equipment. Solaris Energy Infrastructure rents gas turbine power to data centers, but no page found ties it to a Midlothian site or to a customer. GEM's Midlothian Energy Support Facility has a different owner, MCV I LLC, and different registry numbers. The TCEQ notice could not be opened because the agency site is down and the Wayback Machine has no copy."
+  },
+  {
+   "plant_name": "SpaceX Starbase Production Site power units",
+   "gem_plant_id": "",
+   "watch_case": "under_threshold",
+   "recheck_by": "2027-06",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Space Exploration Technologies Corp",
+   "capacity_mw": "31",
+   "refs": {
+    "links": [
+     "https://energynewsbeat.co/ai/texas-cleared-a-748-megawatt-gas-plant-for-spacexs-starbase-ai-campus-two-official-dates-are-on-the-record/",
+     "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=185386"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://energynewsbeat.co/ai/texas-cleared-a-748-megawatt-gas-plant-for-spacexs-starbase-ai-campus-two-official-dates-are-on-the-record/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "News article near the end: registration 185386 covers three Solar Mars 100 turbines, about 31 MW, at 1 Rocket Road. Verifier PASS for 185386 and Solar Mars 100."
+    },
+    {
+     "url": "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=185386",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Central Registry row: STARBASE PRODUCTION SITE, RN107697088, Cameron County, permit 185386 active."
+    }
+   ],
+   "researcher_notes": "The tracker lists permit 185386 as the SpaceX Starbase gas plant for the data center. The registry puts it at the Starbase Production Site, RN107697088, and the news article says it covers three Solar Mars 100 turbines of about 31 MW at 1 Rocket Road. That is under 50 MW. The 750 MW data center plant is permit 185303 at the Boca Chica Facility, already staged. The 31 MW figure rests on one news article, not on the permit."
+  },
+  {
+   "plant_name": "Southridge Data Center power units (Southridge Energy TX)",
+   "gem_plant_id": "L100001023569",
+   "watch_case": "duplicate_check",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Southridge Energy TX LLC",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://data.texas.gov/resource/msah-s2rv.json?additional_id_text=186035"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/msah-s2rv.json?additional_id_text=186035",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Central Registry row: SOUTHRIDGE DATA CENTER, RN112567029, Lee County, Southridge Energy TX LLC, permit 186035 pending since November 19, 2026."
+    }
+   ],
+   "researcher_notes": "The tracker lists standard permit 186035 for electric generating units at 6208 County Road 309 in Lexington, Lee County, with no size. Another research part found reports that the campus will take power from the Sandow Lakes plant GEM already holds as L100001023569, owned by the same company under a different regulated entity. Until the permit file is readable, it is not clear whether the permit is on-site units or the same project. Check the permit when TCEQ Records Online returns."
+  },
+  {
+   "plant_name": "Farmers Electric Cooperative Greenville electric power generation system",
+   "gem_plant_id": "",
+   "watch_case": "unverified",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Farmers Electric Cooperative, Inc.",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://marketplace.heraldbanner.com/greenville-tx/public-notices/texas-commission-on-environmen/AC1E054E0ed35005E8Qjg87B0619",
+     "https://www.tceq.texas.gov/assets/public/permitting/air/NewSourceReview/Agendas/nsredYM_2026-02.htm",
+     "https://web.archive.org/web/20260110095727/https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/180141-nori-english.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://marketplace.heraldbanner.com/greenville-tx/public-notices/texas-commission-on-environmen/AC1E054E0ed35005E8Qjg87B0619",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A Greenville Herald Banner copy of the TCEQ notice of receipt of application. The sentence 'This application would authorize the electric power generation system located at 2000 Interstate Highway 30 East, Greenville, Hunt County, Texas 75402' names the facility. It says the application was submitted May 13, 2025."
+    },
+    {
+     "url": "https://www.tceq.texas.gov/assets/public/permitting/air/NewSourceReview/Agendas/nsredYM_2026-02.htm",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "TCEQ Executive Director's New Source Review agenda for February 2026. The table row reads FARMERS ELECTRIC COOPERATIVE, INC., New Permit, 180141, HUNT, 02/19/2026."
+    },
+    {
+     "url": "https://web.archive.org/web/20260110095727/https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/180141-nori-english.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A saved copy of the TCEQ notice of receipt of application. It names Farmers Electric Cooperative, Inc. and permit 180141, and carries a map marker at longitude -96.060905, latitude 33.134694."
+    }
+   ],
+   "researcher_notes": "Farmers Electric Cooperative, Inc. applied on May 13, 2025 for new air permit 180141 for an electric power generation system at 2000 Interstate Highway 30 East, Greenville, Hunt County. A Greenville Herald Banner copy of the notice of receipt says so, and the notice map marker is at latitude 33.134694, longitude -96.060905. TCEQ's February 2026 agenda lists it as a New Permit for Hunt County dated February 19, 2026. The regulated entity number is RN100577949. A November 2025 notice of preliminary decision also ran in the Greenville Herald Banner. None of the notices names the fuel, the equipment or the megawatts, and a web search found no report of the plant. The pollutants listed include sulfur dioxide and sulfuric acid, so a combustion plant is likely. Add it once the application or a news item names gas or oil and a size. GEM has no plant at this address."
+  }
+ ],
+ "qa": [
+  {
+   "gem_plant_id": "L100001084760",
+   "plant_name": "Roman Energy Center",
+   "concern_type": "other",
+   "question": "Does Google's air permit application 185289 add generating units beyond the 1,664 MW GEM lists for Roman Energy Center?",
+   "finding": "Texas Data Center Watch lists a second case-by-case application, 185289 with PSDTX1722 and GHGPSDTX278, filed by Google LLC on Sep 8, 2026 for the Google Energy Center near Hereford. It sits under the same registry number, RN112472139, as IP Roman III Gas LLC's applications 184403, PSDTX1712 and GHGPSDTX276. The tracker gives no size.",
+   "recommendation": "Treat Google Energy Center as the same site as Roman Energy Center and do not add a new plant. Open the permit notice for 185289 when the TCEQ site is back and add units only if it lists engines not already counted.",
+   "researcher_notes": "Source is the Texas Data Center Watch power plants page, card Google Energy Center (Deaf Smith County), which links it to Project Roman. The registry match is from the Central Registry open data harvest. The TCEQ notice could not be opened and the Wayback Machine has no copy.",
+   "refs": [
+    "https://txdatacenterwatch.com/power-plants/"
+   ],
+   "verifications": [
+    {
+     "url": "https://txdatacenterwatch.com/power-plants/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas Data Center Watch card Google Energy Center (Deaf Smith County): applicant Google LLC, permit 185289, GHGPSDTX278, PSDTX1722, filed Sep 8, 2026. A tracker, so a lead."
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "L100001048059",
+   "plant_name": "Data City Energy Center",
+   "concern_type": "other",
+   "question": "Is the standard permit 186123 filed by Green Hydrogen International Corp the power plant for Energy Abundance's Data City in Webb County?",
+   "finding": "Green Hydrogen International Corp filed a standard permit for electric generating units, 186123, on Nov 24, 2026, off FM 649 about 5 miles south of Texas 359 toward Mirando City. The tracker says the company was renamed Energy Abundance, which is GEM's owner for Data City Energy Center. The card names no data center, size or fuel, and Data City is placed near Laredo in GEM.",
+   "recommendation": "Add the permit to the Data City Energy Center notes once the notice shows gas units at the Mirando City site, and leave Status and capacity as they are for now.",
+   "researcher_notes": "Source is the Texas Data Center Watch power plants page, card Webb County Energy Hub. The rename comes from the tracker's own lead note, which I could not confirm from a company page. A web search for Energy Abundance found only Laredo and hydrogen plans and nothing about Mirando City. The permit type allows units on any fuel, so hydrogen, gas or battery use is not shown. The TCEQ notice could not be opened and the Wayback Machine has no copy.",
+   "refs": [
+    "https://txdatacenterwatch.com/power-plants/"
+   ],
+   "verifications": [
+    {
+     "url": "https://txdatacenterwatch.com/power-plants/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas Data Center Watch card Webb County Energy Hub (Green Hydrogen International Corp): permit 186123, filed Nov 24, 2026, pending; text mentions the renamed Energy Abundance lead. A tracker, so a lead."
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "",
+   "plant_name": "SpaceX Starbase Data Center power station",
+   "concern_type": "permit_number",
+   "question": "Does the staged SpaceX Boca Chica add need permit 185386 as well as 185303 in Notes?",
+   "finding": "The registry puts 185303 at the Boca Chica Facility (RN112524897) and 185386 at the Starbase Production Site (RN107697088). News says 185386 covers three Solar Mars 100 turbines of about 31 MW.",
+   "recommendation": "Keep only 185303 and RN112524897 in Notes for the Boca Chica add. Do not add 185386 to it.",
+   "researcher_notes": "Registry rows are at data.texas.gov datasets 9iad-hrn8 for both permits. Another news report says the 35 turbines are 18 Solar SMT-130, 9 Mitsubishi FT8, 6 GE Vernova TM2500 Plus Gen 6 and 2 TM2500 +G4 Gen 8, about 747.74 MW, filed September 8, 2026.",
+   "refs": [
+    "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=185386",
+    "https://energynewsbeat.co/ai/texas-cleared-a-748-megawatt-gas-plant-for-spacexs-starbase-ai-campus-two-official-dates-are-on-the-record/"
+   ],
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/9iad-hrn8.json?additional_id_text=185386",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Registry row for 185386 at STARBASE PRODUCTION SITE."
+    },
+    {
+     "url": "https://energynewsbeat.co/ai/texas-cleared-a-748-megawatt-gas-plant-for-spacexs-starbase-ai-campus-two-official-dates-are-on-the-record/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Article lists 185303 as the data center plant and 185386 as three Solar Mars 100 turbines."
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "",
+   "plant_name": "PowerSecure diesel generator sites in Houston, Katy and Richmond",
+   "concern_type": "possible_missing_plant",
+   "question": "Do the three PowerSecure air permit sites reach the add threshold for diesel generation?",
+   "finding": "Newspaper notices of Sep and Dec 2025 show PowerSecure, Inc. renewing permit 135034 for a non-emergency diesel engine generator facility at 16720 Pine Forest Ln, Houston, permit 135310 in Katy, and permit 130522 for an Oakbend Medical Center campus in Richmond. The notices give no megawatts and GEM has no PowerSecure plant.",
+   "recommendation": "Look up each site's engine list in the TCEQ permit file once Records Online is back, and add a plant only where the sum of electrical nameplate reaches 50 megawatts.",
+   "researcher_notes": "The notices are on the Texas Press Association public notice site, keys A940722, A940725, A940726 and M813739, M813740. Only the opening text could be read.",
+   "refs": [
+    "https://www.texaspublicnotices.com/Archive/ArchiveDetails.aspx?ID=940722"
+   ],
+   "verifications": []
+  }
+ ],
+ "coverage": {
+  "sources": {
+   "texas-newspaper-notices": {
+    "status": "searched",
+    "how": "Scripted the Texas Press Association public notice search form (postback with hidden fields, paging at 50 per page). The current site holds 2025-12-19 to 2026-12-18 and the archive holds earlier notices; a wider date range silently falls back to the current year. Ran the contract's search phrases plus about 140 company-name and keyword searches. Results show only the first 490 characters of each notice and the detail pages sit behind a human check that was not bypassed. Full notice text was got instead from TCEQ notice PDF saved copies and newspaper marketplace pages where they exist, and permits were cross-checked against a third-party tracker.",
+    "found": "146 notices about power, data center or utility applicants kept out of about 3,400 notices returned. Nearly all electric generating permits were already in the batch. New: Recycled Resources LLC (Kleberg County, PSD permit 186015L001, Kingsville Record Dec 10, 2026); Farmers Electric Cooperative permit 180141 (watch item); 16 adds and several watch items from the tracker cross-check. Many November 2026 filings have no newspaper notice yet.",
+    "read": [
+     "https://www.texaspublicnotices.com/Search.aspx",
+     "https://www.texaspublicnotices.com/Archive/ArchiveSearch.aspx",
+     "https://txdatacenterwatch.com/power-plants/",
+     "batches/us-tx/work_scope/tx-newspaper-notices/notices.json"
+    ],
+    "date": "2026-12-18"
+   }
+  },
+  "queues": {},
+  "ids_followup": {},
+  "data_centers": {
+   "prime-data-centers-caldwell-county-power-station": {
+    "decision": "add",
+    "record_id": "us-tx:new:prime-data-centers-caldwell-county-power-station",
+    "plant_id": "",
+    "note": "Added from the Central Registry row and the tracker; capacity unknown so left blank.",
+    "checked": "2026-12-18"
+   },
+   "prime-data-centers-culberson-county-power-station": {
+    "decision": "add",
+    "record_id": "us-tx:new:prime-data-centers-culberson-county-power-station",
+    "plant_id": "",
+    "note": "Added from the Central Registry row and the tracker; capacity unknown so left blank.",
+    "checked": "2026-12-18"
+   },
+   "prime-data-centers-dfw02-royse-city-power-station": {
+    "decision": "add",
+    "record_id": "us-tx:new:prime-data-centers-dfw02-royse-city-power-station",
+    "plant_id": "",
+    "note": "Added from the Central Registry row and the tracker; capacity unknown so left blank.",
+    "checked": "2026-12-18"
+   },
+   "prometheus-hyperscale-sowers-power-station": {
+    "decision": "add",
+    "record_id": "us-tx:new:prometheus-hyperscale-sowers-power-station",
+    "plant_id": "",
+    "note": "Added from the Central Registry row and the tracker; capacity unknown so left blank.",
+    "checked": "2026-12-18"
+   },
+   "nexus-8-south-data-center-power-station": {
+    "decision": "add",
+    "record_id": "us-tx:new:nexus-8-south-data-center-power-station",
+    "plant_id": "",
+    "note": "Added from the Central Registry row and the tracker; capacity unknown so left blank.",
+    "checked": "2026-12-18"
+   },
+   "nscale-ward-county-ii-power-station": {
+    "decision": "add",
+    "record_id": "us-tx:new:nscale-ward-county-ii-power-station",
+    "plant_id": "",
+    "note": "Added from the Central Registry row and the tracker; capacity unknown so left blank.",
+    "checked": "2026-12-18"
+   },
+   "bluestem-technology-park": {
+    "decision": "add",
+    "record_id": "us-tx:new:bluestem-technology-park-power-station",
+    "plant_id": "",
+    "note": "Added with capacity blank from the pending standard permit 184984.",
+    "checked": "2026-12-18"
+   },
+   "st-lawrence-data-center": {
+    "decision": "add",
+    "record_id": "us-tx:new:st-lawrence-data-center-power-station",
+    "plant_id": "",
+    "note": "Added with capacity blank from the pending standard permit 186016.",
+    "checked": "2026-12-18"
+   },
+   "project-frontier-tachyon9-pecos-data-center-campus": {
+    "decision": "add",
+    "record_id": "us-tx:new:tachyon9-pecos-data-center-power-station",
+    "plant_id": "",
+    "note": "Added with capacity blank from the pending standard permit 186122.",
+    "checked": "2026-12-18"
+   },
+   "southridge-data-center": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "L100001023569",
+    "note": "Watch item made because reports tie the campus to the Sandow Lakes plant GEM already holds.",
+    "checked": "2026-12-18"
+   }
+  },
+  "irp_plans": {},
+  "dedup": {
+   "us-tx:new:prime-data-centers-caldwell-county-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "GEM export searched by owner, county and place for Caldwell, Culberson, Hunt, Kaufman, Williamson and Ward counties; no plant of this applicant. Staged adds in the same county checked by owner and site: Edged Caldwell County (different company, different registry row), Big Watt Austin, Bobcat, Caldwell County Energy Center, Stella Mustang Ridge, Schneider."
+   },
+   "us-tx:new:prime-data-centers-culberson-county-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "GEM export searched by owner, county and place for Caldwell, Culberson, Hunt, Kaufman, Williamson and Ward counties; no plant of this applicant. Staged adds in the same county checked by owner and site: none from this applicant."
+   },
+   "us-tx:new:prime-data-centers-dfw02-royse-city-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "GEM export searched by owner, county and place for Caldwell, Culberson, Hunt, Kaufman, Williamson and Ward counties; no plant of this applicant. Staged adds in the same county checked by owner and site: none from this applicant."
+   },
+   "us-tx:new:prometheus-hyperscale-sowers-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "GEM export searched by owner, county and place for Caldwell, Culberson, Hunt, Kaufman, Williamson and Ward counties; no plant of this applicant. Staged adds in the same county checked by owner and site: none from this applicant."
+   },
+   "us-tx:new:nexus-8-south-data-center-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "GEM export searched by owner, county and place for Caldwell, Culberson, Hunt, Kaufman, Williamson and Ward counties; no plant of this applicant. Staged adds in the same county checked by owner and site: none from this applicant."
+   },
+   "us-tx:new:nscale-ward-county-ii-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "GEM export searched by owner, county and place for Caldwell, Culberson, Hunt, Kaufman, Williamson and Ward counties; no plant of this applicant. Staged adds in the same county checked by owner and site: none from this applicant."
+   },
+   "us-tx:new:recycled-resources-bishop-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "No GEM plant in Kleberg County; nearest checked were SpaceX power station (Cameron, cancelled) and the King Ranch Power Plant permit 179868 of ET Genco, which is a separate registered site (RN112194998) and not in GEM or staging by that name."
+   },
+   "us-tx:new:generate-caldwell-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Checked GEM's Tract Austin Power Plant (L100001084848) in Caldwell County near Lockhart: different owner, permit and site, but it may serve the same data center campus, flagged in the action. Staged Caldwell adds Caldwell County Energy Center, Big Watt Austin, Bobcat, Schneider, Stella Mustang Ridge and Edged Caldwell County are other companies and places."
+   },
+   "us-tx:new:compal-usa-technology-taylor-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Searched the Texas rows of the export by owner, county and city; no GEM plant in Williamson County is held by this owner. Same-county adds in other parts were checked by permit number and none carries 185221."
+   },
+   "us-tx:new:starlink-factory-bastrop-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Searched the Texas rows of the export by owner, county and city; no GEM plant in Bastrop County is held by this owner. Same-county adds in other parts were checked by permit number and none carries 185366."
+   },
+   "us-tx:new:voltagrid-temple-tmp-1-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Searched the Texas rows of the export by owner, county and city; no GEM plant in Bell County is held by this owner. Same-county adds in other parts were checked by permit number and none carries 186177."
+   },
+   "us-tx:new:voltagrid-fort-stockton-fst-2-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Searched the Texas rows of the export by owner, county and city; no GEM plant in Pecos County is held by this owner. Same-county adds in other parts were checked by permit number and none carries 186001. FST-1 (185943) was not in this group; the merge should check whether FST-2 and FST-3 are one campus."
+   },
+   "us-tx:new:voltagrid-fort-stockton-fst-3-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Searched the Texas rows of the export by owner, county and city; no GEM plant in Pecos County is held by this owner. Same-county adds in other parts were checked by permit number and none carries 186111. FST-1 (185943) was not in this group; the merge should check whether FST-2 and FST-3 are one campus."
+   },
+   "us-tx:new:mara-pecos-upland-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Searched the Texas rows of the export by owner, county and city; no GEM plant in Reeves County is held by this owner. Same-county adds in other parts were checked by permit number and none carries 185543."
+   },
+   "us-tx:new:bluestem-technology-park-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Searched the Texas rows of the export by owner, county and city; no GEM plant in Bell County is held by this owner. Same-county adds in other parts were checked by permit number and none carries 184984."
+   },
+   "us-tx:new:st-lawrence-data-center-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Searched the Texas rows of the export by owner, county and city; no GEM plant in Glasscock County is held by this owner. Same-county adds in other parts were checked by permit number and none carries 186016."
+   },
+   "us-tx:new:tachyon9-pecos-data-center-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Searched the Texas rows of the export by owner, county and city; no GEM plant in Reeves County is held by this owner. Same-county adds in other parts were checked by permit number and none carries 186122."
+   }
+  },
+  "watch_name": {
+   "IPP 1 near Pecos": "",
+   "Prairie Hound Ranch power units near Crane": "",
+   "Caldwell Valley Propco 2 power units near Uhland": "",
+   "SpaceX Starbase Production Site power units": {},
+   "Southridge Data Center power units (Southridge Energy TX)": {}
+  }
+ },
+ "source_log": [
+  {
+   "url": "https://data.texas.gov/resource/msah-s2rv.json",
+   "used_for": [
+    "registry rows"
+   ],
+   "outcome": "verified",
+   "note": "Central Registry open data, several datasets"
+  },
+  {
+   "url": "https://txdatacenterwatch.com/power-plants/",
+   "used_for": [
+    "lead"
+   ],
+   "outcome": "verified",
+   "note": "tracker, lead site"
+  },
+  {
+   "url": "https://gopermitpulse.com/permits/184914",
+   "used_for": [
+    "permit page"
+   ],
+   "outcome": "failed",
+   "note": "server error 500 on all seven permit numbers; the address pattern may be wrong"
+  },
+  {
+   "url": "https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/186194-nori-english.pdf",
+   "used_for": [
+    "notice text"
+   ],
+   "outcome": "dead",
+   "note": "404 live and no Wayback snapshot found for any of the seven permits"
+  },
+  {
+   "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN112526959",
+   "used_for": [
+    "Recycled Resources"
+   ],
+   "outcome": "verified",
+   "note": "open data"
+  },
+  {
+   "url": "https://www.gopermitpulse.com/permits/d53ed33b-703d-4c8d-a9fb-aca23987b3fd",
+   "used_for": [
+    "Recycled Resources"
+   ],
+   "outcome": "verified",
+   "note": "lead site"
+  },
+  {
+   "url": "https://austinio.com/texas-gas-generation-buildout.html",
+   "used_for": [
+    "Recycled Resources"
+   ],
+   "outcome": "verified",
+   "note": "lead site"
+  },
+  {
+   "url": "https://x.com/xdNiBoR/status/2131109706387112140",
+   "used_for": [
+    "capacity claim"
+   ],
+   "outcome": "failed",
+   "note": "post on X, unverified, not cited"
+  },
+  {
+   "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN112531975",
+   "used_for": [
+    "Brother 1"
+   ],
+   "outcome": "verified",
+   "note": "open data"
+  },
+  {
+   "url": "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112568936",
+   "used_for": [
+    "IPP 1"
+   ],
+   "outcome": "verified",
+   "note": "open data"
+  },
+  {
+   "url": "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112570809",
+   "used_for": [
+    "Prairie Hound"
+   ],
+   "outcome": "verified",
+   "note": "open data"
+  },
+  {
+   "url": "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112570858",
+   "used_for": [
+    "Caldwell Valley"
+   ],
+   "outcome": "verified",
+   "note": "open data"
+  },
+  {
+   "url": "https://txdatacenterwatch.com/power-plants/",
+   "used_for": [
+    "all nine projects"
+   ],
+   "outcome": "verified",
+   "note": "Tracker, a lead."
+  },
+  {
+   "url": "https://caldwellcounty.texas.gov/files/public-documents/agendas/2026/docs/agenda-packets/12.10.26%20Agenda%20Packet.pdf",
+   "used_for": [
+    "Generate Caldwell owner and site"
+   ],
+   "outcome": "verified",
+   "note": "County packet item I.8."
+  },
+  {
+   "url": "https://www.aterio.io/insights/us-power-generation/ep/caldwell-valley-btm--91267",
+   "used_for": [
+    "Generate Caldwell fuel and engine type"
+   ],
+   "outcome": "verified",
+   "note": "Aterio, a lead."
+  },
+  {
+   "url": "https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/<permit>-nori-english.pdf",
+   "used_for": [
+    "notice text"
+   ],
+   "outcome": "dead",
+   "note": "Live address returns 404 for all seven permits and the Wayback availability lookup returns no snapshot for nori, napd or pls."
+  },
+  {
+   "url": "https://txdatacenterwatch.com/power-plants/",
+   "used_for": [
+    "listing"
+   ],
+   "outcome": "verified",
+   "note": "Tracker page; lead site."
+  },
+  {
+   "url": "https://data.texas.gov/resource/msah-s2rv.json",
+   "used_for": [
+    "permit rows"
+   ],
+   "outcome": "verified",
+   "note": "Central Texas registry"
+  },
+  {
+   "url": "https://data.texas.gov/resource/9iad-hrn8.json",
+   "used_for": [
+    "permit rows"
+   ],
+   "outcome": "verified",
+   "note": "Border and Permian registry"
+  },
+  {
+   "url": "https://gopermitpulse.com/permit/185386",
+   "used_for": [
+    "permit page"
+   ],
+   "outcome": "failed",
+   "note": "404 for 185386, 185303, 185366 and 185221"
+  },
+  {
+   "url": "http://archive.org/wayback/available?url=https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/186016-nori-english.pdf",
+   "used_for": [
+    "notice letters"
+   ],
+   "outcome": "failed",
+   "note": "No snapshot for nine permits tried"
+  }
+ ],
+ "plant_findings": [
+  {
+   "gem_plant_id": "L100001047780",
+   "plant_name": "Williamson County Power Plant",
+   "permit": "185729 (also 185746 active and 185730 cancelled at the same registry entry)",
+   "rn": "RN112548003",
+   "finding": "Big Watt Digital LLC applied October 14, 2026 for standard permit 185729, pending, at TAYLOR TECHNOLOGY CAMPUS, Williamson County, from US 79 and Highway 619, 1.1 miles east. The tracker ties it to ERCOT request 27INR0606, 449 MW, December 2028, which is the request GEM already tracks for this plant (shard note names Big Watt Mustang Power). Add RN112548003 and permit 185729 to Notes if the plant agent has not; the existing owner Fort Worth Power Core LLC differs from the applicant Big Watt Digital LLC, which is worth a question to the reviewer.",
+   "refs": [
+    "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112548003",
+    "https://txdatacenterwatch.com/power-plants/"
+   ],
+   "verified": true
+  },
+  {
+   "gem_plant_id": "",
+   "plant_name": "Big Watt Austin power station (staged us-tx:new:big-watt-austin-power-station)",
+   "permit": "185913",
+   "rn": "RN112562335",
+   "finding": "Big Watt Digital LLC applied November 13, 2026 for standard permit 185913, pending, at CAMINO TECHNOLOGY CENTER, Caldwell County, from Texas 21 and Camino Road 8.2 miles northeast, Old Lockhart Road, FM 2720, Farmers Road. The tracker says ERCOT lists Big Watt Power Austin-1, 29INR0167, 448.98 MW in the same county, and links it as unconfirmed. The staged add has the same county and a similar developer name but the owner is Big Watt Power Austin-1 LLC. Add RN112562335 and permit 185913 to the staged add Notes only if the reviewer accepts the link; the tie is not confirmed by any document.",
+   "refs": [
+    "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112562335",
+    "https://txdatacenterwatch.com/power-plants/"
+   ],
+   "verified": true
+  },
+  {
+   "gem_plant_id": "L100001080966",
+   "plant_name": "Crusoe-Blue Energy data center power station",
+   "unit_name": "",
+   "field": "Notes",
+   "value": "RN112531975\nair permit 185394, PSDTX1726, GHGPSDTX280",
+   "gem_value": "gas to nuclear",
+   "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN112531975",
+   "where": "TCEQ open data dataset tzyg-j7q4, rows for RN112531975: BLUE ENERGY CENTER - PORT OF VICTORIA, BROTHER 1 LLC, permits 185394, PSDTX1726 and GHGPSDTX280 pending since 2026-09-18. Add these lines above the existing Notes text, which stays as is.",
+   "doc": "TCEQ Central Registry open data",
+   "verification": {
+    "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN112531975",
+    "ok": true,
+    "contains_value": true,
+    "name_found": true,
+    "note": "Open data rows name BROTHER 1 LLC, RN112531975 and permit 185394. The site name Blue Energy Center and the Victoria location match the GEM plant, whose own shard already ties Brother 1 LLC to Blue Energy."
+   }
+  },
+  {
+   "gem_plant_id": "L100001080966",
+   "plant_name": "Crusoe-Blue Energy data center power station",
+   "unit_name": "1",
+   "field": "Status Detail",
+   "value": "Sep 18, 2026: Brother 1 LLC filed air permit application 185394 with the Texas Commission on Environmental Quality, with federal Prevention of Significant Deterioration permit PSDTX1726 and greenhouse gas permit GHGPSDTX280, all pending. A notice of intent appeared in the Victoria Advocate on Dec 9, 2026.\n\nhttps://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN112531975",
+   "gem_value": "NF: BTM plant. Gas-to-nuclear conversion by 2031.",
+   "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN112531975",
+   "where": "Same open data rows; the filing date is the affiliation start date 2026-09-18. The Dec 9 notice is from the Texas Press Association site listing, whose detail page could not be read.",
+   "doc": "TCEQ Central Registry open data",
+   "verification": {
+    "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN112531975",
+    "ok": true,
+    "contains_value": true,
+    "name_found": true,
+    "note": "Rows give permit numbers, status PENDING and date 2026-09-18. Add above existing Status Detail text and add a pre-construction milestone for September 2026 only if the reviewer accepts the air permit as the status step; the unit is already pre-construction."
+   }
+  }
+ ],
+ "skipped": {
+  "Big Watt Digital power units (Taylor)": "Already in GEM as Williamson County Power Plant, L100001047780, so recorded as a plant finding.",
+  "Big Watt Digital power units (Uhland)": "Already staged as us-tx:new:big-watt-austin-power-station; the tie to this permit is unconfirmed, so recorded as a plant finding.",
+  "Sowers I and Sowers II": "Staged as one add with two units (us-tx:new:prometheus-hyperscale-sowers-power-station), not skipped.",
+  "Acrohash EGU (Manor)": "Acrohash LLC permit 186178 is not yet in the TCEQ open data, and PermitPulse and web searches give nothing beyond the tracker line, so no fuel, size or place beyond 20918 Blake Manor Road can be verified; nothing staged, recheck when TCEQ returns.",
+  "Project X Innovation Hub power units (RLA Capital Group, Sealy)": "RLA Capital Group permit 186195 is not in the TCEQ open data yet and no other source was found, so nothing was staged; recheck when TCEQ returns.",
+  "Rayburn Energy Station II": "Already staged: it is GEM plant L100001043011, Rayburn Energy Station, 570 MW, ERCOT 28INR0108, with a construction update in shards/L100001043011.json from the cooperative's June 2026 groundbreaking release.",
+  "Google Energy Center (Deaf Smith County)": "Same registry number as GEM's Roman Energy Center (L100001084760); a question record is staged instead of a new plant.",
+  "Webb County Energy Hub (Green Hydrogen International)": "Probably GEM's Data City Energy Center (L100001048059); a question record is staged because the permit gives no fuel or size.",
+  "SpaceX Starbase power units (permit 185386)": "Not skipped: made a watch item because registration 185386 is the Starbase Production Site, about 31 MW of three Solar Mars 100 turbines, under 50 MW.",
+  "SpaceX Super-Compute Facility power units (Starbase, second registration), 186012": "Already staged: staged_newplants.json and tx-queues-federal.json mention 186012 as the pending Bloom fuel cell application at RN112524897, not a gas or oil plant.",
+  "SpaceX Brownsville power units, 185303": "Already staged as us-tx:new:spacex-starbase-data-center-power-station; the registry puts 185303 at the Boca Chica Facility, RN112524897, and the tracker's Brownsville label is the same site.",
+  "VoltaGrid power units (Shackelford County), 180842": "The registry shows 180842 as cancelled for ABI-1, RN112247101; its replacement 182467 is already in Notes of GEM plant L100001048429.",
+  "Project Frontier Tachyon9 Pecos Data Center Campus (second listing)": "Same permit 186122 listed twice by the tracker; one add made: us-tx:new:tachyon9-pecos-data-center-power-station."
+ }
+}

@@ -1,6 +1,6 @@
 # Duplicate check, us-tx
 
-Run 2026-12-14 13:26 against every combustion plant in the export, any fuel. A plant with any line below needs an answer in coverage.json under dedup.
+Run 2026-12-18 16:58 against every combustion plant in the export, any fuel. A plant with any line below needs an answer in coverage.json under dedup.
 
 ## Vantage Omicron Drive Data Center power station
 
@@ -8,6 +8,7 @@ Run 2026-12-14 13:26 against every combustion plant in the export, any fuel. A p
 - In this batch, same county: Vantage Rogers Road Data Center power station (us-tx:new:vantage-rogers-road-data-center-power-station).
 - In this batch, same county: Stream SAT03 Data Center power station (us-tx:new:stream-sat03-data-center-power-station).
 - In this batch, same county: Microsoft SAT15 Data Center power station (us-tx:new:microsoft-sat15-data-center-power-station).
+- In this batch, same county: Microsoft SAT14 Data Center power station (us-tx:new:microsoft-sat14-data-center-power-station).
 
 ## Vantage Rogers Road Data Center power station
 
@@ -15,6 +16,7 @@ Run 2026-12-14 13:26 against every combustion plant in the export, any fuel. A p
 - In this batch, same county: Vantage Omicron Drive Data Center power station (us-tx:new:vantage-omicron-drive-data-center-power-station).
 - In this batch, same county: Stream SAT03 Data Center power station (us-tx:new:stream-sat03-data-center-power-station).
 - In this batch, same county: Microsoft SAT15 Data Center power station (us-tx:new:microsoft-sat15-data-center-power-station).
+- In this batch, same county: Microsoft SAT14 Data Center power station (us-tx:new:microsoft-sat14-data-center-power-station).
 
 ## Microsoft SAT 8990 Data Center power station
 
@@ -31,6 +33,7 @@ Run 2026-12-14 13:26 against every combustion plant in the export, any fuel. A p
 - In this batch, same county: Vantage Omicron Drive Data Center power station (us-tx:new:vantage-omicron-drive-data-center-power-station).
 - In this batch, same county: Vantage Rogers Road Data Center power station (us-tx:new:vantage-rogers-road-data-center-power-station).
 - In this batch, same county: Microsoft SAT15 Data Center power station (us-tx:new:microsoft-sat15-data-center-power-station).
+- In this batch, same county: Microsoft SAT14 Data Center power station (us-tx:new:microsoft-sat14-data-center-power-station).
 
 ## Cipher Barber Lake Data Center power station
 
@@ -48,6 +51,7 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 
 ## Austin Energy new peaker power station
 
+- Same name: Austin Energy Station (fossil gas, pre-construction), GEM location L100001090534.
 - Same name: Tract Austin Power Plant (fossil gas, announced, pre-construction), GEM location L100001084848.
 - Nearby: Hal C Weaver power plant (fossil gas, operating, 2.3 km away), GEM location L100000402483.
 - In this batch, same name: Big Watt Austin power station (us-tx:new:big-watt-austin-power-station).
@@ -64,6 +68,7 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 
 - Same name: SpaceX power station (fossil gas, cancelled), GEM location L100000407369.
 - Nearby: SpaceX power station (fossil gas, cancelled, 0.0 km away), GEM location L100000407369.
+- In this batch, same name: SpaceX Starbase Production Site power units (us-tx:plant:monitor-57).
 - In this batch, same county: Karpower Valley Moored Power Plant (us-tx:new:karpower-valley-moored-power-plant).
 - In this batch, same county: Black Mountain Rattler power station (us-tx:new:black-mountain-rattler-power-station).
 - In this batch, same county: Tenaska Brownsville power station (us-tx:new:tenaska-brownsville-power-station).
@@ -121,6 +126,7 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 - Same name: Power Infrastructure Partners power station (fossil gas, announced), GEM location L100001080968.
 - Same name: Trailblazer Energy Center (coal, cancelled), GEM location L100000104216.
 - Nearby: Trailblazer Energy Center (coal, cancelled, 0.4 km away), GEM location L100000104216.
+- In this batch, same county: CB Sweetwater data center power station (us-tx:new:cb-sweetwater-data-center-power-station).
 - In this batch, same name: Power Infrastructure Partners power station (L100001080968:G100001090991:status).
 - In this batch, same name: Power Infrastructure Partners power station (L100001080968:G100001090991:status-detail).
 - In this batch, same name: Power Infrastructure Partners power station (L100001080968:G100001090991:fuel).
@@ -147,7 +153,7 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 
 ## RWE Blue Kite power station
 
-No GEM plant of any fuel shares its name or sits within 10 kilometers of its point. No other record in this batch overlaps it. gem.wiki shows no page with its name.
+- In this batch, same county: Frontiergen Mathis power station (us-tx:new:frontiergen-mathis-power-station).
 
 ## Kalnin Ventures TempleCloud power station
 
@@ -168,6 +174,7 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 
 ## Milam Station power station
 
+- In this batch, same name: Milam County DC LLC data center (us-tx:plant:monitor-26).
 - In this batch, same name: SE DC Devco Milam West Data Center power station (us-tx:new:se-dc-devco-milam-west-data-center-power-station).
 - In this batch, same name: SE DC Devco Milam East Data Center power station (us-tx:new:se-dc-devco-milam-east-data-center-power-station).
 
@@ -246,6 +253,7 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 - In this batch, same name: Freestone energy center (L100000401560:G100000413043:turbine-engine-technology).
 - In this batch, same name: Freestone energy center (L100000401560:G100000413043:fuel).
 - In this batch, same name: Freestone energy center (L100000401560:G100000413043:status-detail).
+- In this batch, same name: Freestone energy center (L100000401560:G100000413043:equipment-manufacturer-model).
 - In this batch, same name: Freestone energy center (L100000401560:G100001018134:status).
 - In this batch, same name: Freestone energy center (L100000401560:G100001018134:capacity-mw).
 - In this batch, same name: Freestone energy center (L100000401560:G100001018134:start-year).
@@ -253,6 +261,7 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 - In this batch, same name: Freestone energy center (L100000401560:G100001018134:fuel).
 - In this batch, same name: Freestone energy center (L100000401560:G100001018134:status-detail).
 - In this batch, same name: Freestone energy center (L100000401560:G100001018134:owner-s).
+- In this batch, same name: Freestone energy center (L100000401560:G100001018134:equipment-manufacturer-model).
 - In this batch, same name: Freestone energy center (L100000401560:G100000401853:status).
 - In this batch, same name: Freestone energy center (L100000401560:G100000401853:capacity-mw).
 - In this batch, same name: Freestone energy center (L100000401560:G100000401854:status).
@@ -293,6 +302,9 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 
 ## Caldwell County Energy Center power station
 
+- In this batch, same name: Prime Data Centers Caldwell County power station (us-tx:plant:monitor-34).
+- In this batch, same name: Generate Caldwell power station (us-tx:plant:monitor-40).
+- In this batch, same name: Caldwell Valley Propco 2 power units near Uhland (us-tx:plant:monitor-51).
 - In this batch, same county: Big Watt Austin power station (us-tx:new:big-watt-austin-power-station).
 - In this batch, same county: Bobcat power station (us-tx:new:bobcat-power-station).
 - In this batch, same county: Schneider power station (us-tx:new:schneider-power-station).
@@ -430,11 +442,13 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 
 ## SE DC Devco Milam West Data Center power station
 
+- In this batch, same name: Milam County DC LLC data center (us-tx:plant:monitor-26).
 - In this batch, same name: Milam Station power station (us-tx:new:milam-station-power-station).
 - In this batch, same county: SE DC Devco Milam East Data Center power station (us-tx:new:se-dc-devco-milam-east-data-center-power-station).
 
 ## SE DC Devco Milam East Data Center power station
 
+- In this batch, same name: Milam County DC LLC data center (us-tx:plant:monitor-26).
 - In this batch, same name: Milam Station power station (us-tx:new:milam-station-power-station).
 - In this batch, same county: SE DC Devco Milam West Data Center power station (us-tx:new:se-dc-devco-milam-west-data-center-power-station).
 
@@ -554,6 +568,7 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 ## NET Power Aurora 7 power station
 
 - In this batch, same county: Digital Doodle MIP Ranch power station (us-tx:new:digital-doodle-mip-ranch-power-station).
+- In this batch, same county: ProPetro Tarzan power station (us-tx:new:propetro-tarzan-power-station).
 
 ## Temple B2 power station
 
@@ -575,7 +590,8 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 
 ## Manta Ray power station
 
-No GEM plant of any fuel shares its name or sits within 10 kilometers of its point. No other record in this batch overlaps it. gem.wiki shows no page with its name.
+- In this batch, same county: Pacifico Cedar Creek power station (us-tx:new:pacifico-cedar-creek-power-station).
+- In this batch, same county: Starlink Factory Bastrop power station (us-tx:new:starlink-factory-bastrop-power-station).
 
 ## Wild Horse Ranch Energy Center power station
 
@@ -594,10 +610,6 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 - Nearby: Project Permian power station (fossil gas, announced, pre-construction, 9.4 km away), GEM location L100000408060.
 - Nearby: Texas Clean Energy Project (coal, cancelled, 9.7 km away), GEM location L100000104214.
 
-## Atticus Pawnee power station
-
-No GEM plant of any fuel shares its name or sits within 10 kilometers of its point. No other record in this batch overlaps it. gem.wiki shows no page with its name.
-
 ## BaRupOn power station
 
 No GEM plant of any fuel shares its name or sits within 10 kilometers of its point. No other record in this batch overlaps it. gem.wiki shows no page with its name.
@@ -610,6 +622,7 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 
 - Same name: GW Ranch Energy Center (fossil gas, pre-construction), GEM location L100001080448.
 - In this batch, same county: NET Power Aurora 7 power station (us-tx:new:net-power-aurora-7-power-station).
+- In this batch, same county: ProPetro Tarzan power station (us-tx:new:propetro-tarzan-power-station).
 - In this batch, same name: GW Ranch Energy Center (L100001080448:G100001096456:status-detail).
 - In this batch, same name: GW Ranch Energy Center (L100001080448:G100001096456:status-timeline).
 - In this batch, same name: GW Ranch Energy Center (L100001080448:G100001096456:backup-power).
@@ -670,3 +683,90 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 - In this batch, same county: Vantage Omicron Drive Data Center power station (us-tx:new:vantage-omicron-drive-data-center-power-station).
 - In this batch, same county: Vantage Rogers Road Data Center power station (us-tx:new:vantage-rogers-road-data-center-power-station).
 - In this batch, same county: Stream SAT03 Data Center power station (us-tx:new:stream-sat03-data-center-power-station).
+- In this batch, same county: Microsoft SAT14 Data Center power station (us-tx:new:microsoft-sat14-data-center-power-station).
+
+## Pacifico Cedar Creek power station
+
+- Nearby: Bastrop County Power Plant (fossil gas, pre-construction, 6.5 km away), GEM location L100001045975.
+- Nearby: Bastrop energy center (fossil gas, operating, pre-construction, 8.4 km away), GEM location L100000401742.
+- Nearby: Burr Computer Environments Energy Center (fossil gas, pre-construction, 8.5 km away), GEM location L100001083713.
+- In this batch, same county: Manta Ray power station (us-tx:new:manta-ray-power-station).
+- In this batch, same county: Starlink Factory Bastrop power station (us-tx:new:starlink-factory-bastrop-power-station).
+
+## CB Sweetwater data center power station
+
+- Nearby: Trailblazer Energy Center (coal, cancelled, 0.7 km away), GEM location L100000104216.
+- In this batch, same county: Trailblazer Infrastructure Nolan power station (us-tx:new:trailblazer-infrastructure-nolan-power-station).
+
+## Microsoft SAT14 Data Center power station
+
+- Nearby: VoltaGrid SAT-2 Power Plant (fossil gas, pre-construction, 1.4 km away), GEM location L100001080800.
+- In this batch, same county: Vantage Omicron Drive Data Center power station (us-tx:new:vantage-omicron-drive-data-center-power-station).
+- In this batch, same county: Vantage Rogers Road Data Center power station (us-tx:new:vantage-rogers-road-data-center-power-station).
+- In this batch, same county: Stream SAT03 Data Center power station (us-tx:new:stream-sat03-data-center-power-station).
+- In this batch, same county: Microsoft SAT15 Data Center power station (us-tx:new:microsoft-sat15-data-center-power-station).
+
+## ProPetro Tarzan power station
+
+- In this batch, same name: ProPetro RM Power Site (us-tx:plant:monitor-67).
+- In this batch, same county: NET Power Aurora 7 power station (us-tx:new:net-power-aurora-7-power-station).
+- In this batch, same county: Digital Doodle MIP Ranch power station (us-tx:new:digital-doodle-mip-ranch-power-station).
+
+## East Pembrook Mobile Power Station
+
+- Same name: Pembrook Gas Plant Mobile Power Station (fossil gas, pre-construction), GEM location L100001048093.
+- In this batch, same name: Pembrook Gas Plant Mobile Power Station (L100001048093:G100001055039:status).
+- In this batch, same name: Pembrook Gas Plant Mobile Power Station (L100001048093:G100001055039:status-detail).
+- In this batch, same name: Pembrook Gas Plant Mobile Power Station (L100001048093:G100001055039:status-timeline).
+- In this batch, same name: Pembrook Gas Plant Mobile Power Station (L100001048093:G100001055039:owner-s).
+- In this batch, same name: Pembrook Gas Plant Mobile Power Station (L100001048093:G100001055039:turbine-engine-technology).
+- In this batch, same name: Pembrook Gas Plant Mobile Power Station (L100001048093:G100001055039:equipment-manufacturer-model).
+- In this batch, same name: Pembrook Gas Plant Mobile Power Station (L100001048093:G100001055039:backup-power).
+- In this batch, same name: Pembrook Gas Plant Mobile Power Station (L100001048093:G100001055039:captive-industry-use).
+- In this batch, same name: Pembrook Gas Plant Mobile Power Station (L100001048093:G100001055039:captive-industry-type).
+- In this batch, same name: Pembrook Gas Plant Mobile Power Station (L100001048093:G100001055039:captive-non-industry-use).
+- In this batch, same name: Pembrook Gas Plant Mobile Power Station (L100001048093:plant:location).
+
+## Frontiergen George West power station
+
+No GEM plant of any fuel shares its name or sits within 10 kilometers of its point. No other record in this batch overlaps it. gem.wiki shows no page with its name.
+
+## Frontiergen Mathis power station
+
+- In this batch, same county: RWE Blue Kite power station (us-tx:new:rwe-blue-kite-power-station).
+
+## Starlink Factory Bastrop power station
+
+- Same name: Bastrop County Power Plant (fossil gas, pre-construction), GEM location L100001045975.
+- Same name: Bastrop energy center (fossil gas, operating, pre-construction), GEM location L100000401742.
+- In this batch, same county: Manta Ray power station (us-tx:new:manta-ray-power-station).
+- In this batch, same county: Pacifico Cedar Creek power station (us-tx:new:pacifico-cedar-creek-power-station).
+- In this batch, same name: Bastrop County Power Plant (L100001045975:G100001051839:turbine-engine-technology).
+- In this batch, same name: Bastrop County Power Plant (L100001045975:G100001051839:fuel).
+- In this batch, same name: Bastrop County Power Plant (L100001045975:G100001051839:owner-s).
+- In this batch, same name: Bastrop County Power Plant (L100001045975:G100001051841:turbine-engine-technology).
+- In this batch, same name: Bastrop County Power Plant (L100001045975:G100001051841:fuel).
+- In this batch, same name: Bastrop County Power Plant (L100001045975:G100001051841:owner-s).
+- In this batch, same name: Bastrop energy center (L100000401742:G100000401821:status).
+- In this batch, same name: Bastrop energy center (L100000401742:G100001048475:capacity-mw).
+- In this batch, same name: Bastrop energy center (L100000401742:G100001048475:status-detail).
+- In this batch, same name: Bastrop energy center (L100000401742:G100001048475:status-timeline).
+
+## Fort Worth Power Core John Day Road power plant
+
+- In this batch, same county: Fort Worth Power Core Harmon Road power plant (us-tx:new:fort-worth-power-core-harmon-road-power-plant).
+- In this batch, same county: Fort Worth Power Core Lon Stevenson Road power plant (us-tx:new:fort-worth-power-core-lon-stevenson-road-power-plant).
+
+## Fort Worth Power Core Harmon Road power plant
+
+- In this batch, same county: Fort Worth Power Core John Day Road power plant (us-tx:new:fort-worth-power-core-john-day-road-power-plant).
+- In this batch, same county: Fort Worth Power Core Lon Stevenson Road power plant (us-tx:new:fort-worth-power-core-lon-stevenson-road-power-plant).
+
+## Fort Worth Power Core Lon Stevenson Road power plant
+
+- In this batch, same county: Fort Worth Power Core John Day Road power plant (us-tx:new:fort-worth-power-core-john-day-road-power-plant).
+- In this batch, same county: Fort Worth Power Core Harmon Road power plant (us-tx:new:fort-worth-power-core-harmon-road-power-plant).
+
+## Prometheus Hyperscale Kaufman County power station
+
+No GEM plant of any fuel shares its name or sits within 10 kilometers of its point. No other record in this batch overlaps it. gem.wiki shows no page with its name.

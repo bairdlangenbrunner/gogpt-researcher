@@ -1,40 +1,40 @@
-# Texas interconnection queues, gas and oil (2026-12-10)
+# Texas interconnection queues, gas and oil (2026-12-19)
 
 A queue entry is a lead, not proof that a plant exists or will be built. The queue file or page below is the citation.
 
 ## Sources
 
-- MISO generator interconnection queue (includes ERAS rows): open JSON https://www.misoenergy.org/api/giqueue/getprojects, plain GET; 4124 projects, 88 in Texas, 17 state-hidden leads of the state's own owners, 0 ERAS rows, 3 state-hidden entries of owners shared with other states not kept, 68 entries with neither state nor owner shown (https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/)
-- SPP generator interconnection active queue (includes ERAS rows): open CSV https://opsportal.spp.org/Studies/GenerateActiveCSV, plain GET; last updated 2026-12-09; 1018 requests, 106 in Texas, 21 gas or oil, 0 thermal with no fuel shown (https://opsportal.spp.org/Studies/GIActive)
+- MISO generator interconnection queue (includes ERAS rows): open JSON https://www.misoenergy.org/api/giqueue/getprojects, plain GET; 4138 projects, 80 in Texas, 25 state-hidden leads of the state's own owners, 0 ERAS rows, 3 state-hidden entries of owners shared with other states not kept, 67 entries with neither state nor owner shown (https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/)
+- SPP generator interconnection active queue (includes ERAS rows): open CSV https://opsportal.spp.org/Studies/GenerateActiveCSV, plain GET; last updated 2026-12-17; 1018 requests, 106 in Texas, 21 gas or oil, 0 thermal with no fuel shown (https://opsportal.spp.org/Studies/GIActive)
 - ERCOT Generator Interconnection Status (GIS) report: open workbook 20261201_GIS_Report_November2026.xlsx from the ERCOT report listing https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933, plain GET; 1747 large and 31 small generator requests, 169 inactive, 12 cancelled this month; 159 Texas gas, oil or fuel-not-shown requests; ERCOT lists a request only after it asks for a Full Interconnection Study, so a brand-new request can be missing (https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933)
 - EPE queue, read from the Berkeley Lab Queued Up file: open workbook https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx, tab "03. Complete Queue Data", plain GET; 38201 requests in the file, 19 Texas requests in the EPE queue; newest queue date in the file 2025-12-24, so requests filed after that are missing (https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx)
 
 ## Completeness
 
-- MISO generator interconnection queue (includes ERAS rows): 4124 rows read, 105 for the state, 4 gas or oil, 16 fuel not shown
+- MISO generator interconnection queue (includes ERAS rows): 4138 rows read, 105 for the state, 4 gas or oil, 16 fuel not shown
 - SPP generator interconnection active queue (includes ERAS rows): 1018 rows read, 106 for the state, 21 gas or oil, 0 fuel not shown
 - ERCOT Generator Interconnection Status (GIS) report: 1778 rows read, 1778 for the state, 159 gas or oil, 0 fuel not shown
 - EPE queue, read from the Berkeley Lab Queued Up file: 38201 rows read, 19 for the state, 4 gas or oil, 0 fuel not shown
 
 Requests to answer in coverage.json under `queues`: 154.
 
-- MISO S1156
 - MISO S1157
 - MISO J4258
+- MISO S1156
+- MISO J4441
+- MISO J4474
 - MISO J4386
 - MISO J4387
 - MISO J4390
-- MISO J4441
-- MISO J4474
 - MISO J4385
 - MISO J4246
 - MISO J1834
 - MISO R1003
 - MISO J4239
 - MISO J4410
-- MISO R5099
 - MISO J4426
 - MISO J4411
+- MISO R5099
 - SPP GEN-2024-377
 - SPP GEN-2024-343
 - SPP GEN-2023-204

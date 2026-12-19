@@ -1,0 +1,610 @@
+{
+  "meta": {
+    "task": "tx-texreg",
+    "model": "claude-sonnet-5-5",
+    "generated": "2026-12-17T19:00:00-05:00",
+    "done": true,
+    "urls_attempted": 14,
+    "urls_verified": 14,
+    "searched": [
+      "Walked the Texas Secretary of State's issue pages for every weekly Texas Register issue from January 3, 2025 to December 11, 2026 (102 issues; the December 18, 2026 issue is not out yet).",
+      "For 58 issues from November 7, 2025 on, downloaded each issue's In Addition PDF from sos.texas.gov and read it as text.",
+      "For January to October 2025 the old Secretary of State site is gone; read the Internet Archive copies of its In Addition pages for 30 issues, and the University of North Texas Portal to Texas History page-by-page text (IIIF OCR) for the 14 issues the archive lacked or held only partly.",
+      "Searched the text of every issue for air permit, electric generating, power plant, peaking, turbine, engine, generator, data center, cogeneration, megawatt, PSD, 6005, LNG and Public Utility Commission notices.",
+      "Matched each hit to the Texas rows of the unfiltered GEM export by plant name, owner, county and TCEQ site number, and to the batch's staged adds and plant shards.",
+      "Checked the TCEQ Central Registry open data for the sites of Conduit Tollco, NGO Industrial Holdings and Blaine Larsen Farms.",
+      "Result: the Texas Register does print TCEQ air notices, but only a few per month: public meeting and preliminary decision notices for large (PSD) permits, standard permit public meetings (mostly concrete batch plants), a few federal operating permit notices, and the agreed order lists. Notices of receipt of an application for ordinary air permits are not printed. Public Utility Commission notices in the Register are about telephone and water service, not generation."
+    ]
+  },
+  "newplants": [],
+  "newunits": [],
+  "monitor": [
+    {
+      "plant_name": "Conduit Tollco Sunbridge power facility",
+      "gem_plant_id": "",
+      "watch_case": "under_threshold",
+      "recheck_by": "2027-06",
+      "monitor_kind": "new_to_tracker",
+      "irp": false,
+      "owner": "Conduit Tollco, LLC",
+      "capacity_mw": "5",
+      "refs": {
+        "links": [
+          "https://businesswire.com/news/home/20240402741101/en/Conduit-Power-and-Sunbridge-Energy-Services-Announce-Commercial-Operations-of-Natural-Gas-Power-Generation-Facility-at-Sunbridge%E2%80%99s-Compressed-Natural-Gas-Plant-in-the-Permian-Basin",
+          "https://www.sos.texas.gov/sites/default/files/register/issue-645e3b82-2026-06-26/pdf/0626/0626ia.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://businesswire.com/news/home/20240402741101/en/Conduit-Power-and-Sunbridge-Energy-Services-Announce-Commercial-Operations-of-Natural-Gas-Power-Generation-Facility-at-Sunbridge%E2%80%99s-Compressed-Natural-Gas-Plant-in-the-Permian-Basin",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "A press release of April 2, 2024 says Conduit Power built a 5 MW natural gas generator for the Sunbridge compressed natural gas plant in Tarzan. The words 5 MW, Sunbridge and Tarzan were found."
+        },
+        {
+          "url": "https://www.sos.texas.gov/sites/default/files/register/issue-645e3b82-2026-06-26/pdf/0626/0626ia.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "A Texas Register agreed order list of June 26, 2026, 51 TexReg 4221 to 4222, names Conduit Tollco, LLC, Tarzan, Martin County, a fossil fuel electric power generating site, site number RN111718532."
+        }
+      ],
+      "researcher_notes": "The Texas Register of June 26, 2026 prints an agreed order against Conduit Tollco, LLC for a fossil fuel electric power generating site at Tarzan in Martin County. The TCEQ open data names it the Conduit Tollco Sunbridge Facility at 2045 County Road 3200, with a federal air emissions account that is active. A press release of April 2, 2024 gives 5 MW of natural gas generation at the Sunbridge gas plant. That is under the 50 MW threshold. The press release does not say the 5 MW unit is the permitted one, so the link is likely but not confirmed. Recheck for a larger buildout."
+    },
+    {
+      "plant_name": "Larsen Farms Power Generating Facility Plant 1",
+      "gem_plant_id": "",
+      "watch_case": "unverified",
+      "recheck_by": "2027-03",
+      "monitor_kind": "new_to_tracker",
+      "irp": false,
+      "owner": "Blaine Larsen Farms, Inc.",
+      "capacity_mw": "",
+      "refs": {
+        "links": [
+          "https://web.archive.org/web/20250625060400/https://www.sos.state.tx.us/texreg/archive/April112025/In%20Addition/In%20Addition.html",
+          "https://www.tceq.texas.gov/downloads/agency/decisions/agendas/backup/2024/2024-1155-air-e.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://web.archive.org/web/20250625060400/https://www.sos.state.tx.us/texreg/archive/April112025/In%20Addition/In%20Addition.html",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "A Texas Register agreed order list of April 11, 2025 names Blaine Larsen Farms, Incorporated, Dalhart, Hartley County, a power generating facility, permit by rule 140767 and federal operating permit O3896."
+        },
+        {
+          "url": "https://www.tceq.texas.gov/downloads/agency/decisions/agendas/backup/2024/2024-1155-air-e.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The TCEQ enforcement summary says the site is a major source and that generator sets GENSET-9 and GENSET-10 ran past their yearly hour limit. Page 1 and page 2."
+        }
+      ],
+      "researcher_notes": "A Texas Register agreed order list of April 11, 2025 and the TCEQ enforcement summary for docket 2024-1155-AIR-E describe the Larsen Farms Power Generating Facility Plant 1 at 12295 County Road 11, Dalhart. The summary names at least ten electrical generating units, called GENSET-9 and GENSET-10 in the permit by rule, and calls the site a major source. The EPA greenhouse gas program also lists it under the power generation industry code. No document found names the fuel, the size of each set, or the total. The details sit in the federal operating permit file O3896 and permit by rule 140767, which are on TCEQ Records Online and cannot be opened while that service is down. GEM has no plant at this address."
+    }
+  ],
+  "qa": [
+    {
+      "gem_plant_id": "L100001023569",
+      "plant_name": "Sandow Lakes CC power station",
+      "concern_type": "texas_register",
+      "question": "Should the plant's notes carry the TCEQ air permit numbers 177380, PSDTX1650 and GHGPSDTX244 and the applicant name SL Energy Power Plant I, LLC?",
+      "finding": "The Texas Register of April 4, 2025 prints a TCEQ notice of public meeting for these permits, filed by SL Energy Power Plant I, LLC, to build the SL Energy Power Plant I near Lexington in Lee County. The notice says the application was submitted on August 29, 2024. GEM's notes for this plant hold only the site number RN111987863 and the ERCOT number 27INR0071, and the TCEQ open data shows the same site number carries these permits.",
+      "recommendation": "Add one dated line to the Notes of both units giving the permit numbers 177380, PSDTX1650 and GHGPSDTX244, the applicant SL Energy Power Plant I, LLC and the August 29, 2024 application date, and cite the Texas Register issue of April 4, 2025.",
+      "researcher_notes": "The notice is in the In Addition section of the April 4, 2025 issue under the heading Notice of Public Meeting Proposed Air Quality Permit Number 177380, PSDTX1650, and GHGPSDTX244. The text reads: This application was submitted to the TCEQ on August 29, 2024. The site directions run from Lexington on Farm-to-Market Road 112 to County Road 306 in Lee County. The link is to the Internet Archive copy of the old Secretary of State page. The batch already stages a status change to construction for this plant, and this notice does not change that.",
+      "refs": [
+        "https://web.archive.org/web/20250625060406/https://www.sos.state.tx.us/texreg/archive/April42025/In%20Addition/In%20Addition.html"
+      ],
+      "verifications": [
+        {
+          "url": "https://web.archive.org/web/20250625060406/https://www.sos.state.tx.us/texreg/archive/April42025/In%20Addition/In%20Addition.html",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Old Secretary of State In Addition page for April 4, 2025, copy saved June 25, 2025. It holds SL Energy Power Plant I, PSDTX1650 and the sentence with August 29, 2024."
+        }
+      ]
+    },
+    {
+      "gem_plant_id": "L100000402428",
+      "plant_name": "Sealy power peaking facility",
+      "concern_type": "texas_register",
+      "question": "Should the Notes of the Sealy power peaking facility record the cancelled federal operating permit O4170 held by NGO Industrial Holdings LLC?",
+      "finding": "The Texas Register of May 23, 2025 prints an agreed order against NGO Industrial Holdings LLC for the power peaking facility at Sealy, site number RN110650058, for not certifying compliance with federal operating permit O4170. The EIA-860M file for October 2026 still lists all four turbines, SP-1 to SP-4, on its Canceled or Postponed sheet, so the plant never ran and GEM's cancelled status stands.",
+      "recommendation": "Keep the four units cancelled and add one dated line at the top of the plant's Notes naming NGO Industrial Holdings LLC, site number RN110650058 and permit O4170, now cancelled, citing the Texas Register issue of May 23, 2025.",
+      "researcher_notes": "The order is item 18 in the TCEQ agreed order list in the In Addition section of the May 23, 2025 issue, docket 2023-1385-AIR-E. It says: TYPE OF FACILITY: power peaking facility, federal operating permit O4170, failing to certify compliance for each 12-month period following initial permit issuance. The TCEQ open data lists the site at 1576 Substation Road with permit O4170 cancelled. A federal operating permit can be issued for a source that was permitted but never built. The EIA-860M file for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists plant 62685, Sealy Power Peaking Facility, generators SP-1 to SP-4 at 50 MW each, natural gas combustion turbines, on the sheet Canceled or Postponed. They are not on the Operating or Retired sheets.",
+      "refs": [
+        "https://web.archive.org/web/20250615063712/https://www.sos.state.tx.us/texreg/archive/May232025/In%20Addition/In%20Addition.html",
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "verifications": [
+        {
+          "url": "https://web.archive.org/web/20250615063712/https://www.sos.state.tx.us/texreg/archive/May232025/In%20Addition/In%20Addition.html",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Old Secretary of State In Addition page for May 23, 2025, copy saved June 15, 2025. It holds NGO Industrial Holdings, the words power peaking facility and O4170."
+        },
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "EIA-860M October 2026, sheet Canceled or Postponed, plant 62685 Sealy Power Peaking Facility, generators SP-1 to SP-4."
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "issue_date": "2025-04-04",
+      "page": "In Addition, TCEQ notice of public meeting (page not printed on the archive copy)",
+      "agency": "Texas Commission on Environmental Quality",
+      "facility": "SL Energy Power Plant I, LLC, Lee County; air permits 177380, PSDTX1650, GHGPSDTX244; application submitted August 29, 2024",
+      "gem_match": "L100001023569 Sandow Lakes CC power station (same TCEQ site number RN111987863)",
+      "outcome": "qa: permit numbers and applicant name are not in GEM Notes",
+      "address": "https://web.archive.org/web/20250625060406id_/https://www.sos.state.tx.us/texreg/archive/April42025/In%20Addition/In%20Addition.html"
+    },
+    {
+      "issue_date": "2025-11-14",
+      "page": "50 TexReg 7439",
+      "agency": "Texas Commission on Environmental Quality",
+      "facility": "Fermi Equipment Holdco, LLC, electric generating plant near Amarillo, Carson County; permits 181009, PSDTX1670, GHGPSDTX254; application submitted August 1, 2025",
+      "gem_match": "L100001048045 Fermi America Project Matador power station",
+      "outcome": "already in the batch; the notice is a second public source for the permit numbers and dates",
+      "address": "https://www.sos.texas.gov/sites/default/files/register/issue-6918817c-2025-11-14/pdf/1114/1114ia.pdf"
+    },
+    {
+      "issue_date": "2026-05-15",
+      "page": "51 TexReg 3450",
+      "agency": "Texas Commission on Environmental Quality",
+      "facility": "Energy Forge One LLC, Kilby Power Plant, Pecos, Reeves County; permits 181895, PSDTX1684, GHGPSDTX260; application submitted October 17, 2025",
+      "gem_match": "L100001080704 Kilby power plant",
+      "outcome": "already in the batch",
+      "address": "https://www.sos.texas.gov/sites/default/files/register/issue-6d93982a-2026-05-15/pdf/0515/0515ia.pdf"
+    },
+    {
+      "issue_date": "2026-07-24",
+      "page": "51 TexReg 4947",
+      "agency": "Texas Commission on Environmental Quality",
+      "facility": "Fermi Equipment Holdco, LLC, electric generation facility, Carson County; permits 183462, PSDTX1704, GHGPSDTX271; application submitted March 27, 2026",
+      "gem_match": "L100001048045 Fermi America Project Matador power station",
+      "outcome": "already in the batch",
+      "address": "https://www.sos.texas.gov/sites/default/files/register/issue-603fee82-2026-07-24/pdf/0724/0724ia.pdf"
+    },
+    {
+      "issue_date": "2026-11-27",
+      "page": "51 TexReg 8405",
+      "agency": "Texas Commission on Environmental Quality",
+      "facility": "North Royal Energy Center LLC, near Deport, Lamar County; permits 181815, PSDTX1682, GHGPSDTX262; application submitted October 10, 2025",
+      "gem_match": "L100001080798 North Royal Energy Center",
+      "outcome": "already in the batch",
+      "address": "https://www.sos.texas.gov/sites/default/files/register/issue-4801c81b-2026-11-27/pdf/1127/1127ia.pdf"
+    },
+    {
+      "issue_date": "2026-12-11",
+      "page": "51 TexReg 8768",
+      "agency": "Texas Commission on Environmental Quality",
+      "facility": "Crusoe Technologies LLC, electric power generation facility at 615 Farm-to-Market Road 2404, Abilene, Taylor County; permits 182126, PSDTX1688, GHGPSDTX263; application submitted November 7, 2025",
+      "gem_match": "L100001047091 Longhorn Data Center power station",
+      "outcome": "already in the batch",
+      "address": "https://www.sos.texas.gov/sites/default/files/register/issue-9a546de7-2026-12-11/pdf/1211/1211ia.pdf"
+    },
+    {
+      "issue_date": "2026-12-11",
+      "page": "51 TexReg 8769",
+      "agency": "Texas Commission on Environmental Quality",
+      "facility": "Nexus Hubbard Power, LLC, power generation facility at 880 State Highway 171, Hubbard, Hill County; permits 183046, PSDTX1700, GHGPSDTX269",
+      "gem_match": "L100001048014 Nexus Hubbard power plant",
+      "outcome": "already in the batch",
+      "address": "https://www.sos.texas.gov/sites/default/files/register/issue-9a546de7-2026-12-11/pdf/1211/1211ia.pdf"
+    },
+    {
+      "issue_date": "2026-04-17",
+      "page": "51 TexReg 2525-2526",
+      "agency": "Texas Commission on Environmental Quality",
+      "facility": "Vantage Data Centers TX21, LLC, initial federal operating permit for Vantage Data Center TX2, 5207 Rogers Road, San Antonio, Bexar County",
+      "gem_match": "none in GEM; covered by the data center parts (Vantage TX2 listed in _data_centers.md)",
+      "outcome": "no new record here; the notice names no generator count or capacity",
+      "address": "https://www.sos.texas.gov/sites/default/files/register/issue-23c34140-2026-04-17/pdf/0417/0417ia.pdf"
+    },
+    {
+      "issue_date": "2025-02-14",
+      "page": "In Addition, TCEQ policy notice",
+      "agency": "Texas Commission on Environmental Quality",
+      "facility": "New air quality standard permit for natural gas electric generating units (spark-ignited engines only)",
+      "gem_match": "none (policy notice, no facility)",
+      "outcome": "context only: explains why small engine fleets may appear under this standard permit; no record",
+      "address": "https://web.archive.org/web/20250625060812id_/https://www.sos.state.tx.us/texreg/archive/February142025/In%20Addition/In%20Addition.html"
+    },
+    {
+      "issue_date": "2025-05-23",
+      "page": "TCEQ agreed orders list",
+      "agency": "Texas Commission on Environmental Quality",
+      "facility": "NGO Industrial Holdings LLC, power peaking facility, Sealy, Austin County, RN110650058, federal operating permit O4170",
+      "gem_match": "L100000402428 Sealy power peaking facility (cancelled)",
+      "outcome": "qa: an operating permit and emissions account exist for a site GEM calls cancelled",
+      "address": "https://web.archive.org/web/20250615063712id_/https://www.sos.state.tx.us/texreg/archive/May232025/In%20Addition/In%20Addition.html"
+    },
+    {
+      "issue_date": "2026-06-26",
+      "page": "51 TexReg 4221-4222",
+      "agency": "Texas Commission on Environmental Quality",
+      "facility": "Conduit Tollco, LLC, Sunbridge Facility, Tarzan, Martin County, fossil fuel electric power generating site, RN111718532",
+      "gem_match": "none in GEM",
+      "outcome": "monitor: a 2024 press release gives 5 MW, under the threshold",
+      "address": "https://www.sos.texas.gov/sites/default/files/register/issue-645e3b82-2026-06-26/pdf/0626/0626ia.pdf"
+    },
+    {
+      "issue_date": "2025-04-11",
+      "page": "TCEQ agreed orders list",
+      "agency": "Texas Commission on Environmental Quality",
+      "facility": "Blaine Larsen Farms, Inc., Larsen Farms Power Generating Facility Plant 1, Dalhart, Hartley County, RN109220137, at least 10 generator sets",
+      "gem_match": "none in GEM",
+      "outcome": "monitor: fuel and capacity not found",
+      "address": "https://web.archive.org/web/20250625060400id_/https://www.sos.state.tx.us/texreg/archive/April112025/In%20Addition/In%20Addition.html"
+    },
+    {
+      "issue_date": "2025-01-03",
+      "page": "TCEQ agreed orders list, docket 2023-1728-AIR-E",
+      "agency": "Texas Commission on Environmental Quality",
+      "facility": "Entergy Texas, Incorporated, Orange, Orange County, gas-fired power plant, RN102513041",
+      "gem_match": "L100000407866 Orange County Advanced power station",
+      "outcome": "existing plant already in GEM; enforcement order only, no change",
+      "address": "https://web.archive.org/web/20250625061126id_/https://www.sos.state.tx.us/texreg/archive/January32025/In%20Addition/In%20Addition.html"
+    },
+    {
+      "issue_date": "2025-03-14",
+      "page": "TCEQ agreed orders list, docket 2023-0284-IWD-E",
+      "agency": "Texas Commission on Environmental Quality",
+      "facility": "Colorado Bend Services, LLC, Wharton, Wharton County, natural gas-fired combined-cycle electric generating facility, RN104772538",
+      "gem_match": "L100000401943 Colorado Bend energy center power station",
+      "outcome": "existing plant already in GEM; enforcement order only, no change",
+      "address": "https://web.archive.org/web/20250625060531id_/https://www.sos.state.tx.us/texreg/archive/March142025/In%20Addition/In%20Addition.html"
+    },
+    {
+      "issue_date": "2025-05-09",
+      "page": "TCEQ agreed orders list, docket 2023-1087-AIR-E",
+      "agency": "Texas Commission on Environmental Quality",
+      "facility": "Nelson Gardens Energy, LLC, San Antonio, Bexar County, renewable energy facility, RN101478238",
+      "gem_match": "none",
+      "outcome": "landfill gas facility, bioenergy, another tracker",
+      "address": "https://web.archive.org/web/20250623053418id_/https://www.sos.state.tx.us/texreg/archive/May92025/In%20Addition/In%20Addition.html"
+    },
+    {
+      "issue_date": "2025-06-13",
+      "page": "TCEQ agreed orders list, docket 2023-0966-AIR-E",
+      "agency": "Texas Commission on Environmental Quality",
+      "facility": "Channel Energy Center, LLC, Pasadena, Harris County, power generation facility, RN100213107",
+      "gem_match": "L100000401683 Channel energy center LLC power station",
+      "outcome": "existing plant already in GEM; enforcement order only, no change",
+      "address": "https://web.archive.org/web/20250704084620id_/https://www.sos.state.tx.us/texreg/archive/June132025/In%20Addition/In%20Addition.html"
+    },
+    {
+      "issue_date": "2025-08-08",
+      "page": "TCEQ agreed orders list, docket 2023-1738-IWD-E",
+      "agency": "Texas Commission on Environmental Quality",
+      "facility": "Luminant Generation Company LLC, Sunnyvale, Dallas County, steam electric station, RN100673490",
+      "gem_match": "L100000104192 Big Brown Steam Electric Station",
+      "outcome": "existing plant already in GEM; enforcement order only, no change",
+      "address": "https://web.archive.org/web/20260727122000id_/https://www.sos.state.tx.us/texreg/archive/August82025/In%20Addition/In%20Addition.html"
+    },
+    {
+      "issue_date": "2025-08-22",
+      "page": "TCEQ agreed orders list, docket 2024-1124-AIR-E",
+      "agency": "Texas Commission on Environmental Quality",
+      "facility": "Golden Spread Electric Cooperative, Incorporated, Denver City, Yoakum County, electric power generation plant, RN101286433",
+      "gem_match": "L100000401982 Elk Station power plant",
+      "outcome": "existing plant already in GEM; enforcement order only, no change",
+      "address": "https://web.archive.org/web/20260727121939id_/https://www.sos.state.tx.us/texreg/archive/August222025/In%20Addition/In%20Addition.html"
+    },
+    {
+      "issue_date": "2025-08-29",
+      "page": "TCEQ agreed orders list, docket 2025-0550-PST-E",
+      "agency": "Texas Commission on Environmental Quality",
+      "facility": "Crescent Bank and Trust, Carrollton, Dallas County, out-of-service emergency power generator, RN101542983",
+      "gem_match": "none",
+      "outcome": "no GEM match found by plant name, owner or RN; the order names no capacity or fuel; existing site, not a new project; no record",
+      "address": "https://web.archive.org/web/20260518211834id_/https://www.sos.state.tx.us/texreg/archive/August292025/In%20Addition/In%20Addition.html"
+    },
+    {
+      "issue_date": "2025-08-29",
+      "page": "TCEQ agreed orders list, docket 2024-1353-AIR-E",
+      "agency": "Texas Commission on Environmental Quality",
+      "facility": "Ector County Generation, LLC, Goldsmith, Ector County, energy generation plant, RN106754989",
+      "gem_match": "L100000402021 Ector County energy center",
+      "outcome": "existing plant already in GEM; enforcement order only, no change",
+      "address": "https://web.archive.org/web/20260518211834id_/https://www.sos.state.tx.us/texreg/archive/August292025/In%20Addition/In%20Addition.html"
+    },
+    {
+      "issue_date": "2025-09-26",
+      "page": "TCEQ agreed orders list, docket 2024-0423-IWD-E",
+      "agency": "Texas Commission on Environmental Quality",
+      "facility": "Luminant Generation Company LLC, Graham, Young County, steam electric station, RN102563426",
+      "gem_match": "L100000104192 Big Brown Steam Electric Station",
+      "outcome": "existing plant already in GEM; enforcement order only, no change",
+      "address": "https://web.archive.org/web/20251001180042id_/https://www.sos.state.tx.us/texreg/archive/September262025/In%20Addition/In%20Addition.html"
+    },
+    {
+      "issue_date": "2025-11-21",
+      "page": "TCEQ agreed orders list, docket 2023-1316-AIR-E",
+      "agency": "Texas Commission on Environmental Quality",
+      "facility": "BRAZOS ELECTRIC POWER COOPERATIVE, INC., Palo Pinto, Palo Pinto County, electric generation power plant, RN102033891",
+      "gem_match": "L100000401750 R W Miller power station",
+      "outcome": "existing plant already in GEM; enforcement order only, no change",
+      "address": "https://www.sos.texas.gov/sites/default/files/register/issue-4a207fc8-2025-11-21/pdf/1121/1121ia.pdf"
+    },
+    {
+      "issue_date": "2025-12-05",
+      "page": "TCEQ agreed orders list, docket 2025-0937AIR-E",
+      "agency": "Texas Commission on Environmental Quality",
+      "facility": "City of Austin, Cushing, Nacogdoches County, electrical generating facility, RN103219127",
+      "gem_match": "L100000200365 Nacogdoches Power power station (biomass, other tracker)",
+      "outcome": "existing plant already in GEM; enforcement order only, no change",
+      "address": "https://www.sos.texas.gov/sites/default/files/register/issue-3bc897f4-2025-12-05/pdf/1205/1205ia.pdf"
+    },
+    {
+      "issue_date": "2025-12-19",
+      "page": "TCEQ agreed orders list, docket 2023-1274-AIR-E",
+      "agency": "Texas Commission on Environmental Quality",
+      "facility": "Southwestern Public Service Company, Ransom Canyon, Lubbock County, electric generation plant, RN100224765",
+      "gem_match": "L100000402298 Jones power station or L100000104215 (by site number)",
+      "outcome": "existing plant already in GEM; enforcement order only, no change",
+      "address": "https://www.sos.texas.gov/sites/default/files/register/issue-f56b3740-2025-12-19/pdf/1219/1219ia.pdf"
+    },
+    {
+      "issue_date": "2026-01-23",
+      "page": "TCEQ agreed orders list, docket 2025-1737EAQ-E",
+      "agency": "Texas Commission on Environmental Quality",
+      "facility": "Switch, Ltd., Round Rock, Williamson County, data center, RN111390985",
+      "gem_match": "none",
+      "outcome": "data center in Round Rock named only in an enforcement order on waste or water; the notice names no generators; no record",
+      "address": "https://www.sos.texas.gov/sites/default/files/register/issue-b0099f14-2026-01-23/pdf/0123/0123ia.pdf"
+    },
+    {
+      "issue_date": "2026-03-20",
+      "page": "TCEQ agreed orders list, docket 2022-1093-AIR-E",
+      "agency": "Texas Commission on Environmental Quality",
+      "facility": "Wolf Hollow I Power, LLC, Granbury, Hood County, power generation plant, RN100219195",
+      "gem_match": "L100000402384 Wolf Hollow I power station",
+      "outcome": "existing plant already in GEM; enforcement order only, no change",
+      "address": "https://www.sos.texas.gov/sites/default/files/register/issue-de0bc44c-2026-03-20/pdf/0320/0320ia.pdf"
+    },
+    {
+      "issue_date": "2026-04-17",
+      "page": "TCEQ agreed orders list, docket 2025-1448-IWD-E",
+      "agency": "Texas Commission on Environmental Quality",
+      "facility": "Public Utilities Board of the City of Brownsville, Texas, Brownsville, Cameron County, electric services facility, RN100219450",
+      "gem_match": "L100000401753 Silas Ray power station",
+      "outcome": "existing plant already in GEM; enforcement order only, no change",
+      "address": "https://www.sos.texas.gov/sites/default/files/register/issue-23c34140-2026-04-17/pdf/0417/0417ia.pdf"
+    },
+    {
+      "issue_date": "2026-05-01",
+      "page": "TCEQ agreed orders list, docket 2026-0142-AIR-E",
+      "agency": "Texas Commission on Environmental Quality",
+      "facility": "South Houston Green Power, LLC, Texas City, Galveston County, fossil fuel electric power generation site, RN103934493",
+      "gem_match": "L100000401687 Green Power 2 power station (probable, same Texas City site)",
+      "outcome": "existing plant already in GEM; enforcement order only, no change",
+      "address": "https://www.sos.texas.gov/sites/default/files/register/issue-6ef37beb-2026-05-01/pdf/0501/0501ia.pdf"
+    },
+    {
+      "issue_date": "2026-05-01",
+      "page": "TCEQ agreed orders list, docket 2025-0614-AIR-E",
+      "agency": "Texas Commission on Environmental Quality",
+      "facility": "Southwestern Public Service Company, Earth, Lamb County, electricity generation plant, RN100224534",
+      "gem_match": "L100000402298 Jones power station or L100000104215 (by site number)",
+      "outcome": "existing plant already in GEM; enforcement order only, no change",
+      "address": "https://www.sos.texas.gov/sites/default/files/register/issue-6ef37beb-2026-05-01/pdf/0501/0501ia.pdf"
+    },
+    {
+      "issue_date": "2026-05-29",
+      "page": "TCEQ agreed orders list, docket 2025-1381-AIR-E",
+      "agency": "Texas Commission on Environmental Quality",
+      "facility": "SJRR Power LLC, Channelview, Harris County, fossil fuel electric power generation facility, RN110723897",
+      "gem_match": "L100000402430 SJRR power station",
+      "outcome": "existing plant already in GEM; enforcement order only, no change",
+      "address": "https://www.sos.texas.gov/sites/default/files/register/issue-b20908c0-2026-05-29/pdf/0529/0529ia.pdf"
+    },
+    {
+      "issue_date": "2026-06-26",
+      "page": "TCEQ agreed orders list, docket 2026-0105-IHW-E",
+      "agency": "Texas Commission on Environmental Quality",
+      "facility": "SDC AUSTIN LLC, Round Rock, Williamson County, data center, RN111478590",
+      "gem_match": "none",
+      "outcome": "data center in Round Rock named only in an enforcement order on waste or water; the notice names no generators; no record",
+      "address": "https://www.sos.texas.gov/sites/default/files/register/issue-645e3b82-2026-06-26/pdf/0626/0626ia.pdf"
+    },
+    {
+      "issue_date": "2026-07-31",
+      "page": "TCEQ agreed orders list, docket 2026-0427-AIR-E",
+      "agency": "Texas Commission on Environmental Quality",
+      "facility": "Southwestern Public Service Company, Earth, Lamb County, fossil fuel power generation plant, RN100224534",
+      "gem_match": "L100000402298 Jones power station or L100000104215 (by site number)",
+      "outcome": "existing plant already in GEM; enforcement order only, no change",
+      "address": "https://www.sos.texas.gov/sites/default/files/register/issue-75c99111-2026-07-31/pdf/0731/0731ia.pdf"
+    },
+    {
+      "issue_date": "2026-08-07",
+      "page": "TCEQ agreed orders list, docket 2026-0541-AIR-E",
+      "agency": "Texas Commission on Environmental Quality",
+      "facility": "William Marsh Rice University, Houston, Harris County, electricity and steam production plant, RN100245968",
+      "gem_match": "none",
+      "outcome": "campus cogeneration plant of about 7.5 MW from a 2017 sustainability report, under the threshold; no record",
+      "address": "https://www.sos.texas.gov/sites/default/files/register/issue-80d4fd86-2026-08-07/pdf/0807/0807ia.pdf"
+    },
+    {
+      "issue_date": "2026-08-28",
+      "page": "TCEQ agreed orders list, docket 20260397-IWD-E",
+      "agency": "Texas Commission on Environmental Quality",
+      "facility": "City of Bryan, Bryan, Brazos County, natural gas fired power plant, RN101611556",
+      "gem_match": "L100000401779 Dansby power station",
+      "outcome": "existing plant already in GEM; enforcement order only, no change",
+      "address": "https://www.sos.texas.gov/sites/default/files/register/issue-07c59c71-2026-08-28/pdf/0828/0828ia.pdf"
+    },
+    {
+      "issue_date": "2026-09-18",
+      "page": "TCEQ agreed orders list, docket 2024-0633-AIR-E",
+      "agency": "Texas Commission on Environmental Quality",
+      "facility": "Eastman Cogeneration L.P., Longview, Harrison County, cogeneration fa- IN ADDITION September 18, 2026 51 TexReg 6579 cility, RN100542695",
+      "gem_match": "L100000402517 Eastman cogeneration facility",
+      "outcome": "existing plant already in GEM; enforcement order only, no change",
+      "address": "https://www.sos.texas.gov/sites/default/files/register/issue-5304515f-2026-09-18/pdf/0918/0918ia.pdf"
+    },
+    {
+      "issue_date": "2026-09-25",
+      "page": "TCEQ agreed orders list, docket 2025-0074-IWD-E",
+      "agency": "Texas Commission on Environmental Quality",
+      "facility": "Texas A & M University, College Station, Brazos County, steam-electric generating thermal supply unit, RN102080348",
+      "gem_match": "L100000402533 Central Utility Plant - Texas A&M power station",
+      "outcome": "existing plant already in GEM; enforcement order only, no change",
+      "address": "https://www.sos.texas.gov/sites/default/files/register/issue-2109ac7c-2026-09-25/pdf/0925/0925ia.pdf"
+    },
+    {
+      "issue_date": "2026-11-27",
+      "page": "TCEQ agreed orders list, docket 2026-0840-AIR-E",
+      "agency": "Texas Commission on Environmental Quality",
+      "facility": "Deer Park Energy Center LLC, Deer Park, Harris County, natural gas-fired electric generating facility, RN100222033",
+      "gem_match": "L100000402526 Deer Park energy center",
+      "outcome": "existing plant already in GEM; enforcement order only, no change",
+      "address": "https://www.sos.texas.gov/sites/default/files/register/issue-4801c81b-2026-11-27/pdf/1127/1127ia.pdf"
+    }
+  ],
+  "coverage": {
+    "sources": {
+      "texas-register": {
+        "status": "searched",
+        "how": "Read every weekly Texas Register issue from January 3, 2025 to December 11, 2026. For November 7, 2025 on, the In Addition PDF of each issue from sos.texas.gov. For earlier 2025 issues, the Internet Archive copies of the old Secretary of State In Addition pages, and for 14 issues the archive lacked or held truncated, the University of North Texas Portal to Texas History page text. Searched all text for air permit, generating, power plant, turbine, engine, generator, data center, cogeneration, megawatt and PSD words, and matched hits to GEM and the batch.",
+        "found": "TCEQ air notices are printed only for public meetings and preliminary decisions on large (PSD) permits, standard permit public meetings, a few federal operating permit notices and agreed order lists, not for ordinary permit applications. Seven PSD power notices cover six GEM plants (Sandow Lakes, Fermi America, Kilby, North Royal, Longhorn Data Center, Nexus Hubbard); all were already in GEM and, except Sandow Lakes, in the batch. No new gas or oil plant above the threshold was found. Two questions and two watch items came out of the agreed order lists. Public Utility Commission notices in the Register concern telephone and water service only.",
+        "read": [
+          "https://www.sos.texas.gov/rules-and-meetings/texreg-previous-issues",
+          "https://www.sos.texas.gov/texas-register/previous-issue/2025-11-07/pdf (and the same address for each Friday through 2026-12-11)",
+          "https://web.archive.org/web/2025*/https://www.sos.state.tx.us/texreg/archive/*/In%20Addition/In%20Addition.html (30 issues from January to October 2025)",
+          "https://texashistory.unt.edu/explore/collections/TR/ (issue text for 2025-06-06, 06-20, 06-27, 07-04, 07-25, 08-01, 09-05, 09-12, 09-19, 10-03, 10-10, 10-17, 10-24, 10-31)"
+        ],
+        "date": "2026-12-17"
+      }
+    },
+    "queues": {},
+    "ids_followup": {},
+    "data_centers": {},
+    "irp_plans": {}
+  },
+  "source_log": [
+    {
+      "url": "https://web.archive.org/web/20250625060406/https://www.sos.state.tx.us/texreg/archive/April42025/In%20Addition/In%20Addition.html",
+      "used_for": [
+        "Texas Register notice"
+      ],
+      "outcome": "verified",
+      "note": "Passed url_verifier.py with the notice's facility name and permit numbers."
+    },
+    {
+      "url": "https://www.sos.texas.gov/sites/default/files/register/issue-6918817c-2025-11-14/pdf/1114/1114ia.pdf",
+      "used_for": [
+        "Texas Register notice"
+      ],
+      "outcome": "verified",
+      "note": "Passed url_verifier.py with the notice's facility name and permit numbers."
+    },
+    {
+      "url": "https://www.sos.texas.gov/sites/default/files/register/issue-6d93982a-2026-05-15/pdf/0515/0515ia.pdf",
+      "used_for": [
+        "Texas Register notice"
+      ],
+      "outcome": "verified",
+      "note": "Passed url_verifier.py with the notice's facility name and permit numbers."
+    },
+    {
+      "url": "https://www.sos.texas.gov/sites/default/files/register/issue-603fee82-2026-07-24/pdf/0724/0724ia.pdf",
+      "used_for": [
+        "Texas Register notice"
+      ],
+      "outcome": "verified",
+      "note": "Passed url_verifier.py with the notice's facility name and permit numbers."
+    },
+    {
+      "url": "https://www.sos.texas.gov/sites/default/files/register/issue-4801c81b-2026-11-27/pdf/1127/1127ia.pdf",
+      "used_for": [
+        "Texas Register notice"
+      ],
+      "outcome": "verified",
+      "note": "Passed url_verifier.py with the notice's facility name and permit numbers."
+    },
+    {
+      "url": "https://www.sos.texas.gov/sites/default/files/register/issue-9a546de7-2026-12-11/pdf/1211/1211ia.pdf",
+      "used_for": [
+        "Texas Register notice"
+      ],
+      "outcome": "verified",
+      "note": "Passed url_verifier.py with the notice's facility name and permit numbers."
+    },
+    {
+      "url": "https://web.archive.org/web/20250615063712/https://www.sos.state.tx.us/texreg/archive/May232025/In%20Addition/In%20Addition.html",
+      "used_for": [
+        "Texas Register notice"
+      ],
+      "outcome": "verified",
+      "note": "Passed url_verifier.py with the notice's facility name and permit numbers."
+    },
+    {
+      "url": "https://www.sos.texas.gov/sites/default/files/register/issue-645e3b82-2026-06-26/pdf/0626/0626ia.pdf",
+      "used_for": [
+        "Texas Register notice"
+      ],
+      "outcome": "verified",
+      "note": "Passed url_verifier.py with the notice's facility name and permit numbers."
+    },
+    {
+      "url": "https://www.sos.texas.gov/sites/default/files/register/issue-23c34140-2026-04-17/pdf/0417/0417ia.pdf",
+      "used_for": [
+        "Texas Register notice"
+      ],
+      "outcome": "verified",
+      "note": "Passed url_verifier.py with the notice's facility name and permit numbers."
+    },
+    {
+      "url": "https://web.archive.org/web/20250625060812/https://www.sos.state.tx.us/texreg/archive/February142025/In%20Addition/In%20Addition.html",
+      "used_for": [
+        "Texas Register notice"
+      ],
+      "outcome": "verified",
+      "note": "Passed url_verifier.py with the notice's facility name and permit numbers."
+    },
+    {
+      "url": "https://web.archive.org/web/20250625060400/https://www.sos.state.tx.us/texreg/archive/April112025/In%20Addition/In%20Addition.html",
+      "used_for": [
+        "Texas Register notice"
+      ],
+      "outcome": "verified",
+      "note": "Passed url_verifier.py with the notice's facility name and permit numbers."
+    },
+    {
+      "url": "https://texashistory.unt.edu/explore/collections/TR/browse/",
+      "used_for": [
+        "issue list"
+      ],
+      "outcome": "not relevant",
+      "note": "The browse and issue pages sit behind a proof-of-work challenge page. The IIIF manifest and OCR annotation addresses under /ark:/67531/<id>/ answered without it and were used instead. Rechecked 2026-12-17: the address answers, and what it shows is as described here, so the content was read by the route named."
+    },
+    {
+      "url": "https://www.sos.state.tx.us/texreg/archive/",
+      "used_for": [
+        "old issue pages"
+      ],
+      "outcome": "not relevant",
+      "note": "The old site redirects every address to a redirect page. The Internet Archive copies were used. Archive copies of the In Addition page exist for 30 of the 44 issues of January to October 2025. Rechecked 2026-12-17: the address answers, and what it shows is as described here, so the content was read by the route named."
+    },
+    {
+      "url": "https://www.sos.texas.gov/texas-register/previous-issue/2025-10-31/pdf",
+      "used_for": [
+        "issue PDF"
+      ],
+      "outcome": "dead",
+      "note": "The new site starts at the issue of November 7, 2025; earlier issue addresses return 404."
+    }
+  ]
+}
