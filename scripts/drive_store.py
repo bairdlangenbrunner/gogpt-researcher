@@ -410,6 +410,7 @@ def evict(tag: str, dry: bool = False) -> dict:
     out = {"deleted": 0, "bytes": 0, "changed": 0, "no_text": 0}
     pdfs, _ = scope_files(tag)
     not_on_drive = 0
+    locked: list[str] = []
     for p in pdfs:
         r = files.get(str(p.relative_to(REPO)))
         if not r:
@@ -418,16 +419,23 @@ def evict(tag: str, dry: bool = False) -> dict:
         if p.stat().st_size != r["bytes"] or (not dry and hashes(p)[0] != r["sha256"]):
             out["changed"] += 1
             continue
+        if not dry:
+            try:
+                p.unlink()
+            except PermissionError:                        # a read-only folder, often from an unzipped download
+                locked.append(str(p.relative_to(REPO)))
+                continue
         txt = p.with_suffix(".txt") if p.suffix else p.parent / (p.name + ".txt")
         if not (txt.exists() and txt.stat().st_size > 0):
             out["no_text"] += 1
         out["deleted"] += 1
         out["bytes"] += r["bytes"]
-        if not dry:
-            p.unlink()
     print(f"{tag}: {'would delete' if dry else 'deleted'} {out['deleted']} PDFs held on Drive, {out['bytes'] / 1e9:.2f} GB "
           f"({out['no_text']} of them have no text copy here, so reading one means a pull); "
           f"kept {not_on_drive} not yet on Drive and {out['changed']} changed since upload (push again)")
+    if locked:
+        print(f"{tag}: kept {len(locked)} PDFs this account may not delete (read-only folder), for example {locked[0]}")
+    out["locked"] = len(locked)
     return out
 
 
