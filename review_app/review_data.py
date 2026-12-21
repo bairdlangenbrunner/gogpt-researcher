@@ -995,7 +995,9 @@ def build(dirs, export_csv=None):
                  and p.get("plant_pid") in plant_rows and any(l.get("kind") != "checked" for l in p["lines"])]
     new_units = [(p, l) for p in plants.values() if p["card_kind"] == "addition" and p.get("plant_pid")
                  for l in p["lines"] if l.get("lane") == "newunits"]
-    if bff_cards or new_units:
+    new_plants = [(p, l) for p in plants.values() if p["card_kind"] == "addition" and not p.get("plant_pid")
+                  for l in p["lines"] if l.get("lane") == "newplants"]
+    if bff_cards or new_units or new_plants:
         full = paths.gem_export_csv()
         all_rows = bff_ids._read(full) if Path(full).exists() else [r_ for rs in plant_rows.values() for r_ in rs.values()]
         whole = {}
@@ -1007,8 +1009,21 @@ def build(dirs, export_csv=None):
             l["plant_current"] = {"Owner(s)": next((o for o in owners if o), "")}
         # Beyond Fossil Fuels IDs on every plant with a suggested change: the ones GEM holds and the missing ones
         # the GEM-BFF crosswalk is sure of (bff_ids.py; Dan O'Beirne 2026-12-21). Never a line of its own
+        cw = bff_ids.Crosswalk(all_rows)
+        # a new row that BFF already has: its BFF codes, so the two datasets stay matched (Dan O'Beirne 2026-12-21)
+        for p, l in new_plants:
+            pv = l.get("proposed_values") or {}
+            us_ = [(u.get("unit_name") or "", bff_ids._num((u.get("fields") or {}).get("Capacity (MW)"))) for u in l.get("units") or []] or \
+                [(l.get("unit_name") or "", bff_ids._num(pv.get("Capacity (MW)")))]
+            b = cw.new_plant(p.get("country") or "", l.get("plant_name") or p.get("name") or "", (pv.get("Latitude"), pv.get("Longitude")), us_)
+            if b:
+                l["bff"] = b
+        for p, l in new_units:
+            b = cw.new_units(p["plant_pid"], whole.get(p["plant_pid"]) or [],
+                             [(l.get("unit_name") or "", bff_ids._num((l.get("proposed_values") or {}).get("Capacity (MW)")))])
+            if b:
+                l["bff"] = b
         if bff_cards:
-            cw = bff_ids.Crosswalk(all_rows)
             for p in bff_cards:
                 b = cw.plant(p["plant_pid"], whole.get(p["plant_pid"]) or list(plant_rows[p["plant_pid"]].values()))
                 if b:

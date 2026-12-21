@@ -25,6 +25,17 @@ A missing unit ID counts as sure only when every test passes:
 A missing plant code is suggested when the plant has none, its units' BFF codes (held and
 sure) all share one BFF plant, and no other GEM plant carries that code or a unit code under it.
 
+A plant GEM does not track yet (a new row) is matched against the BFF units no GEM unit holds and
+the crosswalk pairs with no GEM unit (Dan O'Beirne 2026-12-21: keep the two datasets matched).
+A new plant gets a BFF plant code only when exactly one BFF plant in its country passes both tests:
+  1. names: the distinctive words of one name (generic words such as power, station, plant, data
+     center and company forms dropped) are all among the other's, in BFF's English or local name;
+  2. place: the two points are within 3 km, or, with no GEM point, the totals agree within 5 percent.
+Its units then get BFF unit codes: a one-unit plant takes BFF's one free unit; otherwise a unit
+takes the BFF unit with the same name (letters and digits only, "timepoint" and brackets dropped)
+or the only one with its capacity (within 2 percent). A new unit at a plant GEM tracks is paired
+the same way with the free units of the BFF plants that plant already holds. Anything less is left.
+
 Run on its own to list what it would suggest:
   python scripts/bff_ids.py --country Germany
 """
@@ -98,7 +109,9 @@ class Crosswalk:
             for uid in re.split(r"[,\s]+", r.get("GEM unit ID", "")):
                 if uid:
                     self.by_gem.setdefault(uid, []).append(r)
-        self.points = {r["BFF unit ID"]: (r.get("Latitude"), r.get("Longitude")) for r in (_read(units) if units else [])}
+        self.units = _read(units) if units else []
+        self.points = {r["BFF unit ID"]: (r.get("Latitude"), r.get("Longitude")) for r in self.units}
+        paired = {r.get("BFF unit ID") for ms in self.by_gem.values() for r in ms}
         # which GEM plant holds each BFF code now
         self.unit_at, self.plant_at, self.bplant_units_at = {}, {}, {}
         for row in all_rows:
@@ -108,6 +121,12 @@ class Crosswalk:
                 self.bplant_units_at.setdefault(c.rsplit("-", 1)[0], set()).add(lid)
             for c in held(row.get("Other IDs (location)")):
                 self.plant_at.setdefault(c, set()).add(lid)
+        # BFF units no GEM unit holds and the crosswalk pairs with none: what a new row can match
+        self.free = {}
+        for u in self.units:
+            code = u.get("BFF unit ID", "")
+            if UNIT_CODE.match(code) and code not in self.unit_at and code not in paired:
+                self.free.setdefault(code.rsplit("-", 1)[0], []).append(u)
 
     def sure_unit(self, row, lid, plant_codes):
         """The crosswalk's BFF unit codes for one export row that pass every test, minus the ones held."""
@@ -158,6 +177,100 @@ class Crosswalk:
         if not (plant_codes or add_plant or units):
             return None
         return {"plant": {"have": plant_codes, "add": add_plant}, "units": units, "source": self.source}
+
+
+GENERIC = {"power", "station", "plant", "powerplant", "kraftwerk", "hkw", "heizkraftwerk", "gud", "bhkw", "cogeneration", "chp",
+           "data", "center", "centre", "campus", "energy", "energie", "ltd", "limited", "gmbh", "ag", "plc", "co", "kg", "se",
+           "the", "and", "of", "und", "der", "die", "das", "ocgt", "ccgt", "gas", "backup", "station"}
+
+
+def _words(name):
+    return {w for w in re.findall(r"[a-z0-9]+", _fold(name)) if w not in GENERIC and len(w) > 1}
+
+
+def _fold(s):
+    s = str(s or "").lower()
+    for a, b in (("ä", "a"), ("ö", "o"), ("ü", "u"), ("ß", "ss"), ("é", "e"), ("á", "a"), ("í", "i"), ("ó", "o"), ("ú", "u")):
+        s = s.replace(a, b)
+    return s.replace("ae", "a").replace("oe", "o").replace("ue", "u")
+
+
+def _uname(name):
+    s = re.sub(r"\(.*?\)", "", _fold(name))
+    s = re.sub(r"timepoint\s*\d+", "", s)
+    return re.sub(r"[^a-z0-9]", "", s)
+
+
+def _num(v):
+    try:
+        return float(str(v).replace(",", ""))
+    except (TypeError, ValueError):
+        return None
+
+
+def _close(a, b, tol):
+    return a is not None and b is not None and b > 0 and abs(a - b) <= tol * b
+
+
+def _pair_units(new_units, free):
+    """[(new unit name, [BFF codes])] for the new units a BFF unit is sure for (see the docstring)."""
+    out, used = [], set()
+    if len(new_units) == 1 and len(free) == 1:
+        return [(new_units[0][0], [free[0]["BFF unit ID"]])]
+    for name, cap in new_units:
+        hit = [u for u in free if _uname(u.get("Unit name")) and _uname(u.get("Unit name")) == _uname(name)]
+        if len(hit) != 1:
+            hit = [u for u in free if _close(_num(u.get("Capacity (MW)")), cap, 0.02)]
+            if len(hit) != 1 or sum(1 for _, c in new_units if _close(c, _num(hit[0].get("Capacity (MW)")), 0.02)) != 1:
+                hit = []
+        if hit and hit[0]["BFF unit ID"] not in used:
+            used.add(hit[0]["BFF unit ID"])
+            out.append((name, [hit[0]["BFF unit ID"]]))
+    return out
+
+
+def _cw_new_plant(self, country, name, point, new_units):
+    """{"plant": {"have": [], "add": code}, "units": [{unit_name, have, add}], "source"} for a plant GEM does not track, or None."""
+    words = _words(name)
+    total = sum(c for _, c in new_units if c) or None
+    hits = []
+    for bp, us in self.free.items():
+        if not us or us[0].get("Country") != country or self.plant_at.get(bp) or self.bplant_units_at.get(bp):
+            continue
+        names = [_words(us[0].get("Plant name")), _words(us[0].get("Plant name local"))]
+        if not words or not any(n and (n <= words or words <= n) for n in names):
+            continue
+        d = _km(point, (us[0].get("Latitude"), us[0].get("Longitude"))) if point and all(point) else None
+        if d is not None:
+            ok = d <= MAX_KM
+        else:
+            ok = not (point and all(point)) and _close(total, sum(_num(u.get("Capacity (MW)")) or 0 for u in us), 0.05)
+        if ok:
+            hits.append(bp)
+    if len(hits) != 1:
+        return None
+    pairs = _pair_units(new_units, self.free[hits[0]])
+    return {"plant": {"have": [], "add": hits[0]}, "units": [{"gem_unit_id": "", "unit_name": n, "have": [], "add": c} for n, c in pairs],
+            "source": self.source}
+
+
+def _cw_new_units(self, lid, plant_rows, new_units):
+    """{"units": [...], "source"} for new units at a plant GEM tracks, from the free units of the BFF plants it holds, or None."""
+    bps = set()
+    for r in plant_rows:
+        bps.update(held(r.get("Other IDs (location)")))
+        bps.update(c.rsplit("-", 1)[0] for c in held(r.get("Other IDs (unit)")))
+    free = [u for bp in sorted(bps) if not ((self.plant_at.get(bp, set()) | self.bplant_units_at.get(bp, set())) - {lid})
+            for u in self.free.get(bp, [])]
+    pairs = _pair_units(new_units, free) if free else []
+    if not pairs:
+        return None
+    return {"plant": {"have": [], "add": ""}, "units": [{"gem_unit_id": "", "unit_name": n, "have": [], "add": c} for n, c in pairs],
+            "source": self.source}
+
+
+Crosswalk.new_plant = _cw_new_plant
+Crosswalk.new_units = _cw_new_units
 
 
 def main():

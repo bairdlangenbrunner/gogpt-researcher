@@ -60,3 +60,43 @@ def test_held_codes_read_every_label(tmp_path, monkeypatch):
     b = cw.plant("L1", rows)
     assert b["plant"] == {"have": ["IE-25"], "add": ""}
     assert b["units"][0]["have"] == ["IE-25-1", "IE-25-2"]
+
+
+def _cw_free(tmp_path, monkeypatch, units, all_rows, mapping=()):
+    monkeypatch.setenv("GOGPT_BFF_DIR", str(tmp_path))
+    _write(tmp_path / "bff-to-gem-mapping-2026-10-26.csv", MAP_COLS, list(mapping))
+    _write(tmp_path / "gasDB_units-2026-10-26.csv",
+           ["BFF unit ID", "Country", "Plant name", "Plant name local", "Unit name", "Capacity (MW)", "Latitude", "Longitude"], units)
+    return bff_ids.Crosswalk(all_rows)
+
+
+def _bu(code, name, unit, cap, lat="53.3", lon="-6.4", country="Ireland"):
+    return {"BFF unit ID": code, "Country": country, "Plant name": name, "Unit name": unit, "Capacity (MW)": cap,
+            "Latitude": lat, "Longitude": lon}
+
+
+def test_new_plant_by_name_and_capacity_without_a_point(tmp_path, monkeypatch):
+    cw = _cw_free(tmp_path, monkeypatch, [_bu("IE-35-1", "Grange Backup Power station", "IC1-6", "111"),
+                                          _bu("IE-36-1", "Grange Castle", "1", "50")], [])
+    b = cw.new_plant("Ireland", "Grange Backup Power power station", (None, None), [("Engines 1-6", 111.2)])
+    assert b["plant"]["add"] == "IE-35" and b["units"][0]["add"] == ["IE-35-1"]
+    assert cw.new_plant("Ireland", "Grange Backup Power power station", (None, None), [("Engines 1-6", 150.0)]) is None
+
+
+def test_new_plant_needs_the_point_close_and_a_free_plant(tmp_path, monkeypatch):
+    held_row = _row("L5", "G5", unit="Beyond Fossil Fuels: IE-40-1")
+    cw = _cw_free(tmp_path, monkeypatch, [_bu("IE-35-1", "Zanders Paper", "1", "21", lat="50.99", lon="7.13"),
+                                          _bu("IE-40-2", "Kilmore", "2", "30")], [held_row])
+    assert cw.new_plant("Ireland", "Zanders Paper power station", ("50.991", "7.13"), [("ST1", 21.5)])["plant"]["add"] == "IE-35"
+    assert cw.new_plant("Ireland", "Zanders Paper power station", ("52.0", "7.13"), [("ST1", 21.5)]) is None
+    # IE-40 already has a unit at a GEM plant: a new plant never takes it
+    assert cw.new_plant("Ireland", "Kilmore power station", ("53.3", "-6.4"), [("2", 30.0)]) is None
+
+
+def test_new_units_pair_by_name_and_leave_a_tie(tmp_path, monkeypatch):
+    rows = [_row("L7", "G7", loc="Beyond Fossil Fuels: IE-7", unit="Beyond Fossil Fuels: IE-7-1")]
+    cw = _cw_free(tmp_path, monkeypatch, [_bu("IE-7-2", "Cushaling", "ED3", "58"), _bu("IE-7-3", "Cushaling", "ED5", "58"),
+                                          _bu("IE-7-4", "Cushaling", "GuD1 neu (GT11, DT12)", "219.7")], rows)
+    b = cw.new_units("L7", rows, [("GUD 1 neu, timepoint 1", 219.7)])
+    assert b["units"][0]["add"] == ["IE-7-4"]
+    assert cw.new_units("L7", rows, [("1 timepoint 2", 58.0)]) is None       # two BFF units of that size: no pair
