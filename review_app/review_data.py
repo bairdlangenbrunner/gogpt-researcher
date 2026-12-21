@@ -105,7 +105,8 @@ for p in (ROOT / "scripts", HERE, ROOT):
 
 import paths  # noqa: E402
 from build_review_package import URL_RE, notes_with_pointer, ref_col_for  # noqa: E402
-from schema_constants import milestone_label  # noqa: E402
+from schema_constants import CANCELLED_INFERRED_YEARS, SHELVED_INFERRED_YEARS, STATUSES_IN_DEVELOPMENT, milestone_label  # noqa: E402
+from worklist import _add_years, evidence_date  # noqa: E402
 from review_app.checklist import GROUP_BY_ID, MONITOR_KINDS, lead_for, summarize, tag  # noqa: E402
 import geo  # noqa: E402
 import validation_report  # noqa: E402
@@ -199,6 +200,70 @@ def host_of(url):
     except ValueError:
         return ""
     return h[4:] if h.startswith("www.") else h
+
+
+# A Latest Activity edit is major only when it bites (Dan O'Beirne 2026-12-21): when, with the date the database has now or with
+# the proposed one, an in-development unit is past the two-year (shelved, inferred) or four-year (cancelled, inferred) mark today
+# or will be within LA_SOON_MONTHS, or when the new date would undo a shelved or cancelled inferred status. Otherwise it is minor.
+LA_SOON_MONTHS = 6
+_INFERRED = [(CANCELLED_INFERRED_YEARS, "cancelled (inferred)", "four"), (SHELVED_INFERRED_YEARS, "shelved (inferred)", "two")]
+
+
+def _la_date(value):
+    return evidence_date(value, "") if value and str(value).strip() else None
+
+
+def _plus_months(d, n):
+    y, m = divmod(d.month - 1 + n, 12)
+    return d.replace(year=d.year + y, month=m + 1, day=min(d.day, 28))
+
+
+def _month(d):
+    return d.strftime("%B %Y")
+
+
+def _inferred_at(la, when):
+    """(years, status name, word) of the inferred status an in-development unit with Latest Activity `la` has on `when`, or None."""
+    if la is None:
+        return None
+    return next((x for x in _INFERRED if when >= _add_years(la, x[0])), None)
+
+
+def latest_activity_bite(status, was, now, today=None):
+    """One plain sentence saying how a Latest Activity edit changes, or is about to change, the unit's status through the
+    inferred statuses; "" when it does not (the edit is then minor)."""
+    today = today or datetime.now(ET).date()
+    soon = _plus_months(today, LA_SOON_MONTHS)
+    s = re.sub(r"\s+", " ", (status or "").strip().lower().replace("\u2013", "-"))
+    old, new = _la_date(was), _la_date(now)
+    if new is None:
+        return ""
+    if s.startswith("shelved - inferred") or s.startswith("cancelled - inferred"):
+        years = SHELVED_INFERRED_YEARS if s.startswith("shelved") else CANCELLED_INFERRED_YEARS
+        if today < _add_years(new, years):
+            back = _inferred_at(new, today)
+            return (f"The unit is {s.split(' - ')[0]} (inferred). A report from {_month(new)} is under {'two' if years == 2 else 'four'} years old, "
+                    f"so this date undoes that status: the unit goes back to {'shelved (inferred)' if back else 'its last status in development'}.")
+        return ""
+    if s not in STATUSES_IN_DEVELOPMENT:
+        return ""
+    hit = _inferred_at(new, today)
+    if hit:
+        return (f"Even with this date the unit is past the {hit[2]}-year mark ({_month(_add_years(new, hit[0]))}), "
+                f"so it should now be {hit[1]}.")
+    hit = _inferred_at(old, today)
+    if hit:
+        return (f"Without this date the unit is already past the {hit[2]}-year mark: its Latest Activity is {_month(old)}, "
+                f"so it would be {hit[1]}. The new date keeps it in development until {_month(_add_years(new, SHELVED_INFERRED_YEARS))}.")
+    hit = _inferred_at(new, soon)
+    if hit:
+        return (f"With this date the unit reaches the {hit[2]}-year mark in {_month(_add_years(new, hit[0]))} and becomes {hit[1]} "
+                f"unless a newer report turns up.")
+    hit = _inferred_at(old, soon)
+    if hit:
+        return (f"With the date the database has now ({_month(old)}) the unit becomes {hit[1]} in {_month(_add_years(old, hit[0]))}. "
+                f"The new date moves that to {_month(_add_years(new, SHELVED_INFERRED_YEARS))}.")
+    return ""
 
 
 def refs_for_fields(fields, refs, current=None):
@@ -571,6 +636,10 @@ def update_line(r, label, export_rows, us=True):
         "decision": None, "reviewed": False,
         "irp": bool(r.get("irp")),
     }
+    if cols == ["Latest Activity"] and kind in ("fill", "change") and not r.get("milestones"):
+        unit_status = (row or next((export_rows[s_] for s_ in r.get("sibling_unit_ids") or [] if s_ in export_rows), {})).get("Status")
+        line["bite"] = latest_activity_bite(unit_status, current.get("Latest Activity"), fields.get("Latest Activity"))
+        line["severity"] = "major" if line["bite"] else "minor"
     if "Latitude" in fields:
         line["location"] = location_block(r, label, current)
     # a plant-level record may have no unit row of its own: any sibling's row tells the status
