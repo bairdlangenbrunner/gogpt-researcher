@@ -110,6 +110,7 @@ from worklist import _add_years, evidence_date  # noqa: E402
 from review_app.checklist import GROUP_BY_ID, MONITOR_KINDS, lead_for, summarize, tag  # noqa: E402
 import geo  # noqa: E402
 import validation_report  # noqa: E402
+import bff_ids  # noqa: E402
 
 ET = ZoneInfo("America/New_York")
 KIND_ORDER = {"plant": 0, "addition": 1, "watch": 2}
@@ -798,6 +799,7 @@ def build(dirs, export_csv=None):
     plants = {}
     scope_rows = {}      # (country, state) -> (dir label, state name, export rows) of the first staging dir of that scope
     db_refs = {}         # GEM location ID -> {link: {column: [unit ids]}}: what the database holds now (db_refs_of)
+    plant_rows = {}      # GEM location ID -> {unit id: export row}, for the plant's Beyond Fossil Fuels IDs (bff_ids.py)
     labels, states, quarters, country = [], [], [], ""
     columns = []
     candidates = {}      # candidate slug -> the first watch item staged for it (for duplicate marks)
@@ -835,6 +837,10 @@ def build(dirs, export_csv=None):
                 for col, us_ in cols.items():
                     keep = have_links.setdefault(u, {}).setdefault(col, [])
                     keep.extend(x for x in us_ if x not in keep)
+        for uid_, row_ in rows.items():
+            lid_ = str(row_.get("GEM location ID") or "").strip()
+            if lid_:
+                plant_rows.setdefault(lid_, {})[uid_] = row_
         if header and not columns:
             columns = header
         if rows and (scope_country, scope_state) not in scope_rows and "discovery" not in d.name:
@@ -983,6 +989,30 @@ def build(dirs, export_csv=None):
                 have["no_changes"] = True
         by_plant = {}
 
+    # the whole plant from the unfiltered export (coal and bioenergy units too: a new gas unit at a coal plant, a coal unit's BFF code),
+    # or the scope's own rows when that file is missing
+    bff_cards = [p for p in plants.values() if p["card_kind"] == "plant" and not p.get("no_changes")
+                 and p.get("plant_pid") in plant_rows and any(l.get("kind") != "checked" for l in p["lines"])]
+    new_units = [(p, l) for p in plants.values() if p["card_kind"] == "addition" and p.get("plant_pid")
+                 for l in p["lines"] if l.get("lane") == "newunits"]
+    if bff_cards or new_units:
+        full = paths.gem_export_csv()
+        all_rows = bff_ids._read(full) if Path(full).exists() else [r_ for rs in plant_rows.values() for r_ in rs.values()]
+        whole = {}
+        for r_ in all_rows:
+            whole.setdefault(str(r_.get("GEM location ID") or "").strip(), []).append(r_)
+        # a new unit at a plant GEM tracks: the plant's owners now, for the card's key rows
+        for p, l in new_units:
+            owners = [str(r_.get("Owner(s)") or "").strip() for r_ in whole.get(p["plant_pid"], [])]
+            l["plant_current"] = {"Owner(s)": next((o for o in owners if o), "")}
+        # Beyond Fossil Fuels IDs on every plant with a suggested change: the ones GEM holds and the missing ones
+        # the GEM-BFF crosswalk is sure of (bff_ids.py; Dan O'Beirne 2026-12-21). Never a line of its own
+        if bff_cards:
+            cw = bff_ids.Crosswalk(all_rows)
+            for p in bff_cards:
+                b = cw.plant(p["plant_pid"], whole.get(p["plant_pid"]) or list(plant_rows[p["plant_pid"]].values()))
+                if b:
+                    p["bff"] = b
     out = []
     for p in plants.values():
         if p.get("plant_pid") in db_refs:
