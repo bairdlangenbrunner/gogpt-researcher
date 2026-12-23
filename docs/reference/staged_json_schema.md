@@ -103,8 +103,11 @@ type implies (`review_app/checklist.py`).
 A `qa` record carries four person-facing parts. `question` is one sentence that ends with "?", stays under about 120 characters, and is specific to the record. `finding` is one to three sentences on what the sources say. `recommendation` is one or two sentences, an instruction the reviewer can act on: leave as is, change X to Y, merge with Z, ask the PM, or cancel; never "the reviewer should decide". `researcher_notes` holds everything else (in a shard the key is `note` and the assembler renames it). A merged record may also carry `merged_from` (the id of a dropped record), and a backfilled one `recommendation_raw`.
 
 **`entity`** — extra: `entity_name`, `role` (`owner`/`operator`/`parent`),
-`entity_country`, `lookup_result` (the `entity_lookup.py` outcome that
-justified staging a NEW entity — including any cross-country warning). Created
+`entity_country`, `lookup_result` (just "no match"). **Staged only for a company
+`entity_lookup.py` did not find, which someone has to create.** A company GEM
+already has, an owner that does not change, or an owner only raised in a question
+gets no entity record (Baird 2026-12-22); the build, the review page and the
+assembler drop one (`build_review_package.entity_to_create`). Created
 entities get an `E####` ID assigned by the DB.
 
 **`monitor`** — the watch list. Extra: `monitor_reason` (required; in one
@@ -161,7 +164,7 @@ Both come from the scope-wide agent's `shards/_state.json` (`newplants` and `new
 
 **Projected years are scheduled events.** A projected year in `Start year` or `Planned retire` is the Event Year of a scheduled event (the Source Year is the year the source reported it). The `action` tells the human to add a new scheduled event entry, never to change an existing one. There is no Planned checkbox.
 
-**Milestones.** Any record or unit that stages a `Status` also carries `milestones`, a list of timeline entries to add: `{"status": "construction", "year": 2025, "period": "May", "sources": [url, ...], "note": "..."}`. `period` is a full month name, `Q1` to `Q4`, `H1` or `H2` (`schema_constants.MILESTONE_PERIODS`); blank only with a `period_note`. Sources also sit in the record's refs with passing verifications. The list is not an export column, so `qc_checks.py` never sees it; `review_data.py` shows it on the card and `build_review_package.py` lists it on the `milestones` sheet and in the evidence file (Baird 2026-11-02).
+**Milestones.** Any record or unit that stages a `Status` also carries `milestones`, a list of timeline entries to add: `{"status": "construction", "year": 2025, "period": "May", "sources": [url, ...], "note": "..."}`. `period` is a full month name, `Q1` to `Q4`, `H1` or `H2` (`schema_constants.MILESTONE_PERIODS`); blank only with a `period_note`. Sources also sit in the record's refs with passing verifications. The list is not an export column, so `qc_checks.py` never sees it; `review_data.py` shows it on the card and `build_review_package.py` lists it on the `milestones` sheet and in the evidence file (Baird 2026-11-02). **One card per status step** (Baird 2026-12-15): after assembly an update record's `Status` keeps only the milestone for the status it proposes, and every other dated step sits on its own `<plant>:<unit>:milestone-<status>` record (`fields` empty, that step's sources and verifications), or on the unit's existing one-step record for that status when the date matches (`assemble_state.split_milestone_cards`; `repair_staged.py` rule 4 for older staging). Adds keep all their steps on the one add record. **Undated steps** (Baird 2026-12-22): a step the database already holds with no date is staged the same way, as a `milestones` entry for that status with check 7, and its `action` says to open the existing row and fill in the date. When no date is found, the `qa` record carries `timeline_step: "<status>"` and says where the date was looked for; only that answers gate `timeline`.
 
 **Inferred statuses.** A record that stages `shelved - inferred 2 y` or `cancelled - inferred 4 y` carries a Latest Activity datasource in its refs and the computed milestone year (the Latest Activity date plus two or four years). An inferred status is no longer exempt from the orphan rule.
 

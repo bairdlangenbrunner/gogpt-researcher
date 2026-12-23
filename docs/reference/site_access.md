@@ -287,6 +287,10 @@ What this covers: permits and applications that went on public notice. A permit 
 
 - Ohio EPA eDocument's real host is `h14221.hylandcloudgov.com/PublicPortal`; `edocpub.epa.ohio.gov` shows a captcha. `ebiz.epa.ohio.gov/Notices` needs an OHID sign-in, so a person reads it.
 
+## Maricopa County, Arizona air permits (probed 2026-12-22)
+
+`https://edms.maricopa.gov/aq/index.html?OBKey__3635_1=F004157` lists every document for a facility; swap in the facility number. No login. Find the number by name in the county map layer `https://gis.maricopa.gov/arcgis/rest/services/AQD/ImpactFacility/MapServer/0` (query `facility_nm LIKE '%NAME%'`), or in the viewer at `https://gis.maricopa.gov/aqd/recordsviewer/`. A script reads the list with `POST https://edms.maricopa.gov/aq/api/CustomQuery/KeywordSearch` and `{"QueryID":391,"Keywords":[{"ID":"3635","Value":"F004157","KeywordOperator":"="}],"QueryLimit":0}`, then downloads `https://edms.maricopa.gov/aq/api/Document/<url-encoded ID>/`. Document IDs change between sessions, so cite the list link and name the document. A dead `maricopa.gov/DocumentCenter` link is not a dead document: try this first.
+
 ## Archive tips
 
 - The archive's index (CDX) lists every saved copy: `http://web.archive.org/cdx/search/cdx?url=<address>&filter=statuscode:200&collapse=digest&fl=timestamp,original`. Add `&matchType=prefix` to list every saved page under a folder, which finds moved or renamed documents on a dead site.

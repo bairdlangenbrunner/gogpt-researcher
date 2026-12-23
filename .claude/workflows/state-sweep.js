@@ -9,7 +9,7 @@ export const meta = {
 
 // state-sweep.js: the fan-out step of the scope research agent (US state or country).
 // Contract: notes/us_state_agent_plan.md (Modes, Shard contract, the rules list).
-// Free text in shards follows docs/reference/notes_style.md.
+// Free text in shards follows the shared guide ../gem-review-app/docs/notes_style.md, plus docs/reference/notes_style.md for GOGPT.
 //
 // Args (from `python scripts/build_sweep_args.py --batch batches/us-md --model sonnet`,
 // which also writes <batch>/staging/sweep_args.json):
@@ -120,17 +120,25 @@ re-verified with a source not already cited. Units marked "Nothing to check" are
 list them in \`units\` with empty findings. Harvest the existing source URLs first (they are
 candidates, still run them through the verifier). A dead existing link is never dropped by you; say
 in \`source_log\` that it is dead, and only after the full fetch ladder below has failed on it. Before naming a new owner or operator, run
-\`python scripts/entity_lookup.py "<name>"\` (bare, no --country) and copy what it says into
-\`entities[].lookup_result\`. In \`not_found\` list the fields a task asked for that you could not
+\`python scripts/entity_lookup.py "<name>"\` (bare, no --country). \`entities\` lists only companies
+the lookup did not find, with \`lookup_result\` just "no match". When GEM already has the company,
+use GEM's spelling of the name in the finding and add nothing to \`entities\`; the same for an owner
+that does not change or one you only raise in a question. A new entity is fine and needs no explanation. In \`not_found\` list the fields a task asked for that you could not
 fill. A value you notice in passing that looks wrong goes in \`qa\`, not in \`findings\`.
 Tasks marked **[Validation report]** come from the database's own validation report. Every one
 is required, on a coal plant or a coal-to-gas conversion too (Baird 2026-11-06), and every one is
-cleared by an EDIT, not a question. A missing Data Source: find a document that states the value
+cleared by its own EDIT, not a question. Do these first. Two tasks on one unit need two answers: a
+source for the owner does not answer a step with no date. Before you write the shard, go down the
+list of these tasks and check that each has its answer. A missing Data Source: find a document that states the value
 already in the export and report it as a finding on that field with the document (a finding that
 only adds the source is still a finding; if the document shows a different value, report that
-value). A required blank: fill it. An undated status step: report a finding on \`Status Detail\`
-(a new line on top, the date and what happened, with the document's link) and put the same date
-in that finding's \`milestones\` list with its source. Write a \`qa\` item with
+value). A required blank: fill it. An undated status step: find the date and report it as a
+\`milestones\` entry for THAT step with its source (on a \`Status Detail\` finding, or on the Status
+finding beside the newer step). A newer status never answers it: the timeline is a stack, every
+older step stays and each needs its own date. Look in the permit agency's application lists and
+registries, the federal generator files month by month, company releases and local news before
+giving up. When nothing dates it, the \`qa\` item also carries \`timeline_step\` with the status name.
+Write a \`qa\` item with
 \`concern_type\` "validation" and \`checks: [7]\` only when you searched and nothing was found:
 \`recommendation\` says where you looked and that nothing was found, and \`refs\` hold what you
 opened. A question that only proposes the value does not answer the task. The gate after
@@ -151,6 +159,10 @@ Work down this list. Prefer the document that names the plant AND states the val
    sheets Operating, Planned, Retired, Canceled or Postponed, header row 3) and filter on the plant
    code. It gives status, nameplate MW, technology, operating month and year, planned and actual
    retirement dates. Cite the file's URL from work/eia/latest.json, which the verifier can read.
+   Read the Status column of every row, never the sheet name: the Operating sheet also holds
+   "(SB) Standby", "(OA) Out of service but expected to return" and "(OS) Out of service and NOT
+   expected to return to service in next calendar year". An OS unit is idle, which is mothballed in
+   GEM, not operating and not retired; quote the Status value in your note.
 2. EIA-860 annual (https://www.eia.gov/electricity/data/eia860/): ownership shares (schedule 4),
    technology, prime mover, CHP flags, coordinates (schedule 2).
 3. EIA-923 (https://www.eia.gov/electricity/data/eia923/): monthly generation and fuel use by plant.
@@ -362,9 +374,9 @@ Cite the live URL when it works. When the live page is gone or refuses every rou
 - Timeline: a projected start year or retirement year is a scheduled event. Its Event Year is the
   projected year and its Source Year is the year the source reported it. Report the projected year
   in \`Start year\` or \`Planned retire\` and say in the note that the human adds a new scheduled
-  event, never changes an existing one. December rule: a unit in development, or one due to retire,
-  whose scheduled event falls in the year now ending with no source confirming it gets a new
-  scheduled event with the next year as Event Year and the current year as Source Year. A shelved
+  event, never changes an existing one. Never stage a scheduled
+  event unless a source you link states that year. There is no year-end roll forward: when the
+  year now ending has no confirmation and no source gives a new year, stage no new year. A shelved
   or cancelled unit gets no scheduled operating event. A maintenance change to a retirement date
   is a new scheduled retirement event, never a new operating milestone. A timeline entry that
   looks wrong goes in a \`qa\` item for the project manager, never into a finding.
@@ -380,11 +392,15 @@ Cite the live URL when it works. When the live page is gone or refuses every rou
   no start date, use the earliest report of work under way and say so in \`period_note\`),
   operating by commercial operation (for a data center backup fleet, the "began operation" date in
   the owner's annual emissions report counts), retired or cancelled by the reported date. If no month, quarter or half can be found, leave \`period\` blank
-  and say in \`period_note\` what you looked for. Earlier steps (announced, pre-construction) may
-  be added when you find them; they are optional. Each source must be in \`refs\` with a passing
+  and say in \`period_note\` what you looked for. A new status is added on top of the
+  older steps and never replaces one. An older step already in the timeline with no date is
+  required: date it too. When you take a unit to construction or operating and the timeline has no
+  pre-construction step, add that step with its date unless the unit never had one (say so in the
+  note). An announced step the timeline lacks may be added when you find it. Each source must be in \`refs\` with a passing
   verification.
 - No start year for shelved or cancelled units. No retired year for mothballed units.
-- Mothballed, retired and cancelled are only tracked from 2020 onward.
+- Retired and cancelled are only tracked from 2020 onward. Mothballed has no date limit: a unit
+  mothballed before 2020 is still mothballed, and its mothballed step carries the year found.
 - Owners as \`Name [share%]\`, separated by semicolons, five percent or more, top four plus "other",
   never a national government. A single confirmed owner is \`Name [100%]\`.
 - \`Latitude\` and \`Longitude\` in decimal degrees, with \`Location accuracy\` exact or approximate.
@@ -454,7 +470,10 @@ ${IS_US
   records the export (power, heat, both or none). They stay blank for a plant that sells to the
   grid and serves no single industrial site or data center. Never write "no" in them. At a data
   center, a backup engine unit gets \`Backup Power\` yes at unit level; a unit that supplies routine
-  power does not.
+  power does not. The web form shows the Backup Power box only after the unit itself is marked
+  captive, so a record that stages \`Backup Power\` yes also stages \`Captive industry type\` data
+  center and \`Captive industry use\` power, with \`Captive Data Source\` the same link, and its
+  action says to tick Captive Unit on the unit first (gate \`backup-captive\`).
 - Names and links: a new plant serving a data center or an LNG terminal is named "XYZ Data Center
   power station" or "XYZ LNG terminal power station", and Project Links names that data center or
   terminal. Give an in-development unit its manufacturer's current name (GE Vernova, not General
@@ -526,22 +545,25 @@ seen in the picture also makes it exact. Say in the note which route settled it.
 \`location.method\` to \`published\` for any of the five routes and to \`imagery\` for the satellite
 look; the other method values stay as they are. Add \`location.location_route\`, one plain sentence
 naming the route. Everything else is \`approximate\`. A proposed plant for which a source names
-only a city gets an approximate point in an open area near that city; its refs are the pin link
-plus the source that named the city. Coordinates on a plant the brief already shows as exact are
+only a city gets an approximate point in an open area near that city; its refs are the source
+that named the city, never a map link. Coordinates on a plant the brief already shows as exact are
 never reopened.
 Separately from the coordinates, fill \`City\`, \`Local area\`, \`Major area\` and \`Subnational\`
 when they are blank, on any plant, exact ones included. Local area and Major area never contain
 "county", "township" or "district". Give one nearest city. For a city-state such as Seoul or
 Moscow, repeat the city in both City and Subnational. Write coordinates with five decimals.
-\`refs\` for the three fields hold the document that placed the plant plus the pin link
-\`https://www.google.com/maps/search/?api=1&query=<lat>,<lon>\`; the pin link alone is accepted when
-no document gave the address. Set \`location.needs_review\` true, with \`review_note\` saying why, when
+\`refs\` for the three fields hold the document that placed the plant. Add the pin link
+\`https://www.google.com/maps/search/?api=1&query=<lat>,<lon>\` ONLY when the plant is built (a unit
+operating, mothballed, retired or under construction) and you saw it at that point in the satellite
+picture, and say in the note what the picture shows there. A map link is never a source for a
+proposed plant, and never the only source for a plant you did not look at (Baird 2026-12-23). Set \`location.needs_review\` true, with \`review_note\` saying why, when
 the picture was unclear, the candidates disagreed, or the move is over 2 km; a second agent then takes
 another look.
 
 ## How to write notes
 Every \`question\`, \`finding\`, \`recommendation\`, \`note\` and \`notes\` is read by a GEM researcher who has never seen this
 repository. Write the way a careful colleague explains something across a desk.
+The full guide, shared by every GEM tracker, is ../gem-review-app/docs/notes_style.md. Read it once before your first note.
 - Plain words, short sentences, one idea per sentence.
 - Say what the source says, then what it means.
 - Every source a note names comes with its full URL right after the name. Never mention a petition,

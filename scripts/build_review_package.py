@@ -170,6 +170,8 @@ def load_lanes(staging_dir):
         if p.exists():
             data = json.loads(p.read_text(encoding="utf-8"))
             lanes[lane] = data.get("records", data if isinstance(data, list) else [])
+    if "entity" in lanes:
+        lanes["entity"] = [r for r in lanes["entity"] if entity_to_create(r)]
     return lanes
 
 
@@ -710,6 +712,36 @@ def value_cols_for(ds_col):
 
 URL_RE = re.compile(r"https?://\S+")
 
+# An entity lookup that found nothing is not worth showing: a new entity is simply added
+# (Baird 2026-12-15). Only a lookup that found something (reuse an existing entity, a
+# near-name match, a cross-country warning) reaches the reviewer.
+ENTITY_NO_MATCH = re.compile(r"\bno match|\bnot (?:found|in (?:gem|the))|\bnew entity\b|not run, blind mode", re.I)
+
+
+def lookup_shown(text):
+    """The entity lookup result a person should see: blank when the lookup found nothing."""
+    text = str(text or "").strip()
+    return "" if not text or ENTITY_NO_MATCH.search(text) else text
+
+
+# An entity record is only for a company someone has to create. One whose company GEM already
+# has, or that proposes no owner change, is never staged or shown (Baird 2026-12-22).
+ENTITY_KEEP = re.compile(r"\bis new\b|should be corrected|\bfound no (?:match|entity)|(?<!no )\bnew entity\b(?! (?:is )?needed)", re.I)
+ENTITY_NOTHING_TO_CREATE = re.compile(
+    r"\balready\b|\bexisting (?:owner|entity)\b|\bexisting entity\b|no new entity|\breuse|\bexists\b|appears on \d"
+    r"|\bfound\b[^.]*\bentity(?:[ _]id)? \d|\bfound(?:,? parent| canonical| existing| microsoft)|\bunchanged\b|not changed"
+    r"|no new owner|changed no owner|not reported as an owner"
+    r"|no (?:owner )?change|not (?:staged|proposed)|raised (?:only )?(?:as|in) a question|only raised|raised as a question", re.I)
+
+
+def entity_to_create(rec):
+    """True when the entity record names a company that is not in GEM yet."""
+    text = str(rec.get("lookup_result") or "")
+    name = str(rec.get("entity_name") or "")
+    if ENTITY_KEEP.search(text) or (name and re.search("found nothing for " + re.escape(name), text, re.I)):
+        return True
+    return not ENTITY_NOTHING_TO_CREATE.search(text)
+
 
 TRAILING_URLS_RE = re.compile(r"(?:[\s:;,]*https?://\S+?)+[\s:;,.]*$")
 
@@ -789,16 +821,38 @@ def _ws(v):
     return re.sub(r"\s+", " ", str(v or "")).strip()
 
 
+# an identifier a Notes entry carries: a TCEQ regulated entity or customer number, an ERCOT request number, a permit number
+NOTE_ID = re.compile(r"\b(?:RN\d{9}|CN\d{9}|\d{2}INR\d{4}\w*|(?:standard )?permit(?: registration)? [A-Z]*\d[\w-]*)", re.I)
+NOTE_ID_FILLER = re.compile(r"ERCOT(?: generation interconnection numbers?)?|is the TCEQ regulated entity number for this "
+                            r"site|\band\b|[\s,.;:]", re.I)
+
+
+def note_id_lines(text):
+    """Each identifier in a Notes entry on its own line (Baird 2026-12-23): a line that holds
+    nothing but two or more numbers ("RN100209451 permit 175017", "28INR0086 RN112307673")
+    becomes one line per number, the RN first. A line with other words in it is left alone."""
+    out = []
+    for line in str(text or "").split("\n"):
+        ids = [m.group(0) for m in NOTE_ID.finditer(line)]
+        if len(ids) > 1 and not NOTE_ID_FILLER.sub("", NOTE_ID.sub("", line)):
+            ids = [i[0].lower() + i[1:] if i.lower().startswith(("permit", "standard")) else i for i in ids]
+            out += [i for i in ids if i.upper().startswith("RN")] + [i for i in ids if not i.upper().startswith("RN")]
+        else:
+            out.append(line)
+    return "\n".join(out)
+
+
 def additive_value(new, current):
     """The cell to paste for Status Detail or Notes (schema_constants
     ADDITIVE_TEXT_COLUMNS). Both boxes are running logs in the GEM web form,
     newest entry first (Baird 2026-10-07): the new text goes on its own line
     above the existing text, and the existing text stays word for word. A
     blank line always separates the new entry from the older text, so the two
-    read as separate entries (Baird 2026-10-20). When the box already
+    read as separate entries (Baird 2026-10-20). Numbers in the new entry go one
+    to a line (note_id_lines, Baird 2026-12-23). When the box already
     says what the new text says, the box comes back unchanged so the caller
     can treat it as a match."""
-    new = str(new or "").strip()
+    new = note_id_lines(str(new or "").strip())
     current = str(current or "").strip()
     if not current:
         return new
@@ -1221,7 +1275,8 @@ def build_xlsx(lanes, out_path, export_csv=None, flags=None, all_lanes=None, irp
     add_sheet("entity_additions",
               base_hdr + ["entity_name", "role", "entity_country",
                           "lookup_result", "reviewer_call"] + tail_hdr,
-              [flat(r, ["entity_name", "role", "entity_country", "lookup_result"], call=True)
+              [flat({**r, "lookup_result": lookup_shown(r.get("lookup_result"))},
+                    ["entity_name", "role", "entity_country", "lookup_result"], call=True)
                for r in by_group(lanes.get("entity", []))])
     add_sheet("qa_review",
               base_hdr + ["concern_type", "question", "finding", "recommendation",
@@ -1463,8 +1518,9 @@ def build_evidence(lanes, out_path, stamp, scope, mode, left_out=None, flags=Non
                 if rec.get(part):
                     lines.append(f"- {part}: {rec[part]}")
         if lane == "entity":
-            lines.append(f"- entity: {rec.get('entity_name', '')} ({rec.get('role', '')}); "
-                         f"lookup: {rec.get('lookup_result', '')}")
+            shown = lookup_shown(rec.get("lookup_result"))
+            lines.append(f"- entity: {rec.get('entity_name', '')} ({rec.get('role', '')})"
+                         + (f"; lookup: {shown}" if shown else ""))
         for col, val in rec.get("fields", {}).items():
             cur = rec.get("current", {}).get(col, "")
             lines.append(f"- `{col}`: `{cur!s}` -> `{val!s}`")

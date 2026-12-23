@@ -57,6 +57,7 @@ file holds what is true of every state.
   retired / cancelled, with planned and actual dates); **EIA-860 annual** for
   ownership shares and technology; **EPA CAMPD** for unit-level "actually
   running" evidence.
+- **Read the EIA-860M Status column, never the sheet name** (Baird 2026-12-15, after Elwood GT8 and GT9 in Illinois were reported as operating). The Operating sheet also carries `(SB)` standby, `(OA)` out of service but expected back, and `(OS)` out of service and not expected back in the next calendar year. An OS unit is mothballed in GEM, not operating and not retired; only the Retired sheet means retired.
 
 ## Regulators & official sources
 

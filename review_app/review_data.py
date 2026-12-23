@@ -104,8 +104,8 @@ for p in (ROOT / "scripts", HERE, ROOT):
         sys.path.insert(0, str(p))
 
 import paths  # noqa: E402
-from build_review_package import URL_RE, ref_col_for  # noqa: E402
-from schema_constants import milestone_label  # noqa: E402
+from build_review_package import URL_RE, entity_to_create, lookup_shown, ref_col_for  # noqa: E402
+from schema_constants import milestone_rows  # noqa: E402
 from review_app.checklist import GROUP_BY_ID, MONITOR_KINDS, lead_for, summarize, tag  # noqa: E402
 import geo  # noqa: E402
 import validation_report  # noqa: E402
@@ -207,8 +207,12 @@ def load_lane(d, lane):
         return {}, []
     data = json.loads(p.read_text(encoding="utf-8"))
     if isinstance(data, list):
-        return {}, data
-    return data.get("meta", {}), data.get("records", [])
+        meta, records = {}, data
+    else:
+        meta, records = data.get("meta", {}), data.get("records", [])
+    if lane == "entity":
+        records = [r for r in records if entity_to_create(r)]
+    return meta, records
 
 
 def load_export(csv_path, unit_ids, country="", state=""):
@@ -525,6 +529,8 @@ def update_line(r, label, export_rows, us=True):
         "decision": None, "reviewed": False,
         "irp": bool(r.get("irp")),
     }
+    if m_refs:
+        line["milestone_refs"] = _refs_by_col(m_refs)
     if "Latitude" in fields:
         line["location"] = location_block(r, label, current)
     # a plant-level record may have no unit row of its own: any sibling's row tells the status
@@ -534,23 +540,6 @@ def update_line(r, label, export_rows, us=True):
 
 def _refs_by_col(refs):
     return {k: (v if isinstance(v, list) else split_urls(v)) for k, v in (refs or {}).items()}
-
-
-def milestone_rows(rec):
-    """(fields, refs) to show a record's staged milestone timeline entries on its card:
-    "Milestone: construction" = "May 2025", with the entry's own sources under
-    "Milestone: construction Data Source". Display only; the staged fields stay export columns."""
-    fields, refs = {}, {}
-    for m in rec.get("milestones") or []:
-        col = f"Milestone: {m.get('status') or '?'}"
-        val = milestone_label(m) or "(no date)"
-        if not m.get("period") and m.get("period_note"):
-            val += f" (no month, quarter or half found: {m['period_note']})"
-        fields[col] = val
-        srcs = [u for u in (m.get("sources") or []) if u]
-        if srcs:
-            refs[f"{col} Data Source"] = srcs
-    return fields, refs
 
 
 def new_row_line(r, label, lane, us=True):
@@ -657,7 +646,7 @@ def item(r, label, kind, unit_row=None, us=True):
     elif kind == "entity":
         it["entity_name"] = r.get("entity_name") or ""
         it["role"] = r.get("role") or ""
-        it["lookup_result"] = r.get("lookup_result") or ""
+        it["lookup_result"] = lookup_shown(r.get("lookup_result"))   # a no-match lookup is not shown (Baird 2026-12-15)
         it["entity_country"] = r.get("entity_country") or ""
     return tagged(it, r, {"concern": "qa", "monitor": "monitor", "entity": "entity"}[kind], unit_row, us)
 

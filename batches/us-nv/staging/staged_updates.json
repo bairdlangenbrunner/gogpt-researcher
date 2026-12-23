@@ -22,7 +22,13 @@
       "tier_promoted": 5,
       "box_findings_rekeyed": 0,
       "box_findings_dropped": 0
-    }
+    },
+    "edits": [
+      {
+        "date": "2026-12-16",
+        "note": "Backup Power yes now always comes with the unit's captive fields (Captive Unit ticked, industry type data center, industry use power), since the web form shows the Backup Power box only after that. Backup Power records for Robins and Burlington (CO) were withdrawn: they are not data centers. Baccara's was withdrawn: its turbines give primary power and grid power, and the manual says Backup Power is not ticked for that."
+      }
+    ]
   },
   "records": [
     {
@@ -268,7 +274,7 @@
       "current": {},
       "refs": {},
       "researcher_notes": "Filed under docket number 26-05. The date is in https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf.",
-      "action": "In the unit's Milestone Timeline, add this dated step: announced, May 2026. Put the link in the entry's source."
+      "action": "In the unit's Milestone Timeline, enter this dated step: announced, May 2026. If the timeline already has a row for that step with no date, open that row and fill in the date. If it has no such row, add one. Put the link in the entry's source. Keep every other row as it is."
     },
     {
       "gem_unit_id": "G100001096181",
@@ -350,7 +356,7 @@
       "current": {},
       "refs": {},
       "researcher_notes": "Filed under docket number 26-05. The date is in https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf.",
-      "action": "In the unit's Milestone Timeline, add this dated step: announced, May 2026. Put the link in the entry's source."
+      "action": "In the unit's Milestone Timeline, enter this dated step: announced, May 2026. If the timeline already has a row for that step with no date, open that row and fill in the date. If it has no such row, add one. Put the link in the entry's source. Keep every other row as it is."
     },
     {
       "gem_unit_id": "G100001096182",
@@ -432,7 +438,7 @@
       "current": {},
       "refs": {},
       "researcher_notes": "Filed under docket number 26-05. The date is in https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf.",
-      "action": "In the unit's Milestone Timeline, add this dated step: announced, May 2026. Put the link in the entry's source."
+      "action": "In the unit's Milestone Timeline, enter this dated step: announced, May 2026. If the timeline already has a row for that step with no date, open that row and fill in the date. If it has no such row, add one. Put the link in the entry's source. Keep every other row as it is."
     },
     {
       "gem_unit_id": "G100001091037",
@@ -483,13 +489,21 @@
       "cluster": "G100001091037",
       "verdict": "change",
       "fields": {
-        "Backup Power": "yes"
+        "Backup Power": "yes",
+        "Captive industry type": "data center",
+        "Captive industry use": "power"
       },
       "current": {
-        "Backup Power": "no"
+        "Backup Power": "no",
+        "Captive industry type": "data center",
+        "Captive industry use": "power"
       },
       "refs": {
         "Backup Power Data Source": [
+          "https://www.lyon-county.org/AgendaCenter/ViewFile/Agenda/_08062026-2081",
+          "https://www.lyon-county.org/AgendaCenter/ViewFile/Minutes/_08062026-2081"
+        ],
+        "Captive Data Source": [
           "https://www.lyon-county.org/AgendaCenter/ViewFile/Agenda/_08062026-2081",
           "https://www.lyon-county.org/AgendaCenter/ViewFile/Minutes/_08062026-2081"
         ]
@@ -511,11 +525,12 @@
       "tier": "high",
       "independent": false,
       "source_language": "en",
-      "researcher_notes": "The August 6, 2026 county agenda packet (https://www.lyon-county.org/AgendaCenter/ViewFile/Agenda/_08062026-2081) calls the project a '500-MW natural gas backup system' and the staff report says the north campus has 'a 500-MW natural gas system for backup power'. The minutes (https://www.lyon-county.org/AgendaCenter/ViewFile/Minutes/_08062026-2081) repeat the motion wording. Section 3.9 of the same staff report also calls it 'onsite natural gas energy generation' that supports the data center, so the documents are not fully consistent. The database says no. I report yes because the county's own approval wording says backup.",
-      "action": "Set Backup Power of unit 1 (G100001091037) to yes. It now says no. Add the 2 links below to the Backup Power Data Source box. Keep the links already there.",
+      "researcher_notes": "The August 6, 2026 county agenda packet (https://www.lyon-county.org/AgendaCenter/ViewFile/Agenda/_08062026-2081) calls the project a '500-MW natural gas backup system' and the staff report says the north campus has 'a 500-MW natural gas system for backup power'. The minutes (https://www.lyon-county.org/AgendaCenter/ViewFile/Minutes/_08062026-2081) repeat the motion wording. Section 3.9 of the same staff report also calls it 'onsite natural gas energy generation' that supports the data center, so the documents are not fully consistent. The database says no. I report yes because the county's own approval wording says backup. Captive: the same document shows this unit is a backup fleet serving the data center, so the unit is captive with industry type data center and industry use power. In the database the unit itself is not yet marked captive, only the plant is.",
+      "action": "First open this unit in the web form and tick Captive Unit, because the Backup Power box only appears after that. Then choose data center in Captive Industry Type, set Captive Industry Use to power, and add the link below to Captive Datasource. Set Backup Power of unit 1 (G100001091037) to yes. It now says no. Add the 2 links below to the Backup Power Data Source box. Keep the links already there.",
       "checks": [
         39
-      ]
+      ],
+      "unit_captive_needed": true
     },
     {
       "gem_unit_id": "G100001091037",
@@ -589,7 +604,7 @@
       "current": {},
       "refs": {},
       "researcher_notes": "the first public hearing on the Monarch master plan amendment request was held in July 2025 The date is in https://www.lyon-county.org/AgendaCenter/ViewFile/Minutes/_07082025-1855.",
-      "action": "In the unit's Milestone Timeline, add this dated step: pre-construction, July 2025. Put the link in the entry's source."
+      "action": "In the unit's Milestone Timeline, enter this dated step: pre-construction, July 2025. If the timeline already has a row for that step with no date, open that row and fill in the date. If it has no such row, add one. Put the link in the entry's source. Keep every other row as it is."
     },
     {
       "gem_unit_id": "G100001096414",
@@ -744,7 +759,7 @@
       "current": {},
       "refs": {},
       "researcher_notes": "the air permit application was received by the state on December 11, 2025 The date is in https://ndep-onbase.nv.gov/api/Document/AfDRsCugPIe2Bn%C3%810baS%C3%816I1zoqm%C3%89j9DXps87clCFA2BsvC%C3%817ZWpoVAqf1kEx83IJ7pr7VIW%C3%81HZ5YM34cHjMaDD8%3D/.",
-      "action": "In the unit's Milestone Timeline, add this dated step: pre-construction, December 2025. Put the link in the entry's source."
+      "action": "In the unit's Milestone Timeline, enter this dated step: pre-construction, December 2025. If the timeline already has a row for that step with no date, open that row and fill in the date. If it has no such row, add one. Put the link in the entry's source. Keep every other row as it is."
     },
     {
       "gem_unit_id": "G100001096414",
@@ -769,8 +784,7 @@
       },
       "refs": {
         "Location Data Source": [
-          "https://ndep-onbase.nv.gov/api/Document/AfDRsCugPIe2Bn%C3%810baS%C3%816I1zoqm%C3%89j9DXps87clCFA2BsvC%C3%817ZWpoVAqf1kEx83IJ7pr7VIW%C3%81HZ5YM34cHjMaDD8%3D/",
-          "https://www.google.com/maps/search/?api=1&query=39.52461,-119.48968"
+          "https://ndep-onbase.nv.gov/api/Document/AfDRsCugPIe2Bn%C3%810baS%C3%816I1zoqm%C3%89j9DXps87clCFA2BsvC%C3%817ZWpoVAqf1kEx83IJ7pr7VIW%C3%81HZ5YM34cHjMaDD8%3D/"
         ]
       },
       "verifications": [
@@ -779,20 +793,13 @@
           "ok": true,
           "contains_value": true,
           "name_found": true
-        },
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=39.52461,-119.48968",
-          "ok": true,
-          "contains_value": true,
-          "name_found": false,
-          "note": "a Google Maps pin that opens on the staged point"
         }
       ],
       "tier": "high",
       "independent": false,
       "source_language": "en",
       "researcher_notes": "The air permit application's General Company Information form (page 5 of 25 of the second PDF section, item 8) gives 'Nearest City: Clark', County Storey, with driving directions ending at 3600 Peru Drive. Clark is an unincorporated place, so a reviewer may prefer Sparks or Reno. The 2029 start year already in GEM could not be checked against 2030 from the Environmental Integrity Project page, because that page is drawn by scripts and showed no text. The air permit application and the news story give no operating date. The newest report is from November 2026, so Latest Activity is left alone.",
-      "action": "Set Latitude of unit 1 (G100001096414) to 39.52461, Longitude to -119.48968 and Location accuracy to exact. They now say 39.5246123, -119.4896820 and exact, about 0 m away. Add the 2 links below to the Location Data Source box. Keep the links already there. Also set City to Clark.",
+      "action": "Set Latitude of unit 1 (G100001096414) to 39.52461, Longitude to -119.48968 and Location accuracy to exact. They now say 39.5246123, -119.4896820 and exact, about 0 m away. Add the link below to the Location Data Source box. Keep the links already there. Also set City to Clark.",
       "applies_to_all_units": true,
       "sibling_unit_ids": [],
       "sibling_current": {},
@@ -962,7 +969,7 @@
       "current": {},
       "refs": {},
       "researcher_notes": "The application to the commission was filed August 7, 2025, as the order recites. The date is in https://puc-onbase.nv.gov/api/Document/AayQXJpA0hKJd6kyz076d5k%C3%89jQfdBpb1jgMW0zPA5UOdzhvsuwwTPBzgaNaBByRGUZsNW4yBmHXOv69Vo0rVdMg%3D/.",
-      "action": "In the unit's Milestone Timeline, add this dated step: pre-construction, August 2025. Put the link in the entry's source."
+      "action": "In the unit's Milestone Timeline, enter this dated step: pre-construction, August 2025. If the timeline already has a row for that step with no date, open that row and fill in the date. If it has no such row, add one. Put the link in the entry's source. Keep every other row as it is."
     },
     {
       "gem_unit_id": "G100001028206",
@@ -1120,7 +1127,7 @@
       "current": {},
       "refs": {},
       "researcher_notes": "The application to the commission was filed August 7, 2025, as the order recites. The date is in https://puc-onbase.nv.gov/api/Document/AayQXJpA0hKJd6kyz076d5k%C3%89jQfdBpb1jgMW0zPA5UOdzhvsuwwTPBzgaNaBByRGUZsNW4yBmHXOv69Vo0rVdMg%3D/.",
-      "action": "In the unit's Milestone Timeline, add this dated step: pre-construction, August 2025. Put the link in the entry's source."
+      "action": "In the unit's Milestone Timeline, enter this dated step: pre-construction, August 2025. If the timeline already has a row for that step with no date, open that row and fill in the date. If it has no such row, add one. Put the link in the entry's source. Keep every other row as it is."
     },
     {
       "gem_unit_id": "G100001028202",
@@ -1709,8 +1716,7 @@
       },
       "refs": {
         "Location Data Source": [
-          "https://ndep-onbase.nv.gov/api/Document/AbB0n90Y6DMW4W7ZeiRJsaIXJV0eXQ0Dg9DLI5eBle1M%C3%81C9RZ29y4ir9SJQu0d1oCXa8LLCb1gwHBUiHjUW8yUI%3D/",
-          "https://www.google.com/maps/search/?api=1&query=39.53261,-119.49644"
+          "https://ndep-onbase.nv.gov/api/Document/AbB0n90Y6DMW4W7ZeiRJsaIXJV0eXQ0Dg9DLI5eBle1M%C3%81C9RZ29y4ir9SJQu0d1oCXa8LLCb1gwHBUiHjUW8yUI%3D/"
         ]
       },
       "verifications": [
@@ -1719,20 +1725,13 @@
           "ok": true,
           "contains_value": true,
           "name_found": true
-        },
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=39.53261,-119.49644",
-          "ok": true,
-          "contains_value": true,
-          "name_found": false,
-          "note": "a Google Maps pin that opens on the staged point"
         }
       ],
       "tier": "high",
       "independent": false,
       "source_language": "en",
       "researcher_notes": "Location: - Open the air permit application at https://ndep-onbase.nv.gov/api/Document/AbB0n90Y6DMW4W7ZeiRJsaIXJV0eXQ0Dg9DLI5eBle1M%C3%81C9RZ29y4ir9SJQu0d1oCXa8LLCb1gwHBUiHjUW8yUI%3D/, PDF page 9, General Company Information Form item 4. Facility Name is Peru Ridge Technology Park and the address is 2220 Peru Drive, Storey County. 'UTM Coordinates for the Front Gate of the Facility (NAD 83, Zone 11)' read 4,378,859.92 m North and 285,446.49 m East. These convert to 39.53261, -119.49644. - GEM's point of 39.44160, -119.76417 is about 25 km away, in a different place. - Satellite check: graded and cleared ground in an industrial park with large data center buildings nearby. The imagery date is unknown. The plant is not built, so no engines are visible. - Route: coordinates published in a permit application. Location: see the Latitude entry. The application at https://ndep-onbase.nv.gov/api/Document/AbB0n90Y6DMW4W7ZeiRJsaIXJV0eXQ0Dg9DLI5eBle1M%C3%81C9RZ29y4ir9SJQu0d1oCXa8LLCb1gwHBUiHjUW8yUI%3D/ (PDF page 9) gives the front gate as 285,446.49 m East in UTM zone 11, which is -119.49644 degrees. Location accuracy: - The point comes from coordinates printed in a permit application, which is one of the manual's routes to exact. The point is the front gate of the facility, not each engine. City: - The air permit application at https://ndep-onbase.nv.gov/api/Document/AbB0n90Y6DMW4W7ZeiRJsaIXJV0eXQ0Dg9DLI5eBle1M%C3%81C9RZ29y4ir9SJQu0d1oCXa8LLCb1gwHBUiHjUW8yUI%3D/ (PDF page 9, item 4) lists 'Nearest City: Reno, NV' and the driving directions start from Reno. The site is in Storey County. The routine power unit is 136 Jenbacher J420 gas engines of 1.6 MW each. GEM's technology of ICCC is wrong and should be internal combustion. No operator, combined heat and power flag or captive use value was found in the documents read.",
-      "action": "Set Latitude of unit 1 (G100001103143) to 39.53261, Longitude to -119.49644 and Location accuracy to exact. They now say 39.4415973, -119.7641741 and approximate, about 25.1 km away. Add the 2 links below to the Location Data Source box. Keep the links already there. Also set City to Reno.",
+      "action": "Set Latitude of unit 1 (G100001103143) to 39.53261, Longitude to -119.49644 and Location accuracy to exact. They now say 39.4415973, -119.7641741 and approximate, about 25.1 km away. Add the link below to the Location Data Source box. Keep the links already there. Also set City to Reno.",
       "applies_to_all_units": true,
       "sibling_unit_ids": [],
       "sibling_current": {},
@@ -2079,8 +2078,7 @@
       },
       "refs": {
         "Location Data Source": [
-          "https://ndep-onbase.nv.gov/api/Document/ASGAGWXoxP0exjDKcKqzRd9jqhiSS14ISDDPydqvYkBJ2JMi2DV1G9dddApKQH2sNClNLh9yXd3VduLi%C3%81fD%C3%8980M%3D/",
-          "https://www.google.com/maps/search/?api=1&query=39.44151,-119.76418"
+          "https://ndep-onbase.nv.gov/api/Document/ASGAGWXoxP0exjDKcKqzRd9jqhiSS14ISDDPydqvYkBJ2JMi2DV1G9dddApKQH2sNClNLh9yXd3VduLi%C3%81fD%C3%8980M%3D/"
         ]
       },
       "verifications": [
@@ -2089,20 +2087,13 @@
           "ok": true,
           "contains_value": true,
           "name_found": true
-        },
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=39.44151,-119.76418",
-          "ok": true,
-          "contains_value": true,
-          "name_found": false,
-          "note": "a Google Maps pin that opens on the staged point"
         }
       ],
       "tier": "high",
       "independent": false,
       "source_language": "en",
       "researcher_notes": "The permit places the site in McCarran. City: - Open the Nevada air permit application for South Valley Technology Park at https://ndep-onbase.nv.gov/api/Document/ASGAGWXoxP0exjDKcKqzRd9jqhiSS14ISDDPydqvYkBJ2JMi2DV1G9dddApKQH2sNClNLh9yXd3VduLi%C3%81fD%C3%8980M%3D/. The cover letter is dated February 24, 2026 and stamped received March 5, 2026. The permit number is AP7374-5094. - The subject line reads 'Construction of the South Valley Technology Facility located in Mccarran, Nevada' and the letter says the site is 'within the Tahoe-Reno Industrial Center near McCarran, Nevada'. The permit application dated February 24, 2026 confirms 144 MW of gas engines and shows they are reciprocating engines, not ICCC. It also lists a 318 MW diesel backup fleet, added as a new unit. No start year was found. The coordinates were read from a scanned page and one digit may be wrong. The new point is about 29 km from GEM's point.",
-      "action": "Set Latitude of unit 1 (G100001103139) to 39.44151, Longitude to -119.76418 and Location accuracy to approximate. They now say 39.4415062, -119.7641848 and approximate, about 0 m away. Add the 2 links below to the Location Data Source box. Keep the links already there. Also set City to McCarran.",
+      "action": "Set Latitude of unit 1 (G100001103139) to 39.44151, Longitude to -119.76418 and Location accuracy to approximate. They now say 39.4415062, -119.7641848 and approximate, about 0 m away. Add the link below to the Location Data Source box. Keep the links already there. Also set City to McCarran.",
       "applies_to_all_units": true,
       "sibling_unit_ids": [],
       "sibling_current": {},
@@ -2407,9 +2398,7 @@
       },
       "refs": {
         "Location Data Source": [
-          "https://ndep-onbase.nv.gov/api/Document/AQWbETji5YeQOOq9a9F6NmrIA0OgbZoTJ4qtIs9e1lj3ntR3IvvBEoCX7qAwLQA5LwtG9sHpBICxCUmUO%C3%81SC8x0%3D/",
-          "https://www.google.com/maps/search/?api=1&query=39.63977,-119.17701",
-          "https://www.google.com/maps/search/?api=1&query=39.63977,-119.17700"
+          "https://ndep-onbase.nv.gov/api/Document/AQWbETji5YeQOOq9a9F6NmrIA0OgbZoTJ4qtIs9e1lj3ntR3IvvBEoCX7qAwLQA5LwtG9sHpBICxCUmUO%C3%81SC8x0%3D/"
         ]
       },
       "verifications": [
@@ -2418,27 +2407,13 @@
           "ok": true,
           "contains_value": true,
           "name_found": true
-        },
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=39.63977,-119.17701",
-          "ok": true,
-          "contains_value": true,
-          "name_found": false,
-          "note": "a Google Maps pin that opens on the staged point"
-        },
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=39.63977,-119.17700",
-          "ok": true,
-          "contains_value": true,
-          "name_found": false,
-          "note": "a Google Maps pin that opens on the staged point"
         }
       ],
       "tier": "high",
       "independent": false,
       "source_language": "en",
       "researcher_notes": "Coordinates from the permit application, section 5.2. They match GEM's point to under one meter. The permit application gives coordinates for the site, so the point is exact. Location: - Open the Nevada air permit application for Stella Power Assets at https://ndep-onbase.nv.gov/api/Document/AQWbETji5YeQOOq9a9F6NmrIA0OgbZoTJ4qtIs9e1lj3ntR3IvvBEoCX7qAwLQA5LwtG9sHpBICxCUmUO%C3%81SC8x0%3D/. The cover letter is dated May 29, 2026 and stamped received June 22, 2026. - Section 5.2, Facility Location, gives UTM Zone 11 coordinates 313,190.52 meters east and 4,390,040.94 meters north. These convert to 39.63977, -119.17701, which is under one meter from GEM's point. - The driving directions in the form say to take Highway 80 east to Exit 50, then Duffy Road for one mile. - A satellite picture of the point shows open desert on the south side of Interstate 80. Imagery date is unknown. No buildings are built yet, as expected for a proposal. An air permit application dated May 29, 2026 moves the unit to pre-construction and replaces the dead links. No start year, construction start or second publisher was found.",
-      "action": "Set Latitude of unit 1 (G100001095050) to 39.63977, Longitude to -119.17700 and Location accuracy to exact. They now say 39.6397680, -119.1770020 and approximate, about 0 m away. Add the 3 links below to the Location Data Source box. Keep the links already there.",
+      "action": "Set Latitude of unit 1 (G100001095050) to 39.63977, Longitude to -119.17700 and Location accuracy to exact. They now say 39.6397680, -119.1770020 and approximate, about 0 m away. Add the link below to the Location Data Source box. Keep the links already there.",
       "applies_to_all_units": true,
       "sibling_unit_ids": [],
       "sibling_current": {},
@@ -2544,7 +2519,7 @@
       "current": {},
       "refs": {},
       "researcher_notes": "Conversion work was funded for 2023 and the gas pipeline permit was issued in August 2023. The date is in https://s25.q4cdn.com/322814910/files/doc_financial/annual_reports/2022/Barrick_Annual_Report_2022.pdf. The date is in https://ndep-onbase.nv.gov/api/Document/AcgDajzq8od8smyTSjACLyX2hI8wtAFUIlWrUESXNV4RjLu%C3%89i9VYdU1jSQlglJuUr6hObiYRiLvUyNRy1GDRTIs%3D/.",
-      "action": "In the unit's Milestone Timeline, add this dated step: construction, 2023. Put the link in the entry's source."
+      "action": "In the unit's Milestone Timeline, enter this dated step: construction, 2023. If the timeline already has a row for that step with no date, open that row and fill in the date. If it has no such row, add one. Put the link in the entry's source. Keep every other row as it is."
     },
     {
       "gem_unit_id": "G100001017864",

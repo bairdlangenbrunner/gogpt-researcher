@@ -5,7 +5,7 @@ Read from the database code (`GEM-project-db`, `projects/powerplant_views.py`, f
 The form sorts what it finds into two kinds:
 
 - **Errors stop the save.** Nothing is written until they are fixed.
-- **Warnings are saved with the plant.** They are stored in `plant.validation` and become the Validation Report tab, which `validation_report.py` reads for every batch.
+- **Warnings are saved with the plant.** They are stored in `plant.validation` and are what the validation panel on the plant's edit page shows, and what the "GOGPT Validation Report" tab of the Projects list collects; `validation_report.py` reads for every batch.
 
 Every new plant and new unit the researcher proposes should clear both, so that Baird or the browser-apply session can type it in once and leave no report items behind. `state_gate.py` gate `add-basics` checks staged adds against this list (Baird 2026-11-07).
 

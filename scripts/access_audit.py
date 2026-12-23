@@ -341,7 +341,7 @@ def report(failures: dict[str, dict], retried: dict | None) -> str:
     for url in failures:
         by_host[host_of(url)].append(url)
     lines = ["# Access audit", ""]
-    totals = Counter(classify(r["reason"]) for r in failures.values())
+    totals = Counter(classify(r.get("reason", "")) for r in failures.values())
     lines.append(f"Failed checks in the batch logs: {len(failures)}")
     lines += [f"- {c}: {totals[c]}" for c in CLASSES if totals[c]]
     if retried is not None:
@@ -353,7 +353,7 @@ def report(failures: dict[str, dict], retried: dict | None) -> str:
     lines += ["", "| Host | Failed | Classes then | Now | Learned route |",
               "|---|---|---|---|---|"]
     for host, urls in sorted(by_host.items(), key=lambda kv: (-len(kv[1]), kv[0])):
-        then = Counter(classify(failures[u]["reason"]) for u in urls)
+        then = Counter(classify(failures[u].get("reason", "")) for u in urls)
         now = "not retried"
         if retried is not None:
             still = Counter(classify(retried[u][1]) for u in urls if not retried[u][0])

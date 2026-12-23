@@ -103,11 +103,11 @@ For a genuinely new plant, minimum fields to stage in `newplants` (plus one row 
 - **Captive fields** (if applicable) — Captive checkbox, Captive Industry Type, Captive Industry Use / Non-Industry Use (§4.4)
 - At least one datasource covering plant existence, location, and capacity
 
-A **new unit at an existing plant** (a capacity expansion, a new turbine at a plant already in GOGPT) only needs the unit-level fields — plant-level fields (name, country, location, plant-level owner) are already set and shouldn't be re-staged.
+A **new unit at an existing plant** (a capacity expansion, a new turbine at a plant already in GOGPT) only needs the unit-level fields — plant-level fields (name, country, location, plant-level owner) are already set and shouldn't be re-staged, unless the plant's Validation Report lists one. **Adding a unit to an existing plant means clearing that plant's Validation Report too** (Baird 2026-12-23, Update SOP §3 step 6): run `validation_report.py` for the scope and stage an edit for every item on the plant's gas and oil units and on the plant as a whole.
 
 ## §7 Entity discipline
 
-Per update.md §8: before staging any new Owner/Operator, run `python entity_lookup.py "<entity name>" --pg` **bare, no country filter** — entities are shared across GEM trackers and countries. A match anywhere means use the existing entity ID; no match routes to the `entity` lane with the lookup attempts logged, for the human to create via the web UI before applying dependent edits.
+Per update.md §8: before staging any new Owner/Operator, run `python entity_lookup.py "<entity name>" --pg` **bare, no country filter** — entities are shared across GEM trackers and countries. A match anywhere means use the existing entity ID and stage no `entity` record (nor for an unchanged owner); no match routes to the `entity` lane with the lookup attempts logged, for the human to create via the web UI before applying dependent edits.
 
 ## §8 URL verification gate
 

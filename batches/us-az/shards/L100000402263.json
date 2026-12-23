@@ -19,7 +19,9 @@
      "value": "mothballed",
      "refs": [
       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
-      "https://www.wapa.gov/wp-content/uploads/2023/04/SRP2018-1.pdf"
+      "https://www.wapa.gov/wp-content/uploads/2023/04/SRP2018-1.pdf",
+      "https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602007.zip",
+      "https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602006.zip"
      ],
      "verifications": [
       {
@@ -33,11 +35,38 @@
        "ok": true,
        "contains_value": true,
        "name_found": true
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602007.zip",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "GenY07.xls, row for plant 147 Kyrene, generator KY2, STATUS OS. The verifier passed on Kyrene and KY2 on 2026-12-16; the status cell was read from the workbook."
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602006.zip",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "GenY06.xls, row for plant 147 Kyrene, generator KY2, STATUS SB. The verifier passed on Kyrene and KY2 on 2026-12-16; the status cell was read from the workbook."
       }
      ],
      "tier": "high",
      "independent": false,
-     "note": "This confirms the mothballed status is still current.\n\nEIA table:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating. The row is: Plant 147, generator KY2, status OS (out of service and not expected to return to service in next calendar year), nameplate 73.5 MW, Natural Gas Steam Turbine, operating year 1954.\n- The EIA wording means the unit is out of service and not expected to return in the next calendar year.\n\nSRP filing:\n- A 2018 SRP integrated resource plan filing to the Western Area Power Administration at https://www.wapa.gov/wp-content/uploads/2023/04/SRP2018-1.pdf says in the section on existing resources: 'Currently, Kyrene's two gas-fired steam units are off-line.'\n- No retirement notice was found, so the status stays mothballed."
+     "note": "This confirms the mothballed status is still current.\n\nEIA table:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating. The row is: Plant 147, generator KY2, status OS (out of service and not expected to return to service in next calendar year), nameplate 73.5 MW, Natural Gas Steam Turbine, operating year 1954.\n- The EIA wording means the unit is out of service and not expected to return in the next calendar year.\n\nSRP filing:\n- A 2018 SRP integrated resource plan filing to the Western Area Power Administration at https://www.wapa.gov/wp-content/uploads/2023/04/SRP2018-1.pdf says in the section on existing resources: 'Currently, Kyrene's two gas-fired steam units are off-line.'\n- No retirement notice was found, so the status stays mothballed.\n\nMothballed date: The EIA-860 annual file for 2007 at https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602007.zip has generator KY2 at Kyrene, plant 147, with status OS in the workbook GenY07.xls. OS means out of service and not expected to return to service in the next calendar year. The 2006 file at https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602006.zip has the same row with status SB, which is standby, in the workbook GenY06.xls. So the unit was mothballed during 2007. Neither file gives a month, and EIA's monthly tables only start years later.",
+     "milestones": [
+      {
+       "status": "mothballed",
+       "year": 2007,
+       "period": "",
+       "period_note": "Only the year is known. The EIA-860 annual files give the status at the end of each year, and no document found gives the month.",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602007.zip",
+        "https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602006.zip"
+       ],
+       "note": "The EIA-860 annual file for 2007 at https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602007.zip has generator KY2 at Kyrene, plant 147, with status OS in the workbook GenY07.xls. OS means out of service and not expected to return to service in the next calendar year. The 2006 file at https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602006.zip has the same row with status SB, which is standby, in the workbook GenY06.xls. So the unit was mothballed during 2007. Neither file gives a month, and EIA's monthly tables only start years later."
+      }
+     ]
     }
    },
    "not_found": [

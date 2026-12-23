@@ -497,6 +497,110 @@
      "researcher_notes": "The EIA-860M Planned sheet for October 2026, plant 69595, lists gas turbine GTGN2 at 375 MW and steam turbine STGN2 at 250 MW, Natural Gas Fired Combined Cycle, planned for December 2030, status planned with regulatory approvals not started. One gas turbine and its steam turbine make one combined cycle block of 625 MW."
     }
    ]
+  },
+  {
+   "plant_name": "Invenergy Yuma power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "record_id": "us-az:new:invenergy-yuma-power-station",
+   "fields": {
+    "State/Province": "Arizona",
+    "Local area (taluk, county)": "Yuma",
+    "City": "Yuma",
+    "Latitude": "32.70000",
+    "Longitude": "-114.30000",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Invenergy [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://greateryuma.org/interstate-pipeline-and-mega-power-plants-position-greater-yuma-for-semiconductor-and-advanced-manufacturing-investment/",
+     "https://www.google.com/maps/@?api=1&map_action=map&center=32.70000,-114.30000&zoom=12&basemap=satellite"
+    ],
+    "Owners Data Source": [
+     "https://invenergy.com/2026/02/22/invenergy-signs-agreement-with-tallgrass-for-long-term-gas-supply/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://invenergy.com/2026/02/22/invenergy-signs-agreement-with-tallgrass-for-long-term-gas-supply/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Invenergy release dated February 20, 2026, first paragraph: plans to develop as many as three new natural gas-fired power plants in Arizona's Maricopa and Yuma Counties."
+    },
+    {
+     "url": "https://greateryuma.org/interstate-pipeline-and-mega-power-plants-position-greater-yuma-for-semiconductor-and-advanced-manufacturing-investment/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Greater Yuma Economic Development Corporation article, first paragraph: up to three large-scale natural gas power plants in Yuma County."
+    },
+    {
+     "url": "https://www.google.com/maps/@?api=1&map_action=map&center=32.70000,-114.30000&zoom=12&basemap=satellite",
+     "ok": true,
+     "contains_value": true,
+     "name_found": false,
+     "note": "Open-area point east of Yuma. No site has been named."
+    }
+   ],
+   "tier": "medium",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2026",
+     "period": "February",
+     "sources": [
+      "https://invenergy.com/2026/02/22/invenergy-signs-agreement-with-tallgrass-for-long-term-gas-supply/"
+     ]
+    }
+   ],
+   "not_found": {
+    "Capacity (MW)": "Invenergy's release of February 20, 2026 and the Greater Yuma Economic Development Corporation article give no megawatts. Also searched the EIA-860M file for October 2026, project lead lists, news, and saved state siting text; none gives a capacity.",
+    "Start year": "Neither the release nor the article gives a start year. A project lead list of April 2026 says schedules follow site selection.",
+    "Equipment Manufacturer/Model": "No turbine order or model was found in the release, the article or news."
+   },
+   "researcher_notes": "Invenergy's release of February 20, 2026 says it plans as many as three new natural gas plants in Maricopa and Yuma Counties, with gas from a Tallgrass pipeline. Find it at https://invenergy.com/2026/02/22/invenergy-signs-agreement-with-tallgrass-for-long-term-gas-supply/ in the first paragraph. The Greater Yuma Economic Development Corporation says up to three large plants in Yuma County. Find it at https://greateryuma.org/interstate-pipeline-and-mega-power-plants-position-greater-yuma-for-semiconductor-and-advanced-manufacturing-investment/ in the first paragraph. The two disagree on county. This is added as one plant because no site is named and the number of plants is not firm. It is placed in Yuma County with an open-area point east of Yuma, which is not a known site. No capacity is published anywhere that was searched. A project lead list at https://www.enr.com/articles/62881-industrial-leads-for-the-week-of-april-27-2026 says the sites are not yet selected. FERC filings, live utility queues and air permit portals were not searched directly. The Yuma County board agendas were not read. The turbine or engine design was searched for in Invenergy's release, the Greater Yuma Economic Development Corporation article, the Berkeley Lab interconnection queue file, turbine order news and the saved state siting text. No air permit was found, and no developer or turbine maker names a design.",
+   "action": "Create the Invenergy Yuma power station in Yuma County, Arizona, with the one announced unit below. Leave capacity and start year blank.",
+   "units": [
+    {
+     "unit_name": "Unit 1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "unknown"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://invenergy.com/2026/02/22/invenergy-signs-agreement-with-tallgrass-for-long-term-gas-supply/"
+      ],
+      "Status Data Source": [
+       "https://invenergy.com/2026/02/22/invenergy-signs-agreement-with-tallgrass-for-long-term-gas-supply/"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://invenergy.com/2026/02/22/invenergy-signs-agreement-with-tallgrass-for-long-term-gas-supply/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The release says natural gas-fired power plants and plans to develop."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2026",
+       "period": "February",
+       "sources": [
+        "https://invenergy.com/2026/02/22/invenergy-signs-agreement-with-tallgrass-for-long-term-gas-supply/"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "newunits": [
@@ -660,33 +764,6 @@
   }
  ],
  "monitor": [
-  {
-   "plant_name": "Invenergy Arizona gas plants",
-   "gem_plant_id": "",
-   "watch_case": "no_generation",
-   "recheck_by": "2027-06",
-   "monitor_kind": "new_to_tracker",
-   "irp": false,
-   "owner": "Invenergy",
-   "capacity_mw": "",
-   "refs": {
-    "links": [
-     "https://www.powermag.com/invenergy-inks-supply-deal-for-three-new-natural-gas-fired-power-plants-in-arizona/"
-    ]
-   },
-   "verifications": [
-    {
-     "url": "https://www.powermag.com/invenergy-inks-supply-deal-for-three-new-natural-gas-fired-power-plants-in-arizona/",
-     "values": [
-      "Invenergy",
-      "three"
-     ],
-     "ok": true,
-     "note": ""
-    }
-   ],
-   "researcher_notes": "POWER magazine reported that Invenergy signed a supply deal for three new gas plants in Arizona, with gas from Tallgrass, in Maricopa and Yuma counties. The article names no plant, site, unit or capacity. Check again for an air permit, a siting application or a queue entry. The Maricopa County Board of Supervisors and Planning and Zoning Commission agendas and packets (121 files listed by the county AgendaCenter, 133 text copies read December 1, 2026) name no Invenergy gas plant, rezoning or use permit. Yuma County posts its board agendas as loose uploaded files with no dated index; they were not read and are listed for a person in the drafts file."
-  },
   {
    "plant_name": "Casa Grande Grande Valley data center power station",
    "gem_plant_id": "",

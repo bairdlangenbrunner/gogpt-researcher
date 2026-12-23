@@ -20,7 +20,13 @@
       "match_no_new_url": 0,
       "status_downgraded": 0,
       "tier_promoted": 0
-    }
+    },
+    "edits": [
+      {
+        "date": "2026-12-16",
+        "note": "3 validation report answers for items the old report query missed or that were answered under older rules"
+      }
+    ]
   },
   "records": [
     {
@@ -707,6 +713,123 @@
         7,
         25
       ]
+    },
+    {
+      "gem_unit_id": "G100001101406",
+      "gem_plant_id": "L100001089104",
+      "plant_name": "Compass Hoffman Estates Data Center power station",
+      "unit_name": "1",
+      "country": "United States",
+      "record_id": "L100001089104:G100001101406:backup-power-data-source",
+      "verdict": "match",
+      "fields": {
+        "Backup Power": "yes"
+      },
+      "current": {
+        "Backup Power": "yes"
+      },
+      "refs": {
+        "Backup Power Data Source": [
+          "https://webapps.illinois.gov/EPA/WebSiteApi/api/PublicNotices/GetAirPermitDocument/9421"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://webapps.illinois.gov/EPA/WebSiteApi/api/PublicNotices/GetAirPermitDocument/9421",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "checks": [
+        7
+      ],
+      "researcher_notes": "Backup power: open https://webapps.illinois.gov/EPA/WebSiteApi/api/PublicNotices/GetAirPermitDocument/9421, page 1. The Illinois EPA construction permit for Compass Datacenters at 3333 Beverly Road, Hoffman Estates, covers 'Two hundred (200) 2,000 kWe ... Diesel-Powered Emergency Generator sets' and five 1,250 kWe emergency generator sets for a new data center. This matches the value in the database.",
+      "action": "Leave Backup Power of unit 1 (G100001101406) as yes. It is still correct. Add the link below to the Backup Power Data Source box. Keep the links already there.",
+      "reverified": true
+    },
+    {
+      "gem_unit_id": "G100001101412",
+      "gem_plant_id": "L100001089110",
+      "plant_name": "Edged DeKalb Project Vector Data Center power station",
+      "unit_name": "1",
+      "country": "United States",
+      "record_id": "L100001089110:plant:location-data-source",
+      "verdict": "match",
+      "fields": {
+        "Latitude": "41.8781500",
+        "Longitude": "-88.7683800",
+        "Location accuracy": "approximate"
+      },
+      "current": {
+        "Latitude": "41.8781500",
+        "Longitude": "-88.7683800",
+        "Location accuracy": "approximate"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://www.shawlocal.com/daily-chronicle/2025/11/26/endeavour-energy-behind-proposed-560-acre-dekalb-data-center-wont-use-water-to-cool-servers-plans-show/"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.shawlocal.com/daily-chronicle/2025/11/26/endeavour-energy-behind-proposed-560-acre-dekalb-data-center-wont-use-water-to-cool-servers-plans-show/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "medium",
+      "independent": false,
+      "source_language": "en",
+      "checks": [
+        7
+      ],
+      "researcher_notes": "Location: open https://www.shawlocal.com/daily-chronicle/2025/11/26/endeavour-energy-behind-proposed-560-acre-dekalb-data-center-wont-use-water-to-cool-servers-plans-show/. The Shaw Local article says Edged would have four data center buildings on about 560 acres on both sides of Illinois State Route 23, 'north of Keslinger Road and west of Crego Road'. The point in the database is about one kilometer west of the Route 23 and Keslinger Road crossing, which a map lookup puts at 41.87826, -88.75378. So the approximate point is in the right area. No document gives an exact point.",
+      "action": "Leave the coordinates and the approximate accuracy of this plant as they are. Add the link below to the Location Data Source box. Keep the links already there.",
+      "reverified": true,
+      "applies_to_all_units": true
+    },
+    {
+      "gem_unit_id": "G100001101570",
+      "gem_plant_id": "L100001089235",
+      "plant_name": "Equinix Minooka Data Center power station",
+      "unit_name": "1",
+      "country": "United States",
+      "record_id": "L100001089235:plant:owners-data-source",
+      "verdict": "match",
+      "fields": {
+        "Owner(s)": "Equinix Inc [100%]"
+      },
+      "current": {
+        "Owner(s)": "Equinix Inc [100%]"
+      },
+      "refs": {
+        "Owners Data Source": [
+          "https://webapps.illinois.gov/EPA/DocumentExplorer/Documents/Index/170002743360?dwdocid=1517998"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://webapps.illinois.gov/EPA/DocumentExplorer/Documents/Index/170002743360?dwdocid=1517998",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "medium",
+      "independent": false,
+      "source_language": "en",
+      "checks": [
+        7
+      ],
+      "researcher_notes": "Owner: open https://webapps.illinois.gov/EPA/DocumentExplorer/Documents/Index/170002743360?dwdocid=1517998, page 1. The Illinois EPA construction permit issued July 9, 2026 names the permittee as 'Equinix, LLC' for data center emergency generators at 1300 N Ridge Road, Minooka. The document does not say Equinix Inc. Equinix, LLC is the operating company, so the database owner is the parent company of the permittee. I kept the database value and did not add a new company.",
+      "action": "Leave Owner(s) of the plant as Equinix Inc [100%]. Add the link below to the Owners Data Source box. Keep the links already there. If you prefer the permittee name, Equinix, LLC would be the value.",
+      "reverified": true,
+      "applies_to_all_units": true
     }
   ]
 }

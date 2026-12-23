@@ -22,7 +22,13 @@
       "tier_promoted": 4,
       "box_findings_rekeyed": 0,
       "box_findings_dropped": 0
-    }
+    },
+    "edits": [
+      {
+        "date": "2026-12-16",
+        "note": "Backup Power yes now always comes with the unit's captive fields (Captive Unit ticked, industry type data center, industry use power), since the web form shows the Backup Power box only after that. Backup Power records for Robins and Burlington (CO) were withdrawn: they are not data centers. Baccara's was withdrawn: its turbines give primary power and grid power, and the manual says Backup Power is not ticked for that."
+      }
+    ]
   },
   "records": [
     {
@@ -82,15 +88,6 @@
             "https://www.coloradoboulevard.net/data-center-developer-withdraws-monterey-park-proposal-as-measure-ndc-heads-to-june-ballot/"
           ],
           "note": "The developer withdrew its application. The parent company letter is dated March 31, 2026, and LAist reported it on April 2, 2026."
-        },
-        {
-          "status": "pre-construction",
-          "year": 2024,
-          "period": "October",
-          "sources": [
-            "https://ceqanet.lci.ca.gov/2024101397"
-          ],
-          "note": "The State Clearinghouse shows the city circulated a mitigated negative declaration for the project on October 31, 2024."
         }
       ],
       "checks": [
@@ -213,7 +210,7 @@
           "sources": [
             "https://ceqanet.lci.ca.gov/2024101397"
           ],
-          "note": "Mitigated negative declaration notice dated October 31, 2024. This is the earliest official record found for the project; the application date itself was not published."
+          "note": "Mitigated negative declaration notice dated October 31, 2024. This is the earliest official record found for the project; the application date itself was not published. The State Clearinghouse shows the city circulated a mitigated negative declaration for the project on October 31, 2024."
         }
       ],
       "checks": [
@@ -225,7 +222,7 @@
       "current": {},
       "refs": {},
       "researcher_notes": "Mitigated negative declaration notice dated October 31, 2024. This is the earliest official record found for the project; the application date itself was not published. The date is in https://ceqanet.lci.ca.gov/2024101397.",
-      "action": "In the unit's Milestone Timeline, add this dated step: pre-construction, October 2024. Put the link in the entry's source."
+      "action": "In the unit's Milestone Timeline, enter this dated step: pre-construction, October 2024. If the timeline already has a row for that step with no date, open that row and fill in the date. If it has no such row, add one. Put the link in the entry's source. Keep every other row as it is."
     },
     {
       "gem_unit_id": "G100001091047",
@@ -496,7 +493,7 @@
       "current": {},
       "refs": {},
       "researcher_notes": "The Notice of Preparation of a Draft EIR was received by the State Clearinghouse on October 10, 2012. This is the earliest official record found. The date a permit application was filed was not found. The date is in https://ceqanet.lci.ca.gov/2012101036.",
-      "action": "In the unit's Milestone Timeline, add this dated step: pre-construction, October 2012. Put the link in the entry's source."
+      "action": "In the unit's Milestone Timeline, enter this dated step: pre-construction, October 2012. If the timeline already has a row for that step with no date, open that row and fill in the date. If it has no such row, add one. Put the link in the entry's source. Keep every other row as it is."
     },
     {
       "gem_unit_id": "G100001048375",
@@ -625,7 +622,7 @@
       "current": {},
       "refs": {},
       "researcher_notes": "Memorandum of understanding announced December 9, 2024. The date is in https://www.businesswire.com/news/home/20241209553590/en.",
-      "action": "In the unit's Milestone Timeline, add this dated step: announced, December 2024. Put the link in the entry's source."
+      "action": "In the unit's Milestone Timeline, enter this dated step: announced, December 2024. If the timeline already has a row for that step with no date, open that row and fill in the date. If it has no such row, add one. Put the link in the entry's source. Keep every other row as it is."
     },
     {
       "gem_unit_id": "G100001048375",
@@ -978,7 +975,7 @@
       "current": {},
       "refs": {},
       "researcher_notes": "the District's 2024 integrated resource plan, dated April 2024, adds 113 MW of new reciprocating engines in its baseline plan The date is in https://www.iid.com/home/showpublisheddocument/22189/638500810380270000.",
-      "action": "In the unit's Milestone Timeline, add this dated step: announced, April 2024. Put the link in the entry's source."
+      "action": "In the unit's Milestone Timeline, enter this dated step: announced, April 2024. If the timeline already has a row for that step with no date, open that row and fill in the date. If it has no such row, add one. Put the link in the entry's source. Keep every other row as it is."
     },
     {
       "gem_unit_id": "G100000401683",
@@ -1060,13 +1057,20 @@
       "cluster": "G100001091050",
       "verdict": "change",
       "fields": {
-        "Backup Power": "yes"
+        "Backup Power": "yes",
+        "Captive industry type": "data center",
+        "Captive industry use": "power"
       },
       "current": {
-        "Backup Power": "no"
+        "Backup Power": "no",
+        "Captive industry type": "data center",
+        "Captive industry use": "power"
       },
       "refs": {
         "Backup Power Data Source": [
+          "https://www.baaqmd.gov/~/media/files/engineering/public-notices/2026/31312-and-707247/fid25045_nsr_31312_707247_eval_022026-pdf.pdf"
+        ],
+        "Captive Data Source": [
           "https://www.baaqmd.gov/~/media/files/engineering/public-notices/2026/31312-and-707247/fid25045_nsr_31312_707247_eval_022026-pdf.pdf"
         ]
       },
@@ -1081,11 +1085,12 @@
       "tier": "high",
       "independent": false,
       "source_language": "en",
-      "researcher_notes": "Backup Power: - Open the Bay Area Air District engineering evaluation at https://www.baaqmd.gov/~/media/files/engineering/public-notices/2026/31312-and-707247/fid25045_nsr_31312_707247_eval_022026-pdf.pdf and read the Background paragraph on page 1. It says all twenty-seven backup generators 'will be powered by emergency standby diesel engines' and that twenty-five 2.5 MW 'critical backup' generators back up the servers. - So the 25 engines are backup, and Backup Power is yes. GEM shows no. Permit check: the newest permit evaluation of February 2026 matches GEM on 25 engines at 2.5 MW each, 62.5 MW, diesel. It also lists a 600 kW life safety engine and a 175 kW security engine, which are under the unit size and not added. Latest Activity is left alone because the permit review is under a year old. No start year is stated.",
-      "action": "Set Backup Power of unit 1 (G100001091050) to yes. It now says no. Add the link below to the Backup Power Data Source box. Keep the links already there.",
+      "researcher_notes": "Backup Power: - Open the Bay Area Air District engineering evaluation at https://www.baaqmd.gov/~/media/files/engineering/public-notices/2026/31312-and-707247/fid25045_nsr_31312_707247_eval_022026-pdf.pdf and read the Background paragraph on page 1. It says all twenty-seven backup generators 'will be powered by emergency standby diesel engines' and that twenty-five 2.5 MW 'critical backup' generators back up the servers. - So the 25 engines are backup, and Backup Power is yes. GEM shows no. Permit check: the newest permit evaluation of February 2026 matches GEM on 25 engines at 2.5 MW each, 62.5 MW, diesel. It also lists a 600 kW life safety engine and a 175 kW security engine, which are under the unit size and not added. Latest Activity is left alone because the permit review is under a year old. No start year is stated. Captive: the same document shows this unit is a backup fleet serving the data center, so the unit is captive with industry type data center and industry use power. In the database the unit itself is not yet marked captive, only the plant is.",
+      "action": "First open this unit in the web form and tick Captive Unit, because the Backup Power box only appears after that. Then choose data center in Captive Industry Type, set Captive Industry Use to power, and add the link below to Captive Datasource. Set Backup Power of unit 1 (G100001091050) to yes. It now says no. Add the link below to the Backup Power Data Source box. Keep the links already there.",
       "checks": [
         39
-      ]
+      ],
+      "unit_captive_needed": true
     },
     {
       "gem_unit_id": "G100001091050",
@@ -1204,7 +1209,7 @@
       "current": {},
       "refs": {},
       "researcher_notes": "the air district deemed application 31312 complete on November 8, 2024 The date is in https://www.baaqmd.gov/~/media/files/engineering/public-notices/2026/31312-and-707247/fid25045_nsr_31312_707247_eval_022026-pdf.pdf.",
-      "action": "In the unit's Milestone Timeline, add this dated step: pre-construction, November 2024. Put the link in the entry's source."
+      "action": "In the unit's Milestone Timeline, enter this dated step: pre-construction, November 2024. If the timeline already has a row for that step with no date, open that row and fill in the date. If it has no such row, add one. Put the link in the entry's source. Keep every other row as it is."
     },
     {
       "gem_unit_id": "G100000402573",
@@ -1354,7 +1359,7 @@
       "current": {},
       "refs": {},
       "researcher_notes": "EIA shows generators 1, 2 and 8BC retired in May 2023 and 8A in April 2023 The date is in https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx.",
-      "action": "In the unit's Milestone Timeline, add this dated step: retired, May 2023. Put the link in the entry's source."
+      "action": "In the unit's Milestone Timeline, enter this dated step: retired, May 2023. If the timeline already has a row for that step with no date, open that row and fill in the date. If it has no such row, add one. Put the link in the entry's source. Keep every other row as it is."
     },
     {
       "gem_unit_id": "G100001073850",
@@ -1401,6 +1406,7 @@
         }
       ],
       "checks": [
+        7,
         10,
         38,
         49
@@ -1556,49 +1562,6 @@
         38,
         49
       ]
-    },
-    {
-      "gem_unit_id": "G100001073850",
-      "gem_plant_id": "L100000401786",
-      "plant_name": "Grayson power station",
-      "unit_name": "RICE 1",
-      "country": "United States",
-      "record_id": "L100000401786:G100001073850:status-timeline",
-      "cluster": "G100001073850",
-      "verdict": "fill",
-      "verifications": [
-        {
-          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
-          "ok": true,
-          "contains_value": true,
-          "name_found": true
-        }
-      ],
-      "tier": "high",
-      "independent": false,
-      "source_language": "en",
-      "milestones": [
-        {
-          "status": "operating",
-          "year": 2026,
-          "period": "August",
-          "sources": [
-            "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
-          ],
-          "note": "EIA-860M for October 2026 lists generators 11, 12 and 13 as operating since August 2026"
-        }
-      ],
-      "checks": [
-        7,
-        10,
-        38,
-        49
-      ],
-      "fields": {},
-      "current": {},
-      "refs": {},
-      "researcher_notes": "EIA-860M for October 2026 lists generators 11, 12 and 13 as operating since August 2026 The date is in https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx.",
-      "action": "In the unit's Milestone Timeline, add this dated step: operating, August 2026. Put the link in the entry's source."
     },
     {
       "gem_unit_id": "G100000403096",
@@ -2022,7 +1985,7 @@
       "current": {},
       "refs": {},
       "researcher_notes": "Utility board approval and final environmental report approved October 28, 2025. The date is in https://www.ladwp.com/community/construction-projects/west-la/scattergood-generating-station-units-1-and-2-green-hydrogen-ready-modernization-project. The date is in https://fuelcellsworks.com/2026/08/05/h2/los-angeles-approves-hydrogen-ready-gas-plant-retrofit-despite-environmental-appeal.",
-      "action": "In the unit's Milestone Timeline, add this dated step: pre-construction, October 2025. Put the link in the entry's source."
+      "action": "In the unit's Milestone Timeline, enter this dated step: pre-construction, October 2025. If the timeline already has a row for that step with no date, open that row and fill in the date. If it has no such row, add one. Put the link in the entry's source. Keep every other row as it is."
     },
     {
       "gem_unit_id": "G100001055107",
@@ -3897,8 +3860,7 @@
       },
       "refs": {
         "Location Data Source": [
-          "https://www.gridinfo.com/plant/badger-creek-limited/10650",
-          "https://www.google.com/maps/search/?api=1&query=35.48374,-119.02986"
+          "https://www.gridinfo.com/plant/badger-creek-limited/10650"
         ]
       },
       "verifications": [
@@ -3907,20 +3869,13 @@
           "ok": true,
           "contains_value": true,
           "name_found": true
-        },
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=35.48374,-119.02986",
-          "ok": true,
-          "contains_value": true,
-          "name_found": false,
-          "note": "a Google Maps pin that opens on the staged point"
         }
       ],
       "tier": "medium",
       "independent": false,
       "source_language": "en",
       "researcher_notes": "City: - Open https://www.gridinfo.com/plant/badger-creek-limited/10650. The page gives a Bakersfield address for the plant. A geocoder also places GEM's point on a Bakersfield street. - GridInfo is a lead site, so the confidence is medium. The map pin link for GEM's point is the second source. The unit is still operating in the October 2026 EIA table. No retirement or owner change was found. Backup Power is no, supported by a document that describes a grid plant. No document found that names a Major area.",
-      "action": "Set Latitude of unit GEN1 (G100001054939) to 35.48374, Longitude to -119.02986 and Location accuracy to exact. They now say 35.4837400, -119.0298600 and exact, about 0 m away. Add the 2 links below to the Location Data Source box. Keep the links already there. Also set City to Bakersfield.",
+      "action": "Set Latitude of unit GEN1 (G100001054939) to 35.48374, Longitude to -119.02986 and Location accuracy to exact. They now say 35.4837400, -119.0298600 and exact, about 0 m away. Add the link below to the Location Data Source box. Keep the links already there. Also set City to Bakersfield.",
       "applies_to_all_units": true,
       "sibling_unit_ids": [],
       "sibling_current": {},
@@ -4105,8 +4060,7 @@
       },
       "refs": {
         "Location Data Source": [
-          "https://www.gridinfo.com/plant/bear-mountain-limited/10649",
-          "https://www.google.com/maps/search/?api=1&query=35.41918,-118.92664"
+          "https://www.gridinfo.com/plant/bear-mountain-limited/10649"
         ]
       },
       "verifications": [
@@ -4115,20 +4069,13 @@
           "ok": true,
           "contains_value": true,
           "name_found": true
-        },
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=35.41918,-118.92664",
-          "ok": true,
-          "contains_value": true,
-          "name_found": false,
-          "note": "a Google Maps pin that opens on the staged point"
         }
       ],
       "tier": "medium",
       "independent": false,
       "source_language": "en",
       "researcher_notes": "City: - Open https://www.gridinfo.com/plant/bear-mountain-limited/10649. The page gives a Bakersfield address for the plant. A geocoder also places GEM's point on a Bakersfield street. - GridInfo is a lead site, so the confidence is medium. The map pin link for GEM's point is the second source. The unit is still operating in the October 2026 EIA table. No retirement or owner change was found. Backup Power is no, supported by a document that describes a grid plant. No document found that names a Major area.",
-      "action": "Set Latitude of unit GEN1 (G100001054938) to 35.41918, Longitude to -118.92664 and Location accuracy to exact. They now say 35.4191800, -118.9266400 and exact, about 0 m away. Add the 2 links below to the Location Data Source box. Keep the links already there. Also set City to Bakersfield.",
+      "action": "Set Latitude of unit GEN1 (G100001054938) to 35.41918, Longitude to -118.92664 and Location accuracy to exact. They now say 35.4191800, -118.9266400 and exact, about 0 m away. Add the link below to the Location Data Source box. Keep the links already there. Also set City to Bakersfield.",
       "applies_to_all_units": true,
       "sibling_unit_ids": [],
       "sibling_current": {},
@@ -5520,7 +5467,7 @@
       "current": {},
       "refs": {},
       "researcher_notes": "Energy Commission page for the AES Placerita cogeneration project, saved copy The date is in https://web.archive.org/web/20261011080555/https://www.energy.ca.gov/powerplant/cogeneration/aes-placerita.",
-      "action": "In the unit's Milestone Timeline, add this dated step: mothballed, 2008. Put the link in the entry's source."
+      "action": "In the unit's Milestone Timeline, enter this dated step: mothballed, 2008. If the timeline already has a row for that step with no date, open that row and fill in the date. If it has no such row, add one. Put the link in the entry's source. Keep every other row as it is."
     },
     {
       "gem_unit_id": "G100000401600",
@@ -5615,8 +5562,7 @@
       },
       "refs": {
         "Location Data Source": [
-          "https://archive.valleyair.org/notices/Docs/2020/09-16-20_(S-1183838)/Packet.pdf",
-          "https://www.google.com/maps/search/?api=1&query=35.09680,-119.42990"
+          "https://archive.valleyair.org/notices/Docs/2020/09-16-20_(S-1183838)/Packet.pdf"
         ]
       },
       "verifications": [
@@ -5625,20 +5571,13 @@
           "ok": true,
           "contains_value": true,
           "name_found": true
-        },
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=35.09680,-119.42990",
-          "ok": true,
-          "contains_value": true,
-          "name_found": false,
-          "note": "a Google Maps pin that opens on the staged point"
         }
       ],
       "tier": "high",
       "independent": false,
       "source_language": "en",
       "researcher_notes": "The San Joaquin Valley Air Pollution Control District public notice packet from September 2020 (https://archive.valleyair.org/notices/Docs/2020/09-16-20_(S-1183838)/Packet.pdf) is the Title V permit renewal for this cogeneration facility, facility S-723, and places it in Maricopa in Kern County. This unit is listed as operating in the October 2026 EIA monthly generator file, with no retirement, mothballing or planned retirement date shown. I found no news of a retirement or owner change in a web search.",
-      "action": "Set Latitude of unit GEN1 (G100001054955) to 35.09680, Longitude to -119.42990 and Location accuracy to exact. They now say 35.0968000, -119.4299000 and exact, about 0 m away. Add the 2 links below to the Location Data Source box. Keep the links already there. Also set City to Maricopa.",
+      "action": "Set Latitude of unit GEN1 (G100001054955) to 35.09680, Longitude to -119.42990 and Location accuracy to exact. They now say 35.0968000, -119.4299000 and exact, about 0 m away. Add the link below to the Location Data Source box. Keep the links already there. Also set City to Maricopa.",
       "applies_to_all_units": true,
       "sibling_unit_ids": [],
       "sibling_current": {},
@@ -5710,8 +5649,7 @@
       },
       "refs": {
         "Location Data Source": [
-          "https://ceqanet.lci.ca.gov/2001011094",
-          "https://www.google.com/maps/search/?api=1&query=37.10730,-120.24850"
+          "https://ceqanet.lci.ca.gov/2001011094"
         ]
       },
       "verifications": [
@@ -5720,20 +5658,13 @@
           "ok": true,
           "contains_value": true,
           "name_found": true
-        },
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=37.10730,-120.24850",
-          "ok": true,
-          "contains_value": true,
-          "name_found": false,
-          "note": "a Google Maps pin that opens on the staged point"
         }
       ],
       "tier": "high",
       "independent": false,
       "source_language": "en",
       "researcher_notes": "The California environmental review record for Conditional Use Permit 00-47 (https://ceqanet.lci.ca.gov/2001011094) describes a natural gas powered distributed energy plant of 49.7 MW in the City of Chowchilla industrial park, with the city as lead agency and the location listed as Chowchilla, Madera County. This unit is listed as operating in the October 2026 EIA monthly generator file, with no retirement, mothballing or planned retirement date shown. I found no news of a retirement or owner change in a web search.",
-      "action": "Set Latitude of unit IC1 (G100000414292) to 37.10730, Longitude to -120.24850 and Location accuracy to exact. They now say 37.1073000, -120.2485000 and exact, about 0 m away. Add the 2 links below to the Location Data Source box. Keep the links already there. Also set City to Chowchilla.",
+      "action": "Set Latitude of unit IC1 (G100000414292) to 37.10730, Longitude to -120.24850 and Location accuracy to exact. They now say 37.1073000, -120.2485000 and exact, about 0 m away. Add the link below to the Location Data Source box. Keep the links already there. Also set City to Chowchilla.",
       "applies_to_all_units": true,
       "sibling_unit_ids": [],
       "sibling_current": {},
@@ -5952,8 +5883,7 @@
       },
       "refs": {
         "Location Data Source": [
-          "https://web.archive.org/web/20240724045341/https://www.calpine.com/Creed-Energy-Center",
-          "https://www.google.com/maps/search/?api=1&query=38.24216,-121.85472"
+          "https://web.archive.org/web/20240724045341/https://www.calpine.com/Creed-Energy-Center"
         ]
       },
       "verifications": [
@@ -5962,20 +5892,13 @@
           "ok": true,
           "contains_value": true,
           "name_found": true
-        },
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=38.24216,-121.85472",
-          "ok": true,
-          "contains_value": true,
-          "name_found": false,
-          "note": "a Google Maps pin that opens on the staged point"
         }
       ],
       "tier": "high",
       "independent": false,
       "source_language": "en",
       "researcher_notes": "City: the saved Calpine page at https://web.archive.org/web/20240724045341/https://www.calpine.com/Creed-Energy-Center has a table row 'Location:' with the value 'Suisun City, CA', and the text says the plant is 'located in Suisun City, California'. The live Calpine page now returns an error, so this is a saved copy from July 2024. The unit is still operating. No retirement, planned retirement, mothballing or owner change was found in the EIA-860M table for October 2026 or in the other documents opened.",
-      "action": "Set Latitude of unit CT1 (G100001055032) to 38.24216, Longitude to -121.85472 and Location accuracy to exact. They now say 38.2421600, -121.8547200 and exact, about 0 m away. Add the 2 links below to the Location Data Source box. Keep the links already there. Also set City to Suisun City.",
+      "action": "Set Latitude of unit CT1 (G100001055032) to 38.24216, Longitude to -121.85472 and Location accuracy to exact. They now say 38.2421600, -121.8547200 and exact, about 0 m away. Add the link below to the Location Data Source box. Keep the links already there. Also set City to Suisun City.",
       "applies_to_all_units": true,
       "sibling_unit_ids": [],
       "sibling_current": {},
@@ -6167,8 +6090,7 @@
       },
       "refs": {
         "Location Data Source": [
-          "https://www.sdapcd.org/content/dam/sdapcd/documents/permits/public-notices/Title-V-Permit-Cuyamaca-006451-Draft.pdf",
-          "https://www.google.com/maps/search/?api=1&query=32.79649,-116.97207"
+          "https://www.sdapcd.org/content/dam/sdapcd/documents/permits/public-notices/Title-V-Permit-Cuyamaca-006451-Draft.pdf"
         ]
       },
       "verifications": [
@@ -6177,20 +6099,13 @@
           "ok": true,
           "contains_value": true,
           "name_found": true
-        },
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=32.79649,-116.97207",
-          "ok": true,
-          "contains_value": true,
-          "name_found": false,
-          "note": "a Google Maps pin that opens on the staged point"
         }
       ],
       "tier": "high",
       "independent": false,
       "source_language": "en",
       "researcher_notes": "City: the San Diego air district draft Title V permit at https://www.sdapcd.org/content/dam/sdapcd/documents/permits/public-notices/Title-V-Permit-Cuyamaca-006451-Draft.pdf gives the facility as 'SDG&E Cuyamaca Peak Energy Plant, El Cajon, CA. 92020' on its first page. The unit is still operating. No retirement, planned retirement, mothballing or owner change was found in the EIA-860M table for October 2026 or in the other documents opened.",
-      "action": "Set Latitude of unit CPP6 (G100001054998) to 32.79649, Longitude to -116.97207 and Location accuracy to exact. They now say 32.7964900, -116.9720700 and exact, about 0 m away. Add the 2 links below to the Location Data Source box. Keep the links already there. Also set City to El Cajon.",
+      "action": "Set Latitude of unit CPP6 (G100001054998) to 32.79649, Longitude to -116.97207 and Location accuracy to exact. They now say 32.7964900, -116.9720700 and exact, about 0 m away. Add the link below to the Location Data Source box. Keep the links already there. Also set City to El Cajon.",
       "applies_to_all_units": true,
       "sibling_unit_ids": [],
       "sibling_current": {},
@@ -6693,18 +6608,10 @@
       },
       "refs": {
         "Location Data Source": [
-          "https://www.google.com/maps/search/?api=1&query=34.19580,-119.16640"
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
         ]
       },
-      "verifications": [
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=34.19580,-119.16640",
-          "ok": true,
-          "contains_value": true,
-          "name_found": false,
-          "note": "a Google Maps pin that opens on the staged point"
-        }
-      ],
+      "verifications": [],
       "tier": "medium",
       "independent": false,
       "source_language": "en",
@@ -7988,18 +7895,10 @@
       },
       "refs": {
         "Location Data Source": [
-          "https://www.google.com/maps/search/?api=1&query=38.22675,-121.84330"
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
         ]
       },
-      "verifications": [
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=38.22675,-121.84330",
-          "ok": true,
-          "contains_value": true,
-          "name_found": false,
-          "note": "a Google Maps pin that opens on the staged point"
-        }
-      ],
+      "verifications": [],
       "tier": "low",
       "independent": false,
       "source_language": "en",
@@ -8533,8 +8432,7 @@
       },
       "refs": {
         "Location Data Source": [
-          "https://www.energy.ca.gov/powerplant/reciprocating-engine/humboldt-bay-generating-station",
-          "https://www.google.com/maps/search/?api=1&query=40.74150,-124.21030"
+          "https://www.energy.ca.gov/powerplant/reciprocating-engine/humboldt-bay-generating-station"
         ]
       },
       "verifications": [
@@ -8543,20 +8441,13 @@
           "ok": true,
           "contains_value": true,
           "name_found": true
-        },
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=40.74150,-124.21030",
-          "ok": true,
-          "contains_value": true,
-          "name_found": false,
-          "note": "a Google Maps pin that opens on the staged point"
         }
       ],
       "tier": "high",
       "independent": true,
       "source_language": "en",
       "researcher_notes": "The Energy Commission page at https://www.energy.ca.gov/powerplant/reciprocating-engine/humboldt-bay-generating-station says the plant is 'located at 1000 King Salmon Avenue, Eureka, California' and lists Eureka as the city. GEM's point is exact so the coordinates stay. The plant is still operating. I did not find a nearby named district to use for Major area, so it stays blank.",
-      "action": "Set Latitude of unit IC (G100000414260) to 40.74150, Longitude to -124.21030 and Location accuracy to exact. They now say 40.7415000, -124.2103000 and exact, about 0 m away. Add the 2 links below to the Location Data Source box. Keep the links already there. Also set City to Eureka.",
+      "action": "Set Latitude of unit IC (G100000414260) to 40.74150, Longitude to -124.21030 and Location accuracy to exact. They now say 40.7415000, -124.2103000 and exact, about 0 m away. Add the link below to the Location Data Source box. Keep the links already there. Also set City to Eureka.",
       "applies_to_all_units": true,
       "sibling_unit_ids": [],
       "sibling_current": {},
@@ -11578,18 +11469,10 @@
       },
       "refs": {
         "Location Data Source": [
-          "https://www.google.com/maps/search/?api=1&query=35.31950,-119.66199"
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
         ]
       },
-      "verifications": [
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=35.31950,-119.66199",
-          "ok": true,
-          "contains_value": true,
-          "name_found": false,
-          "note": "a Google Maps pin that opens on the staged point"
-        }
-      ],
+      "verifications": [],
       "tier": "medium",
       "independent": false,
       "source_language": "en",
@@ -13541,18 +13424,10 @@
       },
       "refs": {
         "Location Data Source": [
-          "https://www.google.com/maps/search/?api=1&query=40.15010,-122.21240"
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
         ]
       },
-      "verifications": [
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=40.15010,-122.21240",
-          "ok": true,
-          "contains_value": true,
-          "name_found": false,
-          "note": "a Google Maps pin that opens on the staged point"
-        }
-      ],
+      "verifications": [],
       "tier": "medium",
       "independent": false,
       "source_language": "en",
@@ -14087,13 +13962,20 @@
       "cluster": "G100000414192",
       "verdict": "change",
       "fields": {
-        "Backup Power": "yes"
+        "Backup Power": "yes",
+        "Captive industry type": "data center",
+        "Captive industry use": "power"
       },
       "current": {
-        "Backup Power": "no"
+        "Backup Power": "no",
+        "Captive industry type": "",
+        "Captive industry use": ""
       },
       "refs": {
         "Backup Power Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ],
+        "Captive Data Source": [
           "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
         ]
       },
@@ -14108,11 +13990,12 @@
       "tier": "high",
       "independent": false,
       "source_language": "en",
-      "researcher_notes": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 59074, 'SC 1 Data Center, Phase 2', lists 44 generators with status '(SB) Standby/Backup: available for service but not normally used', fuel DFO (distillate fuel oil), 2.2 to 2.3 MW each. That says the engines are backup power for the data center. It is an Excel file, so the rows were read directly. The unit is the whole 44-engine fleet. The EIA table for October 2026 still lists it as standby. I found no document that dates a mothballing.",
-      "action": "Set Backup Power of unit IC-phase 2 (G100000414192) to yes. It now says no. Add the link below to the Backup Power Data Source box. Keep the links already there.",
+      "researcher_notes": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 59074, 'SC 1 Data Center, Phase 2', lists 44 generators with status '(SB) Standby/Backup: available for service but not normally used', fuel DFO (distillate fuel oil), 2.2 to 2.3 MW each. That says the engines are backup power for the data center. It is an Excel file, so the rows were read directly. The unit is the whole 44-engine fleet. The EIA table for October 2026 still lists it as standby. I found no document that dates a mothballing. Captive: the same document shows this unit is a backup fleet serving the data center, so the unit is captive with industry type data center and industry use power. In the database the unit itself is not yet marked captive.",
+      "action": "First open this unit in the web form and tick Captive Unit, because the Backup Power box only appears after that. Then choose data center in Captive Industry Type, set Captive Industry Use to power, and add the link below to Captive Datasource. Set Backup Power of unit IC-phase 2 (G100000414192) to yes. It now says no. Add the link below to the Backup Power Data Source box. Keep the links already there.",
       "checks": [
         39
-      ]
+      ],
+      "unit_captive_needed": true
     },
     {
       "gem_unit_id": "G100000414192",
@@ -14137,18 +14020,10 @@
       },
       "refs": {
         "Location Data Source": [
-          "https://www.google.com/maps/search/?api=1&query=37.36167,-121.94361"
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
         ]
       },
-      "verifications": [
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=37.36167,-121.94361",
-          "ok": true,
-          "contains_value": true,
-          "name_found": false,
-          "note": "a Google Maps pin that opens on the staged point"
-        }
-      ],
+      "verifications": [],
       "tier": "medium",
       "independent": false,
       "source_language": "en",
@@ -15855,8 +15730,7 @@
       },
       "refs": {
         "Location Data Source": [
-          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
-          "https://www.google.com/maps/search/?api=1&query=34.06920,-118.44390"
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
         ]
       },
       "verifications": [
@@ -15865,20 +15739,13 @@
           "ok": true,
           "contains_value": true,
           "name_found": true
-        },
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=34.06920,-118.44390",
-          "ok": true,
-          "contains_value": true,
-          "name_found": false,
-          "note": "a Google Maps pin that opens on the staged point"
         }
       ],
       "tier": "high",
       "independent": false,
       "source_language": "en",
       "researcher_notes": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx gives the plant at 34.0692, -118.4439 in Los Angeles County. The point is on the UCLA campus in Westwood, a neighborhood of the City of Los Angeles. Pin: https://www.google.com/maps/search/?api=1&query=34.06920,-118.44390 The County column for plant 52073 in the Operating sheet of the October 2026 EIA-860M table reads Los Angeles. The cogeneration plant is still operating. Its capacity changed in 2025 when one 14.5 MW set retired and two 16.4 MW sets began operating. I did not find a document that states whether this unit is a backup power unit. The EIA table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx has no backup column. The unit is a grid-connected generator, so the value no looks right, but no document says so.",
-      "action": "Set Latitude of unit CC1 (G100001054993) to 34.06920, Longitude to -118.44390 and Location accuracy to exact. They now say 34.0692000, -118.4439000 and exact, about 0 m away. Add the 2 links below to the Location Data Source box. Keep the links already there. Also set City to Los Angeles, Local area (taluk, county) to Los Angeles.",
+      "action": "Set Latitude of unit CC1 (G100001054993) to 34.06920, Longitude to -118.44390 and Location accuracy to exact. They now say 34.0692000, -118.4439000 and exact, about 0 m away. Add the link below to the Location Data Source box. Keep the links already there. Also set City to Los Angeles, Local area (taluk, county) to Los Angeles.",
       "applies_to_all_units": true,
       "sibling_unit_ids": [],
       "sibling_current": {},
@@ -15992,44 +15859,6 @@
       "source_language": "en",
       "researcher_notes": "Status Detail is new text for the top of the box. The box is empty in the export.",
       "action": "Set Status Detail of unit GT 1 (G100000403899) to the entry below. The box is empty now. The source links are part of the entry, one per line. Do not add them to the Status Data Source box.\n\nMarch 4, 2026: Valero Benicia filed a Notice of Cold Layup Plan for the cogeneration unit with the California Energy Commission, docket 01-AFC-05C. The refinery was fully idled in April 2026.\n\nhttps://efiling.energy.ca.gov/GetDocument.aspx?tn=268938&DocumentContentId=106130\nhttps://www.valero.com/node/149"
-    },
-    {
-      "gem_unit_id": "G100000403899",
-      "gem_plant_id": "L100000402456",
-      "plant_name": "Valero Refinery cogeneration Unit 1 power station",
-      "unit_name": "GT 1",
-      "country": "United States",
-      "record_id": "L100000402456:G100000403899:status-timeline",
-      "cluster": "G100000403899",
-      "verdict": "fill",
-      "verifications": [
-        {
-          "url": "https://efiling.energy.ca.gov/GetDocument.aspx?tn=268938&DocumentContentId=106130",
-          "ok": true,
-          "contains_value": true,
-          "name_found": true,
-          "note": "Energy Commission docket 01-AFC-05C, filing 268938 of March 4, 2026: Notice of Cold Layup Plan Submittal for the Valero Benicia Cogeneration Unit."
-        }
-      ],
-      "tier": "high",
-      "independent": false,
-      "source_language": "en",
-      "milestones": [
-        {
-          "status": "mothballed",
-          "year": 2026,
-          "period": "March",
-          "sources": [
-            "https://efiling.energy.ca.gov/GetDocument.aspx?tn=268938&DocumentContentId=106130"
-          ],
-          "note": "Valero Benicia filed a Notice of Cold Layup Plan for the cogeneration unit with the Energy Commission on March 4, 2026"
-        }
-      ],
-      "fields": {},
-      "current": {},
-      "refs": {},
-      "researcher_notes": "Valero Benicia filed a Notice of Cold Layup Plan for the cogeneration unit with the Energy Commission on March 4, 2026 The date is in https://efiling.energy.ca.gov/GetDocument.aspx?tn=268938&DocumentContentId=106130.",
-      "action": "In the unit's Milestone Timeline, add this dated step: mothballed, March 2026. Put the link in the entry's source."
     },
     {
       "gem_unit_id": "G100000403100",

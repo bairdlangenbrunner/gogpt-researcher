@@ -199,6 +199,7 @@ class Page:
     is_pdf: bool = False
     raw_len: int = 0
     notes: list[str] = field(default_factory=list)   # "insecure_tls", "no_ua_retry", "pdf_ocr", ...
+    raw: bytes = field(default=b"", repr=False)       # the body as it came back (for save_url)
 
     # Backwards-compatible tuple view: `status, text = page` still works.
     def __iter__(self):
@@ -388,7 +389,8 @@ def _unzip_text(path: str) -> str:
                     elif name.lower().endswith(OFFICE_EXTS) or head[:4] == OLE_MAGIC:
                         # an Office file inside the bundle (EIA-860's annual zip of workbooks)
                         text = office_text(fpath)
-                    elif name.lower().endswith((".txt", ".csv", ".xml", ".html", ".htm")):
+                    elif name.lower().endswith((".txt", ".csv", ".xml", ".html", ".htm", ".dbf")):
+                        # .dbf (EIA-860 through 2003) keeps its rows as plain fixed-width text
                         try:
                             text = Path(fpath).read_bytes().decode("utf-8", errors="replace")
                         except OSError:
@@ -1350,7 +1352,7 @@ def fetch_page(url: str, *, timeout: int = 30, ua: str = CHROME_UA,
         if (not ok or "empty_answer" in notes) and "archive.org" not in host:
             _log_failure(url, status, notes)
         return Page(status=status, text=text, content_type=content_type,
-                    final_url=final_url, is_pdf=is_pdf, raw_len=len(raw), notes=notes)
+                    final_url=final_url, is_pdf=is_pdf, raw_len=len(raw), notes=notes, raw=raw)
     finally:
         try:
             os.unlink(tmp)
@@ -1412,6 +1414,33 @@ def page_title(body: str) -> str:
     return m.group(1).strip() if m else ""
 
 
+def save_url(url: str, path: str | Path, route: str = "", *, timeout: int = 60, page: Page | None = None) -> Page:
+    """Fetch `url` through the whole ladder, save the body at `path`, and record it in the
+    scope's download ledger (scripts/download_log.py). A PDF, Word, Excel or other document
+    also gets its text copy beside it (same name, .txt), so a cache cleanup can drop the
+    original later and keep the words. Raises FetchError when nothing usable came back.
+    Use this (or `fetch.py URL --save PATH`) for every download into a cache folder, never a
+    bare curl or requests write, so every saved file can be traced to its address."""
+    page = page or fetch_page(url, timeout=timeout)
+    if not page.raw or page.status not in ("200", "203"):
+        raise FetchError(f"{url}: status {page.status}, nothing saved")
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(page.raw)
+    here = str(Path(__file__).resolve().parent)
+    if here not in sys.path:
+        sys.path.insert(0, here)
+    import download_log
+    download_log.log_download(path, page.final_url or url, route or "fetch.save_url")
+    is_html = "html" in (page.content_type or "").lower()
+    if not is_html and page.text.strip():
+        txt = path.with_suffix(".txt") if path.suffix else path.parent / (path.name + ".txt")
+        if txt != path:
+            txt.write_text(page.text, encoding="utf-8")
+            download_log.log_download(txt, page.final_url or url, (route or "fetch.save_url") + " (text copy)")
+    return page
+
+
 def main():
     """CLI: fetch one URL through the whole ladder and print status, notes, body."""
     import argparse
@@ -1427,9 +1456,19 @@ def main():
     p.add_argument("--render", action="store_true",
                    help="load the page in a real Chrome even if curl got an answer "
                         "(pages whose text is built by scripts)")
+    p.add_argument("--save", metavar="PATH",
+                   help="save the body at PATH (plus a .txt text copy for documents) and record it in the "
+                        "scope's download ledger; use this for every download into a cache folder")
+    p.add_argument("--route", default="", help="with --save: what saved it (task name, script), for the ledger")
     args = p.parse_args()
     page = fetch_page(args.url, timeout=args.timeout,
                       rate_limit_attempts=args.rate_limit_attempts, force_render=args.render)
+    if args.save:
+        try:
+            save_url(args.url, args.save, args.route or "fetch.py --save", page=page)
+            print(f"saved: {args.save} (recorded in the download ledger)")
+        except FetchError as e:
+            print(f"not saved: {e}")
     print(f"status: {page.status}  content-type: {page.content_type or '-'}  "
           f"bytes: {page.raw_len}  pdf: {page.is_pdf}")
     if page.final_url and page.final_url != args.url:

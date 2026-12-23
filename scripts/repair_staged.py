@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Bring older staging up to three rules (Baird 2026-10-08, 2026-10-09; 2026-11-03).
+"""Bring older staging up to seven rules (Baird 2026-10-08, 2026-10-09; 2026-11-03; 2026-12-15; 2026-12-23).
 
 1. Status Detail carries its own links. A Status Detail record whose links
    sit under Status Data Source (which feeds the milestone and scheduled-event
@@ -24,6 +24,32 @@
    and the links merge into the box. Its record_id changes to the value
    column's slug, the one change of key this script makes; it is only made
    where no review decision names the old id.
+4. One card per status step (2026-12-15). A Status record keeps only the
+   milestone entry for the status it proposes, and every other dated step
+   moves to its own `<plant>:<unit>:milestone-<status>` record, or joins the
+   unit's one-step record for that status on the same date
+   (assemble_state.split_milestone_cards). Existing record ids stay; a moved
+   step starts undecided.
+5. A dated step says to date the row already there (Baird 2026-12-23, after
+   the Motiva Port Arthur card read "add this dated step" for a
+   pre-construction step the timeline already had with no date). The older
+   action wording is replaced with assemble_state.step_action's: fill in the
+   date on the existing row for that step, or add the row if there is none.
+6. Numbers in a Notes entry go one to a line (Baird 2026-12-23): "RN100209451
+   permit 175017" becomes the RN on one line and the permit on the next
+   (build_review_package.note_id_lines). Only the new entry changes; the text
+   already in the box stays word for word. A record with an accept in the
+   review log, or named in --skip-ids, is left as it was accepted.
+7. A Google Maps link is a Location Data Source only for a built plant seen
+   in satellite imagery (Baird 2026-12-23, geo.pin_is_source). Any other map
+   link is taken out of the record's Location Data Source links and its
+   verifications, and the action's count of links is corrected. When the
+   map link was the record's only location link, the documents that name
+   the plant take its place (the web form needs a Location Data Source on
+   every plant): up to two links from the same record, or from the plant's
+   other records in the lane, taking first the ones whose check found the
+   plant's name, then Status and Capacity sources. They need not state the
+   city (Baird 2026-12-23). A record with no other link at all is listed.
 
 A deterministic repair, not new research: no value other than the link, no
 verification and no `independent` flag changes. record_id stays the same
@@ -44,8 +70,9 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from assemble_state import (build_action, field_slug, load_export, unit_label,  # noqa: E402
-                            values_equal)
+from assemble_state import (build_action, step_action, note_lines_phrase, field_slug, load_export, split_milestone_cards,  # noqa: E402
+                            unit_label, values_equal)
+from build_review_package import note_id_lines  # noqa: E402
 from build_review_package import (_ws, additive_value, inline_value,  # noqa: E402
                                   validated_tier, value_cols_for)
 from paths import gogpt_scoped_csv  # noqa: E402
@@ -203,7 +230,134 @@ def inline_status_detail(r, problems, rid):
     return True
 
 
-def repair_file(path, apply, rules=(1, 2, 3)):
+OLD_STEP_ACTION = re.compile(r"^In the unit's Milestone Timeline, add (?:this dated step|these dated steps): (.*?)\. "
+                             r"Put the (?:\d+ )?links?(?: below)? in the entry's source\.(.*)$", re.S)
+
+
+def reword_step_action(rec):
+    """Rule 5: the older "add this dated step" action becomes step_action's wording. True when changed."""
+    m = OLD_STEP_ACTION.match(str(rec.get("action") or ""))
+    if not m:
+        return False
+    rec["action"] = step_action(m.group(1)) + m.group(2)
+    return True
+
+
+from geo import MAPS_URL, pin_is_source  # noqa: E402
+
+PIN_ONLY = []           # rule 7: records whose only Location Data Source link is a map link
+
+
+def plant_statuses(rec):
+    """Statuses of the plant's units: the record's own for an add, the export's for an existing plant."""
+    st = [(u.get("fields") or {}).get("Status") for u in rec.get("units") or []]
+    st.append((rec.get("fields") or {}).get("Status"))
+    if Export.rows is None:
+        Export.row("")
+    pid = rec.get("gem_plant_id")
+    if pid:
+        if getattr(Export, "by_plant", None) is None:
+            Export.by_plant = {}
+            for row in (Export.rows or {}).values():
+                Export.by_plant.setdefault(row.get("GEM location ID"), []).append(row.get("Status"))
+        st += Export.by_plant.get(pid, [])
+    return [s for s in st if s]
+
+
+def naming_links(rec, others=()):
+    """Up to two document links that can stand as the Location Data Source in place of a map link: from this record
+    (its own boxes, then its units'), then from the plant's other records; links whose check found the plant's name
+    first, then Status and Capacity sources, then the rest."""
+    found = []
+    for r in [rec] + list(others):
+        named = {v.get("url") for h in [r] + list(r.get("units") or []) for v in h.get("verifications") or []
+                 if isinstance(v, dict) and v.get("ok") and v.get("name_found")}
+        for h in [r] + list(r.get("units") or []):
+            for box, urls in (h.get("refs") or {}).items():
+                for u in urls if isinstance(urls, list) else []:
+                    if not isinstance(u, str) or MAPS_URL.search(u) or not u.startswith("http"):
+                        continue
+                    rank = (0 if u in named else 1, 0 if box.startswith(("Status", "Capacity")) else 1)
+                    found.append((rank, len(found), u))
+        if found:
+            break
+    out = []
+    for _, _, u in sorted(found):
+        if u not in out:
+            out.append(u)
+    return out[:2]
+
+
+def strip_unseen_pins(rec, rid, others=()):
+    """Rule 7. True when a map link was taken out."""
+    refs = rec.get("refs") or {}
+    urls = refs.get("Location Data Source") or []
+    pins = [u for u in urls if MAPS_URL.search(u)]
+    if not pins:
+        return False
+    text = " ".join(str(rec.get(k) or "") for k in ("researcher_notes", "location_route"))
+    if pin_is_source(plant_statuses(rec), text, rec.get("location_method") or (rec.get("location") or {}).get("method")):
+        return False
+    rest = [u for u in urls if not MAPS_URL.search(u)]
+    if not rest:
+        rest = naming_links(rec, others)
+        if not rest:
+            PIN_ONLY.append(rid)
+            return False
+    refs["Location Data Source"] = rest
+    rec["verifications"] = [v for v in rec.get("verifications") or []
+                            if not (isinstance(v, dict) and v.get("url") in pins)]
+    act, n, m = str(rec.get("action") or ""), len(urls), len(rest)
+    old = f"Add the {n} links below to the Location Data Source box" if n > 1 else "Add the link below to the Location Data Source box"
+    if old in act and n != m:
+        rec["action"] = act.replace(old, "Add the link below to the Location Data Source box" if m == 1
+                                    else f"Add the {m} links below to the Location Data Source box")
+    return True
+
+
+SKIP_IDS = set()        # record ids rule 6 leaves alone (accepted on a review page, not yet in the log)
+
+
+def accepted_ids(path):
+    """Record ids whose newest call in the review log is an accept."""
+    log = path.parent / "review_log.jsonl"
+    last = {}
+    if log.exists():
+        for line in log.read_text(encoding="utf-8").splitlines():
+            try:
+                d = json.loads(line)
+            except ValueError:
+                continue
+            last[d.get("record_id")] = None if d.get("undecided") else d.get("decision")
+    return {k for k, v in last.items() if v == "accept"}
+
+
+def split_note_ids(rec):
+    """Rule 6: the new Notes entry with each number on its own line. True when changed."""
+    changed = False
+    for r in [rec] + list(rec.get("units") or []):
+        fields = r.get("fields") or {}
+        value = str(fields.get("Notes") or "")
+        if not value.strip():
+            continue
+        current = str((r.get("current") or {}).get("Notes") or "").strip()
+        entry = value.strip()
+        if current and entry.endswith(current):
+            entry = entry[:-len(current)].strip()
+        elif current:
+            continue
+        new = note_id_lines(entry)
+        if new == entry:
+            continue
+        fields["Notes"] = f"{new}\n\n{current}" if current else new
+        old = entry.rstrip(". ")
+        if r.get("action") and old in r["action"]:
+            r["action"] = r["action"].replace(old, note_lines_phrase(new), 1)
+        changed = True
+    return changed
+
+
+def repair_file(path, apply, rules=(1, 2, 3, 4, 5, 6, 7)):
     text = path.read_text(encoding="utf-8")
     data = json.loads(text)
     # keep the file's own indent so the diff shows only what changed
@@ -211,6 +365,9 @@ def repair_file(path, apply, rules=(1, 2, 3)):
     indent = len(m.group(1)) if m else 2
     recs = data.get("records") if isinstance(data, dict) else data
     inlined, promoted, problems, rekeyed, named = [], [], [], [], []
+    reworded = 0
+    split, accepted = [], accepted_ids(path)
+    pins = []
     decided = decided_ids(path)
     ids = {r.get("record_id") for r in recs or []}
     kept = []
@@ -233,6 +390,13 @@ def repair_file(path, apply, rules=(1, 2, 3)):
             rekeyed.append(f"{rid} -> {new['record_id']}")
             rec = new
         kept.append(rec)
+        if 5 in rules and reword_step_action(rec):
+            reworded += 1
+        if 7 in rules and strip_unseen_pins(rec, rid, [r for r in recs or [] if r is not rec and rec.get("gem_plant_id")
+                                                       and r.get("gem_plant_id") == rec.get("gem_plant_id")]):
+            pins.append(rid)
+        if 6 in rules and rid not in SKIP_IDS and rid not in accepted and split_note_ids(rec):
+            split.append(rid)
         if 3 in rules and fix_identity_refs(rec, problems, rid):
             named.append(rid)
         for r in [rec] + list(rec.get("units") or []):
@@ -251,7 +415,16 @@ def repair_file(path, apply, rules=(1, 2, 3)):
                           rec.get("researcher_notes")) != str(rec.get("tier") or "").lower():
             rec["tier"] = "high"
             promoted.append(rid)
-    changed = bool(inlined or promoted or rekeyed or named)
+    if 4 in rules and path.name == "staged_updates.json":
+        kept, moves = split_milestone_cards(kept)
+        rekeyed += moves
+    changed = bool(inlined or promoted or rekeyed or named or reworded or split or pins)
+    if pins:
+        print(f"{path}: map links taken out of Location Data Source {len(pins)}{'' if apply else ' (dry run)'}")
+    if split:
+        print(f"{path}: Notes numbers put on their own lines {len(split)}{'' if apply else ' (dry run)'}: " + ", ".join(split))
+    if reworded:
+        print(f"{path}: dated-step actions reworded {reworded}{'' if apply else ' (dry run)'}")
     if changed:
         if isinstance(data, dict):
             data["records"] = kept
@@ -267,10 +440,13 @@ def main(argv=None):
     ap.add_argument("staging", nargs="*", help="staging dirs")
     ap.add_argument("--all", action="store_true", help="every batches/*/staging dir")
     ap.add_argument("--apply", action="store_true", help="write the changes")
-    ap.add_argument("--rules", default="1,2,3",
-                    help="which rules to apply, comma-separated (default all three)")
+    ap.add_argument("--skip-ids", help="file of record ids, one per line, that rule 6 leaves alone")
+    ap.add_argument("--rules", default="1,2,3,4",
+                    help="which rules to apply, comma-separated (default all seven)")
     args = ap.parse_args(argv)
     rules = tuple(int(x) for x in args.rules.split(",") if x.strip())
+    if args.skip_ids:
+        SKIP_IDS.update(x.strip() for x in Path(args.skip_ids).read_text(encoding="utf-8").splitlines() if x.strip())
     dirs = [Path(d) for d in args.staging]
     if args.all:
         dirs += [Path(d) for d in sorted(glob.glob(str(ROOT / "batches" / "*" / "staging")))]
@@ -286,7 +462,7 @@ def main(argv=None):
                 continue
             print(f"{p}: Status Detail entries laid out with their links {len(inlined)}, "
                   f"raised medium to high {len(promoted)}, box findings rekeyed "
-                  f"{len(rekeyed)}, name-column links moved or dropped {len(named)}"
+                  f"{len(rekeyed)} (status steps split included), name-column links moved or dropped {len(named)}"
                   f"{'' if args.apply else ' (dry run)'}")
             for rid in promoted:
                 print(f"  raised {rid}")

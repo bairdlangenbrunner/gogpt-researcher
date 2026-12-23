@@ -14,7 +14,13 @@
   "mode": "update",
   "counts": {
    "records": 16
-  }
+  },
+  "edits": [
+   {
+    "date": "2026-12-16",
+    "note": "2 validation report answers for items the old report query missed or that were answered under older rules"
+   }
+  ]
  },
  "records": [
   {
@@ -93,8 +99,7 @@
    "fields": {},
    "refs": {
     "Location Data Source": [
-     "https://www.mass.gov/doc/medway-exelon-west-medway-llc/download",
-     "https://www.google.com/maps/search/?api=1&query=42.14003,-71.44644"
+     "https://www.mass.gov/doc/medway-exelon-west-medway-llc/download"
     ]
    },
    "proposed_value": {
@@ -119,7 +124,8 @@
     26
    ],
    "question": "Should the blank City box at Exelon Medway be filled with Medway?",
-   "finding": "The state operating permit for Exelon West Medway LLC gives the address as 9 Summer Street, West Medway, MA 02053, on page 1. West Medway is a village inside the town of Medway. The point GEM holds is the same as the one found, so only the City box is blank."
+   "finding": "The state operating permit for Exelon West Medway LLC gives the address as 9 Summer Street, West Medway, MA 02053, on page 1. West Medway is a village inside the town of Medway. The point GEM holds is the same as the one found, so only the City box is blank.",
+   "verifications": []
   },
   {
    "gem_unit_id": "G100001053970",
@@ -394,6 +400,80 @@
    "fields": {},
    "record_id": "us-ma:G100000403260:qa-capacity-2",
    "concern_type_raw": "capacity"
+  },
+  {
+   "gem_unit_id": "G100000414186",
+   "gem_plant_id": "L100000407387",
+   "plant_name": "Stony Brook power station",
+   "unit_name": "CC_set",
+   "country": "United States",
+   "record_id": "L100000407387:G100000414186:qa-validation-1",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "fields": {},
+   "question": "In what year was Stony Brook unit CC_set shelved?",
+   "finding": "The 2012 EIA survey already lists CT4 under Retired and Canceled with status IP, which EIA uses for canceled or postponed indefinitely, so the step was reached in 2012 or earlier. No document I found gives the year or month that the owner put it on hold.",
+   "recommendation": "Leave the shelved step without a date for now and ask the Massachusetts Municipal Wholesale Electric Company when it stopped the unit. If the team accepts an EIA based range, enter 2013 as the year with a note that it is the first survey that shows the unit as postponed.",
+   "refs": {
+    "links": [
+     "https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602012.zip",
+     "https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602013.zip"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602012.zip",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602013.zip",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "researcher_notes": "Where I looked: the EIA annual generator survey files for 2010 to 2023 at https://www.eia.gov/electricity/data/eia860/archive/xls/ (Proposed and Retired and Canceled sheets, plant 6081, generator CT4); the 2012 and 2013 files are the ones cited. The EIA monthly file for October 2026 lists it on the Canceled or Postponed sheet with no date. I also read the Wikipedia article on Stony Brook Power Plant, which says the unit was not finished for lack of funding but gives no date, and searched for Massachusetts Environmental Policy Act filings and news. I found no dated statement of when the unit was shelved."
+  },
+  {
+   "gem_unit_id": "G100000414187",
+   "gem_plant_id": "L100000407387",
+   "plant_name": "Stony Brook power station",
+   "unit_name": "3A",
+   "country": "United States",
+   "record_id": "L100000407387:G100000414187:qa-validation-2",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "fields": {},
+   "question": "In what year was Stony Brook unit 3A shelved?",
+   "finding": "The 2012 EIA survey lists 3A under Proposed with status P. The 2013 survey lists 3A under Retired and Canceled with status IP, so the step was reached in 2012 or 2013. No document I found gives the year or month that the owner put it on hold.",
+   "recommendation": "Leave the shelved step without a date for now and ask the Massachusetts Municipal Wholesale Electric Company when it stopped the unit. If the team accepts an EIA based range, enter 2013 as the year with a note that it is the first survey that shows the unit as postponed.",
+   "refs": {
+    "links": [
+     "https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602012.zip",
+     "https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602013.zip"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602012.zip",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602013.zip",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "researcher_notes": "Where I looked: the EIA annual generator survey files for 2010 to 2023 at https://www.eia.gov/electricity/data/eia860/archive/xls/ (Proposed and Retired and Canceled sheets, plant 6081, generator 3A); the 2012 and 2013 files are the ones cited. The EIA monthly file for October 2026 lists it on the Canceled or Postponed sheet with no date. I also read the Wikipedia article on Stony Brook Power Plant, which says the unit was not finished for lack of funding but gives no date, and searched for Massachusetts Environmental Policy Act filings and news. I found no dated statement of when the unit was shelved."
   }
  ]
 }

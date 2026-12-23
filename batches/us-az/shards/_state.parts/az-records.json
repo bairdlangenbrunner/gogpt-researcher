@@ -780,41 +780,398 @@
     }
    ],
    "record_id": "us-az:new:beale-infrastructure-tucson-data-center-power-station"
-  }
- ],
- "newunits": [],
- "monitor": [
+  },
   {
-   "plant_name": "Aligned Data Centers Phoenix Union Hills Data Center power station",
+   "plant_name": "Aligned Phoenix Data Center power station",
    "gem_plant_id": "",
-   "watch_case": "unverified",
-   "recheck_by": "2027-02",
-   "monitor_kind": "new_to_tracker",
-   "irp": false,
-   "owner": "Aligned Data Centers",
-   "capacity_mw": "",
-   "refs": {
-    "links": []
+   "country": "United States",
+   "fields": {
+    "State/Province": "Arizona",
+    "Local area (taluk, county)": "Maricopa",
+    "City": "Phoenix",
+    "Other Name(s)": "APS Aligned microgrid",
+    "Latitude": "33.65905",
+    "Longitude": "-112.11116",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Arizona Public Service [100%]"
    },
-   "verifications": [],
-   "researcher_notes": "The Maricopa County Air Quality Department public notice list of June 24, 2026 names Aligned Data Centers at 2500 West Union Hills Drive, Phoenix, facility F004209, permit P0013535. The notice documents did not open, so no generator count or rating was read and nothing passed the verifier. A campus of this kind usually has a backup fleet over 50 megawatts. Next step: open the permit and technical support document for P0013535 on the county permit pages or by request to the county."
+   "refs": {
+    "links": [
+     "https://docket.images.azcc.gov/0000173427.pdf",
+     "https://www.utilitydive.com/news/arizona-utility-to-build-63-mw-microgrid-for-on-demand-data-center/415895/"
+    ],
+    "Location Data Source": [
+     "https://docket.images.azcc.gov/0000173427.pdf",
+     "https://www.google.com/maps/@?api=1&map_action=map&center=33.65905,-112.11116&zoom=17&basemap=satellite"
+    ],
+    "Owners Data Source": [
+     "https://www.utilitydive.com/news/arizona-utility-to-build-63-mw-microgrid-for-on-demand-data-center/415895/",
+     "https://www.utilitydive.com/news/case-study-aps-invests-in-microgrid-as-phoenix-metropolitan-area-grows/503687/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://docket.images.azcc.gov/0000173427.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Arizona Corporation Commission Decision No. 75751 of September 2016, docket E-01345A-16-0131, approving the APS electric service agreement with Aligned Data Centers. Page 2 says the contract covers the Aligned site at 2500 West Union Hills in Phoenix. Pages 3 and 4, under Microgrid Project, say APS is sharing costs with Aligned to develop a 62.5 MW diesel microgrid with a new 69 kV substation, and that it will back up Aligned and also serve as a system capacity resource for all APS customers. The verifier passed on Aligned, Union Hills and 62.5 MW."
+    },
+    {
+     "url": "https://www.utilitydive.com/news/case-study-aps-invests-in-microgrid-as-phoenix-metropolitan-area-grows/503687/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Utility Dive case study of August 28, 2017. It says: \"In 2016, APS announced it would build a 63 MW microgrid with Aligned Data Centers\" and \"A year later, the microgrid stands complete.\" It also says the microgrid runs on diesel generators. The verifier passed on Aligned, microgrid and complete."
+    },
+    {
+     "url": "https://www.utilitydive.com/news/arizona-utility-to-build-63-mw-microgrid-for-on-demand-data-center/415895/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Utility Dive brief of March 18, 2016, \"Arizona utility to build 63 MW microgrid for on-demand data center\". Its summary says Arizona Public Service's microgrid will serve Aligned Data Centers' new Phoenix facility and will use diesel generators. The verifier passed on Aligned, 63 and diesel."
+    },
+    {
+     "url": "https://www.datacenterdynamics.com/news/phoenix-data-center-will-have-63mw-on-site-generation/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "DatacenterDynamics article of March 17, 2016. It says APS and Aligned Data Centers announced a 63 MW data center microgrid in Phoenix. The verifier passed on Aligned and 63."
+    },
+    {
+     "url": "https://www.google.com/maps/@?api=1&map_action=map&center=33.65905,-112.11116&zoom=17&basemap=satellite",
+     "ok": true,
+     "contains_value": true,
+     "name_found": false,
+     "note": "Google Maps satellite view at 33.65905, -112.11116. OpenStreetMap names this building Aligned Energy Data Center, 2500 West Union Hills Drive, Phoenix 85027 (found with geocode.py). No comparison with the buildings in satellite images was made, so accuracy is approximate."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2016",
+     "period": "September",
+     "sources": [
+      "https://docket.images.azcc.gov/0000173427.pdf"
+     ]
+    },
+    {
+     "status": "operating",
+     "year": "2017",
+     "period_note": "The August 28, 2017 case study says the microgrid stands complete. The September 2016 decision still calls it a project to develop, so it came online between those dates.",
+     "sources": [
+      "https://www.utilitydive.com/news/case-study-aps-invests-in-microgrid-as-phoenix-metropolitan-area-grows/503687/"
+     ]
+    }
+   ],
+   "not_found": {
+    "Number Of Engines": "Searched the commission decision and the APS application in docket E-01345A-16-0131, Utility Dive, DatacenterDynamics, EC&M and Arizona Commerce Authority articles, the Maricopa County permit lists and notice folders, and EPA ECHO. None gives the generator count or rating.",
+    "Owner(s) share": "No source gives shares between APS and Aligned."
+   },
+   "researcher_notes": "Arizona Public Service and Aligned Data Centers built a diesel microgrid at the Aligned data center campus at 2500 West Union Hills Drive in north Phoenix. The Arizona Corporation Commission decision approving the power contract, Decision No. 75751 of September 2016 (https://docket.images.azcc.gov/0000173427.pdf, pages 3 and 4, Microgrid Project), gives it as 62.5 MW of diesel generation and says APS is sharing the cost with Aligned. News reports from March 2016 round it to 63 MW and call it the APS microgrid (Utility Dive, https://www.utilitydive.com/news/arizona-utility-to-build-63-mw-microgrid-for-on-demand-data-center/415895/, summary line). A Utility Dive case study of August 28, 2017 says the microgrid stands complete and runs on diesel generators (https://www.utilitydive.com/news/case-study-aps-invests-in-microgrid-as-phoenix-metropolitan-area-grows/503687/, third and fourth paragraphs). So the plant was finished between September 2016, when the decision still called it a project to develop, and August 2017. The start year 2017 is the likelier year but no source states it. Owner: the March 2016 Utility Dive summary calls it Arizona Public Service's microgrid, and the 2017 case study says APS recovers the rest of the cost from its customers after Aligned's share. No source gives ownership shares, so APS is entered at 100 percent. Aligned Data Centers is in the GEM entity list too, if the reviewer prefers to show it. Backup Power is left unticked. The commission decision says the microgrid backs up Aligned but also serves as a capacity resource for all APS customers, and a unit that serves the grid does not get the Backup Power box. No source gives the number of generators or their rating, so those fields are blank. The Maricopa County Air Quality Department notice list of June 24, 2026 names Aligned Data Centers at this address, facility F004209, permit P0013535. Its documents are gone from the county site (the document numbers from June 2026 now return not found), the county's issued permit reports for August to November 2026 do not list it, and the Wayback Machine was offline on December 17, 2026. That permit may list the generators, and may also cover newer backup generators for the later campus buildings. A person can ask the county permit desk for it by number.",
+   "action": "Create the Aligned Phoenix Data Center power station in Phoenix, Maricopa County, Arizona, with one operating diesel unit of 62.5 MW. Name the Aligned Data Centers Phoenix campus in Project Links.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Capacity (MW)": "62.5",
+      "Start year": "2017"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://docket.images.azcc.gov/0000173427.pdf",
+       "https://www.utilitydive.com/news/case-study-aps-invests-in-microgrid-as-phoenix-metropolitan-area-grows/503687/"
+      ],
+      "Status Data Source": [
+       "https://www.utilitydive.com/news/case-study-aps-invests-in-microgrid-as-phoenix-metropolitan-area-grows/503687/"
+      ],
+      "Capacity Data Source": [
+       "https://docket.images.azcc.gov/0000173427.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.utilitydive.com/news/case-study-aps-invests-in-microgrid-as-phoenix-metropolitan-area-grows/503687/"
+      ],
+      "Start Year Data Source": [
+       "https://www.utilitydive.com/news/case-study-aps-invests-in-microgrid-as-phoenix-metropolitan-area-grows/503687/"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://docket.images.azcc.gov/0000173427.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Arizona Corporation Commission Decision No. 75751 of September 2016, docket E-01345A-16-0131, approving the APS electric service agreement with Aligned Data Centers. Page 2 says the contract covers the Aligned site at 2500 West Union Hills in Phoenix. Pages 3 and 4, under Microgrid Project, say APS is sharing costs with Aligned to develop a 62.5 MW diesel microgrid with a new 69 kV substation, and that it will back up Aligned and also serve as a system capacity resource for all APS customers. The verifier passed on Aligned, Union Hills and 62.5 MW."
+      },
+      {
+       "url": "https://www.utilitydive.com/news/case-study-aps-invests-in-microgrid-as-phoenix-metropolitan-area-grows/503687/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Utility Dive case study of August 28, 2017. It says: \"In 2016, APS announced it would build a 63 MW microgrid with Aligned Data Centers\" and \"A year later, the microgrid stands complete.\" It also says the microgrid runs on diesel generators. The verifier passed on Aligned, microgrid and complete."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2017",
+       "sources": [
+        "https://www.utilitydive.com/news/case-study-aps-invests-in-microgrid-as-phoenix-metropolitan-area-grows/503687/"
+       ],
+       "period_note": "The August 28, 2017 case study says the microgrid stands complete. The September 2016 decision still calls it a project to develop. No source gives the month it began operating."
+      }
+     ],
+     "not_found": {
+      "Number Of Engines": "No source gives the generator count.",
+      "Capacity Per Engine": "No source gives the generator rating."
+     },
+     "researcher_notes": "Diesel generators, per the 2017 Utility Dive case study (fourth paragraph). Capacity 62.5 MW from the commission decision, page 3; news rounds it to 63 MW. Start year 2017 is inferred: complete by August 28, 2017 and not yet built in September 2016."
+    }
+   ],
+   "record_id": "us-az:new:aligned-phoenix-data-center-power-station",
+   "source_task": "aligned-union-hills"
   },
   {
    "plant_name": "EdgeCore Mesa Data Center power station",
    "gem_plant_id": "",
-   "watch_case": "unverified",
-   "recheck_by": "2027-02",
-   "monitor_kind": "new_to_tracker",
-   "irp": false,
-   "owner": "MECP1 Mesa 1 LLC",
-   "capacity_mw": "",
-   "refs": {
-    "links": []
+   "country": "United States",
+   "fields": {
+    "State/Province": "Arizona",
+    "Local area (taluk, county)": "Maricopa",
+    "City": "Mesa",
+    "Latitude": "33.34359",
+    "Longitude": "-111.61960",
+    "Location accuracy": "exact",
+    "Owner(s)": "MECP1 Mesa 1 LLC [100%]"
    },
-   "verifications": [],
-   "researcher_notes": "The Wayback Machine list of Maricopa County documents has a draft permit for MECP1 Mesa 1 LLC, facility F004157, at DocumentCenter View 99673. MECP1 is the EdgeCore campus in Mesa. The saved copy could not be read because the Wayback Machine answered with rate limit errors on three tries. Next step: read the draft permit and count the generators."
+   "refs": {
+    "Location Data Source": [
+     "https://gis.maricopa.gov/arcgis/rest/services/AQD/ImpactFacility/MapServer/0/query?where=facility_id%3D%27F004157%27&outFields=*&returnGeometry=false&f=pjson",
+     "https://www.google.com/maps/@?api=1&map_action=map&center=33.34359,-111.61960&zoom=18&basemap=satellite"
+    ],
+    "Owners Data Source": [
+     "https://edms.maricopa.gov/aq/index.html?OBKey__3635_1=F004157"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://gis.maricopa.gov/arcgis/rest/services/AQD/ImpactFacility/MapServer/0/query?where=facility_id%3D%27F004157%27&outFields=*&returnGeometry=false&f=pjson",
+     "values": [
+      "MECP1",
+      "3856 S Everton",
+      "Data Center"
+     ],
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The county map record for facility F004157: MECP1 Mesa Intermediate 1 LLC, 3856 S Everton Terrace, data center."
+    },
+    {
+     "url": "https://edms.maricopa.gov/aq/index.html?OBKey__3635_1=F004157",
+     "values": [
+      "MECP1 Mesa 1"
+     ],
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The signed final permit on this list names MECP1 Mesa 1, LLC as the permit holder."
+    },
+    {
+     "url": "https://www.google.com/maps/@?api=1&map_action=map&center=33.34359,-111.61960&zoom=18&basemap=satellite",
+     "values": [
+      "33.34359",
+      "-111.61960"
+     ],
+     "ok": true,
+     "contains_value": true,
+     "name_found": false,
+     "note": "Satellite view. The rows of generator enclosures stand just south of the data center building at this point."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "2019",
+     "period_note": "The county saw no generators on November 16, 2018 and saw them on January 19, 2021. The building was due online in 2019.",
+     "sources": [
+      "https://www.datacenterfrontier.com/cloud/article/11429601/ready-for-launch-edgecore-preps-first-data-center-in-mesa",
+      "https://edms.maricopa.gov/aq/index.html?OBKey__3635_1=F004157"
+     ]
+    }
+   ],
+   "not_found": {},
+   "dedup": {
+    "decision": "not_a_duplicate",
+    "evidence": "Searched the GEM export for EdgeCore, MECP and the street address and found nothing."
+   },
+   "researcher_notes": "To open the permit yourself:\n1. Go to https://edms.maricopa.gov/aq/index.html?OBKey__3635_1=F004157 . It opens the county's Air Quality Public Records list for facility F004157. No login is needed.\n2. Scroll to the bottom of the list.\n3. Find the row dated 7/22/2022 with the description SIGNED FINAL PERMIT.\n4. Click the small square arrow icon at the left of that row.\n5. In the permit, go to page 17, Equipment List. Page 6, condition 7a, has the same engine counts in a table.\n\nFor engine sizes, open the row dated 2/14/2018, APP WITH SPECS, and read page 6. Then open the row dated 6/24/2022, TSD, and read page 1.\n\nIf the link stops working, go to https://gis.maricopa.gov/aqd/recordsviewer/ and press OK on the welcome box. Click the magnifying glass button, choose Search by Facility ID and type F004157.\n\nWhat the county documents say. MECP1 Mesa 1 LLC is EdgeCore's company for its Mesa data center at 3856 S Everton Terrace. The July 2022 permit lists eight Caterpillar 3516C diesel generators of 2.5 megawatts as operating. It lists fourteen Caterpillar 3516E generators of 3 megawatts as not yet installed. That is 62 megawatts in all, over the 50 megawatt bar. The June 2022 document says four of the fourteen were planned for January 2022 and ten for 2025. Nothing found says whether they were installed.\n\nThe county map now describes the site as a 433 megawatt data center under a newer permit, P0013606. The county's document list ends in July 2022 and does not include that permit. So there are probably more generators than this record shows. The 433 megawatt figure is not used as a capacity.\n\nThe map point is on the generator yard south of the building, seen in satellite imagery. The owner is the permit holder. It is not in the GEM entity list.",
+   "action": "Create the EdgeCore Mesa Data Center power station with the two backup generator unit rows below. For each row tick Captive Unit, choose data center, then tick Backup Power. Create the owner MECP1 Mesa 1 LLC if it is not in the entity list. The steps to open the county permit are at the top of the researcher notes.",
+   "record_id": "us-az:new:edgecore-mesa-data-center-power-station",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes",
+      "Fuel": "fossil liquids: diesel",
+      "Turbine/Engine Technology": "internal combustion",
+      "Status": "operating",
+      "Equipment Manufacturer/Model": "Caterpillar 3516C",
+      "Number Of Engines": "8",
+      "Capacity Per Engine": "2.5",
+      "Capacity (MW)": "20",
+      "Start year": "2019"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edms.maricopa.gov/aq/index.html?OBKey__3635_1=F004157"
+      ],
+      "Status Data Source": [
+       "https://edms.maricopa.gov/aq/index.html?OBKey__3635_1=F004157"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edms.maricopa.gov/aq/index.html?OBKey__3635_1=F004157"
+      ],
+      "Capacity Data Source": [
+       "https://edms.maricopa.gov/aq/index.html?OBKey__3635_1=F004157"
+      ],
+      "Start Year Data Source": [
+       "https://www.datacenterfrontier.com/cloud/article/11429601/ready-for-launch-edgecore-preps-first-data-center-in-mesa"
+      ],
+      "Captive Data Source": [
+       "https://edms.maricopa.gov/aq/index.html?OBKey__3635_1=F004157"
+      ],
+      "Backup Power Data Source": [
+       "https://edms.maricopa.gov/aq/index.html?OBKey__3635_1=F004157"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://edms.maricopa.gov/aq/index.html?OBKey__3635_1=F004157"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edms.maricopa.gov/aq/index.html?OBKey__3635_1=F004157",
+       "values": [
+        "Caterpillar 3516C",
+        "8",
+        "Caterpillar 3516E",
+        "14"
+       ],
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Read in the signed final permit of July 22, 2022, downloaded from this list. The list page itself shows only the document titles. Permit page 6, condition 7a, and page 17, Equipment List, give eight 3516C engines and fourteen 3516E engines. The 2018 application, page 6, gives 2,500 kilowatts for each 3516C. The technical support document of June 24, 2022, page 1, gives 3,000 kilowatts for each 3516E."
+      },
+      {
+       "url": "https://www.datacenterfrontier.com/cloud/article/11429601/ready-for-launch-edgecore-preps-first-data-center-in-mesa",
+       "values": [
+        "EdgeCore",
+        "Mesa",
+        "online shortly"
+       ],
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "An article of May 8, 2019 says the first Mesa building is nearing completion and due online shortly. It is about the building, not the generators."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2019",
+       "period_note": "The county saw no generators on November 16, 2018 and saw them on January 19, 2021. The building was due online in 2019.",
+       "sources": [
+        "https://www.datacenterfrontier.com/cloud/article/11429601/ready-for-launch-edgecore-preps-first-data-center-in-mesa",
+        "https://edms.maricopa.gov/aq/index.html?OBKey__3635_1=F004157"
+       ]
+      }
+     ]
+    },
+    {
+     "unit_name": "2",
+     "fields": {
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes",
+      "Fuel": "fossil liquids: diesel",
+      "Turbine/Engine Technology": "internal combustion",
+      "Status": "pre-construction",
+      "Equipment Manufacturer/Model": "Caterpillar 3516E",
+      "Number Of Engines": "14",
+      "Capacity Per Engine": "3",
+      "Capacity (MW)": "42"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edms.maricopa.gov/aq/index.html?OBKey__3635_1=F004157"
+      ],
+      "Status Data Source": [
+       "https://edms.maricopa.gov/aq/index.html?OBKey__3635_1=F004157"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edms.maricopa.gov/aq/index.html?OBKey__3635_1=F004157"
+      ],
+      "Capacity Data Source": [
+       "https://edms.maricopa.gov/aq/index.html?OBKey__3635_1=F004157"
+      ],
+      "Captive Data Source": [
+       "https://edms.maricopa.gov/aq/index.html?OBKey__3635_1=F004157"
+      ],
+      "Backup Power Data Source": [
+       "https://edms.maricopa.gov/aq/index.html?OBKey__3635_1=F004157"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://edms.maricopa.gov/aq/index.html?OBKey__3635_1=F004157"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edms.maricopa.gov/aq/index.html?OBKey__3635_1=F004157",
+       "values": [
+        "Caterpillar 3516C",
+        "8",
+        "Caterpillar 3516E",
+        "14"
+       ],
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Read in the signed final permit of July 22, 2022, downloaded from this list. The list page itself shows only the document titles. Permit page 6, condition 7a, and page 17, Equipment List, give eight 3516C engines and fourteen 3516E engines. The 2018 application, page 6, gives 2,500 kilowatts for each 3516C. The technical support document of June 24, 2022, page 1, gives 3,000 kilowatts for each 3516E."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2022",
+       "period_note": "Permit revision P0008702 is dated July 22, 2022.",
+       "sources": [
+        "https://edms.maricopa.gov/aq/index.html?OBKey__3635_1=F004157"
+       ]
+      }
+     ]
+    }
+   ],
+   "source_task": "az-records"
   }
  ],
+ "newunits": [],
+ "monitor": [],
  "qa": [],
  "coverage": {
   "sources": {
@@ -862,7 +1219,7 @@
    "maricopa-air": {
     "status": "searched",
     "how": "Read the Maricopa County entries in the permit harvest, then the county DocumentCenter files for each data center permit, and Wayback Machine saved copies of older permit documents that the county has removed.",
-    "found": "ME-PHX Tech Campus, 72 diesel generators, added. Iron Mountain Phoenix, 36 diesel generators, added. LMK-PHX, 19 generator sets, about 46 megawatts, under the bar. Aligned Data Centers on Union Hills Drive, permit P0013535, documents did not open, kept as a watch item. MECP1 Mesa 1, EdgeCore, saved copy not readable, kept as a watch item. Project Baccara draft permit P0013417 matches GEM.",
+    "found": "ME-PHX Tech Campus, 72 diesel generators, added. Iron Mountain Phoenix, 36 diesel generators, added. LMK-PHX, 19 generator sets, about 46 megawatts, under the bar. Aligned Data Centers on Union Hills Drive, permit P0013535, documents gone from the county site; the 62.5 MW APS diesel microgrid at the campus was added from the commission decision (2026-12-17). MECP1 Mesa 1, EdgeCore, facility F004157: permit read in the county records list on 2026-12-22, 22 generators, 62 MW, added. Project Baccara draft permit P0013417 matches GEM.",
     "read": [
      "batches/us-az/harvest/facilities.json",
      "https://www.maricopa.gov/DocumentCenter/View/124799",
@@ -949,18 +1306,18 @@
     "checked": "2026-12-01"
    },
    "az-dc-aligned-phoenix-union-hills": {
-    "decision": "nothing_found",
-    "record_id": "",
+    "decision": "add",
+    "record_id": "us-az:new:aligned-phoenix-data-center-power-station",
     "plant_id": "",
-    "note": "Maricopa County notice of June 24, 2026 for permit P0013535 at 2500 West Union Hills Drive. The documents did not open, so the size is unknown. Kept as a watch item to read the permit.",
-    "checked": "2026-12-01"
+    "note": "The Aligned campus at 2500 West Union Hills Drive has a 62.5 MW diesel microgrid built with APS, operating since 2017, per Arizona Corporation Commission Decision No. 75751 and Utility Dive. Added. The June 24, 2026 county permit P0013535 documents are gone from the county site; the generator count is still unread.",
+    "checked": "2026-12-17"
    },
    "az-dc-edgecore-mesa": {
-    "decision": "nothing_found",
-    "record_id": "",
+    "decision": "add",
+    "record_id": "us-az:new:edgecore-mesa-data-center-power-station",
     "plant_id": "",
-    "note": "A Maricopa County draft permit for MECP1 Mesa 1 LLC, facility F004157, exists only as a Wayback Machine entry that answered with rate limit errors. Kept as a watch item.",
-    "checked": "2026-12-01"
+    "note": "The signed final permit of July 2022 lists 22 diesel generators, 62 MW. Read from the county records list at https://edms.maricopa.gov/aq/index.html?OBKey__3635_1=F004157",
+    "checked": "2026-12-22"
    },
    "az-dc-lmk-phx": {
     "decision": "below_threshold",

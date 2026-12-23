@@ -22,7 +22,13 @@
    "tier_promoted": 2,
    "box_findings_rekeyed": 0,
    "box_findings_dropped": 0
-  }
+  },
+  "edits": [
+   {
+    "date": "2026-12-16",
+    "note": "3 validation report answers for items the old report query missed or that were answered under older rules"
+   }
+  ]
  },
  "records": [
   {
@@ -3156,8 +3162,7 @@
    },
    "refs": {
     "Location Data Source": [
-     "https://www.mass.gov/doc/peabody-peabody-municipal-light-plant/download",
-     "https://www.google.com/maps/search/?api=1&query=42.54295,-70.92831"
+     "https://www.mass.gov/doc/peabody-peabody-municipal-light-plant/download"
     ]
    },
    "verifications": [
@@ -3166,20 +3171,13 @@
      "ok": true,
      "contains_value": true,
      "name_found": true
-    },
-    {
-     "url": "https://www.google.com/maps/search/?api=1&query=42.54295,-70.92831",
-     "ok": true,
-     "contains_value": true,
-     "name_found": false,
-     "note": "a Google Maps pin that opens on the staged point"
     }
    ],
    "tier": "high",
    "independent": false,
    "source_language": "en",
    "researcher_notes": "City: - The permit at https://www.mass.gov/doc/peabody-peabody-municipal-light-plant/download gives the facility location on page 1 as 'Waters River Station, 58 Rear Pulaski Street, Peabody, MA 01960'. Operating per EIA October 2026. Capacity 43.6 MW and the 1990 start year match the table.",
-   "action": "Set Latitude of unit 1 (G100001053980) to 42.54295, Longitude to -70.92831 and Location accuracy to exact. They now say 42.5429500, -70.9283100 and exact, about 0 m away. Add the 2 links below to the Location Data Source box. Keep the links already there. Also set City to Peabody.",
+   "action": "Set Latitude of unit 1 (G100001053980) to 42.54295, Longitude to -70.92831 and Location accuracy to exact. They now say 42.5429500, -70.9283100 and exact, about 0 m away. Add the link below to the Location Data Source box. Keep the links already there. Also set City to Peabody.",
    "applies_to_all_units": true,
    "sibling_unit_ids": [],
    "sibling_current": {},
@@ -3551,6 +3549,120 @@
    "checks": [
     10
    ]
+  },
+  {
+   "gem_unit_id": "G100001103294",
+   "gem_plant_id": "L100001090452",
+   "plant_name": "MATEP power station",
+   "unit_name": "GT1",
+   "country": "United States",
+   "record_id": "L100001090452:G100001103294:turbine-engine-technology-data-source",
+   "cluster": "G100001103294",
+   "verdict": "match",
+   "reverified": true,
+   "fields": {
+    "Turbine/Engine Technology": "gas turbine"
+   },
+   "current": {
+    "Turbine/Engine Technology": "gas turbine"
+   },
+   "refs": {
+    "Turbine/Engine Technology Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": true,
+   "source_language": "en",
+   "checks": [
+    7
+   ],
+   "researcher_notes": "Technology: open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 10883 Medical Area Total Energy Plant, generator CT1. The Technology column says 'Natural Gas Fired Combustion Turbine' and the Prime Mover Code is GT, for 12.5 MW. This matches the value in the database. Checked by hand on December 16, 2026. An aggregator page on statnorth.us shows the same EIA rows and is not a separate source.",
+   "action": "Leave Turbine/Engine Technology of unit GT1 (G100001103294) as gas turbine. It is still correct. Add the two links below to the Turbine/Engine Technology Data Source box. Keep the links already there."
+  },
+  {
+   "gem_unit_id": "G100001103295",
+   "gem_plant_id": "L100001090452",
+   "plant_name": "MATEP power station",
+   "unit_name": "GT2",
+   "country": "United States",
+   "record_id": "L100001090452:G100001103295:turbine-engine-technology-data-source",
+   "cluster": "G100001103295",
+   "verdict": "match",
+   "reverified": true,
+   "fields": {
+    "Turbine/Engine Technology": "gas turbine"
+   },
+   "current": {
+    "Turbine/Engine Technology": "gas turbine"
+   },
+   "refs": {
+    "Turbine/Engine Technology Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": true,
+   "source_language": "en",
+   "checks": [
+    7
+   ],
+   "researcher_notes": "Technology: open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 10883 Medical Area Total Energy Plant, generator CT2. The Technology column says 'Natural Gas Fired Combustion Turbine' and the Prime Mover Code is GT, for 12.5 MW. This matches the value in the database. Checked by hand on December 16, 2026. An aggregator page on statnorth.us shows the same EIA rows and is not a separate source.",
+   "action": "Leave Turbine/Engine Technology of unit GT2 (G100001103295) as gas turbine. It is still correct. Add the two links below to the Turbine/Engine Technology Data Source box. Keep the links already there."
+  },
+  {
+   "gem_unit_id": "G100001103296",
+   "gem_plant_id": "L100001090452",
+   "plant_name": "MATEP power station",
+   "unit_name": "GT3",
+   "country": "United States",
+   "record_id": "L100001090452:G100001103296:turbine-engine-technology-data-source",
+   "cluster": "G100001103296",
+   "verdict": "match",
+   "reverified": true,
+   "fields": {
+    "Turbine/Engine Technology": "gas turbine"
+   },
+   "current": {
+    "Turbine/Engine Technology": "gas turbine"
+   },
+   "refs": {
+    "Turbine/Engine Technology Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": true,
+   "source_language": "en",
+   "checks": [
+    7
+   ],
+   "researcher_notes": "Technology: open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 10883 Medical Area Total Energy Plant, generator CT3. The Technology column says 'Natural Gas Fired Combustion Turbine' and the Prime Mover Code is GT, for 13.8 MW. This matches the value in the database. Checked by hand on December 16, 2026. An aggregator page on statnorth.us shows the same EIA rows and is not a separate source.",
+   "action": "Leave Turbine/Engine Technology of unit GT3 (G100001103296) as gas turbine. It is still correct. Add the two links below to the Turbine/Engine Technology Data Source box. Keep the links already there."
   }
  ]
 }

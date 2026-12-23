@@ -1,72 +1,21 @@
-# How to write notes people can read
+# How to write notes people can read (GOGPT additions)
 
-Rule set by Baird, 2026-10-02. It applies to everything the researcher agent
-writes for a human: `researcher_notes` and `action` in staged records, the
-evidence markdown, calibration memos, country notes, QC memos, and the text a
-subagent puts in its shard.
+**The rules are in the shared guide, `../gem-review-app/docs/notes_style.md`** (the sibling checkout, `$GEM_REVIEW_APP` if set). Read it first: the layout with a short first paragraph and labeled sections, naming sources with their full URLs, saying where to find each value, plain words, and the before and after examples. Change a general rule there, not here (Baird 2026-12-23). This page holds only what is special to the power plant tracker.
 
-## The rule
+It applies to `researcher_notes` and `action` in staged records, the evidence markdown, calibration memos, country notes, QC memos, and the text a subagent puts in its shard.
 
-Write the way a careful colleague would explain it across a desk. Plain
-words, short sentences, one idea per sentence. A GEM researcher who has never
-seen this repo should be able to read a note once and know what was found,
-where, and what to do.
+## Words to leave out or spell out here
 
-## What that means in practice
+- Never in a note: lane, shard, tier, staged, stage, ref, orphan, blue/green, qa record, url_verifier, colmap, merge-never-replace.
+- Spell out on first use: COD (commercial operation date), EPC (engineering, procurement and construction), PPA (power purchase agreement), IRP (integrated resource plan), CT (combustion turbine).
 
-- **Say what the source says, then what it means.** "The Maryland PSC order
-  from March 2026 says the plant began commercial operation in February 2026.
-  So the start year is 2026." Not: "Primary regulatory source confirms COD;
-  stage start_year=2026."
-- **Name sources by what they are**, not by role labels. "a Constellation
-  press release", "the EIA-860M table for July 2026", "a Baltimore Sun
-  article". Avoid "primary source", "OEM statement", "regulatory filing" as
-  stand-ins for the actual document.
-- **Every source a note names comes with its URL**, written out in full right after the name ("the EIA-860M table for August 2026 is at https://..."). The review page turns it into a link, and the researcher needs it to check the claim or paste it into a source box (Baird 2026-10-22). A source with no live link, such as a saved copy, says so and names the link that is cited instead.
-- **Every value comes with where to find it** (Baird 2026-11-06, after the Seminole Oklahoma units 4 and 5 cards). A researcher must be able to open the link and land on the value without searching. Give the link, the PDF page number (the page of the file, not a printed page number), the section or table name, and the row or sentence that holds the value, with its key words quoted exactly. Say what the source shows when it differs from the staged value, and why. Example: "Open the study at https://... and go to page 5, in the Executive Summary. The paragraph that starts 'The proposed configuration consists of' says one GE gas-fired unit at 249 MW. Table ES-2 on page 6 repeats it. The queue row reads 238 MW because the study caps what can be sent to the grid. The 249 MW is the equipment size, which is what we record." For a table on a web page, name the row by its ID and the column. This applies to every staged value, added unit and question, in `researcher_notes`. **Lay the note out so it can be scanned** (Baird 2026-11-06): a short first paragraph that says what this is, then one labeled section per value or topic, each followed by short lines that start with "- ", with a blank line between sections. Real line breaks inside the note text, never one block. The review page keeps the line breaks, and its card previews only the first paragraph.
-- **Never point to a file on your own computer.** The reader does not have it. No `work/...` or `batches/...` paths, no home folders, no saved file names like `pjm_cycle_queue_2026-10-21.xlsx`. Cite a web address that shows the claim. When a list only comes as a download, find the web page for the one entry if the site has one (PJM has a page per queue request at `https://www.pjm.com/m/ProjectTransition/SISReportDetails?queueNumber=<queue number>`). **Never hand the reader a task.** Download the file and read the row yourself, then say what it shows and when you read it. Cite a public page that states the values: the official per-entry page, or a queue tracker page such as `https://www.interconnection.fyi/project/pjm-<queue number>` (a lead site, so the values stay yellow). Never write steps for the reader to download a file and find a row (Baird 2026-10-29). `state_gate.py` flags a local path in any note (Baird 2026-10-27).
-- **No repo jargon in the note itself.** Words like lane, shard, tier, staged,
-  stage, ref, orphan, blue/green, qa record, url_verifier, colmap, merge-never-
-  replace belong in scripts and docs, not in a note a researcher reads. If a
-  process fact matters, say it in plain words: "The old link is dead, so I
-  kept it and added the new one."
-- **No abbreviations the reader might not know.** Spell out COD (commercial
-  operation date), EPC (engineering, procurement and construction), PPA
-  (power purchase agreement), IRP (integrated resource plan), CT (combustion
-  turbine) the first time. State and agency names in full on first use.
-- **Plain punctuation.** No em-dashes, no arrows, no slashes between
-  alternatives, no parentheses holding a second thought. Start a new sentence
-  instead.
-- **Dates and numbers in full.** "February 2026", "289 MW", not "Feb-26" or
-  "~289".
-- **Say what was not found, in words.** "I could not find a start year for
-  unit 2. The EIA table lists the plant but not this unit, and the owner's
-  website only gives the total capacity." Not: "start_year unresolved; EIA
-  n/a."
-- **Every note makes sense read alone.** Write whole sentences that say what the note is about. Never squeeze a note into a fragment that only works next to the text beside it. "A no needs a document that states it. None found." became "The database flags this unit because its carbon capture answer has no source. I found no document that says whether the unit has carbon capture, so there is no source to add." (Baird, 2026-10-16.)
-- **The action line is an instruction a person follows in the web form.**
-  "Set the status of unit GT5 to retired and the retired year to 2024. Add
-  the two links below to the status and retired-year source boxes. Keep the
-  links already there."
+## Where to find a value: the worked example
 
-## Before and after
+From the Seminole Oklahoma units 4 and 5 cards (Baird 2026-11-06): "Open the study at https://... and go to page 5, in the Executive Summary. The paragraph that starts 'The proposed configuration consists of' says one GE gas-fired unit at 249 MW. Table ES-2 on page 6 repeats it. The queue row reads 238 MW because the study caps what can be sent to the grid. The 249 MW is the equipment size, which is what we record."
 
-Before (how notes used to read):
+## Queue lists that only come as a download
 
-> Staged deletion: the recorded 2025 planned retirement has passed and the
-> vessel was still supplying Dakar in June-July 2026 (Senelec
-> maintenance/outage announcements carried by APS and PressAfrik — both trace
-> to the same Senelec statement, so one independent origin). No source states
-> a new contract end date (see qa).
-
-After:
-
-> The record says this power ship was due to retire in 2025, but it was still
-> supplying Dakar in June and July 2026. Two news sites, APS and PressAfrik,
-> reported Senelec maintenance notices that mention it. Both repeat the same
-> Senelec statement, so this counts as one source. I suggest clearing the
-> planned retirement year. I could not find a new contract end date, so I
-> have flagged that separately for a human to look into.
+Find the web page for the one entry if the site has one. PJM has a page per queue request at `https://www.pjm.com/m/ProjectTransition/SISReportDetails?queueNumber=<queue number>`. Otherwise cite a queue tracker page such as `https://www.interconnection.fyi/project/pjm-<queue number>`, which is a lead site, so the values stay yellow. Never cite a saved file name like `pjm_cycle_queue_2026-10-21.xlsx`. `state_gate.py` flags a local path in any note (Baird 2026-10-27).
 
 ## Questions
 
@@ -80,8 +29,10 @@ recommendation: Leave the unit as announced. Check again when Alliant files a co
 
 note: everything else, including what could not be reached and why.
 
+## Numbers added to the Notes box go one to a line
+
+When a staged Notes entry adds identifiers, such as a Texas regulated entity number, a permit number or an ERCOT request number, each goes on its own line: "RN100209451" on one line and "permit 175017" on the next, never "RN100209451 permit 175017" (Baird 2026-12-23). `build_review_package.note_id_lines` does this when a batch is assembled, and `repair_staged.py` rule 6 does it for older batches, leaving alone any entry already accepted.
+
 ## Where the machine words still live
 
-Field names in `fields`, `refs`, `tier`, `independent` and the rest of the
-staged JSON stay exactly as the contract defines them. The scripts need them.
-This rule is about the free text a person reads, not the keys a script reads.
+Field names in `fields`, `refs`, `tier`, `independent` and the rest of the staged JSON stay exactly as the contract defines them. The scripts need them. This rule is about the free text a person reads, not the keys a script reads.

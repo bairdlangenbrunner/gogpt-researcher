@@ -20,7 +20,17 @@
       "match_no_new_url": 15,
       "status_downgraded": 0,
       "tier_promoted": 3
-    }
+    },
+    "edits": [
+      {
+        "date": "2026-12-16",
+        "note": "2 validation report answers for items the old report query missed or that were answered under older rules"
+      },
+      {
+        "date": "2026-12-16",
+        "note": "1 validation report answers for items the old report query missed or that were answered under older rules"
+      }
+    ]
   },
   "records": [
     {
@@ -3567,6 +3577,125 @@
       "source_language": "en",
       "researcher_notes": "A WVIK public radio report on the closing of the last Quad Cities coal plant describes the MidAmerican Energy Riverside plant in Davenport.",
       "action": "Leave City of unit Unit 5, timepoint 2 (G100001017855) as Davenport. It is still correct. Add the link below to the Location Data Source box. Keep the links already there."
+    },
+    {
+      "gem_unit_id": "G100000403018",
+      "gem_plant_id": "L100000103917",
+      "plant_name": "Prairie Creek Generating Station",
+      "unit_name": "Unit 3",
+      "country": "United States",
+      "record_id": "L100000103917:plant:owners-data-source",
+      "verdict": "match",
+      "fields": {
+        "Owner(s)": "Interstate Power and Light Co [100%]"
+      },
+      "current": {
+        "Owner(s)": "Interstate Power and Light Co [100%]"
+      },
+      "refs": {
+        "Owners Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "checks": [
+        7
+      ],
+      "researcher_notes": "Owner: open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, the row for plant 1073 Prairie Creek, generator 3. The Entity Name column says 'Interstate Power and Light Co'. This matches the value in the database.",
+      "action": "Leave Owner(s) of the plant as Interstate Power and Light Co [100%]. Add the link below to the Owners Data Source box. Keep the links already there.",
+      "reverified": true,
+      "applies_to_all_units": true,
+      "cluster": "G100000403018"
+    },
+    {
+      "gem_unit_id": "G100001101026",
+      "gem_plant_id": "L100001088855",
+      "plant_name": "Microsoft Osmium Data Center power station",
+      "unit_name": "Unit 1",
+      "country": "United States",
+      "record_id": "L100001088855:G100001101026:backup-power-data-source",
+      "verdict": "match",
+      "fields": {
+        "Backup Power": "yes"
+      },
+      "current": {
+        "Backup Power": "yes"
+      },
+      "refs": {
+        "Backup Power Data Source": [
+          "https://www.iowadnr.gov/media/6245/download?inline"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.iowadnr.gov/media/6245/download?inline",
+          "ok": true,
+          "contains_value": true,
+          "name_found": false
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "checks": [
+        7
+      ],
+      "researcher_notes": "Backup power: open https://www.iowadnr.gov/media/6245/download?inline, page 4. The Iowa Department of Natural Resources Title V permit 24-TV-004 for the Osmium Data Center at 5855 SW Kerry St, West Des Moines lists emission units EU-1 through at least EU-26 as 'Emergency Diesel Generator Engine'. The permit does not use the name Microsoft, but the facility name matches the plant. This matches the value in the database. Page 7 of the same permit lists the fleet as 80 Cummins QSK95-G9 emergency diesel engines, EU-01 to EU-40 and EU-43 to EU-82, rated 4,308 or 4,309 bhp each, about 3.2 MW each and roughly 257 MW together, plus two 1,220 bhp engines, EU-41 and EU-42.",
+      "action": "Leave Backup Power of unit 1 (G100001101026) as yes. It is still correct. Add the link below to the Backup Power Data Source box. Keep the links already there.",
+      "reverified": true
+    },
+    {
+      "gem_unit_id": "G100000403018",
+      "gem_plant_id": "L100000103917",
+      "plant_name": "Prairie Creek Generating Station",
+      "unit_name": "Unit 3",
+      "country": "United States",
+      "record_id": "L100000103917:plant:location-data-source",
+      "verdict": "match",
+      "fields": {
+        "Latitude": "41.9436670",
+        "Longitude": "-91.6386920",
+        "Location accuracy": "exact"
+      },
+      "current": {
+        "Latitude": "41.9436670",
+        "Longitude": "-91.6386920",
+        "Location accuracy": "exact"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "checks": [
+        7
+      ],
+      "researcher_notes": "Location: open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, the row for plant 1073 Prairie Creek, generator 3. The Latitude and Longitude columns say 41.944039 and -91.63917. The database has 41.943667 and -91.638692, which is about 50 meters away on the same plant. The value is still correct. Checked by hand on December 16, 2026: generators 3 and 4 of plant 1073 on the Operating sheet give 41.944039, -91.63917.",
+      "action": "Leave the coordinates and the exact accuracy of this plant as they are. Add the link below to the Location Data Source box. Keep the links already there.",
+      "reverified": true,
+      "applies_to_all_units": true,
+      "cluster": "G100000403018"
     }
   ]
 }

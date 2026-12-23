@@ -108,7 +108,7 @@ Stop and consult the user when:
 
 - `qc_checks.py` fails on a large fraction of the staging dir (suggests a systematic staging error, not isolated mistakes — worth finding the root cause before re-running the fix loop row by row)
 - URL re-verification shows a country's citation base substantially decayed since the batch started (many pre-existing URLs on touched rows now dead) — may warrant broadening the batch rather than patching individual cells
-- The GOGPT Validation Report shows errors outside the co-located/coal-conversion exception that don't resolve with a straightforward fix — may indicate a schema or methodology misunderstanding
+- The GOGPT Validation Report shows errors on gas or oil units, or on a whole plant, that don't resolve with a straightforward fix — may indicate a schema or methodology misunderstanding
 - A reference-merge audit finds a dropped URL that wasn't actually dead — treat as a process error, not a one-off fix, and check the rest of the batch for the same mistake
 
 ---

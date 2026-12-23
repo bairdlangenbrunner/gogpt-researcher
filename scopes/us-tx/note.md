@@ -119,6 +119,15 @@ Dan O'Beirne ruled on 2026-11-24 that Texas air permit numbers are entered in th
 - Queues: ERCOT (the reader in `pull_queues.py`), SPP, MISO, and El Paso Electric by hand from its active queue PDF (three El Paso County gas requests with no GEM plant on 2026-12-10, 3,000 MW, 516.8 MW and 1,033.6 MW). ERCOT request numbers go in Notes, never Other IDs.
 - Registry search by name over-matches retail sites (Walmart and H-E-B standard permit registrations for Enchanted Rock backup fleets show up as "EGUS" entities). A fleet is an add only at the summed nameplate threshold (50 MW).
 
+## Where the date of an earlier status step comes from (built 2026-12-22)
+
+Every undated step in the validation report is looked for in these sources, in this order, before a "not found" question is written. Pre-construction is dated by the day the air permit was applied for, never the day it was issued.
+
+- **The state's gas turbine list**: https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx, sheet "Issued Turbine Air Permits". The Received column holds the application date, and amendments are written in the same cell ("amend 7/12/24" is the one that added Elk Station unit ELK4).
+- **The Central Registry open data** on data.texas.gov: `https://data.texas.gov/resource/<dataset>.json?additional_id_text=<permit number>`, tried in each regional dataset (`9iad-hrn8`, `msah-s2rv`, `t34q-qzi3`, `tzyg-j7q4`, `5eqq-7nad`). `affil_begin_dt` is the day the permit was tied to the site. It is close to the application date (the same at 30 of 34 new sites checked, a little earlier at 4), so it needs a `period_note`. `status_dt` is not a received date.
+- **The ERCOT monthly report**, Project Details tab: the study and agreement date columns date an announced step.
+- The state air permit search at `www2.tceq.texas.gov/airperm/` answers again, but its search page says the page does not exist (tried 2026-12-22), so it is still down for research.
+
 ## Research tips
 
 - Start every plant from its IDs: EIA plant code and generator IDs in Other IDs, ERCOT request number and TCEQ RN in Notes. If any is missing, adding it is in scope (US-only rule: match GEM IDs to EIA-860M, EIP, Sierra Club).

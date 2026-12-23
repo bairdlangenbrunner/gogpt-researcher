@@ -14,7 +14,13 @@
     "mode": "update",
     "counts": {
       "records": 62
-    }
+    },
+    "edits": [
+      {
+        "date": "2026-12-16",
+        "note": "3 validation report answers for items the old report query missed or that were answered under older rules"
+      }
+    ]
   },
   "records": [
     {
@@ -1477,6 +1483,73 @@
       "fields": {},
       "researcher_notes": "Where I looked:\n- The EIA-860 annual files at https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602016.zip for 2016 and https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602017.zip for 2017, in the generator workbook, sheet Operating, plant code 10244, generator T-10. The status column reads OA in 2016 and OS in 2017. OS means out of service and not expected to return to service in the next calendar year.\n- The same workbook for each year from 2018 to 2024, for example https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602024.zip, and the monthly EIA-860M tables for August to October 2026 list T-10 as OS while units T-11, T-12 and T-13 are operating.\n- The mill closed on August 10, 2025, according to news reports, so the unit was already idle years before the mill closed. No report I found speaks about this unit alone.\n- The manual tracks mothballed statuses from 2020 forward, so the 2017 date is for the milestone record only and the status itself does not change.",
       "record_id": "us-oh:G100001093933:qa-validation-12"
+    },
+    {
+      "gem_unit_id": "G100001094920",
+      "gem_plant_id": "L100001083751",
+      "plant_name": "EdgeConneX New Albany North power station",
+      "unit_name": "1",
+      "country": "United States",
+      "record_id": "L100001083751:G100001094920:qa-validation-1",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "fields": {},
+      "question": "When did EdgeConneX file the air permit application for New Albany North, March 2025 or March 2026?",
+      "finding": "The Ohio EPA application for permit A0081397 says March 2025 on its cover page. The file name in the state's document store starts 2026.03.04, and its application number sits just before an application filed April 28, 2026.",
+      "recommendation": "Date the pre-construction step March 2026 if the Ohio EPA eDocument record shows a received date in March 2026. Otherwise use March 2025, the date on the cover.",
+      "refs": {
+        "links": [
+          "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.03.04_EdgeConneX_New_Albany_North_Power_Plant_A0081397_Application_68a64a4c"
+        ]
+      },
+      "researcher_notes": "Where I looked: the application itself at https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.03.04_EdgeConneX_New_Albany_North_Power_Plant_A0081397_Application_68a64a4c (cover page), and the order of nearby Ohio EPA application numbers. The Ohio EPA document portal asks a person to pass a check before it shows the received date, so no script could read it. I searched the application, Ohio EPA's public notices and news for the received date and found no document that states it."
+    },
+    {
+      "gem_unit_id": "G100001094921",
+      "gem_plant_id": "L100001083751",
+      "plant_name": "EdgeConneX New Albany North power station",
+      "unit_name": "2",
+      "country": "United States",
+      "record_id": "L100001083751:G100001094921:qa-validation-1",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "fields": {},
+      "question": "When did EdgeConneX file the air permit application for New Albany North, March 2025 or March 2026?",
+      "finding": "The Ohio EPA application for permit A0081397 says March 2025 on its cover page. The file name in the state's document store starts 2026.03.04, and its application number sits just before an application filed April 28, 2026.",
+      "recommendation": "Date the pre-construction step March 2026 if the Ohio EPA eDocument record shows a received date in March 2026. Otherwise use March 2025, the date on the cover.",
+      "refs": {
+        "links": [
+          "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.03.04_EdgeConneX_New_Albany_North_Power_Plant_A0081397_Application_68a64a4c"
+        ]
+      },
+      "researcher_notes": "Where I looked: the application itself at https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.03.04_EdgeConneX_New_Albany_North_Power_Plant_A0081397_Application_68a64a4c (cover page), and the order of nearby Ohio EPA application numbers. The Ohio EPA document portal asks a person to pass a check before it shows the received date, so no script could read it. I searched the application, Ohio EPA's public notices and news for the received date and found no document that states it."
+    },
+    {
+      "gem_unit_id": "G100001095005",
+      "gem_plant_id": "L100001083797",
+      "plant_name": "Amazon Hilliard Data Center power station",
+      "unit_name": "1",
+      "country": "United States",
+      "record_id": "L100001083797:G100001095005:qa-validation-1",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "fields": {},
+      "question": "Which date should the pre-construction step carry for the Amazon Hilliard generators, and should the unit still be listed as pre-construction?",
+      "finding": "Reports say a permit to install for the generators was first issued in August 2024 and changed in March 2025, so the first application came before August 2024. At the March 19, 2026 hearing, an Ohio EPA division chief said the site 'received permits to allow it to construct, and now it's constructed' and is in operation.",
+      "recommendation": "Do not enter a date from the 2026 draft Title V permit, because it is an operating permit and not the first application. Have a person pull the original permit to install application for P0137314 from the Ohio EPA document portal, and review whether the unit should move to a later status.",
+      "refs": {
+        "links": [
+          "https://sciotovalleyguardian.com/2026/03/11/amazon-data-center-wants-to-run-158-generators-in-a-columbus-suburb-ohio-epa-is-taking-public-comments/",
+          "https://www.nbc4i.com/news/local-news/hilliard/hilliard-residents-concerned-about-amazon-data-center-air-pollution/"
+        ]
+      },
+      "researcher_notes": "Where I looked: the Scioto Valley Guardian article of March 11, 2026 (it says a Title V permit to install was first issued in August 2024 and modified in March 2025); the NBC4 report of the March 19, 2026 hearing (it quotes the Ohio EPA chief of air pollution control saying the facility is constructed and in operation); ABC6, 10TV, Axios and Hoodline coverage; and web searches for the permit number P0137314 and for an Ohio EPA public notice in 2024. The Ohio EPA document portal page (docid 3936276) asks for a human check code, so no script can open it. No document I could open gives the date of the first permit application. I did not find any 2024 news report or public notice."
     }
   ]
 }

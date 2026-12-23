@@ -379,10 +379,10 @@
   {
    "gem_unit_id": "G100000402263",
    "concern_type": "Status",
-   "recommendation": "Check units 8 and 9 against the next EIA-860M table and PJM's deactivation list, and set them back to operating if they are still running. Do not give them the MPH Elwood owner; they stayed with Elwood Energy LLC, whose units 5 to 7 GEM lists under Dairyland Power Cooperative, so confirm and apply that owner instead.",
+   "recommendation": "Delete the operating line from Status Detail and the 2025 retired entry from the timeline on both units, since the researcher never removes either. Leave the owner as it is for now.",
    "refs": {
     "links": [
-     "https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx",
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
      "https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/elwood-revision-8-9.pdf",
      "https://webapps.illinois.gov/EPA/DocumentExplorer/Documents/Index/170002721348?dwdocid=1518071"
     ]
@@ -393,11 +393,18 @@
    "country": "United States",
    "unit_name": "GT8",
    "fields": {},
-   "researcher_notes": "GEM shows GT8 and GT9 as retired with J-POWER USA Development Co Ltd as owner. PJM's May 2025 letter said they would retire on June 1, 2025 if the Hull Street sale closed. The June 2026 letter from MPH Elwood LLC to the Illinois EPA, found in the agency's document library on October 30, 2026, says the sale covered units 1 to 4 only and that units 5 to 9 remained with Elwood Energy LLC. The EIA-860M table for August 2026 lists GT8 and GT9 under plant 69979 as operating, 192 MW each. Dairyland Power Cooperative withdrew the retirement notice for units 5 to 7 on May 6, 2026. No source read for this batch says whether units 8 and 9 were shut down or kept running after June 2025, so both the status and the owner of these two units stay open questions.",
+   "researcher_notes": "EIA's monthly generator tables listed GT8 and GT9 on the Retired sheet, retired June 2025, from the June 2025 table through the February 2026 table. From the March 2026 table on, EIA moved both back to the Operating sheet with the status \"(OS) Out of service and NOT expected to return to service in next calendar year\", first under plant 55199 and from May 2026 under plant 69979, MPH Elwood. To check, open the October 2026 file, go to the Operating sheet and filter Plant ID to 69979; the Status column is column W. The status, retired year and new Status Detail entry are proposed as edits on both units. Who owns the two units is still unclear. EIA reports them under MPH Elwood, LLC, while a June 2026 letter from MPH Elwood LLC to the Illinois EPA says the June 2025 sale covered units 1 to 4 only and Elwood Energy LLC kept units 5 to 9. GEM lists J-POWER USA Development Co Ltd, which matches the letter, so it stays until a source settles this.",
    "record_id": "L100000401554:G100000402263:qa-status-2",
-   "question": "Are units GT8 and GT9 really retired, and who owns them now?",
-   "finding": "A June 2026 letter from MPH Elwood LLC to the Illinois EPA says the company bought units 1 to 4 only, on June 1, 2025, and that units 5 to 9 at 24391 South Patterson Road stayed with Elwood Energy LLC. PJM's May 2025 letter said units 8 and 9 would retire on June 1, 2025 if the Hull Street sale closed, but the sale that closed did not include them. The EIA-860M table for August 2026 still lists both as operating, 192 MW each.",
+   "question": "Should the wrong Status Detail line and the 2025 retired timeline entry be removed from GT8 and GT9?",
+   "finding": "The Status Detail box on GT8 and GT9 says the EIA-860M table for August 2026 lists both units as operating. That is wrong: the table lists them as out of service and not expected to return in the next calendar year, which this batch now stages as mothballed. The status timeline also carries a retired entry for 2025 that a mothballed unit should not have.",
    "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "EIA-860M October 2026 generator table, Operating sheet, plant 69979 MPH Elwood: GT8 and GT9, 192 MW each, Status \"(OS) Out of service and NOT expected to return to service in next calendar year\". The August and September 2026 tables say the same. Checked with url_verifier.py on 2026-12-15."
+    },
     {
      "url": "https://webapps.illinois.gov/EPA/DocumentExplorer/Documents/Index/170002721348?dwdocid=1518071",
      "ok": true,

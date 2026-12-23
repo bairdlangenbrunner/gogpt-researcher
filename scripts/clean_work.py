@@ -24,8 +24,18 @@ Rules:
     bytes or XML parts of a Word, Excel or RTF file. These held no readable words; a harvester
     rerun reads the Office ones properly now (fetch.office_text). They are listed in the
     manifest with kind "not_text" and are never restored.
-  - In the older folders a PDF is deleted only when its web address is recorded, since there is
-    no harvester to rerun there.
+  - In the older folders (agent task folders and old sweeps) there is no harvester to rerun, so a PDF
+    is deleted only when it can be traced (rule widened 2026-12-14):
+      a. its web address is known: the download ledger, a harvest record, a note, log, list or script
+         line naming the file beside an address (line_pairs), or a cited address whose last part is
+         the file's own distinctive name; or
+      b. nothing in the research cites or checked it (Cited: staging, shard part files and their
+         *.urls.jsonl checks, deliverables, existing links, the access ledger) and a download script in
+         its own folder, or one above that names its folder, fetched it (makers). The manifest lists
+         those scripts and the task brief under made_by; copies of them and their small input files go
+         in cleanups/<stamp>_provenance.tar.gz (files that may hold a secret are left out and named).
+    A PDF the research cites or checked with no address tied to it is kept and listed in the .md, and
+    so is one with no address and no download script.
   - Everything else stays: real .txt copies, .json, .md, .csv, logs, spreadsheets, Word files.
   - Before anything is deleted the manifest is written to
     scopes/<tag>/cleanups/<YYYYMMDD_HHMM>.jsonl.gz (committed, outside work/), one line per
@@ -50,8 +60,10 @@ import hashlib
 import json
 import os
 import random
+import re
 import shutil
 import sys
+import tarfile
 import tempfile
 from pathlib import Path
 
@@ -203,7 +215,203 @@ def url_index(tag: str) -> dict[str, tuple[str, str]]:
                     p = str((f.parent / p).resolve().relative_to(REPO)) if (f.parent / p).exists() else p
                 stem = str(Path(p).with_suffix(""))
                 idx.setdefault(stem, (u, src))
+    for stem, hit in line_pairs(tag, roots).items():
+        idx.setdefault(stem, hit)
     return idx
+
+
+def line_pairs(tag: str, roots: list[Path]) -> dict[str, tuple[str, str]]:
+    """Addresses written next to a saved PDF's name on one line of a note, log, list or script
+    (an agent's "saved X.pdf from https://..." line, a CSV of name and address). Path stem -> (url, file)."""
+    by_name: dict[str, list[Path]] = {}
+    for root in cache_roots(tag):
+        for p in root.rglob("*"):
+            if p.suffix.lower() == ".pdf" and p.is_file():
+                by_name.setdefault(p.name.lower(), []).append(p)
+    out: dict[str, tuple[str, str]] = {}
+    if not by_name:
+        return out
+    for root in roots:
+        if not root.exists():
+            continue
+        for f in root.rglob("*"):
+            if f.suffix.lower() not in LINE_SCAN_EXTS or not f.is_file() or is_text_copy(f):
+                continue
+            try:
+                if f.stat().st_size > 50_000_000:
+                    continue
+                text = f.read_text(errors="replace")
+            except OSError:
+                continue
+            if "http" not in text or ".pdf" not in text.lower():
+                continue
+            src = str(f.relative_to(REPO))
+            for line in text.splitlines():
+                if "http" not in line:
+                    continue
+                urls = [_norm(u) for u in URL_RE.findall(line)]
+                for name in PDF_NAME_RE.findall(line):
+                    cands = by_name.get(name.lower()) or []
+                    near = [c for c in cands if f.parent in c.parents]
+                    pick = near if len(near) == 1 else (cands if len(cands) == 1 else [])
+                    if len(pick) != 1:
+                        continue
+                    same = [u for u in urls if _url_name(u) == name.lower()]
+                    u = same[0] if len(same) == 1 else (urls[0] if len(urls) == 1 else None)
+                    if u:
+                        out.setdefault(str(pick[0].relative_to(REPO).with_suffix("")), (u, src))
+    return out
+
+
+URL_RE = re.compile(r"https?://[^\s\"'<>\\)\]|,`]+")
+PDF_NAME_RE = re.compile(r"[A-Za-z0-9_.%\-]+\.pdf\b", re.I)
+LINE_SCAN_EXTS = {".md", ".csv", ".tsv", ".log", ".txt", ".py", ".sh", ".json", ".jsonl"}
+CITED_SUBDIRS = ("staging", "shards", "deliverables")
+PROV_MAX_BYTES = 5_000_000
+SECRET_RE = re.compile(r"(?i)(cookie|authorization|bearer|api[_-]?key|secret|passw(or)?d|token)[\"']?\s*[:=]")
+
+
+def _norm(u: str) -> str:
+    return u.split("#")[0].rstrip(".,;:'\"").rstrip("/")
+
+
+def _url_name(u: str) -> str:
+    from urllib.parse import unquote, urlparse
+    return unquote(urlparse(u).path.rsplit("/", 1)[-1]).lower()
+
+
+def distinctive(name: str) -> bool:
+    """A file name specific enough to tie a cache file to a cited address by name alone."""
+    stem = name.rsplit(".", 1)[0]
+    return len(stem) >= 6 and any(c.isdigit() for c in stem)
+
+
+def is_text_copy(p: Path) -> bool:
+    """A .txt that is the extracted text of a document beside it (not a note or a list)."""
+    if p.suffix.lower() != ".txt":
+        return False
+    bare = p.parent / p.name[:-4]
+    return bare.exists() or any(q != p and q.stem == p.stem for q in p.parent.glob(p.stem + ".*"))
+
+
+class Cited:
+    """Every address the research cites or checked for a scope: staged records, shard part files and
+    their url-check logs (shards/**/*.urls.jsonl), deliverables, existing links and the access ledger."""
+
+    def __init__(self, tag: str):
+        self.urls: dict[str, str] = {}                  # normalized address -> file citing it
+        self.by_name: dict[str, tuple[str | None, str]] = {}   # url file name -> (address, or None if several, file)
+        self.tokens: dict[str, str] = {}                # long number in a cited address -> file citing it
+        files: list[Path] = []
+        for b in sorted((REPO / "batches").glob(f"{tag}*")):
+            for sub in CITED_SUBDIRS:
+                if (b / sub).is_dir():
+                    files += [f for f in (b / sub).rglob("*") if f.suffix.lower() in (".json", ".jsonl", ".md", ".csv")]
+            files += sorted(b.glob("existing_links.*"))
+        files += [f for f in (REPO / "scopes" / tag).glob("access_ledger.json")]
+        for f in files:
+            try:
+                if not f.is_file() or f.stat().st_size > 200_000_000:
+                    continue
+                text = f.read_text(errors="replace")
+            except OSError:
+                continue
+            src = str(f.relative_to(REPO))
+            for u in URL_RE.findall(text):
+                u = _norm(u)
+                self.urls.setdefault(u, src)
+                n = _url_name(u)
+                if n:
+                    old = self.by_name.get(n)
+                    if old is None:
+                        self.by_name[n] = (u, src)
+                    elif old[0] and _norm(old[0]) != u:
+                        self.by_name[n] = (None, old[1])
+                for t in re.findall(r"\d{5,}", u.split("://", 1)[-1].split("/", 1)[-1]):
+                    self.tokens.setdefault(t, src)
+
+    def match(self, p: Path, url: str | None) -> tuple[bool, str | None, str | None]:
+        """(cited, address found by name or None, file that cites it) for a cache file."""
+        name = p.name.lower()
+        if url and _norm(url) in self.urls:
+            return True, None, self.urls[_norm(url)]
+        hit = self.by_name.get(name)
+        if hit:
+            return True, (hit[0] if hit[0] and distinctive(name) else None), hit[1]
+        for t in re.findall(r"\d{5,}", p.stem):
+            if t in self.tokens:
+                return True, None, self.tokens[t]
+        return False, None, None
+
+
+def task_root(p: Path) -> Path | None:
+    """The agent task folder an older-cache file sits in: batches/<b>/work_scope/<task>/ or work/sweep_<x>/."""
+    rel = p.relative_to(REPO).parts
+    if rel[0] == "batches" and len(rel) > 4:
+        return REPO.joinpath(*rel[:4])
+    if rel[0] == "work" and len(rel) > 2:
+        return REPO.joinpath(*rel[:2])
+    return None
+
+
+DOWNLOADER_RE = re.compile(r"\bcurl\b|\bwget\b|requests\.(get|post|Session)|urlretrieve|urlopen|httpx|fetch_page|save_url|fetch\.py")
+
+
+def downloader(f: Path) -> bool:
+    try:
+        return bool(DOWNLOADER_RE.search(f.read_text(errors="replace")))
+    except OSError:
+        return False
+
+
+def writes_into(script: Path, p: Path) -> bool:
+    """A script can have saved p: it sits in p's own folder, or it names each folder between its own and p's
+    (a script one level up that writes into "temple/" says "temple"). Without this, a script for one city's
+    portal would be credited with another city's files saved beside it."""
+    below = p.parent.relative_to(script.parent).parts
+    if not below:
+        return True
+    try:
+        text = script.read_text(errors="replace")
+    except OSError:
+        return False
+    return all(len(part) >= 3 and re.search(r"(?<![\w-])" + re.escape(part) + r"(?![\w-])", text) for part in below)
+
+
+def makers(p: Path) -> list[Path]:
+    """What an older-cache file with no recorded address is traced back to: the download scripts (a .py or .sh
+    that calls curl, wget, requests, fetch.py and the like) in its folder, or in a folder above it when the
+    script names the folders below (writes_into), up to its task folder, plus that task's BRIEF.md. Empty when no download script is there: a brief alone does not say
+    where a file came from, and an OCR or parsing script does not either."""
+    top = task_root(p)
+    if top is None:
+        return []
+    scripts, briefs, d = [], [], p.parent
+    while True:
+        for f in sorted(d.iterdir()):
+            if not f.is_file():
+                continue
+            if f.suffix in (".py", ".sh") and downloader(f) and writes_into(f, p):
+                scripts.append(f)
+            elif f.name.upper().startswith(("BRIEF", "README")) and f.suffix == ".md":
+                briefs.append(f)
+        if d == top or d == REPO:
+            break
+        d = d.parent
+    return scripts + briefs if scripts else []
+
+
+def provenance_files(maker_list: list[Path]) -> set[Path]:
+    """Makers plus the small task inputs beside them (job lists, API answers a script read), for the
+    committed provenance bundle. Text copies and cached documents are left out."""
+    out: set[Path] = set()
+    for m in maker_list:
+        out.add(m)
+        for f in m.parent.iterdir():
+            if (f.is_file() and f.suffix.lower() in (".json", ".jsonl", ".csv", ".md", ".txt")
+                    and not is_text_copy(f) and f.stat().st_size <= PROV_MAX_BYTES):
+                out.add(f)
+    return out
 
 
 def is_pdf(p: Path) -> bool:
@@ -257,19 +465,37 @@ def clean(tag: str, dry: bool) -> None:
                 txt = text_copy(p)
                 if not (txt.exists() and txt.stat().st_size > 0) or not_text(txt):
                     kept_no_text += 1
-    kept_old_no_url = 0
+    cited = Cited(tag)
+    kept_cited_no_url: list[tuple[str, str]] = []   # cited or checked by the research, address not tied to the file
+    kept_no_maker = 0
+    prov: set[Path] = set()
     for p, txt in candidates(tag):
         rel = p.relative_to(REPO)
         st = p.stat()
         u = idx.get(str(rel.with_suffix("")))
+        is_cited, named_url, cited_in = cited.match(p, u[0] if u else None)
+        if not u and named_url:
+            u = (named_url, cited_in)       # the cited address carries this file's own name
+        made_by: list[Path] = []
         if rel.parts[0] != "scopes" and not u:
-            kept_old_no_url += 1      # an older folder has no harvester to rerun: keep what cannot be fetched again
-            continue
+            # An older folder has no harvester to rerun. A file the research cites is kept until its
+            # address is found. An uncited one goes only when the scripts or brief that fetched it are
+            # on disk: they are copied into the committed provenance bundle, with its sha256 and kept text.
+            if is_cited:
+                kept_cited_no_url.append((str(rel), cited_in or ""))
+                continue
+            made_by = makers(p)
+            if not made_by:
+                kept_no_maker += 1
+                continue
+            prov |= provenance_files(made_by)
         rows.append({
             "path": str(rel), "bytes": st.st_size,
             "sha256": None if dry else sha256(p),
             "modified": dt.datetime.fromtimestamp(st.st_mtime).isoformat(timespec="seconds"),
             "url": u[0] if u else None, "url_from": u[1] if u else None,
+            "cited": is_cited, "cited_in": cited_in,
+            "made_by": [str(m.relative_to(REPO)) for m in made_by] or None,
             "route": route_for(tag, rel, bodies), "text_kept": str(txt.relative_to(REPO)),
         })
         total += st.st_size
@@ -288,17 +514,38 @@ def clean(tag: str, dry: bool) -> None:
     with_url = sum(1 for r in rows if r["url"])
     print(f"{tag}: {n_pdf} PDFs with a text copy, {(total - junk_bytes) / 1e9:.2f} GB; "
           f"{len(rows) - n_pdf} text copies that are not text, {junk_bytes / 1e9:.2f} GB; web address known for {with_url}; "
-          f"{kept_no_text} PDFs without a usable text copy are kept; {kept_old_no_url} PDFs in older folders with no "
-          "recorded address are kept; folders: "
+          f"{kept_no_text} PDFs without a usable text copy are kept; in older folders, "
+          f"{sum(1 for r in rows if r.get('made_by'))} uncited PDFs with no address go, traced to the scripts or brief "
+          f"that fetched them ({len(prov)} files, {sum(f.stat().st_size for f in prov) / 1e6:.1f} MB, go in the provenance "
+          f"bundle), {len(kept_cited_no_url)} PDFs the research cites or checked are kept until their address is found, "
+          f"{kept_no_maker} PDFs with no address and no script or brief are kept; folders: "
           + ", ".join(str(r.relative_to(REPO)) for r in roots))
     if dry or not rows:
         return
     out_dir = REPO / "scopes" / tag / "cleanups"
     out_dir.mkdir(parents=True, exist_ok=True)
     man = out_dir / f"{stamp}.jsonl.gz"
+    bundle = out_dir / f"{stamp}_provenance.tar.gz"
+    skipped_secret: list[str] = []
+    if prov:
+        with tarfile.open(bundle, "w:gz") as tf:
+            for f in sorted(prov):
+                try:
+                    if SECRET_RE.search(f.read_text(errors="replace")):
+                        skipped_secret.append(str(f.relative_to(REPO)))
+                        continue
+                except OSError:
+                    continue
+                tf.add(f, arcname=str(f.relative_to(REPO)))
+        for r in rows:
+            if r.get("made_by"):
+                r["provenance"] = bundle.name
     with gzip.open(man, "wt") as f:
         f.write(json.dumps({"scope": tag, "cleaned": stamp,
-                            "rule": "PDFs with a non-empty .txt copy (text copies kept), and .txt copies that are not text",
+                            "rule": "PDFs with a non-empty .txt copy (text copies kept), and .txt copies that are not text; "
+                                    "in older folders only PDFs with a known address, or uncited PDFs traced to the "
+                                    "scripts or brief that fetched them (copied into the provenance bundle)",
+                            "provenance": bundle.name if prov else None, "not_bundled_may_hold_secret": skipped_secret,
                             "folders": [str(r.relative_to(REPO)) for r in roots],
                             "files": len(rows), "bytes": total, "with_url": with_url}) + "\n")
         for r in rows:
@@ -317,8 +564,23 @@ def clean(tag: str, dry: bool) -> None:
         lines += [f"Also deleted {n_junk} text copies that held no text ({junk_bytes / 1e9:.2f} GB): recordings, images and the raw "
                   "parts of Word, Excel or RTF files. They are not restored; a harvester rerun reads the Word, Excel and RTF "
                   "files properly.", ""]
-    lines += [f"{kept_no_text} PDFs had no usable text copy and were kept. {kept_old_no_url} PDFs in the older folders "
-              "had no recorded web address and were kept, since no harvester can fetch them again.", "", "## By route", ""]
+    n_traced = sum(1 for r in rows if r.get("made_by"))
+    if n_traced:
+        lines += [f"{n_traced} of the deleted PDFs had no recorded web address. None is cited or checked anywhere in the "
+                  "research. Each one's text copy, sha256 and the scripts or brief that fetched it are kept: the manifest lists "
+                  f"them per file under made_by, and copies of those scripts, briefs and their small input files are in "
+                  f"{bundle.name} in this folder.", ""]
+        if skipped_secret:
+            lines += ["These files were left out of the bundle because they may hold a cookie, key or password: "
+                      + ", ".join(skipped_secret) + ".", ""]
+    lines += [f"{kept_no_text} PDFs had no usable text copy and were kept. {len(kept_cited_no_url)} PDFs in the older folders "
+              "are cited or checked by the research but have no recorded web address, so they were kept until it is found. "
+              f"{kept_no_maker} more had no address and no script or brief beside them, and were kept.", ""]
+    if kept_cited_no_url:
+        lines += ["## Cited or checked, address not found", ""]
+        lines += [f"- {path} (named in {src})" for path, src in kept_cited_no_url[:500]]
+        lines.append("")
+    lines += ["## By route", ""]
     for route, rs in sorted(by_route.items()):
         n_url = sum(1 for r in rs if r["url"])
         lines.append(f"- {route}: {len(rs)} files, {sum(r['bytes'] for r in rs) / 1e9:.2f} GB, web address known for {n_url}")
@@ -353,7 +615,9 @@ def restore(tag: str, match: str | None) -> None:
                 continue
             if not r.get("url"):
                 miss += 1
-                print(f"no web address recorded, rerun its route: {r['path']} ({r['route']})")
+                how = (f"made by {', '.join(r['made_by'])} (copies in cleanups/{r.get('provenance')})"
+                       if r.get("made_by") else f"rerun its route: {r['route']}")
+                print(f"no web address recorded: {r['path']}; text kept at {r.get('text_kept')}; {how}")
                 continue
             try:
                 download(r["url"], dest, timeout=120)

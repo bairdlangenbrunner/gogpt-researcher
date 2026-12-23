@@ -14,7 +14,21 @@
     "mode": "update",
     "counts": {
       "records": 84
-    }
+    },
+    "edits": [
+      {
+        "date": "2026-12-17",
+        "note": "Withdrew the Red Hawk GT construction date question; the dated steps now stand as an edit with check 7."
+      },
+      {
+        "date": "2026-12-17",
+        "note": "Added a question on the count of older Caterpillar 3516C engines at the new Iron Mountain Phoenix plant."
+      },
+      {
+        "date": "2026-12-22",
+        "note": "0 questions removed because the date was found, 0 cut down to the part still open, 0 marked as the answer for a step no source dates"
+      }
+    ]
   },
   "records": [
     {
@@ -830,7 +844,7 @@
       "irp": true
     },
     {
-      "gem_unit_id": "G100000402405",
+      "gem_unit_id": "G100000401949",
       "concern_type": "other",
       "question": "Should the Gila Bend plant stay announced at 845 MW when the federal EIA table lists it as cancelled or postponed at 900 MW?",
       "finding": "The October 2026 EIA table lists the plant on its Canceled or Postponed sheet with three 170 MW turbines and one 390 MW steam unit, 900 MW in all. The commission extended the siting certificate to 2032 in September 2025, and the company says it plans to build.",
@@ -847,10 +861,11 @@
       "country": "United States",
       "fields": {},
       "researcher_notes": "Where I looked:\n- EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, plant 55507, Canceled or Postponed sheet: generators 1 to 3 are 170 MW each and generator 4 is 390 MW.\n- KJZZ at https://www.kjzz.org/politics/2025-09-17/regulators-green-light-power-plant-near-gila-bend-first-approved-in-2001-critics-say-thats-a-problem quotes the company attorney saying it plans to build.\n- The Western Resource Advocates statement at https://westernresourceadvocates.org/news/acc-reauthorizes-environmental-certificate-for-large-new-gas-plant-without-community-input/ gives 845 MW.",
-      "record_id": "L100000402405:G100000402405:qa-other-1"
+      "record_id": "L100000402405:G100000401949:qa-other-1",
+      "unit_name": "CC_set"
     },
     {
-      "gem_unit_id": "G100000402405",
+      "gem_unit_id": "G100000401949",
       "concern_type": "validation",
       "checks": [
         7
@@ -869,7 +884,8 @@
       "country": "United States",
       "fields": {},
       "researcher_notes": "Where I looked:\n- The commission agenda at https://azcc.granicus.com/DocumentViewer.php?file=azcc_637c0b5f050a01cd4a3b78f8b7bfee67.pdf&view=1 lists both dockets.\n- KJZZ at https://www.kjzz.org/politics/2025-09-17/regulators-green-light-power-plant-near-gila-bend-first-approved-in-2001-critics-say-thats-a-problem says the certificate was first approved in 2001.",
-      "record_id": "L100000402405:G100000402405:qa-validation-2"
+      "record_id": "L100000402405:G100000401949:qa-validation-2",
+      "unit_name": "CC_set"
     },
     {
       "gem_unit_id": "G100001094249",
@@ -983,29 +999,6 @@
         10,
         39
       ]
-    },
-    {
-      "gem_unit_id": "G100001055734",
-      "concern_type": "validation",
-      "checks": [
-        7
-      ],
-      "question": "Is there a dated start of construction for the Red Hawk GT unit?",
-      "finding": "I searched APS's project page, the EIA-860M tables and news. The EIA table for October 2026 says the unit is more than 50 percent complete, but no document gives the month work began.",
-      "recommendation": "Leave the construction step undated for now. Ask APS or check the Maricopa County air permit file for a start of work date.",
-      "refs": {
-        "links": [
-          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
-          "https://www.aps.com/en/About/Construction-and-Power-Line-Siting/Reliability-upgrades/Redhawk-Expansion-Project"
-        ]
-      },
-      "gem_plant_id": "L100000401711",
-      "plant_name": "Red Hawk power station",
-      "country": "United States",
-      "unit_name": "GT",
-      "fields": {},
-      "researcher_notes": "Looked at https://www.aps.com/en/About/Construction-and-Power-Line-Siting/Reliability-upgrades/Redhawk-Expansion-Project (says 'we expect construction to begin in 2026' pending the air permit) and https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx. Searched news for a groundbreaking and found none. The Maricopa County permit application link in the database is dead and no replacement or saved copy was found. Also: the EIA table lists 8 x 49.0 = 392 MW, GEM has 396.8 MW and APS says up to 397 MW, so GEM's figure matches APS.",
-      "record_id": "L100000401711:G100001055734:qa-validation-1"
     },
     {
       "gem_unit_id": "G100001055734",
@@ -1903,6 +1896,44 @@
       "country": "United States",
       "fields": {},
       "record_id": "us-az:plant:qa-existence-2"
+    },
+    {
+      "gem_plant_id": "",
+      "plant_name": "Iron Mountain Phoenix Data Center power station",
+      "country": "United States",
+      "concern_type": "Capacity (MW)",
+      "question": "How many older Caterpillar 3516C generators does Iron Mountain Phoenix have, 4 or 20?",
+      "finding": "The equipment list on the permit's last page shows 20 older 3516C engines, 8 from 2009, 8 from 2010 and 4 from 2016; condition 2 says 8 across all years, which would leave 4. The permit's 62.1 ton NOx cap for all engines adds up only with 20: 62.0 tons with 20 and 47.6 tons with 4.",
+      "recommendation": "Enter 20 engines on unit row 6, 2 megawatts each, 40 megawatts in all. If a newer Maricopa County permit P0008382 turns up with a different count, use that count instead.",
+      "researcher_notes": "The permit disagrees with itself on the count, and the equipment list is right. Its last page lists the Caterpillar 3516C engines by model year with a count for each: 8 from 2009, 8 from 2010 and 4 from 2016, 20 in all, plus the 4 from 2018 in row 4. Condition 2 on page 1 says 8 units for all model years together, but that matches the 3516B line just above it and is likely a copying slip. The NOx cap shows it. Condition 1 caps all engines together at 62.1 tons a year. Each engine's hourly NOx rate in condition 1.c, times the 45 testing hours a year in condition 2 (32 for the 22 new MTU engines), adds up to 62.0 tons with 20 older 3516C engines and only 47.6 tons with 4. The same sum gives 34.9 tons for the engines installed from 2019 on, which matches that group's 35.0 ton cap. The 2,000 kilowatt rating is a fit from the permit's 2,979 and 3,004 horsepower to Caterpillar's 3516C ratings. The permit application and the county's technical write-up filed with the draft both have saved copies of October 14, 2021 at web.archive.org, but the Internet Archive returned not found for every saved copy on 2026-12-17, including the permit that opened on 2026-12-01. A web search found no newer permit.",
+      "fields": {},
+      "refs": {
+        "links": [
+          "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF",
+          "https://www.cat.com/en_US/products/new/power-systems/electric-power/diesel-generator-sets/1000028912.html"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "A saved copy of October 14, 2021 of the Maricopa County Air Quality Department draft permit revision for Iron Mountain Data Centers, LLC, facility F002655, permit P0008382, at 615 North 48th Street, Phoenix. The equipment list on the last page (page 6 of the permit conditions) gives every emergency engine by model, horsepower, model year and quantity. Condition 1 lists the 14 engines installed in 2019 and 2021 and the 22 MTU DS3000 G94S engines added by the revision. The verifier passed on Iron Mountain Data Centers, 615 N 48TH, MTU DS3000 and 22 units."
+        },
+        {
+          "url": "https://www.cat.com/en_US/products/new/power-systems/electric-power/diesel-generator-sets/1000028912.html",
+          "ok": true,
+          "contains_value": true,
+          "name_found": false,
+          "note": "Caterpillar's product page for the 3516C 60 Hz diesel generator set, standby rating 2500/2250/2000 ekW. The verifier passed on 3516C and 2500 on 2026-12-17. The page gives the rating range, not horsepower, so which rating fits the permit's horsepower is a judgment."
+        }
+      ],
+      "proposed_value": {
+        "Number Of Engines": "20"
+      },
+      "record_id": "us-az:new:iron-mountain-phoenix-data-center-power-station:qa-engine-count-1",
+      "source_task": "capacity-followup"
     }
   ]
 }

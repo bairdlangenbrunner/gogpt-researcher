@@ -74,11 +74,12 @@ FOSSIL = GAS | OIL
 
 # EIA status codes to GEM status groups (lifecycle_rules.md vocabulary). The
 # first entry is the reading; the whole set is what GEM may say without it
-# counting as a difference (standby can be operating or mothballed, out of
-# service can be mothballed or retired, EIA's canceled-or-postponed sheet
-# covers both cancelled and shelved).
+# counting as a difference (standby can be operating or mothballed, EIA's
+# canceled-or-postponed sheet covers both cancelled and shelved). Out of service
+# (OS) is mothballed only: a unit GEM calls retired while EIA still lists it as
+# OS on the Operating sheet is a difference (Baird 2026-12-15, Elwood GT8, GT9).
 EIA_GROUP = {"OP": ["operating"], "SB": ["operating", "mothballed"], "OA": ["operating"],
-             "OS": ["mothballed", "retired"],
+             "OS": ["mothballed"],
              "P": ["announced"], "L": ["pre-construction"], "T": ["pre-construction"],
              "U": ["construction"], "V": ["construction"], "TS": ["construction"],
              "RE": ["retired"], "CN": ["cancelled"]}

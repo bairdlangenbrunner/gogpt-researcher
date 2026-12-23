@@ -14,7 +14,13 @@
     "mode": "update",
     "counts": {
       "records": 100
-    }
+    },
+    "edits": [
+      {
+        "date": "2026-12-22",
+        "note": "1 questions removed because the date was found, 1 cut down to the part still open, 1 marked as the answer for a step no source dates"
+      }
+    ]
   },
   "records": [
     {
@@ -392,7 +398,8 @@
       "fields": {},
       "researcher_notes": "Where I looked: the plan at https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d, Table 7.1 on PDF page 52 (a 230 MW combustion turbine size) and the four portfolio tables. The only combustion turbine in a portfolio is in 2046, which is power station 3.",
       "record_id": "L100001083561:G100001094560:qa-validation-2",
-      "irp": true
+      "irp": true,
+      "timeline_step": "announced"
     },
     {
       "gem_unit_id": "G100001073510",
@@ -551,16 +558,16 @@
       "checks": [
         7
       ],
-      "question": "Which documents give dates for the undated status steps and Backup Power?",
-      "finding": "I searched the Venture Global facility page, a trade article from October 2026 and a web search for the expansion. None gave a month for the pre-construction or construction steps, or a Backup Power statement.",
-      "recommendation": "Leave the status steps and Backup Power as they are. Search the federal docket CP17-66 notices of construction start by hand.",
+      "question": "Is there a document that states Backup Power for Plaquemines Phase II?",
+      "finding": "I searched the company facility page, a trade article from October 2026 and the web, and found no Backup Power statement. The dates of the undated status steps have since been found and are on their own cards.",
+      "recommendation": "Leave Backup Power as it is.",
       "refs": {},
       "gem_plant_id": "L100001063717",
       "plant_name": "Plaquemines LNG Terminal power station",
       "country": "United States",
       "unit_name": "Phase II",
       "fields": {},
-      "researcher_notes": "Louisiana air permit documents for the terminal are at https://edms.deq.louisiana.gov/app/doc/view?doc=15330350 but the checker could not read the scanned text, and I did not read them in full. The City is Port Sulphur according to the permit index address 20200 Hwy 23 Port Sulphur, but I could not verify that on a page.",
+      "researcher_notes": "The date of the missing step was found on December 22, 2026 and is on the card for that step. The search notes below are from the first pass.\n\nLouisiana air permit documents for the terminal are at https://edms.deq.louisiana.gov/app/doc/view?doc=15330350 but the checker could not read the scanned text, and I did not read them in full. The City is Port Sulphur according to the permit index address 20200 Hwy 23 Port Sulphur, but I could not verify that on a page.",
       "record_id": "L100001063717:G100001073246:qa-validation-2"
     },
     {
@@ -1588,32 +1595,6 @@
       "fields": {},
       "researcher_notes": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet, Plant ID 1391, Generator ID 1A, Energy Source Code OG.",
       "record_id": "L100000407424:G100000409599:qa-scope-3"
-    },
-    {
-      "gem_unit_id": "G100000402842",
-      "concern_type": "validation",
-      "checks": [
-        7
-      ],
-      "question": "Is there a dated document for when Louisiana 2 units 10, 11 and 12 were mothballed?",
-      "finding": "I searched the web, the EIA table for October 2026 and Entergy's fossil portfolio sheet. The sheet, saved at https://web.archive.org/web/20240808175437/https://www.entergy.com/userfiles/content/operations_information/Utility_Fossil_and_Renewable_Portfolio.pdf (Unit Role column, LA Station 2 units 10, 11 and 12), lists all three as Reserve, which it defines as 'Units presently are non-operational', with no date. The EIA table shows standby status and no date.",
-      "recommendation": "Leave the mothballed step undated for now. Ask Entergy Louisiana or check the commission's deactivation filings for the date.",
-      "refs": {
-        "links": [
-          "https://web.archive.org/web/20240808175437/https://www.entergy.com/userfiles/content/operations_information/Utility_Fossil_and_Renewable_Portfolio.pdf"
-        ]
-      },
-      "sibling_unit_ids": [
-        "G100000402843",
-        "G100000402844"
-      ],
-      "gem_plant_id": "L100000401914",
-      "plant_name": "Louisiana 2 power station",
-      "country": "United States",
-      "unit_name": "10",
-      "fields": {},
-      "researcher_notes": "I looked at the EIA table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, the Entergy portfolio sheet and a general web search. Nothing gave a month or year. The same search found no document stating Backup Power for these units. The EIA standby label is a status, not a statement that the units are backup power at a data center, so Backup Power stays no with no source.",
-      "record_id": "L100000401914:G100000402842:qa-validation-1"
     },
     {
       "gem_unit_id": "G100000403826",

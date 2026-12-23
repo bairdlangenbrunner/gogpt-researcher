@@ -157,9 +157,9 @@ from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from build_review_package import (_split_urls, additive_value, inline_value,  # noqa: E402
+from build_review_package import (_split_urls, additive_value, note_id_lines, entity_to_create, inline_value,  # noqa: E402
                                   ref_col_for, validated_tier, value_cols_for)
-from geo import distance_m, fmt5, parse_coord, pin_link, pin_point, valid_point  # noqa: E402
+from geo import MAPS_URL, distance_m, fmt5, parse_coord, pin_is_source, pin_link, pin_point, valid_point  # noqa: E402
 from paths import gogpt_scoped_csv  # noqa: E402
 from schema_constants import (ADDITIVE_TEXT_COLUMNS, EVIDENCE_KEY, IDENTITY_COLUMNS, INLINE_SOURCE_COLUMNS,  # noqa: E402
                               LOCATION_METHODS, RESEARCH_FIELDS, is_data_source_column,
@@ -429,6 +429,12 @@ def link_phrase(n: int) -> str:
     return "the link below" if n == 1 else f"the {n} links below"
 
 
+def note_lines_phrase(value):
+    """How an action names a Notes entry of several lines (Baird 2026-12-23: each number on its own line)."""
+    lines = [ln.strip() for ln in note_id_lines(str(value)).split("\n") if ln.strip()]
+    return str(value) if len(lines) < 2 else "these lines, each on its own line: " + "; ".join(lines)
+
+
 def build_action(kind, field, value, current, target, ref_col, n_urls,
                  each_unit=False, additive=False, inline=False):
     # Status Detail values often end in a period; drop it so the sentence
@@ -448,6 +454,8 @@ def build_action(kind, field, value, current, target, ref_col, n_urls,
                 "not add them to the Status Data Source box.\n\n" + str(value).strip())
     value = str(value).rstrip(". ") if value is not None else value
     current = str(current).rstrip(". ") if current else current
+    if field == "Notes" and kind != "reverified" and value:
+        value = note_lines_phrase(value)
     if kind == "reverified":
         s = f"Leave {field} of {target} as {value}. It is still correct."
     elif kind == "fill":
@@ -460,6 +468,9 @@ def build_action(kind, field, value, current, target, ref_col, n_urls,
              "word for word.")
     else:
         s = f"Set {field} of {target} to {value}. It now says {current}."
+        if field == "Status":
+            # a status is a row on the timeline: the older rows stay (Baird 2026-12-22)
+            s = status_change_action(target, value, current)
     if inline:
         # Status Detail carries its own link (Baird 2026-10-08)
         s += (" The source link is part of this text. Do not add it to the "
@@ -482,6 +493,29 @@ def build_action(kind, field, value, current, target, ref_col, n_urls,
         s += (" There is no link to add. The note explains how this status "
               "was worked out.")
     return s
+
+
+def status_change_action(target, value, current):
+    """A new status is a new row on top of the older ones, never a replacement (Baird 2026-12-22,
+    after the Enchanted Rock El Paso card read as if construction replaced pre-construction).
+    A correction backward (construction to pre-construction) is not a new step and says so."""
+    ladder = ["announced", "pre-construction", "construction", "operating", "mothballed", "retired"]
+    new, old = str(value).strip().lower(), str(current).strip().lower()
+    forward = (new in ladder and old in ladder and ladder.index(new) > ladder.index(old)) or (
+        new in ("shelved", "cancelled") and old in ladder[:3])
+    if not forward:
+        return f"Set Status of {target} to {value}. It now says {current}."
+    return (f"Add a new {value} row to the Milestone Timeline of {target}. The status is now "
+            f"{current}. Keep the {current} row and every other older row.")
+
+
+def step_action(steps):
+    """What to do with one or more dated steps ("construction, May 2025"): date the row the
+    timeline already has, or add one."""
+    return (f"In the unit's Milestone Timeline, enter this dated step: {steps}. If the timeline "
+            "already has a row for that step with no date, open that row and fill in the date. "
+            "If it has no such row, add one. Put the link in the entry's source. Keep every "
+            "other row as it is.")
 
 
 def split_status_detail(rec):
@@ -509,8 +543,7 @@ def split_status_detail(rec):
         "researcher_notes": " ".join(
             [m.get("note", "") for m in ms if m.get("note")]
             + [f"The date is in {u}." for u in dict.fromkeys(srcs)]) or rec.get("researcher_notes", ""),
-        "action": (f"In the unit's Milestone Timeline, add this dated step: {steps}. "
-                   "Put the link in the entry's source."),
+        "action": step_action(steps),
     })
     detail = {k: v for k, v in rec.items() if k != "milestones"}
     checks = [c for c in rec.get("checks") or [] if c != 7]
@@ -519,6 +552,123 @@ def split_status_detail(rec):
     else:
         detail.pop("checks", None)
     return [detail, timeline]
+
+
+def _milestone_slug(status) -> str:
+    return re.sub(r"[^a-z0-9]+", "-", ws(status).lower()).strip("-") or "step"
+
+
+def split_milestone_cards(records):
+    """One review card per status step (Baird 2026-12-15, after Cazador del Sol showed its
+    announced and pre-construction dates on one Status card). Each dated step of a unit ends up
+    on exactly one record:
+
+    - a Status record keeps the step for the status it proposes;
+    - a record that holds only milestone entries keeps its first step that no other card shows
+      on the same date; the rest move;
+    - a step that moves goes to the record that already holds that status for the unit when the
+      date is the same (its sources, verifications and note join), else to a new record
+      `<plant>:<unit>:milestone-<status>` with that step's date, sources, verifications and note;
+    - a milestone-only record left with no step of its own is dropped (its steps are on the
+      cards that hold them).
+
+    Records with `units` (adds) are left alone: an add is one decision. Returns (records,
+    changes), one line per change for the caller to print. Every kept record keeps its
+    record_id, so review decisions keep their keys; a step moved to a new record starts
+    undecided."""
+    out, changes = list(records), []
+
+    def unit_key(r):
+        return ws(r.get("gem_unit_id")) or ws(r.get("gem_plant_id")) or ws(r.get("record_id"))
+
+    def st_of(m):
+        return ws(m.get("status")).lower()
+
+    vmap = {}        # url -> a verification of it from any record, so a moved step keeps its proof
+    for r in out:
+        for v in r.get("verifications") or []:
+            if isinstance(v, dict) and v.get("url") and v["url"] not in vmap:
+                vmap[v["url"]] = v
+    status_recs = [r for r in out if not r.get("units") and r.get("milestones")
+                   and "Status" in (r.get("fields") or {})]
+    step_recs = [r for r in out if not r.get("units") and r.get("milestones") and not (r.get("fields") or {})]
+    holders = {}     # (unit, status) -> (record, milestone) that shows the step
+    for r in status_recs:
+        st = ws(r["fields"]["Status"]).lower()
+        for m in r["milestones"]:
+            if st_of(m) == st:
+                holders.setdefault((unit_key(r), st), (r, m))
+    for r in step_recs:
+        for m in r["milestones"]:
+            holders.setdefault((unit_key(r), st_of(m)), (r, m))
+
+    def place(r, m, base):
+        """Put a step taken off r on the card that holds its status, or on a new card."""
+        st, srcs = st_of(m), [u for u in (m.get("sources") or []) if u]
+        rid = ws(r.get("record_id"))
+        held = holders.get((unit_key(r), st))
+        if held and held[0] is not r and milestone_label(held[1]) == milestone_label(m):
+            twin, tm = held
+            have = tm.setdefault("sources", [])
+            have += [u for u in srcs if u not in have]
+            if ws(m.get("note")) and ws(m.get("note")) not in ws(tm.get("note")):
+                tm["note"] = join_notes(ws(tm.get("note")), ws(m.get("note")))
+            tv = twin.setdefault("verifications", [])
+            seen = {v.get("url") for v in tv if isinstance(v, dict)}
+            tv += [vmap[u] for u in dict.fromkeys(srcs) if u in vmap and u not in seen]
+            ck = sorted(set(twin.get("checks") or []) | set(r.get("checks") or []))
+            if ck:
+                twin["checks"] = ck      # a validation answer (check 7) goes with the step
+            changes.append(f"{rid}: the {st} step joined {twin['record_id']}")
+            return
+        vers = [vmap[u] for u in dict.fromkeys(srcs) if u in vmap]
+        new = {k: r[k] for k in ("gem_unit_id", "gem_plant_id", "plant_name", "unit_name", "country",
+                                 "cluster", "source_language", "applies_to_all_units",
+                                 "sibling_unit_ids", "irp") if k in r}
+        new.update({
+            "record_id": f"{base}:milestone-{_milestone_slug(st)}",
+            "verdict": "fill", "fields": {}, "current": {}, "refs": {},
+            "verifications": vers,
+            "tier": "high" if any(v.get("ok") and v.get("contains_value") for v in vers)
+            else ("medium" if vers else "low"),
+            "independent": len({host_of(u) for u in srcs if host_of(u)}) > 1,
+            "milestones": [m],
+            "researcher_notes": join_notes(ws(m.get("note")), *[f"The date is in {u}." for u in srcs]),
+            "action": step_action(f"{st}, {milestone_label(m) or 'no date'}"),
+        })
+        if r.get("checks"):
+            new["checks"] = list(r["checks"])
+        out.insert(out.index(r) + 1, new)
+        holders.setdefault((unit_key(r), st), (new, m))
+        changes.append(f"{rid}: the {st} step moved to {new['record_id']}")
+
+    def base_of(r):
+        rid = ws(r.get("record_id"))
+        return rid.rsplit(":", 1)[0] if re.search(r":status[a-z-]*$", rid) else rid
+
+    for r in status_recs + step_recs:
+        ms = list(r["milestones"])
+        if r in status_recs:
+            st = ws(r["fields"]["Status"]).lower()
+            keep = [m for m in ms if st_of(m) == st][:1]
+        else:
+            # a step another card shows on the same date goes there; one on a different date stays
+            def elsewhere(m):
+                h = holders.get((unit_key(r), st_of(m)))
+                return bool(h) and h[0] is not r and milestone_label(h[1]) == milestone_label(m)
+            keep = [m for m in ms if not elsewhere(m)][:1]
+        loose = [m for m in ms if not any(m is k for k in keep)]
+        if not loose:
+            continue
+        r["milestones"] = keep
+        for m in loose:
+            if holders.get((unit_key(r), st_of(m)), (None, None))[1] is m:
+                del holders[(unit_key(r), st_of(m))]     # r no longer shows it
+            place(r, m, base_of(r))
+        if not keep and r in step_recs:
+            out.remove(r)
+            changes.append(f"{r['record_id']}: dropped, every step it held is on another card")
+    return out, changes
 
 
 def merge_plant_question(rec, qa_records, plant_unit_ids):
@@ -1102,7 +1252,14 @@ class Assembler:
                 self.match_no_new_url += 1
                 return
             pin = pin_link(lat, lon)
-            if pin not in src and pin not in have:
+            # a map link is a source only for a built plant seen in imagery (Baird 2026-12-23)
+            pin_ok = self.pin_ok(order, fds, meta)
+            if not pin_ok:
+                src = [u for u in src if not MAPS_URL.search(u)]
+                if not src:
+                    self.match_no_new_url += 1
+                    return
+            elif pin not in src and pin not in have:
                 src.append(pin)
             ver = [v for f in LOCATION_FIELDS for v in (fds[f].get("verifications") or [])
                    if isinstance(v, dict) and v.get("url") in src]
@@ -1145,7 +1302,11 @@ class Assembler:
                     seen.add(v.get("url"))
                     verifications.append(v)
         pin = pin_link(lat, lon)
-        if pin not in refs:
+        # a map link is a source only for a built plant seen in imagery (Baird 2026-12-23)
+        if not self.pin_ok(order, fds, meta):
+            refs = [u for u in refs if not MAPS_URL.search(u)]
+            verifications = [v for v in verifications if not MAPS_URL.search(str(v.get("url") or ""))]
+        elif pin not in refs:
             refs.append(pin)
         # a pin link is the point itself, so it verifies by construction: it
         # opens on the staged coordinate (the verifier cannot read a map page)
@@ -1331,7 +1492,8 @@ class Assembler:
             pid = ws(item.get("gem_plant_id")) or self.tag
             rec = self.passthrough(pid, item.get("plant_name") or wide, "entity", dict(item), i)
             rec["gem_plant_id"] = ws(item.get("gem_plant_id"))
-            self.lanes["entity"].append(rec)
+            if entity_to_create(rec):
+                self.lanes["entity"].append(rec)
         summary = (st.get("meta") or {}).get("irp_summary")
         if isinstance(summary, dict):
             self.irp_summary = {ws(k): ws(v) for k, v in summary.items() if ws(v)}
@@ -1414,6 +1576,7 @@ class Assembler:
             self.plant(p)
         self.statewide()
         self.mark_irp()
+        self.lanes["updates"], self.milestone_moves = split_milestone_cards(self.lanes["updates"])
         for lane, recs in self.lanes.items():   # record_id unique per lane
             seen = Counter()
             for r in recs:
@@ -1437,6 +1600,15 @@ class Assembler:
         return {"country": self.country, "state": self.state, "postal": self.postal,
                 "kind": self.where.get("kind", "state"), "slug": self.where.get("slug", ""),
                 "quarter": self.quarter, "csv": str(self.csv_path)}
+
+    def pin_ok(self, unit_ids, fds, meta=None):
+        """May a Google Maps link stand as this plant's Location Data Source (geo.pin_is_source)?"""
+        statuses = [(self.export.get(u) or {}).get("Status", "") for u in unit_ids or []]
+        text = " ".join(str(fd.get(k) or "") for fd in (fds or {}).values() if isinstance(fd, dict)
+                        for k in ("note", "location_route"))
+        meta = meta if isinstance(meta, dict) else {}
+        route = " ".join(str(meta.get(k) or "") for k in ("location_route", "route", "review_note"))
+        return pin_is_source(statuses, text + " " + route, meta.get("location_method") or meta.get("method"))
 
     def write_staging(self, generated):
         staging = self.batch / "staging"

@@ -85,6 +85,37 @@ def pin_point(url):
     return (float(m.group(1)), float(m.group(2))) if m else None
 
 
+# A Google Maps link is a Location Data Source only for a plant that is built and that the researcher saw at the point
+# in satellite imagery (Baird 2026-12-23). For a proposal there is nothing on the map to see, so the link proves nothing:
+# the source is the document that places the plant. The review page still shows every coordinate as a map link.
+MAPS_URL = re.compile(r"google\.[a-z.]+/maps|maps\.google\.|goo\.gl/maps|maps\.app\.goo", re.I)
+BUILT_STATUSES = {"operating", "mothballed", "retired", "construction"}
+_SEEN = re.compile(r"(satellite|imagery|aerial)[^.]*\b(shows?|seen|lands on|visible|footprint)\b[^.]*\b(plant|turbine|stack|"
+                   r"generator|data hall|engine|boiler|switchyard|cooling|towers?|building|footprint|under construction)", re.I)
+_SEEN2 = re.compile(r"\b(plant|turbine|stack|generator|data hall|engine|boiler|building|footprint|trains?)\b[^.]*\b(seen|visible)"
+                    r"\b[^.]*(satellite|imagery)", re.I)
+_NOT_SEEN = re.compile(r"\bno (plant|buildings?|site work|engines)|not (yet )?(seen|checked|opened|run|built)|did not|was not|"
+                       r"open (farmland|fields?|desert|land|marsh|rangeland)|undeveloped|cannot confirm|nothing confirms|"
+                       r"proposed|planned plant|will stand|predates", re.I)
+
+
+def seen_in_imagery(text) -> str:
+    """The sentence of a note that says the plant was seen at the point in satellite imagery, or ""."""
+    for sent in re.split(r"(?<=[.!?])\s+", str(text or "")):
+        if (_SEEN.search(sent) or _SEEN2.search(sent)) and not _NOT_SEEN.search(sent):
+            return sent.strip()
+    return ""
+
+
+def pin_is_source(statuses, text, method="") -> bool:
+    """True when a Google Maps link may stand in the Location Data Source box: a unit of the plant is built (or no status
+    is known) and the plant was seen at the point in satellite imagery: the note says so, or the location method is the
+    satellite look itself."""
+    st = {str(s or "").lower().split(" - ")[0] for s in statuses or [] if str(s or "").strip()}
+    seen = str(method or "").lower() in ("imagery", "satellite") or seen_in_imagery(text)
+    return bool((not st or st & BUILT_STATUSES) and seen)
+
+
 def links_for(lat, lon) -> dict:
     """{"satellite", "pin"} for a point, or {} when it is not a valid point."""
     if not valid_point(lat, lon):

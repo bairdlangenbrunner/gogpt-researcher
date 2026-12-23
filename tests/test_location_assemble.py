@@ -96,7 +96,10 @@ def test_ladder_shard_becomes_one_record(tmp_path):
     assert r["location_method"] == "address"
     assert 13_000 < r["location_moved_m"] < 15_000
     assert r["checks"] == [25]
-    assert PIN in r["refs"]["Location Data Source"] and DOC in r["refs"]["Location Data Source"]
+    # a map link is a source only for a built plant seen in satellite imagery (Baird 2026-12-23): this point came from an
+    # address, so the document stands alone and the agent's own pin link is dropped
+    assert r["refs"]["Location Data Source"] == [DOC]
+    assert all("google.com/maps" not in v.get("url", "") for v in r["verifications"])
     assert r["tier"] == "high"
     assert "Latitude" not in {f for u in a.lanes["updates"] for f in u.get("fields", {})
                               if u is not r}
@@ -178,3 +181,31 @@ def test_place_change_rides_on_the_one_location_card(tmp_path):
     assert "Latitude" in recs[0]["fields"]
     assert not [r for r in a.lanes["updates"] if r["record_id"].endswith("city")]
     assert validate(a.lanes) == []
+
+
+def test_map_link_is_a_source_only_for_a_built_plant_seen_in_imagery():
+    from geo import pin_is_source
+    seen = "A satellite picture at this point shows the boiler house, stacks and switchyard."
+    assert pin_is_source(["operating"], seen)
+    assert pin_is_source(["construction"], "", "imagery")
+    assert not pin_is_source(["announced", "pre-construction"], seen)
+    assert not pin_is_source(["operating"], "The point is the geocoded address. Not yet checked in satellite imagery.")
+    assert not pin_is_source(["operating"], "A satellite picture shows open farmland with no plant.")
+
+
+def test_only_map_link_is_replaced_by_the_documents_that_name_the_plant():
+    """Baird 2026-12-23: the web form needs a Location Data Source, so a proposal whose only location link was a map
+    link gets the record's own documents instead, the ones whose check found the plant's name first."""
+    import repair_staged
+    rec = {"record_id": "new:x", "fields": {"Latitude": "38.5", "Longitude": "-97.5", "Location accuracy": "approximate"},
+           "refs": {"Location Data Source": [PIN]},
+           "verifications": [{"url": PIN, "ok": True}],
+           "units": [{"fields": {"Status": "announced"},
+                      "refs": {"Owner Data Source": ["https://a.org/owner"], "Status Data Source": ["https://a.org/notice.pdf"],
+                               "Capacity Data Source": ["https://b.org/news"]},
+                      "verifications": [{"url": "https://b.org/news", "ok": True, "name_found": True}]}]}
+    assert repair_staged.strip_unseen_pins(rec, "new:x")
+    assert rec["refs"]["Location Data Source"] == ["https://b.org/news", "https://a.org/notice.pdf"]
+    assert rec["verifications"] == []
+    bare = {"record_id": "new:y", "refs": {"Location Data Source": [PIN]}, "units": [{"fields": {"Status": "announced"}}]}
+    assert not repair_staged.strip_unseen_pins(bare, "new:y") and repair_staged.PIN_ONLY[-1] == "new:y"

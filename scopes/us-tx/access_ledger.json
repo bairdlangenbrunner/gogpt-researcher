@@ -1,6 +1,6 @@
 {
  "scope": "us-tx",
- "generated": "2026-12-18T16:57:14",
+ "generated": "2026-12-22T16:36:08",
  "sources_listed": 25,
  "summary": {
   "opened": 22,
@@ -1334,7 +1334,7 @@
      "source_id": "queues-miso"
     },
     {
-     "url": "misoenergy.org/planning/resource-utilization/gi_queue/gi-interactive-queue",
+     "url": "misoenergy.org/api/giqueue/getprojects",
      "date": "2026-12-17T16:25:05",
      "route": "harvester",
      "result": "ok",
@@ -3959,11 +3959,11 @@
     },
     {
      "url": "https://www2.tceq.texas.gov/airperm/index.cfm",
-     "date": "2026-12-14",
+     "date": "2026-12-22",
      "route": "render",
      "result": "fail",
-     "detail": "Loaded in a real Chrome on 2026-12-12 or 12-14: the browser showed only its own connection error page, no status.",
-     "origin": "attempt:stage-a us-tx chase",
+     "detail": "Loaded in a real Chrome on 2026-12-22. The server answers, but the search page reads 'We're sorry, but that page does not exist', so no search form loads.",
+     "origin": "attempt:claude",
      "source_id": "tceq-air-permits-online"
     },
     {
@@ -4056,7 +4056,7 @@
    ],
    "human_wall": "TCEQ declared a cyber incident on 2026-12-10. On 2026-12-17 its main site and pending lists were back, but this host still answered 522 (connection timed out) to every route tried: fetch ladder, Chrome render, host variants and Wayback. The batch uses the Central Registry open data on data.texas.gov and saved copies instead. When this host answers, rerun scopes/us-tx/harvest_permits.py; until then a person calls the regional office or the main line, 512-239-1000, for any plant whose air permit is only on this system (list in scopes/us-tx/tceq_call_list.md).",
    "depends_on": [],
-   "date": "2026-12-17T19:05:19",
+   "date": "2026-12-22",
    "missing_routes": [],
    "complete": true
   },
@@ -6775,5 +6775,5 @@
    "complete": true
   }
  ],
- "staging_newest": "2026-12-18T16:57:05"
+ "staging_newest": "2026-12-22T16:34:00"
 }

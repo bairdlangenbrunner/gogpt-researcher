@@ -37,27 +37,21 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from paths import work_dir
 from build_state_brief import make_scope
-from validation_report import engine
+from validation_report import engine, plant_scope_sql
 
 ELEMENT_UNIT = re.compile(r"^units-(\d+)-(.+)$")
 
 
 def fetch(scope):
     from sqlalchemy import text
-    where = ['not coalesce(p.deleted, false)', 'p."projectType" = 1',
-             'p."fuelCategorySearch" && array[3, 4]::bigint[]',
-             'c."gemName" ilike :country', 'not coalesce(t.deleted, false)']
-    params = {"country": scope["country"]}
-    if scope["kind"] == "state":
-        where.append("p.subnational ilike :state")
-        params["state"] = scope["name"]
+    where, params = plant_scope_sql(scope)   # same plants as the export and the report
+    where.append('not coalesce(t.deleted, false)')
     with engine().connect() as cx:
         threads = cx.execute(text(f"""
             select t.id, t.completed, t.element, t.created, t.modified, p.id, p.name,
                    trim(coalesce(a.first_name, '') || ' ' || coalesce(a.last_name, ''))
             from thread t
             join plant p on p.id = t.project_id
-            join country c on c.id = any(p."countrySearch")
             left join auth_user a on a.id = t.assignee_id
             where {' and '.join(where)}
             order by t.completed, t.created desc"""), params).fetchall()

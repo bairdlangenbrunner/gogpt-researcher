@@ -233,6 +233,23 @@ def milestone_label(m):
     """'May 2025', 'H2 2024', '2023' for one staged milestone entry."""
     return " ".join(str(x) for x in (m.get("period") or "", m.get("year") or "") if str(x).strip())
 
+
+def milestone_rows(rec):
+    """(fields, refs) to show a record's staged milestone timeline entries on its card:
+    "Milestone: construction" = "May 2025", with the entry's own sources under
+    "Milestone: construction Data Source". Display only; the staged fields stay export columns."""
+    fields, refs = {}, {}
+    for m in rec.get("milestones") or []:
+        col = f"Milestone: {m.get('status') or '?'}"
+        val = milestone_label(m) or "(no date)"
+        if not m.get("period") and m.get("period_note"):
+            val += f" (no month, quarter or half found: {m['period_note']})"
+        fields[col] = val
+        srcs = [u for u in (m.get("sources") or []) if u]
+        if srcs:
+            refs[f"{col} Data Source"] = srcs
+    return fields, refs
+
 # --- The add threshold and the watch list (Baird 2026-10-23) -----------------
 # A project GEM lacks is ADDED (newplants or newunits) as soon as one verified
 # public source names a gas or oil generating project, places it in scope, and

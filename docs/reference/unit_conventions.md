@@ -75,9 +75,7 @@ ID and the same wiki URL** across trackers.
 - **Gas unit names must not overlap coal unit names.** If a coal plant already has "Unit
   1" and the official name of a newly-added gas unit is also "1", rename the gas unit
   (e.g. "GT1" or otherwise disambiguated) rather than duplicating "1".
-- Validation errors on the coal-fired side of a co-located plant (missing datasource for
-  location/owner, etc.) are optional to fix — not a priority, per
-  `datasource_conventions.md`.
+- Validation errors on a unit that burns only coal are ignored. Every other validation error at a co-located plant must be fixed: the ones on its gas and oil units, and the plant-wide ones such as a missing location or owner source (Baird 2026-11-06, Update SOP §3 step 6).
 
 ## Conversion vs. replacement
 

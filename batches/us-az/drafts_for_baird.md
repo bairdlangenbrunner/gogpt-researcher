@@ -18,7 +18,6 @@ Batch of 2026-12-01. Packet `gogpt_batch_20261201_1514_ET_us-az_update`. Review 
 ## Requests to send
 
 - Maricopa County Air Quality, permit P0013535 for Aligned Data Centers at 2500 West Union Hills Drive, Phoenix. Ask the permit desk (AQPermits) for the permit and technical support document. The notice of June 24, 2026 is all that could be read. It is a watch item until the generator count is known.
-- Maricopa County Air Quality, draft permit for MECP1 Mesa 1 LLC, EdgeCore Mesa, facility F004157. Only a saved web copy exists and it did not load. Also a watch item.
 
 ## Clerks to email for meeting records
 
@@ -32,7 +31,7 @@ These bodies post no agendas or minutes a script can read. Ask each clerk for 20
 - Buckeye City Clerk.
 - Queen Creek Town Clerk.
 - Mohave County Clerk of the Board.
-- Yuma County Clerk of the Board. Also ask whether any Invenergy gas plant has come before the board. Invenergy is a watch item because no site is named.
+- Yuma County Clerk of the Board. Also ask whether any Invenergy gas plant has come before the board. Invenergy is added as a new plant with no site named, so a site, county or capacity would be welcome.
 - La Paz County Clerk of the Board.
 
 ## Data center sites with no generator count

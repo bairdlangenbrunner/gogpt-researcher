@@ -4,10 +4,12 @@
 
 - Reading a page (screenshots, page text, finding elements, scrolling) is allowed
   without a prompt.
-- Filling a field (form_input) is allowed: nothing is saved until a click.
-- A click or a keystroke can save a change, so it always asks Baird, and it is
-  refused outright in bypass, auto, or don't-ask mode. That ask is the approval
-  before each save.
+- Filling a field, a click, and a keystroke are allowed without a prompt in a
+  supervised session (Baird 2026-12-22). The form saves each field as it changes,
+  so the approval comes before the first change on a plant: Claude posts the
+  plant's change list and waits for Baird's "go" in the chat. This hook does not
+  check for that "go".
+- In bypass, auto, or don't-ask mode, all three are refused.
 - Running page scripts, uploading files, running extension shortcuts, and batched
   browser actions are refused: each could change the database without its own ask.
 - Opening a URL is allowed unless the path deletes, destroys, or merges something.
@@ -50,14 +52,13 @@ def decide(event: dict):
         return "allow", "Opening a page."
     if name in READ_TOOLS or (name == "computer" and args.get("action") in READ_ACTIONS):
         return "allow", "Reading the page."
-    if name in FILL_TOOLS:
-        return "allow", "Filling a field. Nothing is saved until a click."
     if mode in UNSUPERVISED_MODES:
-        return "deny", (f"Clicks and keystrokes in the browser need Baird's approval, and this "
+        return "deny", (f"Changes in the browser are made only in a supervised session, and this "
                         f"session is in {mode} mode. Ask Baird to switch to default mode "
                         f"(shift+tab) or to relaunch with --permission-mode default ({SOP} §2).")
-    return "ask", ("This click or keystroke may save a change to the GEM database. Approve it "
-                   "only if it matches the step Claude just described in the chat.")
+    if name in FILL_TOOLS or name == "computer":
+        return "allow", "Supervised session. Baird approves each plant's change list in the chat."
+    return "ask", "This browser tool is not one the guard knows. Approve it only if you expected it."
 
 
 def main():

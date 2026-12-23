@@ -14,7 +14,13 @@
       "records": 27
     },
     "curation_note": "On 2026-10-05 the Latest Activity records were cut to stalled projects with a date at least a year old.",
-    "checklist_fields": "2026-10-07"
+    "checklist_fields": "2026-10-07",
+    "edits": [
+      {
+        "date": "2026-12-16",
+        "note": "4 validation report answers for items the old report query missed or that were answered under older rules"
+      }
+    ]
   },
   "records": [
     {
@@ -542,6 +548,154 @@
       "researcher_notes": "The NYISO queue workbook dated August 31, 2026 lists entry CR24-1002 from National Grid Generation for West Babylon Internal Combustion Unit 4 in Suffolk County, at the West Babylon 13.8 kilovolt connection. It is a capacity market rights only request with no megawatt figure. GEM lists the plant as mothballed. The request may mean the unit is meant to return to service, but the workbook does not say so.",
       "record_id": "us-ny:plant:qa-uprate-request-5",
       "concern_type_raw": "uprate_request"
+    },
+    {
+      "gem_unit_id": "G100000402672",
+      "gem_plant_id": "L100000104067",
+      "plant_name": "Danskammer Generating Station",
+      "unit_name": "1",
+      "country": "United States",
+      "record_id": "L100000104067:G100000402672:qa-validation-1",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "fields": {},
+      "question": "Did Danskammer unit 1 replace any older unit, or should its replacement flag be cleared?",
+      "finding": "Wikipedia gives unit 1 a commissioning date of December 1951 and says units 1 through 4 restarted in 2014 after the 2012 shutdown, so it is an original unit and not a new one. The export has no retired Danskammer unit that it could have replaced.",
+      "recommendation": "Clear the replacement flag on unit 1 and leave the replacement link empty. If the 2014 restart is to be tracked, keep it in the Status Detail only.",
+      "refs": {
+        "links": [
+          "https://en.wikipedia.org/wiki/Danskammer_Generating_Station",
+          "https://www.nationalgeographic.com/science/article/141120-coal-plants-repowered-with-natural-gas"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Danskammer_Generating_Station",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://www.nationalgeographic.com/science/article/141120-coal-plants-repowered-with-natural-gas",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "researcher_notes": "Where I looked: the unfiltered export scripts/gem_export_gogpt.csv for every Danskammer row (the only other rows are coal units 3 and 4 and the cancelled CC unit), the Wikipedia article at https://en.wikipedia.org/wiki/Danskammer_Generating_Station (commissioning table and restart paragraph), and the National Geographic article at https://www.nationalgeographic.com/science/article/141120-coal-plants-repowered-with-natural-gas. None of them names an older unit that unit 1 replaced. I searched every Danskammer row in the export and found no other retired unit this unit could have replaced."
+    },
+    {
+      "gem_unit_id": "G100000402673",
+      "gem_plant_id": "L100000104067",
+      "plant_name": "Danskammer Generating Station",
+      "unit_name": "2",
+      "country": "United States",
+      "record_id": "L100000104067:G100000402673:qa-validation-2",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "fields": {},
+      "question": "Did Danskammer unit 2 replace any older unit, or should its replacement flag be cleared?",
+      "finding": "Wikipedia gives unit 2 a commissioning date of September 1954 and says units 1 through 4 restarted in 2014 after the 2012 shutdown, so it is an original unit and not a new one. The export has no retired Danskammer unit that it could have replaced.",
+      "recommendation": "Clear the replacement flag on unit 2 and leave the replacement link empty. If the 2014 restart is to be tracked, keep it in the Status Detail only.",
+      "refs": {
+        "links": [
+          "https://en.wikipedia.org/wiki/Danskammer_Generating_Station",
+          "https://www.nationalgeographic.com/science/article/141120-coal-plants-repowered-with-natural-gas"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Danskammer_Generating_Station",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://www.nationalgeographic.com/science/article/141120-coal-plants-repowered-with-natural-gas",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "researcher_notes": "Where I looked: the unfiltered export scripts/gem_export_gogpt.csv for every Danskammer row (the only other rows are coal units 3 and 4 and the cancelled CC unit), the Wikipedia article at https://en.wikipedia.org/wiki/Danskammer_Generating_Station (commissioning table and restart paragraph), and the National Geographic article at https://www.nationalgeographic.com/science/article/141120-coal-plants-repowered-with-natural-gas. None of them names an older unit that unit 2 replaced. I searched every Danskammer row in the export and found no other retired unit this unit could have replaced."
+    },
+    {
+      "gem_unit_id": "G100000402674",
+      "gem_plant_id": "L100000104067",
+      "plant_name": "Danskammer Generating Station",
+      "unit_name": "3",
+      "country": "United States",
+      "record_id": "L100000104067:G100000402674:qa-validation-3",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "fields": {},
+      "question": "Is Danskammer gas unit 3 the same boiler as the retired coal unit named Unit 3 (GEM unit ID G100000101967), so that its replacement link should point to G100000101967?",
+      "finding": "The export holds a retired coal unit named Unit 3 (ID G100000101967, 147.1 MW, retired 2012) at the same plant, and gas unit 3 has almost the same size (147.0 MW). Wikipedia lists unit 3 as coal and gas fired and says units 1 through 4 restarted in 2014.",
+      "recommendation": "Set the replacement link of unit 3 (G100000402674) to G100000101967. If the team treats this as a conversion of the same boiler, mark it as a conversion from G100000101967 instead of a replacement.",
+      "refs": {
+        "links": [
+          "https://en.wikipedia.org/wiki/Danskammer_Generating_Station",
+          "https://www.nationalgeographic.com/science/article/141120-coal-plants-repowered-with-natural-gas"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Danskammer_Generating_Station",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://www.nationalgeographic.com/science/article/141120-coal-plants-repowered-with-natural-gas",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "researcher_notes": "Where I looked: the unfiltered export scripts/gem_export_gogpt.csv for every Danskammer row, the Wikipedia article on the station at https://en.wikipedia.org/wiki/Danskammer_Generating_Station (commissioning table and restart paragraph), and the National Geographic article at https://www.nationalgeographic.com/science/article/141120-coal-plants-repowered-with-natural-gas, which describes the plant as a coal plant restarted on natural gas. The export has no other retired Danskammer unit that could be the one replaced. I searched every Danskammer row in the export and found no other retired unit this unit could have replaced."
+    },
+    {
+      "gem_unit_id": "G100000402675",
+      "gem_plant_id": "L100000104067",
+      "plant_name": "Danskammer Generating Station",
+      "unit_name": "4",
+      "country": "United States",
+      "record_id": "L100000104067:G100000402675:qa-validation-4",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "fields": {},
+      "question": "Is Danskammer gas unit 4 the same boiler as the retired coal unit named Unit 4 (GEM unit ID G100000101968), so that its replacement link should point to G100000101968?",
+      "finding": "The export holds a retired coal unit named Unit 4 (ID G100000101968, 239.4 MW, retired 2012) at the same plant, and gas unit 4 has almost the same size (239.0 MW). Wikipedia lists unit 4 as coal and gas fired and says units 1 through 4 restarted in 2014.",
+      "recommendation": "Set the replacement link of unit 4 (G100000402675) to G100000101968. If the team treats this as a conversion of the same boiler, mark it as a conversion from G100000101968 instead of a replacement.",
+      "refs": {
+        "links": [
+          "https://en.wikipedia.org/wiki/Danskammer_Generating_Station",
+          "https://www.nationalgeographic.com/science/article/141120-coal-plants-repowered-with-natural-gas"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Danskammer_Generating_Station",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://www.nationalgeographic.com/science/article/141120-coal-plants-repowered-with-natural-gas",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "researcher_notes": "Where I looked: the unfiltered export scripts/gem_export_gogpt.csv for every Danskammer row, the Wikipedia article on the station at https://en.wikipedia.org/wiki/Danskammer_Generating_Station (commissioning table and restart paragraph), and the National Geographic article at https://www.nationalgeographic.com/science/article/141120-coal-plants-repowered-with-natural-gas, which describes the plant as a coal plant restarted on natural gas. The export has no other retired Danskammer unit that could be the one replaced. I searched every Danskammer row in the export and found no other retired unit this unit could have replaced."
     }
   ]
 }

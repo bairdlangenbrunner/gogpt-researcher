@@ -227,3 +227,20 @@ def test_refs_shape_checked_in_every_lane():
     assert any("must be a list" in m for _, m in gate_headers({"entity": [loose]}, HEADER))
     good = {"record_id": "L1:entity:z", "entity_name": "Z", "refs": {EVIDENCE_KEY: ["https://example.com/a"]}}
     assert gate_headers({"entity": [good]}, HEADER) == []
+
+
+def test_notes_numbers_go_one_to_a_line():
+    """Baird 2026-12-23: an RN, a permit number and an ERCOT number each get their own line in a Notes entry."""
+    from build_review_package import additive_value, note_id_lines
+    assert note_id_lines("RN100209451 permit 175017") == "RN100209451\npermit 175017"
+    assert note_id_lines("28INR0086 RN112307673") == "RN112307673\n28INR0086"
+    assert note_id_lines("RN102038486 ERCOT: 30INR0051, 31INR0011") == "RN102038486\n30INR0051\n31INR0011"
+    assert note_id_lines("RN100209451") == "RN100209451"
+    assert note_id_lines("The plant holds permit 175017 and RN100209451 at the site.") == "The plant holds permit 175017 and RN100209451 at the site."
+    assert additive_value("RN100217298 permit PSDTX867", "old note") == "RN100217298\npermit PSDTX867\n\nold note"
+    rec = {"record_id": "L1:G1:notes", "fields": {"Notes": "RN100217298 permit PSDTX867\n\nold note"}, "current": {"Notes": "old note"},
+           "action": "Add this at the top of the Notes box of unit 1 (G1), above the text already there: RN100217298 permit PSDTX867. Keep the existing text below it, word for word."}
+    assert repair_staged.split_note_ids(rec)
+    assert rec["fields"]["Notes"] == "RN100217298\npermit PSDTX867\n\nold note"
+    assert "these lines, each on its own line: RN100217298; permit PSDTX867. Keep" in rec["action"]
+    assert not repair_staged.split_note_ids(rec)

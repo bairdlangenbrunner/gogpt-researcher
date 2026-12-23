@@ -1,6 +1,6 @@
 # Duplicate check, us-tx
 
-Run 2026-12-18 16:58 against every combustion plant in the export, any fuel. A plant with any line below needs an answer in coverage.json under dedup.
+Run 2026-12-19 09:15 against every combustion plant in the export, any fuel. A plant with any line below needs an answer in coverage.json under dedup.
 
 ## Vantage Omicron Drive Data Center power station
 
@@ -56,6 +56,8 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 - Nearby: Hal C Weaver power plant (fossil gas, operating, 2.3 km away), GEM location L100000402483.
 - In this batch, same name: Big Watt Austin power station (us-tx:new:big-watt-austin-power-station).
 - In this batch, same name: Tract Austin Power Plant (L100001084848:plant:owner-s).
+- In this batch, same name: Tract Austin Power Plant (L100001084848:G100001096397:milestone-pre-construction).
+- In this batch, same name: Tract Austin Power Plant (L100001084848:G100001096411:milestone-announced).
 
 ## Karpower Valley Moored Power Plant
 
@@ -63,6 +65,8 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 - In this batch, same county: SpaceX Starbase Data Center power station (us-tx:new:spacex-starbase-data-center-power-station).
 - In this batch, same county: Black Mountain Rattler power station (us-tx:new:black-mountain-rattler-power-station).
 - In this batch, same county: Tenaska Brownsville power station (us-tx:new:tenaska-brownsville-power-station).
+- In this batch, same county: ProPetro PWRPLANT F01 power station (us-tx:plant:promoted-65).
+- In this batch, same county: ProPetro PWRPLANT F02 power station (us-tx:plant:promoted-66).
 
 ## SpaceX Starbase Data Center power station
 
@@ -72,6 +76,8 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 - In this batch, same county: Karpower Valley Moored Power Plant (us-tx:new:karpower-valley-moored-power-plant).
 - In this batch, same county: Black Mountain Rattler power station (us-tx:new:black-mountain-rattler-power-station).
 - In this batch, same county: Tenaska Brownsville power station (us-tx:new:tenaska-brownsville-power-station).
+- In this batch, same county: ProPetro PWRPLANT F01 power station (us-tx:plant:promoted-65).
+- In this batch, same county: ProPetro PWRPLANT F02 power station (us-tx:plant:promoted-66).
 - In this batch, same name: SpaceX power station (L100000407369:G100000409435:cancellation-year).
 
 ## Port Arthur LNG terminal power station
@@ -110,12 +116,14 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 - Nearby: Pecos Power Plant (fossil gas, pre-construction, 4.3 km away), GEM location L100001047872.
 - In this batch, same county: BPX Neptune power station (us-tx:new:bpx-neptune-power-station).
 - In this batch, same county: Integra Badger power station (us-tx:new:integra-badger-power-station).
+- In this batch, same county: MARA Pecos Upland power station (us-tx:plant:promoted-45).
 
 ## Lone Star Industrial Park power station
 
 - Same name: Lone Star Data Center Power Plant (fossil gas, pre-construction), GEM location L100001084864.
 - In this batch, same name: Lone Star Data Center Power Plant (L100001084864:G100001096417:backup-power).
 - In this batch, same name: Lone Star Data Center Power Plant (L100001084864:plant:location).
+- In this batch, same name: Lone Star Data Center Power Plant (L100001084864:G100001096417:milestone-pre-construction).
 
 ## Infrakey Waco Data Park power station
 
@@ -142,6 +150,7 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 - Nearby: CPV Basin Ranch Energy Center (fossil gas, construction, 2.4 km away), GEM location L100001025975.
 - In this batch, same county: August Partners Reeves power station (us-tx:new:august-partners-reeves-power-station).
 - In this batch, same county: Integra Badger power station (us-tx:new:integra-badger-power-station).
+- In this batch, same county: MARA Pecos Upland power station (us-tx:plant:promoted-45).
 
 ## Cielo Vista power station
 
@@ -161,6 +170,7 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 - Nearby: Temple Modular power station (fossil gas, pre-construction, 7.8 km away), GEM location L100001083720.
 - In this batch, same county: Riviera Gas power station (us-tx:new:riviera-gas-power-station).
 - In this batch, same county: Temple B2 power station (us-tx:new:temple-b2-power-station).
+- In this batch, same county: VoltaGrid Temple TMP-1 power station (us-tx:plant:promoted-42).
 
 ## Anawa La Gas power station
 
@@ -192,11 +202,14 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 
 - Nearby: Ennis Power Company power station (fossil gas, operating, 8.9 km away), GEM location L100000401908.
 - In this batch, same county: Loop 9 Red Oak Data Center power station (us-tx:new:loop-9-red-oak-data-center-power-station).
+- In this batch, same county: Solaris Power Solutions Midlothian power station (us-tx:plant:promoted-56).
 
 ## Valentine Energy Center power station
 
 - In this batch, same county: Gravitas Permian power station (us-tx:new:gravitas-permian-power-station).
 - In this batch, same county: Giant Arc power station (us-tx:new:giant-arc-power-station).
+- In this batch, same county: VoltaGrid Fort Stockton FST-2 power station (us-tx:plant:promoted-43).
+- In this batch, same county: VoltaGrid Fort Stockton FST-3 power station (us-tx:plant:promoted-44).
 
 ## Gravitas Permian power station
 
@@ -205,6 +218,8 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 - Same name: Project Permian power station (fossil gas, announced, pre-construction), GEM location L100000408060.
 - In this batch, same county: Valentine Energy Center power station (us-tx:new:valentine-energy-center-power-station).
 - In this batch, same county: Giant Arc power station (us-tx:new:giant-arc-power-station).
+- In this batch, same county: VoltaGrid Fort Stockton FST-2 power station (us-tx:plant:promoted-43).
+- In this batch, same county: VoltaGrid Fort Stockton FST-3 power station (us-tx:plant:promoted-44).
 - In this batch, same name: FO Permian Partners data center power station (L100001080965:G100001090987:status-detail).
 - In this batch, same name: FO Permian Partners data center power station (L100001080965:G100001090987:status-timeline).
 - In this batch, same name: FO Permian Partners data center power station (L100001080965:G100001090987:latest-activity).
@@ -242,6 +257,8 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 
 - In this batch, same county: Valentine Energy Center power station (us-tx:new:valentine-energy-center-power-station).
 - In this batch, same county: Gravitas Permian power station (us-tx:new:gravitas-permian-power-station).
+- In this batch, same county: VoltaGrid Fort Stockton FST-2 power station (us-tx:plant:promoted-43).
+- In this batch, same county: VoltaGrid Fort Stockton FST-3 power station (us-tx:plant:promoted-44).
 
 ## Black Mountain Freestone Energy Center power station
 
@@ -253,7 +270,6 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 - In this batch, same name: Freestone energy center (L100000401560:G100000413043:turbine-engine-technology).
 - In this batch, same name: Freestone energy center (L100000401560:G100000413043:fuel).
 - In this batch, same name: Freestone energy center (L100000401560:G100000413043:status-detail).
-- In this batch, same name: Freestone energy center (L100000401560:G100000413043:equipment-manufacturer-model).
 - In this batch, same name: Freestone energy center (L100000401560:G100001018134:status).
 - In this batch, same name: Freestone energy center (L100000401560:G100001018134:capacity-mw).
 - In this batch, same name: Freestone energy center (L100000401560:G100001018134:start-year).
@@ -261,17 +277,20 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 - In this batch, same name: Freestone energy center (L100000401560:G100001018134:fuel).
 - In this batch, same name: Freestone energy center (L100000401560:G100001018134:status-detail).
 - In this batch, same name: Freestone energy center (L100000401560:G100001018134:owner-s).
-- In this batch, same name: Freestone energy center (L100000401560:G100001018134:equipment-manufacturer-model).
 - In this batch, same name: Freestone energy center (L100000401560:G100000401853:status).
 - In this batch, same name: Freestone energy center (L100000401560:G100000401853:capacity-mw).
 - In this batch, same name: Freestone energy center (L100000401560:G100000401854:status).
 - In this batch, same name: Freestone energy center (L100000401560:G100000401854:capacity-mw).
+- In this batch, same name: Freestone energy center (L100000401560:G100000413043:equipment-manufacturer-model).
+- In this batch, same name: Freestone energy center (L100000401560:G100001018134:equipment-manufacturer-model).
 
 ## Black Mountain Rattler power station
 
 - In this batch, same county: Karpower Valley Moored Power Plant (us-tx:new:karpower-valley-moored-power-plant).
 - In this batch, same county: SpaceX Starbase Data Center power station (us-tx:new:spacex-starbase-data-center-power-station).
 - In this batch, same county: Tenaska Brownsville power station (us-tx:new:tenaska-brownsville-power-station).
+- In this batch, same county: ProPetro PWRPLANT F01 power station (us-tx:plant:promoted-65).
+- In this batch, same county: ProPetro PWRPLANT F02 power station (us-tx:plant:promoted-66).
 
 ## Black Mountain Great Rock power station
 
@@ -321,6 +340,7 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 - In this batch, same name: Prairie Energy Center (L100001083433:G100001094326:status).
 - In this batch, same name: Prairie Energy Center (L100001083433:G100001094326:cancellation-year).
 - In this batch, same name: Prairie Energy Center (L100001083433:G100001094326:status-detail).
+- In this batch, same name: Prairie Energy Center (L100001083433:G100001094326:milestone-pre-construction).
 
 ## Indigo Quill power station
 
@@ -383,6 +403,7 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 - Same name: Riviera power station (fossil gas, operating), GEM location L100000401954.
 - In this batch, same county: Kalnin Ventures TempleCloud power station (us-tx:new:kalnin-ventures-templecloud-power-station).
 - In this batch, same county: Temple B2 power station (us-tx:new:temple-b2-power-station).
+- In this batch, same county: VoltaGrid Temple TMP-1 power station (us-tx:plant:promoted-42).
 
 ## Harrison County SPP GEN-2024-377 power station
 
@@ -504,6 +525,7 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 
 - In this batch, same county: August Partners Reeves power station (us-tx:new:august-partners-reeves-power-station).
 - In this batch, same county: BPX Neptune power station (us-tx:new:bpx-neptune-power-station).
+- In this batch, same county: MARA Pecos Upland power station (us-tx:plant:promoted-45).
 
 ## Black Pearl power station
 
@@ -569,6 +591,7 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 
 - In this batch, same county: Digital Doodle MIP Ranch power station (us-tx:new:digital-doodle-mip-ranch-power-station).
 - In this batch, same county: ProPetro Tarzan power station (us-tx:new:propetro-tarzan-power-station).
+- In this batch, same county: ProPetro RM power station (us-tx:plant:promoted-67).
 
 ## Temple B2 power station
 
@@ -577,6 +600,7 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 - Nearby: Bell County Power Plant (fossil gas, pre-construction, 7.5 km away), GEM location L100001045977.
 - In this batch, same county: Kalnin Ventures TempleCloud power station (us-tx:new:kalnin-ventures-templecloud-power-station).
 - In this batch, same county: Riviera Gas power station (us-tx:new:riviera-gas-power-station).
+- In this batch, same county: VoltaGrid Temple TMP-1 power station (us-tx:plant:promoted-42).
 
 ## Edged Caldwell County Data Center power station
 
@@ -623,6 +647,7 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 - Same name: GW Ranch Energy Center (fossil gas, pre-construction), GEM location L100001080448.
 - In this batch, same county: NET Power Aurora 7 power station (us-tx:new:net-power-aurora-7-power-station).
 - In this batch, same county: ProPetro Tarzan power station (us-tx:new:propetro-tarzan-power-station).
+- In this batch, same county: ProPetro RM power station (us-tx:plant:promoted-67).
 - In this batch, same name: GW Ranch Energy Center (L100001080448:G100001096456:status-detail).
 - In this batch, same name: GW Ranch Energy Center (L100001080448:G100001096456:status-timeline).
 - In this batch, same name: GW Ranch Energy Center (L100001080448:G100001096456:backup-power).
@@ -636,6 +661,8 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 - In this batch, same county: Karpower Valley Moored Power Plant (us-tx:new:karpower-valley-moored-power-plant).
 - In this batch, same county: SpaceX Starbase Data Center power station (us-tx:new:spacex-starbase-data-center-power-station).
 - In this batch, same county: Black Mountain Rattler power station (us-tx:new:black-mountain-rattler-power-station).
+- In this batch, same county: ProPetro PWRPLANT F01 power station (us-tx:plant:promoted-65).
+- In this batch, same county: ProPetro PWRPLANT F02 power station (us-tx:plant:promoted-66).
 
 ## Frontier 3 power station
 
@@ -657,6 +684,7 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 ## Loop 9 Red Oak Data Center power station
 
 - In this batch, same county: Victory Ellis power station (us-tx:new:victory-ellis-power-station).
+- In this batch, same county: Solaris Power Solutions Midlothian power station (us-tx:plant:promoted-56).
 
 ## Edged Dallas Data Center power station
 
@@ -708,9 +736,9 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 
 ## ProPetro Tarzan power station
 
-- In this batch, same name: ProPetro RM Power Site (us-tx:plant:monitor-67).
 - In this batch, same county: NET Power Aurora 7 power station (us-tx:new:net-power-aurora-7-power-station).
 - In this batch, same county: Digital Doodle MIP Ranch power station (us-tx:new:digital-doodle-mip-ranch-power-station).
+- In this batch, same name: ProPetro RM power station (us-tx:plant:promoted-67).
 
 ## East Pembrook Mobile Power Station
 
@@ -770,3 +798,168 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 ## Prometheus Hyperscale Kaufman County power station
 
 No GEM plant of any fuel shares its name or sits within 10 kilometers of its point. No other record in this batch overlaps it. gem.wiki shows no page with its name.
+
+## VoltaGrid Temple TMP-1 power station
+
+- Same name: VoltaGrid power plant (fossil gas, pre-construction), GEM location L100001047862.
+- Nearby: Panda Temple power station (fossil gas, operating, 1.1 km away), GEM location L100000401598.
+- Nearby: Temple Modular power station (fossil gas, pre-construction, 1.9 km away), GEM location L100001083720.
+- Nearby: Bell County Power Plant (fossil gas, pre-construction, 8.8 km away), GEM location L100001045977.
+- In this batch, same county: Kalnin Ventures TempleCloud power station (us-tx:new:kalnin-ventures-templecloud-power-station).
+- In this batch, same county: Riviera Gas power station (us-tx:new:riviera-gas-power-station).
+- In this batch, same county: Temple B2 power station (us-tx:new:temple-b2-power-station).
+- In this batch, same name: VoltaGrid power plant (L100001047862:G100001054645:status).
+- In this batch, same name: VoltaGrid power plant (L100001047862:G100001054645:status-detail).
+- In this batch, same name: VoltaGrid power plant (L100001047862:G100001054645:status-timeline).
+- In this batch, same name: VoltaGrid power plant (L100001047862:G100001054645:capacity-mw).
+- In this batch, same name: VoltaGrid power plant (L100001047862:G100001054645:capacity-per-engine).
+- In this batch, same name: VoltaGrid power plant (L100001047862:G100001054645:number-of-engines).
+- In this batch, same name: VoltaGrid power plant (L100001047862:G100001054645:equipment-manufacturer-model).
+- In this batch, same name: VoltaGrid power plant (L100001047862:G100001054645:fuel).
+- In this batch, same name: VoltaGrid power plant (L100001047862:G100001054645:turbine-engine-technology).
+- In this batch, same name: VoltaGrid power plant (L100001047862:G100001054645:owner-s).
+- In this batch, same name: VoltaGrid power plant (L100001047862:G100001054645:captive-industry-use).
+- In this batch, same name: VoltaGrid power plant (L100001047862:G100001054645:captive-industry-type).
+- In this batch, same name: VoltaGrid power plant (L100001047862:G100001054645:captive-non-industry-use).
+- In this batch, same name: VoltaGrid power plant (L100001047862:G100001054645:backup-power).
+- In this batch, same name: VoltaGrid power plant (L100001047862:G100001054645:notes).
+
+## VoltaGrid Fort Stockton FST-2 power station
+
+- Same name: VoltaGrid power plant (fossil gas, pre-construction), GEM location L100001047862.
+- Nearby: Project Horizon power station (fossil gas, announced, pre-construction, 8.7 km away), GEM location L100001080969.
+- In this batch, same county: Valentine Energy Center power station (us-tx:new:valentine-energy-center-power-station).
+- In this batch, same county: Gravitas Permian power station (us-tx:new:gravitas-permian-power-station).
+- In this batch, same county: Giant Arc power station (us-tx:new:giant-arc-power-station).
+- In this batch, same county: VoltaGrid Fort Stockton FST-3 power station (us-tx:plant:promoted-44).
+- In this batch, same name: VoltaGrid power plant (L100001047862:G100001054645:status).
+- In this batch, same name: VoltaGrid power plant (L100001047862:G100001054645:status-detail).
+- In this batch, same name: VoltaGrid power plant (L100001047862:G100001054645:status-timeline).
+- In this batch, same name: VoltaGrid power plant (L100001047862:G100001054645:capacity-mw).
+- In this batch, same name: VoltaGrid power plant (L100001047862:G100001054645:capacity-per-engine).
+- In this batch, same name: VoltaGrid power plant (L100001047862:G100001054645:number-of-engines).
+- In this batch, same name: VoltaGrid power plant (L100001047862:G100001054645:equipment-manufacturer-model).
+- In this batch, same name: VoltaGrid power plant (L100001047862:G100001054645:fuel).
+- In this batch, same name: VoltaGrid power plant (L100001047862:G100001054645:turbine-engine-technology).
+- In this batch, same name: VoltaGrid power plant (L100001047862:G100001054645:owner-s).
+- In this batch, same name: VoltaGrid power plant (L100001047862:G100001054645:captive-industry-use).
+- In this batch, same name: VoltaGrid power plant (L100001047862:G100001054645:captive-industry-type).
+- In this batch, same name: VoltaGrid power plant (L100001047862:G100001054645:captive-non-industry-use).
+- In this batch, same name: VoltaGrid power plant (L100001047862:G100001054645:backup-power).
+- In this batch, same name: VoltaGrid power plant (L100001047862:G100001054645:notes).
+
+## VoltaGrid Fort Stockton FST-3 power station
+
+- Same name: VoltaGrid power plant (fossil gas, pre-construction), GEM location L100001047862.
+- Nearby: Project Horizon power station (fossil gas, announced, pre-construction, 8.7 km away), GEM location L100001080969.
+- In this batch, same county: Valentine Energy Center power station (us-tx:new:valentine-energy-center-power-station).
+- In this batch, same county: Gravitas Permian power station (us-tx:new:gravitas-permian-power-station).
+- In this batch, same county: Giant Arc power station (us-tx:new:giant-arc-power-station).
+- In this batch, same county: VoltaGrid Fort Stockton FST-2 power station (us-tx:plant:promoted-43).
+- In this batch, same name: VoltaGrid power plant (L100001047862:G100001054645:status).
+- In this batch, same name: VoltaGrid power plant (L100001047862:G100001054645:status-detail).
+- In this batch, same name: VoltaGrid power plant (L100001047862:G100001054645:status-timeline).
+- In this batch, same name: VoltaGrid power plant (L100001047862:G100001054645:capacity-mw).
+- In this batch, same name: VoltaGrid power plant (L100001047862:G100001054645:capacity-per-engine).
+- In this batch, same name: VoltaGrid power plant (L100001047862:G100001054645:number-of-engines).
+- In this batch, same name: VoltaGrid power plant (L100001047862:G100001054645:equipment-manufacturer-model).
+- In this batch, same name: VoltaGrid power plant (L100001047862:G100001054645:fuel).
+- In this batch, same name: VoltaGrid power plant (L100001047862:G100001054645:turbine-engine-technology).
+- In this batch, same name: VoltaGrid power plant (L100001047862:G100001054645:owner-s).
+- In this batch, same name: VoltaGrid power plant (L100001047862:G100001054645:captive-industry-use).
+- In this batch, same name: VoltaGrid power plant (L100001047862:G100001054645:captive-industry-type).
+- In this batch, same name: VoltaGrid power plant (L100001047862:G100001054645:captive-non-industry-use).
+- In this batch, same name: VoltaGrid power plant (L100001047862:G100001054645:backup-power).
+- In this batch, same name: VoltaGrid power plant (L100001047862:G100001054645:notes).
+
+## MARA Pecos Upland power station
+
+- Same name: Pecos Power Plant (fossil gas, pre-construction), GEM location L100001047872.
+- Same name: Pecos power plant (fossil gas, pre-construction), GEM location L100001047756.
+- Nearby: Pecos Power Plant (fossil gas, pre-construction, 4.8 km away), GEM location L100001047872.
+- In this batch, same county: August Partners Reeves power station (us-tx:new:august-partners-reeves-power-station).
+- In this batch, same county: BPX Neptune power station (us-tx:new:bpx-neptune-power-station).
+- In this batch, same county: Integra Badger power station (us-tx:new:integra-badger-power-station).
+- In this batch, same name: Pecos Power Plant (L100001047872:G100001054666:status).
+- In this batch, same name: Pecos Power Plant (L100001047872:G100001054666:status-detail).
+- In this batch, same name: Pecos Power Plant (L100001047872:G100001054666:status-timeline).
+- In this batch, same name: Pecos Power Plant (L100001047872:G100001054666:capacity-mw).
+- In this batch, same name: Pecos Power Plant (L100001047872:G100001054666:fuel).
+- In this batch, same name: Pecos Power Plant (L100001047872:G100001054666:turbine-engine-technology).
+- In this batch, same name: Pecos Power Plant (L100001047872:G100001054666:owner-s).
+- In this batch, same name: Pecos Power Plant (L100001047872:G100001054666:start-year).
+- In this batch, same name: Pecos Power Plant (L100001047872:G100001054666:backup-power).
+- In this batch, same name: Pecos Power Plant (L100001047872:G100001096476:status).
+- In this batch, same name: Pecos Power Plant (L100001047872:G100001096476:status-detail).
+- In this batch, same name: Pecos Power Plant (L100001047872:G100001096476:status-timeline).
+- In this batch, same name: Pecos Power Plant (L100001047872:G100001096476:capacity-mw).
+- In this batch, same name: Pecos Power Plant (L100001047872:G100001096476:fuel).
+- In this batch, same name: Pecos Power Plant (L100001047872:G100001096476:turbine-engine-technology).
+- In this batch, same name: Pecos Power Plant (L100001047872:G100001096476:owner-s).
+- In this batch, same name: Pecos Power Plant (L100001047872:G100001096476:start-year).
+- In this batch, same name: Pecos Power Plant (L100001047872:G100001096476:backup-power).
+- In this batch, same name: Pecos Power Plant (L100001047872:G100001096476:notes).
+- In this batch, same name: Pecos power plant (L100001047756:G100001054466:capacity-mw).
+- In this batch, same name: Pecos power plant (L100001047756:G100001054466:owner-s).
+- In this batch, same name: Pecos power plant (L100001047756:G100001054467:capacity-mw).
+- In this batch, same name: Pecos power plant (L100001047756:G100001054467:owner-s).
+
+## Solaris Power Solutions Midlothian power station
+
+- Same name: Midlothian energy facility (fossil gas, operating), GEM location L100000402088.
+- Nearby: Midlothian energy facility (fossil gas, operating, 8.0 km away), GEM location L100000402088.
+- Nearby: Midlothian Energy Support Facility (fossil gas, pre-construction, 8.4 km away), GEM location L100001084691.
+- In this batch, same county: Victory Ellis power station (us-tx:new:victory-ellis-power-station).
+- In this batch, same county: Loop 9 Red Oak Data Center power station (us-tx:new:loop-9-red-oak-data-center-power-station).
+- In this batch, same name: Midlothian energy facility (L100000402088:G100000403176:status).
+- In this batch, same name: Midlothian energy facility (L100000402088:G100000403176:notes).
+- In this batch, same name: Midlothian energy facility (L100000402088:G100000403177:status).
+- In this batch, same name: Midlothian energy facility (L100000402088:G100000403177:notes).
+- In this batch, same name: Midlothian energy facility (L100000402088:G100000403178:status).
+- In this batch, same name: Midlothian energy facility (L100000402088:G100000403178:notes).
+- In this batch, same name: Midlothian energy facility (L100000402088:G100000403179:status).
+- In this batch, same name: Midlothian energy facility (L100000402088:G100000403179:notes).
+- In this batch, same name: Midlothian energy facility (L100000402088:G100000403180:status).
+- In this batch, same name: Midlothian energy facility (L100000402088:G100000403180:notes).
+- In this batch, same name: Midlothian energy facility (L100000402088:G100000403181:status).
+- In this batch, same name: Midlothian energy facility (L100000402088:G100000403181:notes).
+- In this batch, same name: Midlothian energy facility (L100000402088:G100000403176:equipment-manufacturer-model).
+- In this batch, same name: Midlothian energy facility (L100000402088:G100000403177:equipment-manufacturer-model).
+- In this batch, same name: Midlothian energy facility (L100000402088:G100000403178:equipment-manufacturer-model).
+- In this batch, same name: Midlothian energy facility (L100000402088:G100000403179:equipment-manufacturer-model).
+- In this batch, same name: Midlothian energy facility (L100000402088:G100000403180:equipment-manufacturer-model).
+- In this batch, same name: Midlothian energy facility (L100000402088:G100000403181:equipment-manufacturer-model).
+
+## ProPetro PWRPLANT N01 power station
+
+- In this batch, same name: ProPetro PWRPLANT F01 power station (us-tx:plant:promoted-65).
+- In this batch, same name: ProPetro RM power station (us-tx:plant:promoted-67).
+
+## ProPetro PWRPLANT F01 power station
+
+- Nearby: Aegle Power Generation Station (fossil gas, cancelled, shelved, 5.1 km away), GEM location L100000402414.
+- In this batch, same county: Karpower Valley Moored Power Plant (us-tx:new:karpower-valley-moored-power-plant).
+- In this batch, same county: SpaceX Starbase Data Center power station (us-tx:new:spacex-starbase-data-center-power-station).
+- In this batch, same county: Black Mountain Rattler power station (us-tx:new:black-mountain-rattler-power-station).
+- In this batch, same county: Tenaska Brownsville power station (us-tx:new:tenaska-brownsville-power-station).
+- In this batch, same name: ProPetro PWRPLANT N01 power station (us-tx:plant:promoted-64).
+- In this batch, same county: ProPetro PWRPLANT F02 power station (us-tx:plant:promoted-66).
+- In this batch, same name: ProPetro RM power station (us-tx:plant:promoted-67).
+
+## ProPetro PWRPLANT F02 power station
+
+- In this batch, same county: Karpower Valley Moored Power Plant (us-tx:new:karpower-valley-moored-power-plant).
+- In this batch, same county: SpaceX Starbase Data Center power station (us-tx:new:spacex-starbase-data-center-power-station).
+- In this batch, same county: Black Mountain Rattler power station (us-tx:new:black-mountain-rattler-power-station).
+- In this batch, same county: Tenaska Brownsville power station (us-tx:new:tenaska-brownsville-power-station).
+- In this batch, same county: ProPetro PWRPLANT F01 power station (us-tx:plant:promoted-65).
+- In this batch, same name: ProPetro RM power station (us-tx:plant:promoted-67).
+
+## ProPetro RM power station
+
+- In this batch, same county: NET Power Aurora 7 power station (us-tx:new:net-power-aurora-7-power-station).
+- In this batch, same county: Digital Doodle MIP Ranch power station (us-tx:new:digital-doodle-mip-ranch-power-station).
+- In this batch, same name: ProPetro Tarzan power station (us-tx:new:propetro-tarzan-power-station).
+- In this batch, same name: ProPetro PWRPLANT N01 power station (us-tx:plant:promoted-64).
+- In this batch, same name: ProPetro PWRPLANT F01 power station (us-tx:plant:promoted-65).
+- In this batch, same name: ProPetro PWRPLANT F02 power station (us-tx:plant:promoted-66).

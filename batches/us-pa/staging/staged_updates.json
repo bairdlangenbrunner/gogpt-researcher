@@ -22,7 +22,21 @@
       "tier_promoted": 16,
       "box_findings_rekeyed": 0,
       "box_findings_dropped": 0
-    }
+    },
+    "edits": [
+      {
+        "date": "2026-12-16",
+        "note": "4 validation report answers for items the old report query missed or that were answered under older rules"
+      },
+      {
+        "date": "2026-12-16",
+        "note": "Backup Power yes now always comes with the unit's captive fields (Captive Unit ticked, industry type data center, industry use power), since the web form shows the Backup Power box only after that. Backup Power records for Robins and Burlington (CO) were withdrawn: they are not data centers. Baccara's was withdrawn: its turbines give primary power and grid power, and the manual says Backup Power is not ticked for that."
+      },
+      {
+        "date": "2026-12-22",
+        "note": "13 undated timeline steps dated, one card per step; 1 status changes reworded to add a new timeline row and keep the older ones"
+      }
+    ]
   },
   "records": [
     {
@@ -104,7 +118,7 @@
       "current": {},
       "refs": {},
       "researcher_notes": "The City of Aliquippa legal notice says Town Council would consider the zoning resolution on March 5, 2025. This is the earliest dated local approval step I found. No air permit application was found. The date is in https://aliquippapa.gov/wp-content/uploads/2025/02/doc07611720250225144324.pdf.",
-      "action": "In the unit's Milestone Timeline, add this dated step: pre-construction, March 2025. Put the link in the entry's source."
+      "action": "In the unit's Milestone Timeline, enter this dated step: pre-construction, March 2025. If the timeline already has a row for that step with no date, open that row and fill in the date. If it has no such row, add one. Put the link in the entry's source. Keep every other row as it is."
     },
     {
       "gem_unit_id": "G100001093916",
@@ -185,7 +199,7 @@
       "current": {},
       "refs": {},
       "researcher_notes": "The City of Aliquippa legal notice says Town Council would consider the zoning resolution on March 5, 2025. This is the earliest dated local approval step I found. No air permit application was found. The date is in https://aliquippapa.gov/wp-content/uploads/2025/02/doc07611720250225144324.pdf.",
-      "action": "In the unit's Milestone Timeline, add this dated step: pre-construction, March 2025. Put the link in the entry's source."
+      "action": "In the unit's Milestone Timeline, enter this dated step: pre-construction, March 2025. If the timeline already has a row for that step with no date, open that row and fill in the date. If it has no such row, add one. Put the link in the entry's source. Keep every other row as it is."
     },
     {
       "gem_unit_id": "G100001093893",
@@ -226,17 +240,8 @@
       "independent": false,
       "source_language": "en",
       "researcher_notes": "The state environmental agency slide deck at https://files.dep.state.pa.us/RegionalResources/SERO/SEROPortalFiles/Community%20Info/AmazonDCFallsTwp/DEP%20Presentation.pdf (the timeline slide titled 'Amazon Plan Approval Timeline') says 'Installation of diesel-fired emergency engines began September 2025' and 'Operation/testing began April 2026 and is ongoing.' A WHYY article from July 2026 at https://whyy.org/articles/amazon-data-center-bucks-county-pa-gas-generators-impact/ says DEP officials told a community meeting that Amazon 'has already installed 76 diesel-powered generators at the site.' Both come from DEP, so they count as one source. The slide says operation and testing, not commercial operation, so I rate this as a single source status change. The reviewer can keep construction if they prefer to wait for a clear statement that the data center is running. Engines are Caterpillar 3516E diesel sets. The pending application for 280 natural gas engines (permit 09-0261A, 840 MW) is already staged as unit 2 of this plant in the statewide file, so it is not listed again here. Falls Township records opened: the Board of Supervisors meetings page, 142 agenda, minutes and packet documents since January 2025, searched for data center, generator, turbine and natural gas. The environmental advisory council minutes of July 10, 2025 repeat the state notice for the diesel emergency generators at the Amazon site. Nothing in the township records names another generation project at the site.",
-      "action": "Set Status of unit 1 (G100001093893) to operating. It now says construction. Add the 2 links below to the Status Data Source box. Keep the links already there.",
+      "action": "Add a new operating row to the Milestone Timeline of unit 1 (G100001093893). The status is now construction. Keep the construction row and every other older row. Add the 2 links below to the Status Data Source box. Keep the links already there.",
       "milestones": [
-        {
-          "status": "construction",
-          "year": 2025,
-          "period": "September",
-          "sources": [
-            "https://files.dep.state.pa.us/RegionalResources/SERO/SEROPortalFiles/Community%20Info/AmazonDCFallsTwp/DEP%20Presentation.pdf"
-          ],
-          "note": "DEP says installation of the diesel emergency engines began in September 2025."
-        },
         {
           "status": "operating",
           "year": 2026,
@@ -301,13 +306,21 @@
       "cluster": "G100001093893",
       "verdict": "change",
       "fields": {
-        "Backup Power": "yes"
+        "Backup Power": "yes",
+        "Captive industry type": "data center",
+        "Captive industry use": "power"
       },
       "current": {
-        "Backup Power": "no"
+        "Backup Power": "no",
+        "Captive industry type": "data center",
+        "Captive industry use": "power"
       },
       "refs": {
         "Backup Power Data Source": [
+          "https://files.dep.state.pa.us/RegionalResources/SERO/SEROPortalFiles/Community%20Info/AmazonDCFallsTwp/Air%20Quality%20Permit%20Approval%20Phase%201.pdf",
+          "https://whyy.org/articles/amazon-data-center-bucks-county-pa-gas-generators-impact/"
+        ],
+        "Captive Data Source": [
           "https://files.dep.state.pa.us/RegionalResources/SERO/SEROPortalFiles/Community%20Info/AmazonDCFallsTwp/Air%20Quality%20Permit%20Approval%20Phase%201.pdf",
           "https://whyy.org/articles/amazon-data-center-bucks-county-pa-gas-generators-impact/"
         ]
@@ -329,11 +342,12 @@
       "tier": "high",
       "independent": true,
       "source_language": "en",
-      "researcher_notes": "The plan approval at https://files.dep.state.pa.us/RegionalResources/SERO/SEROPortalFiles/Community%20Info/AmazonDCFallsTwp/Air%20Quality%20Permit%20Approval%20Phase%201.pdf calls the 72 engines 'critical emergency generators'. The WHYY article at https://whyy.org/articles/amazon-data-center-bucks-county-pa-gas-generators-impact/ says the generators 'produce backup power for the data center when its electricity supply from PECO is interrupted.'",
-      "action": "Set Backup Power of unit 1 (G100001093893) to yes. It now says no. Add the 2 links below to the Backup Power Data Source box. Keep the links already there.",
+      "researcher_notes": "The plan approval at https://files.dep.state.pa.us/RegionalResources/SERO/SEROPortalFiles/Community%20Info/AmazonDCFallsTwp/Air%20Quality%20Permit%20Approval%20Phase%201.pdf calls the 72 engines 'critical emergency generators'. The WHYY article at https://whyy.org/articles/amazon-data-center-bucks-county-pa-gas-generators-impact/ says the generators 'produce backup power for the data center when its electricity supply from PECO is interrupted.' Captive: the same document shows this unit is a backup fleet serving the data center, so the unit is captive with industry type data center and industry use power. In the database the unit itself is not yet marked captive, only the plant is.",
+      "action": "First open this unit in the web form and tick Captive Unit, because the Backup Power box only appears after that. Then choose data center in Captive Industry Type, set Captive Industry Use to power, and add the link below to Captive Datasource. Set Backup Power of unit 1 (G100001093893) to yes. It now says no. Add the 2 links below to the Backup Power Data Source box. Keep the links already there.",
       "checks": [
         39
-      ]
+      ],
+      "unit_captive_needed": true
     },
     {
       "gem_unit_id": "G100001093893",
@@ -441,7 +455,7 @@
           "sources": [
             "https://files.dep.state.pa.us/RegionalResources/SERO/SEROPortalFiles/Community%20Info/AmazonDCFallsTwp/DEP%20Presentation.pdf"
           ],
-          "note": "DEP slide says installation began September 2025."
+          "note": "DEP slide says installation began September 2025. DEP says installation of the diesel emergency engines began in September 2025."
         }
       ],
       "checks": [
@@ -454,7 +468,7 @@
       "current": {},
       "refs": {},
       "researcher_notes": "DEP slide says installation began September 2025. The date is in https://files.dep.state.pa.us/RegionalResources/SERO/SEROPortalFiles/Community%20Info/AmazonDCFallsTwp/DEP%20Presentation.pdf.",
-      "action": "In the unit's Milestone Timeline, add this dated step: construction, September 2025. Put the link in the entry's source."
+      "action": "In the unit's Milestone Timeline, enter this dated step: construction, September 2025. If the timeline already has a row for that step with no date, open that row and fill in the date. If it has no such row, add one. Put the link in the entry's source. Keep every other row as it is."
     },
     {
       "gem_unit_id": "G100001093886",
@@ -503,13 +517,20 @@
       "cluster": "G100001093886",
       "verdict": "change",
       "fields": {
-        "Backup Power": "yes"
+        "Backup Power": "yes",
+        "Captive industry type": "data center",
+        "Captive industry use": "power"
       },
       "current": {
-        "Backup Power": "no"
+        "Backup Power": "no",
+        "Captive industry type": "data center",
+        "Captive industry use": "power"
       },
       "refs": {
         "Backup Power Data Source": [
+          "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1522103%5B40-00158B%5D_Issued_v1.pdf"
+        ],
+        "Captive Data Source": [
           "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1522103%5B40-00158B%5D_Issued_v1.pdf"
         ]
       },
@@ -524,11 +545,12 @@
       "tier": "high",
       "independent": false,
       "source_language": "en",
-      "researcher_notes": "The plan approval at https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1522103%5B40-00158B%5D_Issued_v1.pdf calls the 101 Caterpillar 3516E engines 'critical emergency engines' (page 2, Plan Approval Description) and the whole data center fleet 'emergency generators'. They are standby engines, not routine power.",
-      "action": "Set Backup Power of unit 1 (G100001093886) to yes. It now says no. Add the link below to the Backup Power Data Source box. Keep the links already there.",
+      "researcher_notes": "The plan approval at https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1522103%5B40-00158B%5D_Issued_v1.pdf calls the 101 Caterpillar 3516E engines 'critical emergency engines' (page 2, Plan Approval Description) and the whole data center fleet 'emergency generators'. They are standby engines, not routine power. Captive: the same document shows this unit is a backup fleet serving the data center, so the unit is captive with industry type data center and industry use power. In the database the unit itself is not yet marked captive, only the plant is.",
+      "action": "First open this unit in the web form and tick Captive Unit, because the Backup Power box only appears after that. Then choose data center in Captive Industry Type, set Captive Industry Use to power, and add the link below to Captive Datasource. Set Backup Power of unit 1 (G100001093886) to yes. It now says no. Add the link below to the Backup Power Data Source box. Keep the links already there.",
       "checks": [
         39
-      ]
+      ],
+      "unit_captive_needed": true
     },
     {
       "gem_unit_id": "G100001093886",
@@ -616,7 +638,7 @@
       "current": {},
       "refs": {},
       "researcher_notes": "This is the date of the public notice, which is the earliest dated report I could cite. The state permit list shows the application was received earlier, on April 1, 2025, but I could not open that page, so the human should check the list entry for authorization 1522103. The date is in https://paenvironmentdaily.blogspot.com/2025/10/dep-invites-comments-on-air-quality.html.",
-      "action": "In the unit's Milestone Timeline, add this dated step: pre-construction, October 2025. Put the link in the entry's source."
+      "action": "In the unit's Milestone Timeline, enter this dated step: pre-construction, October 2025. If the timeline already has a row for that step with no date, open that row and fill in the date. If it has no such row, add one. Put the link in the entry's source. Keep every other row as it is."
     },
     {
       "gem_unit_id": "G100001093887",
@@ -741,13 +763,20 @@
       "cluster": "G100001093887",
       "verdict": "change",
       "fields": {
-        "Backup Power": "yes"
+        "Backup Power": "yes",
+        "Captive industry type": "data center",
+        "Captive industry use": "power"
       },
       "current": {
-        "Backup Power": "no"
+        "Backup Power": "no",
+        "Captive industry type": "data center",
+        "Captive industry use": "power"
       },
       "refs": {
         "Backup Power Data Source": [
+          "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-33/1169.html"
+        ],
+        "Captive Data Source": [
           "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-33/1169.html"
         ]
       },
@@ -762,11 +791,12 @@
       "tier": "high",
       "independent": false,
       "source_language": "en",
-      "researcher_notes": "The notice at https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-33/1169.html calls the engines 'critical emergency generators' for the existing data center.",
-      "action": "Set Backup Power of unit 2 (G100001093887) to yes. It now says no. Add the link below to the Backup Power Data Source box. Keep the links already there.",
+      "researcher_notes": "The notice at https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-33/1169.html calls the engines 'critical emergency generators' for the existing data center. Captive: the same document shows this unit is a backup fleet serving the data center, so the unit is captive with industry type data center and industry use power. In the database the unit itself is not yet marked captive, only the plant is.",
+      "action": "First open this unit in the web form and tick Captive Unit, because the Backup Power box only appears after that. Then choose data center in Captive Industry Type, set Captive Industry Use to power, and add the link below to Captive Datasource. Set Backup Power of unit 2 (G100001093887) to yes. It now says no. Add the link below to the Backup Power Data Source box. Keep the links already there.",
       "checks": [
         39
-      ]
+      ],
+      "unit_captive_needed": true
     },
     {
       "gem_unit_id": "G100001093887",
@@ -847,7 +877,7 @@
       "current": {},
       "refs": {},
       "researcher_notes": "The Bulletin notice says 'Application received: January 22, 2026'. The date is in https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-33/1169.html.",
-      "action": "In the unit's Milestone Timeline, add this dated step: pre-construction, January 2026. Put the link in the entry's source."
+      "action": "In the unit's Milestone Timeline, enter this dated step: pre-construction, January 2026. If the timeline already has a row for that step with no date, open that row and fill in the date. If it has no such row, add one. Put the link in the entry's source. Keep every other row as it is."
     },
     {
       "gem_unit_id": "G100000402464",
@@ -1250,7 +1280,7 @@
       "current": {},
       "refs": {},
       "researcher_notes": "LS Power submitted its Armstrong steam cycle conversion proposal to PJM by March 14, 2025, the date of the article. PJM queue entry AH1-734 was queued April 10, 2025. The date is in https://www.publicpower.org/periodical/article/ls-power-submits-proposal-construct-approximately-700-mw-across-pjm.",
-      "action": "In the unit's Milestone Timeline, add this dated step: pre-construction, March 2025. Put the link in the entry's source."
+      "action": "In the unit's Milestone Timeline, enter this dated step: pre-construction, March 2025. If the timeline already has a row for that step with no date, open that row and fill in the date. If it has no such row, add one. Put the link in the entry's source. Keep every other row as it is."
     },
     {
       "gem_unit_id": "G100001052865",
@@ -1629,7 +1659,7 @@
       "current": {},
       "refs": {},
       "researcher_notes": "Talen Energy and the Sierra Club announced the settlement to end coal burning by the end of 2028 The date is in https://witf.org/2018/02/15/brunner_island_agrees_to_stop_using_coal_after_facing_lawsuit.",
-      "action": "In the unit's Milestone Timeline, add this dated step: announced, February 2018. Put the link in the entry's source."
+      "action": "In the unit's Milestone Timeline, enter this dated step: announced, February 2018. If the timeline already has a row for that step with no date, open that row and fill in the date. If it has no such row, add one. Put the link in the entry's source. Keep every other row as it is."
     },
     {
       "gem_unit_id": "G100001017936",
@@ -1861,7 +1891,7 @@
       "current": {},
       "refs": {},
       "researcher_notes": "Talen Energy and the Sierra Club announced the settlement to end coal burning by the end of 2028 The date is in https://witf.org/2018/02/15/brunner_island_agrees_to_stop_using_coal_after_facing_lawsuit.",
-      "action": "In the unit's Milestone Timeline, add this dated step: announced, February 2018. Put the link in the entry's source."
+      "action": "In the unit's Milestone Timeline, enter this dated step: announced, February 2018. If the timeline already has a row for that step with no date, open that row and fill in the date. If it has no such row, add one. Put the link in the entry's source. Keep every other row as it is."
     },
     {
       "gem_unit_id": "G100001017937",
@@ -2093,7 +2123,7 @@
       "current": {},
       "refs": {},
       "researcher_notes": "Talen Energy and the Sierra Club announced the settlement to end coal burning by the end of 2028 The date is in https://witf.org/2018/02/15/brunner_island_agrees_to_stop_using_coal_after_facing_lawsuit.",
-      "action": "In the unit's Milestone Timeline, add this dated step: announced, February 2018. Put the link in the entry's source."
+      "action": "In the unit's Milestone Timeline, enter this dated step: announced, February 2018. If the timeline already has a row for that step with no date, open that row and fill in the date. If it has no such row, add one. Put the link in the entry's source. Keep every other row as it is."
     },
     {
       "gem_unit_id": "G100001053116",
@@ -2130,6 +2160,49 @@
       "action": "Set Equipment Manufacturer/Model of unit 1 (G100001053116) to Liberty Energy modular 25 MW power blocks. It now says not found. Add the link below to the Turbine/Engine Equipment Data Source box. Keep the links already there.",
       "checks": [
         10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001053116",
+      "gem_plant_id": "L100001046842",
+      "plant_name": "Fort Cherry power station",
+      "unit_name": "1",
+      "country": "United States",
+      "cluster": "G100001053116",
+      "source_language": "en",
+      "record_id": "L100001046842:G100001053116:milestone-pre-construction",
+      "verdict": "fill",
+      "fields": {},
+      "current": {},
+      "refs": {},
+      "verifications": [
+        {
+          "url": "https://www.datacenterdynamics.com/en/news/liberty-energy-range-resources-ilc-to-build-gas-plant-for-data-centers-in-pennsylvania",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "medium",
+      "independent": false,
+      "milestones": [
+        {
+          "status": "pre-construction",
+          "year": 2025,
+          "period": "April",
+          "sources": [
+            "https://www.datacenterdynamics.com/en/news/liberty-energy-range-resources-ilc-to-build-gas-plant-for-data-centers-in-pennsylvania"
+          ],
+          "note": "The Data Center Dynamics article of April 10, 2025 reports that Liberty Energy, Range Resources and the site's owner, Imperial Land Corporation, agreed to build the plant at the Fort Cherry Development District.",
+          "period_note": "This is the date the partners and the landowner announced their agreement. No permit, zoning or grid connection filing was found."
+        }
+      ],
+      "researcher_notes": "The Data Center Dynamics article of April 10, 2025 reports that Liberty Energy, Range Resources and the site's owner, Imperial Land Corporation, agreed to build the plant at the Fort Cherry Development District. This is the date the partners and the landowner announced their agreement. No permit, zoning or grid connection filing was found. The link is https://www.datacenterdynamics.com/en/news/liberty-energy-range-resources-ilc-to-build-gas-plant-for-data-centers-in-pennsylvania.",
+      "action": "In the unit's Milestone Timeline, the pre-construction step has no date. Set its Event Year to 2025 and its month to April. Add the link below to that step's sources and keep the sources already there.",
+      "checks": [
+        7,
+        10,
+        38
       ]
     },
     {
@@ -2274,6 +2347,54 @@
       ]
     },
     {
+      "gem_unit_id": "G100001048349",
+      "gem_plant_id": "L100000104145",
+      "plant_name": "Homer City Generating Station",
+      "unit_name": "1",
+      "country": "United States",
+      "cluster": "G100001048349",
+      "source_language": "en",
+      "record_id": "L100000104145:G100001048349:milestone-construction",
+      "verdict": "fill",
+      "fields": {},
+      "current": {},
+      "refs": {},
+      "verifications": [
+        {
+          "url": "https://www.businesswire.com/news/home/20260326477595/en/Homer-City-Redevelopment-Reaches-1000-Workers-on-Construction-Site",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://www.businesswire.com/news/home/20260401716982/en/Homer-City-Redevelopment-Crosses-the-First-Steel-Threshold",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "medium",
+      "independent": false,
+      "milestones": [
+        {
+          "status": "construction",
+          "year": 2026,
+          "period": "March",
+          "sources": [
+            "https://www.businesswire.com/news/home/20260326477595/en/Homer-City-Redevelopment-Reaches-1000-Workers-on-Construction-Site",
+            "https://www.businesswire.com/news/home/20260401716982/en/Homer-City-Redevelopment-Crosses-the-First-Steel-Threshold"
+          ],
+          "note": "The Business Wire press release of March 26, 2026 says 'more than 1,000 workers are now active on the Homer City Energy Campus' and calls it 'currently under construction'. A second release, dated April 1, 2026, says steel work follows completion of extensive underground foundation work.",
+          "period_note": "This is the earliest report found of work under way. Work began before then, and no start date was found."
+        }
+      ],
+      "researcher_notes": "The Business Wire press release of March 26, 2026 says 'more than 1,000 workers are now active on the Homer City Energy Campus' and calls it 'currently under construction'. A second release, dated April 1, 2026, says steel work follows completion of extensive underground foundation work. This is the earliest report found of work under way. Work began before then, and no start date was found. The links are https://www.businesswire.com/news/home/20260326477595/en/Homer-City-Redevelopment-Reaches-1000-Workers-on-Construction-Site and https://www.businesswire.com/news/home/20260401716982/en/Homer-City-Redevelopment-Crosses-the-First-Steel-Threshold.",
+      "action": "In the unit's Milestone Timeline, the construction step has no date. Set its Event Year to 2026 and its month to March. Add the 2 links below to that step's sources and keep the sources already there.",
+      "checks": [
+        7
+      ]
+    },
+    {
       "gem_unit_id": "G100001053044",
       "gem_plant_id": "L100000104145",
       "plant_name": "Homer City Generating Station",
@@ -2414,6 +2535,54 @@
       ]
     },
     {
+      "gem_unit_id": "G100001053044",
+      "gem_plant_id": "L100000104145",
+      "plant_name": "Homer City Generating Station",
+      "unit_name": "2",
+      "country": "United States",
+      "cluster": "G100001053044",
+      "source_language": "en",
+      "record_id": "L100000104145:G100001053044:milestone-construction",
+      "verdict": "fill",
+      "fields": {},
+      "current": {},
+      "refs": {},
+      "verifications": [
+        {
+          "url": "https://www.businesswire.com/news/home/20260326477595/en/Homer-City-Redevelopment-Reaches-1000-Workers-on-Construction-Site",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://www.businesswire.com/news/home/20260401716982/en/Homer-City-Redevelopment-Crosses-the-First-Steel-Threshold",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "medium",
+      "independent": false,
+      "milestones": [
+        {
+          "status": "construction",
+          "year": 2026,
+          "period": "March",
+          "sources": [
+            "https://www.businesswire.com/news/home/20260326477595/en/Homer-City-Redevelopment-Reaches-1000-Workers-on-Construction-Site",
+            "https://www.businesswire.com/news/home/20260401716982/en/Homer-City-Redevelopment-Crosses-the-First-Steel-Threshold"
+          ],
+          "note": "The Business Wire press release of March 26, 2026 says 'more than 1,000 workers are now active on the Homer City Energy Campus' and calls it 'currently under construction'. A second release, dated April 1, 2026, says steel work follows completion of extensive underground foundation work.",
+          "period_note": "This is the earliest report found of work under way. Work began before then, and no start date was found."
+        }
+      ],
+      "researcher_notes": "The Business Wire press release of March 26, 2026 says 'more than 1,000 workers are now active on the Homer City Energy Campus' and calls it 'currently under construction'. A second release, dated April 1, 2026, says steel work follows completion of extensive underground foundation work. This is the earliest report found of work under way. Work began before then, and no start date was found. The links are https://www.businesswire.com/news/home/20260326477595/en/Homer-City-Redevelopment-Reaches-1000-Workers-on-Construction-Site and https://www.businesswire.com/news/home/20260401716982/en/Homer-City-Redevelopment-Crosses-the-First-Steel-Threshold.",
+      "action": "In the unit's Milestone Timeline, the construction step has no date. Set its Event Year to 2026 and its month to March. Add the 2 links below to that step's sources and keep the sources already there.",
+      "checks": [
+        7
+      ]
+    },
+    {
       "gem_unit_id": "G100001053045",
       "gem_plant_id": "L100000104145",
       "plant_name": "Homer City Generating Station",
@@ -2551,6 +2720,54 @@
       "action": "Leave Backup Power of unit 3 (G100001053045) as no. It is still correct. Add the link below to the Backup Power Data Source box. Keep the links already there.",
       "checks": [
         39
+      ]
+    },
+    {
+      "gem_unit_id": "G100001053045",
+      "gem_plant_id": "L100000104145",
+      "plant_name": "Homer City Generating Station",
+      "unit_name": "3",
+      "country": "United States",
+      "cluster": "G100001053045",
+      "source_language": "en",
+      "record_id": "L100000104145:G100001053045:milestone-construction",
+      "verdict": "fill",
+      "fields": {},
+      "current": {},
+      "refs": {},
+      "verifications": [
+        {
+          "url": "https://www.businesswire.com/news/home/20260326477595/en/Homer-City-Redevelopment-Reaches-1000-Workers-on-Construction-Site",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://www.businesswire.com/news/home/20260401716982/en/Homer-City-Redevelopment-Crosses-the-First-Steel-Threshold",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "medium",
+      "independent": false,
+      "milestones": [
+        {
+          "status": "construction",
+          "year": 2026,
+          "period": "March",
+          "sources": [
+            "https://www.businesswire.com/news/home/20260326477595/en/Homer-City-Redevelopment-Reaches-1000-Workers-on-Construction-Site",
+            "https://www.businesswire.com/news/home/20260401716982/en/Homer-City-Redevelopment-Crosses-the-First-Steel-Threshold"
+          ],
+          "note": "The Business Wire press release of March 26, 2026 says 'more than 1,000 workers are now active on the Homer City Energy Campus' and calls it 'currently under construction'. A second release, dated April 1, 2026, says steel work follows completion of extensive underground foundation work.",
+          "period_note": "This is the earliest report found of work under way. Work began before then, and no start date was found."
+        }
+      ],
+      "researcher_notes": "The Business Wire press release of March 26, 2026 says 'more than 1,000 workers are now active on the Homer City Energy Campus' and calls it 'currently under construction'. A second release, dated April 1, 2026, says steel work follows completion of extensive underground foundation work. This is the earliest report found of work under way. Work began before then, and no start date was found. The links are https://www.businesswire.com/news/home/20260326477595/en/Homer-City-Redevelopment-Reaches-1000-Workers-on-Construction-Site and https://www.businesswire.com/news/home/20260401716982/en/Homer-City-Redevelopment-Crosses-the-First-Steel-Threshold.",
+      "action": "In the unit's Milestone Timeline, the construction step has no date. Set its Event Year to 2026 and its month to March. Add the 2 links below to that step's sources and keep the sources already there.",
+      "checks": [
+        7
       ]
     },
     {
@@ -2695,6 +2912,54 @@
       ]
     },
     {
+      "gem_unit_id": "G100001053042",
+      "gem_plant_id": "L100000104145",
+      "plant_name": "Homer City Generating Station",
+      "unit_name": "4",
+      "country": "United States",
+      "cluster": "G100001053042",
+      "source_language": "en",
+      "record_id": "L100000104145:G100001053042:milestone-construction",
+      "verdict": "fill",
+      "fields": {},
+      "current": {},
+      "refs": {},
+      "verifications": [
+        {
+          "url": "https://www.businesswire.com/news/home/20260326477595/en/Homer-City-Redevelopment-Reaches-1000-Workers-on-Construction-Site",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://www.businesswire.com/news/home/20260401716982/en/Homer-City-Redevelopment-Crosses-the-First-Steel-Threshold",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "medium",
+      "independent": false,
+      "milestones": [
+        {
+          "status": "construction",
+          "year": 2026,
+          "period": "March",
+          "sources": [
+            "https://www.businesswire.com/news/home/20260326477595/en/Homer-City-Redevelopment-Reaches-1000-Workers-on-Construction-Site",
+            "https://www.businesswire.com/news/home/20260401716982/en/Homer-City-Redevelopment-Crosses-the-First-Steel-Threshold"
+          ],
+          "note": "The Business Wire press release of March 26, 2026 says 'more than 1,000 workers are now active on the Homer City Energy Campus' and calls it 'currently under construction'. A second release, dated April 1, 2026, says steel work follows completion of extensive underground foundation work.",
+          "period_note": "This is the earliest report found of work under way. Work began before then, and no start date was found."
+        }
+      ],
+      "researcher_notes": "The Business Wire press release of March 26, 2026 says 'more than 1,000 workers are now active on the Homer City Energy Campus' and calls it 'currently under construction'. A second release, dated April 1, 2026, says steel work follows completion of extensive underground foundation work. This is the earliest report found of work under way. Work began before then, and no start date was found. The links are https://www.businesswire.com/news/home/20260326477595/en/Homer-City-Redevelopment-Reaches-1000-Workers-on-Construction-Site and https://www.businesswire.com/news/home/20260401716982/en/Homer-City-Redevelopment-Crosses-the-First-Steel-Threshold.",
+      "action": "In the unit's Milestone Timeline, the construction step has no date. Set its Event Year to 2026 and its month to March. Add the 2 links below to that step's sources and keep the sources already there.",
+      "checks": [
+        7
+      ]
+    },
+    {
       "gem_unit_id": "G100001053046",
       "gem_plant_id": "L100000104145",
       "plant_name": "Homer City Generating Station",
@@ -2832,6 +3097,54 @@
       "action": "Leave Backup Power of unit 5 (G100001053046) as no. It is still correct. Add the link below to the Backup Power Data Source box. Keep the links already there.",
       "checks": [
         39
+      ]
+    },
+    {
+      "gem_unit_id": "G100001053046",
+      "gem_plant_id": "L100000104145",
+      "plant_name": "Homer City Generating Station",
+      "unit_name": "5",
+      "country": "United States",
+      "cluster": "G100001053046",
+      "source_language": "en",
+      "record_id": "L100000104145:G100001053046:milestone-construction",
+      "verdict": "fill",
+      "fields": {},
+      "current": {},
+      "refs": {},
+      "verifications": [
+        {
+          "url": "https://www.businesswire.com/news/home/20260326477595/en/Homer-City-Redevelopment-Reaches-1000-Workers-on-Construction-Site",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://www.businesswire.com/news/home/20260401716982/en/Homer-City-Redevelopment-Crosses-the-First-Steel-Threshold",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "medium",
+      "independent": false,
+      "milestones": [
+        {
+          "status": "construction",
+          "year": 2026,
+          "period": "March",
+          "sources": [
+            "https://www.businesswire.com/news/home/20260326477595/en/Homer-City-Redevelopment-Reaches-1000-Workers-on-Construction-Site",
+            "https://www.businesswire.com/news/home/20260401716982/en/Homer-City-Redevelopment-Crosses-the-First-Steel-Threshold"
+          ],
+          "note": "The Business Wire press release of March 26, 2026 says 'more than 1,000 workers are now active on the Homer City Energy Campus' and calls it 'currently under construction'. A second release, dated April 1, 2026, says steel work follows completion of extensive underground foundation work.",
+          "period_note": "This is the earliest report found of work under way. Work began before then, and no start date was found."
+        }
+      ],
+      "researcher_notes": "The Business Wire press release of March 26, 2026 says 'more than 1,000 workers are now active on the Homer City Energy Campus' and calls it 'currently under construction'. A second release, dated April 1, 2026, says steel work follows completion of extensive underground foundation work. This is the earliest report found of work under way. Work began before then, and no start date was found. The links are https://www.businesswire.com/news/home/20260326477595/en/Homer-City-Redevelopment-Reaches-1000-Workers-on-Construction-Site and https://www.businesswire.com/news/home/20260401716982/en/Homer-City-Redevelopment-Crosses-the-First-Steel-Threshold.",
+      "action": "In the unit's Milestone Timeline, the construction step has no date. Set its Event Year to 2026 and its month to March. Add the 2 links below to that step's sources and keep the sources already there.",
+      "checks": [
+        7
       ]
     },
     {
@@ -2975,6 +3288,54 @@
       ]
     },
     {
+      "gem_unit_id": "G100001053047",
+      "gem_plant_id": "L100000104145",
+      "plant_name": "Homer City Generating Station",
+      "unit_name": "6",
+      "country": "United States",
+      "cluster": "G100001053047",
+      "source_language": "en",
+      "record_id": "L100000104145:G100001053047:milestone-construction",
+      "verdict": "fill",
+      "fields": {},
+      "current": {},
+      "refs": {},
+      "verifications": [
+        {
+          "url": "https://www.businesswire.com/news/home/20260326477595/en/Homer-City-Redevelopment-Reaches-1000-Workers-on-Construction-Site",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://www.businesswire.com/news/home/20260401716982/en/Homer-City-Redevelopment-Crosses-the-First-Steel-Threshold",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "medium",
+      "independent": false,
+      "milestones": [
+        {
+          "status": "construction",
+          "year": 2026,
+          "period": "March",
+          "sources": [
+            "https://www.businesswire.com/news/home/20260326477595/en/Homer-City-Redevelopment-Reaches-1000-Workers-on-Construction-Site",
+            "https://www.businesswire.com/news/home/20260401716982/en/Homer-City-Redevelopment-Crosses-the-First-Steel-Threshold"
+          ],
+          "note": "The Business Wire press release of March 26, 2026 says 'more than 1,000 workers are now active on the Homer City Energy Campus' and calls it 'currently under construction'. A second release, dated April 1, 2026, says steel work follows completion of extensive underground foundation work.",
+          "period_note": "This is the earliest report found of work under way. Work began before then, and no start date was found."
+        }
+      ],
+      "researcher_notes": "The Business Wire press release of March 26, 2026 says 'more than 1,000 workers are now active on the Homer City Energy Campus' and calls it 'currently under construction'. A second release, dated April 1, 2026, says steel work follows completion of extensive underground foundation work. This is the earliest report found of work under way. Work began before then, and no start date was found. The links are https://www.businesswire.com/news/home/20260326477595/en/Homer-City-Redevelopment-Reaches-1000-Workers-on-Construction-Site and https://www.businesswire.com/news/home/20260401716982/en/Homer-City-Redevelopment-Crosses-the-First-Steel-Threshold.",
+      "action": "In the unit's Milestone Timeline, the construction step has no date. Set its Event Year to 2026 and its month to March. Add the 2 links below to that step's sources and keep the sources already there.",
+      "checks": [
+        7
+      ]
+    },
+    {
       "gem_unit_id": "G100001053043",
       "gem_plant_id": "L100000104145",
       "plant_name": "Homer City Generating Station",
@@ -3112,6 +3473,54 @@
       "action": "Leave Backup Power of unit 7 (G100001053043) as no. It is still correct. Add the link below to the Backup Power Data Source box. Keep the links already there.",
       "checks": [
         39
+      ]
+    },
+    {
+      "gem_unit_id": "G100001053043",
+      "gem_plant_id": "L100000104145",
+      "plant_name": "Homer City Generating Station",
+      "unit_name": "7",
+      "country": "United States",
+      "cluster": "G100001053043",
+      "source_language": "en",
+      "record_id": "L100000104145:G100001053043:milestone-construction",
+      "verdict": "fill",
+      "fields": {},
+      "current": {},
+      "refs": {},
+      "verifications": [
+        {
+          "url": "https://www.businesswire.com/news/home/20260326477595/en/Homer-City-Redevelopment-Reaches-1000-Workers-on-Construction-Site",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://www.businesswire.com/news/home/20260401716982/en/Homer-City-Redevelopment-Crosses-the-First-Steel-Threshold",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "medium",
+      "independent": false,
+      "milestones": [
+        {
+          "status": "construction",
+          "year": 2026,
+          "period": "March",
+          "sources": [
+            "https://www.businesswire.com/news/home/20260326477595/en/Homer-City-Redevelopment-Reaches-1000-Workers-on-Construction-Site",
+            "https://www.businesswire.com/news/home/20260401716982/en/Homer-City-Redevelopment-Crosses-the-First-Steel-Threshold"
+          ],
+          "note": "The Business Wire press release of March 26, 2026 says 'more than 1,000 workers are now active on the Homer City Energy Campus' and calls it 'currently under construction'. A second release, dated April 1, 2026, says steel work follows completion of extensive underground foundation work.",
+          "period_note": "This is the earliest report found of work under way. Work began before then, and no start date was found."
+        }
+      ],
+      "researcher_notes": "The Business Wire press release of March 26, 2026 says 'more than 1,000 workers are now active on the Homer City Energy Campus' and calls it 'currently under construction'. A second release, dated April 1, 2026, says steel work follows completion of extensive underground foundation work. This is the earliest report found of work under way. Work began before then, and no start date was found. The links are https://www.businesswire.com/news/home/20260326477595/en/Homer-City-Redevelopment-Reaches-1000-Workers-on-Construction-Site and https://www.businesswire.com/news/home/20260401716982/en/Homer-City-Redevelopment-Crosses-the-First-Steel-Threshold.",
+      "action": "In the unit's Milestone Timeline, the construction step has no date. Set its Event Year to 2026 and its month to March. Add the 2 links below to that step's sources and keep the sources already there.",
+      "checks": [
+        7
       ]
     },
     {
@@ -3351,6 +3760,48 @@
       ]
     },
     {
+      "gem_unit_id": "G100001070694",
+      "gem_plant_id": "L100000104145",
+      "plant_name": "Homer City Generating Station",
+      "unit_name": "8",
+      "country": "United States",
+      "cluster": "G100001070694",
+      "source_language": "en",
+      "record_id": "L100000104145:G100001070694:milestone-pre-construction",
+      "verdict": "fill",
+      "fields": {},
+      "current": {},
+      "refs": {},
+      "verifications": [
+        {
+          "url": "https://files.dep.state.pa.us/regionalresources/NWRO/NWROPortalFiles/Homer-City/Air/Final-AQ-Plan-Approval/Tech%20Review%20Memo%20Signed%2020251118.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "milestones": [
+        {
+          "status": "pre-construction",
+          "year": 2025,
+          "period": "April",
+          "sources": [
+            "https://files.dep.state.pa.us/regionalresources/NWRO/NWROPortalFiles/Homer-City/Air/Final-AQ-Plan-Approval/Tech%20Review%20Memo%20Signed%2020251118.pdf"
+          ],
+          "note": "The Pennsylvania environmental agency's review memo for the Homer City air permit, signed November 18, 2025, says 'On April 4, 2025, the Department' received the plan approval application."
+        }
+      ],
+      "researcher_notes": "The Pennsylvania environmental agency's review memo for the Homer City air permit, signed November 18, 2025, says 'On April 4, 2025, the Department' received the plan approval application. The link is https://files.dep.state.pa.us/regionalresources/NWRO/NWROPortalFiles/Homer-City/Air/Final-AQ-Plan-Approval/Tech%20Review%20Memo%20Signed%2020251118.pdf.",
+      "action": "In the unit's Milestone Timeline, the pre-construction step has no date. Set its Event Year to 2025 and its month to April. Add the link below to that step's sources and keep the sources already there.",
+      "checks": [
+        7,
+        10,
+        38
+      ]
+    },
+    {
       "gem_unit_id": "G100001093911",
       "gem_plant_id": "L100001083210",
       "plant_name": "Lancaster Data Center power station 1",
@@ -3360,13 +3811,20 @@
       "cluster": "G100001093911",
       "verdict": "change",
       "fields": {
-        "Backup Power": "yes"
+        "Backup Power": "yes",
+        "Captive industry type": "data center",
+        "Captive industry use": "power"
       },
       "current": {
-        "Backup Power": "no"
+        "Backup Power": "no",
+        "Captive industry type": "data center",
+        "Captive industry use": "power"
       },
       "refs": {
         "Backup Power Data Source": [
+          "https://paenvironmentdaily.blogspot.com/2026/01/dep-issues-air-quality-permit-for-176.html"
+        ],
+        "Captive Data Source": [
           "https://paenvironmentdaily.blogspot.com/2026/01/dep-issues-air-quality-permit-for-176.html"
         ]
       },
@@ -3381,11 +3839,12 @@
       "tier": "high",
       "independent": false,
       "source_language": "en",
-      "researcher_notes": "Backup power: - The Pennsylvania Environment Digest post from January 2026 at https://paenvironmentdaily.blogspot.com/2026/01/dep-issues-air-quality-permit-for-176.html says the air permit covers '176 - 3.25 MW backup diesel generators' for the Greenfield Road Owner data center project. - So these engines are backup power, and the box should be yes. No change found to status, capacity, fuel, engine count or owner. The permit story still says 176 engines of 3.25 MW, which matches 72 plus 104 engines in GEM.",
-      "action": "Set Backup Power of unit Phase 1 (G100001093911) to yes. It now says no. Add the link below to the Backup Power Data Source box. Keep the links already there.",
+      "researcher_notes": "Backup power: - The Pennsylvania Environment Digest post from January 2026 at https://paenvironmentdaily.blogspot.com/2026/01/dep-issues-air-quality-permit-for-176.html says the air permit covers '176 - 3.25 MW backup diesel generators' for the Greenfield Road Owner data center project. - So these engines are backup power, and the box should be yes. No change found to status, capacity, fuel, engine count or owner. The permit story still says 176 engines of 3.25 MW, which matches 72 plus 104 engines in GEM. Captive: the same document shows this unit is a backup fleet serving the data center, so the unit is captive with industry type data center and industry use power. In the database the unit itself is not yet marked captive, only the plant is.",
+      "action": "First open this unit in the web form and tick Captive Unit, because the Backup Power box only appears after that. Then choose data center in Captive Industry Type, set Captive Industry Use to power, and add the link below to Captive Datasource. Set Backup Power of unit Phase 1 (G100001093911) to yes. It now says no. Add the link below to the Backup Power Data Source box. Keep the links already there.",
       "checks": [
         39
-      ]
+      ],
+      "unit_captive_needed": true
     },
     {
       "gem_unit_id": "G100001093911",
@@ -3476,7 +3935,7 @@
       "current": {},
       "refs": {},
       "researcher_notes": "WITF reported phase one was under construction on October 19, 2025. The date is in https://www.witf.org/2025/10/19/data-centers-second-phase-expected-to-cost-up-to-2-5-billion-in-lancaster-county/.",
-      "action": "In the unit's Milestone Timeline, add this dated step: construction, October 2025. Put the link in the entry's source."
+      "action": "In the unit's Milestone Timeline, enter this dated step: construction, October 2025. If the timeline already has a row for that step with no date, open that row and fill in the date. If it has no such row, add one. Put the link in the entry's source. Keep every other row as it is."
     },
     {
       "gem_unit_id": "G100001093912",
@@ -3488,13 +3947,20 @@
       "cluster": "G100001093912",
       "verdict": "change",
       "fields": {
-        "Backup Power": "yes"
+        "Backup Power": "yes",
+        "Captive industry type": "data center",
+        "Captive industry use": "power"
       },
       "current": {
-        "Backup Power": "no"
+        "Backup Power": "no",
+        "Captive industry type": "data center",
+        "Captive industry use": "power"
       },
       "refs": {
         "Backup Power Data Source": [
+          "https://paenvironmentdaily.blogspot.com/2026/01/dep-issues-air-quality-permit-for-176.html"
+        ],
+        "Captive Data Source": [
           "https://paenvironmentdaily.blogspot.com/2026/01/dep-issues-air-quality-permit-for-176.html"
         ]
       },
@@ -3509,11 +3975,12 @@
       "tier": "high",
       "independent": false,
       "source_language": "en",
-      "researcher_notes": "Backup power: - The Pennsylvania Environment Digest post from January 2026 at https://paenvironmentdaily.blogspot.com/2026/01/dep-issues-air-quality-permit-for-176.html says the air permit covers '176 - 3.25 MW backup diesel generators' for the Greenfield Road Owner data center project. - So these engines are backup power, and the box should be yes. No change found to status, capacity, fuel, engine count or owner. The permit story still says 176 engines of 3.25 MW, which matches 72 plus 104 engines in GEM.",
-      "action": "Set Backup Power of unit Phase 2-3 (G100001093912) to yes. It now says no. Add the link below to the Backup Power Data Source box. Keep the links already there.",
+      "researcher_notes": "Backup power: - The Pennsylvania Environment Digest post from January 2026 at https://paenvironmentdaily.blogspot.com/2026/01/dep-issues-air-quality-permit-for-176.html says the air permit covers '176 - 3.25 MW backup diesel generators' for the Greenfield Road Owner data center project. - So these engines are backup power, and the box should be yes. No change found to status, capacity, fuel, engine count or owner. The permit story still says 176 engines of 3.25 MW, which matches 72 plus 104 engines in GEM. Captive: the same document shows this unit is a backup fleet serving the data center, so the unit is captive with industry type data center and industry use power. In the database the unit itself is not yet marked captive, only the plant is.",
+      "action": "First open this unit in the web form and tick Captive Unit, because the Backup Power box only appears after that. Then choose data center in Captive Industry Type, set Captive Industry Use to power, and add the link below to Captive Datasource. Set Backup Power of unit Phase 2-3 (G100001093912) to yes. It now says no. Add the link below to the Backup Power Data Source box. Keep the links already there.",
       "checks": [
         39
-      ]
+      ],
+      "unit_captive_needed": true
     },
     {
       "gem_unit_id": "G100001093912",
@@ -3602,7 +4069,7 @@
       "current": {},
       "refs": {},
       "researcher_notes": "The state invited comments on the generator permit application in November 2025. The date is in https://paenvironmentdaily.blogspot.com/2025/11/dep-invites-comments-on-air-quality_14.html.",
-      "action": "In the unit's Milestone Timeline, add this dated step: pre-construction, 2025. Put the link in the entry's source."
+      "action": "In the unit's Milestone Timeline, enter this dated step: pre-construction, 2025. If the timeline already has a row for that step with no date, open that row and fill in the date. If it has no such row, add one. Put the link in the entry's source. Keep every other row as it is."
     },
     {
       "gem_unit_id": "G100001093918",
@@ -3652,13 +4119,20 @@
       "cluster": "G100001093919",
       "verdict": "change",
       "fields": {
-        "Backup Power": "yes"
+        "Backup Power": "yes",
+        "Captive industry type": "data center",
+        "Captive industry use": "power"
       },
       "current": {
-        "Backup Power": "no"
+        "Backup Power": "no",
+        "Captive industry type": "data center",
+        "Captive industry use": "power"
       },
       "refs": {
         "Backup Power Data Source": [
+          "https://assets.ctfassets.net/o03ihmgd94o7/7t30aIjWtDJ2phdGVjjzr/79dc0ef83ebfe255b7a1b52091f9e96a/Western_PA_Data_Center_Sites.pdf"
+        ],
+        "Captive Data Source": [
           "https://assets.ctfassets.net/o03ihmgd94o7/7t30aIjWtDJ2phdGVjjzr/79dc0ef83ebfe255b7a1b52091f9e96a/Western_PA_Data_Center_Sites.pdf"
         ]
       },
@@ -3673,11 +4147,12 @@
       "tier": "high",
       "independent": false,
       "source_language": "en",
-      "researcher_notes": "Backup power: - The sales flyer for the Midland site at https://assets.ctfassets.net/o03ihmgd94o7/7t30aIjWtDJ2phdGVjjzr/79dc0ef83ebfe255b7a1b52091f9e96a/Western_PA_Data_Center_Sites.pdf says, on the Site 3 Midland page, 'Phase 1 pre-design on 80 acres ... to support a 1 GW natural gas solution with (2) 500 MW natural gas power plants with one designated as back-up power'. - The Power Plants row on the Site 3 Details page says '500 MW of primary and 500 MW of back up'. - The flyer does not say which of the two plants is the backup. I assume unit 2 is, so the box should be yes. Please check. The flyer says phase one is two 500 MW natural gas plants, one primary and one backup. No technology, turbine maker, owner or date was found.",
-      "action": "Set Backup Power of unit 2 (G100001093919) to yes. It now says no. Add the link below to the Backup Power Data Source box. Keep the links already there.",
+      "researcher_notes": "Backup power: - The sales flyer for the Midland site at https://assets.ctfassets.net/o03ihmgd94o7/7t30aIjWtDJ2phdGVjjzr/79dc0ef83ebfe255b7a1b52091f9e96a/Western_PA_Data_Center_Sites.pdf says, on the Site 3 Midland page, 'Phase 1 pre-design on 80 acres ... to support a 1 GW natural gas solution with (2) 500 MW natural gas power plants with one designated as back-up power'. - The Power Plants row on the Site 3 Details page says '500 MW of primary and 500 MW of back up'. - The flyer does not say which of the two plants is the backup. I assume unit 2 is, so the box should be yes. Please check. The flyer says phase one is two 500 MW natural gas plants, one primary and one backup. No technology, turbine maker, owner or date was found. Captive: the same document shows this unit is a backup fleet serving the data center, so the unit is captive with industry type data center and industry use power. In the database the unit itself is not yet marked captive, only the plant is.",
+      "action": "First open this unit in the web form and tick Captive Unit, because the Backup Power box only appears after that. Then choose data center in Captive Industry Type, set Captive Industry Use to power, and add the link below to Captive Datasource. Set Backup Power of unit 2 (G100001093919) to yes. It now says no. Add the link below to the Backup Power Data Source box. Keep the links already there.",
       "checks": [
         39
-      ]
+      ],
+      "unit_captive_needed": true
     },
     {
       "gem_unit_id": "G100001096196",
@@ -3770,7 +4245,7 @@
       "current": {},
       "refs": {},
       "researcher_notes": "air plan approval application received by the Department on June 10, 2026 The date is in https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-34/1203.html. The date is in https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.06.10_Montour_Steam_Electric_Station_47-00016A_Application_3df80a92.",
-      "action": "In the unit's Milestone Timeline, add this dated step: pre-construction, June 2026. Put the link in the entry's source."
+      "action": "In the unit's Milestone Timeline, enter this dated step: pre-construction, June 2026. If the timeline already has a row for that step with no date, open that row and fill in the date. If it has no such row, add one. Put the link in the entry's source. Keep every other row as it is."
     },
     {
       "gem_unit_id": "G100001096196",
@@ -4026,7 +4501,7 @@
       "current": {},
       "refs": {},
       "researcher_notes": "air plan approval application received by the Department on June 10, 2026 The date is in https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-34/1203.html. The date is in https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.06.10_Montour_Steam_Electric_Station_47-00016A_Application_3df80a92.",
-      "action": "In the unit's Milestone Timeline, add this dated step: pre-construction, June 2026. Put the link in the entry's source."
+      "action": "In the unit's Milestone Timeline, enter this dated step: pre-construction, June 2026. If the timeline already has a row for that step with no date, open that row and fill in the date. If it has no such row, add one. Put the link in the entry's source. Keep every other row as it is."
     },
     {
       "gem_unit_id": "G100001096197",
@@ -4660,7 +5135,7 @@
       "current": {},
       "refs": {},
       "researcher_notes": "county planning commission approved Phase 1 land development on this date The date is in https://www.heraldstandard.com/gcm/2025/dec/19/greene-county-planners-ok-early-work-on-proposed-data-center-site.",
-      "action": "In the unit's Milestone Timeline, add this dated step: pre-construction, December 2025. Put the link in the entry's source."
+      "action": "In the unit's Milestone Timeline, enter this dated step: pre-construction, December 2025. If the timeline already has a row for that step with no date, open that row and fill in the date. If it has no such row, add one. Put the link in the entry's source. Keep every other row as it is."
     },
     {
       "gem_unit_id": "G100001070736",
@@ -4723,8 +5198,7 @@
       },
       "refs": {
         "Location Data Source": [
-          "https://www.heraldstandard.com/gcm/2025/dec/19/greene-county-planners-ok-early-work-on-proposed-data-center-site",
-          "https://www.google.com/maps/search/?api=1&query=39.83512,-79.94312"
+          "https://www.heraldstandard.com/gcm/2025/dec/19/greene-county-planners-ok-early-work-on-proposed-data-center-site"
         ]
       },
       "verifications": [
@@ -4733,20 +5207,13 @@
           "ok": true,
           "contains_value": true,
           "name_found": true
-        },
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=39.83512,-79.94312",
-          "ok": true,
-          "contains_value": true,
-          "name_found": false,
-          "note": "a Google Maps pin that opens on the staged point"
         }
       ],
       "tier": "high",
       "independent": false,
       "source_language": "en",
       "researcher_notes": "Herald-Standard article from December 19, 2025 at https://www.heraldstandard.com/gcm/2025/dec/19/greene-county-planners-ok-early-work-on-proposed-data-center-site places the site on the former Robena Mine in Monongahela Township, Greene County, along the Monongahela River, next to the community of Alicia. Alicia is the nearest named community. Major area was not filled because the only named areas are a township and a county. No turbine maker or model was named in the Utility Dive article or the Herald-Standard articles, and no air permit application was found. Latest Activity is left alone because a report from December 2025 is under a year old, although a tracker says the project may have stalled.",
-      "action": "Set Latitude of unit 1 (G100001070736) to 39.83512, Longitude to -79.94312 and Location accuracy to exact. They now say 39.8351250, -79.9431160 and exact, about 0 m away. Add the 2 links below to the Location Data Source box. Keep the links already there. Also set City to Alicia.",
+      "action": "Set Latitude of unit 1 (G100001070736) to 39.83512, Longitude to -79.94312 and Location accuracy to exact. They now say 39.8351250, -79.9431160 and exact, about 0 m away. Add the link below to the Location Data Source box. Keep the links already there. Also set City to Alicia.",
       "applies_to_all_units": true,
       "sibling_unit_ids": [],
       "sibling_current": {},
@@ -5001,7 +5468,7 @@
       "current": {},
       "refs": {},
       "researcher_notes": "project publicly announced March 20, 2026 The date is in https://www.axios.com/local/pittsburgh/2026/03/20/17-billion-gas-hub-pennsylvania-trump.",
-      "action": "In the unit's Milestone Timeline, add this dated step: announced, March 2026. Put the link in the entry's source."
+      "action": "In the unit's Milestone Timeline, enter this dated step: announced, March 2026. If the timeline already has a row for that step with no date, open that row and fill in the date. If it has no such row, add one. Put the link in the entry's source. Keep every other row as it is."
     },
     {
       "gem_unit_id": "G100001093920",
@@ -5027,8 +5494,7 @@
           "https://www.washingtonexaminer.com/?p=4709586",
           "https://constructionreviewonline.com/13-billion-east-riverside-gas-fired-power-plant-by-nextera-in-fayette-faces-local-pushback/",
           "https://siteselection.com/project-bulletin-september-14-2026-fayette-county-pennsylvania-mikkeli-finland-fayetteville-north-carolina/",
-          "https://www.mapquest.com/us/pennsylvania/budget-charters-41664790",
-          "https://www.google.com/maps/search/?api=1&query=39.94700,-79.92200"
+          "https://www.mapquest.com/us/pennsylvania/budget-charters-41664790"
         ]
       },
       "verifications": [
@@ -5055,20 +5521,13 @@
           "ok": true,
           "contains_value": true,
           "name_found": false
-        },
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=39.94700,-79.92200",
-          "ok": true,
-          "contains_value": true,
-          "name_found": false,
-          "note": "a Google Maps pin that opens on the staged point"
         }
       ],
       "tier": "high",
       "independent": true,
       "source_language": "en",
       "researcher_notes": "This is a location review of where the planned NextEra gas plant in Fayette County sits. The parcel is still not published, so the point stays approximate. It moves the plant about 85 kilometers from GEM's current point, which is in the wrong county. Where the sources place the site: - A Washington Examiner column from September 2, 2026 at https://www.washingtonexaminer.com/?p=4709586 says \"The project is the East Riverside Energy Center, and it will sit in Luzerne Township on the Fayette County bank of the Monongahela River.\" It adds that NextEra holds options on \"roughly 700 contiguous acres along the river\" on reclaimed surface mine land. - A Construction Review Online article from December 2026 at https://constructionreviewonline.com/13-billion-east-riverside-gas-fired-power-plant-by-nextera-in-fayette-faces-local-pushback/ says the plant is \"in Luzerne Township, south of Brownsville\" and that the chosen site \"is located south of an abandoned coal mine and preparation plant.\" It says the December 1 meeting was held at Gary Shimshock's Budget Charters business, which \"lives about a half-mile from the site\" and is \"within a mile of the proposed site.\" - A Site Selection project bulletin from September 14, 2026 at https://siteselection.com/project-bulletin-september-14-2026-fayette-county-pennsylvania-mikkeli-finland-fayetteville-north-carolina/ says the land is \"about 700 acres of former coal mines and refuse sites\" that span \"both Luzerne and German townships.\" - The MapQuest listing for Budget Charters at https://www.mapquest.com/us/pennsylvania/budget-charters-41664790 gives its address as 173 E Riverside Rd, Adah, PA 15410. The project's name matches East Riverside Road and the hamlet of East Riverside in Luzerne Township. How the point was chosen: - The Census geocoder puts 173 E Riverside Rd at 39.95023, -79.90948. - The hamlet of East Riverside is at 39.93174, -79.92727 in OpenStreetMap. - A satellite picture of the area shows reclaimed mine land, a reservoir and gray coal refuse piles west of East Riverside Road, between the road and the river, toward the Luzerne and German township line. The imagery date is unknown. - The proposed point is 39.94700, -79.92200, on that reclaimed land about 1.1 kilometers from the Budget Charters address. Pin: https://www.google.com/maps/search/?api=1&query=39.94700,-79.92200 - No plant is built yet, so there is no footprint to see. At the point itself the picture shows woods. Compared with the first answer: - The first look proposed the center of Luzerne Township at 39.96761, -79.94921. That is about 3.3 kilometers north of this point and does not use the East Riverside and Budget Charters clues. This point is closer to what the sources describe. What was not found: - No air permit application, rezoning petition or PJM queue entry with a parcel or address was found. The county planning director said in December 2026 that no rezoning petition had been filed. The longitude goes with the latitude above. The point is on reclaimed mine land near East Riverside Road in Luzerne Township, Fayette County. See the latitude note for the sources and how the point was chosen. The location stays approximate. Why: - The sources name the township and say the site is half a mile to a mile from a business on East Riverside Road. None gives a parcel, an address for the plant or coordinates. - No plant has been built, so satellite pictures cannot confirm the spot. No turbine maker was named in the NextEra release or the news articles. No document states a Backup Power value. The project is moving, so Latest Activity is left alone. This is already the location review. The move is about 85 kilometers because GEM's current point is in the wrong county. Three separate publishers agree on Luzerne Township and the East Riverside area. The point is approximate because the parcel is not published.",
-      "action": "Set Latitude of unit 1 (G100001093920) to 39.94700, Longitude to -79.92200 and Location accuracy to approximate. They now say 40.2610520, -79.0121100 and approximate, about 84.9 km away. Add the 5 links below to the Location Data Source box. Keep the links already there.",
+      "action": "Set Latitude of unit 1 (G100001093920) to 39.94700, Longitude to -79.92200 and Location accuracy to approximate. They now say 40.2610520, -79.0121100 and approximate, about 84.9 km away. Add the 4 links below to the Location Data Source box. Keep the links already there.",
       "applies_to_all_units": true,
       "sibling_unit_ids": [],
       "sibling_current": {},
@@ -5159,7 +5618,7 @@
       "current": {},
       "refs": {},
       "researcher_notes": "press release dated January 14, 2025 The date is in https://prnewswire.com/news-releases/tecfusions-unveils-massive-1400-acre-data-center-project-in-pennsylvania-revitalizing-former-industrial-plant-302350041.html.",
-      "action": "In the unit's Milestone Timeline, add this dated step: announced, January 2025. Put the link in the entry's source."
+      "action": "In the unit's Milestone Timeline, enter this dated step: announced, January 2025. If the timeline already has a row for that step with no date, open that row and fill in the date. If it has no such row, add one. Put the link in the entry's source. Keep every other row as it is."
     },
     {
       "gem_unit_id": "G100001070794",
@@ -5520,6 +5979,48 @@
       ]
     },
     {
+      "gem_unit_id": "G100001070794",
+      "gem_plant_id": "L100001061737",
+      "plant_name": "Wyalusing Energy Center",
+      "unit_name": "1",
+      "country": "United States",
+      "cluster": "G100001070794",
+      "source_language": "en",
+      "record_id": "L100001061737:G100001070794:milestone-pre-construction",
+      "verdict": "fill",
+      "fields": {},
+      "current": {},
+      "refs": {},
+      "verifications": [
+        {
+          "url": "https://files.dep.state.pa.us/RegionalResources/NCRO/NCROPortalFiles/CommunityInformation/Wyalusing%20Energy%20Center%20PAA%2012-26-2024%20(Rev.%202-12-2025).pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "milestones": [
+        {
+          "status": "pre-construction",
+          "year": 2024,
+          "period": "December",
+          "sources": [
+            "https://files.dep.state.pa.us/RegionalResources/NCRO/NCROPortalFiles/CommunityInformation/Wyalusing%20Energy%20Center%20PAA%2012-26-2024%20(Rev.%202-12-2025).pdf"
+          ],
+          "note": "The Wyalusing Energy Center air permit application posted by the Pennsylvania environmental agency is dated December 26, 2024 in its page header."
+        }
+      ],
+      "researcher_notes": "The Wyalusing Energy Center air permit application posted by the Pennsylvania environmental agency is dated December 26, 2024 in its page header. The link is https://files.dep.state.pa.us/RegionalResources/NCRO/NCROPortalFiles/CommunityInformation/Wyalusing%20Energy%20Center%20PAA%2012-26-2024%20(Rev.%202-12-2025).pdf.",
+      "action": "In the unit's Milestone Timeline, the pre-construction step has no date. Set its Event Year to 2024 and its month to December. Add the link below to that step's sources and keep the sources already there.",
+      "checks": [
+        7,
+        10,
+        38
+      ]
+    },
+    {
       "gem_unit_id": "G100001093914",
       "gem_plant_id": "L100001083212",
       "plant_name": "Zediker Station Data Center power station",
@@ -5693,6 +6194,46 @@
       "action": "Leave Owner(s) of unit 1 (G100001093914) as CNX Resources Corp [50%]; Jones Lang LaSalle Inc [50%]. It is still correct. Add the link below to the Owners Data Source box. Keep the links already there.",
       "checks": [
         10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001093914",
+      "gem_plant_id": "L100001083212",
+      "plant_name": "Zediker Station Data Center power station",
+      "unit_name": "1",
+      "country": "United States",
+      "cluster": "G100001093914",
+      "source_language": "en",
+      "record_id": "L100001083212:G100001093914:milestone-announced",
+      "verdict": "fill",
+      "fields": {},
+      "current": {},
+      "refs": {},
+      "verifications": [
+        {
+          "url": "https://www.wesa.fm/environment-energy/2025-10-21/washington-county-carbon-neutral-data-center-development",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "milestones": [
+        {
+          "status": "announced",
+          "year": 2025,
+          "period": "October",
+          "sources": [
+            "https://www.wesa.fm/environment-energy/2025-10-21/washington-county-carbon-neutral-data-center-development"
+          ],
+          "note": "The WESA report of October 21, 2025 covers the plan for the data center and its power plant in Washington County."
+        }
+      ],
+      "researcher_notes": "The WESA report of October 21, 2025 covers the plan for the data center and its power plant in Washington County. The link is https://www.wesa.fm/environment-energy/2025-10-21/washington-county-carbon-neutral-data-center-development.",
+      "action": "In the unit's Milestone Timeline, the announced step has no date. Set its Event Year to 2025 and its month to October. Add the link below to that step's sources and keep the sources already there.",
+      "checks": [
+        7
       ]
     },
     {
@@ -7759,7 +8300,7 @@
       "current": {},
       "refs": {},
       "researcher_notes": "The EIA list for November 2019 shows the unit as standby. The date is in https://www.eia.gov/electricity/data/eia860m/archive/xls/november_generator2019.xlsx.",
-      "action": "In the unit's Milestone Timeline, add this dated step: mothballed, 2019. Put the link in the entry's source."
+      "action": "In the unit's Milestone Timeline, enter this dated step: mothballed, 2019. If the timeline already has a row for that step with no date, open that row and fill in the date. If it has no such row, add one. Put the link in the entry's source. Keep every other row as it is."
     },
     {
       "gem_unit_id": "G100000402986",
@@ -10371,6 +10912,261 @@
       "source_language": "en",
       "researcher_notes": "This unit is the combined cycle block at the York Generation Company plant, which the database already shows as not backup power. Backup Power: - Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Retired sheet. - Plant ID 54693 lists generators GT#1, GT#2, GT#5, GT#6, ST#1 and ST#2 with sector 'IPP CHP' and technology 'Natural Gas Fired Combined Cycle', retired September 2021. - An independent power producer combined heat and power sector is a regular generating plant, not a standby set. Nothing in the table marks the units as backup. - The table does not state the words backup power, so this is implied by the sector and not stated outright. Only the Backup Power task was in the brief. The EIA table shows the units as a regular combined cycle plant that retired in September 2021.",
       "action": "Leave Backup Power of unit CC1 (G100000401763) as no. It is still correct. Add the link below to the Backup Power Data Source box. Keep the links already there."
+    },
+    {
+      "gem_unit_id": "G100001096114",
+      "gem_plant_id": "L100001084646",
+      "plant_name": "Project Boson Power Station",
+      "unit_name": "1",
+      "country": "United States",
+      "record_id": "L100001084646:G100001096114:milestone-announced",
+      "cluster": "G100001096114",
+      "verdict": "fill",
+      "fields": {},
+      "current": {},
+      "refs": {},
+      "verifications": [
+        {
+          "url": "https://www.thetimes-tribune.com/2026/03/20/data-center-developer-applies-for-power-plant-on-archbalds-eynon-jermyn-road/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "milestones": [
+        {
+          "status": "announced",
+          "year": 2026,
+          "period": "March",
+          "sources": [
+            "https://www.thetimes-tribune.com/2026/03/20/data-center-developer-applies-for-power-plant-on-archbalds-eynon-jermyn-road/"
+          ],
+          "note": "A Times-Tribune article published March 20, 2026 at https://www.thetimes-tribune.com/2026/03/20/data-center-developer-applies-for-power-plant-on-archbalds-eynon-jermyn-road/ says a local data center developer 'wants to build a power plant on Eynon Jermyn Road in Archbald' and that the paper obtained the power plant zoning application through a Right to Know request. This is the first report I found of the power plant for Project Boson. The article says the applicant was Essential Energy LLC, a company registered on March 12, 2026."
+        }
+      ],
+      "checks": [
+        7
+      ],
+      "researcher_notes": "A Times-Tribune article published March 20, 2026 at https://www.thetimes-tribune.com/2026/03/20/data-center-developer-applies-for-power-plant-on-archbalds-eynon-jermyn-road/ says a local data center developer 'wants to build a power plant on Eynon Jermyn Road in Archbald' and that the paper obtained the power plant zoning application through a Right to Know request. This is the first report I found of the power plant for Project Boson. The article says the applicant was Essential Energy LLC, a company registered on March 12, 2026. I did not find an earlier report. The link is https://www.thetimes-tribune.com/2026/03/20/data-center-developer-applies-for-power-plant-on-archbalds-eynon-jermyn-road/.",
+      "action": "In the unit's Milestone Timeline, the announced step has no date. Set its Event Year to 2026 and its month to March. Add the link below to that step's sources and keep the sources already there."
+    },
+    {
+      "gem_unit_id": "G100001096116",
+      "gem_plant_id": "L100001084646",
+      "plant_name": "Project Boson Power Station",
+      "unit_name": "2",
+      "country": "United States",
+      "record_id": "L100001084646:G100001096116:milestone-announced",
+      "cluster": "G100001096116",
+      "verdict": "fill",
+      "fields": {},
+      "current": {},
+      "refs": {},
+      "verifications": [
+        {
+          "url": "https://www.thetimes-tribune.com/2026/03/20/data-center-developer-applies-for-power-plant-on-archbalds-eynon-jermyn-road/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "milestones": [
+        {
+          "status": "announced",
+          "year": 2026,
+          "period": "March",
+          "sources": [
+            "https://www.thetimes-tribune.com/2026/03/20/data-center-developer-applies-for-power-plant-on-archbalds-eynon-jermyn-road/"
+          ],
+          "note": "A Times-Tribune article published March 20, 2026 at https://www.thetimes-tribune.com/2026/03/20/data-center-developer-applies-for-power-plant-on-archbalds-eynon-jermyn-road/ says a local data center developer 'wants to build a power plant on Eynon Jermyn Road in Archbald' and that the paper obtained the power plant zoning application through a Right to Know request. This is the first report I found of the power plant for Project Boson. The article says the applicant was Essential Energy LLC, a company registered on March 12, 2026."
+        }
+      ],
+      "checks": [
+        7
+      ],
+      "researcher_notes": "A Times-Tribune article published March 20, 2026 at https://www.thetimes-tribune.com/2026/03/20/data-center-developer-applies-for-power-plant-on-archbalds-eynon-jermyn-road/ says a local data center developer 'wants to build a power plant on Eynon Jermyn Road in Archbald' and that the paper obtained the power plant zoning application through a Right to Know request. This is the first report I found of the power plant for Project Boson. The article says the applicant was Essential Energy LLC, a company registered on March 12, 2026. I did not find an earlier report. The link is https://www.thetimes-tribune.com/2026/03/20/data-center-developer-applies-for-power-plant-on-archbalds-eynon-jermyn-road/.",
+      "action": "In the unit's Milestone Timeline, the announced step has no date. Set its Event Year to 2026 and its month to March. Add the link below to that step's sources and keep the sources already there."
+    },
+    {
+      "gem_unit_id": "G100001096126",
+      "gem_plant_id": "L100001084648",
+      "plant_name": "Dickson City Power Plant",
+      "unit_name": "Two",
+      "country": "United States",
+      "record_id": "L100001084648:G100001096126:milestone-announced",
+      "cluster": "G100001096126",
+      "verdict": "fill",
+      "fields": {},
+      "current": {},
+      "refs": {},
+      "verifications": [
+        {
+          "url": "https://www.thetimes-tribune.com/2026/04/16/developer-of-archbald-power-plant-data-centers-proposes-three-dickson-city-power-plants/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://www.audacy.com/wilknews/news/local/developer-plans-more-power-plants-in-lackawanna-county",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "milestones": [
+        {
+          "status": "announced",
+          "year": 2026,
+          "period": "April",
+          "sources": [
+            "https://www.thetimes-tribune.com/2026/04/16/developer-of-archbald-power-plant-data-centers-proposes-three-dickson-city-power-plants/"
+          ],
+          "note": "A Times-Tribune article published April 16, 2026 at https://www.thetimes-tribune.com/2026/04/16/developer-of-archbald-power-plant-data-centers-proposes-three-dickson-city-power-plants/ says three companies tied to the Archbald developer 'applied to build at least three more power plants along Bell Mountain above Business Route 6 in Dickson City'. It says the zoning hearing applications were filed on March 19, 2026. The April 16 article is the first public report I found. A WILK news story from April 17, 2026 at https://www.audacy.com/wilknews/news/local/developer-plans-more-power-plants-in-lackawanna-county repeats it."
+        }
+      ],
+      "checks": [
+        7
+      ],
+      "researcher_notes": "A Times-Tribune article published April 16, 2026 at https://www.thetimes-tribune.com/2026/04/16/developer-of-archbald-power-plant-data-centers-proposes-three-dickson-city-power-plants/ says three companies tied to the Archbald developer 'applied to build at least three more power plants along Bell Mountain above Business Route 6 in Dickson City'. It says the zoning hearing applications were filed on March 19, 2026. The April 16 article is the first public report I found. A WILK news story from April 17, 2026 at https://www.audacy.com/wilknews/news/local/developer-plans-more-power-plants-in-lackawanna-county repeats it. The March 19, 2026 filing date came from the news story, not from the borough record, so the news story's date is used. The link is https://www.thetimes-tribune.com/2026/04/16/developer-of-archbald-power-plant-data-centers-proposes-three-dickson-city-power-plants/.",
+      "action": "In the unit's Milestone Timeline, the announced step has no date. Set its Event Year to 2026 and its month to April. Add the link below to that step's sources and keep the sources already there."
+    },
+    {
+      "gem_unit_id": "G100001096127",
+      "gem_plant_id": "L100001084648",
+      "plant_name": "Dickson City Power Plant",
+      "unit_name": "Three",
+      "country": "United States",
+      "record_id": "L100001084648:G100001096127:milestone-announced",
+      "cluster": "G100001096127",
+      "verdict": "fill",
+      "fields": {},
+      "current": {},
+      "refs": {},
+      "verifications": [
+        {
+          "url": "https://www.thetimes-tribune.com/2026/04/16/developer-of-archbald-power-plant-data-centers-proposes-three-dickson-city-power-plants/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://www.audacy.com/wilknews/news/local/developer-plans-more-power-plants-in-lackawanna-county",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "milestones": [
+        {
+          "status": "announced",
+          "year": 2026,
+          "period": "April",
+          "sources": [
+            "https://www.thetimes-tribune.com/2026/04/16/developer-of-archbald-power-plant-data-centers-proposes-three-dickson-city-power-plants/"
+          ],
+          "note": "A Times-Tribune article published April 16, 2026 at https://www.thetimes-tribune.com/2026/04/16/developer-of-archbald-power-plant-data-centers-proposes-three-dickson-city-power-plants/ says three companies tied to the Archbald developer 'applied to build at least three more power plants along Bell Mountain above Business Route 6 in Dickson City'. It says the zoning hearing applications were filed on March 19, 2026. The April 16 article is the first public report I found. A WILK news story from April 17, 2026 at https://www.audacy.com/wilknews/news/local/developer-plans-more-power-plants-in-lackawanna-county repeats it."
+        }
+      ],
+      "checks": [
+        7
+      ],
+      "researcher_notes": "A Times-Tribune article published April 16, 2026 at https://www.thetimes-tribune.com/2026/04/16/developer-of-archbald-power-plant-data-centers-proposes-three-dickson-city-power-plants/ says three companies tied to the Archbald developer 'applied to build at least three more power plants along Bell Mountain above Business Route 6 in Dickson City'. It says the zoning hearing applications were filed on March 19, 2026. The April 16 article is the first public report I found. A WILK news story from April 17, 2026 at https://www.audacy.com/wilknews/news/local/developer-plans-more-power-plants-in-lackawanna-county repeats it. The March 19, 2026 filing date came from the news story, not from the borough record, so the news story's date is used. The link is https://www.thetimes-tribune.com/2026/04/16/developer-of-archbald-power-plant-data-centers-proposes-three-dickson-city-power-plants/.",
+      "action": "In the unit's Milestone Timeline, the announced step has no date. Set its Event Year to 2026 and its month to April. Add the link below to that step's sources and keep the sources already there."
+    },
+    {
+      "gem_unit_id": "G100001096125",
+      "gem_plant_id": "L100001084648",
+      "plant_name": "Dickson City Power Plant",
+      "unit_name": "One",
+      "country": "United States",
+      "cluster": "G100001096125",
+      "source_language": "en",
+      "record_id": "L100001084648:G100001096125:milestone-announced",
+      "verdict": "fill",
+      "fields": {},
+      "current": {},
+      "refs": {},
+      "verifications": [
+        {
+          "url": "https://www.audacy.com/wilknews/news/local/developer-plans-more-power-plants-in-lackawanna-county",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "milestones": [
+        {
+          "status": "announced",
+          "year": 2026,
+          "period": "April",
+          "sources": [
+            "https://www.audacy.com/wilknews/news/local/developer-plans-more-power-plants-in-lackawanna-county"
+          ],
+          "note": "The WILK News report of April 17, 2026 says a developer plans more power plants in Lackawanna County and names Dickson City."
+        }
+      ],
+      "researcher_notes": "The WILK News report of April 17, 2026 says a developer plans more power plants in Lackawanna County and names Dickson City. The link is https://www.audacy.com/wilknews/news/local/developer-plans-more-power-plants-in-lackawanna-county.",
+      "action": "In the unit's Milestone Timeline, the announced step has no date. Set its Event Year to 2026 and its month to April. Add the link below to that step's sources and keep the sources already there.",
+      "checks": [
+        7
+      ]
+    },
+    {
+      "gem_unit_id": "G100001093934",
+      "gem_plant_id": "L100001083222",
+      "plant_name": "Gouldsboro Data Center power station",
+      "unit_name": "1",
+      "country": "United States",
+      "cluster": "G100001093934",
+      "source_language": "en",
+      "record_id": "L100001083222:G100001093934:milestone-pre-construction",
+      "verdict": "fill",
+      "fields": {},
+      "current": {},
+      "refs": {},
+      "verifications": [
+        {
+          "url": "https://www.wvia.org/news/local/2025-09-10/clifton-twp-s-zoning-ordinance-debated-during-hearing-about-data-center-development",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "medium",
+      "independent": false,
+      "milestones": [
+        {
+          "status": "pre-construction",
+          "year": 2025,
+          "period": "April",
+          "sources": [
+            "https://www.wvia.org/news/local/2025-09-10/clifton-twp-s-zoning-ordinance-debated-during-hearing-about-data-center-development"
+          ],
+          "note": "The developer, 1778 Rich Pike LLC, filed a zoning challenge with Clifton Township. The WVIA report of September 10, 2025 says the hearing was 'a continuation of a substantive validity challenge brought against the township in April'.",
+          "period_note": "This is a zoning filing for the whole data center campus. No air permit application was found."
+        }
+      ],
+      "researcher_notes": "The developer, 1778 Rich Pike LLC, filed a zoning challenge with Clifton Township. The WVIA report of September 10, 2025 says the hearing was 'a continuation of a substantive validity challenge brought against the township in April'. This is a zoning filing for the whole data center campus. No air permit application was found. The link is https://www.wvia.org/news/local/2025-09-10/clifton-twp-s-zoning-ordinance-debated-during-hearing-about-data-center-development.",
+      "action": "In the unit's Milestone Timeline, the pre-construction step has no date. Set its Event Year to 2025 and its month to April. Add the link below to that step's sources and keep the sources already there.",
+      "checks": [
+        7,
+        10,
+        38
+      ]
     }
   ]
 }

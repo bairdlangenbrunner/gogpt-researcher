@@ -14,7 +14,13 @@
     "mode": "update",
     "counts": {
       "records": 53
-    }
+    },
+    "edits": [
+      {
+        "date": "2026-12-22",
+        "note": "1 questions removed because the date was found, 1 cut down to the part still open, 3 marked as the answer for a step no source dates"
+      }
+    ]
   },
   "records": [
     {
@@ -163,7 +169,8 @@
       "unit_name": "4",
       "fields": {},
       "researcher_notes": "Sources opened: https://frontier-companies.com/shippingport-industrial-park/ , https://www.sec.gov/Archives/edgar/data/70145/000007014526000017/nfg-20260331.htm , https://www.enr.com/articles/61552-industrial-leads-for-the-week-of-october-13-2025 . A web search for a groundbreaking or air permit also returned nothing for the plant. The Pennsylvania DEP eFACTS harvest lists no plan approval for the new project.",
-      "record_id": "L100000104132:G100001055690:qa-validation-2"
+      "record_id": "L100000104132:G100001055690:qa-validation-2",
+      "timeline_step": "construction"
     },
     {
       "gem_unit_id": "G100001055690",
@@ -356,29 +363,6 @@
     },
     {
       "gem_unit_id": "G100001053116",
-      "concern_type": "validation",
-      "checks": [
-        7
-      ],
-      "question": "What date did Fort Cherry reach the pre-construction step?",
-      "finding": "I found no document that dates a pre-construction step. The April 2025 announcement at https://www.datacenterdynamics.com/en/news/liberty-energy-range-resources-ilc-to-build-gas-plant-for-data-centers-in-pennsylvania says the buildout timeline is unclear, and no permit application, land filing or interconnection request for the site turned up.",
-      "recommendation": "Leave the step undated. Search again when an air permit application or interconnection request is filed for Fort Cherry.",
-      "refs": {
-        "links": [
-          "https://www.datacenterdynamics.com/en/news/liberty-energy-range-resources-ilc-to-build-gas-plant-for-data-centers-in-pennsylvania",
-          "https://www.utilitydive.com/news/liberty-energy-to-deploy-modular-gas-fired-power-blocks-at-pennsylvania-i/744854/"
-        ]
-      },
-      "gem_plant_id": "L100001046842",
-      "plant_name": "Fort Cherry power station",
-      "country": "United States",
-      "unit_name": "1",
-      "fields": {},
-      "researcher_notes": "Where I looked:\n\n- The harvested Pennsylvania permit index has no permit for this plant.\n- The announcement at https://www.datacenterdynamics.com/en/news/liberty-energy-range-resources-ilc-to-build-gas-plant-for-data-centers-in-pennsylvania and the Utility Dive article at https://www.utilitydive.com/news/liberty-energy-to-deploy-modular-gas-fired-power-blocks-at-pennsylvania-i/744854/ give only the partnership, not a filing date.\n- I ran out of search budget before searching the Washington County planning records.",
-      "record_id": "L100001046842:G100001053116:qa-validation-1"
-    },
-    {
-      "gem_unit_id": "G100001053116",
       "concern_type": "location",
       "question": "Can the Fort Cherry point be improved beyond the approximate one in the database?",
       "finding": "I did not find an address or parcel for the power plant. The announcement names the Fort Cherry Development District in Robinson Township, Washington County.",
@@ -403,12 +387,13 @@
       "checks": [
         7
       ],
-      "question": "Is the Gouldsboro gas plant still planned, and when did it reach pre-construction?",
-      "finding": "The Wilkes-Barre area reports say the developer offered to drop the on-site gas plant or nuclear reactor in a proposed zoning settlement, which the township rejected on September 30, 2025. No document dates a pre-construction step or names a turbine design.",
-      "recommendation": "Leave the status and the undated step as they are and keep the Status Detail text. Check the developer's land-use appeal and any air permit application.",
+      "question": "Is the Gouldsboro gas plant still planned after the January 2026 settlement?",
+      "finding": "WVIA reported on January 3, 2026 that Clifton Township settled with the developer, who agreed to give up nuclear and combined-cycle gas generation on the southeast campus. The pre-construction date has since been found and is on its own card.",
+      "recommendation": "Check whether the settlement covers this plant's site. If it does, change the status to shelved and date it January 2026.",
       "refs": {
         "links": [
-          "https://www.datacenterdynamics.com/en/news/15gw-data-center-campus-proposed-in-pennsylvania/"
+          "https://www.datacenterdynamics.com/en/news/15gw-data-center-campus-proposed-in-pennsylvania/",
+          "https://www.wvia.org/news/local/2026-01-03/clifton-twp-supervisors-settle-with-data-center-developer-residents-promise-litigation"
         ]
       },
       "gem_plant_id": "L100001083222",
@@ -416,7 +401,7 @@
       "country": "United States",
       "unit_name": "1",
       "fields": {},
-      "researcher_notes": "Sources:\n\n- The Data Center Dynamics article at https://www.datacenterdynamics.com/en/news/15gw-data-center-campus-proposed-in-pennsylvania/ says the campus is 1.5 GW and mentions Clifton. It is the page that passed.\n- The WVIA report of September 30, 2025 at https://www.wvia.org/news/local/2025-09-30/settlement-with-data-center-developer-over-zoning-rejected-in-lackawanna-county-township loaded but did not pass the check for the word gas, so I did not cite it.\n- No permit for this plant is in the harvested Pennsylvania permit index.\n- The two PJM queue entries Z1-091 and Z1-092 are 19.9 MW entries from 2013 at other substations, so they do not match.",
+      "researcher_notes": "The date of the missing step was found on December 22, 2026 and is on the card for that step. The search notes below are from the first pass.\n\nSources:\n\n- The Data Center Dynamics article at https://www.datacenterdynamics.com/en/news/15gw-data-center-campus-proposed-in-pennsylvania/ says the campus is 1.5 GW and mentions Clifton. It is the page that passed.\n- The WVIA report of September 30, 2025 at https://www.wvia.org/news/local/2025-09-30/settlement-with-data-center-developer-over-zoning-rejected-in-lackawanna-county-township loaded but did not pass the check for the word gas, so I did not cite it.\n- No permit for this plant is in the harvested Pennsylvania permit index.\n- The two PJM queue entries Z1-091 and Z1-092 are 19.9 MW entries from 2013 at other substations, so they do not match.\n- The January 2026 settlement is reported at https://www.wvia.org/news/local/2026-01-03/clifton-twp-supervisors-settle-with-data-center-developer-residents-promise-litigation.",
       "record_id": "L100001083222:G100001093934:qa-validation-1"
     },
     {
@@ -573,7 +558,8 @@
       "unit_name": "1",
       "fields": {},
       "researcher_notes": "Also searched for the technology and a Pennsylvania DEP air permit under the owner name and Midland. The permit harvest found none. The Midland Borough Data Center listing on a tracker site at https://morethanjustparks.com/data-center-tracker/midland-borough-data-center-fezzik-energy-pa--47d57577-9f69-4f70-8dc3-4acbc6f37277 was withdrawn from that site in September 2026 for re-checking, so the project's existence rests on the sales flyer alone.",
-      "record_id": "L100001083214:G100001093918:qa-validation-1"
+      "record_id": "L100001083214:G100001093918:qa-validation-1",
+      "timeline_step": "announced"
     },
     {
       "gem_unit_id": "G100001093918",
@@ -840,7 +826,8 @@
       "unit_name": "4",
       "fields": {},
       "researcher_notes": "The PJM queue page at https://www.pjm.com/planning/m/cycle-service-request-status is drawn by script and its text holds no request numbers, so url_verifier could not confirm the row. The date comes from PJM's own queue data downloaded for this batch (queues.json, entry AH1-697, withdrawn 2025-07-03). No news article or filing about the withdrawal was found.",
-      "record_id": "L100000402023:G100001070804:qa-validation-2"
+      "record_id": "L100000402023:G100001070804:qa-validation-2",
+      "timeline_step": "shelved"
     },
     {
       "gem_unit_id": "G100000403373",

@@ -1425,6 +1425,61 @@ def gate_batteries(lanes):
     return out
 
 
+def _units_captive_dc_in_db(uids):
+    """{GEM unit ID} whose own unit row is captive with industry type data center, read
+    from the read-only database; None when it cannot be reached. The export cannot tell:
+    a captive plant fills the captive columns of every unit."""
+    if not uids:
+        return set()
+    try:
+        from sqlalchemy import text
+        from validation_report import engine
+        sql = text('select u.id from powerplant_unit u where u.id = any(:ids) and coalesce(u.captive, false) '
+                   'and exists (select 1 from captive_industry_type t where t.option = \'data center\' '
+                   'and to_jsonb(u."captiveIndustryType") @> to_jsonb(t.id))')
+        with engine().connect() as c:
+            return {f"G{r[0]}" for r in c.execute(sql, {"ids": [int(u[1:]) for u in uids if u[1:].isdigit()]})}
+    except Exception:  # noqa: BLE001 - no database: every such record must stage the captive fields
+        return None
+
+
+def gate_backup_captive(lanes):
+    """Backup Power yes needs the unit itself marked captive with industry type data center:
+    the web form shows the Backup Power box only after Captive Unit is ticked on the unit
+    and data center chosen (Baird 2026-12-16, after Project Baccara). A record passes when
+    its own fields (or its new plant's) stage Captive industry type data center and a
+    Captive industry use, or when the database shows the unit already set up that way."""
+    out, need = [], {}
+    for lane, recs in lanes.items():
+        if lane not in ("updates", "newplants", "newunits"):
+            continue
+        for i, rec in enumerate(recs):
+            rid = rid_of(rec, lane, i)
+            parent = rec.get("fields") or {}
+            for j, u in enumerate([rec] + list(rec.get("units") or [])):
+                f = u.get("fields") or {}
+                if str(f.get("Backup Power", "")).strip().lower() != "yes":
+                    continue
+                merged = {**parent, **f}
+                if ws(merged.get("Captive industry type")).lower() == "data center" and ws(merged.get("Captive industry use")):
+                    continue
+                uid = u.get("gem_unit_id") or (rec.get("gem_unit_id") if j == 0 else "")
+                key = rid if j == 0 else f"{rid}/unit[{j - 1}]"
+                if uid and str(uid).startswith("G") and lane == "updates":
+                    need[key] = uid
+                else:
+                    out.append((key, "Backup Power yes on a new unit without Captive industry type data center "
+                                     "and Captive industry use: stage them, the form shows the box only after that"))
+    ready = _units_captive_dc_in_db(set(need.values()))
+    for key, uid in need.items():
+        if ready is None or uid not in ready:
+            out.append((key, f"Backup Power yes but unit {uid} is not itself marked captive with industry type "
+                             f"data center{' (database not reached)' if ready is None else ''}: stage Captive "
+                             f"industry type data center and Captive industry use on the record, with an action "
+                             f"that says to tick Captive Unit first"))
+    return out
+
+
 def gate_monitor_fields(lanes):
     out = []
     for lane, rid, rec in iter_records(lanes, ("monitor",)):
@@ -1530,22 +1585,30 @@ def gate_validation(index, lanes, vpath=None, allow_stale=False, now=None, appli
     person items in the current validation file) needs a record carrying check 7
     on that unit, a sibling, or for a whole-plant item the plant. An answer the
     human already typed into the database (a record moved to applied_in_db.json)
-    still counts. An item is optional under the manual (M198: a project-level
-    error on a plant that also has coal units; M220: a unit-level error on a
-    coal-to-gas conversion) and a record on that plant or unit whose text says
-    "optional under the manual" answers it. `export` is {unit id: row} for the
-    scope; `unfiltered_csv` is the all-combustion export. Returns (offenders, info)."""
+    still counts. An undated status step is also held to gate_timeline, which wants that
+    step's own date. No item on a gas or oil unit is optional (Baird 2026-11-06).
+    Each item needs its own answer: when a unit has items on more than one topic, a
+    record on one topic does not answer the other (Baird 2026-12-23). A narrow or
+    discovery batch answers for every plant already in GEM that it stages an edit or a
+    new unit on. `export` and `unfiltered_csv` are unused. Returns (offenders, info)."""
+    from validation_report import describe, error_topic, speaks_to
     out, info = [], []
     lanes = dict(lanes or {})
     if applied:
         lanes["applied"] = list(applied)
-    if (index.get("mode") or "update") != "update":
-        return out, ["skipped: not an update batch"]
-    if narrow_focus(index):
-        return out, [f"skipped: narrow batch ({narrow_focus(index)}); the statewide batch answers the report"]
+    touched = None                                # None: every plant of the scope
+    if (index.get("mode") or "update") != "update" or narrow_focus(index):
+        touched = {rec.get("gem_plant_id") for lane, _, rec in iter_records(lanes)
+                   if lane in ("updates", "newunits") and rec.get("gem_plant_id")}
+        if not touched:
+            return out, ["skipped: not a full update batch, and it changes no plant already in GEM"]
+        info.append(f"not a full update batch: checked on the {len(touched)} plants it changes")
     wanted = {}                                   # (pid, uid or None) -> text
+    items, answers = {}, []                       # today's errors by place; the check 7 records that answer
     for p in index["plants"]:
         pid = p["plant_id"]
+        if touched is not None and pid not in touched:
+            continue
         for uid, tasks in (p.get("tasks") or {}).items():
             for t in tasks:
                 if 7 in (t.get("checks") or []):
@@ -1590,7 +1653,8 @@ def gate_validation(index, lanes, vpath=None, allow_stale=False, now=None, appli
                 info.append(f"{len(gone)} brief validation items no longer in today's report "
                             f"(cleared in the database): {names}")
         for e in data.get("errors", []):
-            if e.get("kind") in ("fix", "person"):
+            if e.get("kind") in ("fix", "person") and (touched is None or e["plant_id"] in touched):
+                items.setdefault((e["plant_id"], e.get("unit_id")), []).append(e)
                 wanted.setdefault((e["plant_id"], e.get("unit_id")),
                                   f"{e.get('kind')}: {e.get('item', '')} {e.get('message', '')}"[:90])
     edit_units, edit_plants = set(), set()        # cleared by an edit
@@ -1608,7 +1672,9 @@ def gate_validation(index, lanes, vpath=None, allow_stale=False, now=None, appli
                                    or rec.get("milestones") or lane == "applied"):
             edit_plants.add(pid)
             edit_units |= units
+            answers.append((pid, units, rec))
         elif NOT_FOUND_RE.search(text):
+            answers.append((pid, units, rec))
             nf_plants.add(pid)
             nf_units |= units
     for (pid, uid), text in sorted(wanted.items(), key=lambda kv: (kv[0][0], kv[0][1] or "")):
@@ -1619,6 +1685,15 @@ def gate_validation(index, lanes, vpath=None, allow_stale=False, now=None, appli
             ok = pid in edit_plants or pid in nf_plants
             seen = pid in seen_plants
         if ok:
+            here = items.get((pid, uid), [])
+            if len({error_topic(e) for e in here}) > 1:
+                recs = [r for p, us, r in answers if p == pid and (uid is None or uid in us)]
+                missed = {}
+                for e in here:
+                    if not any(speaks_to(r, e) for r in recs):
+                        missed.setdefault(describe(e), None)
+                if missed:
+                    out.append((f"{pid}:{uid or 'plant'}", "another item here is answered, but not this: " + " ".join(missed)))
             continue
         if seen:
             out.append((f"{pid}:{uid or 'plant'}",
@@ -1628,6 +1703,49 @@ def gate_validation(index, lanes, vpath=None, allow_stale=False, now=None, appli
         else:
             out.append((f"{pid}:{uid or 'plant'}", f"no record with check 7 answers: {text}"))
     info.append(f"validation items to answer: {len(wanted)}")
+    return out, info
+
+
+def gate_timeline(batch, index, lanes, vpath=None, allow_stale=False, applied=None):
+    """Every step of a unit's status history carries a date (Baird 2026-12-22, after Enchanted
+    Rock El Paso and Elk Station ELK4). A step the database holds with no year needs a staged
+    milestone for that same status, or a question with `timeline_step` naming it that says where
+    the date was looked for. A newer status, a Status Detail line or any other check 7 record
+    does not answer it. A batch that takes a unit to construction or operating also needs the
+    step before it. The steps come from the `timelines` key validation_report.py writes; batches
+    of the same scope (us-il, us-il-val) answer together. Returns (offenders, info)."""
+    from timeline_gaps import find_gaps, load_lanes as staged_lanes
+    if (index.get("mode") or "update") != "update":
+        return [], ["skipped: not an update batch"]
+    if narrow_focus(index):
+        return [], [f"skipped: narrow batch ({narrow_focus(index)}); the statewide batch answers this"]
+    vpath = Path(vpath) if vpath else validation_file(index)
+    data = json.loads(vpath.read_text(encoding="utf-8")) if vpath.exists() else {}
+    if "timelines" not in data:
+        msg = f"{vpath.name} holds no status timelines; rerun validation_report.py for this scope"
+        return ([], ["warning: " + msg]) if allow_stale else ([(vpath.name, msg)], [])
+    every = {k: list(v) for k, v in (lanes or {}).items()}
+    every.setdefault("applied", []).extend(applied or [])
+    batch, info = Path(batch), []
+    where = index.get("where") or {}
+    for other in sorted(batch.parent.glob("*/briefs/_index.json")):
+        d = other.parent.parent
+        if d == batch or not (d.name.startswith(batch.name + "-") or batch.name.startswith(d.name + "-")):
+            continue
+        w = json.loads(other.read_text(encoding="utf-8")).get("where") or {}
+        if (w.get("kind"), w.get("name")) != (where.get("kind"), where.get("name")):
+            continue
+        for lane, recs in staged_lanes(d / "staging").items():
+            every.setdefault(lane, []).extend(recs)
+        info.append(f"answers in {d.name} count too")
+    out = []
+    for g in find_gaps(data["timelines"], every, NOT_FOUND_RE):
+        why = ("is in the database with no date" if g["kind"] == "undated"
+               else f"is missing below the staged {g['staged_status']} status")
+        out.append((f"{g['plant_id']}:{g['unit_id']}",
+                    f"{g['plant_name']} unit {g['unit_name']}: the {g['step']} step {why}; stage a "
+                    f"milestones entry for {g['step']}, or a question with timeline_step "
+                    f"\"{g['step']}\" that says where the date was looked for"))
     return out, info
 
 
@@ -2580,6 +2698,9 @@ def run(args):
     val, val_info = gate_validation(index, lanes, args.validation, args.allow_stale_validation,
                                     applied=applied, export=export)
     add("validation", True, val, info=val_info)
+    tl, tl_info = gate_timeline(batch, index, lanes, args.validation, args.allow_stale_validation,
+                                applied=applied)
+    add("timeline", True, tl, info=tl_info)
     idf, idf_info = gate_ids_followup(index, lanes, batch, applied=applied)
     add("ids_followup", True, idf, info=idf_info)
     dc, dc_info = gate_data_centers(index, lanes, batch, applied=applied)
@@ -2622,6 +2743,7 @@ def run(args):
         info=[] if strict_q else ["advisory: a batch assembled before the question fields; --strict-questions makes it hard"])
     add("concern-types", False, gate_concern_types(lanes))
     add("batteries", True, gate_batteries(lanes))
+    add("backup-captive", True, gate_backup_captive(lanes))
     add("monitor-fields", False, gate_monitor_fields(lanes))
     add("watch-case", False, gate_watch_case(lanes, index))
     strict_l = local_records_strict(lanes_meta, args.strict_local_records)

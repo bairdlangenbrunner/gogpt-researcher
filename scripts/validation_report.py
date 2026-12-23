@@ -15,18 +15,22 @@ Source: `plant.validation` in the read-only GEM database, the per-project
 writes it when a plant is saved, and every run here reads it live. Checked
 2026-10-06: every status step without a date in the live status tables was
 flagged, and nothing flagged had already been fixed.
-Scope: combustion plants in the country (and state) whose fuels include fossil
-gas or fossil liquids, the same as the web UI search with those two fuel
-categories. Deleted plants are skipped.
+Scope: chosen the way the export chooses (`plant_scope_sql`): combustion plants
+with a GOGPT unit, in the country of
+`plant.country_id`, and for a state, in the state of the plant's subdivision
+lookup when the location is set on the plant, else of its units'. Deleted plants
+are skipped. Before 2026-12-16 the report used `countrySearch`, plant fuels only
+and the free-text `subnational` column, which the web form never shows and which
+is blank on about 190 US plants, so Griffin and Marigold were never listed.
 
 Every error is sorted into one of three kinds:
   fix        research can clear it: a value with no data source, a required
              value that is blank, a status step with no date, a replacement
              link to a unit that does not exist, a fuel or owner share problem,
              a unit named "--" on a plant with several units.
-  exception  ignored (Baird 2026-11-06): an error on a coal unit
-             with no oil or gas fuel (the coal side of a shared plant, or a coal
-             phase before a conversion). Nobody researches these. A plant-level
+  exception  ignored (Baird 2026-11-06): an error on a unit of another
+             tracker (coal or bioenergy) with no oil or gas fuel (the coal side
+             of a shared plant, or a coal phase before a conversion). Nobody researches these. A plant-level
              error is never an exception, and neither is an error on a gas or
              oil unit at a coal plant or on a coal conversion: those are fixes.
   person     needs a click in the web UI, not research: plant-name rules,
@@ -93,23 +97,56 @@ def engine():
     return build_engine(get_database_url(), DEFAULT_STATEMENT_TIMEOUT_MS)
 
 
-def fetch(scope):
-    from sqlalchemy import text
+def plant_scope_sql(scope):
+    """(where clauses, params) choosing the scope's plants the way the export does
+    (gem-db-ops gem_all_fields.py, docs/ALL_FIELDS_STATUS.md; re-checked 2026-12-16).
+    Plants: a non-deleted combustion plant with a non-deleted GOGPT unit
+    (`powerplant_unit.trackerSearch`, as scope_filter.py and the export). A plant
+    with gas or oil fuel but only coal (GCPT) or bioenergy (GBPT) units is not
+    GOGPT's and is left out.
+    Country: `plant.country_id` (the export's Country/Area), never `countrySearch`.
+    State: the subdivision lookup of the plant when `plantLevelLocation`, else of
+    its units (the export's State/Province). The free-text `subnational` column,
+    which the web form never shows and which is blank on about 190 US plants
+    (Griffin and Marigold were missed that way), counts only when no lookup is set.
+    The SQL uses the alias `p` for plant and joins nothing.
+    Named plants: scope {"kind": "plants", "ids": [plant.id, ...]}, for the check after an apply."""
+    if scope["kind"] == "plants":
+        return ["not coalesce(p.deleted, false)", "p.id = any(:pids)"], {"pids": list(scope["ids"])}
     where = ['not coalesce(p.deleted, false)', 'p."projectType" = 1',
-             'p."fuelCategorySearch" && array[3, 4]::bigint[]',
-             'c."gemName" ilike :country']
+             """exists (select 1 from powerplant_unit gu where gu.plant_id = p.id
+                 and gu."trackerSearch" = 'GOGPT' and not coalesce(gu.deleted, false))""",
+             """exists (select 1 from country c where c.id = p.country_id
+                 and c."gemName" ilike :country)"""]
     params = {"country": scope["country"]}
     if scope["kind"] == "state":
-        where.append("p.subnational ilike :state")
+        where.append("""(
+            (coalesce(p."plantLevelLocation", false) and p."subnationalLookup_id" in (
+                select cs.id from project_country_subdivision cs where cs.name ilike :state))
+            or (not coalesce(p."plantLevelLocation", false) and exists (
+                select 1 from powerplant_unit su join project_country_subdivision cs
+                  on cs.id = su."subnationalLookup_id"
+                where su.plant_id = p.id and not coalesce(su.deleted, false)
+                  and cs.name ilike :state))
+            or (p."subnationalLookup_id" is null and not exists (
+                    select 1 from powerplant_unit su where su.plant_id = p.id
+                    and su."subnationalLookup_id" is not null)
+                and p.subnational ilike :state))""")
         params["state"] = scope["name"]
+    return where, params
+
+
+def fetch(scope):
+    from sqlalchemy import text
+    where, params = plant_scope_sql(scope)
     with engine().connect() as cx:
         plants = cx.execute(text(f"""
             select p.id, p.name, p."fuelCategorySearch", p.validation
-            from plant p join country c on c.id = any(p."countrySearch")
+            from plant p
             where {' and '.join(where)} order by p.name"""), params).fetchall()
         ids = [p[0] for p in plants]
         units = cx.execute(text("""
-            select u.id, u.name, u.plant_id, u."fuelCategorySearch", u.status_id
+            select u.id, u.name, u.plant_id, u."fuelCategorySearch", u.status_id, u."trackerSearch"
             from powerplant_unit u where u.plant_id = any(:ids)
               and not coalesce(u.deleted, false)"""), {"ids": ids}).fetchall()
         uids = [u[0] for u in units]
@@ -137,6 +174,31 @@ def fetch(scope):
     return plants, {u[0]: u for u in units}, undated, replaced, current
 
 
+def fetch_timelines(scope):
+    """{"G<unit id>": {plant_id, plant_name, unit_name, steps}}: the live Unit Milestone Timeline
+    of every non-deleted GOGPT unit in the scope, steps in order with the date they carry
+    (year None = the step has no date). Read by timeline_gaps.py and the `timeline` gate."""
+    from sqlalchemy import text
+    where, params = plant_scope_sql(scope)
+    with engine().connect() as cx:
+        rows = cx.execute(text(f"""
+            select p.id, p.name, u.id, u.name, m.status, m.substatus, m."eventYear",
+                   m."eventMonthOrHalfYear"
+            from plant p join powerplant_unit u on u.plant_id = p.id
+            left join milestone_timeline m on m.unit_id = u.id
+            where {' and '.join(where)} and not coalesce(u.deleted, false)
+              and u."trackerSearch" = 'GOGPT'
+            order by p.name, u.id, m."order", m.id"""), params).fetchall()
+    out = {}
+    for pid, pname, uid, uname, status, sub, year, period in rows:
+        t = out.setdefault(f"G{uid}", {"plant_id": f"L{pid}", "plant_name": pname,
+                                       "unit_name": uname, "steps": []})
+        if status:
+            t["steps"].append({"status": status, "substatus": sub or "", "year": year,
+                               "period": period or ""})
+    return out
+
+
 def label_of(key):
     """'Unit "GT 1" - Capacity' -> 'Capacity'; plant-level keys pass through."""
     m = re.match(r'^Unit ".*" - (.+)$', key)
@@ -156,7 +218,10 @@ def classify(sec, key, warning, unit, plant_fuels, undated, replaced, current):
     gas_or_oil = {FOSSIL_GAS, FOSSIL_LIQUIDS}
     if unit is not None and not unit[3]:
         return "person", None, []
-    if unit is not None and COAL in unit[3] and not (set(unit[3]) & gas_or_oil):
+    if unit is not None and unit[5] != "GOGPT" and not (set(unit[3]) & gas_or_oil):
+        # a coal-only or bioenergy-only unit of another tracker: not researched here
+        # (Baird 2026-11-06 for coal). Any unit with gas or oil fuel stays a fix, even a
+        # coal unit that also burns gas or a coal-to-gas conversion.
         return "exception", None, []
     if base == "Hydrogen":
         return "person", None, []
@@ -193,10 +258,11 @@ def classify(sec, key, warning, unit, plant_fuels, undated, replaced, current):
                 cols.append("Status Detail")
                 out.append(f"The unit's status history has {art} \"{step}\" step with no "
                            "date. Find the year, and the month if a document gives it, "
-                           "when the unit reached that step. Stage it as an edit to Status "
-                           "Detail (a new line on top that gives the date and says what "
-                           "happened, with the document's link), and put the same date in "
-                           "the finding's milestones list with its source.")
+                           "when the unit reached that step, and stage it as a dated "
+                           f"milestones entry for \"{step}\" with its source. This is needed "
+                           "even when you also report a newer status: the older step stays "
+                           "in the timeline and gets its own date. A Status Detail line may "
+                           "go with it, and never replaces it.")
         return "fix", " ".join(out), sorted(set(cols))
     if sec == "Milestone Timeline":
         return "fix", ("The database's validation report says of the status history: "
@@ -251,6 +317,35 @@ def build(scope):
                     "kind": kind, "task": task, "fields": cols,
                 })
     return plants, errors
+
+
+def check_plants(plant_ids):
+    """[(plant id, name, its errors)] for named plants ("L1000..."), read from the database now:
+    the check that an applied plant's report is clean. A plant not found has name None."""
+    ids = sorted({int(str(p).lstrip("L")) for p in plant_ids})
+    plants, errors = build({"kind": "plants", "ids": ids})
+    names = {p[0]: p[1] for p in plants}
+    return [(f"L{i}", names.get(i), [e for e in errors if e["plant_id"] == f"L{i}"]) for i in ids]
+
+
+def error_topic(e):
+    """The kind of value an error is about, as a key of ERROR_HINTS where there is one."""
+    key = label_of(e.get("item", "")) if e.get("section") == "Data Sources" else e.get("section", "")
+    if key == "Required":
+        key = label_of(e.get("item", ""))
+    return re.sub(r"\s+\d+$", "", key)
+
+
+def speaks_to(rec, e):
+    """Does this check-7 record say anything about this error? By its columns, dated steps and
+    text. An error on a topic with no hint words is matched by its own name."""
+    topic = error_topic(e)
+    if topic == "Milestone Timeline" and rec.get("milestones"):
+        return True
+    cols = [c for k in ("fields", "refs", "proposed_value") if isinstance(rec.get(k), dict) for c in rec[k]]
+    text = " ".join([str(rec.get(k) or "") for k in ("concern_type", "question", "finding", "recommendation",
+                                                     "action", "researcher_notes", "timeline_step")] + cols).lower()
+    return any(w in text for w in ERROR_HINTS.get(topic, (topic.lower(),)))
 
 
 def describe(e):
@@ -467,7 +562,8 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
     jpath, mpath = out / f"validation_{tag}.json", out / f"validation_{tag}.md"
     jpath.write_text(json.dumps({"where": scope, "read": stamp,
-                                 "plants_checked": len(plants), "errors": errors},
+                                 "plants_checked": len(plants), "errors": errors,
+                                 "timelines": fetch_timelines(scope)},
                                 indent=2, ensure_ascii=False), encoding="utf-8")
     mpath.write_text(memo(scope, plants, errors, stamp), encoding="utf-8")
 
@@ -475,7 +571,7 @@ def main():
     print(f"{scope['kind']}: {scope['name']}  plants: {len(plants)}  "
           f"with errors: {len({e['plant_id'] for e in errors})}")
     print(f"fix: {kinds['fix']}  person: {kinds['person']}  "
-          f"exception (ignored, coal-only): {kinds['exception']}")
+          f"exception (ignored, coal or bioenergy only): {kinds['exception']}")
     print(f"wrote {jpath}\nwrote {mpath}")
     if a.closeout:
         blocking = kinds["fix"] + kinds["person"]

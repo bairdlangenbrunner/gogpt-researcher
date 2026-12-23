@@ -680,7 +680,9 @@ ADD_RULE = [
     "with the capacity cell blank when no figure can be found. Name it \"<Operator> <Place> "
     "Data Center power station\", name the data center in Project Links, and set Backup Power "
     "yes at unit level only on backup engine units (briefs/_data_centers.md lists the sites "
-    "when a permit harvest exists).", "",
+    "when a permit harvest exists). A record with Backup Power yes also stages Captive industry "
+    "type data center and Captive industry use power on the same unit, and its action says to "
+    "tick Captive Unit first: the form shows the Backup Power box only after that.", "",
     "Every new record uses exact export headers in fields and keys refs by Data Source column "
     "with a link for every filled field; a grid-operator spreadsheet is cited by the download "
     "address with the matching row quoted in researcher_notes.", "",
@@ -1231,7 +1233,7 @@ def render_brief(plant_id, rows, header, mode, wl, notes_text, notes_path, scope
         if any(7 in c for ts in list(tasks.values()) + [plant_tasks] for _, _, c in ts):
             L += [f"{VALIDATION_MARK} tasks come from the database's validation report. "
                   "Every one is required, on a coal plant or a coal conversion too, and every one "
-                  "is cleared by an EDIT: a finding with its source (the missing Data Source "
+                  "is cleared by its own EDIT: a finding with its source (the missing Data Source "
                   "for the value already in the export, a value that is wrong, or a dated "
                   "status step in Status Detail). A question answers one only when it says "
                   "where you looked and that nothing was found.", ""]

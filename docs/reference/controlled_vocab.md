@@ -139,7 +139,7 @@ If unit technology is unavailable, select "unknown". **"unknown" is a conclusion
 | Captive Data Source | Reference link(s) supporting the captive classification. |
 | Captive Industry Use | `heat`, `power`, or `both` — if data is available. |
 | Captive Non-Industry Use | `heat`, `power`, `both`, or `none` — covers cases like grid electricity sales or heat supplied to nearby homes/facilities. |
-| Emergency/Backup (Backup Power in the export) | Unit-level only; appears only when Captive + Industry Type = "Data Centre" is set at the unit level. Check it when the unit is an emergency or backup generator for the data center. Backup units at data centers are captive units and are tracked (50 MW summed, 20 MW in the EU and UK). Do NOT check it if the unit provides primary or routine power. |
+| Emergency/Backup (Backup Power in the export) | Unit-level only; appears only when Captive + Industry Type = "Data Centre" is set at the unit level. Check it when the unit is an emergency or backup generator for the data center. Backup units at data centers are captive units and are tracked (50 MW summed, 20 MW in the EU and UK). Do NOT check it if the unit provides primary or routine power. The tick must be on the unit itself: a captive plant fills every unit's captive columns in the export, but the box needs the unit's own Captive Unit tick and data center type, so a staged Backup Power yes always stages those captive fields too (Baird 2026-12-16; gate `backup-captive`, which reads the database to see whether the unit is already set up). |
 
 Captive plants may sell a large share of their power outside; Captive Non-Industry Use records that, so the captive fields are filled for an exporting plant too.
 

@@ -143,7 +143,7 @@
   "maricopa-air": {
    "status": "searched",
    "how": "Read the Maricopa County entries in the permit harvest, then the county DocumentCenter files for each data center permit, and Wayback Machine saved copies of older permit documents that the county has removed.",
-   "found": "ME-PHX Tech Campus, 72 diesel generators, added. Iron Mountain Phoenix, 36 diesel generators, added. LMK-PHX, 19 generator sets, about 46 megawatts, under the bar. Aligned Data Centers on Union Hills Drive, permit P0013535, documents did not open, kept as a watch item. MECP1 Mesa 1, EdgeCore, saved copy not readable, kept as a watch item. Project Baccara draft permit P0013417 matches GEM.",
+   "found": "ME-PHX Tech Campus, 72 diesel generators, added. Iron Mountain Phoenix, 36 diesel generators, added. LMK-PHX, 19 generator sets, about 46 megawatts, under the bar. Aligned Data Centers on Union Hills Drive, permit P0013535, documents gone from the county site; the 62.5 MW APS diesel microgrid at the campus was added from the commission decision (2026-12-17). MECP1 Mesa 1, EdgeCore, facility F004157: permit read in the county records list on 2026-12-22, 22 generators, 62 MW, added. Project Baccara draft permit P0013417 matches GEM.",
    "read": [
     "batches/us-az/harvest/facilities.json",
     "https://www.maricopa.gov/DocumentCenter/View/124799",
@@ -713,18 +713,18 @@
    "checked": "2026-12-01"
   },
   "az-dc-aligned-phoenix-union-hills": {
-   "decision": "nothing_found",
-   "record_id": "",
+   "decision": "add",
+   "record_id": "us-az:new:aligned-phoenix-data-center-power-station",
    "plant_id": "",
-   "note": "Maricopa County notice of June 24, 2026 for permit P0013535 at 2500 West Union Hills Drive. The documents did not open, so the size is unknown. Kept as a watch item to read the permit.",
-   "checked": "2026-12-01"
+   "note": "The Aligned campus at 2500 West Union Hills Drive has a 62.5 MW diesel microgrid built with APS, operating since 2017, per Arizona Corporation Commission Decision No. 75751 and Utility Dive. Added. The June 24, 2026 county permit P0013535 documents are gone from the county site; the generator count is still unread.",
+   "checked": "2026-12-17"
   },
   "az-dc-edgecore-mesa": {
-   "decision": "nothing_found",
-   "record_id": "",
+   "decision": "add",
+   "record_id": "us-az:new:edgecore-mesa-data-center-power-station",
    "plant_id": "",
-   "note": "A Maricopa County draft permit for MECP1 Mesa 1 LLC, facility F004157, exists only as a Wayback Machine entry that answered with rate limit errors. Kept as a watch item.",
-   "checked": "2026-12-01"
+   "note": "The signed final permit of July 2022 lists 22 diesel generators, 62 MW. Read from the county records list at https://edms.maricopa.gov/aq/index.html?OBKey__3635_1=F004157",
+   "checked": "2026-12-22"
   },
   "az-dc-lmk-phx": {
    "decision": "below_threshold",
@@ -914,15 +914,13 @@
     {
      "what": "Desert Sun combined cycle, 1,238 MW, 2032 to 2033",
      "plant_id": "L100001064399"
+    },
+    {
+     "what": "Future CT 3 to 8, six unsited turbines of 355 MW, 2033 to 2038",
+     "record_id": "us-az:new:aps-2026-irp-power-stations"
     }
    ],
    "options": [
-    {
-     "what": "Future CT 3 to 8, six unsited turbines of 355 MW, 2033 to 2038",
-     "watch_name": "APS 2026 IRP future combustion turbines",
-     "why_not": "The plan names no site, project or seller for these turbines; they are model placeholders, held as a watch item.",
-     "record_id": "us-az:plant:monitor-3"
-    },
     {
      "what": "Future CT Toll 1 and 2, 307 MW each, 2039",
      "watch_name": "APS 2026 IRP future combustion turbine tolls",
@@ -955,18 +953,16 @@
     {
      "what": "Springerville Units 1 and 2 coal to gas conversion, 730 MW, 2030",
      "plant_id": "L100000103792"
+    },
+    {
+     "what": "New natural gas combined cycle, 300 MW, 2031, no site",
+     "record_id": "us-az:new:tep-2026-irp-power-station-1"
     }
    ],
    "options": [
     {
-     "what": "New natural gas combined cycle, 300 MW, 2031, no site",
-     "watch_name": "TEP 2026 IRP new combined cycle",
-     "why_not": "The plan names no site or project for the combined cycle; it is a model resource, held as a watch item.",
-     "record_id": "us-az:plant:monitor-6"
-    },
-    {
      "what": "Alternative portfolios with 0 to 700 MW of new gas",
-     "why_not": "Alternative portfolios only, no site or project named; the preferred plan's 300 MW is the watch item."
+     "why_not": "Alternative portfolios only, no site or project named; the preferred plan's 300 MW is added."
     }
    ]
   },
@@ -984,15 +980,13 @@
     {
      "what": "Black Mountain expansion, four 49 MW turbines, 196 MW, 2030",
      "plant_id": "L100000402344"
+    },
+    {
+     "what": "New natural gas combined cycle, 125 MW, 2031, no site",
+     "record_id": "us-az:new:uns-electric-2026-irp-power-station-1"
     }
    ],
    "options": [
-    {
-     "what": "New combined cycle, 125 MW, 2031, no site",
-     "watch_name": "UNS Electric 2026 IRP new combined cycle",
-     "why_not": "The plan names no site or project; it is a model resource, held as a watch item.",
-     "record_id": "us-az:plant:monitor-7"
-    },
     {
      "what": "Alternative portfolios with 0 to 446 MW of gas",
      "why_not": "Alternative portfolios only; the only named gas site is Black Mountain, already in GEM."
@@ -1246,6 +1240,14 @@
   "us-az:new:beale-infrastructure-tucson-data-center-power-station": {
    "decision": "not_a_duplicate",
    "evidence": "Searched the unfiltered GEM export for Beale, Project Blue and every Pima County plant. GEM's Pima County plants are H. Wilson Sundt, L100000103790, and DeMoss Petrie, L100000402331, both Tucson Electric Power utility plants; neither is a data center. No other Arizona part adds a plant in Pima County."
+  },
+  "us-az:new:aligned-phoenix-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Searched the full export, coal and bioenergy included, by name and by distance. No GEM plant names Aligned in Arizona and none is near 2500 West Union Hills Drive. The other adds in Maricopa County are at other addresses: ME-PHX Tech Campus on East Thistle Landing Drive, Iron Mountain in southeast Phoenix, Microsoft in El Mirage and Saddleback in the far west of the county."
+  },
+  "us-az:new:edgecore-mesa-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Searched the full export for EdgeCore, MECP and the street address and found nothing. The nearest GEM plants and the other Maricopa County adds are different sites with different owners."
   }
  }
 }

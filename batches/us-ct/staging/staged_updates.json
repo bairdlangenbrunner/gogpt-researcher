@@ -22,7 +22,13 @@
       "tier_promoted": 0,
       "box_findings_rekeyed": 0,
       "box_findings_dropped": 0
-    }
+    },
+    "edits": [
+      {
+        "date": "2026-12-16",
+        "note": "1 validation report answers for items the old report query missed or that were answered under older rules"
+      }
+    ]
   },
   "records": [
     {
@@ -425,8 +431,7 @@
       "refs": {
         "Location Data Source": [
           "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
-          "https://portal.ct.gov/lib/csc/pending_petitions/2_petitions_1201through1300/pe1218/finaldecision/pe1218_opinion_final.pdf",
-          "https://www.google.com/maps/search/?api=1&query=41.17070,-73.18420"
+          "https://portal.ct.gov/lib/csc/pending_petitions/2_petitions_1201through1300/pe1218/finaldecision/pe1218_opinion_final.pdf"
         ]
       },
       "verifications": [
@@ -465,20 +470,13 @@
           "ok": true,
           "contains_value": true,
           "name_found": true
-        },
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=41.17070,-73.18420",
-          "ok": true,
-          "contains_value": true,
-          "name_found": false,
-          "note": "a Google Maps pin that opens on the staged point"
         }
       ],
       "tier": "high",
       "independent": false,
       "source_language": "en",
       "researcher_notes": "Coordinates checked against a published document. Source: - The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet 'Operating', plant 568, lists latitude 41.1706 and longitude -73.1844. GEM holds 41.170703 and -73.1842, about 17 meters away, which is the same spot. EIA is a government body that publishes the coordinates, which is route one for exact. - The Siting Council opinion at https://portal.ct.gov/lib/csc/pending_petitions/2_petitions_1201through1300/pe1218/finaldecision/pe1218_opinion_final.pdf, page 1, gives the address 1 Atlantic Street, Bridgeport.",
-      "action": "Leave the point of unit CC1 (G100000402034) as it is. Add the 3 links below to the Location Data Source box. Keep the links already there.",
+      "action": "Leave the point of unit CC1 (G100000402034) as it is. Add the 2 links below to the Location Data Source box. Keep the links already there.",
       "applies_to_all_units": true,
       "sibling_unit_ids": [],
       "sibling_current": {},
@@ -3224,6 +3222,54 @@
       "checks": [
         7
       ]
+    },
+    {
+      "gem_unit_id": "G100000410565",
+      "gem_plant_id": "L100000402087",
+      "plant_name": "Middletown power station",
+      "unit_name": "Repower",
+      "country": "United States",
+      "record_id": "L100000402087:G100000410565:milestone-cancelled",
+      "cluster": "G100000410565",
+      "verdict": "fill",
+      "fields": {
+        "Cancellation year": "2022"
+      },
+      "current": {
+        "Cancellation year": ""
+      },
+      "refs": {
+        "Cancellation year Data Source": [
+          "https://www.middletownpress.com/middletown/article/Facing-opposition-fossil-fuel-project-scrapped-16915033.php"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.middletownpress.com/middletown/article/Facing-opposition-fossil-fuel-project-scrapped-16915033.php",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "milestones": [
+        {
+          "status": "cancelled",
+          "year": 2022,
+          "period": "February",
+          "sources": [
+            "https://www.middletownpress.com/middletown/article/Facing-opposition-fossil-fuel-project-scrapped-16915033.php"
+          ],
+          "note": "A CT Insider article from the Middletown Press, updated February 13, 2022 at https://www.middletownpress.com/middletown/article/Facing-opposition-fossil-fuel-project-scrapped-16915033.php, is headed 'Facing opposition, fossil fuel project scrapped for Middletown plant'. It says Generation Bridge 'will not pursue the prior owners' plan to build a 375 megawatt fossil-fired facility'. The article gives the date of the report, so the cancellation was reported in February 2022 and the year is 2022. The article does not give the day the company decided."
+        }
+      ],
+      "checks": [
+        7
+      ],
+      "researcher_notes": "A CT Insider article from the Middletown Press, updated February 13, 2022 at https://www.middletownpress.com/middletown/article/Facing-opposition-fossil-fuel-project-scrapped-16915033.php, is headed 'Facing opposition, fossil fuel project scrapped for Middletown plant'. It says Generation Bridge 'will not pursue the prior owners' plan to build a 375 megawatt fossil-fired facility'. The article gives the date of the report, so the cancellation was reported in February 2022 and the year is 2022. The article does not give the day the company decided. The link is https://www.middletownpress.com/middletown/article/Facing-opposition-fossil-fuel-project-scrapped-16915033.php.",
+      "action": "In the unit's Milestone Timeline, the cancelled step has no date. Set its Event Year to 2022 and its month to February. Add the link below to that step's sources and keep the sources already there. Also set the Cancellation year to 2022."
     }
   ]
 }

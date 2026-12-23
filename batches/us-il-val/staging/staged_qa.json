@@ -14,7 +14,13 @@
     "mode": "update",
     "counts": {
       "records": 9
-    }
+    },
+    "edits": [
+      {
+        "date": "2026-12-16",
+        "note": "2 validation report answers for items the old report query missed or that were answered under older rules"
+      }
+    ]
   },
   "records": [
     {
@@ -180,6 +186,51 @@
         7,
         25
       ]
+    },
+    {
+      "gem_unit_id": "G100000409601",
+      "gem_plant_id": "L100000407386",
+      "plant_name": "Tate & Lyle Decatur cogeneration power station",
+      "unit_name": "GEN1",
+      "country": "United States",
+      "record_id": "L100000407386:G100000409601:qa-validation-1",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "fields": {},
+      "question": "Which unit did Tate & Lyle Decatur GEN1 replace?",
+      "finding": "Tate & Lyle says it replaced coal systems with natural gas combined heat and power at Decatur and decommissioned the last coal system there in October 2021. The unfiltered export has no coal unit for this plant, and no other unit within five kilometers of it except the Archer Daniels Midland Decatur coal units, which are a different company's operating plant.",
+      "recommendation": "Clear the replacement link on GEN1 in the web form, since no unit exists to point at. If the team wants it kept, first add the old Staley coal boilers as a unit at this plant, then link to that unit.",
+      "refs": {
+        "links": [
+          "https://www.tateandlyle.com/news/tate-lyle-delivers-its-commitment-eliminate-use-coal-all-its-operations"
+        ]
+      },
+      "researcher_notes": "Where I looked: the Tate & Lyle press release of November 2, 2021 at https://www.tateandlyle.com/news/tate-lyle-delivers-its-commitment-eliminate-use-coal-all-its-operations, in the body of the release, which says 'With the decommissioning of the final coal system at the Decatur, Illinois plant last month'. The unfiltered export gem_export_gogpt.csv, by plant name, by owner, by the EIA plant number 10867 and by coordinates within about five kilometers. The EIA-860M file for October 2026, which lists only GEN1 at plant 10867. No record of the old coal units was found in the export, so I cannot give a GEM unit ID."
+    },
+    {
+      "gem_unit_id": "G100001101412",
+      "gem_plant_id": "L100001089110",
+      "plant_name": "Edged DeKalb Project Vector Data Center power station",
+      "unit_name": "1",
+      "country": "United States",
+      "record_id": "L100001089110:G100001101412:qa-validation-1",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "fields": {},
+      "question": "What is the capacity in MW of the Edged DeKalb natural gas generators?",
+      "finding": "No document found gives a megawatt figure for the TurboCell gas generators. City documents and news name the equipment and say it will run until ComEd finishes its grid upgrade, but give no size or unit count.",
+      "recommendation": "Leave Capacity blank for now and recheck when an Illinois EPA air permit application or ComEd agreement for the site is public. Do not use the BorgWarner brochure figure, because the number of units is not known.",
+      "refs": {
+        "links": [
+          "https://www.shawlocal.com/daily-chronicle/2025/11/26/endeavour-energy-behind-proposed-560-acre-dekalb-data-center-wont-use-water-to-cool-servers-plans-show/",
+          "https://www.cityofdekalb.com/AgendaCenter/ViewFile/Agenda/_12082025-2784"
+        ]
+      },
+      "researcher_notes": "Where I looked: the Shaw Local article of November 26, 2025 at https://www.shawlocal.com/daily-chronicle/2025/11/26/endeavour-energy-behind-proposed-560-acre-dekalb-data-center-wont-use-water-to-cool-servers-plans-show/, the DeKalb City Council agenda packet of December 8, 2025 at https://www.cityofdekalb.com/AgendaCenter/ViewFile/Agenda/_12082025-2784, a mystateline.com article on the planning commission vote, and web searches for the project name with TurboCell, megawatts and the Illinois EPA. None gives a capacity or a unit count. I did not find an Illinois EPA air permit for the site."
     }
   ]
 }

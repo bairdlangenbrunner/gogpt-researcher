@@ -115,7 +115,7 @@ def test_missing_and_stale_report(tmp_path):
 
 def test_skipped_outside_update_mode(tmp_path):
     out, info = gate_validation(index(mode="blind"), {}, tmp_path / "nope.json", now=NOW)
-    assert out == [] and info == ["skipped: not an update batch"]
+    assert out == [] and info == ["skipped: not a full update batch, and it changes no plant already in GEM"]
 
 
 def test_assembler_keys_a_fieldless_task_on_validation(tmp_path):
@@ -133,3 +133,28 @@ def test_task_line_marks_validation_tasks():
     assert task_line("Status step has no date.", [7, 12]) == f"{VALIDATION_MARK} Status step has no date."
     assert task_line("Capacity is blank.", [12]) == "Capacity is blank."
     assert task_line("Capacity is blank.", None) == "Capacity is blank."
+
+
+def err(uid, section, item, pid="L1"):
+    return {"kind": "fix", "plant_id": pid, "unit_id": uid, "unit_name": "1", "section": section, "item": item,
+            "message": "Please supply a date" if section == "Milestone Timeline" else "Missing data source"}
+
+
+def test_one_answer_does_not_cover_two_kinds_of_item_on_a_unit(tmp_path):
+    vp = report(tmp_path, [err("G1", "Data Sources", 'Unit "1" - Capacity'), err("G1", "Milestone Timeline", 'Unit "1" - Milestone Timeline')])
+    cap = dict(edit("L1", "G1"), fields={"Capacity (MW)": "50"})
+    lanes = {"qa": [qa("L2", None)], "updates": [cap]}
+    out, _ = gate_validation(index(), lanes, vp, now=NOW)
+    assert [k for k, _ in out] == ["L1:G1"] and "no date" in out[0][1]
+    step = dict(edit("L1", "G1"), milestones=[{"status": "construction", "year": 2024}])
+    out, _ = gate_validation(index(), {**lanes, "updates": [cap, step]}, vp, now=NOW)
+    assert out == []
+
+
+def test_a_narrow_batch_answers_for_the_plants_it_changes(tmp_path):
+    vp = report(tmp_path, [err("G1", "Data Sources", 'Unit "1" - Capacity'), err("G9", "Data Sources", 'Unit "1" - Capacity', "L9")])
+    ix = index(focus="data_centers")
+    out, _ = gate_validation(ix, {"updates": [edit("L1", "G1", checks=[12])]}, vp, now=NOW)
+    assert [k for k, _ in out] == ["L1:G1"]
+    out, info = gate_validation(ix, {"qa": []}, vp, now=NOW)
+    assert out == [] and "skipped" in info[0]

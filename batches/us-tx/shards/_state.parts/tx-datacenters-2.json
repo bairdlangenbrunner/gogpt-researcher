@@ -1143,20 +1143,54 @@
    "gem_plant_id": "L100001083414",
    "plant_name": "Circe Energy Data Centers E. Monahans Campus",
    "concern_type": "identifier",
-   "question": "Should permit 181822 and RN112300223 be added to the Notes of this plant as the campus's first air permit?",
-   "finding": "The Central Registry lists a second Circe Energy site, Circe Permian Data Center, RN112300223, permit 181822, registered October 10, 2025, east of Monahans on I-20. A data center directory says the Circe campus received its first air authorization in October 2025. No document I could open names permit 181822.",
-   "recommendation": "Add a Notes line with RN112300223 and permit 181822 to this plant only if the TCEQ file for 181822 can be opened and shows engines at the same campus.",
-   "researcher_notes": "The registry row is at https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112300223. TCEQ Records Online is down, so the permit was not read.",
-   "refs": [
-    "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112300223"
-   ],
+   "question": "Is Circe Permian Data Center (RN112300223, permit 181822) the same site as this plant?",
+   "finding": "The state registry lists permit 181822 under RN112300223, for Circe Energy, east of Monahans. Its directions differ from those for the registration this plant already has in Notes, RN112406442. The permit review for 183234 does not mention 181822.",
+   "recommendation": "Keep RN112300223 and permit 181822 out of Notes. Add them only if the 181822 permit file or a site map shows it is the same campus.",
+   "researcher_notes": "Registry row for 181822: https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112300223 . It reads \"TAKE EXIT 86 AND GO 3 MILES\", dated October 10, 2025. Registry row for this plant: https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112406442 . It reads \"APPRO 4.5 MILES\" from Monahans, permit 183234, dated March 9, 2026. By the written directions the two could be about 3 miles apart. The directions are rough and the company describes a campus of 1,950 acres, so this does not rule out one campus. Cairn Beacon, a private tracker, says permit 181822 was approved October 27, 2025: https://cairnbeacon.com/plants/tx-rn112300223 . The application form for this plant gives 31.6043, -102.8225 on page 1: https://web.archive.org/web/20260710190850/https://records.tceq.texas.gov/cs/idcplg?IdcService=GET_FILE&dID=9620093&dDocName=8322488&allowInterrupt=1 . The June 2026 permit review is 2 pages and names only 183234: https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.06.05_Circe_Energy_Data_Centers_E._Monahans_Campus_183234_Modification_Technical_Review_3c206626 . No document I opened says what equipment 181822 covers. The state permit file system timed out. Satellite pictures show nothing built at either spot.",
+   "refs": {
+    "links": [
+     "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112300223",
+     "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112406442",
+     "https://cairnbeacon.com/plants/tx-rn112300223",
+     "https://web.archive.org/web/20260710190850/https://records.tceq.texas.gov/cs/idcplg?IdcService=GET_FILE&dID=9620093&dDocName=8322488&allowInterrupt=1",
+     "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.06.05_Circe_Energy_Data_Centers_E._Monahans_Campus_183234_Modification_Technical_Review_3c206626"
+    ]
+   },
    "verifications": [
     {
      "url": "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112300223",
      "ok": true,
      "contains_value": true,
      "name_found": true,
-     "note": "Central Registry row for CIRCE PERMIAN DATA CENTER, electricity generation, Circe Energy LLC, permit 181822 active."
+     "note": "Page holds: 181822, CIRCE PERMIAN DATA CENTER"
+    },
+    {
+     "url": "https://data.texas.gov/resource/9iad-hrn8.json?ref_num_txt=RN112406442",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Page holds: 183234, 4.5 miles"
+    },
+    {
+     "url": "https://cairnbeacon.com/plants/tx-rn112300223",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Page holds: 181822, Oct 27, 2025"
+    },
+    {
+     "url": "https://web.archive.org/web/20260710190850/https://records.tceq.texas.gov/cs/idcplg?IdcService=GET_FILE&dID=9620093&dDocName=8322488&allowInterrupt=1",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Page holds: 4.5 miles, 31.6043"
+    },
+    {
+     "url": "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.06.05_Circe_Energy_Data_Centers_E._Monahans_Campus_183234_Modification_Technical_Review_3c206626",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Page holds: 183234, RN112406442"
     }
    ]
   }

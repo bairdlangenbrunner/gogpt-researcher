@@ -20,7 +20,13 @@
       "match_no_new_url": 0,
       "status_downgraded": 0,
       "tier_promoted": 0
-    }
+    },
+    "edits": [
+      {
+        "date": "2026-12-16",
+        "note": "10 validation report answers for items the old report query missed or that were answered under older rules"
+      }
+    ]
   },
   "records": [
     {
@@ -1014,8 +1020,7 @@
       "refs": {
         "Location Data Source": [
           "https://www.entergymississippi.com/generation/traceview",
-          "https://opcgis.deq.state.ms.us/ensearchonline/get_doc.aspx?dt=finalp&id=1877274",
-          "https://www.google.com/maps/search/?api=1&query=32.40700,-90.21500"
+          "https://opcgis.deq.state.ms.us/ensearchonline/get_doc.aspx?dt=finalp&id=1877274"
         ]
       },
       "verifications": [
@@ -1030,20 +1035,13 @@
           "ok": true,
           "contains_value": true,
           "name_found": true
-        },
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=32.40700,-90.21500",
-          "ok": true,
-          "contains_value": true,
-          "name_found": false,
-          "note": "a Google Maps pin that opens on the staged point"
         }
       ],
       "tier": "high",
       "independent": false,
       "source_language": "en",
       "researcher_notes": "Entergy Mississippi's Traceview project page at https://www.entergymississippi.com/generation/traceview says the plant will sit north of West County Line Road in Ridgeland, between Livingston Road and the Natchez Trace Parkway, next to an existing high-voltage transmission corridor, on a 585 acre property. The final air permit from the Mississippi Department of Environmental Quality, issued October 14, 2026, gives the address as 1972 W County Line Road at https://opcgis.deq.state.ms.us/ensearchonline/get_doc.aspx?dt=finalp&id=1877274. Entergy's July 2026 informational filing to the Mississippi Public Service Commission in docket 2026-UA-55 says the same 585 acre site lies next to the Amazon Web Services facility in Madison County. In satellite imagery of unknown date, the only large cleared ground between those roads is a set of graded pads on both sides of the transmission lines, about 800 meters north of West County Line Road. The Amazon Web Services data center buildings are visible about 2 kilometers to the east, past Livingston Road. I placed the point at 32.40700, -90.21500, at the middle of the graded pads where the transmission lines cross them. No stacks, turbine hall or switchyard are built yet, so the point stays approximate. GEM's current point at 32.41000, -90.14500 is about 6.6 kilometers east of the site, in a different part of Madison County. This goes with the latitude. The point is the middle of the graded site north of West County Line Road described in the latitude note. The satellite picture shows cleared and graded ground and a construction yard on the described property, but no plant buildings yet. The date of the imagery is unknown. I cannot tell which pad will hold the turbine and which the switchyard, so the point is approximate. Status moved from announced to pre-construction on the strength of the October 2026 air permit. I did not find the turbine make and model in the permit, the hearing notice or Entergy pages. Capacity is raised as a question because sources differ. Latest Activity is left alone because the project is moving. The move from GEM's point is about 6.6 kilometers, so the site was checked again against Entergy's description, the permit address and the EIA point, and all three agree. Entergy's own description of the site matches the graded ground in the picture, and the street address and the EIA-860M point for plant 70187 both fall on or next to the same property. The EIA point at 32.40565, -90.22114 is about 600 meters west of my point, on the western cleared area of the same property. The address geocodes to the road edge about 800 meters to the south. All three agree on the site, so no further look is needed.",
-      "action": "Set Latitude of unit Unit 1 (G100001074418) to 32.40700, Longitude to -90.21500 and Location accuracy to approximate. They now say 32.4100000, -90.1450000 and approximate, about 6.6 km away. Add the 3 links below to the Location Data Source box. Keep the links already there.",
+      "action": "Set Latitude of unit Unit 1 (G100001074418) to 32.40700, Longitude to -90.21500 and Location accuracy to approximate. They now say 32.4100000, -90.1450000 and approximate, about 6.6 km away. Add the 2 links below to the Location Data Source box. Keep the links already there.",
       "applies_to_all_units": true,
       "sibling_unit_ids": [],
       "sibling_current": {},
@@ -4835,6 +4833,418 @@
       "checks": [
         10
       ]
+    },
+    {
+      "gem_unit_id": "G100001028154",
+      "gem_plant_id": "L100001023568",
+      "plant_name": "New Caledonia power station",
+      "unit_name": "1",
+      "country": "United States",
+      "record_id": "L100001023568:G100001028154:milestone-construction",
+      "cluster": "G100001028154",
+      "verdict": "fill",
+      "fields": {},
+      "current": {},
+      "refs": {},
+      "verifications": [
+        {
+          "url": "https://cdispatch.com/news/800-million-tva-energy-plant-breaks-ground-outside-caledonia/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "medium",
+      "independent": false,
+      "source_language": "en",
+      "milestones": [
+        {
+          "status": "construction",
+          "year": 2025,
+          "period": "October",
+          "sources": [
+            "https://cdispatch.com/news/800-million-tva-energy-plant-breaks-ground-outside-caledonia/"
+          ],
+          "note": "A Commercial Dispatch article dated October 23, 2025 says officials ceremonially broke ground on Wednesday morning at the New Caledonia Combustion Turbine Plant, and that bulldozers and construction were already under way. Wednesday was October 22, 2025. Work may have started a little earlier, but no document I found gives an earlier date."
+        }
+      ],
+      "checks": [
+        7
+      ],
+      "researcher_notes": "A Commercial Dispatch article dated October 23, 2025 says officials ceremonially broke ground on Wednesday morning at the New Caledonia Combustion Turbine Plant, and that bulldozers and construction were already under way. Wednesday was October 22, 2025. Work may have started a little earlier, but no document I found gives an earlier date. I also looked at the TVA environmental review page and the Federal Register notice for the March 2025 Record of Decision, which approve the plant but give no construction start date. The link is https://cdispatch.com/news/800-million-tva-energy-plant-breaks-ground-outside-caledonia/.",
+      "action": "In the unit's Milestone Timeline, the construction step has no date. Set its Event Year to 2025 and its month to October. Add the link below to that step's sources and keep the sources already there."
+    },
+    {
+      "gem_unit_id": "G100001028155",
+      "gem_plant_id": "L100001023568",
+      "plant_name": "New Caledonia power station",
+      "unit_name": "2",
+      "country": "United States",
+      "record_id": "L100001023568:G100001028155:milestone-construction",
+      "cluster": "G100001028155",
+      "verdict": "fill",
+      "fields": {},
+      "current": {},
+      "refs": {},
+      "verifications": [
+        {
+          "url": "https://cdispatch.com/news/800-million-tva-energy-plant-breaks-ground-outside-caledonia/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "medium",
+      "independent": false,
+      "source_language": "en",
+      "milestones": [
+        {
+          "status": "construction",
+          "year": 2025,
+          "period": "October",
+          "sources": [
+            "https://cdispatch.com/news/800-million-tva-energy-plant-breaks-ground-outside-caledonia/"
+          ],
+          "note": "A Commercial Dispatch article dated October 23, 2025 says officials ceremonially broke ground on Wednesday morning at the New Caledonia Combustion Turbine Plant, and that bulldozers and construction were already under way. Wednesday was October 22, 2025. Work may have started a little earlier, but no document I found gives an earlier date."
+        }
+      ],
+      "checks": [
+        7
+      ],
+      "researcher_notes": "A Commercial Dispatch article dated October 23, 2025 says officials ceremonially broke ground on Wednesday morning at the New Caledonia Combustion Turbine Plant, and that bulldozers and construction were already under way. Wednesday was October 22, 2025. Work may have started a little earlier, but no document I found gives an earlier date. I also looked at the TVA environmental review page and the Federal Register notice for the March 2025 Record of Decision, which approve the plant but give no construction start date. The link is https://cdispatch.com/news/800-million-tva-energy-plant-breaks-ground-outside-caledonia/.",
+      "action": "In the unit's Milestone Timeline, the construction step has no date. Set its Event Year to 2025 and its month to October. Add the link below to that step's sources and keep the sources already there."
+    },
+    {
+      "gem_unit_id": "G100001028156",
+      "gem_plant_id": "L100001023568",
+      "plant_name": "New Caledonia power station",
+      "unit_name": "3",
+      "country": "United States",
+      "record_id": "L100001023568:G100001028156:milestone-construction",
+      "cluster": "G100001028156",
+      "verdict": "fill",
+      "fields": {},
+      "current": {},
+      "refs": {},
+      "verifications": [
+        {
+          "url": "https://cdispatch.com/news/800-million-tva-energy-plant-breaks-ground-outside-caledonia/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "medium",
+      "independent": false,
+      "source_language": "en",
+      "milestones": [
+        {
+          "status": "construction",
+          "year": 2025,
+          "period": "October",
+          "sources": [
+            "https://cdispatch.com/news/800-million-tva-energy-plant-breaks-ground-outside-caledonia/"
+          ],
+          "note": "A Commercial Dispatch article dated October 23, 2025 says officials ceremonially broke ground on Wednesday morning at the New Caledonia Combustion Turbine Plant, and that bulldozers and construction were already under way. Wednesday was October 22, 2025. Work may have started a little earlier, but no document I found gives an earlier date."
+        }
+      ],
+      "checks": [
+        7
+      ],
+      "researcher_notes": "A Commercial Dispatch article dated October 23, 2025 says officials ceremonially broke ground on Wednesday morning at the New Caledonia Combustion Turbine Plant, and that bulldozers and construction were already under way. Wednesday was October 22, 2025. Work may have started a little earlier, but no document I found gives an earlier date. I also looked at the TVA environmental review page and the Federal Register notice for the March 2025 Record of Decision, which approve the plant but give no construction start date. The link is https://cdispatch.com/news/800-million-tva-energy-plant-breaks-ground-outside-caledonia/.",
+      "action": "In the unit's Milestone Timeline, the construction step has no date. Set its Event Year to 2025 and its month to October. Add the link below to that step's sources and keep the sources already there."
+    },
+    {
+      "gem_unit_id": "G100001028157",
+      "gem_plant_id": "L100001023568",
+      "plant_name": "New Caledonia power station",
+      "unit_name": "4",
+      "country": "United States",
+      "record_id": "L100001023568:G100001028157:milestone-construction",
+      "cluster": "G100001028157",
+      "verdict": "fill",
+      "fields": {},
+      "current": {},
+      "refs": {},
+      "verifications": [
+        {
+          "url": "https://cdispatch.com/news/800-million-tva-energy-plant-breaks-ground-outside-caledonia/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "medium",
+      "independent": false,
+      "source_language": "en",
+      "milestones": [
+        {
+          "status": "construction",
+          "year": 2025,
+          "period": "October",
+          "sources": [
+            "https://cdispatch.com/news/800-million-tva-energy-plant-breaks-ground-outside-caledonia/"
+          ],
+          "note": "A Commercial Dispatch article dated October 23, 2025 says officials ceremonially broke ground on Wednesday morning at the New Caledonia Combustion Turbine Plant, and that bulldozers and construction were already under way. Wednesday was October 22, 2025. Work may have started a little earlier, but no document I found gives an earlier date."
+        }
+      ],
+      "checks": [
+        7
+      ],
+      "researcher_notes": "A Commercial Dispatch article dated October 23, 2025 says officials ceremonially broke ground on Wednesday morning at the New Caledonia Combustion Turbine Plant, and that bulldozers and construction were already under way. Wednesday was October 22, 2025. Work may have started a little earlier, but no document I found gives an earlier date. I also looked at the TVA environmental review page and the Federal Register notice for the March 2025 Record of Decision, which approve the plant but give no construction start date. The link is https://cdispatch.com/news/800-million-tva-energy-plant-breaks-ground-outside-caledonia/.",
+      "action": "In the unit's Milestone Timeline, the construction step has no date. Set its Event Year to 2025 and its month to October. Add the link below to that step's sources and keep the sources already there."
+    },
+    {
+      "gem_unit_id": "G100001028158",
+      "gem_plant_id": "L100001023568",
+      "plant_name": "New Caledonia power station",
+      "unit_name": "5",
+      "country": "United States",
+      "record_id": "L100001023568:G100001028158:milestone-construction",
+      "cluster": "G100001028158",
+      "verdict": "fill",
+      "fields": {},
+      "current": {},
+      "refs": {},
+      "verifications": [
+        {
+          "url": "https://cdispatch.com/news/800-million-tva-energy-plant-breaks-ground-outside-caledonia/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "medium",
+      "independent": false,
+      "source_language": "en",
+      "milestones": [
+        {
+          "status": "construction",
+          "year": 2025,
+          "period": "October",
+          "sources": [
+            "https://cdispatch.com/news/800-million-tva-energy-plant-breaks-ground-outside-caledonia/"
+          ],
+          "note": "A Commercial Dispatch article dated October 23, 2025 says officials ceremonially broke ground on Wednesday morning at the New Caledonia Combustion Turbine Plant, and that bulldozers and construction were already under way. Wednesday was October 22, 2025. Work may have started a little earlier, but no document I found gives an earlier date."
+        }
+      ],
+      "checks": [
+        7
+      ],
+      "researcher_notes": "A Commercial Dispatch article dated October 23, 2025 says officials ceremonially broke ground on Wednesday morning at the New Caledonia Combustion Turbine Plant, and that bulldozers and construction were already under way. Wednesday was October 22, 2025. Work may have started a little earlier, but no document I found gives an earlier date. I also looked at the TVA environmental review page and the Federal Register notice for the March 2025 Record of Decision, which approve the plant but give no construction start date. The link is https://cdispatch.com/news/800-million-tva-energy-plant-breaks-ground-outside-caledonia/.",
+      "action": "In the unit's Milestone Timeline, the construction step has no date. Set its Event Year to 2025 and its month to October. Add the link below to that step's sources and keep the sources already there."
+    },
+    {
+      "gem_unit_id": "G100001028159",
+      "gem_plant_id": "L100001023568",
+      "plant_name": "New Caledonia power station",
+      "unit_name": "6",
+      "country": "United States",
+      "record_id": "L100001023568:G100001028159:milestone-construction",
+      "cluster": "G100001028159",
+      "verdict": "fill",
+      "fields": {},
+      "current": {},
+      "refs": {},
+      "verifications": [
+        {
+          "url": "https://cdispatch.com/news/800-million-tva-energy-plant-breaks-ground-outside-caledonia/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "medium",
+      "independent": false,
+      "source_language": "en",
+      "milestones": [
+        {
+          "status": "construction",
+          "year": 2025,
+          "period": "October",
+          "sources": [
+            "https://cdispatch.com/news/800-million-tva-energy-plant-breaks-ground-outside-caledonia/"
+          ],
+          "note": "A Commercial Dispatch article dated October 23, 2025 says officials ceremonially broke ground on Wednesday morning at the New Caledonia Combustion Turbine Plant, and that bulldozers and construction were already under way. Wednesday was October 22, 2025. Work may have started a little earlier, but no document I found gives an earlier date."
+        }
+      ],
+      "checks": [
+        7
+      ],
+      "researcher_notes": "A Commercial Dispatch article dated October 23, 2025 says officials ceremonially broke ground on Wednesday morning at the New Caledonia Combustion Turbine Plant, and that bulldozers and construction were already under way. Wednesday was October 22, 2025. Work may have started a little earlier, but no document I found gives an earlier date. I also looked at the TVA environmental review page and the Federal Register notice for the March 2025 Record of Decision, which approve the plant but give no construction start date. The link is https://cdispatch.com/news/800-million-tva-energy-plant-breaks-ground-outside-caledonia/.",
+      "action": "In the unit's Milestone Timeline, the construction step has no date. Set its Event Year to 2025 and its month to October. Add the link below to that step's sources and keep the sources already there."
+    },
+    {
+      "gem_unit_id": "G100001030673",
+      "gem_plant_id": "L100001025781",
+      "plant_name": "Delta Blues Advanced Power Station",
+      "unit_name": "1",
+      "country": "United States",
+      "record_id": "L100001025781:G100001030673:milestone-construction",
+      "cluster": "G100001030673",
+      "verdict": "fill",
+      "fields": {},
+      "current": {},
+      "refs": {},
+      "verifications": [
+        {
+          "url": "https://www.powermag.com/entergy-mississippi-breaks-ground-on-754-mw-gas-fired-power-station/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://www.entergynewsroom.com/news/entergy-mississippi-breaks-ground-on-delta-blues-advanced-power-station/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": true,
+      "source_language": "en",
+      "milestones": [
+        {
+          "status": "construction",
+          "year": 2024,
+          "period": "November",
+          "sources": [
+            "https://www.powermag.com/entergy-mississippi-breaks-ground-on-754-mw-gas-fired-power-station/"
+          ],
+          "note": "A POWER magazine article dated November 8, 2024 says Entergy Mississippi on Nov. 7 celebrated the start of construction of the Delta Blues plant. An Entergy news release dated Nov 7, 2024 announces the groundbreaking ceremony."
+        }
+      ],
+      "checks": [
+        7
+      ],
+      "researcher_notes": "A POWER magazine article dated November 8, 2024 says Entergy Mississippi on Nov. 7 celebrated the start of construction of the Delta Blues plant. An Entergy news release dated Nov 7, 2024 announces the groundbreaking ceremony. The link is https://www.powermag.com/entergy-mississippi-breaks-ground-on-754-mw-gas-fired-power-station/.",
+      "action": "In the unit's Milestone Timeline, the construction step has no date. Set its Event Year to 2024 and its month to November. Add the link below to that step's sources and keep the sources already there."
+    },
+    {
+      "gem_unit_id": "G100001070976",
+      "gem_plant_id": "L100001047324",
+      "plant_name": "Colossus 2 power station",
+      "unit_name": "2",
+      "country": "United States",
+      "record_id": "L100001047324:G100001070976:milestone-pre-construction",
+      "cluster": "G100001070976",
+      "verdict": "fill",
+      "fields": {},
+      "current": {},
+      "refs": {},
+      "verifications": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/MZX_Tech_LLC_Draft_Air_PSD_Construction_Permit.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "medium",
+      "independent": false,
+      "source_language": "en",
+      "milestones": [
+        {
+          "status": "pre-construction",
+          "year": 2025,
+          "period": "July",
+          "sources": [
+            "https://upload.wikimedia.org/wikipedia/commons/e/e2/MZX_Tech_LLC_Draft_Air_PSD_Construction_Permit.pdf"
+          ],
+          "note": "The draft air permit packet for MZX Tech LLC, a public copy of the Mississippi Department of Environmental Quality file, contains the air permit application forms. The footer of the emission source form pages reads 'MZX Tech LLC Page 1 of 15 July 2025'. A January 2026 cover email from Trinity Consultants calls its newer file a revision to the 'previously submitted application'. July 2025 is the date on the forms. The exact filing date is not stated."
+        }
+      ],
+      "checks": [
+        7
+      ],
+      "researcher_notes": "The draft air permit packet for MZX Tech LLC, a public copy of the Mississippi Department of Environmental Quality file, contains the air permit application forms. The footer of the emission source form pages reads 'MZX Tech LLC Page 1 of 15 July 2025'. A January 2026 cover email from Trinity Consultants calls its newer file a revision to the 'previously submitted application'. July 2025 is the date on the forms. The exact filing date is not stated. I also read Mississippi Today and the Mississippi Free Press on the February 17, 2026 public hearing. They name MZX Tech as the applicant but give no filing date. The link is https://upload.wikimedia.org/wikipedia/commons/e/e2/MZX_Tech_LLC_Draft_Air_PSD_Construction_Permit.pdf.",
+      "action": "In the unit's Milestone Timeline, the pre-construction step has no date. Set its Event Year to 2025 and its month to July. Add the link below to that step's sources and keep the sources already there."
+    },
+    {
+      "gem_unit_id": "G100001074418",
+      "gem_plant_id": "L100001064651",
+      "plant_name": "Traceview Advanced power station",
+      "unit_name": "Unit 1",
+      "country": "United States",
+      "record_id": "L100001064651:G100001074418:milestone-announced",
+      "cluster": "G100001074418",
+      "verdict": "fill",
+      "fields": {},
+      "current": {},
+      "refs": {},
+      "verifications": [
+        {
+          "url": "https://vicksburgnews.com/entergy-mississippi-outlines-plans-for-new-ridgeland-power-plant-seeks-community-input/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://www.wlbt.com/2025/04/24/ridgeland-signs-off-plans-new-entergy-power-plant",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "medium",
+      "independent": true,
+      "source_language": "en",
+      "milestones": [
+        {
+          "status": "announced",
+          "year": 2025,
+          "period": "April",
+          "sources": [
+            "https://vicksburgnews.com/entergy-mississippi-outlines-plans-for-new-ridgeland-power-plant-seeks-community-input/"
+          ],
+          "note": "A Vicksburg Daily News article dated April 14, 2025 says Entergy Mississippi has early plans for a new natural gas plant in Ridgeland and held a town hall the Friday before to introduce the site on West County Line Road. A WLBT article dated April 24, 2025 reports that the Ridgeland aldermen approved the conditional use permit. I found no earlier report."
+        }
+      ],
+      "checks": [
+        7
+      ],
+      "researcher_notes": "A Vicksburg Daily News article dated April 14, 2025 says Entergy Mississippi has early plans for a new natural gas plant in Ridgeland and held a town hall the Friday before to introduce the site on West County Line Road. A WLBT article dated April 24, 2025 reports that the Ridgeland aldermen approved the conditional use permit. I found no earlier report. The link is https://vicksburgnews.com/entergy-mississippi-outlines-plans-for-new-ridgeland-power-plant-seeks-community-input/.",
+      "action": "In the unit's Milestone Timeline, the announced step has no date. Set its Event Year to 2025 and its month to April. Add the link below to that step's sources and keep the sources already there."
+    },
+    {
+      "gem_unit_id": "G100001091020",
+      "gem_plant_id": "L100001080981",
+      "plant_name": "Vicksburg Advanced power station",
+      "unit_name": "1A",
+      "country": "United States",
+      "record_id": "L100001080981:G100001091020:milestone-construction",
+      "cluster": "G100001091020",
+      "verdict": "fill",
+      "fields": {},
+      "current": {},
+      "refs": {},
+      "verifications": [
+        {
+          "url": "https://magnoliatribune.com/2025/10/23/entergy-mississippi-breaks-ground-on-1-2-billion-vicksburg-advanced-power-station/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "milestones": [
+        {
+          "status": "construction",
+          "year": 2025,
+          "period": "October",
+          "sources": [
+            "https://magnoliatribune.com/2025/10/23/entergy-mississippi-breaks-ground-on-1-2-billion-vicksburg-advanced-power-station/"
+          ],
+          "note": "A Magnolia Tribune article dated October 23, 2025 says Entergy Mississippi broke ground on the plant on Tuesday, which was October 21, 2025. The step is stored with the year 2026, which does not match this document."
+        }
+      ],
+      "checks": [
+        7
+      ],
+      "researcher_notes": "A Magnolia Tribune article dated October 23, 2025 says Entergy Mississippi broke ground on the plant on Tuesday, which was October 21, 2025. The step is stored with the year 2026, which does not match this document. The Notes box in the database also gives the groundbreaking as October 21, 2025. The link is https://magnoliatribune.com/2025/10/23/entergy-mississippi-breaks-ground-on-1-2-billion-vicksburg-advanced-power-station/.",
+      "action": "In the unit's Milestone Timeline, the construction step has no month and is stored with the year 2026. Set its Event Year to 2025 and its month to October. Add the link below to that step's sources and keep the sources already there."
     }
   ]
 }
