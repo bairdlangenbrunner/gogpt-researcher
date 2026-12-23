@@ -1,0 +1,227 @@
+{
+ "meta": {
+  "plant_id": "L100001004616",
+  "plant_name": "Harelaw power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T21:20:00-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001005418",
+   "unit_name": "IC1-10",
+   "findings": {
+    "Status Detail": {
+     "value": "Capacity Market: the Capacity Market Register component file of 16 December 2026 lists the plant under CMU SPWR16 (2017-18 T-1 and 2020-21 T-4 rounds) and CMU HARL01 (2021-22 T-4 round), described as 'On land east of the B788, adjacent to Devol Moor Substation, Inverclyde'. Forsa Energy states the site has been operational since 19 October 2021. Agreements are in derated MW and are not capacity.",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+      "https://www.forsaenergy.com/sites-database-1/harelaw"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      },
+      {
+       "url": "https://www.forsaenergy.com/sites-database-1/harelaw",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Source and where to find it:\n- Open the register file at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and filter the 'CMU ID' column for 'SPWR16' and 'HARL01'. The grid reference NS 307 726 matches the Harelaw site.\n- Forsa Energy's page at https://www.forsaenergy.com/sites-database-1/harelaw lists Harelaw with 20 MW and 'Operational Since: 19th October 2021'.\n- A Capacity Market entry does not change the status, which stays operating."
+    }
+   },
+   "not_found": [],
+   "notes": "Operating gas engine set. Nothing else was asked for this unit."
+  }
+ ],
+ "plant_findings": {
+  "Latitude": {
+   "value": "55.91696",
+   "refs": [
+    "https://www.forsaenergy.com/sites-database-1/harelaw",
+    "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+    "https://www.google.com/maps/search/?api=1&query=55.91696,-4.71066"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.forsaenergy.com/sites-database-1/harelaw",
+     "ok": true,
+     "contains_value": false,
+     "name_found": true
+    },
+    {
+     "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+     "ok": true,
+     "contains_value": false,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=55.91696,-4.71066",
+     "ok": true,
+     "contains_value": false,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "This moves Harelaw power station about 5.6 km from where GEM has it.\n\nWhere GEM's point is:\n- GEM's point is in the village of Kilmacolm. The satellite picture shows houses and gardens and no power plant.\n\nWhere the plant is:\n- Open the Capacity Market Register file at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and filter the 'CMU ID' column for 'HARL01' or 'SPWR16'. The location column reads 'On land east of the B788, adjacent to Devol Moor Substation, Inverclyde' and the grid reference column reads 'NS 307 726'. HARL01 is described as 'A new build, gas fuelled generation station'.\n- Forsa Energy's page at https://www.forsaenergy.com/sites-database-1/harelaw names the site Harelaw and gives ten MWM engines, 20 MW and 'Operational Since: 19th October 2021'.\n- NS 307 726 converts to about 55.9166, -4.7106 in decimal degrees.\n\nWhat I saw in the satellite picture:\n- Beside the electricity substation on the moor, next to the road, there is a compact block of rows of containers. That fits ten containerised engines. The imagery date is unknown.\n\nCaution: the container block is the best match, but I could not read a name on it. Check the point on the map."
+  },
+  "Longitude": {
+   "value": "-4.71066",
+   "refs": [
+    "https://www.forsaenergy.com/sites-database-1/harelaw",
+    "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+    "https://www.google.com/maps/search/?api=1&query=55.91696,-4.71066"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.forsaenergy.com/sites-database-1/harelaw",
+     "ok": true,
+     "contains_value": false,
+     "name_found": true
+    },
+    {
+     "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+     "ok": true,
+     "contains_value": false,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=55.91696,-4.71066",
+     "ok": true,
+     "contains_value": false,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "Longitude of the same point as the latitude finding. See the latitude note for sources."
+  },
+  "Location accuracy": {
+   "value": "exact",
+   "refs": [
+    "https://www.forsaenergy.com/sites-database-1/harelaw",
+    "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+    "https://www.google.com/maps/search/?api=1&query=55.91696,-4.71066"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.forsaenergy.com/sites-database-1/harelaw",
+     "ok": true,
+     "contains_value": false,
+     "name_found": true
+    },
+    {
+     "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+     "ok": true,
+     "contains_value": false,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=55.91696,-4.71066",
+     "ok": true,
+     "contains_value": false,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "The plant's footprint, a block of containers beside the Devol Moor substation, was seen in the satellite picture at the point given. The register grid reference agrees to within about 100 m. Check the point on the map."
+  },
+  "City": {
+   "value": "Port Glasgow",
+   "refs": [
+    "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+    "https://www.google.com/maps/search/?api=1&query=55.91696,-4.71066"
+   ],
+   "verifications": [
+    {
+     "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+     "ok": true,
+     "contains_value": false,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=55.91696,-4.71066",
+     "ok": true,
+     "contains_value": false,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "City:\n- The register file at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv places the plant in Inverclyde, on land east of the B788 beside the Devol Moor substation, with Kilmacolm postcode PA13 4TL only as the nearest postcode.\n- The site is about 2 km from Port Glasgow, which is the nearest town, and about 5 km from Kilmacolm village. So I give Port Glasgow. I could not open the council planning paper that calls the site 'Greenock', so the town is chosen by distance."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100001005418",
+   "concern_type": "location",
+   "question": "Is the new Harelaw point beside Devol Moor substation the correct site?",
+   "finding": "The register grid reference NS 307 726 puts the plant 5.6 km from GEM's point in Kilmacolm, beside the Devol Moor substation. A container block is visible there.",
+   "recommendation": "Accept the new point and check it once in the satellite view before saving.",
+   "note": "Source: the Capacity Market Register file at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv, CMU ID HARL01.",
+   "refs": [
+    "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "Forsa Energy Gas Holdings Ltd",
+   "role": "owner",
+   "lookup_result": "Not looked up. No owner change was proposed."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.forsaenergy.com/sites-database-1/harelaw",
+   "used_for": [
+    "Status Detail",
+    "Location"
+   ],
+   "outcome": "verified",
+   "note": "Forsa site page for Harelaw."
+  },
+  {
+   "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+   "used_for": [
+    "Status Detail",
+    "Latitude",
+    "City"
+   ],
+   "outcome": "verified",
+   "note": "Capacity Market component file read locally."
+  },
+  {
+   "url": "https://www.inverclyde.gov.uk/meetings/documents/10628/02 land east of the B788 adjacent to Devol Moor Substation, Greenock.pdf",
+   "used_for": [
+    "Location"
+   ],
+   "outcome": "blocked",
+   "note": "Council site refused connections through curl and fetch.py, and the Wayback copy returned 404 for the exact address. Not cited."
+  }
+ ],
+ "location": {
+  "method": "dataset",
+  "location_route": "The Capacity Market Register gives the grid reference NS 307 726 beside the Devol Moor substation, and a satellite look shows a block of containers there.",
+  "moved_m": 5552,
+  "control_points": [],
+  "fit_m": null,
+  "image": "work/sweep_united-kingdom/maps/L100001004616_2.png",
+  "needs_review": true,
+  "review_note": "The move is over 5 km. GEM's old point was in Kilmacolm village with no plant visible. The new point rests on a grid reference given to 100 m and on a container block seen in the picture."
+ }
+}

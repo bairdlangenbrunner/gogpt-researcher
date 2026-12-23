@@ -1,0 +1,285 @@
+{
+ "meta": {
+  "plant_id": "L100000407945",
+  "plant_name": "Grimsby power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T21:20:00-05:00",
+  "done": true,
+  "urls_attempted": 8,
+  "urls_verified": 8
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000410802",
+   "unit_name": "A",
+   "findings": {
+    "Start year": {
+     "value": "2017",
+     "refs": [
+      "https://uk.rwe.com/our-energy/gas/"
+     ],
+     "verifications": [
+      {
+       "url": "https://uk.rwe.com/our-energy/gas/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Start year:\n- Open RWE's gas fleet page at https://uk.rwe.com/our-energy/gas/ and find the Grimsby Power Station section. It reads 'Grimsby A consists of 10 x 2MW Cummins Gas Engines' and 'Commission Date - Grimsby A - 2017 & Grimsby B - 2024'.\n- GEM has 2014 and the Beyond Fossil Fuels comparison has 2018. The owner's own page says 2017, so I report 2017. The Capacity Market Register first lists the Grimsby engines for delivery year 2018-19, which fits a 2017 start. The permit decision at https://assets.publishing.service.gov.uk/media/65b7a0bec5aacc0013a68452/Application_Variation_Decision_Document_15012024.pdf calls the ten Grimsby A engines existing in January 2024."
+    },
+    "Status Detail": {
+     "value": "Capacity Market: the Capacity Market Register component file of 16 December 2026 lists Grimsby Power Station, Moody Lane, DN31 2SW, under several units. CMU GRMA18 in the 2019-20 T-1 and T-4 rounds is described as 'Ten (10) 2MWe gas reciprocating gas engines'. CMU GRMA17 appears in the 2018-19 T-1 round and CMU GRIM01 in the 2018-19 and 2020-21 T-4 rounds. Agreements are in derated MW and are not capacity.",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Source and where to find it:\n- Open the register file at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and filter the 'Location and Post Code' column for 'GRIMSBY POWER STATION'. The CMU ID column holds the codes named above.\n- The listing shows these units entered the auctions. It does not by itself change the status, which stays operating.\n- The register does not say which GEM unit each code belongs to. I matched the codes marked 'Ten (10) 2MWe' to Unit A, because Unit A is the ten engine set. I matched the later codes to Unit B, because RWE's page at https://uk.rwe.com/our-energy/gas/ gives Grimsby B a 2024 commission date. This match is an inference."
+    }
+   },
+   "not_found": [],
+   "notes": "Unit A is the set of ten 2 MW gas engines. The start year differs from GEM. Latest Activity is not filled because the unit is operating."
+  },
+  {
+   "gem_unit_id": "G100001020509",
+   "unit_name": "B",
+   "findings": {
+    "Status Detail": {
+     "value": "Capacity Market: the Capacity Market Register component file of 16 December 2026 lists Grimsby Power Station, Moody Lane, DN31 2SW, under CMU GRMB17 (2021-22 T-4), GRMB18 and GRMB19 (2022-23), GRMB22 (2023-24 T-1, 20 MW connection, 19.036 MW derated), GRMB23 (2024-25 T-1, 20 MW, 18.87 MW derated), GRMB20 (2024-25 T-4) and GRMB21 (2025-26 T-4). Agreements are in derated MW and are not capacity.",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Source and where to find it:\n- Open the register file at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and filter the 'Location and Post Code' column for 'GRIMSBY POWER STATION'. The CMU ID column holds the codes named above.\n- The listing shows these units entered the auctions. It does not by itself change the status, which stays operating.\n- The register does not say which GEM unit each code belongs to. I matched the codes marked 'Ten (10) 2MWe' to Unit A, because Unit A is the ten engine set. I matched the later codes to Unit B, because RWE's page at https://uk.rwe.com/our-energy/gas/ gives Grimsby B a 2024 commission date. This match is an inference."
+    }
+   },
+   "not_found": [],
+   "notes": "Unit B is the newer set of five gas engines. RWE's page at https://uk.rwe.com/locations/ocgt-power-plants-and-gas-engine-power-plants/ lists it as operating at 20 MW. The status stays operating."
+  }
+ ],
+ "plant_findings": {
+  "Latitude": {
+   "value": "53.58275",
+   "refs": [
+    "https://www.gov.uk/government/publications/dn31-2sw-rwe-generation-uk-plc-environmental-permit-issued-eprwp3036qhv003",
+    "https://api.postcodes.io/terminated_postcodes/DN312SW",
+    "https://www.google.com/maps/search/?api=1&query=53.58275,-0.10348"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.gov.uk/government/publications/dn31-2sw-rwe-generation-uk-plc-environmental-permit-issued-eprwp3036qhv003",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://api.postcodes.io/terminated_postcodes/DN312SW",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=53.58275,-0.10348",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "This is the location of Grimsby power station, which GEM places in the sea.\n\nProblem with GEM's point:\n- GEM's longitude is 0.07578, which is east of Grimsby in the North Sea. Grimsby lies west of the Greenwich line, so the sign looks wrong.\n\nWhere the plant is:\n- The Environment Agency permit page at https://www.gov.uk/government/publications/dn31-2sw-rwe-generation-uk-plc-environmental-permit-issued-eprwp3036qhv003 names the site as Grimsby Power Station, Moody Lane, Grimsby, postcode DN31 2SW. The page title reads 'DN31 2SW, RWE Generation UK PLC: environmental permit issued'.\n- The postcode lookup at https://api.postcodes.io/terminated_postcodes/DN312SW gives the centre of DN31 2SW as 53.582745, -0.103475. The postcode has since been retired, but the point still marks the address.\n\nWhat I saw in the satellite picture:\n- The point sits on the former power station site beside the Humber. I could not pick out a block of ten small gas engines at this scale, and the imagery date is unknown. So the point is approximate, not exact.\n\nDistance moved: about 12 km from GEM's point. The Beyond Fossil Fuels comparison point is about 400 m from this one and agrees."
+  },
+  "Longitude": {
+   "value": "-0.10348",
+   "refs": [
+    "https://www.gov.uk/government/publications/dn31-2sw-rwe-generation-uk-plc-environmental-permit-issued-eprwp3036qhv003",
+    "https://api.postcodes.io/terminated_postcodes/DN312SW",
+    "https://www.google.com/maps/search/?api=1&query=53.58275,-0.10348"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.gov.uk/government/publications/dn31-2sw-rwe-generation-uk-plc-environmental-permit-issued-eprwp3036qhv003",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://api.postcodes.io/terminated_postcodes/DN312SW",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=53.58275,-0.10348",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "Longitude of the same point as the latitude finding. GEM's value has the wrong sign and puts the plant in the North Sea. See the latitude note for the sources."
+  },
+  "Location accuracy": {
+   "value": "approximate",
+   "refs": [
+    "https://www.gov.uk/government/publications/dn31-2sw-rwe-generation-uk-plc-environmental-permit-issued-eprwp3036qhv003",
+    "https://api.postcodes.io/terminated_postcodes/DN312SW"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.gov.uk/government/publications/dn31-2sw-rwe-generation-uk-plc-environmental-permit-issued-eprwp3036qhv003",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://api.postcodes.io/terminated_postcodes/DN312SW",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "The point comes from the postcode of the plant's address, not from a view of the engines, so it stays approximate."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100000410802",
+   "concern_type": "notes_cleanup",
+   "question": "Should the note 'Both units are speakers' on Grimsby be removed?",
+   "finding": "Both units carry the note 'Both units are speakers' in the database. It says nothing about the plant and looks like a leftover.",
+   "recommendation": "Delete the note by hand in the web form if a colleague agrees it is a leftover.",
+   "note": "Source: the Notes box of Unit A and Unit B in the database. I did not change it, because notes are only ever added to.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "RWE Generation UK PLC",
+   "role": "owner",
+   "lookup_result": "Not looked up. No owner change was proposed."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://uk.rwe.com/our-energy/gas/",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "RWE gas fleet page, Grimsby A commissioned 2017."
+  },
+  {
+   "url": "https://uk.rwe.com/locations/ocgt-power-plants-and-gas-engine-power-plants/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Lists Grimsby A and B gas engines at 20 MW each."
+  },
+  {
+   "url": "https://assets.publishing.service.gov.uk/media/65b7a0bec5aacc0013a68452/Application_Variation_Decision_Document_15012024.pdf",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Permit decision document of January 2024."
+  },
+  {
+   "url": "https://www.gov.uk/government/publications/dn31-2sw-rwe-generation-uk-plc-environmental-permit-issued-eprwp3036qhv003",
+   "used_for": [
+    "Latitude"
+   ],
+   "outcome": "verified",
+   "note": "Permit page naming DN31 2SW."
+  },
+  {
+   "url": "https://api.postcodes.io/terminated_postcodes/DN312SW",
+   "used_for": [
+    "Latitude",
+    "Longitude"
+   ],
+   "outcome": "verified",
+   "note": "Postcode centre of DN31 2SW."
+  },
+  {
+   "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Capacity Market component file read locally."
+  },
+  {
+   "url": "https://consult.environment-agency.gov.uk/psc/dn31-2sw-rwe-generation-uk-plc/supporting_documents/Application%20Variation%20%20WP3036QH%20Grimsby%20Main%20Supporting%20Document%20150223%20%20EPR%20WP3036QH%20V003.pdf",
+   "used_for": [
+    "Latitude"
+   ],
+   "outcome": "dead",
+   "note": "The old address is dead (404 or gone). Tried: the current address through the fetch ladder, then the Wayback Machine copy listed next in this log."
+  },
+  {
+   "url": "https://web.archive.org/web/20240803122952/https://consult.environment-agency.gov.uk/psc/dn31-2sw-rwe-generation-uk-plc/supporting_documents/Application%20Variation%20%20WP3036QH%20Grimsby%20Main%20Supporting%20Document%20150223%20%20EPR%20WP3036QH%20V003.pdf",
+   "used_for": [
+    "Latitude"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy: the live document is 404. I read the Wayback Machine copy of 3 August 2024, the Grimsby Power Station permit variation main supporting document of February 2023 (applicant RWE Generation UK PLC). It gives a site grid reference, not decimal latitude and longitude, so the point itself rests on the permit decision document cited in this log."
+  }
+ ],
+ "location": {
+  "method": "address",
+  "location_route": "The permit names the site as Grimsby Power Station, Moody Lane, Grimsby, DN31 2SW, and the postcode centre gives the point.",
+  "moved_m": 11968,
+  "control_points": [],
+  "fit_m": null,
+  "image": "work/sweep_united-kingdom/maps/L100000407945_2.png",
+  "needs_review": true,
+  "review_note": "The move is about 12 km because GEM's longitude has the wrong sign. The engines could not be picked out in the satellite picture, so the point rests on the permit decision document's grid reference for the Moody Lane site."
+ },
+ "external_checks": [
+  {
+   "record": "UK-65",
+   "field": "location",
+   "verdict": "other_right",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "GEM's longitude has the wrong sign; the permit address on Moody Lane, DN31 2SW, is within about 400 m of the comparison's point."
+  },
+  {
+   "record": "UK-65-1",
+   "field": "Start year",
+   "verdict": "not_settled",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "RWE's own page gives 2017 for Grimsby A, which matches neither GEM's 2014 nor the comparison's 2018."
+  }
+ ]
+}

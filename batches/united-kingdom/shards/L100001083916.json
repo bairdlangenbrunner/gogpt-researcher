@@ -1,0 +1,170 @@
+{
+ "meta": {
+  "plant_id": "L100001083916",
+  "plant_name": "VIRTUS Stockley Park Campus",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T19:11:24-07:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001095201",
+   "unit_name": "1",
+   "findings": {
+    "Number Of Engines": {
+     "value": "78",
+     "refs": [
+      "https://assets.publishing.service.gov.uk/media/67c5c26a750837d7604dbdaf/Application_Variation_V004_Decision_Document_-_25022025.pdf",
+      "https://www.gov.uk/government/publications/ub11-1hb-virtus-holdco-limited-environmental-permit-issued-eprap3903pdv004"
+     ],
+     "verifications": [
+      {
+       "url": "https://assets.publishing.service.gov.uk/media/67c5c26a750837d7604dbdaf/Application_Variation_V004_Decision_Document_-_25022025.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.gov.uk/government/publications/ub11-1hb-virtus-holdco-limited-environmental-permit-issued-eprap3903pdv004",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "The decision document for variation V004 (page 1, the list of generator configurations) lists LON5 21, LON6 5 plus 5 plus 5, LON7 24, LON8 14 and LON 7.5 4 gas oil standby generators. That is 78 generators in total, with a total installed capacity of 497.676 MW thermal (heat input, not electrical capacity). The GOV.UK page published 3 March 2025 carries the permit for Virtus Data Centres Stockley Park Campus."
+    },
+    "Status Detail": {
+     "value": "Environmental permit variation EPR/AP3903PD/V004 was published on 3 March 2025 by the Environment Agency. It allows four more gas oil standby generators in data hall London 7.5 and raises the campus to 78 standby generators and 497.676 MW thermal (https://www.gov.uk/government/publications/ub11-1hb-virtus-holdco-limited-environmental-permit-issued-eprap3903pdv004).",
+     "refs": [
+      "https://www.gov.uk/government/publications/ub11-1hb-virtus-holdco-limited-environmental-permit-issued-eprap3903pdv004",
+      "https://assets.publishing.service.gov.uk/media/67c5c26a750837d7604dbdaf/Application_Variation_V004_Decision_Document_-_25022025.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.gov.uk/government/publications/ub11-1hb-virtus-holdco-limited-environmental-permit-issued-eprap3903pdv004",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://assets.publishing.service.gov.uk/media/67c5c26a750837d7604dbdaf/Application_Variation_V004_Decision_Document_-_25022025.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "From the decision document, page 1. This is a permit for the existing campus fleet, not a dated announcement of a new project."
+    },
+    "Backup Power": {
+     "value": "yes",
+     "refs": [
+      "https://assets.publishing.service.gov.uk/media/67c5c26a750837d7604dbdaf/Application_Variation_V004_Decision_Document_-_25022025.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://assets.publishing.service.gov.uk/media/67c5c26a750837d7604dbdaf/Application_Variation_V004_Decision_Document_-_25022025.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The decision document calls them 'standby gas oil generators'."
+    },
+    "Turbine/Engine Technology": {
+     "value": "internal combustion",
+     "refs": [
+      "https://assets.publishing.service.gov.uk/media/67c5c26a750837d7604dbdaf/Application_Variation_V004_Decision_Document_-_25022025.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://assets.publishing.service.gov.uk/media/67c5c26a750837d7604dbdaf/Application_Variation_V004_Decision_Document_-_25022025.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Diesel gas oil standby generator sets."
+    }
+   },
+   "not_found": [
+    "Capacity Per Engine",
+    "Equipment Manufacturer/Model",
+    "Start year",
+    "Owner(s)"
+   ],
+   "notes": "The permit documents give thermal input only, between 5.714 and 6.857 MW thermal per generator, and no electrical rating, so capacity per engine and the 200 MW total could not be checked. The Virtus campus page lists LONDON5, LONDON6, LONDON7, LONDON8 and LONDON14 as existing buildings, so most of this fleet is probably already in service. No source dates the announcement."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001095201",
+   "concern_type": "Status",
+   "question": "Is the Stockley Park Campus fleet really announced when it is already permitted?",
+   "finding": "The Environment Agency permit already covers 78 standby generators at the campus, with 497.676 MW thermal of heat input (no electrical rating is given), and the Virtus site lists several buildings there as built.",
+   "recommendation": "Ask the project manager whether this unit is one new building or the whole campus fleet. If it is the whole fleet, change the status to operating.",
+   "note": "Open the decision document at https://assets.publishing.service.gov.uk/media/67c5c26a750837d7604dbdaf/Application_Variation_V004_Decision_Document_-_25022025.pdf, page 1, the list that starts 'Lon5 21 x 6.285 MW thermal'. The Virtus campus page https://virtusdatacentres.com/locations/uk/london/stockley-park-campus names LONDON5, LONDON6, LONDON7, LONDON8 and LONDON14. I did not find which building the 200 MW refers to, so no status change is proposed.",
+   "refs": [
+    "https://assets.publishing.service.gov.uk/media/67c5c26a750837d7604dbdaf/Application_Variation_V004_Decision_Document_-_25022025.pdf",
+    "https://virtusdatacentres.com/locations/uk/london/stockley-park-campus"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001095201",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Can the announced step for Stockley Park Campus be dated?",
+   "finding": "No document gives an announcement date for this unit.",
+   "recommendation": "Leave the announced step undated unless the project manager confirms which building the unit stands for.",
+   "note": "Looked at: the GOV.UK permit page https://www.gov.uk/government/publications/ub11-1hb-virtus-holdco-limited-environmental-permit-issued-eprap3903pdv004, its decision document and the Virtus campus page https://virtusdatacentres.com/locations/uk/london/stockley-park-campus. The newest dated item is the permit variation of 25 February 2025, published 3 March 2025. The Capacity Market file of 16 December 2026 has only demand response rows near Stockley Park.",
+   "refs": [
+    "https://www.gov.uk/government/publications/ub11-1hb-virtus-holdco-limited-environmental-permit-issued-eprap3903pdv004"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://assets.publishing.service.gov.uk/media/67c5c26a750837d7604dbdaf/Application_Variation_V004_Decision_Document_-_25022025.pdf",
+   "used_for": [
+    "Number Of Engines",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Decision document."
+  },
+  {
+   "url": "https://www.gov.uk/government/publications/ub11-1hb-virtus-holdco-limited-environmental-permit-issued-eprap3903pdv004",
+   "used_for": [
+    "Status Detail",
+    "Number Of Engines"
+   ],
+   "outcome": "verified",
+   "note": "GOV.UK page, published 3 March 2025."
+  },
+  {
+   "url": "https://virtusdatacentres.com/locations/uk/london/stockley-park-campus",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Lists existing buildings; no capacity or generator count."
+  }
+ ]
+}

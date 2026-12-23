@@ -1,0 +1,222 @@
+{
+ "meta": {
+  "plant_id": "L100000407646",
+  "plant_name": "Whitetail Clean Energy power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T12:40:00-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000409976",
+   "unit_name": "1",
+   "findings": {
+    "Capacity (MW)": {
+     "value": "350",
+     "refs": [
+      "https://whitetail.energy/",
+      "https://teesvalley-ca.gov.uk/business/whitetail-clean-energy/"
+     ],
+     "verifications": [
+      {
+       "url": "https://whitetail.energy/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://teesvalley-ca.gov.uk/business/whitetail-clean-energy/",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The developer's own site at https://whitetail.energy/ describes 'a NET Power plant at Wilton International on Teesside with up to 350 MW of clean power'. GEM shows 300 MW. The Tees Valley Combined Authority page at https://teesvalley-ca.gov.uk/business/whitetail-clean-energy/ was also opened and carries 300 MW, so the sources differ. The developer's current page is newer."
+    },
+    "Status Detail": {
+     "value": "The developer's website, updated December 2026, still describes the project as planned at Wilton International with up to 350 MW. No planning application or consent was found.",
+     "refs": [
+      "https://whitetail.energy/"
+     ],
+     "verifications": [
+      {
+       "url": "https://whitetail.energy/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The page at https://whitetail.energy/ shows an update date of 15 December 2026. I found no application, consent or construction report."
+    }
+   },
+   "not_found": [
+    "Status",
+    "Start year",
+    "Equipment Manufacturer/Model",
+    "Latest Activity",
+    "pre-construction step date"
+   ],
+   "notes": "No planning, consent or financing document was found. The pre-construction step could not be dated, so a question is raised."
+  }
+ ],
+ "plant_findings": {
+  "Latitude": {
+   "value": "54.58946",
+   "refs": [
+    "https://whitetail.energy/",
+    "https://www.google.com/maps/search/?api=1&query=54.58946,-1.11234"
+   ],
+   "verifications": [
+    {
+     "url": "https://whitetail.energy/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=54.58946,-1.11234",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    }
+   ],
+   "tier": "low",
+   "independent": false,
+   "note": "The developer's page at https://whitetail.energy/ places the plant 'at Wilton International on Teesside'. Geocoding Wilton International gives 54.58946, -1.11234, about 4.8 km east of GEM's point. No parcel or address was found, so it stays approximate. I did not run a satellite look."
+  },
+  "Longitude": {
+   "value": "-1.11234",
+   "refs": [
+    "https://whitetail.energy/",
+    "https://www.google.com/maps/search/?api=1&query=54.58946,-1.11234"
+   ],
+   "verifications": [
+    {
+     "url": "https://whitetail.energy/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=54.58946,-1.11234",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    }
+   ],
+   "tier": "low",
+   "independent": false,
+   "note": "The developer's page at https://whitetail.energy/ places the plant 'at Wilton International on Teesside'. Geocoding Wilton International gives 54.58946, -1.11234, about 4.8 km east of GEM's point. No parcel or address was found, so it stays approximate. I did not run a satellite look."
+  },
+  "Location accuracy": {
+   "value": "approximate",
+   "refs": [
+    "https://whitetail.energy/",
+    "https://www.google.com/maps/search/?api=1&query=54.58946,-1.11234"
+   ],
+   "verifications": [
+    {
+     "url": "https://whitetail.energy/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=54.58946,-1.11234",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    }
+   ],
+   "tier": "low",
+   "independent": false,
+   "note": "The developer's page at https://whitetail.energy/ places the plant 'at Wilton International on Teesside'. Geocoding Wilton International gives 54.58946, -1.11234, about 4.8 km east of GEM's point. No parcel or address was found, so it stays approximate. I did not run a satellite look."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100000409976",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "When did Whitetail reach the pre-construction step?",
+   "finding": "I searched the developer's site at https://whitetail.energy/, the Tees Valley page at https://teesvalley-ca.gov.uk/business/whitetail-clean-energy/ and general news. None gives a planning application date or any consent.",
+   "recommendation": "Ask the project manager whether an earlier researcher saw a document for this step. If none exists, consider changing the status to announced.",
+   "note": "Redcar and Cleveland application R/2026/0435/CD appeared in a search but does not name this project.",
+   "refs": [
+    "https://whitetail.energy/",
+    "https://teesvalley-ca.gov.uk/business/whitetail-clean-energy/"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000409976",
+   "concern_type": "source",
+   "question": "What replaces the dead decarbconnect link for carbon capture?",
+   "finding": "The page at https://decarbconnect.com/project/whitetail-clean-energy/ was not reopened. The developer's page at https://whitetail.energy/ says 800,000 tons of CO2 captured a year.",
+   "recommendation": "Keep the old link and add the developer's page as the carbon capture source.",
+   "note": "The Tees Valley page at https://teesvalley-ca.gov.uk/business/whitetail-clean-energy/ was opened and passes.",
+   "refs": [
+    "https://whitetail.energy/"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://whitetail.energy/",
+   "used_for": [
+    "Capacity (MW)",
+    "Location"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://teesvalley-ca.gov.uk/business/whitetail-clean-energy/",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://decarbconnect.com/project/whitetail-clean-energy/",
+   "used_for": [
+    "CCS attachment?"
+   ],
+   "outcome": "failed",
+   "note": "Not retried through the full ladder."
+  }
+ ],
+ "external_checks": [
+  {
+   "record": "UK-95-1",
+   "field": "Capacity (MW)",
+   "verdict": "other_right",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "The developer's site says up to 350 MW."
+  }
+ ],
+ "location": {
+  "method": "site_reference",
+  "location_route": "The developer names Wilton International as the site, and the point is the geocoded centre of that industrial area.",
+  "moved_m": 4800,
+  "control_points": [],
+  "fit_m": null,
+  "image": "",
+  "needs_review": true,
+  "review_note": "Only the named industrial estate was found, not the plot. The move is over 2 km."
+ }
+}

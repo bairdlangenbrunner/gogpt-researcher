@@ -1,0 +1,252 @@
+{
+  "meta": {
+    "plant_id": "L100000407588",
+    "plant_name": "Cheshire power station",
+    "country": "United Kingdom",
+    "mode": "update",
+    "model": "sonnet",
+    "generated": "2026-12-21T20:57:46-05:00",
+    "done": true,
+    "urls_attempted": 7,
+    "urls_verified": 7
+  },
+  "units": [
+    {
+      "gem_unit_id": "G100000409901",
+      "unit_name": "1",
+      "findings": {
+        "Status": {
+          "value": "operating",
+          "refs": [
+            "https://uk.rwe.com/our-energy/gas/"
+          ],
+          "verifications": [
+            {
+              "url": "https://uk.rwe.com/our-energy/gas/",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true
+            }
+          ],
+          "tier": "high",
+          "independent": false,
+          "note": "RWE's gas power page at https://uk.rwe.com/our-energy/gas/ has a section called Cheshire Power Station. It lists Cheshire OCGT, one GE Frame 6B of 40MW, with commission date 2000, and says only Cheshire West is under construction. So the open cycle unit is in operation. This is a live source for the unit's status, because the earlier National Grid link no longer opens."
+        },
+        "Start year": {
+          "value": "2000",
+          "refs": [
+            "https://uk.rwe.com/our-energy/gas/"
+          ],
+          "verifications": [
+            {
+              "url": "https://uk.rwe.com/our-energy/gas/",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true
+            }
+          ],
+          "tier": "high",
+          "independent": false,
+          "note": "The same RWE page, in the Cheshire Power Station section, says 'Cheshire OCGT 2000' under Commission Date. This is a live source for the start year of 2000, replacing the National Grid link that no longer opens."
+        },
+        "Equipment Manufacturer/Model": {
+          "value": "GE Frame 6B",
+          "refs": [
+            "https://uk.rwe.com/our-energy/gas/"
+          ],
+          "verifications": [
+            {
+              "url": "https://uk.rwe.com/our-energy/gas/",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true
+            }
+          ],
+          "tier": "high",
+          "independent": false,
+          "note": "The RWE page says 'Cheshire OCGT comprises 1 x GE Frame 6B (40MW)'. The model was blank in GEM."
+        }
+      },
+      "not_found": [],
+      "notes": "Status and start year now rest on a live RWE page in place of the dead National Grid link."
+    },
+    {
+      "gem_unit_id": "G100001020510",
+      "unit_name": "ICCC",
+      "findings": {
+        "Turbine/Engine Technology": {
+          "value": "internal combustion",
+          "refs": [
+            "https://uk.rwe.com/our-energy/gas/",
+            "https://www.chesterstandard.co.uk/news/20048544.new-ellesmere-port-gas-electricity-plant-given-go-ahead/"
+          ],
+          "verifications": [
+            {
+              "url": "https://uk.rwe.com/our-energy/gas/",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true
+            },
+            {
+              "url": "https://www.chesterstandard.co.uk/news/20048544.new-ellesmere-port-gas-electricity-plant-given-go-ahead/",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true
+            }
+          ],
+          "tier": "high",
+          "independent": true,
+          "note": "RWE's page at https://uk.rwe.com/our-energy/gas/ says Cheshire West, under construction, is '5 x 4.5MW Jenbacher Type 6 Reciprocating Gas Engines'. The Chester and District Standard article of April 2022 at https://www.chesterstandard.co.uk/news/20048544.new-ellesmere-port-gas-electricity-plant-given-go-ahead/ says the approved plant is a 'gas engine electricity generating plant' with five generators and 22.5Mwe. So the unit is engines, not a gas turbine. This also gives a live source in place of the dead Capacity Market register link."
+        },
+        "Equipment Manufacturer/Model": {
+          "value": "Jenbacher Type 6",
+          "refs": [
+            "https://uk.rwe.com/our-energy/gas/"
+          ],
+          "verifications": [
+            {
+              "url": "https://uk.rwe.com/our-energy/gas/",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true
+            }
+          ],
+          "tier": "high",
+          "independent": false,
+          "note": "The RWE page says Cheshire West uses '5 x 4.5MW Jenbacher Type 6 Reciprocating Gas Engines'."
+        }
+      },
+      "not_found": [
+        "Start of construction date",
+        "Latest Activity",
+        "Owner(s)"
+      ],
+      "notes": "No dated report of work starting was found. Owner stays as in GEM, since the 2022 approval named Peel NRE and RWE's page now lists the plant."
+    }
+  ],
+  "plant_findings": {},
+  "qa": [
+    {
+      "gem_unit_id": "G100001020510",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Can the date the ICCC unit reached construction be found?",
+      "finding": "I found no document that dates the start of work. RWE's page says the plant is under construction with commissioning expected in Q3 2026, with no date. The council approval was on 5 April 2022, and that is a permit, not a start of work.",
+      "recommendation": "Ask the RWE project team or check the Cheshire West and Chester planning portal for a start-of-works notice. Until then leave the construction step undated.",
+      "note": "Looked at: RWE's page https://uk.rwe.com/our-energy/gas/ (no date for the start of work), the Chester and District Standard article https://www.chesterstandard.co.uk/news/20048544.new-ellesmere-port-gas-electricity-plant-given-go-ahead/ (approval on Tuesday 5 April 2022) and the Cheshire Live article https://www.cheshire-live.co.uk/news/chester-cheshire-news/ellesmere-port-gas-power-station-23597508 (dated 5 April 2022, committee meeting). The planning committee approved a proposal by Peel NRE, so the site may have changed hands to RWE after approval. Nothing found names a work-start date.",
+      "refs": [
+        "https://uk.rwe.com/our-energy/gas/",
+        "https://www.chesterstandard.co.uk/news/20048544.new-ellesmere-port-gas-electricity-plant-given-go-ahead/",
+        "https://www.cheshire-live.co.uk/news/chester-cheshire-news/ellesmere-port-gas-power-station-23597508"
+      ]
+    },
+    {
+      "gem_unit_id": "G100001020510",
+      "concern_type": "Start year",
+      "question": "Is the 2026 start year for the ICCC unit still right?",
+      "finding": "RWE's page says commissioning is expected in Q3 2026, but that quarter has ended and no source says the engines are running.",
+      "recommendation": "Keep the status as construction and recheck in March 2027. If no source confirms operation by then, add a new scheduled event for 2027 with a Source Year of 2026.",
+      "note": "Source: https://uk.rwe.com/our-energy/gas/, Cheshire Power Station section, the line 'Cheshire West currently under construction with commissioning expected Q3 2026'. The page has no date. I found no newer report, so the Latest Activity date cannot be set from a dated source.",
+      "refs": [
+        "https://uk.rwe.com/our-energy/gas/"
+      ]
+    },
+    {
+      "gem_unit_id": "G100001020510",
+      "concern_type": "location",
+      "question": "Where is the Cheshire West engine site on North Road, Ellesmere Port?",
+      "finding": "GEM's point of 53.30304, -2.92411 lies in dense woodland in the satellite picture, with no plant footprint. The Environment Agency permit for the OCGT gives 53.298302, -2.916116, which is 0.75 km away.",
+      "recommendation": "Leave the point alone for now and have a person place the Cheshire West engines and the OCGT by hand. The OCGT permit address is North Road, Ellesmere Port, CH65 1AF.",
+      "note": "The Chester and District Standard article https://www.chesterstandard.co.uk/news/20048544.new-ellesmere-port-gas-electricity-plant-given-go-ahead/ says the engines go on land off North Road, a former Conoco oil depot, between Vauxhall and the Ship Canal. Satellite pictures of both points were saved under work/sweep_united-kingdom/maps. Neither shows a clear power plant footprint. The permit register entry is https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-ZP3839QF . I could not tie either point to a named plant, so I did not stage a move and the plant stays approximate.",
+      "refs": [
+        "https://www.chesterstandard.co.uk/news/20048544.new-ellesmere-port-gas-electricity-plant-given-go-ahead/"
+      ]
+    }
+  ],
+  "monitor": [],
+  "newunits": [],
+  "entities": [],
+  "source_log": [
+    {
+      "url": "https://uk.rwe.com/our-energy/gas/",
+      "used_for": [
+        "Status",
+        "Start year",
+        "Equipment Manufacturer/Model",
+        "Turbine/Engine Technology"
+      ],
+      "outcome": "verified",
+      "note": "RWE gas page, Cheshire Power Station section."
+    },
+    {
+      "url": "https://uk.rwe.com/locations/ocgt-power-plants-and-gas-engine-power-plants/",
+      "used_for": [
+        "Status"
+      ],
+      "outcome": "verified",
+      "note": "Lists Cheshire West Peaking Plant (23MW) under construction."
+    },
+    {
+      "url": "https://www.chesterstandard.co.uk/news/20048544.new-ellesmere-port-gas-electricity-plant-given-go-ahead/",
+      "used_for": [
+        "Turbine/Engine Technology"
+      ],
+      "outcome": "verified",
+      "note": "Approval article."
+    },
+    {
+      "url": "https://www.cheshire-live.co.uk/news/chester-cheshire-news/ellesmere-port-gas-power-station-23597508",
+      "used_for": [
+        "Status"
+      ],
+      "outcome": "verified",
+      "note": "Planning committee article of 5 April 2022."
+    },
+    {
+      "url": "https://www.emrdeliverybody.com/CM/Registers.aspx",
+      "used_for": [
+        "Turbine/Engine Technology"
+      ],
+      "outcome": "dead",
+      "note": "The live address is dead (checked with fetch.py on 22 December 2026). A saved copy was opened from the Wayback Machine; the entry for the web.archive.org address says what it shows. Country notes say the page returns 404 and the register moved to the NESO portal."
+    },
+    {
+      "url": "https://www.nationalgrideso.com/document/178496/download",
+      "used_for": [
+        "Status",
+        "Start year"
+      ],
+      "outcome": "dead",
+      "note": "The live address is dead (checked with fetch.py on 22 December 2026). A saved copy was opened from the Wayback Machine; the entry for the web.archive.org address says what it shows. Saved copy lacks the value, replaced with the RWE page."
+    },
+    {
+      "url": "https://web.archive.org/web/20260103114948/https://www.emrdeliverybody.com/CM/Registers.aspx",
+      "used_for": [
+        "Turbine/Engine Technology"
+      ],
+      "outcome": "not relevant",
+      "note": "Saved copy of https://www.emrdeliverybody.com/CM/Registers.aspx. Saved copy of 3 January 2026 opened. It is the Electricity Market Reform portal register page with a notice about a sealed bid window. It lists no plant, so it shows none of the values this link was cited for."
+    },
+    {
+      "url": "https://web.archive.org/web/20211112221040/https://www.nationalgrideso.com/document/178496/download",
+      "used_for": [
+        "Status",
+        "Start year"
+      ],
+      "outcome": "not relevant",
+      "note": "Saved copy of https://www.nationalgrideso.com/document/178496/download. National Grid ESO connection register, saved 12 November 2021, opened. I searched it for Cheshire and found no row for this plant, so it does not show the status or start year."
+    }
+  ],
+  "external_checks": [
+    {
+      "record": "UK-49-2",
+      "field": "Turbine/Engine Technology",
+      "verdict": "other_right",
+      "pattern": "",
+      "correct_gem_unit_id": "",
+      "reason": "RWE and a local newspaper describe five Jenbacher gas engines, so internal combustion is right."
+    }
+  ]
+}

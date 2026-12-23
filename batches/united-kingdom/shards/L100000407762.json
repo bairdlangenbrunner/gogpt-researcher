@@ -1,0 +1,106 @@
+{
+ "meta": {
+  "plant_id": "L100000407762",
+  "plant_name": "Smurfit Townsend Hook power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T19:16:06-07:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000410268",
+   "unit_name": "1",
+   "findings": {
+    "Capacity (MW)": {
+     "value": "10.76",
+     "refs": [
+      "https://assets.publishing.service.gov.uk/media/5a82441f40f0b6230269bb8c/Variation_and_consolidation_notice.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://assets.publishing.service.gov.uk/media/5a82441f40f0b6230269bb8c/Variation_and_consolidation_notice.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The Environment Agency permit variation notice for the Snodland Paper Mill dated October 2017 describes the combined heat and power plant that replaced the older Scottish and Southern Energy plant. Open https://assets.publishing.service.gov.uk/media/5a82441f40f0b6230269bb8c/Variation_and_consolidation_notice.pdf and read the section that starts 'Snodland Paper Mill CHP plant and standby boiler'.\n\nElectrical capacity of the new plant:\n- The notice says 'two natural gas fired gas turbines', each 'generating 5.38MWe (combined electrical output of 10.76MWe)'.\n- GEM shows 115 MW. In the same notice, the background section says the old plant was 'capable of providing up to 115MW (147 tonnes) of steam'. So 115 is a steam figure, not electricity.\n\nWhich plant the unit stands for:\n- The unit's start year of 2018 and its status link describe the new plant, so 10.76 MW is the figure to record.\n- The old plant gave 'up to 18MW of electricity to the paper mill as well as up to 35MW of surplus electricity available for export', which is 53 MW. That matches the Beyond Fossil Fuels figure of 53.\n- The operator in GEM is SSE Thermal Generation, which ran the old plant, so a reviewer should confirm the unit describes the new plant."
+    }
+   },
+   "not_found": [
+    "Status Detail"
+   ],
+   "notes": "Status Detail: I did not find a Capacity Market agreement for this plant. The plant is a paper mill steam and power plant and I found no auction document naming it. The new plant is two gas turbines of 5.38 MW each, below the 20 MW unit size GEM normally tracks, but the plant is already in GEM so it is reported."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000410268",
+   "concern_type": "identity",
+   "question": "Does this unit describe the new 10.76 MW paper mill plant or the old 53 MW SSE plant?",
+   "finding": "The 2017 permit variation says the new Snodland plant has two 5.38 MW gas turbines, 10.76 MW in total. The old SSE plant gave up to 18 MW to the mill plus up to 35 MW for export, 53 MW in total. GEM's 115 MW is the old plant's steam rating.",
+   "recommendation": "Keep the unit as the new plant and change capacity to 10.76 MW. If the team wants the old plant tracked, it retired in 2018 and would be a separate retired unit of 53 MW.",
+   "note": "Source: https://assets.publishing.service.gov.uk/media/5a82441f40f0b6230269bb8c/Variation_and_consolidation_notice.pdf (background section, and the section 'Snodland Paper Mill CHP plant and standby boiler'). The operator field still names SSE Thermal Generation, which ran the old plant, and the owner is Smurfit Westrock UK Ltd.",
+   "refs": [
+    "https://assets.publishing.service.gov.uk/media/5a82441f40f0b6230269bb8c/Variation_and_consolidation_notice.pdf"
+   ],
+   "proposed_value": {
+    "Capacity (MW)": "10.76"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "external_checks": [
+  {
+   "record": "UK-87-1",
+   "field": "Capacity (MW)",
+   "verdict": "other_right",
+   "pattern": "wrong_unit",
+   "correct_gem_unit_id": "",
+   "reason": "The 53 MW figure is the old SSE plant (18 MW to the mill plus 35 MW export) while GEM's 115 MW is a steam rating, and the new plant is 10.76 MW, so neither database matches the permit."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://assets.publishing.service.gov.uk/media/5a82441f40f0b6230269bb8c/Variation_and_consolidation_notice.pdf",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Permit variation notice, read in full."
+  },
+  {
+   "url": "https://assets.publishing.service.gov.uk/media/5a82343de5274a2e8ab580a6/Decision_document.pdf",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Decision document says 10.76MWe; 115MW is not written as electricity."
+  },
+  {
+   "url": "https://www.packaging-gateway.com/news/smurfit-kappas-new-chp-kent-paper-mill-becomes-operational/",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "failed",
+   "note": "Existing link. Fetch ladder returned page script only and the verifier did not find the word Snodland. Not dropped."
+  },
+  {
+   "url": "https://www.risiinfo.com/industry-news/smurfit-kappa-starts-operating-new-chp-plant-at-its-townsend-hook-paper-mill-in-kent-uk/",
+   "used_for": [
+    "Fuel"
+   ],
+   "outcome": "failed",
+   "note": "Existing Fuel link reported gone. The permit notice above states natural gas fired turbines, but Fuel is not in this batch's fields to report, so no replacement was staged."
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "meta": {
+  "plant_id": "L100000400733",
+  "plant_name": "Chickerell power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T19:07:47-07:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400733",
+   "unit_name": "1",
+   "findings": {
+    "Status Detail": {
+     "value": "In the Capacity Market Register, this plant is listed as unit E_CHICK-1, described as '1 x OCGT'. It carries agreements in the one-year-ahead auctions for delivery years 2023-24, 2024-25 and 2025-26 and in the four-year-ahead auctions up to delivery year 2029-30. For 2029-30 the connection capacity is 47.04 MW. Agreements are in derated megawatts and do not change the status. Source: NESO Capacity Market Register component file of 16 December 2026, https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv , rows with CMU ID CHIC29, CHIC28 and CHI251.",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Loaded with no expected text. I read the matching row in the downloaded file myself."
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The file is the register of components with Capacity Market agreements.\n\nWhere to find it:\n- Open https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and filter the column 'Description of CMU Components' for '1 x OCGT' and the location 'Chickerell Generation Site'.\n- The 2029-30 four-year-ahead row has CMU ID CHIC29 and Connection or DSR Capacity 47.04.\n- The one-year-ahead row for 2025-26 has CMU ID CHI251 with a derated capacity of 43.978 MW."
+    },
+    "CHP": {
+     "value": "no",
+     "refs": [
+      "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Loaded with no expected text. I read the matching row in the downloaded file myself."
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "DUKES is the government's Digest of UK Energy Statistics, table 5.11, edition covering stations operating at the end of May 2026.\n\nWhere to find it:\n- Open the workbook at https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx and go to the sheet named '5.11 Full list'.\n- The row for Site Name 'Chickerell' shows Technology 'Fossil Fuel', Type 'Single cycle', CHP 'No', Primary Fuel 'Natural Gas', Installed Capacity 50, Year Commissioned 1999.\n- The CHP column reads 'No', so the plant is not combined heat and power."
+    }
+   },
+   "not_found": [],
+   "notes": "Both required items were found. The government list shows 50 MW and 1999 where GEM has 45 MW and 1998. That difference is raised as a question."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000400733",
+   "concern_type": "Capacity (MW)",
+   "question": "Should Chickerell's capacity be 50 MW and its start year 1999?",
+   "finding": "The government's DUKES table 5.11 lists Chickerell as a single cycle gas unit of 50 MW commissioned in 1999. GEM has 45 MW and 1998. The Capacity Market Register shows 47.04 MW connection capacity.",
+   "recommendation": "Check the owner's page https://www.ssethermal.com/flexible-generation/operational/chickerell/ for the nameplate. If it agrees with the government list, change the capacity to 50 MW and the start year to 1999; otherwise leave GEM as is.",
+   "note": "Open https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx, sheet '5.11 Full list', row for Site Name 'Chickerell': InstalledCapacity (MW) 50 and Year Commissioned 1999. I did not change these values because the task for this plant covered only the data source for CHP and Status Detail.",
+   "refs": [
+    "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx"
+   ],
+   "proposed_value": {
+    "Capacity (MW)": "50",
+    "Start year": "1999"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+   "used_for": [
+    "CHP"
+   ],
+   "outcome": "verified",
+   "note": "DUKES workbook read with python."
+  },
+  {
+   "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Capacity Market component file read with python."
+  }
+ ]
+}

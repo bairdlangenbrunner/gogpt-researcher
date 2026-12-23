@@ -1,0 +1,170 @@
+{
+ "meta": {
+  "plant_id": "L100001004617",
+  "plant_name": "Caledon Green power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T21:07:37-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001005419",
+   "unit_name": "IC1-5",
+   "findings": {
+    "Status Detail": {
+     "value": "The Capacity Market register of December 2026 lists a new build gas fuelled station of reciprocating engines at Caledon Green, Earls Gate Park, Grangemouth, FK3 8TR, with agreements in the 2022-23 three-year-ahead and four-year-ahead auctions (units SPWR61 and SPWR60) and the 2023-24 four-year-ahead auction (unit SPWR61).",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": false,
+       "name_found": false
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This is a Capacity Market entry for the plant.\n\nWhere to find it:\n- Download the register file at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and filter the CMU ID column for SPWR60 and SPWR61.\n- Rows: 2022-23 (T-4) unit SPWR60, 2022-23 (T-3) unit SPWR61 and 2023-24 (T-4) unit SPWR61. Generating Technology Class reads 'Reciprocating engines', Description 'A new build, gas fuelled generation station', Location 'Caledon Green, Earls Gate Park, Grangemouth, FK3 8TR', grid reference NS 916 809.\n- The rows give no capacity.\n\nEffect: Agreement megawatts are derated figures, so they are not recorded as capacity. The agreement does not change the status."
+    }
+   },
+   "not_found": [],
+   "notes": "Status Detail added. Point and city found from the SEPA permit."
+  }
+ ],
+ "plant_findings": {
+  "Latitude": {
+   "value": "56.00962",
+   "refs": [
+    "https://webservices.sepa.org.uk/web.SEPA.PublicRegister.api.live/api/authorisations?authorisationNo=PPC/B/SEPA2021-7039",
+    "https://www.google.com/maps/search/?api=1&query=56.00962,-3.73961"
+   ],
+   "verifications": [
+    {
+     "url": "https://webservices.sepa.org.uk/web.SEPA.PublicRegister.api.live/api/authorisations?authorisationNo=PPC/B/SEPA2021-7039",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=56.00962,-3.73961",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "SEPA's public register lists the plant's environmental permit with a grid reference.\n\nWhere to find it:\n- Open https://webservices.sepa.org.uk/web.SEPA.PublicRegister.api.live/api/authorisations?authorisationNo=PPC/B/SEPA2021-7039 . The record for authorisation PPC/B/SEPA2021-7039 names holder 'Caledon Green Generation Limited', description 'Caledon Green, Auld Toon, Grangemouth, Falkirk, FK3 8TR', status Granted on 16 November 2021 and grid reference 'NS 91633 80998'. That is 56.00962, -3.73961.\n- The Capacity Market register gives the nearby grid reference NS 916 809 for the same address.\n\nMove: about 180 metres from GEM's point, so the move is small, but a permit grid reference makes the point exact. The satellite picture shows a small compound between two railway lines at the point. The imagery date is unknown."
+  },
+  "Longitude": {
+   "value": "-3.73961",
+   "refs": [
+    "https://webservices.sepa.org.uk/web.SEPA.PublicRegister.api.live/api/authorisations?authorisationNo=PPC/B/SEPA2021-7039",
+    "https://www.google.com/maps/search/?api=1&query=56.00962,-3.73961"
+   ],
+   "verifications": [
+    {
+     "url": "https://webservices.sepa.org.uk/web.SEPA.PublicRegister.api.live/api/authorisations?authorisationNo=PPC/B/SEPA2021-7039",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=56.00962,-3.73961",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "SEPA's public register lists the plant's environmental permit with a grid reference.\n\nWhere to find it:\n- Open https://webservices.sepa.org.uk/web.SEPA.PublicRegister.api.live/api/authorisations?authorisationNo=PPC/B/SEPA2021-7039 . The record for authorisation PPC/B/SEPA2021-7039 names holder 'Caledon Green Generation Limited', description 'Caledon Green, Auld Toon, Grangemouth, Falkirk, FK3 8TR', status Granted on 16 November 2021 and grid reference 'NS 91633 80998'. That is 56.00962, -3.73961.\n- The Capacity Market register gives the nearby grid reference NS 916 809 for the same address.\n\nMove: about 180 metres from GEM's point, so the move is small, but a permit grid reference makes the point exact. The satellite picture shows a small compound between two railway lines at the point. The imagery date is unknown."
+  },
+  "Location accuracy": {
+   "value": "exact",
+   "refs": [
+    "https://webservices.sepa.org.uk/web.SEPA.PublicRegister.api.live/api/authorisations?authorisationNo=PPC/B/SEPA2021-7039",
+    "https://www.google.com/maps/search/?api=1&query=56.00962,-3.73961"
+   ],
+   "verifications": [
+    {
+     "url": "https://webservices.sepa.org.uk/web.SEPA.PublicRegister.api.live/api/authorisations?authorisationNo=PPC/B/SEPA2021-7039",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=56.00962,-3.73961",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "The permit register gives the plant's own grid reference NS 91633 80998 in record PPC/B/SEPA2021-7039 at https://webservices.sepa.org.uk/web.SEPA.PublicRegister.api.live/api/authorisations?authorisationNo=PPC/B/SEPA2021-7039. Coordinates in a permit make the point exact."
+  },
+  "City": {
+   "value": "Grangemouth",
+   "refs": [
+    "https://webservices.sepa.org.uk/web.SEPA.PublicRegister.api.live/api/authorisations?authorisationNo=PPC/B/SEPA2021-7039",
+    "https://www.google.com/maps/search/?api=1&query=56.00962,-3.73961"
+   ],
+   "verifications": [
+    {
+     "url": "https://webservices.sepa.org.uk/web.SEPA.PublicRegister.api.live/api/authorisations?authorisationNo=PPC/B/SEPA2021-7039",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=56.00962,-3.73961",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "The register record at https://webservices.sepa.org.uk/web.SEPA.PublicRegister.api.live/api/authorisations?authorisationNo=PPC/B/SEPA2021-7039 gives the address 'Caledon Green, Auld Toon, Grangemouth, Falkirk, FK3 8TR'. The Capacity Market row also says Grangemouth."
+  }
+ },
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Register file read."
+  },
+  {
+   "url": "https://webservices.sepa.org.uk/web.SEPA.PublicRegister.api.live/api/authorisations?authorisationNo=PPC/B/SEPA2021-7039",
+   "used_for": [
+    "Location"
+   ],
+   "outcome": "verified",
+   "note": "Record found by the authorisation number from the permit index."
+  }
+ ],
+ "location": {
+  "method": "published",
+  "location_route": "The environmental regulator's public register gives the plant's own grid reference in its permit record.",
+  "moved_m": 180,
+  "control_points": [],
+  "fit_m": null,
+  "image": "work/sweep_united-kingdom/maps/L100001004617_1.png",
+  "needs_review": false,
+  "review_note": ""
+ }
+}

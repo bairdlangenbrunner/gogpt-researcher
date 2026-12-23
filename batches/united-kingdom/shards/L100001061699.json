@@ -1,0 +1,152 @@
+{
+ "meta": {
+  "plant_id": "L100001061699",
+  "plant_name": "Thurrock Data Centre",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T19:11:24-07:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001070740",
+   "unit_name": "1",
+   "findings": {
+    "Status Detail": {
+     "value": "Planning application 25/00573/OUT for the Google data center campus on the former Arena Essex site in West Thurrock was received by Thurrock Council on 12 May 2025 and validated on 4 June 2025.",
+     "refs": [
+      "https://datacentrewatch.uk/scheme/thurrock-arena-essex/",
+      "https://thurrock.nub.news/news/local-news/spotlight-turned-on-huge-environmental-impact-of-borough-datacentre-plan-that-will-be-equal-to-500-plane-flights-a-week-272170"
+     ],
+     "verifications": [
+      {
+       "url": "https://datacentrewatch.uk/scheme/thurrock-arena-essex/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://thurrock.nub.news/news/local-news/spotlight-turned-on-huge-environmental-impact-of-borough-datacentre-plan-that-will-be-equal-to-500-plane-flights-a-week-272170",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": true,
+     "note": "Open the data center tracker page https://datacentrewatch.uk/scheme/thurrock-arena-essex/ and go to the timeline. The row dated 12 May 2025 reads 'Hybrid application 25/00573/OUT received by Thurrock Council, with an Environmental Statement', and 'validated by Thurrock Council on 4 June 2025'. A Nub News article of 16 September 2025 (https://thurrock.nub.news/news/local-news/spotlight-turned-on-huge-environmental-impact-of-borough-datacentre-plan-that-will-be-equal-to-500-plane-flights-a-week-272170) says Google lodged the application. The tracker is a third-party summary of council records, so this is rated medium. The council's own page for the application was not reachable.",
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2025,
+       "period": "May",
+       "sources": [
+        "https://datacentrewatch.uk/scheme/thurrock-arena-essex/",
+        "https://thurrock.nub.news/news/local-news/spotlight-turned-on-huge-environmental-impact-of-borough-datacentre-plan-that-will-be-equal-to-500-plane-flights-a-week-272170"
+       ],
+       "note": "Hybrid planning application 25/00573/OUT was received by Thurrock Council on 12 May 2025 and validated on 4 June 2025."
+      }
+     ]
+    }
+   },
+   "not_found": [
+    "Number Of Engines",
+    "Capacity Per Engine",
+    "Equipment Manufacturer/Model",
+    "Start year",
+    "Owner(s)",
+    "Backup Power"
+   ],
+   "notes": "The air quality chapter of the environmental statement is the source GEM already holds for the 94 engines, 263.2 MW, diesel fuel and backup use. It is gone from Thurrock Council's address, and the Wayback Machine holds only a 404 page for it. I searched for the same chapter and the energy statement on other hosts and found none. The campus tracker page says the number and size of generators are not stated in the documents it read. So the existing values were neither confirmed nor contradicted. No permit from the Environment Agency matched this site, and the Capacity Market file shows no agreement for it."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001070740",
+   "concern_type": "source",
+   "question": "Can the dead Thurrock air quality chapter be replaced by a live source?",
+   "finding": "The air quality chapter at regs.thurrock.gov.uk is gone and no saved copy exists. No other source found states 94 engines or 263.2 MW.",
+   "recommendation": "Look up application 25/00573/OUT in the Thurrock Council planning register by hand and pick the environmental statement chapter on air quality or energy to replace the link.",
+   "note": "The dead address is https://regs.thurrock.gov.uk/online-applications/files/EF00EA6E72F9B352D00419D7F107F411/pdf/25_00573_OUT-ES_-_CHAPTER_4_-_AIR_QUALITY-1113561.pdf. The Wayback Machine has one snapshot from 28 August 2025 and it is a 404 page. The campus tracker https://datacentrewatch.uk/scheme/thurrock-arena-essex/ says no backup generator number or size is given in the documents it read. The Guardian article https://www.theguardian.com/technology/2025/sep/15/google-datacentre-kent-co2-thurrock-uk-ai names the project and Google but not the generators.",
+   "refs": [
+    "https://datacentrewatch.uk/scheme/thurrock-arena-essex/",
+    "https://www.theguardian.com/technology/2025/sep/15/google-datacentre-kent-co2-thurrock-uk-ai"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001070740",
+   "concern_type": "Backup Power",
+   "question": "Should Backup Power for Thurrock Data Centre be yes and not no?",
+   "finding": "GEM's own Status Detail says the diesel generators act as back up for the data center, but Backup Power is no.",
+   "recommendation": "Change Backup Power to yes once the replacement source for the generator count is found.",
+   "note": "The GEM Status Detail already reads 'Diesel generators will act as back up for the datacentre'. No live document I could open says it, so no value was proposed.",
+   "refs": []
+  },
+  {
+   "gem_unit_id": "G100001070740",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Can anything else be added to the Thurrock Data Centre pre-construction date?",
+   "finding": "The application date of 12 May 2025 was found and recorded. Nothing else was needed.",
+   "recommendation": "Apply the Status Detail line and the pre-construction milestone of May 2025.",
+   "note": "Looked at the council press notice address https://www.thurrock.gov.uk/sites/default/files/publicnotice/arena_essex_press_ad_-25.00573.out_.pdf (now a not found page), the tracker page and the news article, as listed in the Status Detail finding.",
+   "refs": [
+    "https://datacentrewatch.uk/scheme/thurrock-arena-essex/"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://datacentrewatch.uk/scheme/thurrock-arena-essex/",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Tracker page with application dates."
+  },
+  {
+   "url": "https://thurrock.nub.news/news/local-news/spotlight-turned-on-huge-environmental-impact-of-borough-datacentre-plan-that-will-be-equal-to-500-plane-flights-a-week-272170",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Local news, 16 September 2025."
+  },
+  {
+   "url": "https://www.theguardian.com/technology/2025/sep/15/google-datacentre-kent-co2-thurrock-uk-ai",
+   "used_for": [
+    "Captive industry use"
+   ],
+   "outcome": "verified",
+   "note": "Names Google and Thurrock; no generator figures."
+  },
+  {
+   "url": "https://regs.thurrock.gov.uk/online-applications/files/EF00EA6E72F9B352D00419D7F107F411/pdf/25_00573_OUT-ES_-_CHAPTER_4_-_AIR_QUALITY-1113561.pdf",
+   "used_for": [
+    "Fuel",
+    "Capacity (MW)",
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "dead",
+   "note": "404 live; Wayback CDX has only a 404 snapshot dated 28 August 2025; searched for the same chapter elsewhere and found none."
+  },
+  {
+   "url": "https://www.thurrock.gov.uk/sites/default/files/publicnotice/arena_essex_press_ad_-25.00573.out_.pdf",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "dead",
+   "note": "Not found page."
+  }
+ ]
+}

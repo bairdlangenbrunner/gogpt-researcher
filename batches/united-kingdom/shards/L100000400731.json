@@ -1,0 +1,129 @@
+{
+ "meta": {
+  "plant_id": "L100000400731",
+  "plant_name": "Carrington power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T21:07:25-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400731",
+   "unit_name": "1",
+   "findings": {
+    "CHP": {
+     "value": "no",
+     "refs": [
+      "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "CHP.\n\nOpen the 2026 edition of the government power station table at https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx and go to the sheet '5.11 Full list'. The row for company ESB, site name 'Carrington Power', technology Fossil Fuel, type CCGT, has 'No' in the CHP column, primary fuel Natural Gas, 884 MW installed and year commissioned 2016.\n\nThe value no matches the export. The table lists the whole station as one row, so it is the source for both units. It was read from the downloaded workbook, because the verifier cannot match text inside an Excel file."
+    },
+    "Status Detail": {
+     "value": "Capacity Market agreements, December 2026 register.\n\nThe National Energy System Operator Capacity Market component file dated 16 December 2026 lists this unit as component T_CARR-1, Carrington Power Station, 132 Manchester Road. It shows a combined cycle gas turbine with a connection capacity of 455 MW and agreements in the T-4 auctions for delivery years 2026-27 (derated 415.597 MW), 2027-28 (416.735 MW), 2028-29 (413.823 MW) and 2029-30 (413.094 MW).\n\nhttps://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Capacity Market agreements.\n\nOpen the component file at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and filter the column Component ID for T_CARR-1. The rows for the auctions named 2026-27 (T-4), 2027-28 (T-4), 2028-29 (T-4) and 2029-30 (T-4) show the description 'The CMU component is a combined cycle gas turbine', Connection or DSR Capacity 455.0, and the derated capacities of 415.597, 416.735, 413.823 and 413.094 MW.\n\nThe agreement is in derated MW and never changes the capacity or the status. It is added to Status Detail only."
+    }
+   },
+   "not_found": [],
+   "notes": "Both validation tasks and the capacity auction task are answered from the 2026 power station table and the Capacity Market component file."
+  },
+  {
+   "gem_unit_id": "G100000406375",
+   "unit_name": "2",
+   "findings": {
+    "CHP": {
+     "value": "no",
+     "refs": [
+      "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "CHP.\n\nOpen the 2026 edition of the government power station table at https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx and go to the sheet '5.11 Full list'. The row for company ESB, site name 'Carrington Power', technology Fossil Fuel, type CCGT, has 'No' in the CHP column, primary fuel Natural Gas, 884 MW installed and year commissioned 2016.\n\nThe value no matches the export. The table lists the whole station as one row, so it is the source for both units. It was read from the downloaded workbook, because the verifier cannot match text inside an Excel file."
+    },
+    "Status Detail": {
+     "value": "Capacity Market agreements, December 2026 register.\n\nThe National Energy System Operator Capacity Market component file dated 16 December 2026 lists this unit as component T_CARR-2, Carrington Power Station, 132 Manchester Road. It shows a combined cycle gas turbine with a connection capacity of 455 MW and agreements in the T-4 auctions for delivery years 2026-27 (derated 415.597 MW), 2027-28 (416.735 MW), 2028-29 (413.823 MW) and 2029-30 (413.094 MW).\n\nhttps://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Capacity Market agreements.\n\nOpen the component file at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and filter the column Component ID for T_CARR-2. The rows for the auctions named 2026-27 (T-4), 2027-28 (T-4), 2028-29 (T-4) and 2029-30 (T-4) show the description 'The CMU component is a combined cycle gas turbine', Connection or DSR Capacity 455.0, and the derated capacities of 415.597, 416.735, 413.823 and 413.094 MW.\n\nThe agreement is in derated MW and never changes the capacity or the status. It is added to Status Detail only."
+    }
+   },
+   "not_found": [],
+   "notes": "Both validation tasks and the capacity auction task are answered from the 2026 power station table and the Capacity Market component file."
+  },
+  {
+   "gem_unit_id": "G100000412969",
+   "unit_name": "IC",
+   "findings": {},
+   "not_found": [],
+   "notes": "Nothing to check on this unit. The Capacity Market file lists the site's engine groups under other reference numbers, which could not be tied to this unit with certainty."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+   "used_for": [
+    "CHP"
+   ],
+   "outcome": "verified",
+   "note": "Excel table read after download. Row ESB, Carrington Power, CCGT, CHP No."
+  },
+  {
+   "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Component file read after download. Rows T_CARR-1 and T_CARR-2 for the 2026-27 to 2029-30 T-4 auctions."
+  }
+ ]
+}

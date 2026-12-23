@@ -1,0 +1,202 @@
+{
+ "meta": {
+  "plant_id": "L100000408865",
+  "plant_name": "Saltholme South power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T12:30:00-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000412951",
+   "unit_name": "IC1-4, timepoint 1",
+   "findings": {
+    "Capacity (MW)": {
+     "value": "50.4",
+     "refs": [
+      "https://stateraenergy.co.uk/projects/saltholme-south-power"
+     ],
+     "verifications": [
+      {
+       "url": "https://stateraenergy.co.uk/projects/saltholme-south-power",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Statera Energy project page at https://stateraenergy.co.uk/projects/saltholme-south-power says Saltholme South Power 'is comprised of 4 gas fired reciprocating engines and has a combined capacity 50MW' and 'Operational 2021'. GEM's 50.4 MW is the same figure to the decimal. The environmental permit decision document (https://assets.publishing.service.gov.uk/media/60794a3ae90e076f56e46e80/Decision_Document.pdf) gives only thermal input, 4 x 26 MW thermal, so it is not used for megawatts.\n\nThe two sites are separate plants. Each has its own permit and its own owning company, and the page for each lists 50MW."
+    },
+    "Status Detail": {
+     "value": "In the Capacity Market register, Saltholme South Power Limited holds capacity agreements for every delivery year from 2021/2022 to 2029/2030. The newest, CAN-2029-SEL157-001 (46.471 MW derated), was issued on 7 April 2026 for 2029/2030. It does not change the status.",
+     "refs": [
+      "https://api.neso.energy/api/3/action/datastore_search?resource_id=25a5fa2e-873d-41c5-8aaf-fbc2b06d79e6&q=Saltholme"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/api/3/action/datastore_search?resource_id=25a5fa2e-873d-41c5-8aaf-fbc2b06d79e6&q=Saltholme",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open https://api.neso.energy/api/3/action/datastore_search?resource_id=25a5fa2e-873d-41c5-8aaf-fbc2b06d79e6&q=Saltholme and find the records with 'CM Unit Name' 'Saltholme South Power Limited' and CMU IDs SEL070, SEL101, SEL071, SEL098, SEL116, SEL131, SEL144 and SEL157.\n\nWhat it shows:\n- 'Capacity Agreement Awarded' is Yes on each, one year at a time, for 2021/2022 through 2029/2030.\n- The newest, SEL157, has 'Unique Agreement Identifier' CAN-2029-SEL157-001, 'Date of Issue of Capacity Agreement' 2026-04-07 and 'Auction Acquired Capacity Obligation' 46.471.\n- Agreed capacity is derated and is not a capacity figure for GEM."
+    }
+   },
+   "not_found": [
+    "Conversion/replacement?"
+   ],
+   "notes": "I found no document saying this unit was converted from another fuel or replaced an earlier unit. The plant is a new build engine plant opened in 2021, so Conversion/replacement? stays blank."
+  }
+ ],
+ "plant_findings": {
+  "Latitude": {
+   "value": "54.60732",
+   "refs": [
+    "https://assets.publishing.service.gov.uk/media/60794a3ae90e076f56e46e80/Decision_Document.pdf",
+    "https://www.google.com/maps/search/?api=1&query=54.60732,-1.24355"
+   ],
+   "verifications": [
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/60794a3ae90e076f56e46e80/Decision_Document.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=54.60732,-1.24355",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "The decision document at https://assets.publishing.service.gov.uk/media/60794a3ae90e076f56e46e80/Decision_Document.pdf says in its summary 'the site is centred at National Grid Reference NZ 48999 23783'. The Environment Agency public register gives the same site as about 54.606811, -1.242929. Satellite imagery shows two engine halls with exhausts inside one fenced compound east of Cowpen Bewley Road. I place this plant at the southern hall, because the two permit grid references put North about 90 m north of South. The imagery date is unknown."
+  },
+  "Longitude": {
+   "value": "-1.24355",
+   "refs": [
+    "https://assets.publishing.service.gov.uk/media/60794a3ae90e076f56e46e80/Decision_Document.pdf",
+    "https://www.google.com/maps/search/?api=1&query=54.60732,-1.24355"
+   ],
+   "verifications": [
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/60794a3ae90e076f56e46e80/Decision_Document.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=54.60732,-1.24355",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "Same evidence as the latitude."
+  },
+  "Location accuracy": {
+   "value": "exact",
+   "refs": [
+    "https://assets.publishing.service.gov.uk/media/60794a3ae90e076f56e46e80/Decision_Document.pdf",
+    "https://www.google.com/maps/search/?api=1&query=54.60732,-1.24355"
+   ],
+   "verifications": [
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/60794a3ae90e076f56e46e80/Decision_Document.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=54.60732,-1.24355",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "The permit decision document gives the site's grid reference, and the engine hall footprint is visible in satellite imagery at that spot. That makes the point exact."
+  }
+ },
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://stateraenergy.co.uk/projects/saltholme-south-power",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Statera project page, 50MW, 4 gas engines, operational 2021."
+  },
+  {
+   "url": "https://assets.publishing.service.gov.uk/media/60794a3ae90e076f56e46e80/Decision_Document.pdf",
+   "used_for": [
+    "Latitude",
+    "Longitude",
+    "Location accuracy"
+   ],
+   "outcome": "verified",
+   "note": "Environment Agency decision document with site grid reference."
+  },
+  {
+   "url": "https://api.neso.energy/api/3/action/datastore_search?resource_id=25a5fa2e-873d-41c5-8aaf-fbc2b06d79e6&q=Saltholme",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Capacity Market register records."
+  },
+  {
+   "url": "https://www.google.com/maps/search/?api=1&query=54.60732,-1.24355",
+   "used_for": [
+    "Latitude",
+    "Longitude"
+   ],
+   "outcome": "verified",
+   "note": "Pin link."
+  },
+  {
+   "url": "https://consult.environment-agency.gov.uk/psc/ts23-4hs-saltholme-south-power-limited/supporting_documents/Permit%20Application%20Supporting%20Info%20South.pdf",
+   "used_for": [
+    "Fuel",
+    "Capacity (MW)"
+   ],
+   "outcome": "dead",
+   "note": "The old address is dead (404 or gone). Tried: the current address through the fetch ladder, then the Wayback Machine copy listed next in this log."
+  },
+  {
+   "url": "https://web.archive.org/web/20240808190629/https://consult.environment-agency.gov.uk/psc/ts23-4hs-saltholme-south-power-limited/supporting_documents/Permit%20Application%20Supporting%20Info%20South.pdf",
+   "used_for": [
+    "Fuel",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy: the live document is gone. I read the Wayback Machine copy of 8 August 2024, the permit application supporting information for the Saltholme South gas fired generating facility (13 September 2019 version)."
+  }
+ ],
+ "location": {
+  "method": "imagery",
+  "location_route": "The permit decision document gives a grid reference and the satellite picture shows the engine hall there.",
+  "moved_m": 1890,
+  "control_points": [],
+  "fit_m": null,
+  "image": "work/sweep_united-kingdom/maps/L100000408865_1.png",
+  "needs_review": false,
+  "review_note": ""
+ }
+}

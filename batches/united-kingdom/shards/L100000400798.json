@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "plant_id": "L100000400798",
+    "plant_name": "Valero Pembroke power station",
+    "country": "United Kingdom",
+    "mode": "update",
+    "model": "sonnet",
+    "generated": "2026-12-21T19:17:03-07:00",
+    "done": true,
+    "urls_attempted": 3,
+    "urls_verified": 3
+  },
+  "units": [
+    {
+      "gem_unit_id": "G100000400798",
+      "unit_name": "1",
+      "findings": {
+        "Captive industry use": {
+          "value": "both",
+          "refs": [
+            "https://www.districtenergy.org/blogs/district-energy/2018/03/05/valero-energy-to-build-127m-chp-unit",
+            "https://www.power-technology.com/news/valero-energy-build-127-million-chp-unit-pembrokeshire-wales/"
+          ],
+          "verifications": [
+            {
+              "url": "https://www.districtenergy.org/blogs/district-energy/2018/03/05/valero-energy-to-build-127m-chp-unit",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true
+            },
+            {
+              "url": "https://www.power-technology.com/news/valero-energy-build-127-million-chp-unit-pembrokeshire-wales/",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true
+            }
+          ],
+          "tier": "medium",
+          "independent": true,
+          "note": "The old link http://www.pembroke-refinery-cogen.co.uk/ no longer opens and its saved copy does not show the value. Two replacement sources: a District Energy article of March 2018 at https://www.districtenergy.org/blogs/district-energy/2018/03/05/valero-energy-to-build-127m-chp-unit and a Power Technology article at https://www.power-technology.com/news/valero-energy-build-127-million-chp-unit-pembrokeshire-wales/.\n\nWhat they say:\n- Both say Valero is building \"a new 45MW unit that will be supplying the power to the refinery\" and call it a \"combined heat and power (CHP) cogeneration unit at its Pembroke refinery\".\n- So the plant serves one industrial site, the refinery, with power and heat. The value both stays as it is.\n- Neither article says whether surplus power is exported, so the part of the value about export has no direct source."
+        }
+      },
+      "not_found": [
+        "Status Detail"
+      ],
+      "notes": "I found no Capacity Market agreement for this unit. The Pembroke rows in the register file are the RWE Pembroke combined cycle station (SA71 5SS), which is a different plant."
+    }
+  ],
+  "plant_findings": {},
+  "qa": [],
+  "monitor": [],
+  "newunits": [],
+  "entities": [],
+  "source_log": [
+    {
+      "url": "http://www.pembroke-refinery-cogen.co.uk/",
+      "used_for": [
+        "Captive industry use"
+      ],
+      "outcome": "dead",
+      "note": "The live address is dead (checked with fetch.py on 22 December 2026). A saved copy was opened from the Wayback Machine; the entry for the web.archive.org address says what it shows."
+    },
+    {
+      "url": "https://www.districtenergy.org/blogs/district-energy/2018/03/05/valero-energy-to-build-127m-chp-unit",
+      "used_for": [
+        "Captive industry use"
+      ],
+      "outcome": "verified",
+      "note": "45MW unit supplying power to the refinery; CHP unit."
+    },
+    {
+      "url": "https://www.power-technology.com/news/valero-energy-build-127-million-chp-unit-pembrokeshire-wales/",
+      "used_for": [
+        "Captive industry use"
+      ],
+      "outcome": "verified",
+      "note": "Same wording; loaded through the repo fetcher."
+    },
+    {
+      "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+      "used_for": [
+        "Status Detail"
+      ],
+      "outcome": "verified",
+      "note": "Searched for Valero, Pembroke Refinery, SA71; only RWE Pembroke Power Station and a Haverfordwest CHP unit found. No agreement for this plant."
+    },
+    {
+      "url": "https://web.archive.org/web/20231230224521/http://pembroke-refinery-cogen.co.uk/",
+      "used_for": [
+        "Captive industry use"
+      ],
+      "outcome": "not relevant",
+      "note": "Saved copy of http://www.pembroke-refinery-cogen.co.uk/. Saved copy of 30 December 2023 opened. It is a domain parking page with no text about the plant, so it shows no value."
+    }
+  ]
+}

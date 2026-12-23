@@ -1,0 +1,96 @@
+{
+ "meta": {
+  "plant_id": "L100000400776",
+  "plant_name": "Rye House power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T21:20:00-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400776",
+   "unit_name": "1",
+   "findings": {
+    "Status Detail": {
+     "value": "Capacity Market agreements, Great Britain.\n\nRye House holds agreements in the Great Britain Capacity Market for every four-year-ahead auction from 2021-22 to 2029-30. This does not change the status.\n\nWhere to find it:\n- Open the register file at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and search the column Location and Post Code for \"1 Ratty's Lane, Hoddesdon\".\n- Unit VP22RH in the 2026-27 auction shows 718.967 MW connection capacity and 656.704 MW derated. Unit VP23RH in 2027-28 shows 715 MW and 654.869 MW derated. Unit VP24RH in 2028-29 shows 715 MW and 650.293 MW derated.\n- Unit VP25RH in the 2029-30 auction shows 715 MW and a derated figure of 649.148 MW. All are described as 'Combined Cycle Gas Turbine' with component T_RYHPS-1.\n- Agreements are in derated megawatts, so none of these is staged as capacity.",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The register file was downloaded on 21 December 2026 and read row by row. It also matches GEM's 715 MW."
+    },
+    "Owner(s)": {
+     "value": "VPI Power Ltd [100%]",
+     "refs": [
+      "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-RP3632SF"
+     ],
+     "verifications": [
+      {
+       "url": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-RP3632SF",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Replacement for the dead emrdeliverybody workbook.\n\nOwner:\n- Open the Environment Agency installation register page at https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-RP3632SF. The permit EPR/RP3632SF for Rye House Power Station, Rattys Lane, Hoddesdon, is held by 'VPI POWER LIMITED'.\n- The same register entry, through its GOV.UK notice of July 2020, once named Drax Generation Enterprise Limited as holder, so the permit has changed hands. The Capacity Market file at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv lists unit codes beginning 'VP' since 2025, which fits VPI.\n- A permit holder is not always the owner, so this is the best document available for the value as it stands."
+    }
+   },
+   "not_found": [],
+   "notes": "Capacity Market agreements go in Status Detail only. The dead link was for the owner and the replacement is the Environment Agency register."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Capacity Market register file."
+  },
+  {
+   "url": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-RP3632SF",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Environment Agency register page for the Rye House permit."
+  },
+  {
+   "url": "https://www.emrdeliverybody.com/Capacity%20Markets%20Document%20Library/Capacity%20Market%20Register%202024-25%20(T-4)%20-%2013_04_2021.xlsx",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "dead",
+   "note": "The live address is dead (checked with fetch.py on 22 December 2026). A saved copy was opened from the Wayback Machine; the entry for the web.archive.org address says what it shows."
+  },
+  {
+   "url": "https://web.archive.org/web/20251219164628/https://www.emrdeliverybody.com/Capacity%20Markets%20Document%20Library/Capacity%20Market%20Register%202024-25%20(T-4)%20-%2013_04_2021.xlsx",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy of https://www.emrdeliverybody.com/Capacity%20Markets%20Document%20Library/Capacity%20Market%20Register%202024-25%20(T-4)%20-%2013_04_2021.xlsx. Capacity Market Register 2024-25 (T-4) spreadsheet, saved 19 December 2025, opened. I searched it for Rye House and found no row, so it does not show the owner."
+  }
+ ]
+}

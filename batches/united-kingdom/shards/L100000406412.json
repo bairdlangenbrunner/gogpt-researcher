@@ -1,0 +1,99 @@
+{
+ "meta": {
+  "plant_id": "L100000406412",
+  "plant_name": "Heartlands power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T21:11:40-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000406370",
+   "unit_name": "1",
+   "findings": {
+    "Status Detail": {
+     "value": "Capacity Market agreements: the register lists this site's two gas turbines in the 2017-18 T-1 auction and in the T-4 auctions for 2019-20, 2020-21 and 2021-22 (units HEAR2a, HEAR2b, HEART1, HEART2, HEARTa, HEARTb).",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Capacity Market register component file of 16 December 2026 (https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv) lists gas turbine capacity agreements at this site.\n\nWhere to find it:\n- Open the file and filter the column Location and Post Code for 'Fort Parkway, Heartlands, Birmingham, B24 9QT'.\n- The rows read: 2017-18 T-1 auction, units HEAR2a and HEAR2b; 2019-20 T-4 auction, units HEART1 and HEART2; 2020-21 T-4 auction, units HEARTa and HEARTb; 2021-22 T-4 auction, units HEART1 and HEART2. Each row has Component ID Turbine_1.\n\nWhat it means:\n- The agreements are in derated megawatts, so they are not recorded as capacity.\n- Under the 21 December 2026 ruling an agreement is Status Detail only and does not change the status.\n- The file does not give the derated megawatts for these older rounds."
+    }
+   },
+   "not_found": [],
+   "notes": "Only the capacity auction task was done for this unit. The dead links for Status and Start year were not replaced: a search found no page stating a 1999 start, and one world power plant listing gave 2016, which conflicts."
+  },
+  {
+   "gem_unit_id": "G100000406371",
+   "unit_name": "2",
+   "findings": {
+    "Status Detail": {
+     "value": "Capacity Market agreements: the register lists this site's two gas turbines in the 2017-18 T-1 auction and in the T-4 auctions for 2019-20, 2020-21 and 2021-22 (units HEAR2a, HEAR2b, HEART1, HEART2, HEARTa, HEARTb).",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Capacity Market register component file of 16 December 2026 (https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv) lists gas turbine capacity agreements at this site.\n\nWhere to find it:\n- Open the file and filter the column Location and Post Code for 'Fort Parkway, Heartlands, Birmingham, B24 9QT'.\n- The rows read: 2017-18 T-1 auction, units HEAR2a and HEAR2b; 2019-20 T-4 auction, units HEART1 and HEART2; 2020-21 T-4 auction, units HEARTa and HEARTb; 2021-22 T-4 auction, units HEART1 and HEART2. Each row has Component ID Turbine_1.\n\nWhat it means:\n- The agreements are in derated megawatts, so they are not recorded as capacity.\n- Under the 21 December 2026 ruling an agreement is Status Detail only and does not change the status.\n- The file does not give the derated megawatts for these older rounds."
+    }
+   },
+   "not_found": [],
+   "notes": "Only the capacity auction task was done for this unit. The dead links for Status and Start year were not replaced: a search found no page stating a 1999 start, and one world power plant listing gave 2016, which conflicts."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000406370",
+   "concern_type": "Start year",
+   "question": "Is the 1999 start year for Heartlands correct?",
+   "finding": "The old source pages for the 1999 start year no longer open. A power plant listing found in a search says the plant was commissioned in 2016, and a trade magazine piece says only that it entered commissioning, with no year.",
+   "recommendation": "Check the start year against a document with a commissioning date, for example the 2016 or earlier environmental permit decision for Rolls-Royce Power Development Limited, and leave 1999 until then.",
+   "note": "Sources seen: https://worldpowerplants.com/en-us/countries/united-kingdom/heartlands-power-station (says 2016) and https://www.nsenergybusiness.com/?p=116886 (two 50 MW Trent turbines, commissioning phase, no year). Neither was run through the checking tool as a citation, and neither is used as a value.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Register file loads; rows for Fort Parkway, Heartlands read in the file."
+  },
+  {
+   "url": "https://www.industryabout.com/country-territories-3/725-england/fossil-fuels-energy/6588-fort-dunlop-gas-power-plant",
+   "used_for": [
+    "Status",
+    "Start year"
+   ],
+   "outcome": "dead",
+   "note": "Listed as gone in the brief; not retried, as only the capacity auction task was required."
+  }
+ ]
+}

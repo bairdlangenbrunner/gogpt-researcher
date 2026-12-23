@@ -1,0 +1,126 @@
+{
+ "meta": {
+  "plant_id": "L100000400783",
+  "plant_name": "Severn power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T19:30:00-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400783",
+   "unit_name": "10",
+   "findings": {
+    "CHP": {
+     "value": "no",
+     "refs": [
+      "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Excel workbook read locally. DUKES 2026 sheet \"5.11 Full list\", row for company \"Calon Energy\", site \"Severn Power Ltd\", CCGT, CHP \"No\", 850 MW, Wales, NP19 4RE, commissioned 2010"
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The 2026 edition of the national energy statistics power station list (DUKES table 5.11) shows CHP as No for this station.\n\nCHP:\n- Open the workbook at https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx, sheet '5.11 Full list'.\n- Row: DUKES 2026 sheet \"5.11 Full list\", row for company \"Calon Energy\", site \"Severn Power Ltd\", CCGT, CHP \"No\", 850 MW, Wales, NP19 4RE, commissioned 2010.\n- This is the value already in the database, so the finding only adds the source."
+    },
+    "Status Detail": {
+     "value": "Severn's two units hold Capacity Market agreements. The register of 16 December 2026 lists SVRP-10 and SVRP-20 (each 425 MW connection, 385.858 MW derated) in the 2029-30 four-year-ahead auction, application IDs SV2910 and SV2920. Both units also appear with 425 MW in the 2028-29 four-year-ahead auction (applications 24SRF1 and 24SRF2). The derated figures are not nameplate capacity.\n\nhttps://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "CSV read locally. the register's component file, rows for component IDs SVRP-10 and SVRP-20 under auction name '2029-30 (T-4) Four Year Ahead Capacity Auction'"
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This adds the Capacity Market agreement to Status Detail as the rule for the United Kingdom asks. The status is not changed by it.\n\nWhere to find it:\n- Open the file at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and filter on the register's component file, rows for component IDs SVRP-10 and SVRP-20 under auction name '2029-30 (T-4) Four Year Ahead Capacity Auction'.\n- Both units were in every auction from 2017-18 onward. The 2029-30 rows show 425 MW connection capacity each, which matches GEM.\n- Agreements are in derated megawatts and are never recorded as capacity."
+    }
+   },
+   "not_found": [],
+   "notes": "CHP is confirmed as no and Status Detail carries the Capacity Market entry. Nothing else was asked for this unit."
+  },
+  {
+   "gem_unit_id": "G100000400784",
+   "unit_name": "20",
+   "findings": {
+    "CHP": {
+     "value": "no",
+     "refs": [
+      "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Excel workbook read locally. DUKES 2026 sheet \"5.11 Full list\", row for company \"Calon Energy\", site \"Severn Power Ltd\", CCGT, CHP \"No\", 850 MW, Wales, NP19 4RE, commissioned 2010"
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The 2026 edition of the national energy statistics power station list (DUKES table 5.11) shows CHP as No for this station.\n\nCHP:\n- Open the workbook at https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx, sheet '5.11 Full list'.\n- Row: DUKES 2026 sheet \"5.11 Full list\", row for company \"Calon Energy\", site \"Severn Power Ltd\", CCGT, CHP \"No\", 850 MW, Wales, NP19 4RE, commissioned 2010.\n- This is the value already in the database, so the finding only adds the source."
+    },
+    "Status Detail": {
+     "value": "Severn's two units hold Capacity Market agreements. The register of 16 December 2026 lists SVRP-10 and SVRP-20 (each 425 MW connection, 385.858 MW derated) in the 2029-30 four-year-ahead auction, application IDs SV2910 and SV2920. Both units also appear with 425 MW in the 2028-29 four-year-ahead auction (applications 24SRF1 and 24SRF2). The derated figures are not nameplate capacity.\n\nhttps://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "CSV read locally. the register's component file, rows for component IDs SVRP-10 and SVRP-20 under auction name '2029-30 (T-4) Four Year Ahead Capacity Auction'"
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This adds the Capacity Market agreement to Status Detail as the rule for the United Kingdom asks. The status is not changed by it.\n\nWhere to find it:\n- Open the file at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and filter on the register's component file, rows for component IDs SVRP-10 and SVRP-20 under auction name '2029-30 (T-4) Four Year Ahead Capacity Auction'.\n- Both units were in every auction from 2017-18 onward. The 2029-30 rows show 425 MW connection capacity each, which matches GEM.\n- Agreements are in derated megawatts and are never recorded as capacity."
+    }
+   },
+   "not_found": [],
+   "notes": "CHP is confirmed as no and Status Detail carries the Capacity Market entry. Nothing else was asked for this unit."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+   "used_for": [
+    "CHP"
+   ],
+   "outcome": "verified",
+   "note": "Excel workbook downloaded and read; CHP column is No."
+  },
+  {
+   "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "CSV downloaded and read for Capacity Market rows."
+  }
+ ]
+}

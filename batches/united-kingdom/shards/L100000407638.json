@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "plant_id": "L100000407638",
+  "plant_name": "Lindsey refinery power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T19:13:19-07:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000409969",
+   "unit_name": "1",
+   "findings": {
+    "Status Detail": {
+     "value": "The Capacity Market Register shows this unit's CMU GB2404 held agreements in the 2024-25 and 2025-26 one-year-ahead auctions, with 33.027 MW and 32.797 MW derated capacity. Earlier agreements run from the 2016-17 auction. The register file is dated 16 December 2026.",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Capacity Market Register shows the on-site gas combined heat and power unit at this refinery has held Capacity Market agreements.\n\nWhere to find it:\n- Open the register component file dated 16 December 2026 at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and filter the column CMU ID for GB2404.\n- The row for the 2024-25 T-1 auction reads: Primary Fuel Gas, Connection or DSR Capacity 36.06, De Rated Capacity 33.027, location TOTAL LINDSEY OIL REFINERY LTD, EASTFIELD ROAD, NORTH KILLINGHOLME. The row for the 2025-26 T-1 auction reads 36.06 and 32.797.\n- Earlier rows for the same cogeneration unit (the description says '1 ea 38MWe Cogeneration Unit 9G1') appear for every auction from 2016-17 to 2023-24 under the CMU IDs TLO1-2, REST07, REST13, REST32 and 5RES20.\n\nWhat it means:\n- The agreement is derated capacity, so it is not recorded as capacity.\n- It does not change the status, which stays operating.\n- Two steam turbines at the refinery (GB2424 and GB2425, fuel Waste) also hold agreements. They are not part of this gas unit.\n- I found no 2026-27 or later agreement for this site."
+    }
+   },
+   "not_found": [],
+   "notes": "Only the capacity auction task applied. No agreement newer than the 2025-26 auction was found."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "The Capacity Market Register component file dated 16 December 2026, downloaded with curl and read with python. Rows were found by plant name, postcode and grid reference."
+  },
+  {
+   "url": "https://www.neso.energy/data-portal/capacity-market-register",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "not relevant",
+   "note": "Register landing page. The file was read directly."
+  },
+  {
+   "url": "https://wiki.totalenergies.com/fr/theme/50-years-lindsey-oil-refinery",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "The dead links in the brief were not worked, because the brief's fields to report list holds only the fields named in this record."
+  }
+ ]
+}

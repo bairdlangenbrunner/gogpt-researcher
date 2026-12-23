@@ -1,0 +1,113 @@
+{
+ "meta": {
+  "plant_id": "L100000400728",
+  "plant_name": "Blackburn Mill power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T21:07:37-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400728",
+   "unit_name": "1",
+   "findings": {
+    "Status Detail": {
+     "value": "The Capacity Market register of December 2026 lists the small combined cycle gas turbine plant at Livesey Branch Road, Feniscowles, Blackburn, BB2 5HX, with agreements in many auctions from 2017-18 to 2029-30. The 2029-30 four-year-ahead entry (unit VP25BM) shows a connection capacity of 61.348 MW in one row and 62 MW in another.",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": false,
+       "name_found": false
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This is a Capacity Market entry for the plant.\n\nWhere to find it:\n- Download the register file at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and filter the Location column for 'Livesey Branch Rd, Feniscowles, Blackburn'.\n- Unit codes include SP16BL, SP14BL, SP-BLA, SP17BL, SP18BL, VP21BL, DX19BL, VP22BM, VP23BM, VP24BM, VP25BB and VP25BM. The Description reads 'Small Combined Cycle Gas Turbine plant'.\n- The latest rows are the 2029-30 (T-4) auction, unit VP25BM.\n\nHow sure the match is:\n- The address matches the national power station list row for Blackburn, postcode BB2 5HX, 60 MW combined cycle, commissioned 2002.\n\nEffect: Agreement megawatts are derated figures, so they are not recorded as capacity. The agreement does not change the status. GEM's 60 MW is not changed."
+    }
+   },
+   "not_found": [],
+   "notes": "Status Detail added from the Capacity Market register. No other task was set."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000400728",
+   "concern_type": "CHP",
+   "question": "Is Blackburn Mill a combined heat and power plant?",
+   "finding": "GEM says yes, but the national power station list for 2026 sets the CHP column to No for the Blackburn combined cycle station of 60 MW commissioned in 2002. The owner's own Blackburn page says the plant was originally launched as a combined heat and power plant for a local papermill that closed in 2008, and has since run as a grid plant.",
+   "recommendation": "Change CHP to no and add both documents as the source. The plant has had no heat customer since the papermill closed in 2008.",
+   "note": "Open the workbook at https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx and go to the sheet '5.11 Full list'. The row for site 'Blackburn', company 'Vitol', technology 'CCGT', postcode BB25HX has CHP 'No', capacity 60 and year 2002. Then open https://vpi.energy/solutions/blackburn/ and read the 'About Blackburn' paragraph: 'Operational since 2001, the plant was originally launched as a combined heat and power (CHP) facility to serve a local papermill, which closed in 2008.' GEM's old link to the ScottishPower site document https://www.scottishpower.com/userfiles/file/BlackburnSite2011.pdf now returns a not found page (checked 22 December 2026 through fetch.py). The owner link https://www.vpi.co.uk/about-us/ also returns not found; I found the plant listed among VPI's own sites at https://vpi.energy/solutions/, but it does not name the legal owner, so the owner value stays as it is.",
+   "refs": [
+    "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+    "https://vpi.energy/solutions/blackburn/"
+   ],
+   "proposed_value": {
+    "CHP": "no"
+   },
+   "verifications": [
+    {
+     "url": "https://vpi.energy/solutions/blackburn/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Register file read."
+  },
+  {
+   "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+   "used_for": [
+    "CHP question"
+   ],
+   "outcome": "verified",
+   "note": "Row for Blackburn read."
+  },
+  {
+   "url": "https://www.scottishpower.com/userfiles/file/BlackburnSite2011.pdf",
+   "used_for": [
+    "Status",
+    "CHP",
+    "Start year"
+   ],
+   "outcome": "not relevant",
+   "note": "Opened through fetch.py on 22 December 2026: the live address now shows a not found page. No saved copy was read."
+  },
+  {
+   "url": "https://vpi.energy/solutions/blackburn/",
+   "used_for": [
+    "CHP"
+   ],
+   "outcome": "verified",
+   "note": "VPI Blackburn page opened; says the plant began as a CHP plant for a papermill that closed in 2008 and is now a grid plant."
+  },
+  {
+   "url": "https://vpi.energy/solutions/",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "VPI solutions page lists Blackburn and Damhead Creek among VPI's sites; does not give the legal owner."
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "meta": {
+  "plant_id": "L100000400732",
+  "plant_name": "Castleford power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T12:30:00-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400732",
+   "unit_name": "1",
+   "findings": {
+    "CHP": {
+     "value": "no",
+     "refs": [
+      "https://assets.publishing.service.gov.uk/media/5a81a201e5274a2e87dbeae1/Eon_Castleford_BK1627IX_V007_DD.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://assets.publishing.service.gov.uk/media/5a81a201e5274a2e87dbeae1/Eon_Castleford_BK1627IX_V007_DD.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Environment Agency decision document for permit EPR/BK1627IX variation V007 is at https://assets.publishing.service.gov.uk/media/5a81a201e5274a2e87dbeae1/Eon_Castleford_BK1627IX_V007_DD.pdf. Under 'Energy efficiency' it says 'The installation does not have CHP.'\n\nWhy this is no:\n- The permit review section says that because the steam customer was lost, the plant 'no longer operates as a CHP plant rather a CCGT generating electricity for the Grid'.\n- The plant was designed as combined heat and power, but the document states it no longer is."
+    },
+    "Status Detail": {
+     "value": "Environment Agency permit for the installation (EPR/BK1627IX) surrendered, notice published 25 January 2021.",
+     "refs": [
+      "https://Www.Gov.uk/government/publications/wf10-2jt-eon-uk-cogeneration-limited-permit-surrender-issued-eprbk1627ixs009"
+     ],
+     "verifications": [
+      {
+       "url": "https://Www.Gov.uk/government/publications/wf10-2jt-eon-uk-cogeneration-limited-permit-surrender-issued-eprbk1627ixs009",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "A GOV.UK notice at https://Www.Gov.uk/government/publications/wf10-2jt-eon-uk-cogeneration-limited-permit-surrender-issued-eprbk1627ixs009 is titled 'permit surrender issued' for Castleford Power Station, operator E.ON UK Cogeneration Limited, and was published on 25 January 2021 (datePublished in the page).\n\nThis supports the retired status. I did not change the status or the retired year."
+    }
+   },
+   "not_found": [
+    "Capacity auction award"
+   ],
+   "notes": "CHP is no from the permit decision document. No capacity market award found for this retired unit."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://assets.publishing.service.gov.uk/media/5a81a201e5274a2e87dbeae1/Eon_Castleford_BK1627IX_V007_DD.pdf",
+   "used_for": [
+    "CHP"
+   ],
+   "outcome": "verified",
+   "note": "Passed on 'does not have CHP'."
+  },
+  {
+   "url": "https://Www.Gov.uk/government/publications/wf10-2jt-eon-uk-cogeneration-limited-permit-surrender-issued-eprbk1627ixs009",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Passed on surrender and Castleford Power Station."
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "meta": {
+  "plant_id": "L100000400774",
+  "plant_name": "Port Of Liverpool power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T21:20:00-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400774",
+   "unit_name": "1",
+   "findings": {
+    "Status Detail": {
+     "value": "Capacity Market agreements, Great Britain.\n\nThe plant is listed in the Capacity Market Register with agreements in the Great Britain auctions. This does not change the status.\n\nWhere to find it:\n- Open the register file at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and search the column Location and Post Code for 'Port of Liverpool CHP, Regent Road, Bootle'.\n- Unit POL004 in the 2026-27 one-year-ahead auction and again in the 2029-30 four-year-ahead auction shows 30.735 MW connection capacity and 27.904 MW derated capacity, described as 'Gas fired CHP'.\n- Unit POL005 in the 2028-29 four-year-ahead auction shows 30.131 MW connection capacity and 27.404 MW derated capacity, described as 'RB211 Gas Turbine based CHP'.\n- Earlier units POL001 to POL003 appear in auctions from 2016 onward. Agreements are in derated megawatts, so none of these figures is staged as capacity.",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The register file was downloaded on 21 December 2026 and read row by row. The rows named above are the ones for this plant. It is an Excel-style table, so the verifier only proved it loads; the values were read from the file itself."
+    },
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.theade.co.uk/organisations/eon/",
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.theade.co.uk/organisations/eon/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Replacement link for the dead cogeneurope page.\n\nStatus:\n- Open the Association for Decentralised Energy page at https://www.theade.co.uk/organisations/eon/. The paragraph that starts 'One of our largest sites is Port of Liverpool CHP' says it 'started commercial operation in 2004'. It does not use the word operating, so the status is implied.\n- The Capacity Market Register file at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv lists the plant with agreements through the 2029-30 delivery year, which fits a plant still running."
+    },
+    "CHP": {
+     "value": "yes",
+     "refs": [
+      "https://www.theade.co.uk/organisations/eon/",
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.theade.co.uk/organisations/eon/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Replacement link for the dead cogeneurope page.\n\nCHP:\n- The Association for Decentralised Energy page at https://www.theade.co.uk/organisations/eon/ calls it 'Port of Liverpool CHP', supplying electricity to Peel Ports and steam to Cargill.\n- The register file at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv gives its technology class as 'Combined Heat and Power (CHP)'."
+    },
+    "Captive industry use": {
+     "value": "both",
+     "refs": [
+      "https://www.theade.co.uk/organisations/eon/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.theade.co.uk/organisations/eon/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Replacement link for the dead cogeneurope page.\n\nCaptive use:\n- The page at https://www.theade.co.uk/organisations/eon/ says the plant supplies 'the electricity needs of Peel Ports Ltd' and 'steam to Cargill Plc'. That is both power and heat to industrial customers, which fits the value both."
+    },
+    "Start year": {
+     "value": "2004",
+     "refs": [
+      "https://www.theade.co.uk/organisations/eon/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.theade.co.uk/organisations/eon/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Replacement link for the dead cogeneurope page.\n\nStart year:\n- The page at https://www.theade.co.uk/organisations/eon/ says the plant 'started commercial operation in 2004'."
+    }
+   },
+   "not_found": [],
+   "notes": "The plant has Capacity Market agreements, which go in Status Detail only. The old cogeneurope link is dead. Fuel, capacity and technology already have saved copies, so nothing more was needed for them."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+   "used_for": [
+    "Status Detail",
+    "Status",
+    "CHP"
+   ],
+   "outcome": "verified",
+   "note": "Capacity Market component register of 16 December 2026, read in python."
+  },
+  {
+   "url": "https://www.theade.co.uk/organisations/eon/",
+   "used_for": [
+    "Status",
+    "CHP",
+    "Captive industry use",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Association for Decentralised Energy page on E.ON; names the plant, 2004, Peel Ports and Cargill."
+  },
+  {
+   "url": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-BK3506IS",
+   "used_for": [
+    "background"
+   ],
+   "outcome": "verified",
+   "note": "Environment Agency permit page for Cargill Port of Liverpool CHP, E.ON UK CHP Limited. Not cited."
+  },
+  {
+   "url": "https://www.eonenergy.com/About-eon/our-company/generation/our-current-portfolio/combined-heat-and-power/about-us/liverpool",
+   "used_for": [
+    "Status",
+    "Start year",
+    "Owners"
+   ],
+   "outcome": "failed",
+   "note": "The address now redirects to the general E.ON about us page. It is kept in the database and not dropped."
+  },
+  {
+   "url": "http://www.cogeneurope.eu/medialibrary/2012/01/30/0408ccaa/CODE_CS%20-%20Port%20of%20Liverpool.pdf",
+   "used_for": [
+    "Status",
+    "CHP",
+    "Captive industry use"
+   ],
+   "outcome": "dead",
+   "note": "The live address is dead (checked with fetch.py on 22 December 2026). A saved copy was opened from the Wayback Machine; the entry for the web.archive.org address says what it shows."
+  },
+  {
+   "url": "https://web.archive.org/web/20240529185237/http://www.cogeneurope.eu/medialibrary/2012/01/30/0408ccaa/CODE_CS%20-%20Port%20of%20Liverpool.pdf",
+   "used_for": [
+    "Status",
+    "CHP",
+    "Captive industry use"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy of http://www.cogeneurope.eu/medialibrary/2012/01/30/0408ccaa/CODE_CS%20-%20Port%20of%20Liverpool.pdf. Port of Liverpool CHP case study sheet from the saved copy of 23 November 2023, opened. It gives 30 MW electrical and 55 MW heat from one Rolls-Royce RB211 gas turbine running on natural gas, which shows the plant is a gas CHP plant."
+  }
+ ]
+}

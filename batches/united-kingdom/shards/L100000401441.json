@@ -1,0 +1,125 @@
+{
+ "meta": {
+  "plant_id": "L100000401441",
+  "plant_name": "Abergelli power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T20:00:00-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401112",
+   "unit_name": "1",
+   "findings": {
+    "Status Detail": {
+     "value": "The GB Capacity Market Register of 16 December 2026 still lists Abergelli Power Station under unit codes APL_19 to APL_22, up to the 2026-27 four year ahead auction (299 MW connection capacity, 284.588 MW de-rated). This is a later entry than the 2022 date in the old note. No document found says the project was cancelled.",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Open the file at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and filter 'Location and Post Code' for 'Abergelli Power Station, Felindre, Swansea, SA5 7NN'. It lists CMU APL_19 (2022-23 three year ahead and 2023-24 four year ahead), APL_20 (2024-25 four year ahead), APL_21 (2025-26 four year ahead) and APL_22 (2026-27 four year ahead, connection capacity 299 MW, de-rated capacity 284.588 MW), all 'A new Open Cycle Gas Turbine (OCGT) power peaking plant'.\nThis is a Capacity Market entry and does not change the status. The existing Status Detail text says the project has not taken part in auctions since 2022, which the register contradicts.",
+     "milestones": [
+      {
+       "status": "cancelled - inferred 4 y",
+       "year": 2026,
+       "period": "",
+       "period_note": "Inferred: GEM's Latest Activity year 2022 plus four years. The register also lists the project in the 2026-27 delivery year auction, so this inference is open to doubt.",
+       "sources": [
+        "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+       ],
+       "note": "Date arithmetic from Latest Activity, no new document."
+      }
+     ]
+    }
+   },
+   "not_found": [
+    "Cancellation year",
+    "Latest Activity"
+   ],
+   "notes": "I found no dated document of cancellation, so no cancellation year. I did not set Latest Activity because the register file does not give an auction date. Status stays as it is."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401112",
+   "concern_type": "Status",
+   "question": "Should the cancelled-inferred status stand given later Capacity Market entries?",
+   "finding": "The Capacity Market Register file of 16 December 2026 lists Abergelli units APL_19 to APL_22 through the 2026-27 delivery year. The Drax project page still describes the project and the consent of 19 September 2019 stands.",
+   "recommendation": "Keep the status for now and recheck the Capacity Market results for delivery years 2026 to 2027 and later to see whether Abergelli won agreements. Move Latest Activity to the auction date once a results document gives it.",
+   "note": "File and rows: Open the file at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and filter 'Location and Post Code' for 'Abergelli Power Station, Felindre, Swansea, SA5 7NN'. It lists CMU APL_19 (2022-23 three year ahead and 2023-24 four year ahead), APL_20 (2024-25 four year ahead), APL_21 (2025-26 four year ahead) and APL_22 (2026-27 four year ahead, connection capacity 299 MW, de-rated capacity 284.588 MW), all 'A new Open Cycle Gas Turbine (OCGT) power peaking plant'. I found no 2025 or 2026 news and no cancellation notice. The Planning Inspectorate page https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010069 shows the decision date of 19 September 2019.",
+   "refs": [
+    "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+    "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010069"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Rows read."
+  },
+  {
+   "url": "https://www.drax.com/about-us/our-projects/abergelli-power/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Page loads, no new date."
+  },
+  {
+   "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010069",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Consent 2019."
+  },
+  {
+   "url": "https://www.emrdeliverybody.com/CM/Registers.aspx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "dead",
+   "note": "The old address is dead (404 or gone). Tried: the current address through the fetch ladder, then the Wayback Machine copy listed next in this log."
+  },
+  {
+   "url": "https://web.archive.org/web/20260103114948/https://www.emrdeliverybody.com/CM/Registers.aspx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy: the address no longer opens, so I read the Wayback Machine copy of 3 January 2026 through the fetch ladder and the link checker. It is the index page of the Capacity Market registers (it lists the register files). It holds no row for this plant, so it does not itself state the value; the value rests on the other sources in this log."
+  }
+ ],
+ "external_checks": [
+  {
+   "record": "UK-99-1",
+   "field": "Status",
+   "verdict": "not_settled",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "The register lists the project through the 2026-27 delivery year but no dated document says it was revived or cancelled."
+  }
+ ]
+}

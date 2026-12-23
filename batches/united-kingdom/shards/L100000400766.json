@@ -1,0 +1,252 @@
+{
+  "meta": {
+    "plant_id": "L100000400766",
+    "plant_name": "Medway power station",
+    "country": "United Kingdom",
+    "mode": "update",
+    "model": "sonnet",
+    "generated": "2026-12-21T20:58:38-05:00",
+    "done": true,
+    "urls_attempted": 6,
+    "urls_verified": 5
+  },
+  "units": [
+    {
+      "gem_unit_id": "G100000400766",
+      "unit_name": "1-1",
+      "findings": {
+        "Status Detail": {
+          "value": "Capacity Market agreements held for delivery years 2026-27 to 2029-30 for the Medway combined cycle unit, 735 MW connection capacity. SSE Thermal gives the plant as 735 MW in operation since 1995. Sources: https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and https://ssethermal.com/flexible-generation/operational/medway",
+          "refs": [
+            "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+            "https://ssethermal.com/flexible-generation/operational/medway"
+          ],
+          "verifications": [
+            {
+              "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Rows MEDP26, MEDP27, MEDP28 read from the downloaded file: Medway CCGT, Medway Power Station, Rochester, ME3 0AG, connection capacity 735, derated 671.349, 673.187 and 668.483."
+            },
+            {
+              "url": "https://ssethermal.com/flexible-generation/operational/medway",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true
+            }
+          ],
+          "tier": "high",
+          "independent": false,
+          "note": "This adds the Capacity Market agreements to Status Detail, as the country rule asks. It does not change the status.\n\nWhere to find it:\n- Register file: https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv . Rows with CMU ID MEDP26, MEDP27, MEDP28 and MEDP29 in the 2026-27 to 2029-30 T-4 auctions, description 'Medway CCGT'.\n- Agreements are derated MW and are never staged as capacity.\n- SSE Thermal page https://ssethermal.com/flexible-generation/operational/medway says 'Our 735MW Medway Power Station ... entered full commercial operation in 1995'."
+        }
+      },
+      "not_found": [],
+      "notes": "No change is made to the unit's own values. The capacity question is raised separately."
+    },
+    {
+      "gem_unit_id": "G100001006220",
+      "unit_name": "1-2",
+      "findings": {},
+      "not_found": [
+        "Status",
+        "Capacity (MW)",
+        "Start year",
+        "Equipment Manufacturer/Model",
+        "Owner(s)",
+        "Status Detail"
+      ],
+      "notes": "I found no document for a 175 MW unit at Medway, so the dead register link could not be replaced and the undated announced step could not be dated. The only expansion I found is the Medway 2 project, which the Planning Inspectorate meeting note of 9 March 2020 gives as two units of up to 2 GW. That does not match 175 MW."
+    },
+    {
+      "gem_unit_id": "G100001006221",
+      "unit_name": "3",
+      "findings": {},
+      "not_found": [
+        "Status",
+        "Capacity (MW)",
+        "Start year",
+        "Equipment Manufacturer/Model",
+        "Owner(s)",
+        "Status Detail"
+      ],
+      "notes": "I found no document for a 500 MW unit at Medway, so the dead register link could not be replaced and the undated announced step could not be dated. See the question on Medway 2."
+    },
+    {
+      "gem_unit_id": "G100001005353",
+      "unit_name": "IC",
+      "findings": {},
+      "not_found": [
+        "Status",
+        "Capacity (MW)",
+        "Start year",
+        "Equipment Manufacturer/Model",
+        "Owner(s)",
+        "Status Detail"
+      ],
+      "notes": "The Capacity Market file shows 20 MW gas generator units at Whitewall Road, Rochester, under identifiers FLEX22, WHITEW and CREST1, and the register address does not match the Isle of Grain site. I found no document naming Whitewall Power Ltd, Wartsila or a planning date, so no value could be sourced. See the location question."
+    }
+  ],
+  "plant_findings": {},
+  "qa": [
+    {
+      "gem_unit_id": "G100001005353",
+      "concern_type": "location",
+      "question": "Is the 20 MW engine unit on Whitewall Road in Rochester at Medway power station?",
+      "finding": "The Capacity Market file lists 20 MW gas generators at Whitewall Road, Rochester, ME2 4DZ, grid reference TQ 747 698 (identifiers FLEX22, WHITEW, CREST1), about 15 km from the Isle of Grain plant at ME3 0AG. GEM places unit IC at the Medway power station point.",
+      "recommendation": "Check where the Whitewall Power unit really stands. If it is on Whitewall Road, split it into its own plant near 51.40,0.50 rather than keeping it at Medway power station.",
+      "note": "Open https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and find rows FLEX22 (2023-24 T-1), WHITEW (2025-26 T-1) and CREST1 (2026-27 T-4). Each reads 'A series of gas generators on an existing site', 20 MW connection capacity, location 'Whitewall Road, Rochester, Kent, ME2 4DZ'. Medway power station's rows read 'Medway Power Station, Rochester, Medway, ME3 0AG', grid reference TQ 871 746. A web search found no document naming Whitewall Power Ltd.",
+      "refs": [
+        "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+      ],
+      "proposed_value": {}
+    },
+    {
+      "gem_unit_id": "G100001006221",
+      "concern_type": "identity",
+      "question": "Do units 1-2 (175 MW) and 3 (500 MW) match any document for Medway?",
+      "finding": "I found no source for a 175 MW or 500 MW addition. SSE's Medway 2 project was described to the Planning Inspectorate as two units of up to 2 GW with carbon capture or hydrogen.",
+      "recommendation": "Ask the person who added these units for their source. If none exists, replace them with the Medway 2 project once a consent application is found, or remove them.",
+      "note": "Meeting note of 9 March 2020, https://nsip-documents.planninginspectorate.gov.uk/published-documents/GS5110001-M-40922377-Medway%202%20Meeting%20Note.pdf , page 1, section 'Introduction to the project': 'The project would be for two units of up to 2GW'. The Planning Inspectorate project page for EN010113 returned not found, so no later status was checked.",
+      "refs": [
+        "https://nsip-documents.planninginspectorate.gov.uk/published-documents/GS5110001-M-40922377-Medway%202%20Meeting%20Note.pdf"
+      ],
+      "proposed_value": {}
+    },
+    {
+      "gem_unit_id": "G100000400766",
+      "concern_type": "Capacity (MW)",
+      "question": "Should Medway unit 1-1 stay at 755 MW when SSE gives 735 MW?",
+      "finding": "SSE Thermal gives 735 MW and the Capacity Market file shows 735 MW connection capacity. GEM holds 755 MW from the national energy statistics.",
+      "recommendation": "Change capacity to 735 MW and cite the SSE Thermal page, unless the team prefers the statistics figure.",
+      "note": "SSE Thermal page https://ssethermal.com/flexible-generation/operational/medway , first paragraph: 'Our 735MW Medway Power Station'. Register file https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv , rows MEDP26 to MEDP29, column Connection or DSR Capacity, 735. The Planning Inspectorate meeting note https://nsip-documents.planninginspectorate.gov.uk/published-documents/GS5110001-M-40922377-Medway%202%20Meeting%20Note.pdf also says 'The existing Medway 1 CCGT (735MW)'.",
+      "refs": [
+        "https://ssethermal.com/flexible-generation/operational/medway",
+        "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+        "https://nsip-documents.planninginspectorate.gov.uk/published-documents/GS5110001-M-40922377-Medway%202%20Meeting%20Note.pdf"
+      ],
+      "proposed_value": {
+        "Capacity (MW)": "735"
+      }
+    },
+    {
+      "gem_unit_id": "G100001006220",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Can the announced step of Medway unit 1-2 (175 MW) be dated?",
+      "finding": "The database has a announced step for this unit with no date. I searched for a dated document and found none. No document names a 175 MW unit at Medway.",
+      "recommendation": "Leave the announced step undated for now. Ask the SSE Thermal site team or the Capacity Market team for the date the project was first announced, and add it as a milestone when a document gives it.",
+      "note": "Searches run on 22 December 2026: web searches for the unit sizes and the Isle of Grain site, and for the Whitewall Road site; the Medway Council planning pages for MC/25/1421 and MC/24/0489, which are other developments and do not mention this project; the Planning Inspectorate meeting note of 9 March 2020 for Medway 2, which gives up to 2 GW, so it does not match; and the National Energy System Operator Capacity Market register of 16 December 2026, which has no row for a 175 MW or 500 MW unit; its only Whitewall Road rows are the 20 MW units (FLEX22, WHITEW, CREST1) and they give no announcement or planning date.",
+      "refs": []
+    },
+    {
+      "gem_unit_id": "G100001006221",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Can the announced step of Medway unit 3 (500 MW) be dated?",
+      "finding": "The database has a announced step for this unit with no date. I searched for a dated document and found none. No document names a 500 MW unit at Medway.",
+      "recommendation": "Leave the announced step undated for now. Ask the SSE Thermal site team or the Capacity Market team for the date the project was first announced, and add it as a milestone when a document gives it.",
+      "note": "Searches run on 22 December 2026: web searches for the unit sizes and the Isle of Grain site, and for the Whitewall Road site; the Medway Council planning pages for MC/25/1421 and MC/24/0489, which are other developments and do not mention this project; the Planning Inspectorate meeting note of 9 March 2020 for Medway 2, which gives up to 2 GW, so it does not match; and the National Energy System Operator Capacity Market register of 16 December 2026, which has no row for a 175 MW or 500 MW unit; its only Whitewall Road rows are the 20 MW units (FLEX22, WHITEW, CREST1) and they give no announcement or planning date.",
+      "refs": []
+    },
+    {
+      "gem_unit_id": "G100001005353",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Can the pre-construction step of Medway unit IC (20 MW) be dated?",
+      "finding": "The database has a pre-construction step for this unit with no date. I searched for a dated document and found none. The Capacity Market file shows 20 MW units at Whitewall Road, Rochester, but no planning record or press release dates a project there.",
+      "recommendation": "Leave the pre-construction step undated for now. Ask the SSE Thermal site team or the Capacity Market team for the date the project was first announced, and add it as a milestone when a document gives it.",
+      "note": "Searches run on 22 December 2026: web searches for the unit sizes and the Isle of Grain site, and for the Whitewall Road site; the Medway Council planning pages for MC/25/1421 and MC/24/0489, which are other developments and do not mention this project; the Planning Inspectorate meeting note of 9 March 2020 for Medway 2, which gives up to 2 GW, so it does not match; and the National Energy System Operator Capacity Market register of 16 December 2026, which has no row for a 175 MW or 500 MW unit; its only Whitewall Road rows are the 20 MW units (FLEX22, WHITEW, CREST1) and they give no announcement or planning date.",
+      "refs": []
+    }
+  ],
+  "monitor": [],
+  "newunits": [],
+  "entities": [],
+  "external_checks": [
+    {
+      "record": "UK-29-1, UK-29-2",
+      "field": "Capacity (MW)",
+      "verdict": "gem_right",
+      "pattern": "split_or_combined",
+      "correct_gem_unit_id": "",
+      "reason": "The other database totals only the operating plant at 755 MW, while GEM's 1450 MW plant total also adds three planned units."
+    }
+  ],
+  "source_log": [
+    {
+      "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+      "used_for": [
+        "Status Detail",
+        "Capacity (MW)"
+      ],
+      "outcome": "verified",
+      "note": "Capacity Market component file."
+    },
+    {
+      "url": "https://ssethermal.com/flexible-generation/operational/medway",
+      "used_for": [
+        "Capacity (MW)",
+        "Status Detail"
+      ],
+      "outcome": "verified",
+      "note": "Owner page, 735 MW."
+    },
+    {
+      "url": "https://www.ssethermal.com/who-we-are/our-sites-and-projects/",
+      "used_for": [
+        "Capacity (MW)"
+      ],
+      "outcome": "verified",
+      "note": "Same company, sites list."
+    },
+    {
+      "url": "https://nsip-documents.planninginspectorate.gov.uk/published-documents/GS5110001-M-40922377-Medway%202%20Meeting%20Note.pdf",
+      "used_for": [
+        "Status"
+      ],
+      "outcome": "verified",
+      "note": "Meeting note on Medway 2."
+    },
+    {
+      "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010113",
+      "used_for": [
+        "Status"
+      ],
+      "outcome": "failed",
+      "note": "Returned page not found on the fetch ladder and no saved copy."
+    },
+    {
+      "url": "https://www.emrdeliverybody.com/CM/Registers.aspx",
+      "used_for": [
+        "Fuel",
+        "Capacity (MW)",
+        "Status",
+        "Turbine/Engine Technology",
+        "Start year",
+        "Owner(s)"
+      ],
+      "outcome": "dead",
+      "note": "The live address is dead (checked with fetch.py on 22 December 2026). A saved copy was opened from the Wayback Machine; the entry for the web.archive.org address says what it shows. Existing link, kept in the database. The old register page now answers not found; the register moved to the NESO data portal. No row for units 1-2, 3 or IC at this site was found there."
+    },
+    {
+      "url": "https://web.archive.org/web/20260103114948/https://www.emrdeliverybody.com/CM/Registers.aspx",
+      "used_for": [
+        "Fuel",
+        "Capacity (MW)",
+        "Status",
+        "Turbine/Engine Technology",
+        "Start year",
+        "Owner(s)"
+      ],
+      "outcome": "not relevant",
+      "note": "Saved copy of https://www.emrdeliverybody.com/CM/Registers.aspx. Saved copy of 3 January 2026 opened. It is the Electricity Market Reform portal register page with a notice about a sealed bid window. It lists no plant, so it shows none of the values this link was cited for."
+    }
+  ]
+}

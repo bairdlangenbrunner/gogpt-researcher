@@ -1,0 +1,84 @@
+{
+ "meta": {
+  "plant_id": "L100001004612",
+  "plant_name": "Bancroft power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T19:04:08-07:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001005414",
+   "unit_name": "IC1-5",
+   "findings": {},
+   "not_found": [
+    "Status Detail",
+    "Latitude",
+    "Longitude",
+    "Location accuracy"
+   ],
+   "notes": "No capacity auction entry was searched in a results document. Location could not be settled beyond approximate; see the question."
+  }
+ ],
+ "plant_findings": {
+  "City": {
+   "value": "Burnley",
+   "refs": [
+    "https://burnley.moderngov.co.uk/documents/s7636/17%200602%20Bancroft%20Road.pdf",
+    "https://www.google.com/maps/search/?api=1&query=53.80010,-2.21750"
+   ],
+   "verifications": [
+    {
+     "url": "https://burnley.moderngov.co.uk/documents/s7636/17%200602%20Bancroft%20Road.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "The Burnley Council planning report at https://burnley.moderngov.co.uk/documents/s7636/17%200602%20Bancroft%20Road.pdf is titled 'Land off Bancroft Road Burnley' for a gas fired reserve power station of up to 20MW. Its Background section says the site is on the south side of Bancroft Road.\n\nCity:\n- Burnley, from the report title and the council that issued it."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100001005414",
+   "concern_type": "location",
+   "question": "Is GEM's point for Bancroft inside the plot the planning report describes?",
+   "finding": "The Burnley Council report at https://burnley.moderngov.co.uk/documents/s7636/17%200602%20Bancroft%20Road.pdf places the plant on 0.23 hectares of vacant land on the south side of Bancroft Road, between Kavia Tooling and Lomax Offshore Couplings, next to woodland. GEM's point lies about 320 m east of Bancroft Road as geocoded and sits on an industrial building in satellite view.",
+   "recommendation": "Leave the point approximate. Ask the project manager to check the plot on the council's planning map for application APP/2016/0357, then set the point and mark it exact.",
+   "note": "Report: Background section, page 1. The Clarke Energy page at https://www.clarke-energy.com/2020/full-turnkey-20mw-peaking-plant-delivered-at-bancroft-generation-limited/ confirms 20 MWe, four J624 and one J616 engines, commissioned in 2019, in Lancashire, but gives no address.\n\nSearched:\n- Geocode of Bancroft Road gave 53.80002, -2.22212.\n- Satellite pictures at both points show an industrial estate and I could not see the small engine house with certainty. Imagery date is unknown.",
+   "refs": [
+    "https://burnley.moderngov.co.uk/documents/s7636/17%200602%20Bancroft%20Road.pdf",
+    "https://www.clarke-energy.com/2020/full-turnkey-20mw-peaking-plant-delivered-at-bancroft-generation-limited/"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://burnley.moderngov.co.uk/documents/s7636/17%200602%20Bancroft%20Road.pdf",
+   "used_for": [
+    "City",
+    "Location"
+   ],
+   "outcome": "verified",
+   "note": "Council report names the site."
+  },
+  {
+   "url": "https://www.clarke-energy.com/2020/full-turnkey-20mw-peaking-plant-delivered-at-bancroft-generation-limited/",
+   "used_for": [
+    "Location"
+   ],
+   "outcome": "verified",
+   "note": "No address, 2019 commissioning, Lancashire."
+  }
+ ]
+}

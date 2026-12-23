@@ -1,0 +1,101 @@
+{
+ "meta": {
+  "plant_id": "L100000406413",
+  "plant_name": "Exeter power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T21:15:34-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000406372",
+   "unit_name": "1",
+   "findings": {
+    "Start year": {
+     "value": "2000",
+     "refs": [
+      "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Register file, not text-matchable. Row read in the downloaded spreadsheet: Whitetower Energy Ltd, Exeter, Single cycle, CHP No, Natural Gas, 50 MW, EX28QN, Year Commissioned 2000."
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This answers the start year task and the database's validation report item for the undated operating step.\n\nStart year:\n- Open the table in https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx on the sheet '5.11 Full list' and find the row for Whitetower Energy Ltd, site Exeter. It reads: Technology Single cycle, CHP No, Primary Fuel Natural Gas, Installed Capacity 50 MW, postcode EX28QN, Year Commissioned 2000.\n- The same table lists the plant under the earlier operator name River Nene in the 2023 to 2025 editions, with the same year 2000.\n- The year is the government's own record, not a month. No month was found, so the milestone has no period.\n\nChecks made:\n- The environmental permit decision documents at https://assets.publishing.service.gov.uk/media/5a7fa325e5274a2e8ab4d617/Variation_Notice.pdf describe a Rolls-Royce Trent gas turbine of 120.2 MW thermal input but give no commissioning year.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2000,
+       "period": "",
+       "sources": [
+        "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx"
+       ],
+       "note": "The government power station table gives 2000 as the year commissioned.",
+       "period_note": "The table gives a year only. No month, quarter or half was found in the permit documents or the Capacity Market Register."
+      }
+     ]
+    },
+    "Status Detail": {
+     "value": "The Capacity Market Register lists an existing open cycle gas turbine at Marsh Green Industrial Park, Marsh Barton Trading Estate, Exeter, in auctions from 2017-18 to 2029-30. The newest row is unit group EXET29 in the 2029-30 four-year-ahead auction, with a connection capacity of 46.92 MW.",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This adds the Capacity Market entries to Status Detail. GEM's Status Detail is blank.\n\nCapacity Market:\n- Open the register file of 16 December 2026 at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and search the Location column for 'Marsh Green Industrial Park'. Rows with the description 'Existing OCGT.' use CMU IDs EXET24 to EXET29 and EXETR1 to EXETR3. The newest is EXET29 in the 2029-30 (T-4) auction, with a connection capacity of 46.92 MW and a derated capacity of 43.617 MW. Its grid reference SX 924 907 matches the DUKES grid reference SX 92470 90773.\n- The Capacity Market Register is the grid operator's list of units entered in the capacity auctions. A listing there is not by itself proof of an award, and it never changes the status. Its capacity figures are derated, so none is recorded as capacity."
+    }
+   },
+   "not_found": [],
+   "notes": "The start year comes from the government table. The table lists the plant under Whitetower Energy Ltd, while GEM's owner is Rockland Capital LP. Rockland Capital's own page at https://www.rocklandcapital.com/natural-gas-simple-cycle/ lists Exeter as acquired in April 2019 through Whitetower. Rockland's page agrees with GEM's owner (Rockland Capital LP), so no owner change is proposed."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "DUKES table 5.11 full list, Exeter row."
+  },
+  {
+   "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Capacity Market Register component file."
+  },
+  {
+   "url": "https://assets.publishing.service.gov.uk/media/5a7fa325e5274a2e8ab4d617/Variation_Notice.pdf",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "not relevant",
+   "note": "Permit variation notice for the Exeter open cycle gas turbine. Names a Rolls-Royce Trent turbine. No commissioning year."
+  }
+ ]
+}

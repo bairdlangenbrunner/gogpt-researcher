@@ -1,0 +1,133 @@
+{
+ "meta": {
+  "plant_id": "L100000400738",
+  "plant_name": "Coolkeeragh power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T19:07:47-07:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400738",
+   "unit_name": "1",
+   "findings": {
+    "Capacity (MW)": {
+     "value": "413.0",
+     "refs": [
+      "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Loaded with no expected text. I read the matching row in the downloaded file myself."
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "DUKES table 5.11, edition covering stations operating at the end of May 2026.\n\nWhere to find it:\n- Open the workbook at https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx, sheet '5.11 Full list'.\n- The row for Site Name 'CoolkeeraghESB C30' shows Type 'CCGT', Primary Fuel 'Natural Gas', InstalledCapacity (MW) 413, Year Commissioned 2004.\n- This agrees with GEM's 413 MW for the combined cycle unit."
+    },
+    "CHP": {
+     "value": "no",
+     "refs": [
+      "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Loaded with no expected text. I read the matching row in the downloaded file myself."
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "DUKES is the government's Digest of UK Energy Statistics, table 5.11, edition covering stations operating at the end of May 2026.\n\nWhere to find it:\n- Open the workbook at https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx and go to the sheet named '5.11 Full list'.\n- The row for Site Name 'CoolkeeraghESB C30' shows CHP 'No'.\n- The CHP column reads 'No', so the plant is not combined heat and power."
+    }
+   },
+   "not_found": [
+    "Status Detail"
+   ],
+   "notes": "I found no source for a Status Detail line. Northern Ireland plants are in the all-island Single Electricity Market auctions. I did not find a plant level award for Coolkeeragh in the sources I opened."
+  },
+  {
+   "gem_unit_id": "G100000412968",
+   "unit_name": "GT",
+   "findings": {
+    "Capacity (MW)": {
+     "value": "53.0",
+     "refs": [
+      "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Loaded with no expected text. I read the matching row in the downloaded file myself."
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "DUKES table 5.11, edition covering stations operating at the end of May 2026.\n\nWhere to find it:\n- Open the workbook at https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx, sheet '5.11 Full list'.\n- The row for Site Name 'CoolkeeraghESB GT8' shows Type 'Single cycle', Primary Fuel 'Diesel/Gas Oil', InstalledCapacity (MW) 53, Year Commissioned 1970.\n- GEM has 60 MW. The government list says 53 MW."
+    },
+    "CHP": {
+     "value": "no",
+     "refs": [
+      "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Loaded with no expected text. I read the matching row in the downloaded file myself."
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "DUKES is the government's Digest of UK Energy Statistics, table 5.11, edition covering stations operating at the end of May 2026.\n\nWhere to find it:\n- Open the workbook at https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx and go to the sheet named '5.11 Full list'.\n- The row for Site Name 'CoolkeeraghESB GT8' shows CHP 'No'.\n- The CHP column reads 'No', so the plant is not combined heat and power."
+    }
+   },
+   "not_found": [
+    "Status Detail"
+   ],
+   "notes": "The government list gives 53 MW for the oil fired gas turbine where GEM has 60 MW. A Status Detail line was not found."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+   "used_for": [
+    "Capacity (MW)",
+    "CHP"
+   ],
+   "outcome": "verified",
+   "note": "DUKES workbook read."
+  }
+ ],
+ "external_checks": [
+  {
+   "record": "UK-9-1",
+   "field": "Capacity (MW)",
+   "verdict": "gem_right",
+   "pattern": "split_or_combined",
+   "correct_gem_unit_id": "",
+   "reason": "The other database's 413 MW is the combined cycle unit alone, and GEM's 473 MW adds the oil fired gas turbine at the same plant, which the government list shows at 53 MW."
+  }
+ ]
+}

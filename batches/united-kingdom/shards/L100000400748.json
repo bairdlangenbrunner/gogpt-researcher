@@ -1,0 +1,192 @@
+{
+ "meta": {
+  "plant_id": "L100000400748",
+  "plant_name": "Glanford Brigg power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T19:10:12-07:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400748",
+   "unit_name": "GT1",
+   "findings": {},
+   "not_found": [
+    "Capacity (MW)"
+   ],
+   "notes": "Nothing to check on this unit except the dead capacity link. The Centrica release at https://www.centrica.com/media-centre/news/2025/powered-up-centrica-completes-transformation-of-brigg-energy-park/ confirms the old Brigg power station was decommissioned in 2020 but does not state 99 MW, so it cannot replace the dead Intergen link. No live source stating 99 MW was found within the search budget."
+  },
+  {
+   "gem_unit_id": "G100000412964",
+   "unit_name": "IC1-4, timepoint 1",
+   "findings": {},
+   "not_found": [
+    "Status",
+    "Status Detail",
+    "Conversion/replacement?"
+   ],
+   "notes": "No source gives a date for a mothballed step, and none shows these engines as out of service. The Centrica release at https://www.centrica.com/media-centre/news/2025/powered-up-centrica-completes-transformation-of-brigg-energy-park/ describes only two peaking plants at Brigg and 100MW of gas in total. See the question raised for this unit."
+  },
+  {
+   "gem_unit_id": "G100001030358",
+   "unit_name": "IC1-4, timepoint 2",
+   "findings": {},
+   "not_found": [
+    "Conversion/replacement?"
+   ],
+   "notes": "The 2025 Centrica release at https://www.centrica.com/media-centre/news/2025/powered-up-centrica-completes-transformation-of-brigg-energy-park/ does not describe a conversion, so no source was found for the existing conversion value."
+  },
+  {
+   "gem_unit_id": "G100001027990",
+   "unit_name": "IC5-8",
+   "findings": {
+    "Start year": {
+     "value": "2025",
+     "refs": [
+      "https://www.centrica.com/media-centre/news/2025/powered-up-centrica-completes-transformation-of-brigg-energy-park/",
+      "https://www.centrica.com/media-centre/news/2024/construction-under-way-at-brigg-energy-park/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.centrica.com/media-centre/news/2025/powered-up-centrica-completes-transformation-of-brigg-energy-park/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.centrica.com/media-centre/news/2024/construction-under-way-at-brigg-energy-park/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Start year for the Wärtsilä engine plant at Brigg.\n\nSource:\n- Open the Centrica press release dated 9 July 2025 at https://www.centrica.com/media-centre/news/2025/powered-up-centrica-completes-transformation-of-brigg-energy-park/ . The text says Centrica 'has transformed the site of an ageing power station in Lincolnshire' and that the former turbine hall is 'now home to a new 50MW peaking plant', the second peaking plant at Brigg, taking gas capacity to 100MW.\n- The earlier Centrica release at https://www.centrica.com/media-centre/news/2024/construction-under-way-at-brigg-energy-park/ said the plant would be fully operational in early 2025, so 2025 is the completion year.\n\nNot found:\n- The release gives July 2025 for completion but no exact commercial operation day."
+    }
+   },
+   "not_found": [],
+   "notes": "Start year 2025 is from the Centrica completion release of 9 July 2025."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000412964",
+   "concern_type": "Status",
+   "question": "Is IC1-4, timepoint 1 really mothballed, or the same engines as timepoint 2?",
+   "finding": "The 2018 Brigg peaking plant has four to five gas engines, and the 2025 Centrica release at https://www.centrica.com/media-centre/news/2025/powered-up-centrica-completes-transformation-of-brigg-energy-park/ says Brigg now has two peaking plants of 50MW each, 100MW of gas. Timepoint 1 and timepoint 2 both list four engines of 12.5 MW, so they look like one set of engines recorded twice, and no source shows them as mothballed.",
+   "recommendation": "Ask the project manager whether timepoint 1 should stay as a record of the earlier fuel state. If so, set it to retired with the date hydrogen blending began, otherwise leave it alone until a source dates the change.",
+   "note": "The 2018 start is from https://www.centricabusinesssolutions.com/us/news/work-start-new-gas-plant-brigg-power-station (a 50MW plant of reciprocating gas engines, operational winter 2018). I found no dated source for either a mothballed step or a conversion. The Beyond Fossil Fuels gasDB total of 100 MW matches the two peaking plants. GEM's 150 MW is the three 50 MW unit rows and also counts timepoint 1 and 2 as separate.",
+   "refs": [
+    "https://www.centrica.com/media-centre/news/2025/powered-up-centrica-completes-transformation-of-brigg-energy-park/",
+    "https://www.centricabusinesssolutions.com/us/news/work-start-new-gas-plant-brigg-power-station"
+   ],
+   "proposed_value": {}
+  },
+  {
+   "gem_unit_id": "G100000412964",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a dated mothballed step for IC1-4, timepoint 1?",
+   "finding": "I searched the Centrica press releases at https://www.centrica.com/media-centre/news/2025/powered-up-centrica-completes-transformation-of-brigg-energy-park/ and https://www.centrica.com/media-centre/news/2024/construction-under-way-at-brigg-energy-park/ and a web search for any mothballing or outage of these engines. None dates a mothballed step.",
+   "recommendation": "No dated source exists in what was searched. Leave Status Detail unchanged and ask the project manager whether the mothballed history step should be removed.",
+   "note": "Searched Centrica news pages, the Centrica Business Solutions release and general web results. No result mentions mothballing of the 2018 engines.",
+   "refs": [
+    "https://www.centrica.com/media-centre/news/2025/powered-up-centrica-completes-transformation-of-brigg-energy-park/",
+    "https://www.centrica.com/media-centre/news/2024/construction-under-way-at-brigg-energy-park/"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001030358",
+   "concern_type": "Conversion/replacement?",
+   "question": "Is there a document stating that timepoint 2 is a conversion?",
+   "finding": "None of the Centrica releases at https://www.centrica.com/media-centre/news/2025/powered-up-centrica-completes-transformation-of-brigg-energy-park/ or https://www.centrica.com/media-centre/news/2024/construction-under-way-at-brigg-energy-park/ calls the hydrogen blend trial a conversion or replacement.",
+   "recommendation": "Leave the value as it is and ask the project manager which document supported it.",
+   "note": "Searched the same Centrica pages and web results.",
+   "refs": [
+    "https://www.centrica.com/media-centre/news/2025/powered-up-centrica-completes-transformation-of-brigg-energy-park/",
+    "https://www.centrica.com/media-centre/news/2024/construction-under-way-at-brigg-energy-park/"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "external_checks": [
+  {
+   "record": "UK-63-1, UK-63-2",
+   "field": "Capacity (MW)",
+   "verdict": "other_right",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "Centrica says Brigg has 100MW of gas peaking plant and 150MW only with a 50MW battery, and GEM counts the same engines twice."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.centrica.com/media-centre/news/2025/powered-up-centrica-completes-transformation-of-brigg-energy-park/",
+   "used_for": [
+    "Start year",
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Completion release, 9 July 2025."
+  },
+  {
+   "url": "https://www.centrica.com/media-centre/news/2024/construction-under-way-at-brigg-energy-park/",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Engines arrived, fully operational early 2025."
+  },
+  {
+   "url": "https://www.centricabusinesssolutions.com/us/news/work-start-new-gas-plant-brigg-power-station",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "2018 plant of 50MW."
+  },
+  {
+   "url": "https://www.intergen.com/our-technologies/development-projects/gateway-energy-centre/",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "dead",
+   "note": "The live address is dead (checked with fetch.py on 22 December 2026). A saved copy was opened from the Wayback Machine; the entry for the web.archive.org address says what it shows."
+  },
+  {
+   "url": "https://www.powerengineeringint.com/gas-oil-fired/centrica-trials-hydrogen-at-uks-brigg-gas-fired-power-station/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "The live address now loads but shows the Enlit gas-fired articles hub, not the article. Read the saved copy of 24 July 2025 (see the web.archive.org entry)."
+  },
+  {
+   "url": "https://web.archive.org/web/20250724003513/https://www.powerengineeringint.com/gas-oil-fired/centrica-trials-hydrogen-at-uks-brigg-gas-fired-power-station/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy of the Power Engineering International article of 25 October 2022. It says Centrica Business Solutions and HiiROC would trial hydrogen in the existing 49 MW gas peaking plant at Brigg for 12 months, so the plant was operating then."
+  },
+  {
+   "url": "https://web.archive.org/web/20231203212410/https://www.intergen.com/our-technologies/development-projects/gateway-energy-centre/",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy of https://www.intergen.com/our-technologies/development-projects/gateway-energy-centre/. InterGen Gateway Energy Centre page, saved 3 December 2023, opened. It describes a different InterGen project and gives no 99 MW figure for the Brigg plant."
+  }
+ ]
+}

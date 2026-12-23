@@ -1,0 +1,209 @@
+{
+  "meta": {
+    "plant_id": "L100000400739",
+    "plant_name": "Corby power station",
+    "country": "United Kingdom",
+    "mode": "update",
+    "model": "sonnet",
+    "generated": "2026-12-21T19:10:00-05:00",
+    "done": true,
+    "urls_attempted": 4,
+    "urls_verified": 4
+  },
+  "units": [
+    {
+      "gem_unit_id": "G100000400739",
+      "unit_name": "1-1",
+      "findings": {},
+      "not_found": [
+        "Status (mothballed claim)",
+        "Equipment Manufacturer/Model"
+      ],
+      "notes": "Nothing to check on this unit beyond the Beyond Fossil Fuels comparison. The Capacity Market register file at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv lists the Corby combined cycle unit (component E_CORB-1) in auction rounds through 2026-27 and again in 2029-30 (CORB29, 401 MW connection capacity). Rows with a component named CORB29 or CRBY_1 show 401 and 407 MW. I found no document that says the unit is mothballed, so the status stays operating."
+    },
+    {
+      "gem_unit_id": "G100000406360",
+      "unit_name": "2-1",
+      "findings": {
+        "Capacity (MW)": {
+          "value": "330.0",
+          "refs": [
+            "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+          ],
+          "verifications": [
+            {
+              "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true
+            }
+          ],
+          "tier": "high",
+          "independent": false,
+          "note": "Capacity and technology:\n- Open the register file at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and find the rows with Component ID CORY-2 (2026-27 T-4 auction), CBRY-2 (2027-28 and 2028-29 T-4) and CRBY02 (2024-25 T-4).\n- The 2026-27 row for CORY-2 reads 'The CMU is a Open Cycle Gas Turbine (OCGT)', location 'Mitchell Road, Phoenix Parkway, Corby, Northamptonshire, NN17 5QT', Connection or DSR Capacity 330 and De Rated Capacity 314.094.\n- 330 MW is the connection capacity, which is the figure GEM already holds. The derated figure is not recorded as capacity."
+        },
+        "Turbine/Engine Technology": {
+          "value": "gas turbine",
+          "refs": [
+            "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+          ],
+          "verifications": [
+            {
+              "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true
+            }
+          ],
+          "tier": "high",
+          "independent": false,
+          "note": "The register rows for component CORY-2 describe the unit as an Open Cycle Gas Turbine at Mitchell Road, Phoenix Parkway, Corby. Open cycle gas turbine is recorded as gas turbine in GEM, which is what GEM already holds. Open https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and read the 'Description of CMU Components' column."
+        },
+        "Status Detail": {
+          "value": "December 2026: the Capacity Market register lists a 330 MW open cycle gas turbine at Corby (component CORY-2) in the 2026-27, 2027-28 and 2028-29 four-year-ahead auction rounds. A Capacity Market entry alone does not change the status.",
+          "refs": [
+            "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+          ],
+          "verifications": [
+            {
+              "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true
+            }
+          ],
+          "tier": "high",
+          "independent": false,
+          "note": "Status and Capacity Market:\n- Open the register file at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and find Component ID CORY-2 (2026-27 T-4), CBRY-2 (2027-28 T-4, 2028-29 T-4) at the Corby address.\n- The rows show 330 MW connection capacity and derated capacity of 314.094, 311.355 and 308.517 MW.\n- The register shows the unit takes part in auctions. It does not show a permit or construction, so the status stays pre-construction."
+        }
+      },
+      "not_found": [
+        "Start year",
+        "Equipment Manufacturer/Model",
+        "Latest Activity",
+        "Pre-construction date"
+      ],
+      "notes": "The register file lists this open cycle unit in several auction rounds. I did not find a start year, a turbine maker, a planning application or the date this unit reached pre-construction. The Planning Inspectorate project list had no match and the harvested permit index for the plant shows only the operating station's permit EPR/LP3833LM. Latest Activity is left alone because the register entries are recent."
+    }
+  ],
+  "plant_findings": {
+    "Owner(s)": {
+      "value": "TTEP CORBY POWER Ltd [100%]",
+      "refs": [
+        "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-LP3833LM"
+      ],
+      "verifications": [
+        {
+          "url": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-LP3833LM",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "medium",
+      "independent": false,
+      "note": "The Environment Agency public register entry at https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-LP3833LM names TTEP Corby Power Limited as the permit holder for Corby Power Station, Mitchell Road, Phoenix Parkway, Corby, NN17 5QT. The permit holder runs the site. It is consistent with the owner GEM holds but is not a statement of ownership. The older note in GEM says EP Holdings bought the plant. I could not open a document that states the owner after that purchase, so no change is proposed."
+    }
+  },
+  "qa": [
+    {
+      "gem_unit_id": "G100000406360",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a dated record of Corby unit 2-1 reaching pre-construction?",
+      "finding": "I searched the Capacity Market register, the Planning Inspectorate project list and the harvested permit index for Corby and found no planning application or consent for the 330 MW open cycle unit.",
+      "recommendation": "Leave the Status Detail undated for now and ask the project manager to look at the North Northamptonshire Council planning portal for an application on the Corby Power Station site.",
+      "note": "Places searched: https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv (Capacity Market register), the Planning Inspectorate national projects list (no match), and the Environment Agency public register entry at https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-LP3833LM which covers only the existing station.",
+      "refs": [
+        "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+        "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-LP3833LM"
+      ]
+    },
+    {
+      "gem_unit_id": "G100000400739",
+      "concern_type": "Owner(s)",
+      "question": "Who owns Corby power station now, TTEP Corby Power or EP UK Investments?",
+      "finding": "The existing GEM notes say EP Holdings bought the plant. The Environment Agency register still names TTEP Corby Power Limited as permit holder, and I found no closed sale document.",
+      "recommendation": "Leave the owner as it is until a closing announcement or Companies House record is found.",
+      "note": "The EP Holdings half-year 2025 presentation at https://www.epholding.cz/wp-content/uploads/eph_results_presentation_hy2025_vf-1.pdf loaded only through a saved copy and I did not find the Corby passage in it.",
+      "refs": [
+        "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-LP3833LM"
+      ]
+    }
+  ],
+  "external_checks": [
+    {
+      "record": "UK-7-1",
+      "field": "Status",
+      "verdict": "not_settled",
+      "pattern": "",
+      "correct_gem_unit_id": "",
+      "reason": "I found no document saying the unit is mothballed, and the Capacity Market register keeps listing it."
+    },
+    {
+      "record": "UK-7-1",
+      "field": "Turbine/Engine Technology",
+      "verdict": "other_right",
+      "pattern": "",
+      "correct_gem_unit_id": "",
+      "reason": "The Capacity Market register calls component E_CORB-1 a combined cycle gas turbine."
+    },
+    {
+      "record": "UK-7-4",
+      "field": "Start year",
+      "verdict": "not_settled",
+      "pattern": "",
+      "correct_gem_unit_id": "",
+      "reason": "The open cycle unit is still only listed in auctions and no document gives a start year."
+    }
+  ],
+  "entities": [],
+  "monitor": [],
+  "newunits": [],
+  "source_log": [
+    {
+      "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+      "used_for": [
+        "Capacity (MW)",
+        "Turbine/Engine Technology",
+        "Status Detail"
+      ],
+      "outcome": "verified",
+      "note": "Spreadsheet download read directly."
+    },
+    {
+      "url": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-LP3833LM",
+      "used_for": [
+        "Owner(s)"
+      ],
+      "outcome": "verified",
+      "note": "Permit holder TTEP Corby Power Limited."
+    },
+    {
+      "url": "https://www.epholding.cz/wp-content/uploads/eph_results_presentation_hy2025_vf-1.pdf",
+      "used_for": [
+        "Owner(s)"
+      ],
+      "outcome": "blocked",
+      "note": "Live page gave 403, the verifier passed through a saved copy, the Corby passage was not found in the text I read."
+    },
+    {
+      "url": "https://ember-climate.org/commentary/2021/02/15/drax-gas-dead/",
+      "used_for": [
+        "Status"
+      ],
+      "outcome": "dead",
+      "note": "The live page is gone. I read the Wayback Machine copy of 20 January 2022 (next entry). It is an Ember commentary on Drax and does not mention Corby, so it gives no Corby status. The register file entry replaces it."
+    },
+    {
+      "url": "https://web.archive.org/web/20220120090403/https://ember-climate.org/commentary/2021/02/15/drax-gas-dead/",
+      "used_for": [
+        "Status"
+      ],
+      "outcome": "not relevant",
+      "note": "Saved copy of the Ember commentary 'Drax gas dead' read on 20 January 2022. It is about Drax and does not name Corby, so it was not used for any Corby value."
+    }
+  ]
+}

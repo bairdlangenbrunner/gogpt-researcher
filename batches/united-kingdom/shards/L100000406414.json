@@ -1,0 +1,116 @@
+{
+ "meta": {
+  "plant_id": "L100000406414",
+  "plant_name": "Derby power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T12:30:00-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000406373",
+   "unit_name": "1",
+   "findings": {
+    "Start year": {
+     "value": "1997",
+     "refs": [
+      "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 1997,
+       "period": "",
+       "period_note": "DUKES gives only the year commissioned. No month was found in any source.",
+       "sources": [
+        "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx"
+       ],
+       "note": "DUKES 2026 table 5.11 lists year commissioned 1997"
+      }
+     ],
+     "note": "The government's Digest of UK Energy Statistics 2026, table 5.11, lists this plant as commissioned in 1997.\n\nWhere to find it:\n- Open https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx and go to the sheet \"5.11 Full list\".\n- The row reads: company Whitetower Energy Ltd, site name Derby, Single cycle, Natural Gas, 50 MW, postcode DE24 8YF, grid reference SK 36157 31974, year commissioned 1997.\n- The postcode and grid reference match the Sinfin site in the environmental permit notice at {P}, which says the gas turbine gives about 58 MW and the plant serves the Rolls Royce site at Sinfin.\n- DUKES shows 50 MW, while GEM holds 58 MW from the owner's website. The permit notice supports about 58 MW, so I left capacity alone.\n- A spreadsheet cannot be text-checked by the link checker. It loaded, and I read the row myself.\n- The month of commercial operation was not found."
+    },
+    "Status Detail": {
+     "value": "Operating as a gas turbine peaking plant that also supplies heat and power to the Rolls Royce site at Sinfin. The Digest of UK Energy Statistics 2026 lists the plant as commissioned in 1997.",
+     "refs": [
+      "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+      "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/896998/Variation_Notice_RP3936YG-V003.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      },
+      {
+       "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/896998/Variation_Notice_RP3936YG-V003.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "New line for the top of Status Detail. The permit variation notice at https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/896998/Variation_Notice_RP3936YG-V003.pdf says on its description page that the site 'has operated solely in OCGT mode since 2014 and currently operates as a peaking plant', limited to 1,500 hours a year. The 1997 date is from the DUKES 2026 sheet '5.11 Full list' at https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx."
+    }
+   },
+   "not_found": [],
+   "notes": "Start year 1997 from DUKES 2026. Capacity Market register component file of 16 December 2026 has one 2017-18 T-1 application row for CMU DERBY2 at Victory Road, Derby DE24 8BJ (grid reference SK 362 318) with no capacity or fuel filled in, so no award was confirmed and nothing was added about it."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+   "used_for": [
+    "Start year",
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Sheet 5.11 Full list, Derby row, year commissioned 1997."
+  },
+  {
+   "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/896998/Variation_Notice_RP3936YG-V003.pdf",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Existing location and CHP source; passes with Derby and 1996 (operator licence date). Describes peaking operation since 2014."
+  },
+  {
+   "url": "https://www.rocklandcapital.com/natural-gas-simple-cycle/",
+   "used_for": [
+    "Capacity"
+   ],
+   "outcome": "verified",
+   "note": "Read through fetch.py: 58 MW simple cycle, acquired April 2019. No start year."
+  },
+  {
+   "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+   "used_for": [
+    "Capacity auctions"
+   ],
+   "outcome": "verified",
+   "note": "Only one 2017-18 T-1 application row for DERBY2; no award shown."
+  }
+ ]
+}

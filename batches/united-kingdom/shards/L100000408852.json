@@ -1,0 +1,184 @@
+{
+ "meta": {
+  "plant_id": "L100000408852",
+  "plant_name": "Saltholme North power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T12:30:00-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000412952",
+   "unit_name": "IC1-4, timepoint 1",
+   "findings": {
+    "Capacity (MW)": {
+     "value": "50.4",
+     "refs": [
+      "https://stateraenergy.co.uk/projects/saltholme-north-power"
+     ],
+     "verifications": [
+      {
+       "url": "https://stateraenergy.co.uk/projects/saltholme-north-power",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Statera Energy project page at https://stateraenergy.co.uk/projects/saltholme-north-power says Saltholme North Power 'is comprised of 4 gas fired reciprocating engines and has a combined capacity 50MW' and 'Operational 2021'. GEM's 50.4 MW is the same figure to the decimal. The environmental permit decision document (https://assets.publishing.service.gov.uk/media/607947f68fa8f573570f6b1d/Decision_Document.pdf) gives only thermal input, 4 x 26 MW thermal, so it is not used for megawatts.\n\nThe two sites are separate plants. Each has its own permit and its own owning company, and the page for each lists 50MW."
+    },
+    "Status Detail": {
+     "value": "In the Capacity Market register, a capacity agreement for this plant (CAN-2023-SEL055-001, 47.481 MW derated) was awarded for the 2023/2024 delivery year. It does not change the status.",
+     "refs": [
+      "https://api.neso.energy/api/3/action/datastore_search?resource_id=25a5fa2e-873d-41c5-8aaf-fbc2b06d79e6&q=Saltholme"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/api/3/action/datastore_search?resource_id=25a5fa2e-873d-41c5-8aaf-fbc2b06d79e6&q=Saltholme",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open https://api.neso.energy/api/3/action/datastore_search?resource_id=25a5fa2e-873d-41c5-8aaf-fbc2b06d79e6&q=Saltholme and find the record with CMU ID SEL055, auction 2023-24 (T-4).\n\nWhat it shows:\n- 'CM Unit Name' is 'Saltholme North Power Limited 029', fuel Gas, technology Reciprocating engines.\n- 'Capacity Agreement Awarded' is Yes, 'Unique Agreement Identifier' CAN-2023-SEL055-001, issued 2020-04-17, valid for 2023/2024.\n- The register lists the applicant as Saltholme South Power Limited. That looks like an entry slip, because the unit name says North.\n- Earlier bids for this unit in 2020-21 and 2022-23 were not awarded.\n- I found no award for any later year.\n- Agreed capacity is derated and is not a capacity figure for GEM."
+    }
+   },
+   "not_found": [
+    "Conversion/replacement?"
+   ],
+   "notes": "I found no document saying this unit was converted from another fuel or replaced an earlier unit. The plant is a new build engine plant opened in 2021, so Conversion/replacement? stays blank."
+  }
+ ],
+ "plant_findings": {
+  "Latitude": {
+   "value": "54.60785",
+   "refs": [
+    "https://assets.publishing.service.gov.uk/media/607947f68fa8f573570f6b1d/Decision_Document.pdf",
+    "https://www.google.com/maps/search/?api=1&query=54.60785,-1.24355"
+   ],
+   "verifications": [
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/607947f68fa8f573570f6b1d/Decision_Document.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=54.60785,-1.24355",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "The decision document at https://assets.publishing.service.gov.uk/media/607947f68fa8f573570f6b1d/Decision_Document.pdf says in its summary 'the site is centred at National Grid Reference NZ 48981 23873'. The Environment Agency public register gives the same site as about 54.607621, -1.243224. Satellite imagery shows two engine halls with exhausts inside one fenced compound east of Cowpen Bewley Road. I place this plant at the northern hall, because the two permit grid references put North about 90 m north of South. The imagery date is unknown."
+  },
+  "Longitude": {
+   "value": "-1.24355",
+   "refs": [
+    "https://assets.publishing.service.gov.uk/media/607947f68fa8f573570f6b1d/Decision_Document.pdf",
+    "https://www.google.com/maps/search/?api=1&query=54.60785,-1.24355"
+   ],
+   "verifications": [
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/607947f68fa8f573570f6b1d/Decision_Document.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=54.60785,-1.24355",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "Same evidence as the latitude."
+  },
+  "Location accuracy": {
+   "value": "exact",
+   "refs": [
+    "https://assets.publishing.service.gov.uk/media/607947f68fa8f573570f6b1d/Decision_Document.pdf",
+    "https://www.google.com/maps/search/?api=1&query=54.60785,-1.24355"
+   ],
+   "verifications": [
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/607947f68fa8f573570f6b1d/Decision_Document.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=54.60785,-1.24355",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "The permit decision document gives the site's grid reference, and the engine hall footprint is visible in satellite imagery at that spot. That makes the point exact."
+  }
+ },
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://stateraenergy.co.uk/projects/saltholme-north-power",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Statera project page, 50MW, 4 gas engines, operational 2021."
+  },
+  {
+   "url": "https://assets.publishing.service.gov.uk/media/607947f68fa8f573570f6b1d/Decision_Document.pdf",
+   "used_for": [
+    "Latitude",
+    "Longitude",
+    "Location accuracy"
+   ],
+   "outcome": "verified",
+   "note": "Environment Agency decision document with site grid reference."
+  },
+  {
+   "url": "https://api.neso.energy/api/3/action/datastore_search?resource_id=25a5fa2e-873d-41c5-8aaf-fbc2b06d79e6&q=Saltholme",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Capacity Market register records."
+  },
+  {
+   "url": "https://www.google.com/maps/search/?api=1&query=54.60785,-1.24355",
+   "used_for": [
+    "Latitude",
+    "Longitude"
+   ],
+   "outcome": "verified",
+   "note": "Pin link."
+  }
+ ],
+ "location": {
+  "method": "imagery",
+  "location_route": "The permit decision document gives a grid reference and the satellite picture shows the engine hall there.",
+  "moved_m": 1890,
+  "control_points": [],
+  "fit_m": null,
+  "image": "work/sweep_united-kingdom/maps/L100000408852_1.png",
+  "needs_review": false,
+  "review_note": ""
+ }
+}

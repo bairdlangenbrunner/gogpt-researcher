@@ -1,0 +1,80 @@
+{
+ "meta": {
+  "plant_id": "L100000400763",
+  "plant_name": "Langage power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T19:14:00-07:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400763",
+   "unit_name": "1",
+   "findings": {
+    "Status Detail": {
+     "value": "Capacity Market: the plant holds a one year agreement in every delivery year from 2017-18 to 2028-29. The newest is CAN-2028-LAGA28-001, issued on 4 April 2025 for delivery year 2028-29, with 905 MW connection capacity. The one before it, CAN-2027-EPLAGA-001 for 2027-28, has 828.89 MW derated capacity.",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/25a5fa2e-873d-41c5-8aaf-fbc2b06d79e6/download/cmu_20261216.csv"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/25a5fa2e-873d-41c5-8aaf-fbc2b06d79e6/download/cmu_20261216.csv",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This is the Capacity Market record for the Langage combined cycle plant. The status stays operating.\n\nWhere to find it:\n- Open the register file at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/25a5fa2e-873d-41c5-8aaf-fbc2b06d79e6/download/cmu_20261216.csv and filter the column CMU ID for TLAGA1, TLAGA0, EPLAGA and LAGA28. The component name is T_LAGA-1 and the address is Holland Road, Plymouth, PL7 5AW.\n- Agreements exist for every delivery year from 2017-18 to 2028-29. Row EPLAGA for 2027-28 reads Unique Agreement Identifier CAN-2027-EPLAGA-001, issued 08/04/2024, connection capacity 905 and De Rated Capacity 828.89.\n- Row LAGA28 for 2028-29 reads CAN-2028-LAGA28-001, issued 04/04/2025, connection capacity 905. Its derated figure is blank in the file.\n\nRule applied:\n- The agreements are in derated MW. They go in Status Detail only and do not change status or capacity."
+    },
+    "CHP": {
+     "value": "no",
+     "refs": [
+      "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The government's Digest of UK Energy Statistics table 5.11, 2026 edition, at https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx , sheet '5.11 Full list', has a row for Site Name EP Langage Ltd, company EPUKi, Technology Fossil Fuel, Type CCGT, Primary Fuel Natural Gas, Installed Capacity 905, Postcode PL75AW, Year Commissioned 2010. The column CHP reads No. So the dataset says explicitly that this is not a combined heat and power plant, and the database value of no is right."
+    }
+   },
+   "not_found": [],
+   "notes": "The Capacity Market agreements and the source for the combined heat and power value are reported."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/25a5fa2e-873d-41c5-8aaf-fbc2b06d79e6/download/cmu_20261216.csv",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Capacity Market Unit register of 16 December 2026."
+  },
+  {
+   "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+   "used_for": [
+    "CHP"
+   ],
+   "outcome": "verified",
+   "note": "Digest table 5.11, row EP Langage Ltd, CHP column No."
+  }
+ ]
+}

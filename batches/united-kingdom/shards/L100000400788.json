@@ -1,0 +1,183 @@
+{
+ "meta": {
+  "plant_id": "L100000400788",
+  "plant_name": "Spalding power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T12:30:00-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400788",
+   "unit_name": "1",
+   "findings": {
+    "Capacity (MW)": {
+     "value": "950.0",
+     "refs": [
+      "https://www.intergen.com/our-assets/spalding/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.intergen.com/our-assets/spalding/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The operator's page for Spalding power station at https://www.intergen.com/our-assets/spalding/ shows Key facts 'Capacity (MW) 950'. The text says 'The site is currently able to export 950MW'. It also says the plant has gas turbines upgraded in 2018 by GE, so the 650 MW in the database is out of date. The 300 MW expansion has its own separate page and is not part of the 950 MW."
+    }
+   },
+   "not_found": [
+    "Status Detail"
+   ],
+   "notes": "The operator now states 950 MW for the combined cycle plant. The wording is export capacity, so a nameplate figure was not found."
+  },
+  {
+   "gem_unit_id": "G100000400789",
+   "unit_name": "2",
+   "findings": {
+    "Capacity (MW)": {
+     "value": "300.0",
+     "refs": [
+      "https://www.intergen.com/our-assets/spalding-energy-expansion/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.intergen.com/our-assets/spalding-energy-expansion/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The operator's page at https://www.intergen.com/our-assets/spalding-energy-expansion/ shows Key facts 'Capacity (MW) 300' and the text 'capable of producing 300MW'. This replaces the InterGen news link that no longer opens."
+    },
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.intergen.com/our-assets/spalding-energy-expansion/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.intergen.com/our-assets/spalding-energy-expansion/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The same page says the plant 'achieved commercial operations on 1 July 2019'. The status is unchanged. This replaces the dead news link.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2019,
+       "period": "July",
+       "sources": [
+        "https://www.intergen.com/our-assets/spalding-energy-expansion/"
+       ],
+       "note": "commercial operations achieved on 1 July 2019"
+      }
+     ]
+    },
+    "Start year": {
+     "value": "2019",
+     "refs": [
+      "https://www.intergen.com/our-assets/spalding-energy-expansion/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.intergen.com/our-assets/spalding-energy-expansion/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The same page gives 'Operational Since 2019' and commercial operation on 1 July 2019. This replaces the dead news link."
+    },
+    "Status Detail": {
+     "value": "1 July 2019: Spalding Energy Expansion reached commercial operation as an open cycle gas turbine plant. It holds a 15 year capacity agreement won in the T-4 auction of December 2016.",
+     "refs": [
+      "https://www.intergen.com/our-assets/spalding-energy-expansion/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.intergen.com/our-assets/spalding-energy-expansion/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The operator's page at https://www.intergen.com/our-assets/spalding-energy-expansion/ says the plant 'secured a 15 year capacity agreement in the T-4 December 2016 capacity auction'. The status is not changed by a capacity agreement. I did not find the Capacity Market Register entry itself."
+    }
+   },
+   "not_found": [
+    "Fuel replacement link (the operator page names a Siemens gas turbine but does not state the fuel)"
+   ],
+   "notes": "Single Siemens F class gas turbine in open cycle, 300 MW, operating since July 2019."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.intergen.com/our-assets/spalding/",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Operator page for the combined cycle plant."
+  },
+  {
+   "url": "https://www.intergen.com/our-assets/spalding-energy-expansion/",
+   "used_for": [
+    "Capacity (MW)",
+    "Status",
+    "Start year",
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Operator page for the expansion; replaces the dead news link."
+  },
+  {
+   "url": "http://www.intergen.com/news/InterGen-Achieves-Commercial-Operations-at-300-Megawatt-Spalding-Energy-Expansion",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "dead",
+   "note": "Gone on the operator site. Replaced by the asset page. No Wayback lookup done."
+  },
+  {
+   "url": "https://www.siemens-energy.com/global/en/offerings/power-generation/gas-turbines/sgt5-4000f.html",
+   "used_for": [
+    "Fuel"
+   ],
+   "outcome": "not relevant",
+   "note": "Not re-checked; fuel not changed."
+  }
+ ],
+ "external_checks": [
+  {
+   "record": "UK-39-1, UK-39-2",
+   "field": "Capacity (MW)",
+   "verdict": "other_right",
+   "pattern": "",
+   "correct_gem_unit_id": "G100000400788",
+   "reason": "The operator's own page gives 950 MW for the combined cycle plant, matching the gasDB total, so the GEM figure of 650 MW is too low."
+  }
+ ]
+}

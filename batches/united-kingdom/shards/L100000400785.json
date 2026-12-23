@@ -1,0 +1,90 @@
+{
+ "meta": {
+  "plant_id": "L100000400785",
+  "plant_name": "Shoreham power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T19:30:00-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400785",
+   "unit_name": "1",
+   "findings": {
+    "CHP": {
+     "value": "no",
+     "refs": [
+      "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Excel workbook read locally. DUKES 2026 sheet \"5.11 Full list\", row for company \"Vitol\", site \"Shoreham\", CCGT, CHP \"No\", 420 MW, Basin Road South area, BN41 1WF, commissioned 2000"
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The 2026 edition of the national energy statistics power station list (DUKES table 5.11) shows CHP as No for this station.\n\nCHP:\n- Open the workbook at https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx, sheet '5.11 Full list'.\n- Row: DUKES 2026 sheet \"5.11 Full list\", row for company \"Vitol\", site \"Shoreham\", CCGT, CHP \"No\", 420 MW, Basin Road South area, BN41 1WF, commissioned 2000.\n- This is the value already in the database, so the finding only adds the source."
+    },
+    "Status Detail": {
+     "value": "Shoreham holds Capacity Market agreements. The register of 16 December 2026 lists component E_SHOS-1 at Basin Road South, Portslade, BN41 1WF, in the 2029-30 four-year-ahead auction (application VP25SH, 460 MW connection capacity, no derated figure given) and in the 2028-29 auction (application VP24SP, 420 MW connection, 381.99 MW derated). The derated figures are not nameplate capacity.\n\nhttps://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "CSV read locally. the register's component file, rows for component ID E_SHOS-1 under auction names '2029-30 (T-4) Four Year Ahead Capacity Auction' and '2028-29 (T-4) Four Year Ahead Capacity Auction'"
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This adds the Capacity Market agreement to Status Detail as the rule for the United Kingdom asks. The status is not changed by it.\n\nWhere to find it:\n- Open the file at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and filter on the register's component file, rows for component ID E_SHOS-1 under auction names '2029-30 (T-4) Four Year Ahead Capacity Auction' and '2028-29 (T-4) Four Year Ahead Capacity Auction'.\n- The 2029-30 figure of 460 MW is a connection capacity and is higher than GEM's 420 MW nameplate. I did not change capacity because the register is not a nameplate source.\n- Agreements are in derated megawatts and are never recorded as capacity."
+    }
+   },
+   "not_found": [],
+   "notes": "CHP is confirmed as no and Status Detail carries the Capacity Market entry. Nothing else was asked for this unit."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+   "used_for": [
+    "CHP"
+   ],
+   "outcome": "verified",
+   "note": "Excel workbook downloaded and read; CHP column is No."
+  },
+  {
+   "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "CSV downloaded and read for Capacity Market rows."
+  },
+  {
+   "url": "https://www.emrdeliverybody.com/Capacity%20Markets%20Document%20Library/Capacity%20Market%20Register%202024-25%20(T-4)%20-%2013_04_2021.xlsx",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "not relevant",
+   "note": "Existing dead owner link. Owner was not in this batch's report fields, so no replacement was sought. The DUKES 2026 list names Vitol as company for Shoreham, which differs from GEM's VPI Power Ltd, and is left for the owner check."
+  }
+ ]
+}

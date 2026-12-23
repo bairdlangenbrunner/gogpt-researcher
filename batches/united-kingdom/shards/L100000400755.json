@@ -1,0 +1,362 @@
+{
+ "meta": {
+  "plant_id": "L100000400755",
+  "plant_name": "Keadby power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T13:00:00-05:00",
+  "done": true,
+  "urls_attempted": 13,
+  "urls_verified": 10
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400757",
+   "unit_name": "GT3",
+   "findings": {
+    "Status Detail": {
+     "value": "Capacity Market: the Keadby GT3 open cycle unit holds an agreement under unit KEAD28 for delivery year 2028-29, at 26.669 MW derated capacity. It is also listed for the 2029-30 four-year-ahead auction under KEAD29.",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+      "https://www.neso.energy/data-portal/capacity-market-register"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.neso.energy/data-portal/capacity-market-register",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Capacity Market component file dated 16 December 2026 (https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv) has a row in auction '2028-29 (T-4) Four Year Ahead Capacity Auction', CMU ID KEAD28, description 'Keadby GT3', De Rated Capacity 26.669. The register page is https://www.neso.energy/data-portal/capacity-market-register. Derated MW is not nameplate and is never recorded as capacity. Add the line at the top of the Status Detail box. The register row names the unit and the file loads. It is a spreadsheet, so the text was read from the downloaded file."
+    }
+   },
+   "not_found": [],
+   "notes": "Only the Capacity Market line is reported. Nothing else was checked, as the brief asked."
+  },
+  {
+   "gem_unit_id": "G100000400755",
+   "unit_name": "Unit 1",
+   "findings": {
+    "Status Detail": {
+     "value": "Capacity Market: the Keadby 1 combined cycle unit holds an agreement under unit KEAD28 for delivery year 2028-29, at 660.728 MW derated capacity. It is also listed for the 2029-30 four-year-ahead auction under KEAD29.",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+      "https://www.neso.energy/data-portal/capacity-market-register"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.neso.energy/data-portal/capacity-market-register",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The component file dated 16 December 2026 (https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv) has a row in auction '2028-29 (T-4) Four Year Ahead Capacity Auction', CMU ID KEAD28, description 'Keadby 1 CCGT', De Rated Capacity 660.728. Register page: https://www.neso.energy/data-portal/capacity-market-register. Derated MW is never recorded as capacity. Add at the top of the box."
+    },
+    "CHP": {
+     "value": "no",
+     "refs": [
+      "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The government's Digest of UK Energy Statistics table 5.11 workbook for 2026 (https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx), sheet '5.11 Full list', has the row: SSE Group, Keadby, CCGT, CHP 'No', Natural Gas, 732 MW, commissioned 1996. The file loads. The row was read from the downloaded workbook."
+    }
+   },
+   "not_found": [],
+   "notes": ""
+  },
+  {
+   "gem_unit_id": "G100000400756",
+   "unit_name": "Unit 2, timepoint 1",
+   "findings": {
+    "CHP": {
+     "value": "no",
+     "refs": [
+      "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The same workbook (https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx), sheet '5.11 Full list', has the row: SSE Group, Keadby 2, CCGT, CHP 'No', Natural Gas, 840 MW, commissioned 2023. The file loads. The row was read from the downloaded workbook."
+    }
+   },
+   "not_found": [
+    "Conversion/replacement?"
+   ],
+   "notes": "The name says timepoint, but no document read says this unit converted or replaced an older unit. See the question."
+  },
+  {
+   "gem_unit_id": "G100000406365",
+   "unit_name": "Unit 3",
+   "findings": {
+    "Status": {
+     "value": "pre-construction",
+     "refs": [
+      "https://www.gov.uk/government/news/keadby-3-carbon-capture-power-stationdevelopment-consent-decision-announced"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.gov.uk/government/news/keadby-3-carbon-capture-power-stationdevelopment-consent-decision-announced",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The government announcement of 7 December 2022 (https://www.gov.uk/government/news/keadby-3-carbon-capture-power-stationdevelopment-consent-decision-announced) says the application for Keadby 3 Carbon Capture Power Station was submitted on 01 June 2021 and granted development consent on 07 December 2022. A consent is a permit, so the status stays pre-construction until work starts. No start of work was found. This replaces the dead grid operator link.",
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2021,
+       "period": "June",
+       "sources": [
+        "https://www.gov.uk/government/news/keadby-3-carbon-capture-power-stationdevelopment-consent-decision-announced"
+       ],
+       "note": "the application for development consent was submitted on 01 June 2021"
+      }
+     ]
+    },
+    "Capacity (MW)": {
+     "value": "910.0",
+     "refs": [
+      "https://www.gov.uk/government/news/keadby-3-carbon-capture-power-stationdevelopment-consent-decision-announced"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.gov.uk/government/news/keadby-3-carbon-capture-power-stationdevelopment-consent-decision-announced",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The announcement (https://www.gov.uk/government/news/keadby-3-carbon-capture-power-stationdevelopment-consent-decision-announced), second paragraph, says 'up to 910 megawatts electrical output (gross)'."
+    },
+    "Turbine/Engine Technology": {
+     "value": "combined cycle",
+     "refs": [
+      "https://www.gov.uk/government/news/keadby-3-carbon-capture-power-stationdevelopment-consent-decision-announced"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.gov.uk/government/news/keadby-3-carbon-capture-power-stationdevelopment-consent-decision-announced",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The announcement (https://www.gov.uk/government/news/keadby-3-carbon-capture-power-stationdevelopment-consent-decision-announced) says the project is a 'combined cycle gas turbine (CCGT) power station'. No turbine maker was found."
+    },
+    "Status Detail": {
+     "value": "1 June 2021: the application for development consent for Keadby 3 Carbon Capture Power Station, a combined cycle plant of up to 910 MW with carbon capture, was submitted. 7 December 2022: development consent was granted. No start of construction has been reported.",
+     "refs": [
+      "https://www.gov.uk/government/news/keadby-3-carbon-capture-power-stationdevelopment-consent-decision-announced"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.gov.uk/government/news/keadby-3-carbon-capture-power-stationdevelopment-consent-decision-announced",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The announcement (https://www.gov.uk/government/news/keadby-3-carbon-capture-power-stationdevelopment-consent-decision-announced) gives both dates. Add this at the top of the existing text.",
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2021,
+       "period": "June",
+       "sources": [
+        "https://www.gov.uk/government/news/keadby-3-carbon-capture-power-stationdevelopment-consent-decision-announced"
+       ],
+       "note": "application submitted 01 June 2021"
+      }
+     ]
+    }
+   },
+   "not_found": [
+    "Start year (2027 could not be re-sourced)",
+    "Equipment Manufacturer/Model",
+    "Latest Activity"
+   ],
+   "notes": "The old 2027 start year could not be confirmed by any live page. The SSE Thermal project page says only that the plant could be the first with carbon capture 'by the mid-2020s'. Latest Activity is left alone because no clear date of the newest report was found."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000400756",
+   "concern_type": "Conversion/replacement?",
+   "question": "Is Keadby 2, timepoint 1 a conversion or replacement of an earlier unit?",
+   "finding": "No document read says it converted another unit. The Capacity Market file (https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv) lists it as a new single combined cycle gas turbine.",
+   "recommendation": "Leave Conversion/replacement? blank unless the project manager knows of an earlier unit it replaced, and consider renaming the unit without 'timepoint'.",
+   "note": "Keadby 1 and GT3 are still operating, so Keadby 2 does not replace them. The old coal-fired Keadby station closed earlier, but no source tying it to this unit was found.",
+   "refs": [
+    "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000406365",
+   "concern_type": "Start year",
+   "question": "Should Keadby 3's start year of 2027 be changed?",
+   "finding": "No live page found confirms 2027. The earlier grid operator source is dead and the SSE Thermal page (https://www.ssethermal.com/flexible-generation/development/keadby-3-carbon-capture/) gives only 'mid-2020s'.",
+   "recommendation": "Leave 2027 for now and ask the project manager to check the East Coast Cluster expansion outcome before changing it.",
+   "note": "Whether Keadby 3 entered the government's East Coast Cluster expansion was not found.",
+   "refs": [
+    "https://www.ssethermal.com/flexible-generation/development/keadby-3-carbon-capture/"
+   ],
+   "proposed_value": {}
+  },
+  {
+   "gem_unit_id": "G100000406365",
+   "concern_type": "Owner(s)",
+   "question": "Should Equinor be listed as an owner of Keadby 3 alongside SSE Thermal Generation Ltd?",
+   "finding": "The SSE Thermal page (https://www.ssethermal.com/flexible-generation/development/keadby-3-carbon-capture/) says 'SSE Thermal and Equinor are actively developing Keadby 3'. The consent applicant was Keadby Generation Limited (https://www.gov.uk/government/news/keadby-3-carbon-capture-power-stationdevelopment-consent-decision-announced).",
+   "recommendation": "Leave the owner as is and ask the project manager whether Equinor holds a share of five percent or more.",
+   "note": "No share split was found.",
+   "refs": [
+    "https://www.ssethermal.com/flexible-generation/development/keadby-3-carbon-capture/"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000400756",
+   "concern_type": "Capacity (MW)",
+   "question": "Is 893 MW right for Keadby 2, when the 2026 government table shows 840 MW?",
+   "finding": "The Digest of UK Energy Statistics 2026 (https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx) gives 840 MW installed for Keadby 2. GEM has 893 MW from SSE Thermal and Siemens Energy pages.",
+   "recommendation": "Leave 893 MW, which is the maker's gross figure, and ask the project manager if the installed 840 MW is preferred.",
+   "note": "Not changed because the brief did not ask for a capacity check on this unit.",
+   "refs": [
+    "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.gov.uk/government/news/keadby-3-carbon-capture-power-stationdevelopment-consent-decision-announced",
+   "used_for": [
+    "Status",
+    "Capacity (MW)",
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "government announcement"
+  },
+  {
+   "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Capacity Market register file"
+  },
+  {
+   "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+   "used_for": [
+    "CHP"
+   ],
+   "outcome": "verified",
+   "note": "DUKES table 5.11"
+  },
+  {
+   "url": "https://www.ssethermal.com/flexible-generation/construction/keadby-2/",
+   "used_for": [
+    "CCS attachment?"
+   ],
+   "outcome": "dead",
+   "note": "The old address is dead (404 or gone). Tried: the current address through the fetch ladder, then the Wayback Machine copy listed next in this log."
+  },
+  {
+   "url": "https://www.equinor.com/news/uk/landmark-power-ccs-project-in-humber-becomes-uk's-first-to-gain-planning-consent",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "failed",
+   "note": "page loads but does not show 2027"
+  },
+  {
+   "url": "https://dwdllp.com/projects/keadby3/",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "dead",
+   "note": "The old address is dead (404 or gone). Tried: the current address through the fetch ladder, then the Wayback Machine copy listed next in this log."
+  },
+  {
+   "url": "https://www.nationalgrideso.com/document/183631/download",
+   "used_for": [
+    "Status",
+    "Start year"
+   ],
+   "outcome": "dead",
+   "note": "The old address is dead (404 or gone). Tried: the current address through the fetch ladder, then the Wayback Machine copy listed next in this log."
+  },
+  {
+   "url": "https://web.archive.org/web/20230324184527/https://www.ssethermal.com/flexible-generation/construction/keadby-2/",
+   "used_for": [
+    "CCS attachment?"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy: the live page is 404. I read the Wayback Machine copy of 24 March 2023. It describes Keadby 2 as a new 893MW gas-fired power station under construction and says nothing about carbon capture on Keadby 2 (carbon capture appears only as a separate menu item for Keadby 3 and Peterhead), so it does not give a CCS attachment value."
+  },
+  {
+   "url": "https://web.archive.org/web/20221203163429/https://dwdllp.com/projects/keadby3/",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy: the live page is gone. I read the Wayback Machine copy of 3 December 2022. It says Keadby 3 will have an electrical output of up to 910MW, burn natural gas and be fitted with a carbon capture plant. It is a 2022 planning page, so it supports the 910 MW capacity figure for that date only."
+  },
+  {
+   "url": "https://web.archive.org/web/20240126062700/https://www.nationalgrideso.com/document/183631/download",
+   "used_for": [
+    "Status",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy: the live file is gone. I read the Wayback Machine copy of 26 January 2024. It is the National Grid connection register spreadsheet (project, customer, site, stage, MW). It lists Keadby rows, but it gives connection stage and MW, not a construction start, so it does not give the Status or Start year value by itself."
+  }
+ ]
+}

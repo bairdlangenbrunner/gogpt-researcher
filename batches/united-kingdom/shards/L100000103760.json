@@ -1,0 +1,205 @@
+{
+ "meta": {
+  "plant_id": "L100000103760",
+  "plant_name": "Ratcliffe power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T21:20:00-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000412953",
+   "unit_name": "GT1",
+   "findings": {
+    "Status Detail": {
+     "value": "Capacity Market agreements, Great Britain.\n\nThe two open cycle gas turbines at Ratcliffe, burning diesel, hold agreements in the Great Britain Capacity Market. This does not change the status.\n\nWhere to find it:\n- Open the register file at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and search the column Description of CMU Components for 'Ratcliffe'.\n- Units RTGT32 and RTGT34 in the 2028-29 four-year-ahead auction each show 16.145 MW connection capacity and 15.094 MW derated capacity. The description of RTGT32 reads 'Ratcliffe U2 OCGT fuelled on Diesel as defined by BS EN590'.\n- Earlier units RTGT02 and RTGT04, RTGT12 and RTGT14 and RTGT22 and RTGT24 appear in other auctions from 2022-23 to 2027-28.\n- Agreements are in derated megawatts, so none of these is entered as capacity.",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The register file was downloaded on 21 December 2026 and read row by row. The verifier only proved it loads; the rows were read in python."
+    },
+    "CCS attachment?": {
+     "value": "no",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The database has no source for the carbon capture value. No document says outright that there is none.\n\nWhere to find it:\n- Open the Capacity Market file at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and find unit RTGT32. Its description reads 'Ratcliffe U2 OCGT fuelled on Diesel as defined by BS EN590', and its class is Open Cycle Gas Turbine. A diesel open cycle turbine of this kind has no capture plant.\n- I searched the Environment Agency permit decision documents and the Digest of United Kingdom Energy Statistics list for any capture project at Ratcliffe and found none."
+    }
+   },
+   "not_found": [],
+   "notes": "Latitude, longitude and accuracy are reported once for the plant. See the question about whether the turbines still run."
+  }
+ ],
+ "plant_findings": {
+  "Latitude": {
+   "value": "52.8669450",
+   "refs": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-EP3133RZ",
+    "https://www.google.com/maps/search/?api=1&query=52.86695,-1.25663"
+   ],
+   "verifications": [
+    {
+     "url": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-EP3133RZ",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=52.86695,-1.25663",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "The database has no source for the location. This is a source for the point that is already there.\n\nWhere to find it:\n- Open the Environment Agency installation register page at https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-EP3133RZ. It is the permit for 'Ratcliffe-On-Soar Power Station', postcode NG11 0EE.\n- The register's point for the permit is 52.866031, -1.254259. GEM's point is 52.866945, -1.256635, about 190 metres to the west and north.\n- A satellite picture at the GEM point shows the boiler house, flue stacks and cooling towers of the power station, so the point is on the plant. The imagery date is unknown.\n- The pin link https://www.google.com/maps/search/?api=1&query=52.86695,-1.25663 opens the GEM point.\n- The two points differ, so the register does not state GEM's exact value. I left GEM's value as it stands."
+  },
+  "Longitude": {
+   "value": "-1.2566350",
+   "refs": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-EP3133RZ",
+    "https://www.google.com/maps/search/?api=1&query=52.86695,-1.25663"
+   ],
+   "verifications": [
+    {
+     "url": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-EP3133RZ",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=52.86695,-1.25663",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "The database has no source for the location. This is a source for the point that is already there.\n\nWhere to find it:\n- Open the Environment Agency installation register page at https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-EP3133RZ. It is the permit for 'Ratcliffe-On-Soar Power Station', postcode NG11 0EE.\n- The register's point for the permit is 52.866031, -1.254259. GEM's point is 52.866945, -1.256635, about 190 metres to the west and north.\n- A satellite picture at the GEM point shows the boiler house, flue stacks and cooling towers of the power station, so the point is on the plant. The imagery date is unknown.\n- The pin link https://www.google.com/maps/search/?api=1&query=52.86695,-1.25663 opens the GEM point.\n- The two points differ, so the register does not state GEM's exact value. I left GEM's value as it stands."
+  },
+  "Location accuracy": {
+   "value": "exact",
+   "refs": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-EP3133RZ",
+    "https://www.google.com/maps/search/?api=1&query=52.86695,-1.25663"
+   ],
+   "verifications": [
+    {
+     "url": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-EP3133RZ",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=52.86695,-1.25663",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "The database has no source for the location. This is a source for the point that is already there.\n\nWhere to find it:\n- Open the Environment Agency installation register page at https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-EP3133RZ. It is the permit for 'Ratcliffe-On-Soar Power Station', postcode NG11 0EE.\n- The register's point for the permit is 52.866031, -1.254259. GEM's point is 52.866945, -1.256635, about 190 metres to the west and north.\n- A satellite picture at the GEM point shows the boiler house, flue stacks and cooling towers of the power station, so the point is on the plant. The imagery date is unknown.\n- The pin link https://www.google.com/maps/search/?api=1&query=52.86695,-1.25663 opens the GEM point.\n- The two points differ, so the register does not state GEM's exact value. I left GEM's value as it stands."
+  }
+ },
+ "location": {
+  "method": "published",
+  "location_route": "The Environment Agency's public register lists the permit for Ratcliffe-On-Soar Power Station with a point within 190 metres of GEM's point, and satellite imagery shows the station's footprint at GEM's point.",
+  "moved_m": null,
+  "control_points": [],
+  "fit_m": null,
+  "image": "work/sweep_united-kingdom/maps/L100000103760_1.png",
+  "needs_review": false,
+  "review_note": ""
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100000412953",
+   "concern_type": "Status",
+   "question": "Do the Ratcliffe diesel gas turbines still operate?",
+   "finding": "The 2026 edition of the national power station list no longer shows the Ratcliffe open cycle turbines, which the 2025 edition showed at 34 MW. The grid operator's balancing unit list gives the two turbine units a generation capacity of 0 MW. Capacity Market agreements still exist through the 2028-29 delivery year.",
+   "recommendation": "Ask the project manager to check with Uniper whether the turbines were closed in 2025 or 2026. Leave the status as operating until a document says so.",
+   "note": "Where to look:\n- The Digest of United Kingdom Energy Statistics table 5.11 workbook at https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx has sheet 'DUKES 2025' with a row 'Uniper UK, Ratcliffe (OCGT), Single cycle, Diesel/Gas Oil, 34, 1967'. The sheet '5.11 Full list' for 2026 has no Ratcliffe row. This is not proof of closure, because small stations are sometimes left out.\n- The balancing unit list at https://data.elexon.co.uk/bmrs/api/v1/reference/bmunits/all has units T_RATSGT-2 and T_RATSGT-4 with generation capacity 0.000.\n- The register file at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv still lists units RTGT32 and RTGT34 for 2028-29.\n- I did not find a closure notice online.",
+   "refs": [
+    "https://data.elexon.co.uk/bmrs/api/v1/reference/bmunits/all",
+    "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+   "used_for": [
+    "Status Detail",
+    "CCS attachment?"
+   ],
+   "outcome": "verified",
+   "note": "Capacity Market register file."
+  },
+  {
+   "url": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-EP3133RZ",
+   "used_for": [
+    "Latitude",
+    "Longitude",
+    "Location accuracy"
+   ],
+   "outcome": "verified",
+   "note": "Environment Agency register page for the Ratcliffe-On-Soar permit."
+  },
+  {
+   "url": "https://www.google.com/maps/search/?api=1&query=52.86695,-1.25663",
+   "used_for": [
+    "Latitude",
+    "Longitude"
+   ],
+   "outcome": "verified",
+   "note": "Pin link for GEM's point."
+  },
+  {
+   "url": "https://data.elexon.co.uk/bmrs/api/v1/reference/bmunits/all",
+   "used_for": [
+    "qa"
+   ],
+   "outcome": "verified",
+   "note": "Elexon balancing unit list, read in python."
+  },
+  {
+   "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+   "used_for": [
+    "qa"
+   ],
+   "outcome": "verified",
+   "note": "DUKES 2026 workbook downloaded and read in python; Ratcliffe OCGT row only in the 2025 and 2024 sheets."
+  }
+ ]
+}

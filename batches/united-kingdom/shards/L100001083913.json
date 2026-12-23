@@ -1,0 +1,202 @@
+{
+ "meta": {
+  "plant_id": "L100001083913",
+  "plant_name": "VIRTUS LONDON14",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T19:17:03-07:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001095199",
+   "unit_name": "1",
+   "findings": {
+    "Status Detail": {
+     "value": "December 2026: The Environment Agency permit EPR/UP3624SW for the London 14 data centre in Hayes covers 16 standby gas oil generators, each 6.9 MWth, 110 MWth in total. The generators supply the site only if the grid fails.\n\nhttps://assets.publishing.service.gov.uk/media/67ceee211e2f37b1f3fd1401/Decision_Document_London_14_Data_Centre.pdf",
+     "refs": [
+      "https://assets.publishing.service.gov.uk/media/67ceee211e2f37b1f3fd1401/Decision_Document_London_14_Data_Centre.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://assets.publishing.service.gov.uk/media/67ceee211e2f37b1f3fd1401/Decision_Document_London_14_Data_Centre.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the Environment Agency decision document at https://assets.publishing.service.gov.uk/media/67ceee211e2f37b1f3fd1401/Decision_Document_London_14_Data_Centre.pdf. The first page says the permit is EPR/UP3624SW for London 14 Data Centre, operated by Virtus Holdco Limited, issued 04/03/2025. The summary reads \"16 x 6.9 MWth gas oil fuelled generators with an aggregated thermal input of 110 MWth\".\n\nFleet size and phases:\n- The permit has one phase of 16 generators. It gives thermal input only, so the 44 MW electrical figure stays an estimate.\n- I did not find a newer permit than EPR/UP3624SW/A001."
+    },
+    "Number Of Engines": {
+     "value": "16",
+     "refs": [
+      "https://assets.publishing.service.gov.uk/media/67ceee211e2f37b1f3fd1401/Decision_Document_London_14_Data_Centre.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://assets.publishing.service.gov.uk/media/67ceee211e2f37b1f3fd1401/Decision_Document_London_14_Data_Centre.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The decision document at https://assets.publishing.service.gov.uk/media/67ceee211e2f37b1f3fd1401/Decision_Document_London_14_Data_Centre.pdf says the permit authorises \"the operation of 16 standby gas oil fuelled generators serving a data centre\" (page 1 summary and the section on the standby power solution). That gives 16 engines.\n\nNot found:\n- The electrical size of each engine. The permit lists megawatts of thermal input only, so I did not propose a capacity per engine."
+    },
+    "Backup Power": {
+     "value": "yes",
+     "refs": [
+      "https://assets.publishing.service.gov.uk/media/67ceee211e2f37b1f3fd1401/Decision_Document_London_14_Data_Centre.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://assets.publishing.service.gov.uk/media/67ceee211e2f37b1f3fd1401/Decision_Document_London_14_Data_Centre.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The same decision document (https://assets.publishing.service.gov.uk/media/67ceee211e2f37b1f3fd1401/Decision_Document_London_14_Data_Centre.pdf) says the generators \"will provide electrical power to the data centre in the event of failure in the electrical grid supply\" and that the site normally runs on grid power. So they are backup, and Backup Power yes is correct."
+    }
+   },
+   "not_found": [
+    "Capacity Per Engine"
+   ],
+   "notes": "The permit confirms 16 standby generators. It gives no electrical rating, so capacity per engine and the 44 MW total could not be checked."
+  }
+ ],
+ "plant_findings": {
+  "Latitude": {
+   "value": "51.50495",
+   "refs": [
+    "https://assets.publishing.service.gov.uk/media/67ceee211e2f37b1f3fd1401/Decision_Document_London_14_Data_Centre.pdf",
+    "https://www.google.com/maps/search/?api=1&query=51.50495,-0.44467"
+   ],
+   "verifications": [
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/67ceee211e2f37b1f3fd1401/Decision_Document_London_14_Data_Centre.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=51.50495,-0.44467",
+     "ok": true,
+     "contains_value": true,
+     "name_found": false
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "The decision document at https://assets.publishing.service.gov.uk/media/67ceee211e2f37b1f3fd1401/Decision_Document_London_14_Data_Centre.pdf gives the site's national grid reference as TQ 08045 79594, in Hayes in the London Borough of Hillingdon. Its address on the permit is DC6, Unit D, Plot C, Prologis Park Heathrow, Stockley Road, Hayes, UB3 1QF.\n\nLocation:\n- The grid reference converts to about 51.50495, -0.44467. A satellite picture at that point shows a large warehouse with a row of generator enclosures along its west side.\n- GEM's old point 51.50590, -0.43440 is about 720 m to the east. The new point moves it more than 500 m and the government permit publishes the grid reference, so it is exact.\n- Imagery date is unknown."
+  },
+  "Longitude": {
+   "value": "-0.44467",
+   "refs": [
+    "https://assets.publishing.service.gov.uk/media/67ceee211e2f37b1f3fd1401/Decision_Document_London_14_Data_Centre.pdf",
+    "https://www.google.com/maps/search/?api=1&query=51.50495,-0.44467"
+   ],
+   "verifications": [
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/67ceee211e2f37b1f3fd1401/Decision_Document_London_14_Data_Centre.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=51.50495,-0.44467",
+     "ok": true,
+     "contains_value": true,
+     "name_found": false
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "The decision document at https://assets.publishing.service.gov.uk/media/67ceee211e2f37b1f3fd1401/Decision_Document_London_14_Data_Centre.pdf gives the site's national grid reference as TQ 08045 79594, in Hayes in the London Borough of Hillingdon. Its address on the permit is DC6, Unit D, Plot C, Prologis Park Heathrow, Stockley Road, Hayes, UB3 1QF.\n\nLocation:\n- The grid reference converts to about 51.50495, -0.44467. A satellite picture at that point shows a large warehouse with a row of generator enclosures along its west side.\n- GEM's old point 51.50590, -0.43440 is about 720 m to the east. The new point moves it more than 500 m and the government permit publishes the grid reference, so it is exact.\n- Imagery date is unknown."
+  },
+  "Location accuracy": {
+   "value": "exact",
+   "refs": [
+    "https://assets.publishing.service.gov.uk/media/67ceee211e2f37b1f3fd1401/Decision_Document_London_14_Data_Centre.pdf",
+    "https://www.google.com/maps/search/?api=1&query=51.50495,-0.44467"
+   ],
+   "verifications": [
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/67ceee211e2f37b1f3fd1401/Decision_Document_London_14_Data_Centre.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=51.50495,-0.44467",
+     "ok": true,
+     "contains_value": true,
+     "name_found": false
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "The decision document at https://assets.publishing.service.gov.uk/media/67ceee211e2f37b1f3fd1401/Decision_Document_London_14_Data_Centre.pdf gives the site's national grid reference as TQ 08045 79594, in Hayes in the London Borough of Hillingdon. Its address on the permit is DC6, Unit D, Plot C, Prologis Park Heathrow, Stockley Road, Hayes, UB3 1QF.\n\nLocation:\n- The grid reference converts to about 51.50495, -0.44467. A satellite picture at that point shows a large warehouse with a row of generator enclosures along its west side.\n- GEM's old point 51.50590, -0.43440 is about 720 m to the east. The new point moves it more than 500 m and the government permit publishes the grid reference, so it is exact.\n- Imagery date is unknown."
+  }
+ },
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://assets.publishing.service.gov.uk/media/67ceee211e2f37b1f3fd1401/Decision_Document_London_14_Data_Centre.pdf",
+   "used_for": [
+    "Status Detail",
+    "Number Of Engines",
+    "Backup Power",
+    "Latitude",
+    "Longitude",
+    "Location accuracy"
+   ],
+   "outcome": "verified",
+   "note": "Decision document for permit EPR/UP3624SW."
+  },
+  {
+   "url": "https://www.gov.uk/government/publications/ub3-1qf-virtus-holdco-limited-environmental-permit-issued-eprup3624swa001",
+   "used_for": [],
+   "outcome": "verified",
+   "note": "Permit publication page."
+  },
+  {
+   "url": "https://www.google.com/maps/search/?api=1&query=51.50495,-0.44467",
+   "used_for": [
+    "Latitude",
+    "Longitude"
+   ],
+   "outcome": "verified",
+   "note": "Pin link."
+  },
+  {
+   "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Searched for Virtus, Stockley, Hayes; no agreement for this site."
+  }
+ ],
+ "location": {
+  "method": "published",
+  "location_route": "The Environment Agency decision document publishes the site's national grid reference TQ 08045 79594, and satellite imagery shows a warehouse with generator enclosures there.",
+  "moved_m": 720,
+  "control_points": [],
+  "fit_m": null,
+  "image": "work/sweep_united-kingdom/maps/L100001083913_2.png",
+  "needs_review": false,
+  "review_note": ""
+ }
+}

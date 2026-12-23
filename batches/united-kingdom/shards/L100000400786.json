@@ -1,0 +1,126 @@
+{
+ "meta": {
+  "plant_id": "L100000400786",
+  "plant_name": "South Humber Bank power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T19:16:06-07:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400786",
+   "unit_name": "1",
+   "findings": {},
+   "not_found": [],
+   "notes": "Nothing to check in this brief. No Capacity Market agreement was searched for beyond the plant-level note."
+  },
+  {
+   "gem_unit_id": "G100000400787",
+   "unit_name": "2",
+   "findings": {},
+   "not_found": [],
+   "notes": "Nothing to check in this brief. No Capacity Market agreement was searched for beyond the plant-level note."
+  },
+  {
+   "gem_unit_id": "G100000413131",
+   "unit_name": "3",
+   "findings": {
+    "Status Detail": {
+     "value": "April 2024: no activity reported since the April 2022 Corrections Order for the development consent, so the unit is treated as shelved by inference. Sources: https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010107 and https://www.legislation.gov.uk/uksi/2021/1259/note/data.htm?view=plain",
+     "refs": [
+      "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010107",
+      "https://www.legislation.gov.uk/uksi/2021/1259/note/data.htm?view=plain"
+     ],
+     "verifications": [
+      {
+       "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010107",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.legislation.gov.uk/uksi/2021/1259/note/data.htm?view=plain",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [
+      {
+       "status": "shelved - inferred 2 y",
+       "year": 2024,
+       "period": "April",
+       "sources": [
+        "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010107"
+       ],
+       "note": "Latest activity was the Corrections Order of 5 April 2022; two years later is April 2024."
+      }
+     ],
+     "note": "This is the unit 3 step the validation report flagged. Unit 3 is the 95 MW refuse-derived fuel plant, the South Humber Bank Energy Centre. GEM shows its status as shelved by inference with no date.\n\nNewest activity found:\n- The Planning Inspectorate project page at https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010107 shows 'Latest update - 13 April 2022'. It says a Corrections Order for the South Humber Bank Energy Centre Order 2021 was published and 'came into force on 5 April 2022'.\n- The order itself, at https://www.legislation.gov.uk/uksi/2021/1259/note/data.htm?view=plain, says the energy centre has 'a gross generation capacity of up to 95 megawatts'. Development consent was granted on 10 November 2021.\n\nDate of the shelved step:\n- Two years after April 2022 is April 2024, so the inferred shelving step dates to April 2024.\n- I searched for newer activity, such as a construction start or a new permit, in trade press and on the Planning Inspectorate page, and found none after April 2022. The developer's own project page at https://shbenergycentre.co.uk/project-overview/ blocks automated access, so I could not read it.\n\nStatus Detail edit: add the new line above any existing text. It is a date-arithmetic conclusion, not a new report."
+    }
+   },
+   "not_found": [],
+   "notes": "Unit 3 is not in this plant's unit list in the brief but the validation task named it, so it is reported here."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000413131",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Should the shelved by inference step of unit 3 be dated April 2024?",
+   "finding": "Unit 3 is the 95 MW refuse-derived fuel plant, which is outside the oil and gas export, so I cannot stage an edit on it. I looked at the Planning Inspectorate project page: its latest update of 13 April 2022 reports the Corrections Order that came into force on 5 April 2022, and I found no later activity. Two years after that is April 2024, so the inferred shelving step dates to April 2024.",
+   "recommendation": "Add a milestone for the shelved by inference step dated April 2024, with the Planning Inspectorate page as the source. Type it in by hand on unit 3 and add a line to the top of Status Detail that says it is a date-arithmetic conclusion.",
+   "note": "Open https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010107 and find 'Latest update - 13 April 2022' and the line that the Corrections Order 'came into force on 5 April 2022'. I looked for newer activity in trade press and on that page and found none. The developer's page at https://shbenergycentre.co.uk/project-overview/ blocks automated access, so I could not read it.",
+   "refs": [
+    "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010107"
+   ],
+   "verifications": [
+    {
+     "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010107",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010107",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Latest update 13 April 2022."
+  },
+  {
+   "url": "https://www.legislation.gov.uk/uksi/2021/1259/note/data.htm?view=plain",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Order text, 95 MW."
+  },
+  {
+   "url": "https://shbenergycentre.co.uk/project-overview/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "blocked",
+   "note": "Cloudflare block on curl and on the real Chrome route in fetch.py. Not read."
+  }
+ ]
+}

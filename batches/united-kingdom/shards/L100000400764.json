@@ -1,0 +1,93 @@
+{
+ "meta": {
+  "plant_id": "L100000400764",
+  "plant_name": "Little Barford power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T19:13:19-07:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400764",
+   "unit_name": "1",
+   "findings": {
+    "Status Detail": {
+     "value": "The Capacity Market Register shows this unit's combined cycle block holds agreements in the four-year-ahead auctions for delivery years 2026-27, 2027-28, 2028-29 and 2029-30, with derated capacity of 685.05 MW, 655.903 MW, 651.319 MW and 650.174 MW before refurbishment. The 2029-30 agreement is for refurbishment. The register file is dated 16 December 2026.",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Capacity Market Register shows Little Barford has held agreements for its combined cycle block and for a distillate open cycle gas turbine, including four-year-ahead awards up to delivery year 2029-30.\n\nCapacity Market agreements:\n- Open the register component file dated 16 December 2026 at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and filter the column Description of CMU Components for 'Little Barford'.\n- Combined cycle block, 2026-27 T-4 auction, CMU LBAR22: Connection capacity 750, derated 685.05.\n- 2027-28 T-4, CMU LBAR23: 716.129 connection, 655.903 derated. 2028-29 T-4, CMU LBAR24: 716.129 connection, 651.319 derated.\n- 2029-30 T-4, CMU LBA25R: the description reads 'Gas Fired CCGT' and the connection capacity is 716.129 with pre-refurbishing derated capacity 650.174. This is a refurbishing agreement.\n- Agreements for the combined cycle block appear in every auction from 2017-18 to 2029-30.\n\nWhat it means:\n- Agreements are derated capacity and are not recorded as capacity. They do not change the status, which stays operating.\n- The 735 MW in GEM comes from the 2026 Digest of UK Energy Statistics, so it is unchanged."
+    },
+    "CHP": {
+     "value": "no",
+     "refs": [
+      "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The 2026 Digest of UK Energy Statistics says this plant is not a combined heat and power plant.\n\nWhere to find it:\n- Open the workbook at https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx and go to the sheet '5.11 Full list'.\n- The row with Company Name RWE Npower and Site Name Little Barford reads Technology Fossil Fuel, Type CCGT, CHP No, Primary Fuel Natural Gas, Installed Capacity 735, commissioned 1995.\n- The 2025, 2024 and earlier editions in the same workbook also show CHP No.\n- GEM's value is no, so it is unchanged."
+    }
+   },
+   "not_found": [],
+   "notes": "Capacity auction and CHP tasks done. CHP stays no, now with a source."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000400764",
+   "concern_type": "existence",
+   "question": "Should the 17 to 24 MW distillate open cycle turbine at Little Barford be added as a unit?",
+   "finding": "The Capacity Market Register lists a Little Barford open cycle gas turbine on distillate with 23.871 MW connection capacity (CMU LBAR24, component T_LBAR-1G). The 2026 Digest of UK Energy Statistics lists a separate row, 'Little Barford GT', single cycle, diesel or gas oil, 17 MW, commissioned 2006. GEM has only the combined cycle unit.",
+   "recommendation": "Check the Digest figure of 17 MW against the register figure of 23.871 MW. If the electrical capacity is 20 MW or more, add a new unit with fuel fossil liquids, technology gas turbine and start year 2006; if under 20 MW, leave it out.",
+   "note": "Register file: https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv, rows with Description of CMU Components 'Little Barford 1 OCGT . fuel type is distillate'. Digest workbook: https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx, sheet '5.11 Full list', row Little Barford GT. The two figures differ because the register gives connection capacity and the Digest gives installed capacity. I did not find a source that states the nameplate.",
+   "refs": [
+    "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+    "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "The Capacity Market Register component file dated 16 December 2026, downloaded with curl and read with python. Rows were found by plant name, postcode and grid reference."
+  },
+  {
+   "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+   "used_for": [
+    "CHP"
+   ],
+   "outcome": "verified",
+   "note": "The Digest of UK Energy Statistics table 5.11 workbook, downloaded and read with python. Loads with no expected text because it is an Excel file; the row was read directly."
+  }
+ ]
+}

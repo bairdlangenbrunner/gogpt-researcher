@@ -1,0 +1,114 @@
+{
+ "meta": {
+  "plant_id": "L100001005337",
+  "plant_name": "Fareham power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T19:09:19-07:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001006361",
+   "unit_name": "ICCC",
+   "findings": {
+    "Status Detail": {
+     "value": "Capacity Market register: Peak Gen Power Ltd's unit at Talbot Road, Fareham, PO15 5RY, took part in the 2017-18 one year ahead auction as capacity market unit PGPSOT.",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The National Energy System Operator's Capacity Market component file dated 16 December 2026 lists a Capacity Market entry at this site.\n\nWhere to find it:\n- Open https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and find the row with Component ID PGPSOT, Auction Name '2017-18 (T-1) One Year Ahead Capacity Auction'.\n- Its Location and Post Code column reads 'Talbot Road, Fareham, Hampshire, PO15 5RY'. The file gives no capacity or fuel for that row.\n\nWhy no status change:\n- Under the United Kingdom rule an agreement never changes status by itself. The file does not say whether this entry is the Fareham plant's own unit, so it is added as Status Detail only. The plant is already operating."
+    }
+   },
+   "not_found": [],
+   "notes": "Only the plant-wide tasks apply. No other unit fields were checked, as the brief says nothing to check."
+  }
+ ],
+ "plant_findings": {
+  "City": {
+   "value": "Fareham",
+   "refs": [
+    "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+    "https://www.google.com/maps/search/?api=1&query=50.85811,-1.24511"
+   ],
+   "verifications": [
+    {
+     "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "The Capacity Market component file (row PGPSOT, Location and Post Code column) puts the site at Talbot Road, Fareham, Hampshire, PO15 5RY. GEM's point is exact."
+  },
+  "Local area (taluk, county)": {
+   "value": "Titchfield Park",
+   "refs": [
+    "https://www.google.com/maps/search/?api=1&query=50.85811,-1.24511"
+   ],
+   "verifications": [],
+   "tier": "medium",
+   "independent": false,
+   "note": "A geocoding search for 'Talbot Road, Fareham PO15 5RY' returned 'Talbot Road, Titchfield Park, Titchfield, Fareham, Hampshire' at 50.85815, -1.24394, about 0.1 km from GEM's point. No planning document was opened, so this rests on the map name only."
+  },
+  "Major area (prefecture, district)": {
+   "value": "Hampshire",
+   "refs": [
+    "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+    "https://www.google.com/maps/search/?api=1&query=50.85811,-1.24511"
+   ],
+   "verifications": [
+    {
+     "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "The Capacity Market component file (row PGPSOT, Location and Post Code column) gives the county as Hampshire."
+  }
+ },
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+   "used_for": [
+    "Status Detail",
+    "City",
+    "Major area (prefecture, district)"
+   ],
+   "outcome": "verified",
+   "note": "Capacity Market component file of 16 December 2026, read with python."
+  },
+  {
+   "url": "https://www.nationalgrideso.com/document/183631/download",
+   "used_for": [
+    "Status",
+    "Fuel",
+    "Owner(s)"
+   ],
+   "outcome": "not relevant",
+   "note": "Existing link, listed in the brief as gone. Not retried; no replacement found within this task's budget."
+  }
+ ]
+}

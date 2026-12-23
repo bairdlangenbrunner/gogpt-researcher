@@ -1,0 +1,1169 @@
+{
+ "sources": {
+  "neso-tec-register": {
+   "status": "searched",
+   "how": "Downloaded tec-register-17-december-2026.csv (2,195 rows). Kept every row with a gas, oil, CHP, engine, thermal or hydrogen plant type (132 rows after dropping storage-only and demand-only rows). Matched each to the GEM export by project name, customer, connection site and MW against all 485 United Kingdom unit rows, then looked up the remaining rows in the capacity market, distribution and Elexon files and on the web.",
+   "found": "About 110 rows are already in GEM. 25 rows produced new plant records: Bute Hydrogen Projects 1 to 6 (renamed Haldane Energy Projects; very early grid entries, 2,400 to 4,800 MW each), Nursling Flexible Generation, Protos CCGT, Didcot High Impact Green Energy Hub (gas share unknown), Powersite at Drakelow, Severn Road Avonmouth, Fort Dunlop, Citigen Beech Street, JG Pears, Bispham, Middlewich and nine Conrad Energy gas engine sites listed under Viridis 178 Limited. Wilton CCGT Projects 1 and 2 are GEM's Tees Combined-Cycle Power Plant (question raised). Keadby North is probably Keadby Next Generation (question raised). Rows with a storage owner and a thermal type (Exeter, Fleet tertiary) name no fuel and are not a gas or oil plant.",
+   "read": [
+    "https://api.neso.energy/dataset/cbd45e54-e6e2-4a38-99f1-8de6fd96d7c1/resource/17becbab-e3e8-473f-b303-3806f43a6a10/download/tec-register-17-december-2026.csv"
+   ],
+   "date": "2026-12-21"
+  },
+  "capacity-auctions": {
+   "status": "searched",
+   "how": "Used component_20261216.csv (the newest component file, 51,663 rows; 2029-30 T-4 is the newest round) and the CMU file. Kept gas, diesel, distillate and oil components, converted each OS grid reference to a point, took the newest round per CMU, then matched to GEM by distance (3 km) and checked each unmatched or non-gas-matched site by reading its description. Several delivery years of one site are one plant, not several.",
+   "found": "351 CMUs of 20 MW or more connection capacity; 332 sit within 3 km of a GEM plant. 9 sites with no GEM plant became new plant records (Bury, Whitewall Road Rochester, Wingrave, Hereford, Chirk CHP, Wytch Farm, Caernarfon, Weston-super-Mare, Moreton-in-Marsh) and one under-threshold site (Fishcross, 19.9 MW) is a watch item. Most unmatched clusters are 16 MW or smaller power plants (Kiln, Wharf, Warrington and similar) that are under the 20 MW threshold. Drakelow and the Conrad fleet were also confirmed. Agreement summaries for GEM plants are in cm_gem_agreements.json (81 GEM plants near a gas CMU, 47 with a 2029-30 T-4 agreement) for the plant agents. No agreement is staged as a status.",
+   "read": [
+    "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+   ],
+   "date": "2026-12-21"
+  },
+  "dukes-5-11": {
+   "status": "searched",
+   "how": "Downloaded DUKES_5.11.xlsx (May 2026 edition), read sheet 5.11 Full list (69 fossil rows), matched each gas and oil station of 20 MW or more to GEM by name, site and postcode (the file's coordinates are postcode centroids, so distance alone is loose).",
+   "found": "62 stations of 20 MW or more; 61 are in GEM. The one with no GEM plant is SSE Group's Stornoway, 23 MW diesel (staged as a new plant). The file lists only major power producers, so small independent engine sites do not appear.",
+   "read": [
+    "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx"
+   ],
+   "date": "2026-12-21"
+  },
+  "dno-embedded-capacity": {
+   "status": "searched",
+   "how": "Read the two registers that download anonymously: National Grid Electricity Distribution (nged_ecr_dec_2026.csv, 7,495 rows) and Northern Powergrid (open data exports of parts 1 and 2, about 2,850 rows). Summed fossil gas and oil lines per row, kept rows of 20 MW or more, matched each to GEM by distance (3 km) and by the fuel of the GEM plant, and dropped plants GEM holds under another name (for example Saltholme North and South). Re-tried on 2026-12-22: SSEN's portal lists the files but every download needs a sign-in; the SP Energy Networks, UK Power Networks and Electricity North West data portals return a header row only and ForbiddenAccess on the records interface; their landing pages and the Electricity North West dataset field list were read.",
+   "found": "34 rows of 20 MW or more with no GEM plant; 33 became new plant records (the two Severn Road lines are joined into the TEC plant, Premier Way's two lines are one data centre backup plant, Aldbrough is a watch item). SSEN, SP Energy Networks, UK Power Networks and Electricity North West could not be read: see source_log.",
+   "read": [
+    "https://connecteddata.nationalgrid.co.uk/dataset/55621879-bd56-48d8-8179-36daa38ede99/resource/82a4ae83-77a3-4e7b-9060-8072ed96de9d/download/nged_ecr_dec_2026.csv",
+    "https://northernpowergrid.opendatasoft.com/api/explore/v2.1/catalog/datasets/embedded-capacity-register/exports/csv?delimiter=%2C&limit=-1",
+    "https://northernpowergrid.opendatasoft.com/api/explore/v2.1/catalog/datasets/embedded-capacity-register-part-2/exports/csv?delimiter=%2C&limit=-1"
+   ],
+   "date": "2026-12-21",
+   "human_wall": "A person must sign in to the SSEN data portal, the SP Energy Networks data portal, the UK Power Networks data portal and the Electricity North West data portal and download the embedded capacity register CSV, then place the files under work/sweep_united-kingdom/grid/dno/; no script signs in with a person's credentials."
+  },
+  "elexon-bm-units": {
+   "status": "searched",
+   "how": "Downloaded the open JSON list (3,182 balancing mechanism units), kept CCGT, OCGT and engine units of 1 MW or more and matched by unit name, lead party and capacity to the GEM plants.",
+   "found": "All CCGT and OCGT units match a GEM plant except Fort Dunlop (staged as a new plant) and Baglan Bay (GEM has it retired; question raised). Several units flagged OTHER with 20 MW or more are batteries or solar and are not part of this work. Drax's three start-up gas turbines and Grain's gas turbines are already in GEM.",
+   "read": [
+    "https://data.elexon.co.uk/bmrs/api/v1/reference/bmunits/all"
+   ],
+   "date": "2026-12-21"
+  },
+  "ofgem-licences": {
+   "status": "blocked",
+   "how": "Opened the Ofgem licences page and the public register app (epr.ofgem.gov.uk); read the app bundle to find its data service.",
+   "found": "Nothing read. The register data service needs a signed-in token. No licence check was made for any owner.",
+   "read": [
+    "https://www.ofgem.gov.uk/energy-regulation/how-we-regulate/energy-licences-and-guidance/licences-and-licence-conditions",
+    "https://epr.ofgem.gov.uk/"
+   ],
+   "date": "2026-12-21",
+   "human_wall": "A person must sign in to the Ofgem public register (epr.ofgem.gov.uk) and search each owner for a generation licence; no script signs in with a person's credentials. A missing licence proves nothing for plants under 100 MW.",
+   "access": "python scripts/fetch.py on epr.ofgem.gov.uk returned the page shell only; its data service answers only with a signed-in token, and the Wayback Machine lookup found snapshots of the licences page and the app shell but no licence data."
+  },
+  "pins-nsip": {
+   "status": "searched",
+   "how": "Read the whole Planning Inspectorate project list through the harvest of 21 Dec 2026 (scopes/united-kingdom/work/permits/_nsip_generating.md, 293 projects), then opened the project pages EN010054 (South Hook), EN010166 (Connah's Quay, with its all updates page) and looked up EN010103 (Net Zero Teesside). Read the South Hook Development Consent Order text on legislation.gov.uk (SI 2014/2846) and downloaded the decision letter (scanned, no text layer). Opened the section 35 documents on gov.uk for Questpit and Wapseys Wood, since data centres with gas stations now enter this regime.",
+   "found": "South Hook CHP is the only listed generating station with no GEM match besides North Lincolnshire Green Energy Park (waste). It was consented 23 October 2014 for 500 MWe, never built, plans cancelled in 2016 and the five-year start limit ended in October 2019, so it is not an add. Connah's Quay Low Carbon Power was withdrawn on 3 to 4 December 2026 (qa staged). No new gas generating station project page was found beyond those GEM already holds (Keadby, Stallingborough, Whitetail, Net Zero Teesside, Eggborough, Ferrybridge, North Killingholme). Questpit and SDC M40 data centre campuses have a section 35 direction and no project page yet.",
+   "read": [
+    "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010054",
+    "https://www.legislation.gov.uk/uksi/2014/2846/made",
+    "https://nsip-documents.planninginspectorate.gov.uk/published-documents/EN010054-001068-Decision Letter and Statement of Reason.pdf",
+    "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010166",
+    "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010166/project-updates",
+    "https://assets.publishing.service.gov.uk/media/6a2fcaea15f2a70fac7e5f54/260615_QuestPit_Data_Centre_Campus_s35_Direction.pdf",
+    "https://assets.publishing.service.gov.uk/media/6a2fc930c39255c595b5084f/Request_Statement_on_behalf_of_Questpit_Limited.pdf",
+    "https://assets.publishing.service.gov.uk/media/69b7eb62b84f01b2be53a27e/Section_35_Direction_Wapseys_Wood.pdf",
+    "https://assets.publishing.service.gov.uk/media/69b7ece3ba47c264e6c8cfba/Request_Document_-_SDC_M40_Campus_-_Section_35_Direction.pdf",
+    "scopes/united-kingdom/work/permits/_nsip_generating.md"
+   ],
+   "date": "2026-12-21"
+  },
+  "ecu-scotland": {
+   "status": "searched",
+   "how": "Opened the Energy Consents Unit case page ECU00003433 for Peterhead, read the harvest list scopes/united-kingdom/work/permits/_ecu_cases.md (every case the sweeps returned), and searched the web for new Scottish gas, oil or engine applications (section 36 and council) in 2026.",
+   "found": "Peterhead Low Carbon CCGT: Consented, determined 27 Oct 2026, up to 910 MW, SSE Thermal Generation (Scotland); GEM already has Peterhead unit 5 at 910 MW pre-construction, so only a Status Detail line is needed (updates_requests). No other new Scottish gas or oil station application was found.",
+   "read": [
+    "https://energyconsents.scot/ApplicationDetails.aspx?cr=ECU00003433",
+    "scopes/united-kingdom/work/permits/_ecu_cases.md"
+   ],
+   "date": "2026-12-21"
+  },
+  "wales-sip-pedw": {
+   "status": "searched",
+   "how": "Searched the press and Welsh Government publications for Curtis Hall (Cardiff, 49.9 MW gas turbines) and for new Welsh gas schemes; read the Cardiff Council public notice for application 26/00109/HYB and the Nova Media and Nation.Cymru reports on the Welsh Government holding directive (24 Aug 2026) and call-in (13 Nov 2026). The Planning and Environment Decisions Wales casework site (planningcasework.service.gov.wales) and the Cardiff council portal (cardiffidoxcloud.wales) are script-driven and were not read by me.",
+   "found": "Curtis Hall: gas turbines up to 49.9 MW and 40 backup diesel sets, staged as an add (pre-construction, decision now with Welsh ministers). The second 49.9 MW gas engine plant at Deeside Power Station (Flintshire, 11 engines) is staged as a new unit (announced). Connah's Quay Low Carbon was withdrawn (qa). No other new Welsh gas plant found; the new infrastructure consent regime started 15 December 2025.",
+   "read": [
+    "https://publicnoticeportal.uk/notice/planning/6a6b28c2c8b1cdc4b2279e0c",
+    "https://nation.cymru/news/data-centre-plans-put-on-hold-as-ministers-intervene/",
+    "https://novaramedia.com/?p=70713",
+    "https://www.datacenterdynamics.com/en/news/curtis-hall-proposes-temporary-499mw-gas-power-plant-for-cardiff-data-center-campus-report/",
+    "https://www.deeside.com/second-gas-peaking-plant-proposed-at-deeside-industrial-park-power-station/",
+    "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010166"
+   ],
+   "date": "2026-12-21"
+  },
+  "ni-planning": {
+   "status": "searched",
+   "how": "Opened the Northern Ireland Planning Portal (planningregister.planningsystemni.gov.uk), which loads only a script-driven app and no search results by plain request, and the Department for Infrastructure regionally significant and called-in page (no generating station listed in the text). Searched the press for gas or oil plants and data centre generators at Belfast, Coolkeeragh, Kilroot, Ballylumford, Seagoe and any data centre. The DAERA environmental information response on one NI data centre application (LA11/2023/1729/RM) turned up but says nothing about generators. Re-tried on 2026-12-22 in real Chrome: the register's data service (api-planningregister-planningportal.pr.tqinfra.co.uk/api/v1/applications) answers 200 but returned zero items for Kilroot, Ballylumford, Coolkeeragh, power station, data centre, Larne and Belfast; the filters the web page adds are unknown, so the result is not relied on.",
+   "found": "No new Northern Ireland gas or oil plant was found beyond what GEM holds (Kilroot 500 MW replacement announced, Seagoe announced, Belfast Harbour cancelled). A GlobalData profile still lists a 480 MW Belfast gas plant at the permitting stage, undated, which matches GEM's cancelled Belfast Harbour Estate record. The portal search form needs a person or a script run against its data call; it was not searched by name for each GEM plant.",
+   "read": [
+    "https://planningregister.planningsystemni.gov.uk/",
+    "https://www.infrastructure-ni.gov.uk/topics/regionally-significant-developments-and-called-applications",
+    "https://www.daera-ni.gov.uk/sites/default/files/2026-07/DAERA26-438%20%20EIR%20Response_Redacted.pdf"
+   ],
+   "date": "2026-12-21"
+  },
+  "semo-ni-auctions": {
+   "status": "searched",
+   "how": "Downloaded and read with pdftotext the SEMO and SONI final results reports for the 2029/2030 T-4 auction (5 May 2026) and the 2026/2027 T-1 auction (26 Aug 2026), took every row with locational area L1-1 Northern Ireland and matched each unit number to its generator name with the SEMO list of registered units (Qualified Units sheet and Registered Units sheet). Read the capacity market overview page: the next rounds are the 2030/2031 T-4 on 25 March 2027 and the 2027/2028 T-1 on 24 June 2027, so no round has been published since 26 Aug 2026.",
+   "found": "2029/2030 T-4 (all MW derated): Coolkeeragh CCGT (GU_500040, ESB) 315.373, five-year; Coolkeeragh GT8 (GU_500041) 44.68; Ballylumford B31 and B32 (GU_503720, GU_503730) 199.168 each; Ballylumford B10 (GU_503740) 82.277; Ballylumford GT1 and GT2 (GU_500283, 500284) 49.018 each; Kilroot GT3 and GT4 (GU_500820, 500821) 35.577 each; Kilroot GT1 and GT2 (GU_500824, 500825) 25.287 each; every Northern Ireland offer was awarded. New capacity in Northern Ireland is demand units, batteries and Lagan Energy (Lurgan) Ltd GU_504360 at 13.968 derated MW (gas turbine, well under 20 MW). 2026/2027 T-1: Coolkeeragh GT8 44.575 and Kilroot GT1 0.89 only. Sentences for Status Detail are in notes_for_merge. No status change is staged from an award.",
+   "read": [
+    "https://www.sem-o.com/sites/semo/files/2026-05/2029_2030%20T-4%20Final%20Capacity%20Auction%20Results%20Report%20FCAR2930T-4.pdf",
+    "https://www.sem-o.com/sites/semo/files/2026-08/Final%20Capacity%20Auction%20Results%20report%20FCAR2627T-1.pdf",
+    "https://www.sem-o.com/documents/general-publications/List-of-Registered-Units.xlsx",
+    "https://www.sem-o.com/markets/capacity-market-overview"
+   ],
+   "date": "2026-12-21"
+  },
+  "ccus-clusters": {
+   "status": "searched",
+   "how": "Read the project's own and trade reports for the three cluster gas plants (Net Zero Teesside on the East Coast Cluster, Connah's Quay on HyNet, Peterhead on the Acorn project): the NZT news page and Power Technology profile, the TLT infrastructure planning blog and Nation.Cymru on the 20 November 2026 HyNet list decision, and the Energy Consents Unit case. Checked GEM for Stallingborough (RWE, 900 MW, pre-construction), Keadby Next Generation and Whitetail.",
+   "found": "Net Zero Teesside is under construction (qa staged); Connah's Quay Low Carbon was dropped from the HyNet list and withdrawn (qa staged); Peterhead is consented, status unchanged. Viridor Runcorn CCUS is an energy from waste plant, outside GOGPT. RWE Stallingborough, Keadby Next Generation and Whitetail are already in GEM.",
+   "read": [
+    "https://www.netzeroteesside.co.uk/news/redcar-bulk-terminal-upgrade-drives-jobs-boost-as-first-nzt-power-equipment-arrives/",
+    "https://www.power-technology.com/projects/net-zero-teesside-nzt-project-uk/",
+    "https://www.theconstructionindex.co.uk/news/view/balfour-signs-833m-teesside-power-deal",
+    "https://www.tlt.com/insights-and-events/insight/infrastructure-planning-blog-80-two-disappearing-dcos-news-on-data-centres-a-dco-extension-and-a-jr-withdrawal",
+    "https://nation.cymru/news/8bn-low-carbon-power-station-plans-axed/",
+    "https://energyconsents.scot/ApplicationDetails.aspx?cr=ECU00003433"
+   ],
+   "date": "2026-12-21"
+  },
+  "operator-pages": {
+   "status": "searched",
+   "how": "Opened the project owners' own pages where they carry the evidence: Net Zero Teesside's news site, Uniper's statement as quoted by Nation.Cymru, SSE Thermal via the Energy Consents Unit, the National Gas and Quest Park developer statements as quoted in the request documents, and the Deeside Power engineer's consultant letter as reported by Deeside.com.",
+   "found": "Used for status of Net Zero Teesside and Connah's Quay and for Deeside's second plant. Operators other than these were left to the plant agents.",
+   "read": [
+    "https://www.netzeroteesside.co.uk/news/redcar-bulk-terminal-upgrade-drives-jobs-boost-as-first-nzt-power-equipment-arrives/",
+    "https://nation.cymru/news/8bn-low-carbon-power-station-plans-axed/",
+    "https://www.deeside.com/second-gas-peaking-plant-proposed-at-deeside-industrial-park-power-station/"
+   ],
+   "date": "2026-12-21"
+  },
+  "trade-press": {
+   "status": "searched",
+   "how": "Web searches in Data Center Dynamics, Nation.Cymru, Deeside.com, Brit Brief, Planning Geek, the Construction Index, Power Technology and the BBC File on 4 summary for 2025 to 2026 new gas and oil plants and data centre gas power. Searches for Current News, New Power and Energy Voice items on peakers returned nothing new beyond Deeside.",
+   "found": "Three new plants (Quest Park, Curtis Hall, Pinewood Nurseries), one new unit (Deeside), and status leads. Leads not staged: Thames Valley Park fuel cells (fuel cells, not engines or turbines), Skelton Grange Leeds (no gas plant found), Thorpe Marsh Green Energy Hub (GEM has it cancelled; no new gas plant found), Cheshire power station Ellesmere Port (already in GEM at 22.5 MW).",
+   "read": [
+    "https://www.datacenterdynamics.com/en/news/curtis-hall-proposes-temporary-499mw-gas-power-plant-for-cardiff-data-center-campus-report/",
+    "https://www.resultsense.com/news/2026-11-03-data-centres-gas-power-net-zero-file-on-4/",
+    "https://www.datacenterdynamics.com/en/news/five-data-centers-inquire-about-connecting-to-uk-gas-pipelines-report/",
+    "https://britbrief.co.uk/business/tech/gas-plant-plan-for-data-centre-near-hospital-sparks-objections.html",
+    "https://www.deeside.com/second-gas-peaking-plant-proposed-at-deeside-industrial-park-power-station/"
+   ],
+   "date": "2026-12-21"
+  },
+  "local-planning-records": {
+   "status": "searched",
+   "how": "Read the Northumberland Strategic Planning Committee report for QTS Cambois (24/04112/OUTES, 4 March 2025), the Cardiff Council notice for 26/00109/HYB, the Stoke Poges Parish Council notice for PL/26/06414/OA, and the Norfolk County Council discharge of conditions page for Trent Energy at Great Yarmouth. The Central Bedfordshire, Cardiff, Buckinghamshire, Flintshire and Wokingham council portals were not opened (script-driven or no answer).",
+   "found": "QTS Cambois matches GEM (see data centre answer). Trent Energy's Great Yarmouth Energy Park site 4B permit application is for a 0.4 MWth biodiesel generator, not an add. Crewe CHP (Centrica, permit issued 4 Dec 2026) is 2.2 MWth, under the threshold. Great Heck is an anaerobic digestion plant.",
+   "read": [
+    "https://northumberland.moderngov.co.uk/documents/s24991/2404112OUTES%20-%20Land%20At%20Former%20Power%20Station%20Site%20On%20Northern%20Side%20Of%20Cambois.pdf",
+    "https://publicnoticeportal.uk/notice/planning/6a6b28c2c8b1cdc4b2279e0c",
+    "https://www.stokepogesparishcouncil.gov.uk/announcement/outline-planning-application-for-land-at-pinewood-nurseries",
+    "https://eplanning.norfolk.gov.uk/Planning/Display/DIS/2024/0016",
+    "https://www.gov.uk/government/publications/cw1-6xq-centrica-business-solutions-generation-limited-environmental-permit-issued-epryp3524sra001",
+    "https://www.gov.uk/government/publications/nr30-3qp-trent-energy-limited-environmental-permit-application-advertisement-eprdp3923lya001"
+   ],
+   "date": "2026-12-21"
+  },
+  "captive-lng-sheet": {
+   "status": "searched",
+   "how": "The captive LNG workbook has no United Kingdom row. Settled each UK LNG terminal's on-site power from sources: South Hook (planning order and cancellation reports), Grain (Uniper and press on the Grain CHP and its heat link to the terminal) and Dragon (searches for permits and press on its on-site power).",
+   "found": "South Hook: a 500 MWe CHP was consented in 2014 but cancelled in 2016, nothing built, so no captive LNG plant. Grain: the Grain CHP plant (Uniper, units 6 to 8 in GEM, 3 x 455 MW) sends heat to the National Grid terminal but is a grid power station with its own GEM record, not a captive LNG plant; no separate terminal generator found. Dragon LNG: only a 10 MW solar farm and a wind turbine plan; no gas or oil generator found, and NRW's permit search found none.",
+   "read": [
+    "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010054",
+    "https://pembrokeshire-herald.com/24955/south-hook-power-plant-plans-cancelled/",
+    "https://www.power-technology.com/projects/isleofgrain/",
+    "https://www.industrialinfo.com/news/article/eon-uk-s-1275-mw-chp-plant-will-feed-heat-to-lng-terminal--112009",
+    "https://www.energytech.com/renewables/article/21261969/anesco-energizes-dragon-lngs-10-mw-solar-farm-in-uk"
+   ],
+   "date": "2026-12-21"
+  },
+  "niea-registers": {
+   "status": "blocked",
+   "how": "One attempt only: python scripts/fetch.py https://public-registers.daera-ni.gov.uk/ on 2026-12-21 returned status 000 and no body. The host is already recorded as not answering from outside the United Kingdom in scopes/united-kingdom/access_ledger.md; no retries.",
+   "found": "Nothing. Northern Ireland permits were covered through the operators' documents, the SEMO reports and the planning portal instead.",
+   "read": [
+    "https://public-registers.daera-ni.gov.uk/"
+   ],
+   "human_wall": "A person on a UK internet connection opens the register at public-registers.daera-ni.gov.uk and saves the entries for the Northern Ireland plants and any lead into scopes/united-kingdom/work/permits/niea/.",
+   "date": "2026-12-21",
+   "access": "python scripts/fetch.py https://public-registers.daera-ni.gov.uk/ returned status 000 with no body on every rung including real Chrome, and the Wayback Machine lookup for the exact address found one archived file and no archived register entries. The register cannot be reached from outside the United Kingdom."
+  },
+  "ea-public-register": {
+   "status": "searched",
+   "how": "Read the harvester output of the whole Environment Agency installations register (1,574 combustion permits on 2026-12-21): _ea_combustion.json, _unmatched.json (455 power-like permits that match no GEM plant) and _data_centers.json. For every data centre permit I opened the GOV.UK permit and decision documents (and for six older permits the GOV.UK content page listing the PDFs) with pdftotext and counted generators and thermal input. Checked each permit's grid point against GEM plants within 3 km. Compared the large (50 MW thermal or more) non-data-centre permits with GEM by name.",
+   "found": "40 data centre backup fleets were staged as new plants (thermal input only, so capacity is blank); permit holders already in GEM (Virtus Stockley Park and London 14, Knapton, Linmere Island, Slough London 12) were matched to their GEM plants. The harvester's Equinix Slough figure (41 generators, 190.1 MW) was wrong: the permit says 89 diesel generators and 495.5 MWth. Six sites the harvester marked 'no generators' (Santander Carlton Park, Interxion Brick Lane, Telehouse Docklands, Digital Realty Watford and Woking, Colt Welwyn) do list generators in their older permits and were added. Of the 455 power-like permits with no GEM plant, 86 sit within 3 km of a GEM plant and most large ones are GEM plants under another name (West Burton, Medway, Grain, Derwent, Enfield, Viking, Thetford, Elean, Glanford). The nuclear sites (Dungeness B, Heysham, Hinkley, Sizewell) are not gas or oil plants. About 180 small peaking, hospital and heat network permits give thermal input per engine and no electrical size; the capacity market, grid entry capacity and embedded capacity registers were the size test and the sites those list at 20 MW or more were staged by the grid sweep. Industrial and airport energy centres with a permit but no electrical size online (Heathrow, Gatwick, Leeds Equans, Greenwich London Underground, Kings Yard, D200, Roosecote) have no public size in the permit; the Heathrow and Greenwich permits are the ones to look at first in the next batch. West Burton's point in GEM is about 24 km from the permit's grid reference: the location step should recheck it.",
+   "read": [
+    "scopes/united-kingdom/work/permits/_ea_combustion.json",
+    "scopes/united-kingdom/work/permits/_unmatched.json",
+    "scopes/united-kingdom/work/permits/_data_centers.json",
+    "work/sweep_united-kingdom/dc/",
+    "work/sweep_united-kingdom/dc6/"
+   ],
+   "date": "2026-12-21"
+  },
+  "ea-govuk-notices": {
+   "status": "searched",
+   "how": "Read scopes/united-kingdom/work/permits/_notices.md and _unmatched.json notices (60 notices); searched the GOV.UK search API and content API for the permit numbers of the 11 data centre sites the harvester listed with no document (Amazon Bracknell, Hemel Hempstead Maylands Avenue, Hayes Silverdale and Didcot Purchas Road, Digital Realty Chessington, Equinix Manchester, Salford, Trafford and Slough LD13x, CyrusOne London 3, SF LHR); opened the SF LHR application notice.",
+   "found": "Only the SF LHR LON1 application notice (11 units, 5 existing, 6 new engines, December 2025) turned up and it was staged. The other ten permits have no published document: the Environment Agency holds their application files. A permit-holder and fleet size request to the Environment Agency (environmental permitting enquiries) is the way to get them.",
+   "read": [
+    "scopes/united-kingdom/work/permits/_notices.md",
+    "https://www.gov.uk/api/search.json",
+    "https://www.gov.uk/api/content/government/publications/tw14-8rs-sf-lhr-ltd-environmental-permit-application-advertisement-eprzp3321sha001"
+   ],
+   "date": "2026-12-21"
+  },
+  "sepa-register": {
+   "status": "searched",
+   "how": "Read scopes/united-kingdom/work/permits/_sepa.md and the 68 Scottish power-like authorisations in _unmatched.json (2,242 Industrial Activities authorisations were pulled by the harvester). Looked for gas, oil, engine and data centre holders; matched points to GEM plants.",
+   "found": "The Scottish authorisations that look like power plants are batteries, solar, wind and heat sites. Nothing gas or oil of 20 MW or more without a GEM plant turned up except Stornoway (SSE diesel, staged by the grid sweep from DUKES; two SEPA sites near Stornoway need checking). Peterhead and Fishcross are covered elsewhere (Peterhead is in GEM; Fishcross is a watch item at 19.9 MW).",
+   "read": [
+    "scopes/united-kingdom/work/permits/_sepa.md",
+    "scopes/united-kingdom/work/permits/_unmatched.json"
+   ],
+   "date": "2026-12-21"
+  },
+  "nrw-register": {
+   "status": "searched",
+   "how": "Read scopes/united-kingdom/work/permits/_nrw.md, the Welsh plant indexes and the NRW sweep hits in _unmatched.json (the harvester searches the register by name and place for every Welsh GEM plant and for power and data centre wording).",
+   "found": "No Welsh gas or oil site of 20 MW or more without a GEM plant came out of the register. The Welsh adds in this batch come from the capacity market and embedded capacity registers (Larigan Pontyclun, Traston Road Newport, Newport Crumlin, Afan Way, Rassau, Chirk, Caernarfon) and from the Curtis Hall planning record in Cardiff.",
+   "read": [
+    "scopes/united-kingdom/work/permits/_nrw.md",
+    "scopes/united-kingdom/work/permits/_unmatched.json"
+   ],
+   "date": "2026-12-21"
+  },
+  "national-plans": {
+   "status": "searched",
+   "how": "Read the text of all eight plans downloaded by irp_plans.py (scopes/united-kingdom/work/irp/*/): NESO Clean Power 2030 advice, Future Energy Scenarios 2025 and Ten Year Outlook 2026, Electricity Ten Year Statement 2025, DESNZ Clean Power 2030 Action Plan, DESNZ Statutory Security of Supply Report 2026, the Scottish Climate Change Plan 2026 to 2040 and draft Energy Strategy, SONI All-Island Resource Adequacy Assessment 2026 to 2035 and the Northern Ireland Energy Strategy review. Searched each for named gas and oil plants and gas capacity figures.",
+   "found": "The plans name very few sites: Net Zero Teesside (742 MWe gas with carbon capture), Peterhead (910 MW low carbon gas) and the Northern Ireland units Kilroot and Coolkeeragh; all are in GEM. The rest are national totals (about 35 GW of unabated gas kept as standby in 2030, up to 2.7 GW of hydrogen or gas with carbon capture). No named gas project is missing from GEM. See irp_plans for each plan.",
+   "read": [
+    "scopes/united-kingdom/work/irp/"
+   ],
+   "date": "2026-12-21"
+  },
+  "possible-updates-sheet": {
+   "status": "searched",
+   "how": "Read the two United Kingdom rows of the possible updates sheet as carried into batches/united-kingdom/scope_leads.md (read from the sheet on 2026-12-21): the data centres asking to connect to gas pipelines (row of 25 August 2025) and the QTS Cambois diesel fleet (row of 17 September 2025). The Linmere Island validation error was handled with them.",
+   "found": "Both rows answered: the five enquirers were never named, but four plans have since become public (Quest Park, Curtis Hall and Pinewood Nurseries staged, Wapseys Wood already in GEM); QTS Cambois matches the planning report. See external_followup and data_centers.",
+   "read": [
+    "batches/united-kingdom/scope_leads.md"
+   ],
+   "date": "2026-12-21"
+  },
+  "bff-comparison": {
+   "status": "searched",
+   "how": "Read work/external_bff_united-kingdom.md and .json (35 plants, 57 points, 2 new-plant leads from the Beyond Fossil Fuels file of 2026-10-26). Both new-plant leads were checked against the export, with the Energyst article and Wikipedia as the public sources for Ashford and a search for Gibraltar's Rock. The Beyond Fossil Fuels database is never cited.",
+   "found": "UK-133 Ashford is a real, separate 21 MW gas engine plant next to Damhead Creek and is staged as a new plant. UK-62 Gibraltar's Rock is in Gibraltar, a British Overseas Territory outside the UK, so it is not a United Kingdom plant. The 57 point comparisons on existing plants went to the plant agents.",
+   "read": [
+    "work/external_bff_united-kingdom.md",
+    "work/external_bff_united-kingdom.json"
+   ],
+   "date": "2026-12-21"
+  },
+  "data-centers": {
+   "status": "searched",
+   "how": "Answered every site in scopes/united-kingdom/work/permits/_data_centers.json (63 sites) under data_centers, from the permit and decision documents (see ea-public-register). Searched the trade press and the AI growth zone announcements for gas plants beside campuses: Quest Park, Curtis Hall, Pinewood Nurseries and Wapseys Wood.",
+   "found": "40 new data centre plants staged from Environment Agency permits, 3 gas plants beside campuses staged (Quest Park, Curtis Hall, Pinewood Nurseries), Premier Way data centre backup (Normanton) staged by the grid sweep, 8 sites already in GEM, and 11 sites with permit numbers but no published document answered as nothing found. The scope-wide search did not reach the 62 flagged telephone exchange and office permits the harvester lists under unread sites; none names a data centre generator fleet in its permit title.",
+   "read": [
+    "scopes/united-kingdom/work/permits/_data_centers.json",
+    "scopes/united-kingdom/work/permits/_data_centers.md",
+    "batches/united-kingdom/briefs/_data_centers.md"
+   ],
+   "date": "2026-12-21"
+  }
+ },
+ "external_followup": {
+  "possible-updates:uk-five-data-centres-gas-pipelines": {
+   "decision": "answered",
+   "evidence": "The FT and Data Center Dynamics (26 Aug 2025) did not name the five projects. Since then four south of England and Wales plans that weigh on-site gas have become public: Quest Park (Bedfordshire, planned 1 GW), Wapseys Wood (Buckinghamshire, 270 to 350 MW), Pinewood Nurseries Stoke Poges (11 gas engines, 49.5 MW) and Curtis Hall (Cardiff, 49.9 MW). Wapseys Wood is already in GEM; the other three are staged as adds. Thames Valley Park, Reading (fuel cells) is not in scope. A fifth project is not identified; the BBC counted four."
+  },
+  "bbc-four-data-centre-gas-plans": {
+   "decision": "answered",
+   "evidence": "Acre Slough (Pinewood Nurseries) staged; Wapseys Wood in GEM (L100001083610); Curtis Hall staged; Quest Park staged."
+  },
+  "bff:UK-133": {
+   "decision": "add",
+   "record_id": "Ashford Peaking power station",
+   "evidence": "Ashford Power Limited's 21 MW gas engine peaking plant on the Kingsnorth Industrial Estate, Hoo St Werburgh (The Energyst, 19 January 2017: 21 MW of natural gas reciprocating engines with a capacity market agreement; Wikipedia: 14 engine sets of 1.5 MW commissioned in May 2018). GEM's Damhead Creek (L100000400742) is 0.28 km away but holds the 805 MW combined cycle and two 900 MW planned units, so this is a separate plant and is staged as a new one. Only the BFF ID UK-133 goes on it."
+  },
+  "bff:UK-62": {
+   "decision": "out_of_scope",
+   "evidence": "Gibraltar's Rock is in Gibraltar, a British Overseas Territory and not part of the United Kingdom (FCDO travel advice page for Gibraltar, https://www.gov.uk/foreign-travel-advice/gibraltar). GEM has no Gibraltar plant in the United Kingdom export, so it is a handoff for whoever covers Gibraltar and is not added here."
+  }
+ },
+ "data_centers": {
+  "ntt-global-data-centers-barking-and-dagenham": {
+   "decision": "add",
+   "record_id": "united-kingdom:new:ntt-dagenham-data-center-power-station",
+   "note": "Environment Agency permit EPR/CP3902LV: 52 generators, 335.15 MWth in all. The 2021 permit covered 42 generators of 4.1 MWth; the December 2024 variation lifts the site to 52 generators and 335.15 MWth. The permit says generators are installed in step with customer demand, so some may already stand on site."
+  },
+  "pdcg-group-services-limi-brent": {
+   "decision": "add",
+   "record_id": "united-kingdom:new:pdcg-staples-corner-data-center-power-station",
+   "note": "Environment Agency permit EPR/QP3706LH: 56 generators of 7.31 MWth, 409.36 MWth in all. The 2022 permit covered 16 generators of 7.31 MWth (117 MWth); the May 2025 variation adds 40 more. Whether any are built is not stated."
+  },
+  "amazon-buckinghamshire": {
+   "decision": "add",
+   "record_id": "united-kingdom:new:amazon-iver-data-center-power-station",
+   "note": "Environment Agency permit EPR/MP3824MG: 38 generators, about 280 MWth in all. Permit issued 3 December 2026 for a site that will comprise 38 generators (36 of 7.6 MWth and 2 of 3.5 MWth)."
+  },
+  "amazon-dacorum-2": {
+   "decision": "add",
+   "record_id": "united-kingdom:new:amazon-hemel-hempstead-data-center-power-station",
+   "note": "Environment Agency permit EPR/BP3546QP: 33 generators, 222 MWth in all. Permit issued 19 December 2023 for 33 back-up generators (30 of 6.86 MWth and others). Gas oil or hydrotreated vegetable oil."
+  },
+  "ntt-global-data-centers-dacorum": {
+   "decision": "add",
+   "record_id": "united-kingdom:new:ntt-hemel-hempstead-data-center-power-station",
+   "note": "Environment Agency permit EPR/BP3800PZ: 49 generators over three data centres: 31 (124.52 MWth), 4 (9.96 MWth) and 14 (about 60 MWth). Three data centres on one permit: 31 generators, 4 generators and 14 generators (permit page lists thermal input per make)."
+  },
+  "colt-data-centre-service-ealing": {
+   "decision": "add",
+   "record_id": "united-kingdom:new:colt-park-royal-data-center-power-station",
+   "note": "Environment Agency permit EPR/DP3107LF: 7 generators operating since 2001. Seven generators have run since 2001 and six are new in the May 2024 permit. About 62 MWth in all."
+  },
+  "equinix-uk-limited-ealing": {
+   "decision": "add",
+   "record_id": "united-kingdom:new:equinix-park-royal-data-center-power-station",
+   "note": "Environment Agency permit EPR/TP3500PB: 29 generators, about 172 MWth. The January 2024 variation adds four generators in a new HV building, not yet in operation, to 29 generators already permitted (PG2 operating since 2012)."
+  },
+  "vdc-lhr11-limited-ealing": {
+   "decision": "add",
+   "record_id": "united-kingdom:new:vdc-park-royal-lhr11-data-center-power-station",
+   "note": "Environment Agency permit EPR/YP3329SB: 37 generators of 6.1 MWth, 225.7 MWth in all. Permit issued 28 August 2024 for 37 new generators."
+  },
+  "harlow-operations-limite-harlow": {
+   "decision": "add",
+   "record_id": "united-kingdom:new:harlow-operations-kao-data-harlow-data-center-power-station",
+   "note": "Environment Agency permit EPR/WE4588AB: 25 generators, campus total 152.26 MWth. The June 2026 variation raises the back-up engines from 8 to 25 (campus total 152.26 MWth). Part of the campus is operating, so some generators may already stand. Campus thermal input is 152.26 MW (heat, not electricity)."
+  },
+  "ark-data-centres-limited-hart": {
+   "decision": "add",
+   "record_id": "united-kingdom:new:ark-cody-park-data-center-power-station",
+   "note": "Environment Agency permit EPR/VP3235DJ: 69 generators, about 260 MWth in all. Permit of January 2020. The decision document says 53 of the 69 generators were in place at the time of permitting."
+  },
+  "green-mountain-dc-uk-lim-havering": {
+   "decision": "add",
+   "record_id": "united-kingdom:new:green-mountain-romford-data-center-power-station",
+   "note": "Environment Agency permit EPR/FP3630EU: 9 existing engines. Phases III to V (9 engines) are existing; the February 2026 variation adds 8 phase VI generators."
+  },
+  "amazon-hillingdon": {
+   "decision": "add",
+   "record_id": "united-kingdom:new:amazon-hayes-north-hyde-gardens-data-center-power-station",
+   "note": "Environment Agency permit EPR/DP3442QV: 14 generators of 8.01 MWth, 112.14 MWth in all. Permit of 28 September 2023 for 14 new generators of 8.01 MWth."
+  },
+  "ark-data-centres-limited-hillingdon": {
+   "decision": "add",
+   "record_id": "united-kingdom:new:ark-union-park-data-center-power-station",
+   "note": "Environment Agency permit EPR/ZP3527SS: 12 generators of 8.01 MWth, 96.12 MWth in all. Permit of 3 October 2025 for 12 new generators."
+  },
+  "colt-data-centre-service-hillingdon": {
+   "decision": "add",
+   "record_id": "united-kingdom:new:colt-hayes-data-center-power-station",
+   "note": "Environment Agency permit EPR/GP3721SQ: 44 generators (17 of 6.42 MWth and 27 of 6.43 MWth), 282.7 MWth in all. Permit of 30 July 2025 for 44 new generators in two buildings."
+  },
+  "sky-uk-limited-hounslow": {
+   "decision": "add",
+   "record_id": "united-kingdom:new:sky-osterley-data-center-power-station",
+   "note": "Environment Agency permit EPR/HP3331TA: 14 gas oil generators, 49.6 MWth. Osterley campus permit (variation of 2021). 14 gas oil standby generators of 49.6 MWth in all, with a combined cooling and heating plant. The electrical size is near the 20 MW line, so the capacity is left for the reviewer."
+  },
+  "digital-realty-uk-limite-reigate-and-banstead": {
+   "decision": "add",
+   "record_id": "united-kingdom:new:digital-realty-crawley-data-center-power-station",
+   "note": "Environment Agency permit EPR/EP3022ST: 10 existing generators. Permit of June 2025: unit 1 has 10 existing generators, unit 2 seven new ones."
+  },
+  "redhill-data-centre-limi-reigate-and-banstead": {
+   "decision": "add",
+   "record_id": "united-kingdom:new:redhill-data-center-power-station",
+   "note": "Environment Agency permit EPR/JP3929SJ: 21 existing generators, 72.4 MWth in all. Permit of February 2025 for 21 back-up engines, listed as existing medium combustion plant. Thermal input is 72.4 MW (heat, not electricity)."
+  },
+  "amazon-slough": {
+   "decision": "add",
+   "record_id": "united-kingdom:new:amazon-slough-data-center-power-station",
+   "note": "Environment Agency permit EPR/PP3309MK: 20 generators (18 of 8.13 MWth and 2 of 2.5 MWth), 151.34 MWth in all. Permit of January 2023."
+  },
+  "cyrusone-slough-2": {
+   "decision": "add",
+   "record_id": "united-kingdom:new:cyrusone-slough-london-4-and-5-data-center-power-station",
+   "note": "Environment Agency permit EPR/EP3508PS: 32 generators of 6.29 MWth, 201.28 MWth in all. Permit of March 2022 for London 4 and 5."
+  },
+  "equinix-uk-limited-slough-2": {
+   "decision": "add",
+   "record_id": "united-kingdom:new:equinix-slough-campus-data-center-power-station",
+   "note": "Environment Agency permit EPR/LP3303PR: 76 generators. The harvester's figure of 41 generators and 190.1 MW does not match the permit. The August 2025 variation says 89 diesel generators with 495.5 MWth of thermal input (LD4 13, LD5 22, LD6 24, LD7 17, LD14 13), and thermal input is not electrical capacity."
+  },
+  "equinix-uk-limited-slough-3": {
+   "decision": "add",
+   "record_id": "united-kingdom:new:equinix-slough-ld11x-data-center-power-station",
+   "note": "Environment Agency permit EPR/CP3409BH: 12 generators of 8 MWth, 96 MWth in all. Permit of February 2021."
+  },
+  "gtr-management-services-slough": {
+   "decision": "add",
+   "record_id": "united-kingdom:new:gtr-slough-gb-one-data-center-power-station",
+   "note": "Environment Agency permit EPR/CP3042QG: 21 generators of 8.877 MWth, 186.417 MWth in all. Permit of 8 December 2023."
+  },
+  "iron-mountain-uk-data-ce-slough": {
+   "decision": "add",
+   "record_id": "united-kingdom:new:iron-mountain-slough-lon3-data-center-power-station",
+   "note": "Environment Agency permit EPR/TP3120LE: 17 generators (16 of 7.01 MWth and 1 of 1.15 MWth), 113.31 MWth in all. Permit of 7 January 2026 for new generators fuelled by gas oil or hydrotreated vegetable oil."
+  },
+  "lhr1-data-center-holding-slough": {
+   "decision": "add",
+   "record_id": "united-kingdom:new:lhr1-slough-ajax-avenue-data-center-power-station",
+   "note": "Environment Agency permit EPR/YP3935QM: 14 generators on site (71.4 MWth); up to 18 when fully developed, 91.8 MWth. Permit of July 2019. The decision document says 14 generators stood on site in January 2019, with room for four more."
+  },
+  "ramsgate-lux-scsp-slough": {
+   "decision": "add",
+   "record_id": "united-kingdom:new:ramsgate-lux-slough-wexham-road-data-center-power-station",
+   "note": "Environment Agency permit EPR/NP3829SP: 52 generators of 5.67 MWth, about 295 MWth in all. Permit of November 2023 for two buildings."
+  },
+  "cl-international-managem-sutton": {
+   "decision": "add",
+   "record_id": "united-kingdom:new:cli-croydon-lgw13-data-center-power-station",
+   "note": "Environment Agency permit EPR/NP3735JX: 31 generators (28 of 3.5 MWth and 3 of 3.7 MWth), 109.1 MWth in all. Permit of July 2022. The permit says all plant was installed between 2007 and 2009 and the site has run as a data centre since."
+  },
+  "amazon-swindon": {
+   "decision": "add",
+   "record_id": "united-kingdom:new:amazon-swindon-data-center-power-station",
+   "note": "Environment Agency permit EPR/FP3000LY: 11 generators (10 of 6.8 MWth and 1 of 1.7 MWth), 69.7 MWth in all. Permit of March 2022."
+  },
+  "equinix-uk-limited-tower-hamlets": {
+   "decision": "add",
+   "record_id": "united-kingdom:new:equinix-docklands-ld8-data-center-power-station",
+   "note": "Environment Agency permit EPR/DP3906BE: 17 generators, 59.74 MWth in all. Permit of 16 October 2023 for 17 diesel back-up engines; two of them (2 x 5.71 MWth in building 6/7) are new. Thermal input is 59.74 MW (heat, not electricity)."
+  },
+  "global-switch-limited-tower-hamlets": {
+   "decision": "add",
+   "record_id": "united-kingdom:new:global-switch-london-data-center-power-station",
+   "note": "Environment Agency permit EPR/BP3530YR: 6 diesel generators and 3 rotary UPS engines (32 MWth) at London North; 37 rotary UPS engines (159 MWth) at London East; 191 MWth in all. Permit of June 2019 for two data centres (London North and London East)."
+  },
+  "sof-11-docklands-dc-uk-b-tower-hamlets": {
+   "decision": "add",
+   "record_id": "united-kingdom:new:sof-11-docklands-lcy10-data-center-power-station",
+   "note": "Environment Agency permit EPR/QP3108ST: 9 generators of 8.26 MWth, about 74.3 MWth in all. Permit of August 2022."
+  },
+  "telehouse-international-tower-hamlets-2": {
+   "decision": "add",
+   "record_id": "united-kingdom:new:telehouse-docklands-technical-centre-data-center-power-station",
+   "note": "Environment Agency permit EPR/EP3507SL: 27 diesel engines, 145 MWth. Variation of December 2024 adds four generators to 27 existing diesel engines."
+  },
+  "amazon-vale-of-white-horse-2": {
+   "decision": "add",
+   "record_id": "united-kingdom:new:amazon-didcot-north-data-center-power-station",
+   "note": "Environment Agency permit EPR/GP3127LV: 129 generators (122 of 7.5 MWth and smaller house generators), about 925 MWth in all. Permit of 27 July 2026 for the Didcot North campus on the former Didcot A power station site."
+  },
+  "amazon-vale-of-white-horse-3": {
+   "decision": "add",
+   "record_id": "united-kingdom:new:amazon-didcot-data-center-power-station",
+   "note": "Environment Agency permit EPR/LP3005BL: 11 generators (10 of 6.8 MWth and 1 of 1.7 MWth), 69.7 MWth in all. Permit of 2021 for the former Didcot A site."
+  },
+  "ark-data-centres-limited-wiltshire": {
+   "decision": "add",
+   "record_id": "united-kingdom:new:ark-spring-park-data-center-power-station",
+   "note": "Environment Agency permit EPR/PP3003PW: 54 generators, about 237.6 MWth. The November 2024 variation raises the site from 54 to 70 generators."
+  },
+  "sf-lhr-ltd-hounslow": {
+   "decision": "add",
+   "record_id": "united-kingdom:new:sf-lhr-lon1-data-center-power-station",
+   "note": "Environment Agency permit EPR/ZP3321SH: 5 existing medium combustion units. Only the Environment Agency application notice is online: a data centre running 11 units, 5 existing, with an application for 6 new engines. The notice names no fuel or size, so fuel is taken as diesel standby and capacity is left blank."
+  },
+  "santander-uk-plc-blaby": {
+   "decision": "add",
+   "record_id": "united-kingdom:new:santander-carlton-park-data-center-power-station",
+   "note": "The harvester read only the GOV.UK page and found no generators; the older permit PDFs name the diesel standby fleet (see the record). Added with capacity blank because the permit gives thermal input only."
+  },
+  "interxion-carrier-hotel-tower-hamlets": {
+   "decision": "add",
+   "record_id": "united-kingdom:new:interxion-brick-lane-data-center-power-station",
+   "note": "The harvester read only the GOV.UK page and found no generators; the older permit PDFs name the diesel standby fleet (see the record). Added with capacity blank because the permit gives thermal input only."
+  },
+  "digital-realty-uk-limite-watford": {
+   "decision": "add",
+   "record_id": "united-kingdom:new:digital-realty-watford-data-center-power-station",
+   "note": "The harvester read only the GOV.UK page and found no generators; the older permit PDFs name the diesel standby fleet (see the record). Added with capacity blank because the permit gives thermal input only."
+  },
+  "colt-data-centre-service-welwyn-hatfield": {
+   "decision": "add",
+   "record_id": "united-kingdom:new:colt-welwyn-data-center-power-station",
+   "note": "The harvester read only the GOV.UK page and found no generators; the older permit PDFs name the diesel standby fleet (see the record). Added with capacity blank because the permit gives thermal input only."
+  },
+  "digital-realty-uk-limite-woking": {
+   "decision": "add",
+   "record_id": "united-kingdom:new:digital-realty-woking-data-center-power-station",
+   "note": "The harvester read only the GOV.UK page and found no generators; the older permit PDFs name the diesel standby fleet (see the record). Added with capacity blank because the permit gives thermal input only."
+  },
+  "quest-park-bedford": {
+   "decision": "add",
+   "note": "Gas station planned, capacity not stated; staged as announced with capacity blank.",
+   "record_id": "united-kingdom:new:quest-park-data-centre-power-station"
+  },
+  "curtis-hall-cardiff": {
+   "decision": "add",
+   "note": "49.9 MW gas turbines plus 40 backup diesel sets; staged.",
+   "record_id": "united-kingdom:new:curtis-hall-cardiff-data-centre-power-station"
+  },
+  "pinewood-nurseries-stoke-poges": {
+   "decision": "add",
+   "note": "11 gas engines, 49.5 MW; staged. 43 diesel standby generators reported by the parish council, not confirmed in a second document.",
+   "record_id": "united-kingdom:new:pinewood-nurseries-data-centre-power-station"
+  },
+  "thames-valley-park-reading": {
+   "decision": "not_a_gas_engine_or_turbine_plant",
+   "note": "Application 262274 (Wokingham) uses gas-fed fuel cells of 42.5 to 49.9 MW. Fuel cells are not a combustion engine or turbine plant (Baird, 2026-11-17). Any backup generators at the site were not found; recheck_by 2027-03 if the application lists them."
+  },
+  "sdc-capital-partners-ltd-wapseys-wood-da": {
+   "decision": "already_in_gem",
+   "plant_id": "L100001083610",
+   "note": "GEM has 350 MW gas turbines, announced, start 2031. The section 35 request gives the energy centre as c.270MW to 350MW, so 350 is the high end as the rule asks. The BBC wrote 200 MW with no source. The direction of 16 March 2026 is the newest document; the DCO application has not been lodged. Fuel, capacity and status sources in GEM name a different PDF than the request document that holds the megawatts; add the request document as a capacity source."
+  },
+  "qts-cambois": {
+   "decision": "already_in_gem",
+   "plant_id": "L100001061716",
+   "note": "Ten units of 58 diesel engines match the planning report (58 per building, 580 in all). GEM has 139.2 MW a unit (58 x 2.4); the report gives 1 x 1.25 + 57 x 2.4 = 138.05 MW a building, 1,380.5 MW in all, a 0.8 percent difference. The EA permit for the generators was not found (the Rainton Construction permit EPR/JP3321LF is for enabling works). Reserved matters for two 72 MW buildings reported 2 December 2025 by one press source, not confirmed in a second document."
+  },
+  "virtus-holdco-ltd-100-hayes": {
+   "decision": "already_in_gem",
+   "plant_id": "L100001083913",
+   "note": "GEM's VIRTUS LONDON14 (Hayes) holds this campus; the plant agent compares its units with the permit. Permit EPR/UP3624SW (London 14, 16 generators of 6.9 MWth, 110 MWth) was read and matches a 16-engine fleet."
+  },
+  "virtus-holdco-ltd-100-west-drayton": {
+   "decision": "already_in_gem",
+   "plant_id": "L100001083916",
+   "note": "GEM's VIRTUS Stockley Park Campus holds this site. Permit EPR/AP3903PD (74 diesel generators across London 5 to 8, about 497.7 MWth) was read; the plant agent compares the engine count and capacity."
+  },
+  "global-infrastructure-uk-thurrock": {
+   "decision": "already_in_gem",
+   "plant_id": "L100001061699",
+   "note": "GEM's Thurrock Data Centre holds this fleet (94 diesel engines in the harvester's sum); the plant agent checks it against the planning record."
+  },
+  "virtus-holdco-limited-slough": {
+   "decision": "already_in_gem",
+   "plant_id": "L100001083915",
+   "note": "Permit EPR/BP3945QX covers London 3, 4, 10 and 12 (47 generators, 281.95 MWth). GEM's VIRTUS LONDON12 sits on the campus; the plant agent checks that it carries all four buildings."
+  },
+  "virtus-london-11-limited-slough": {
+   "decision": "already_in_gem",
+   "plant_id": "L100001083915",
+   "note": "Permit EPR/DP3348QS (London 11, twelve 6 MWth generators, 72 MWth) was read. The nearest GEM plant is VIRTUS LONDON12 (L100001083915); the plant agent checks whether London 11 is a unit of it."
+  },
+  "virtus-london-9-limited-slough": {
+   "decision": "already_in_gem",
+   "plant_id": "L100001083915",
+   "note": "Permit EPR/CP3347JV (London 9) has no document in the harvest. The nearest GEM plant is VIRTUS LONDON12 (L100001083915); the plant agent checks whether London 9 is a unit of it."
+  },
+  "virtus-holdco-limited-hillingdon": {
+   "decision": "already_in_gem",
+   "plant_id": "L100001083916",
+   "note": "Permit EPR/AP3903PD is the Virtus Stockley Park campus (London 5 to 8, 74 generators, 497.7 MWth). The register point is wrong (it falls in Essex); the campus is GEM's VIRTUS Stockley Park Campus, so nothing is added."
+  },
+  "virtus-holdco-limited-hillingdon-2": {
+   "decision": "already_in_gem",
+   "plant_id": "L100001083913",
+   "note": "Permit EPR/UP3624SW is Virtus London 14 at Hayes (16 generators of 6.9 MWth, 110 MWth), which is GEM's VIRTUS LONDON14."
+  },
+  "third-energy-uk-gas-limi-north-yorkshire": {
+   "decision": "already_in_gem",
+   "plant_id": "L100000400762",
+   "note": "Permit EPR/HP3038LA is Knapton Generating Station, a 110 MWth gas turbine on sour gas, and GEM holds it as Knapton power station. It is not a data centre."
+  },
+  "amazon-central-bedfordshire": {
+   "decision": "already_in_gem",
+   "plant_id": "L100001061704",
+   "note": "Permit EPR/AP3427SQ is Linmere Island Data Centre (42 gas oil generators, 324.6 MWth), already in GEM. A Status Detail edit dated by the permit application and two questions (fuel order and engine count 42 against 43) are staged."
+  },
+  "telehouse-international-tower-hamlets": {
+   "decision": "add",
+   "record_id": "united-kingdom:new:telehouse-docklands-technical-centre-data-center-power-station",
+   "note": "Permit EPR/SP3237JU (19 generators of 1.6 to 2.4 MWe each, 93.6 MWth, up to 145 MWth) sits at the same point as permit EPR/EP3507SL and carries the same 145 MWth, so it is the earlier permit for the same installation; it is covered by the Telehouse Docklands Technical Centre record."
+  },
+  "amazon-bracknell-forest": {
+   "decision": "add",
+   "record_id": "united-kingdom:new:amazon-bracknell-data-center-power-station",
+   "note": "Environment Agency application notice for permit EPR/FP3900LE: 11 emergency back-up engines, about 69.7 MWth. Added with capacity blank. Thermal input is about 69.7 MW (heat, not electricity)."
+  },
+  "amazon-dacorum": {
+   "decision": "nothing_found",
+   "note": "Permit EPR/FP3625MJ (medium combustion plant, issued 3 March 2026, Maylands Avenue, Hemel Hempstead). Searched the Environment Agency public register entry, the GOV.UK search and content API by permit number and the harvester's notice list: no permit, decision document or application notice is published. Dacorum Borough Council: a web search found Amazon's application 26/00267/MFA (received 9 February 2026) for a two-storey tape-storage data centre on Plot 3, Maylands Avenue, with backup generators on renewable diesel (HVO) reported by Data Center Dynamics, but no generator count or size in any document reached; the council's register was not opened by script. No generator count and fuel are available, so the site is not added."
+  },
+  "amazon-hillingdon-2": {
+   "decision": "below_threshold",
+   "summed_nameplate_mw": 1.0,
+   "note": "Hillingdon Council planning records (application 49261/APP/2024/2904, the Unit 4 Silverdale Industrial Estate data centre, committee report and fire statement): the scheme is a 1 MW data centre with one emergency generator, so the permit EPR/UP3526LC (medium combustion plant only) is far below the threshold. Fleet: one emergency generator of about 1 MW at most."
+  },
+  "digital-realty-uk-limite-kingston-upon-thames": {
+   "decision": "nothing_found",
+   "note": "Permit EPR/EP3335JZ (combustion of 50 MW thermal or more, issued 29 October 2020, Chessington LHR13). Searched the Environment Agency public register entry, the GOV.UK search and content API by permit number and the harvester's notice list: no permit, decision document or application notice is published. Kingston upon Thames Council planning records: the committee consultation for application 08/10204/FUL at Fountain Court, Cox Lane describes a plant compound for generators, but no later application or generator schedule is published; data centre directories give the whole site as 8.6 to 18 MW of power, so the generator fleet is unlikely to be large but no generator document was found. No generator count and fuel are available, so the site is not added."
+  },
+  "equinix-uk-limited-manchester": {
+   "decision": "nothing_found",
+   "note": "Permit EPR/WE9618AA (medium combustion plant, MA1, Manchester Science Park). Searched the Environment Agency public register entry, the GOV.UK search and content API by permit number and the harvester's notice list: no permit, decision document or application notice is published. Manchester City Council planning records were searched by web search for Equinix MA1 at Manchester Science Park (the site is at Williams House, not Lloyd Street North as the register says); no generator document is published, and the permit type (medium combustion plant, under 50 MW thermal in all) points to a small fleet. No generator count and fuel are available, so the site is not added."
+  },
+  "equinix-uk-limited-salford": {
+   "decision": "nothing_found",
+   "note": "Permit EPR/WE2798AB (medium combustion plant, MA5 and MA6, Swinton). Searched the Environment Agency public register entry, the GOV.UK search and content API by permit number and the harvester's notice list: no permit, decision document or application notice is published. Salford City Council planning panel records for the Agecroft Commerce Park warehouses (MA5 and MA6) were found by web search; they do not mention generators and the permit type (medium combustion plant) is under 50 MW thermal in all. No generator count and fuel are available, so the site is not added."
+  },
+  "cyrusone-slough": {
+   "decision": "nothing_found",
+   "note": "Permit EPR/EP3608PM (medium combustion plants together over 50 MW thermal, issued 16 February 2021, London 3). Searched the Environment Agency public register entry, the GOV.UK search and content API by permit number and the harvester's notice list: no permit, decision document or application notice is published. Slough Borough Council records: the council's industrial installation register of April 2023 lists CyrusOne London 3 at 700 Stirling Road, and the operator's datasheet gives a 9 MW IT load; no planning application with a generator count was found online. No generator count and fuel are available, so the site is not added."
+  },
+  "equinix-uk-limited-slough": {
+   "decision": "add",
+   "record_id": "united-kingdom:new:equinix-slough-ld13x-data-center-power-station",
+   "note": "Permit EPR/LP3205LW (LD13x, the former LD10): no document published; the fleet of 15 generators comes from the campus permit's 2020 decision document. Added as an inference."
+  },
+  "equinix-uk-limited-trafford": {
+   "decision": "nothing_found",
+   "note": "Permit EPR/MP3822ST (medium combustion plant, MA3, Trafford Park). Searched the Environment Agency public register entry, the GOV.UK search and content API by permit number and the harvester's notice list: no permit, decision document or application notice is published. Trafford Council planning records for 76 Trafford Wharf Road were searched by web search: none found online. Data centre directories say four 2.036 MW generators (about 8 MW, below the threshold) but they are not primary sources, and the permit type (medium combustion plant) is under 50 MW thermal in all. No generator count and fuel are available, so the site is not added."
+  },
+  "amazon-vale-of-white-horse": {
+   "decision": "nothing_found",
+   "note": "Permit EPR/MP3620MR (medium combustion plant, issued 15 January 2026, Purchas Road, Didcot). Searched the Environment Agency public register entry, the GOV.UK search and content API by permit number and the harvester's notice list: no permit, decision document or application notice is published. Vale of White Horse and South Oxfordshire council planning records for Amazon's Didcot sites were searched by web search: the news reports and the Didcot North reserved matters application cover the main campus (the permit for that is staged as Amazon Didcot North); nothing names Purchas Road generators. No generator count and fuel are available, so the site is not added."
+  }
+ },
+ "data_centers_note": "Answered 2026-12-21 by the scope-wide agent. Every site in the harvester's list was read or searched. Generator counts and thermal input (MWth) come from the Environment Agency permits and decision documents; none gives electrical size, so capacity is blank on all 40 new data centre plants and each carries a capacity pointer. Status is the permit's: a fleet the permit calls existing is operating, otherwise pre-construction at the permit date; whether a new fleet is built is not stated in the permits. Ten permits have no published document (see nothing_found answers). The 62 unread sites are telephone exchanges and office permits with no data centre generator fleet named.",
+ "irp_plans": {
+  "plan National Energy System Operator, Clean Power 2030 advice": {
+   "pages": "Documents 1 to 3 (85, 40 and 36 pages) read start to end by text search for gas; the main gas statements are in the main advice (pages 8, 29, 30 and 47 to 48: about 35 GW of unabated gas kept on standby in 2030, up to 2.7 GW of hydrogen or gas with carbon capture) and the pathway tables.",
+   "evidence": "The advice sets one Clean Power 2030 pathway with two variants (with and without new dispatchable low carbon plant). It names no gas power station: the gas it describes is the existing fleet (about 35 GW unabated) and a capped amount of new low carbon dispatchable gas with carbon capture or hydrogen. The only projects named elsewhere in the documents are in GEM already.",
+   "additions": [],
+   "options": [
+    {
+     "what": "Up to 2.7 GW of gas with carbon capture or hydrogen to power by 2030",
+     "why_not": "A pathway quantity with no project named, so there is nothing to add or watch; the carbon capture gas plants in GEM (Net Zero Teesside, Peterhead, Keadby 3) are the projects this describes."
+    }
+   ]
+  },
+  "plan National Energy System Operator, Future Energy Scenarios": {
+   "pages": "Document 1 (171 pages) searched in full for gas and oil capacity; capacity tables on pages 45 to 48 and the gas chapter on pages 55 to 62 were read; document 2 (1 page) is the Ten Year Outlook note.",
+   "evidence": "The scenarios give totals by pathway: unabated gas capacity of 39.3 GW today falling to 0 to 10.6 GW by 2050, gas with carbon capture or hydrogen capacity of 25.5 to 55.2 GW by 2050 in some pathways. The only named project is Net Zero Teesside (742 MWe gas with carbon capture), which is in GEM.",
+   "additions": [
+    {
+     "what": "Net Zero Teesside, 742 MWe gas power station with carbon capture",
+     "plant_id": "L100001023528"
+    }
+   ],
+   "options": [
+    {
+     "what": "Gas with carbon capture or hydrogen capacity of 25.5 to 55.2 GW by 2050",
+     "why_not": "Scenario totals with no named project, so they are not a project to add or watch."
+    }
+   ]
+  },
+  "plan National Energy System Operator, Electricity Ten Year Statement": {
+   "pages": "Document 1 (56 pages) searched in full; it covers transmission boundaries and circuits (Keadby to West Burton, Connah's Quay substations).",
+   "evidence": "The statement is about the transmission network, not generation. It names substations at Keadby and Connah's Quay where gas plants already connect. It names no new gas or oil project.",
+   "additions": [],
+   "options": []
+  },
+  "plan Department for Energy Security and Net Zero, Clean Power 2030 Action Plan": {
+   "pages": "Documents 1 and 2 (139 and 10 pages) searched in full; unabated gas on pages 32, 86 to 88 and 117; Teesside on page 15.",
+   "evidence": "The plan keeps about 35 GW of unabated gas as standby in 2030 and backs gas with carbon capture, naming Teesside as the first at scale. The Teesside project is Net Zero Teesside, which is in GEM. No other site is named.",
+   "additions": [
+    {
+     "what": "Net Zero Teesside gas power station with carbon capture",
+     "plant_id": "L100001023528"
+    }
+   ],
+   "options": []
+  },
+  "plan Department for Energy Security and Net Zero, Statutory Security of Supply Report": {
+   "pages": "Document 1 (57 pages) searched in full; the fleet mix by technology is on pages 20 and 21.",
+   "evidence": "The report gives the pipeline and fleet by technology in totals (about 19.6 GW of combined cycle, 8.2 GW of open cycle and reciprocating engines, 8.2 GW of combined heat and power) and names no new gas project.",
+   "additions": [],
+   "options": []
+  },
+  "plan Scottish Government": {
+   "pages": "Documents 1 to 3 (45, 171 and 193 pages) searched in full; Peterhead on page 90 of the sector annexes and in the climate change plan.",
+   "evidence": "The Climate Change Plan 2026 to 2040 names the Peterhead low carbon gas station (a 910 MW combined cycle gas turbine with carbon capture) and the replacement of the existing Peterhead station. Peterhead is in GEM (L100000400773, unit 5), where the consent of 27 October 2026 is a Status Detail line. No other Scottish gas or oil plant is named.",
+   "additions": [
+    {
+     "what": "Peterhead 910 MW combined cycle gas plant with carbon capture",
+     "plant_id": "L100000400773"
+    }
+   ],
+   "options": []
+  },
+  "plan SONI, All-Island Resource Adequacy Assessment (Northern Ireland)": {
+   "pages": "Documents 1 and 2 (169 and 29 pages) searched in full; the Northern Ireland generator table on page 104 and the assumptions on page 23 of document 2.",
+   "evidence": "The assessment lists the existing Northern Ireland thermal fleet (Kilroot gas and distillate turbines, Coolkeeragh, Ballylumford) and assumes new gas capacity of about 400 MW a year in Northern Ireland in its scenarios without naming a project. The existing plants are in GEM.",
+   "additions": [],
+   "options": [
+    {
+     "what": "New combined cycle gas capacity of about 400 MW a year assumed in Northern Ireland scenarios",
+     "why_not": "An assumption with no named project or site, so it is not a record; the Northern Ireland auction awards are read under semo-ni-auctions."
+    }
+   ]
+  },
+  "plan Department for the Economy, Northern Ireland": {
+   "pages": "Documents 1 and 2 (98 and 12 pages) searched in full.",
+   "evidence": "The strategy review and action plan are about decarbonisation targets and name no gas or oil generating project. Kilroot coal closure in 2023 is mentioned.",
+   "additions": [],
+   "options": []
+  }
+ },
+ "dedup": {
+  "united-kingdom:new:nursling-flexible-generation-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked the plants GEM holds in the same county and the other new plants in this batch (Down Barn Farm power station). This record is Nursling Flexible Generation (South England Flexible Generation Ltd [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:protos-ccgt-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "GEM's Protos Energy Recovery power station is a waste plant at Protos. This record is Keadby Generation Ltd's 910 MW gas combined cycle project on the same industrial site, with a different owner and fuel."
+  },
+  "united-kingdom:new:didcot-high-impact-green-energy-hub-ccgt-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "GEM's Didcot power station is the existing Didcot B combined cycle plant (and a former Didcot A). The NESO register entry is a separate 'High Impact Green Energy Hub' with a different connection customer and a mix of gas, storage and renewables; it is staged as an announced project with capacity blank so the reviewer can merge it if the team treats it as Didcot's expansion."
+  },
+  "united-kingdom:new:drakelow-ccgt-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "GEM's Drakelow power station is the old coal-fired Drakelow plant; this is Powersite DL Ltd's 2018 consented gas project on the Drakelow site (four aeroderivative turbines, capacity market unit of 390 MW), a different owner and technology. A reviewer who sees the site as the same plant can merge them."
+  },
+  "united-kingdom:new:severn-road-avonmouth-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Avonmouth ERF power station and the other new plants in this batch (Severn power station, Severn power station, Severn power station). This record is Severn Road Avonmouth (FPC Electric Land Ltd [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:fort-dunlop-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Heartlands power station. This record is Fort Dunlop (Whitetower Energy Ltd [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:citigen-chp-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Southeast London CHP power station (5.4 km). This record is Citigen CHP (Citigen (London) Ltd [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:jg-pears-chp-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Bilsthorpe power station and the other new plants in this batch (Redfield Road power station). This record is JG Pears CHP (JG Pears Grid Connection Ltd [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:bispham-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Hillhouse Enterprise Zone power station (2.9 km), Hillhouse power station (4.6 km) and the other new plants in this batch (Goose House Lane power station, Moorfield power station, Chamberhall Street Bury power station). This record is Bispham (Conrad Energy Ltd [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:middlewich-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Sandbach power station (2.7 km), Lostock Sustainable Energy power station (9.3 km). This record is Middlewich (Conrad Energy Ltd [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:goose-house-lane-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Blackburn Mill power station (4.7 km) and the other new plants in this batch (Bispham power station, Moorfield power station, Chamberhall Street Bury power station). This record is Goose House Lane (Conrad Energy Ltd [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:moorfield-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked the plants GEM holds in the same county and the other new plants in this batch (Bispham power station, Goose House Lane power station, Chamberhall Street Bury power station). This record is Moorfield (Conrad Energy Ltd [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:rake-lane-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Bolton Waste Water Treatment Works power station (7.6 km), Davyhulme WWTW power station (7.7 km). This record is Rake Lane (Conrad Energy Ltd [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:down-barn-farm-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked the plants GEM holds in the same county and the other new plants in this batch (Nursling Flexible Generation power station). This record is Down Barn Farm (Conrad Energy Ltd [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:redfield-road-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Bilsthorpe power station and the other new plants in this batch (JG Pears CHP power station). This record is Redfield Road (Conrad Energy Ltd [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:barton-hill-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked the plants GEM holds in the same county and the other new plants in this batch (Plymouth Main power station). This record is Barton Hill (Conrad Energy Ltd [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:sudmeadow-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Gloucestershire power station (8.3 km) and the other new plants in this batch (Upton Wold Moreton-in-Marsh power station). This record is Sudmeadow (Conrad Energy Ltd [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:plymouth-main-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Devonport power station and the other new plants in this batch (Barton Hill power station). This record is Plymouth Main (Conrad Energy Ltd [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:sovereign-property-partners-newark-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Staythorpe C power station (4.8 km). This record is Sovereign Property Partners Newark (Sovereign Property Partners LLP [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:nottingham-road-stor-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Ratcliffe power station (3.9 km), Derwent power station (8.8 km). This record is Nottingham Road STOR (UK Capacity Reserve Ltd [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:british-rail-washwood-heath-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Heartlands power station (3.2 km), Birmingham Bio Power power station (5.1 km), Tyseley power station (5.2 km), Kelvin Energy Recovery Facility power station (9.6 km). This record is British Rail Washwood Heath (British Rail [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:uk-capacity-reserve-gloucester-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Gloucestershire power station (5.8 km). This record is UK Capacity Reserve Gloucester (UK Capacity Reserve Ltd [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:larigan-power-pontyclun-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Stanford le hope power station (6.2 km), Pencoed power station (6.5 km). This record is Larigan Power Pontyclun (Larigan Power Ltd [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:traston-road-newport-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Uskmouth power station (2.0 km), Severn power station (2.2 km). This record is Traston Road Newport (UK Capacity Reserve Ltd [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:afan-way-port-talbot-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Baglan Bay power station (3.6 km), Port Talbot Steelworks power station (3.8 km), Margam Green Energy power station (4.8 km), Llandarcy power station (7.4 km). This record is Afan Way Port Talbot (UK Utility Reserve Ltd [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:beaufort-power-rassau-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked the plants GEM holds in the same county and the other new plants in this batch (Brecon Power Rassau power station). This record is Beaufort Power Rassau (Beaufort Power Ltd [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:brecon-power-rassau-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked the plants GEM holds in the same county and the other new plants in this batch (Beaufort Power Rassau power station). This record is Brecon Power Rassau (Brecon Power Ltd [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:devonport-royal-dockyard-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Devonport power station, Devonport power station (2.9 km). This record is Devonport Royal Dockyard (Devonport Royal Dockyard Ltd [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:cofely-grimsby-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Grimsby power station, South Humber Bank power station (3.2 km), Stallingborough power station (6.9 km), Immingham Biomass power station (7.3 km) and the other new plants in this batch (Huntsman Tioxide Grimsby CHP power station, Grimsby power station, Grimsby power station). This record is Cofely Grimsby () under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:growhow-billingham-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Billingham Biomass power station (4.0 km), Teesside Waste power station (4.7 km), NEERC power station (4.8 km), Port Clarence power station (5.9 km). This record is GrowHow Billingham (GrowHow UK Ltd [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:caxton-way-sheffield-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked the plants GEM holds in the same county and the other new plants in this batch (Chesterfield Road Sheffield power station). This record is Caxton Way Sheffield () under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:huntsman-tioxide-grimsby-chp-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Grimsby power station, South Humber Bank power station (3.3 km), Stallingborough power station (6.8 km), Immingham Biomass power station (7.3 km) and the other new plants in this batch (Cofely Grimsby power station, Grimsby power station, Grimsby power station). This record is Huntsman Tioxide Grimsby CHP () under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:denison-road-chp-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Harworth power station (5.6 km), Eggborough power station (8.9 km). This record is Denison Road CHP () under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:kingspan-hurricane-park-leeds-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Immingham power station, Ferrybridge Multifuel 1 power station (9.4 km), Ferrybridge Multifuel 2 power station (9.4 km), Ferrybridge-C power station (9.6 km) and the other new plants in this batch (Gascoigne Wood power station). This record is Kingspan Hurricane Park Leeds (Kingspan Insulation Ltd [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:netherlands-way-stallingborough-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "GEM's Stallingborough power station is the large combined cycle carbon capture project (about 1 GW or more, announced). This record is a 60 MW gas engine site at Netherlands Way found in the embedded capacity register; different size, owner and technology."
+  },
+  "united-kingdom:new:uk-power-reserve-immingham-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Immingham power station, Immingham Biomass power station (1.4 km), South Humber Bank power station (3.5 km), Immingham power station (3.9 km) and the other new plants in this batch (UK Capacity Reserve Immingham power station, Immingham power station, Immingham power station). This record is UK Power Reserve Immingham (UK Power Reserve Ltd [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:uk-capacity-reserve-immingham-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Immingham power station, Immingham Biomass power station (1.1 km), Immingham power station (3.1 km), South Humber Bank power station (4.3 km) and the other new plants in this batch (UK Power Reserve Immingham power station, Immingham power station, Immingham power station). This record is UK Capacity Reserve Immingham (UK Capacity Reserve Ltd [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:gascoigne-wood-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Harworth power station (3.9 km) and the other new plants in this batch (Kingspan Hurricane Park Leeds power station). This record is Gascoigne Wood () under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:balby-carr-bank-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Doncaster power station (6.9 km), Thorpe Marsh power station (8.2 km). This record is Balby Carr Bank () under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:chesterfield-road-sheffield-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Templeborough Biomass Power Plant (7.6 km), Blackburn Meadows power station (8.2 km) and the other new plants in this batch (Caxton Way Sheffield power station). This record is Chesterfield Road Sheffield () under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:watervole-way-doncaster-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Doncaster power station, Doncaster power station (7.1 km), Thorpe Marsh power station (8.4 km). This record is Watervole Way Doncaster () under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:premier-way-data-centre-backup-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Castleford power station (4.1 km), Ferrybridge Multifuel 1 power station (6.4 km), Ferrybridge Multifuel 2 power station (6.4 km), Ferrybridge-C power station (6.8 km). This record is Premier Way Data Centre backup () under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:marden-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked North Lincolnshire Green Energy Park power station (3.6 km), Glanford power station (3.8 km), Keadby Next Generation power station (6.5 km), Keadby power station (6.5 km). This record is Marden (Marden Power Ltd [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:chamberhall-street-bury-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Bolton Waste Water Treatment Works power station (8.0 km) and the other new plants in this batch (Bispham power station, Goose House Lane power station, Moorfield power station). This record is Chamberhall Street Bury (Bury Power Ltd [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:whitewall-road-rochester-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Medway One power station (6.4 km), Kingsnorth power station (6.7 km), Damhead Creek power station (6.9 km), Smurfit Townsend Hook power station (9.0 km). This record is Whitewall Road Rochester (Whitewall Power Ltd [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:wingrave-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked the plants GEM holds in the same county and the other new plants in this batch (Pinewood Nurseries Data Centre power station, Amazon Iver Data Center power station). This record is Wingrave (ARL 021 Ltd [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:upton-wold-moreton-in-marsh-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked the plants GEM holds in the same county and the other new plants in this batch (Sudmeadow power station). This record is Upton Wold Moreton-in-Marsh (GFI73 Ltd [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:quest-park-data-centre-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Immingham power station, Millbrook power station (1.5 km), Rookery South Energy Recovery power station (2.4 km), Brogborough Landfill power station (5.0 km). This record is Quest Park Data Centre (Questpit Limited [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:curtis-hall-cardiff-data-centre-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Cardiff ERF power station. This record is Curtis Hall Cardiff Data Centre (Curtis Hall Limited [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:pinewood-nurseries-data-centre-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Slough Multifuel power station (3.6 km), VIRTUS LONDON12 (4.4 km), Wapseys Wood Data Centre (5.9 km), Lakeside Energy from Waste power station (7.4 km) and the other new plants in this batch (Wingrave power station, Amazon Iver Data Center power station). This record is Pinewood Nurseries Data Centre (ACRE Slough Ltd [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:ntt-dagenham-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Riverside Resource Recovery power station (4.9 km), Beckton power station (8.1 km), Thurrock Data Centre (9.6 km). This record is NTT Dagenham Data Center (NTT Global Data Centers EMEA UK Ltd [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:pdcg-staples-corner-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Taylor's Lane GT power station (3.1 km). This record is PDCG Staples Corner Data Center (PDCG (Group Services) Limited [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:amazon-iver-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Lakeside Energy from Waste power station (2.7 km), VIRTUS Stockley Park Campus (4.3 km), VIRTUS LONDON14 (5.8 km), Slough Multifuel power station (7.7 km) and the other new plants in this batch (Wingrave power station, Pinewood Nurseries Data Centre power station). This record is Amazon Iver Data Center (Amazon Data Services UK Limited [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:amazon-hemel-hempstead-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked the plants GEM holds in the same county and the other new plants in this batch (NTT Hemel Hempstead Data Center power station). This record is Amazon Hemel Hempstead Data Center (Amazon Data Services UK Limited [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:ntt-hemel-hempstead-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked the plants GEM holds in the same county and the other new plants in this batch (Amazon Hemel Hempstead Data Center power station). This record is NTT Hemel Hempstead Data Center (NTT Global Data Centers EMEA UK Ltd [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:colt-park-royal-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Immingham power station, Taylor's Lane GT power station (1.7 km) and the other new plants in this batch (Equinix Park Royal Data Center power station, VDC Park Royal LHR11 Data Center power station). This record is Colt Park Royal Data Center (Colt Data Centre Services UK Limited [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:equinix-park-royal-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Immingham power station, Taylor's Lane GT power station (1.7 km) and the other new plants in this batch (Colt Park Royal Data Center power station, VDC Park Royal LHR11 Data Center power station). This record is Equinix Park Royal Data Center (Equinix (UK) Limited [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:vdc-park-royal-lhr11-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Immingham power station, Taylor's Lane GT power station (2.1 km) and the other new plants in this batch (Colt Park Royal Data Center power station, Equinix Park Royal Data Center power station). This record is VDC Park Royal LHR11 Data Center (VDC LHR11 Limited [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:harlow-operations-kao-data-harlow-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Nazeing power station (7.8 km), Hoddesdon power station (8.2 km), Rye House power station (8.3 km). This record is Harlow Operations Kao Data Harlow Data Center (Harlow Operations Limited [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:ark-cody-park-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Immingham power station. This record is Ark Cody Park Data Center (Ark Data Centres Limited [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:green-mountain-romford-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Riverside Resource Recovery power station (9.2 km). This record is Green Mountain Romford Data Center (Green Mountain DC UK Limited [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:amazon-hayes-north-hyde-gardens-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked VIRTUS LONDON14 (1.7 km), VIRTUS Stockley Park Campus (3.4 km), Lakeside Energy from Waste power station (6.9 km) and the other new plants in this batch (Ark Union Park Data Center power station, Colt Hayes Data Center power station). This record is Amazon Hayes North Hyde Gardens Data Center (Amazon Data Services UK Limited [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:ark-union-park-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Immingham power station, VIRTUS LONDON14 (1.7 km), VIRTUS Stockley Park Campus (3.4 km), Lakeside Energy from Waste power station (6.8 km) and the other new plants in this batch (Amazon Hayes North Hyde Gardens Data Center power station, Colt Hayes Data Center power station). This record is Ark Union Park Data Center (Ark Data Centres Limited [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:colt-hayes-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked VIRTUS LONDON14 (2.8 km), VIRTUS Stockley Park Campus (4.3 km), Lakeside Energy from Waste power station (8.1 km) and the other new plants in this batch (Amazon Hayes North Hyde Gardens Data Center power station, Ark Union Park Data Center power station). This record is Colt Hayes Data Center (Colt Data Centre Services UK Limited [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:sky-osterley-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked VIRTUS LONDON14 (7.8 km), Taylor's Lane GT power station (8.1 km), VIRTUS Stockley Park Campus (9.5 km) and the other new plants in this batch (SF LHR LON1 Data Center power station). This record is Sky Osterley Data Center (Sky UK Limited [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:digital-realty-crawley-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked the plants GEM holds in the same county and the other new plants in this batch (Redhill Data Center power station). This record is Digital Realty Crawley Data Center (Digital Realty (UK) Limited [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:redhill-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked the plants GEM holds in the same county and the other new plants in this batch (Digital Realty Crawley Data Center power station). This record is Redhill Data Center (Redhill Data Centre Limited [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:amazon-slough-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Slough Multifuel power station (0.5 km), VIRTUS LONDON12 (1.0 km), Wapseys Wood Data Centre (7.6 km), Lakeside Energy from Waste power station (8.9 km) and the other new plants in this batch (CyrusOne Slough London 4 and 5 Data Center power station, Equinix Slough Campus Data Center power station, Equinix Slough LD11X Data Center power station). This record is Amazon Slough Data Center (Amazon Data Services UK Limited [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:cyrusone-slough-london-4-and-5-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked VIRTUS LONDON12 (0.7 km), Slough Multifuel power station (0.8 km), Wapseys Wood Data Centre (8.1 km), Lakeside Energy from Waste power station (9.2 km) and the other new plants in this batch (Amazon Slough Data Center power station, Equinix Slough Campus Data Center power station, Equinix Slough LD11X Data Center power station). This record is CyrusOne Slough London 4 and 5 Data Center (CyrusOne UK4 Limited [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:equinix-slough-campus-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Slough Multifuel power station (0.3 km), VIRTUS LONDON12 (0.5 km), Wapseys Wood Data Centre (7.5 km), Lakeside Energy from Waste power station (9.4 km) and the other new plants in this batch (Amazon Slough Data Center power station, CyrusOne Slough London 4 and 5 Data Center power station, Equinix Slough LD11X Data Center power station). This record is Equinix Slough Campus Data Center (Equinix (UK) Limited [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:equinix-slough-ld11x-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked VIRTUS LONDON12 (0.3 km), Slough Multifuel power station (0.8 km), Wapseys Wood Data Centre (7.7 km), Maidenhead power station (9.7 km) and the other new plants in this batch (Amazon Slough Data Center power station, CyrusOne Slough London 4 and 5 Data Center power station, Equinix Slough Campus Data Center power station). This record is Equinix Slough LD11X Data Center (Equinix (UK) Limited [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:gtr-slough-gb-one-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Slough Multifuel power station (0.9 km), VIRTUS LONDON12 (1.3 km), Wapseys Wood Data Centre (7.9 km), Lakeside Energy from Waste power station (8.6 km) and the other new plants in this batch (Amazon Slough Data Center power station, CyrusOne Slough London 4 and 5 Data Center power station, Equinix Slough Campus Data Center power station). This record is GTR Slough GB One Data Center (GTR Management Services Limited [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:iron-mountain-slough-lon3-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked 3Rs Walsall power station, Slough Multifuel power station (0.6 km), VIRTUS LONDON12 (1.2 km), Wapseys Wood Data Centre (7.6 km) and the other new plants in this batch (Amazon Slough Data Center power station, CyrusOne Slough London 4 and 5 Data Center power station, Equinix Slough Campus Data Center power station). This record is Iron Mountain Slough LON3 Data Center (Iron Mountain (UK) Data Centre Limited [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:lhr1-slough-ajax-avenue-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Slough Multifuel power station (1.0 km), VIRTUS LONDON12 (1.4 km), Wapseys Wood Data Centre (7.9 km), Lakeside Energy from Waste power station (8.5 km) and the other new plants in this batch (Amazon Slough Data Center power station, CyrusOne Slough London 4 and 5 Data Center power station, Equinix Slough Campus Data Center power station). This record is LHR1 Slough Ajax Avenue Data Center (LHR1 Data Center Holdings Limited [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:ramsgate-lux-slough-wexham-road-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Slough Multifuel power station (3.6 km), VIRTUS LONDON12 (4.1 km), Lakeside Energy from Waste power station (5.8 km), Wapseys Wood Data Centre (8.3 km) and the other new plants in this batch (Amazon Slough Data Center power station, CyrusOne Slough London 4 and 5 Data Center power station, Equinix Slough Campus Data Center power station). This record is Ramsgate Lux Slough Wexham Road Data Center (Ramsgate Lux SCSP [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:cli-croydon-lgw13-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Croydon power station, Beddington power station (0.6 km), Croydon power station (1.7 km). This record is CLI Croydon LGW13 Data Center (CL International Management (UK) Limited [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:equinix-docklands-ld8-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Southeast London CHP power station (2.5 km), Beckton power station (6.3 km) and the other new plants in this batch (Global Switch London Data Center power station, SOF-11 Docklands LCY10 Data Center power station, Telehouse Docklands Technical Centre Data Center power station). This record is Equinix Docklands LD8 Data Center (Equinix (UK) Limited [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:global-switch-london-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Southeast London CHP power station (4.0 km), Beckton power station (5.4 km) and the other new plants in this batch (Equinix Docklands LD8 Data Center power station, SOF-11 Docklands LCY10 Data Center power station, Telehouse Docklands Technical Centre Data Center power station). This record is Global Switch London Data Center (Global Switch Limited [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:sof-11-docklands-lcy10-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Southeast London CHP power station (2.2 km), Beckton power station (6.6 km) and the other new plants in this batch (Equinix Docklands LD8 Data Center power station, Global Switch London Data Center power station, Telehouse Docklands Technical Centre Data Center power station). This record is SOF-11 Docklands LCY10 Data Center (SOF-11 Docklands DC UK Bidco Limited [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:telehouse-docklands-technical-centre-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Southeast London CHP power station (3.8 km), Beckton power station (5.4 km) and the other new plants in this batch (Equinix Docklands LD8 Data Center power station, Global Switch London Data Center power station, SOF-11 Docklands LCY10 Data Center power station). This record is Telehouse Docklands Technical Centre Data Center (Telehouse International Corporation of Europe Ltd [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:amazon-didcot-north-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Didcot power station, Didcot power station (0.1 km) and the other new plants in this batch (Amazon Didcot Data Center power station, Didcot power station, Didcot power station). This record is Amazon Didcot North Data Center (Amazon Data Services UK Limited [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:amazon-didcot-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Didcot power station, Didcot power station (0.5 km) and the other new plants in this batch (Amazon Didcot North Data Center power station, Didcot power station, Didcot power station). This record is Amazon Didcot Data Center (Amazon Data Services UK Limited [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:ark-spring-park-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Immingham power station. This record is Ark Spring Park Data Center (Ark Data Centres Limited [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:sf-lhr-lon1-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Lakeside Energy from Waste power station (5.7 km), VIRTUS LONDON14 (6.7 km), VIRTUS Stockley Park Campus (7.5 km) and the other new plants in this batch (Sky Osterley Data Center power station). This record is SF LHR LON1 Data Center (SF LHR Ltd [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:santander-carlton-park-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Immingham power station. This record is Santander Carlton Park Data Center (Santander UK plc [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:interxion-brick-lane-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Southeast London CHP power station (4.4 km) and the other new plants in this batch (Equinix Docklands LD8 Data Center power station, Global Switch London Data Center power station, SOF-11 Docklands LCY10 Data Center power station). This record is Interxion Brick Lane Data Center (Interxion Carrier Hotel Limited [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:ashford-peaking-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Damhead Creek power station (0.3 km), Medway One power station (0.8 km), Kingsnorth power station (1.2 km), Medway power station (6.4 km). This record is Ashford Peaking (Ashford Power Limited [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes (waste, biomass, coal or other operators, or other buildings on a campus) and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:amazon-bracknell-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Bracknell power station, Bracknell power station (1.3 km), Maidenhead power station (7.6 km) and the other new plants in this batch (Bracknell power station, Bracknell power station). This record is Amazon Bracknell Data Center (Amazon Data Services UK Limited [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:equinix-slough-ld13x-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Slough Multifuel power station (0.3 km), VIRTUS LONDON12 (0.5 km), Wapseys Wood Data Centre (7.6 km), Lakeside Energy from Waste power station (9.4 km) and the other new plants in this batch (Amazon Slough Data Center power station, CyrusOne Slough London 4 and 5 Data Center power station, Equinix Slough Campus Data Center power station). This record is Equinix Slough LD13x Data Center (Equinix (UK) Limited [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes and none holds the same generator set. The gem.wiki search returned no match."
+  },
+  "united-kingdom:new:fishcross-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-12-21",
+   "evidence": "Checked Kincardine power station (7.9 km), Cowie power station (8.1 km). This record is Fishcross (Fishcross Generation Ltd [100%]) under its own permit, register entry or planning record; the plants it was matched with are different sites, owners or purposes and none holds the same generator set. The gem.wiki search returned no match."
+  }
+ }
+}

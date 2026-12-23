@@ -1,0 +1,63 @@
+{
+ "meta": {
+  "plant_id": "L100000401448",
+  "plant_name": "King's Lynn power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T19:14:00-07:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401115",
+   "unit_name": "CC 1",
+   "findings": {
+    "Status Detail": {
+     "value": "Capacity Market: this plant won a 15 year agreement, CAN-2020-KLYNA2-001, issued on 20 January 2017 for delivery from 2020-21, with 370 MW connection capacity and 333 MW derated capacity. It also won a one year agreement, CAN-2019-KLYN19-001, for delivery year 2019-20.",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/25a5fa2e-873d-41c5-8aaf-fbc2b06d79e6/download/cmu_20261216.csv"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/25a5fa2e-873d-41c5-8aaf-fbc2b06d79e6/download/cmu_20261216.csv",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This is the Capacity Market record for the King's Lynn A combined cycle plant. The status stays operating.\n\nWhere to find it:\n- Open the register file at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/25a5fa2e-873d-41c5-8aaf-fbc2b06d79e6/download/cmu_20261216.csv and filter the column CMU ID for KLYNA2. The applicant is RWE Generation UK PLC, the unit name is Kings Lynn A and the location is Willows Business Park, Saddlebow, King's Lynn PE34 3RD.\n- Column Unique Agreement Identifier reads CAN-2020-KLYNA2-001. Column Date of Issue of Capacity Agreement reads 20/01/2017. Column Duration of Capacity Agreement Awarded reads 15. Column Connection or DSR Capacity reads 370 and De Rated Capacity reads 333.\n- Row KLYN19 shows a one year agreement for delivery year 2019-20, CAN-2019-KLYN19-001.\n\nWhy the capacity differs:\n- The register gives 370 MW connection capacity and 333 MW derated. The database has 395 MW from the owner's page and the government digest. The agreement figures are not nameplate, so capacity is left alone."
+    }
+   },
+   "not_found": [],
+   "notes": "Only the Capacity Market task was set. The agreement is reported in Status Detail. The saved copy of the dead capacity link is already listed as a source, so nothing more was needed."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/25a5fa2e-873d-41c5-8aaf-fbc2b06d79e6/download/cmu_20261216.csv",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Capacity Market Unit register of 16 December 2026."
+  },
+  {
+   "url": "https://www.nationalgrideso.com/document/183631/download",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "not relevant",
+   "note": "Dead link, a saved copy that shows the value is already listed as a source, so no new work."
+  }
+ ]
+}

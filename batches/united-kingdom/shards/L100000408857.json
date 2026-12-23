@@ -1,0 +1,55 @@
+{
+ "meta": {
+  "plant_id": "L100000408857",
+  "plant_name": "Creyke Beck power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T19:07:47-07:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 0
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000412965",
+   "unit_name": "IC",
+   "findings": {},
+   "not_found": [
+    "CHP",
+    "Status Detail"
+   ],
+   "notes": "The plant is not in the government's list of major power producer stations, so no dataset states CHP. The owner's project page does not mention combined heat and power. The Capacity Market Register holds only a battery storage unit (ETCRB1) for Creyke Beck, which is out of scope."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000412965",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there any document that states whether Creyke Beck is combined heat and power?",
+   "finding": "I searched and found no document that states it. The plant is a peaking engine plant and the sources opened say nothing about heat supply.",
+   "recommendation": "Leave CHP as no. Nothing found in the sources searched says the plant supplies heat.",
+   "note": "Searched: DUKES workbook https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx (no Creyke Beck row); NESO register file https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv (only a battery unit ETCRB1 for Creyke Beck); the Statera project page https://stateraenergy.co.uk/projects/creyke-beck-power (loads, no mention of CHP). The Environment Agency permit record https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-VP3831DS was not opened.\n\nAlso looked in: the government's DUKES table 5.11 and the NESO Capacity Market Register, which have no entry for the gas engines. The owner's project page did not mention CHP.",
+   "refs": [
+    "https://stateraenergy.co.uk/projects/creyke-beck-power"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://stateraenergy.co.uk/projects/creyke-beck-power",
+   "used_for": [
+    "CHP"
+   ],
+   "outcome": "not relevant",
+   "note": "Page loaded, no CHP statement."
+  }
+ ]
+}
