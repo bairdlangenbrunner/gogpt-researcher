@@ -68,6 +68,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 from paths import gogpt_scoped_csv, work_dir  # noqa: E402
+from schema_constants import CAPACITY_THRESHOLD_EU_UK_MW, EU_UK_COUNTRIES  # noqa: E402
 
 CAPTIVE_FILE = "19YvVT918PYHq_DkdvKWtoXYJ2Xl7l7R3"   # captive LNG workbook (xlsx on Drive)
 LNG_FILE = "1iOrpj-498jLR7QSkNRljUsgmfzRYNUfO"       # LNG tracker download (xlsx on Drive)
@@ -697,7 +698,8 @@ def build(scope, sheet_rows, tracker, tracker_tab, plants, read_date):
             "source": {"captive_file": CAPTIVE_FILE, "captive_url": CAPTIVE_URL,
                        "lng_file": LNG_FILE, "lng_url": LNG_URL, "lng_tab": tracker_tab},
             "threshold_mw": (min(thresholds) if thresholds
-                             else (20 if any(t["region"].lower() in eu for t in terminals) else 50)),
+                             else (CAPACITY_THRESHOLD_EU_UK_MW if any(t["region"].lower() in eu for t in terminals)
+                                   or scope["country"] in EU_UK_COUNTRIES else 50)),
             "terminals": terminals, "gem_only": gem_only, "data_center": data_center, "tasks": tasks}
     data["brief"] = render_brief(scope, data)
     return data

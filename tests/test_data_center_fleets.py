@@ -351,3 +351,36 @@ def test_va_table_either_model_row_and_long_tables():
     assert _va_sum("74224_either_models.txt")[:2] == (44, 128.25)
     # Digital Loudoun 73670: building tables run over several pages with no end marker
     assert _va_sum("73670_long_table.txt")[:2] == (143, 283.18)
+
+
+# Thermal input (Dan O'Beirne 2026-12-23): shown when the electrical rating is missing,
+# always as MWth and never as the capacity.
+
+def test_thermal_total_is_read_and_legal_band_ignored():
+    from data_center_fleets import thermal_input_of
+    text = ("for the burning of any fuel in an appliance with a rated thermal input of 50 or more megawatts (MW). "
+            "A number of medium combustion plant (MCP) with thermal input between 1 and 50MWth which aggregate "
+            "to >50MWth. The installation will provide emergency power through 38 standby generators, with a "
+            "combined rated thermal input of approximately 280 MWth.")
+    assert thermal_input_of(text) == (280.0, "a total stated in the document")
+
+
+def test_thermal_per_generator_figures_add_up():
+    from data_center_fleets import thermal_input_of
+    text = ("The combustion plant comprises: 40 gas oil/ HVO fired CAT 3516E Main generators each with a thermal "
+            "input of 8 MWth and 2 gas oil/ HVO fired CAT C32 house generators each with a thermal input of 2.1 MWth. "
+            "Elsewhere: 3 x 4.17MWth and 1 x 2.86MWth.")
+    mwth, how = thermal_input_of(text)
+    assert mwth == round(40 * 8 + 2 * 2.1 + 3 * 4.17 + 2.86, 2) and "added up" in how
+    assert thermal_input_of("Thirteen standby generators rated 2 MWe each.") == (None, "")
+    # the same list repeated in a second table counts once
+    assert thermal_input_of("Table S1: 8 X 5.029 MW th, 2 X 5.143 MW th. Table S3: 8 X 5.029 MW th, "
+                            "2 X 5.143 MW th, 13 X 5.714 MW th.")[0] == round(8 * 5.029 + 2 * 5.143 + 13 * 5.714, 2)
+
+
+def test_markdown_marks_thermal_in_red_and_keeps_electrical():
+    from data_center_fleets import mw_cell
+    assert mw_cell({"summed_nameplate_mw": 120.0, "thermal_input_mwth": 300.0}) == "120.0"
+    cell = mw_cell({"summed_nameplate_mw": None, "thermal_input_mwth": 280.0})
+    assert cell.startswith("Electrical capacity unknown. 280 ") and 'color:#d00000' in cell and "MWth" in cell
+    assert mw_cell({"summed_nameplate_mw": None, "thermal_input_mwth": None}) == "unknown"

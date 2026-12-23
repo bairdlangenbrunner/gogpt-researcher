@@ -255,6 +255,13 @@ Advisory gates (reported, never fail the run)
                 period_note), and a source that loaded (Baird 2026-11-02;
                 schema_constants.MILESTONE_PERIODS). To become hard once the
                 sweep prompt writes milestones.
+  grid-register-only  a new plant not yet built whose every source, apart
+                from a map link, is the GB transmission entry capacity register
+                (NESO). A register row shows a grid agreement, not a project;
+                in the UK it is a watch item until another document names the
+                project (Dan O'Beirne 2026-12-23, after Nursling, Protos, Didcot
+                and Severn Road; UK scope note). Only GB register addresses
+                match, so no other scope is affected.
   lead-only     a cited link in updates, newunits or newplants on a lead site
                 (build_review_package.LEAD_ONLY: cleanview.co,
                 interconnection.fyi, gridstatus.io, GridInfo, Wikipedia, the
@@ -448,10 +455,13 @@ def gate_coverage(batch, index):
 
 
 def saved_copy_cited(shard, url):
-    """True when the shard cites a Wayback snapshot of this address as verified."""
+    """True when the shard records a Wayback snapshot of this address as read:
+    verified when it shows the value, "not relevant" when it was opened and
+    holds no value (a portal front page, a parked domain), with a note saying
+    what it shows. Labelling an empty copy "verified" to pass is never right."""
     path = url.split("://", 1)[-1]
     path = path[4:] if path.startswith("www.") else path   # Wayback may hold the bare host
-    return any(isinstance(x, dict) and x.get("outcome") == "verified"
+    return any(isinstance(x, dict) and x.get("outcome") in ("verified", "not relevant")
                and "web.archive.org/web/" in (x.get("url") or "") and path in x["url"]
                for x in shard.get("source_log") or [])
 
@@ -505,7 +515,9 @@ def gate_access(batch):
                     out.append((where, f"dead, but saved copies exist ({len(arch['snapshots'])}); "
                                        f"the newest is {arch['snapshots'][-1]}. Read them. If one shows the value, "
                                        "add it to source_log as verified with its web.archive.org "
-                                       "address, and say in this entry's note what you tried"))
+                                       "address; if none does, add the newest one read as not relevant "
+                                       "with a note saying what it shows; and say in this entry's note "
+                                       "what you tried"))
     info.append(f"pages given up on: {gave_up}; retried and still failing: {still}")
     return out, info
 
@@ -1658,6 +1670,31 @@ def gate_validation(index, lanes, vpath=None, allow_stale=False, now=None, appli
     return out, info
 
 
+GB_GRID_REGISTER_RE = re.compile(r"api\.neso\.energy/.*tec-register|neso\.energy/data-portal/transmission-entry-capacity", re.I)
+BUILT_STATUSES = {"operating", "mothballed", "retired"}
+
+
+def gate_grid_register_only(lanes):
+    """A new plant not yet built that rests on the GB transmission register alone."""
+    out = []
+    for i, rec in enumerate(lanes.get("newplants") or []):
+        urls = set(ref_urls(rec))
+        for u in rec.get("units") or []:
+            urls |= set(ref_urls(u))
+        urls = {u for u in urls if "google.com/maps" not in u}
+        if not urls or not all(GB_GRID_REGISTER_RE.search(u) for u in urls):
+            continue
+        statuses = {str((u.get("fields") or {}).get("Status", "")).strip().lower()
+                    for u in rec.get("units") or []}
+        if statuses and statuses <= BUILT_STATUSES:
+            continue
+        out.append((rid_of(rec, "newplants", i),
+                    f"{rec.get('plant_name', '')}: every source is the GB transmission register, which "
+                    "shows a grid agreement, not a project; find a planning record, permit, developer "
+                    "page or news report, or make it a watch item"))
+    return out
+
+
 def gate_lead_only(lanes):
     out = []
     for lane, rid, rec in iter_records(lanes, VALUE_LANES):
@@ -2667,6 +2704,7 @@ def run(args):
     dc, dc_info = gate_data_centers(index, lanes, batch, applied=applied)
     add("data-centers", True, dc, info=dc_info)
     add("lead-only", False, gate_lead_only(lanes))
+    add("grid-register-only", False, gate_grid_register_only(lanes))
     cov_entries, _, _ = load_coverage_file(batch)
     add("chase", True, gate_chase(lanes, cov_entries) + gate_chase_memos(batch))
     sc, sc_info = gate_source_coverage(batch, index, strict_proof=proof_strict(lanes_meta, args.strict_proof))

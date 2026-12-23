@@ -772,8 +772,13 @@ def _dc_facts(x):
         bits.append(f"{x['engine_count']} engines")
     if x.get("capacity_per_engine_mw") is not None:
         bits.append(f"{x['capacity_per_engine_mw']} MW per engine")
-    bits.append(f"{x['summed_nameplate_mw']} MW summed" if x.get("summed_nameplate_mw") is not None
-                else "no usable nameplate sum")
+    if x.get("summed_nameplate_mw") is not None:
+        bits.append(f"{x['summed_nameplate_mw']} MW summed")
+    elif x.get("thermal_input_mwth") is not None:
+        bits.append(f"electrical capacity unknown, thermal input {x['thermal_input_mwth']} MWth "
+                    "(fuel burned, never the capacity)")
+    else:
+        bits.append("no usable nameplate sum")
     if x.get("fuel"):
         bits.append(f"fuel {x['fuel']}")
     out = "; ".join(bits) + "."

@@ -1185,9 +1185,15 @@ class Assembler:
             rec = self.base_record(pid, plant_name, anchor)
             rec.update({
                 "record_id": f"{pid}:plant:qa-location", "concern_type": "location",
-                "recommendation": ("Decide whether GEM's point should move. This plant "
-                                   "was not in the location step, so the move is a "
-                                   "question, not an edit."),
+                "question": (f"Should {plant_name}'s point move about {moved_words(moved)} "
+                             f"to {fmt5(lat)}, {fmt5(lon)}?"),
+                "finding": (f"The research places the plant at {fmt5(lat)}, {fmt5(lon)}, about "
+                            f"{moved_words(moved)} from GEM's point "
+                            f"{current.get('Latitude', '')}, {current.get('Longitude', '')}. "
+                            "The notes say how the point was placed."),
+                "recommendation": ("Move the point if the satellite pictures on this card "
+                                   "agree with the notes. This plant was not in the location "
+                                   "step, so the move is a question, not an edit."),
                 "fields": {}, "refs": {"Location Data Source": refs},
                 "proposed_value": fields, "current": current,
                 "researcher_notes": join_notes(
