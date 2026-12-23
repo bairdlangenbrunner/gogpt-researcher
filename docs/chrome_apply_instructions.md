@@ -39,7 +39,7 @@ Field names in the message are the database export's column names. Section 5 say
 
 Open the edit page address the message gives. Check that the page names the plant and the GEM plant id in the message. If it does not, stop and tell the researcher. For a plant that is new to GEM, check that the open tab is an edit page and names the plant. If it is not, stop and tell the researcher.
 
-Then find the validation panel on the plant's edit page. It lists the plant's validation errors, which this guide calls the Validation Report. Write down every item and count them, before you change anything.
+Then find the validation panel on the plant's edit page. It lists the plant's validation errors, which this guide calls the Validation Report. Write down every item and count them, before you change anything. Leave out items on coal and bioenergy units: they are not ours to fix.
 
 When the message holds several plants, work on one at a time. Finish a plant, clear its Validation Report (section 10), reload its page and read it back (section 11) before you open the next one. Do this check again on each plant's page. The researcher approved the whole list before pasting it, so do not wait for a new OK between plants.
 
@@ -197,14 +197,16 @@ The web form checks each plant for these:
 
 The changes in the message are half of the job. The other half is a clean Validation Report. The researcher tried to send a fix for every item, but some get missed, and you are the last check. An item the message does not mention is still yours to fix. Do not skip it, and do not only read it out.
 
+Only oil and gas count. Ignore every item on a unit whose main fuel is coal or bioenergy, even if that unit also burns some gas or oil. Do not fix it, research it, count it or report it. If the panel names a unit and you are not sure, look at the fuel on that unit. Items about the whole plant, such as its location or owner, do count, and so does a gas unit that replaced a coal unit.
+
 Do this on every plant:
 
-1. Before you type anything, find the validation panel on the page. Write down every item and count them.
+1. Before you type anything, find the validation panel on the page. Write down every item that is not on a coal or bioenergy unit, and count them.
 2. Make the changes in the message.
 3. Reload the page and read the validation panel again. Also look for warnings shown beside the fields, and go through the list at the top of this section.
 4. Take each item that is left, one at a time. Find the missing data, type it in, and add its link. How to find it is below.
-5. Reload and read the panel again. Repeat until the panel shows no errors, or until every item left is one you worked on and could not fix.
-6. When every plant in the message is done, check them all once more. Open each plant again, reload the page, and count what its validation panel shows. This last count is the one you report (section 11). If a plant shows an item you have not worked on, go back and fix it.
+5. Reload and read the panel again. Repeat until the only items left are on coal or bioenergy units, or until every item left is one you worked on and could not fix.
+6. When every plant in the message is done, check them all once more. Open each plant again, reload the page, and count what its validation panel shows, leaving out coal and bioenergy units. This last count is the one you report (section 11). If a plant shows an item you have not worked on, go back and fix it.
 
 Where to look for missing data, in this order:
 
@@ -223,7 +225,7 @@ Limits on these fixes:
 - Fill in only what is missing: a blank value, a blank date or a missing link. Never change a value that is already filled in. If an item can only be cleared that way, report it.
 - Type a value only when a page you opened names this plant or unit and states the value. Never guess, never work a value out, and never type one just to clear an item. A wrong value is worse than an open item.
 - Never use a link from gem.wiki, globalenergymonitor.org or abarrelfull, a page that credits Global Energy Monitor for the value, a map link, a search results page or a bare home page.
-- Leave alone a field the message lists under NOT INCLUDED, any coal or bioenergy unit, and hydrogen fields. Report an item on one of these.
+- Leave alone a field the message lists under NOT INCLUDED, and hydrogen fields. Report an item on one of these. Ignore coal and bioenergy units completely.
 - Never create an owner, operator or parent, and never delete anything to clear an item.
 - Pick unknown for Technology only when the message says to.
 
@@ -263,7 +265,7 @@ At the end of your last reply, before DONE, write the result for all the plants 
 VALIDATION CHECK: 5 of 5 plants read no errors
 ```
 
-Count only plants whose validation panel showed no errors in your last check. If it is not all of them, name each plant that still has items.
+Count the plants whose validation panel showed no errors in your last check. A plant whose only errors are on coal or bioenergy units counts as having none. If it is not all of them, name each plant that still has items.
 
 After that, list in plain words anything you skipped and why, any field whose value did not match Now, any new datasource record ids, any unit name you changed, and anything else still open from section 10.
 
