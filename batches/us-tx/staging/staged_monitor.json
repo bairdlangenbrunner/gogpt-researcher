@@ -2147,6 +2147,828 @@
       "fields": {},
       "record_id": "us-tx:plant:monitor-68",
       "monitor_reason": "A saved copy of the commission's technical review for Atticus Power Opco 1 at 5811 County Road 136, Pawnee, Bee County, RN112471560, permit 184389, https://web.archive.org/web/20261012165004/https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=10015036&Rendition=Web&SearchID=19393311&searchType=External, says the gross generation is 282 MW."
+    },
+    {
+      "plant_name": "Electric E Midland power station",
+      "gem_plant_id": "",
+      "watch_case": "grid_queue_only",
+      "recheck_by": "2027-03",
+      "monitor_kind": "new_to_tracker",
+      "irp": false,
+      "owner": "Electric E Power Marketing [100%]",
+      "capacity_mw": null,
+      "status": "announced",
+      "queue_ids": [
+        "ERCOT 26INR0597"
+      ],
+      "refs": {
+        "links": [
+          "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+          "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/26INR0597/electric-e---west-texas-generation-2"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "ERCOT report; see each unit."
+        },
+        {
+          "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The ERCOT Generator Interconnection Status report of December 1, 2026, sheet Project Details - Large Gen, row 934, reads 26INR0597 Electric E - West Texas Generation 2, county Midland, fuel GAS, technology GT, capacity 0, No interconnection agreement, projected 2028-09-19."
+        },
+        {
+          "url": "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/26INR0597/electric-e---west-texas-generation-2",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "A lead site page for 26INR0597, used only to confirm the project name and county; it is not the source of any value."
+        }
+      ],
+      "researcher_notes": "Request 26INR0597 in the ERCOT interconnection queue is the only source for this gas project in Midland County.\n\nWhy it is not added yet:\n- No company record was found for Electric E Power Marketing.\n- Add the plant once a source outside the queue names it, or the developer is identified. Close this item if the request is withdrawn.\n\nWhat to check next time:\n- Is the request still active?\n- Has a news story, permit, county record or utility filing named the project or its developer?\n\nApproximate point, not a site: https://www.google.com/maps/search/?api=1&query=31.99,-102.08\n\nWhat was found:\nFound in the ERCOT Generator Interconnection Status report of December 1, 2026 (Project Details - Large Gen, rows 934). Owner is the queue applicant named in the Interconnecting Entity column, entered at 100 percent. The entity search found no matching GEM entity under this exact name. The report shows capacity 0 for this request, so capacity is left blank. The same applicant has a sister request 26INR0529, Electric E West Texas Generation, which is not in this task file. The map point is approximate at county level. No better source than the queue was found.",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-tx:plant:monitor-69",
+      "monitor_reason": "Request 26INR0597 in the ERCOT interconnection queue is the only source for this gas project in Midland County.",
+      "proposed_add": {
+        "plant_name": "Electric E Midland power station",
+        "gem_plant_id": "",
+        "country": "United States",
+        "fields": {
+          "State/Province": "Texas",
+          "Local area (taluk, county)": "Midland",
+          "Latitude": "31.99",
+          "Longitude": "-102.08",
+          "Location accuracy": "approximate",
+          "Owner(s)": "Electric E Power Marketing [100%]",
+          "Notes": "ERCOT IRN: 26INR0597"
+        },
+        "refs": {
+          "Location Data Source": [
+            "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+            "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/26INR0597/electric-e---west-texas-generation-2"
+          ],
+          "Owners Data Source": [
+            "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+          ],
+          "links": [
+            "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+          ]
+        },
+        "verifications": [
+          {
+            "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+            "ok": true,
+            "contains_value": true,
+            "name_found": true,
+            "note": "ERCOT report; see each unit."
+          }
+        ],
+        "tier": "low",
+        "checks": [],
+        "irp": false,
+        "milestones": [],
+        "not_found": {},
+        "researcher_notes": "Found in the ERCOT Generator Interconnection Status report of December 1, 2026 (Project Details - Large Gen, rows 934). Owner is the queue applicant named in the Interconnecting Entity column, entered at 100 percent. The entity search found no matching GEM entity under this exact name. The report shows capacity 0 for this request, so capacity is left blank. The same applicant has a sister request 26INR0529, Electric E West Texas Generation, which is not in this task file. The map point is approximate at county level. No better source than the queue was found.",
+        "action": "Create the plant Electric E Midland power station with the unit rows below and put the ERCOT request numbers in Notes.",
+        "units": [
+          {
+            "unit_name": "1",
+            "fields": {
+              "Fuel": "fossil gas: natural gas",
+              "Status": "announced",
+              "Turbine/Engine Technology": "gas turbine"
+            },
+            "refs": {
+              "Fuel Data Source": [
+                "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+              ],
+              "Status Data Source": [
+                "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+                "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/26INR0597/electric-e---west-texas-generation-2"
+              ],
+              "Turbine/Engine Technology Data Source": [
+                "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+              ]
+            },
+            "verifications": [
+              {
+                "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+                "ok": true,
+                "contains_value": true,
+                "name_found": true,
+                "note": "The ERCOT Generator Interconnection Status report of December 1, 2026, sheet Project Details - Large Gen, row 934, reads 26INR0597 Electric E - West Texas Generation 2, county Midland, fuel GAS, technology GT, capacity 0, No interconnection agreement, projected 2028-09-19."
+              },
+              {
+                "url": "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/26INR0597/electric-e---west-texas-generation-2",
+                "ok": true,
+                "contains_value": true,
+                "name_found": true,
+                "note": "A lead site page for 26INR0597, used only to confirm the project name and county; it is not the source of any value."
+              }
+            ],
+            "milestones": [
+              {
+                "status": "announced",
+                "year": "2024",
+                "period": "December",
+                "sources": [
+                  "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+                ]
+              }
+            ],
+            "not_found": {
+              "Capacity (MW)": "The report shows capacity 0 for this request and no other document naming a size was found in web searches.",
+              "Start year": "The report gives a projected commercial operation date of 2028-09-19 but no start year is entered because the date is a developer estimate; searched the report and lead sites."
+            },
+            "researcher_notes": "All values are from the ERCOT report, sheet Project Details - Large Gen, row 934. The projected date is 2028-09-19. No signed interconnection agreement is shown, so the status is announced."
+          }
+        ],
+        "record_id": "us-tx:new:electric-e-midland-power-station"
+      }
+    },
+    {
+      "plant_name": "August Partners Reeves power station",
+      "gem_plant_id": "",
+      "watch_case": "grid_queue_only",
+      "recheck_by": "2027-03",
+      "monitor_kind": "new_to_tracker",
+      "irp": false,
+      "owner": "August Partners LLC [100%]",
+      "capacity_mw": 400,
+      "status": "announced",
+      "queue_ids": [
+        "ERCOT 26INR0685"
+      ],
+      "refs": {
+        "links": [
+          "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+          "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/26INR0685/campus-capital-west-texas-natural-gas-reciprocating-power-i"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "ERCOT report; see each unit."
+        },
+        {
+          "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The ERCOT Generator Interconnection Status report of December 1, 2026, sheet Project Details - Large Gen, row 963, reads 26INR0685 Campus Capital West Texas Natural Gas Reciprocating Power I, county Reeves, fuel GAS, technology IC, capacity 400, No interconnection agreement, projected 2027-05-01."
+        },
+        {
+          "url": "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/26INR0685/campus-capital-west-texas-natural-gas-reciprocating-power-i",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "A lead site page for 26INR0685, used only to confirm the project name and county; it is not the source of any value."
+        }
+      ],
+      "researcher_notes": "Request 26INR0685 in the ERCOT interconnection queue is the only source for this 400 MW gas project in Reeves County.\n\nWhy it is not added yet:\n- Several unrelated companies are called August Partners. A tracker site names Exergy Energy instead, and nothing else supports that.\n- Add the plant once a source outside the queue names it, or the developer is identified. Close this item if the request is withdrawn.\n\nWhat to check next time:\n- Is the request still active?\n- Has a news story, permit, county record or utility filing named the project or its developer?\n\nApproximate point, not a site: https://www.google.com/maps/search/?api=1&query=31.42,-103.49\n\nWhat was found:\nFound in the ERCOT Generator Interconnection Status report of December 1, 2026 (Project Details - Large Gen, rows 963). Owner is the queue applicant named in the Interconnecting Entity column, entered at 100 percent. The entity search found no matching GEM entity under this exact name. The queue name is Campus Capital West Texas Natural Gas Reciprocating Power I. A lead site lists the same request as Exergy Energy West Texas Natural Gas Reciprocating Power I, so the project name varies between sources. No permit or company release was found. The map point is approximate at county level. No better source than the queue was found.",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-tx:plant:monitor-70",
+      "monitor_reason": "Request 26INR0685 in the ERCOT interconnection queue is the only source for this 400 MW gas project in Reeves County.",
+      "proposed_add": {
+        "plant_name": "August Partners Reeves power station",
+        "gem_plant_id": "",
+        "country": "United States",
+        "fields": {
+          "State/Province": "Texas",
+          "Local area (taluk, county)": "Reeves",
+          "Latitude": "31.42",
+          "Longitude": "-103.49",
+          "Location accuracy": "approximate",
+          "Owner(s)": "August Partners LLC [100%]",
+          "Notes": "ERCOT IRN: 26INR0685"
+        },
+        "refs": {
+          "Location Data Source": [
+            "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+            "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/26INR0685/campus-capital-west-texas-natural-gas-reciprocating-power-i"
+          ],
+          "Owners Data Source": [
+            "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+          ],
+          "links": [
+            "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+          ]
+        },
+        "verifications": [
+          {
+            "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+            "ok": true,
+            "contains_value": true,
+            "name_found": true,
+            "note": "ERCOT report; see each unit."
+          }
+        ],
+        "tier": "low",
+        "checks": [],
+        "irp": false,
+        "milestones": [],
+        "not_found": {},
+        "researcher_notes": "Found in the ERCOT Generator Interconnection Status report of December 1, 2026 (Project Details - Large Gen, rows 963). Owner is the queue applicant named in the Interconnecting Entity column, entered at 100 percent. The entity search found no matching GEM entity under this exact name. The queue name is Campus Capital West Texas Natural Gas Reciprocating Power I. A lead site lists the same request as Exergy Energy West Texas Natural Gas Reciprocating Power I, so the project name varies between sources. No permit or company release was found. The map point is approximate at county level. No better source than the queue was found.",
+        "action": "Create the plant August Partners Reeves power station with the unit rows below and put the ERCOT request numbers in Notes.",
+        "units": [
+          {
+            "unit_name": "1",
+            "fields": {
+              "Fuel": "fossil gas: natural gas",
+              "Status": "announced",
+              "Turbine/Engine Technology": "internal combustion",
+              "Capacity (MW)": "400.0"
+            },
+            "refs": {
+              "Fuel Data Source": [
+                "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+              ],
+              "Status Data Source": [
+                "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+                "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/26INR0685/campus-capital-west-texas-natural-gas-reciprocating-power-i"
+              ],
+              "Turbine/Engine Technology Data Source": [
+                "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+              ],
+              "Capacity Data Source": [
+                "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+              ]
+            },
+            "verifications": [
+              {
+                "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+                "ok": true,
+                "contains_value": true,
+                "name_found": true,
+                "note": "The ERCOT Generator Interconnection Status report of December 1, 2026, sheet Project Details - Large Gen, row 963, reads 26INR0685 Campus Capital West Texas Natural Gas Reciprocating Power I, county Reeves, fuel GAS, technology IC, capacity 400, No interconnection agreement, projected 2027-05-01."
+              },
+              {
+                "url": "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/26INR0685/campus-capital-west-texas-natural-gas-reciprocating-power-i",
+                "ok": true,
+                "contains_value": true,
+                "name_found": true,
+                "note": "A lead site page for 26INR0685, used only to confirm the project name and county; it is not the source of any value."
+              }
+            ],
+            "milestones": [
+              {
+                "status": "announced",
+                "year": "2025",
+                "period": "July",
+                "sources": [
+                  "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+                ]
+              }
+            ],
+            "not_found": {
+              "Start year": "The report gives a projected commercial operation date of 2027-05-01 but no start year is entered because the date is a developer estimate; searched the report and lead sites."
+            },
+            "researcher_notes": "All values are from the ERCOT report, sheet Project Details - Large Gen, row 963. The projected date is 2027-05-01. No signed interconnection agreement is shown, so the status is announced."
+          }
+        ],
+        "record_id": "us-tx:new:august-partners-reeves-power-station"
+      }
+    },
+    {
+      "plant_name": "Valentine Energy Center power station",
+      "gem_plant_id": "",
+      "watch_case": "grid_queue_only",
+      "recheck_by": "2027-03",
+      "monitor_kind": "new_to_tracker",
+      "irp": false,
+      "owner": "Valentine Energy Center LLC [100%]",
+      "capacity_mw": 162.3,
+      "status": "announced",
+      "queue_ids": [
+        "ERCOT 29INR0287"
+      ],
+      "refs": {
+        "links": [
+          "https://www.interconnection.fyi/project/ercot-29inr0287",
+          "https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.interconnection.fyi/project/ercot-29inr0287",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Queue tracker page naming the request, applicant and county."
+        },
+        {
+          "url": "https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933",
+          "ok": true,
+          "contains_value": true,
+          "name_found": false,
+          "note": "ERCOT report listing page; applicant name read from the workbook row, sheet Project Details - Large Gen, column Interconnecting Entity."
+        },
+        {
+          "url": "https://www.interconnection.fyi/project/ercot-29inr0287",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Interconnection queue tracker page for request 29INR0287, Valentine Energy Center, listing 162.3 MW Gas in Pecos County; page title and body carry the request number and name."
+        },
+        {
+          "url": "https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933",
+          "ok": true,
+          "contains_value": true,
+          "name_found": false,
+          "note": "ERCOT report listing page; the November 2026 Generator Interconnection Status workbook it serves, sheet Project Details - Large Gen, has the row for 29INR0287: Valentine Energy Center, county Pecos, technology IC, 162.3 MW, projected commercial operation 2031-02-28, study phase 'SS Completed, FIS Started, No IA'. The page itself shows only the report name; the row was read from the workbook."
+        }
+      ],
+      "researcher_notes": "Request 29INR0287 in the ERCOT interconnection queue is the only source for this 162.3 MW gas project in Pecos County.\n\nWhy it is not added yet:\n- No state company record was found under the name.\n- Add the plant once a source outside the queue names it, or the developer is identified. Close this item if the request is withdrawn.\n\nWhat to check next time:\n- Is the request still active?\n- Has a news story, permit, county record or utility filing named the project or its developer?\n\nApproximate point, not a site: https://www.google.com/maps/search/?api=1&query=30.7857,-102.8065\n\nWhat was found:\nSource for every value is ERCOT's November 2026 Generator Interconnection Status report, sheet Project Details - Large Gen, rows for 29INR0287. Reciprocating engines at the Lynx 138 kV point. Not tied to the other Pecos County plants. Searched for a PUC filing, county abatement, air permit and company release naming this project and found none that ties to these request numbers, so the queue is the only source. The owner is the applicant ERCOT names; no document names a parent.",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-tx:plant:monitor-76",
+      "monitor_reason": "Request 29INR0287 in the ERCOT interconnection queue is the only source for this 162.3 MW gas project in Pecos County.",
+      "proposed_add": {
+        "plant_name": "Valentine Energy Center power station",
+        "gem_plant_id": "",
+        "country": "United States",
+        "fields": {
+          "State/Province": "Texas",
+          "Local area (taluk, county)": "Pecos",
+          "Latitude": "30.7857",
+          "Longitude": "-102.8065",
+          "Location accuracy": "approximate",
+          "Owner(s)": "Valentine Energy Center LLC [100%]",
+          "Notes": "ERCOT IRN: 29INR0287"
+        },
+        "refs": {
+          "Location Data Source": [
+            "https://www.interconnection.fyi/project/ercot-29inr0287",
+            "https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933"
+          ],
+          "Owners Data Source": [
+            "https://www.interconnection.fyi/project/ercot-29inr0287",
+            "https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933"
+          ],
+          "links": [
+            "https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933"
+          ]
+        },
+        "verifications": [
+          {
+            "url": "https://www.interconnection.fyi/project/ercot-29inr0287",
+            "ok": true,
+            "contains_value": true,
+            "name_found": true,
+            "note": "Queue tracker page naming the request, applicant and county."
+          },
+          {
+            "url": "https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933",
+            "ok": true,
+            "contains_value": true,
+            "name_found": false,
+            "note": "ERCOT report listing page; applicant name read from the workbook row, sheet Project Details - Large Gen, column Interconnecting Entity."
+          }
+        ],
+        "tier": "low",
+        "checks": [],
+        "irp": false,
+        "milestones": [],
+        "not_found": {
+          "Location accuracy exact": "Searched the queue tracker and ERCOT report for a street address or parcel; they give only a substation and a county, so the point is the county center.",
+          "Equipment Manufacturer/Model": "Searched the ERCOT report and queue tracker pages; neither names a turbine or engine maker."
+        },
+        "researcher_notes": "Source for every value is ERCOT's November 2026 Generator Interconnection Status report, sheet Project Details - Large Gen, rows for 29INR0287. Reciprocating engines at the Lynx 138 kV point. Not tied to the other Pecos County plants. Searched for a PUC filing, county abatement, air permit and company release naming this project and found none that ties to these request numbers, so the queue is the only source. The owner is the applicant ERCOT names; no document names a parent.",
+        "action": "Create Valentine Energy Center power station in Texas with the unit rows below and add the ERCOT numbers to Notes.",
+        "units": [
+          {
+            "unit_name": "1",
+            "fields": {
+              "Fuel": "fossil gas: natural gas",
+              "Status": "announced",
+              "Turbine/Engine Technology": "internal combustion",
+              "Capacity (MW)": "162.3",
+              "Start year": "2031"
+            },
+            "refs": {
+              "Fuel Data Source": [
+                "https://www.interconnection.fyi/project/ercot-29inr0287",
+                "https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933"
+              ],
+              "Status Data Source": [
+                "https://www.interconnection.fyi/project/ercot-29inr0287"
+              ],
+              "Capacity Data Source": [
+                "https://www.interconnection.fyi/project/ercot-29inr0287",
+                "https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933"
+              ],
+              "Turbine/Engine Technology Data Source": [
+                "https://www.interconnection.fyi/project/ercot-29inr0287",
+                "https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933"
+              ],
+              "Start Year Data Source": [
+                "https://www.interconnection.fyi/project/ercot-29inr0287",
+                "https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933"
+              ]
+            },
+            "verifications": [
+              {
+                "url": "https://www.interconnection.fyi/project/ercot-29inr0287",
+                "ok": true,
+                "contains_value": true,
+                "name_found": true,
+                "note": "Interconnection queue tracker page for request 29INR0287, Valentine Energy Center, listing 162.3 MW Gas in Pecos County; page title and body carry the request number and name."
+              },
+              {
+                "url": "https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933",
+                "ok": true,
+                "contains_value": true,
+                "name_found": false,
+                "note": "ERCOT report listing page; the November 2026 Generator Interconnection Status workbook it serves, sheet Project Details - Large Gen, has the row for 29INR0287: Valentine Energy Center, county Pecos, technology IC, 162.3 MW, projected commercial operation 2031-02-28, study phase 'SS Completed, FIS Started, No IA'. The page itself shows only the report name; the row was read from the workbook."
+              }
+            ],
+            "milestones": [
+              {
+                "status": "announced",
+                "year": "2026",
+                "period": "February",
+                "sources": [
+                  "https://www.interconnection.fyi/project/ercot-29inr0287"
+                ]
+              }
+            ],
+            "researcher_notes": "Request 29INR0287, Valentine Energy Center, applicant Valentine Energy Center, LLC. ERCOT lists 162.3 MW, technology IC, projected commercial operation 2031-02-28, point of interconnection 60400 Lynx 138kV. Study phase: SS Completed, FIS Started, No IA. Status is announced because ERCOT shows no signed agreement yet, so the request alone makes it announced. The start year is ERCOT's projected date, not a built date."
+          }
+        ],
+        "record_id": "us-tx:new:valentine-energy-center-power-station"
+      }
+    },
+    {
+      "plant_name": "Harrison County SPP GEN-2024-377 power station",
+      "gem_plant_id": "",
+      "watch_case": "grid_queue_only",
+      "recheck_by": "2027-03",
+      "monitor_kind": "new_to_tracker",
+      "irp": false,
+      "owner": "",
+      "capacity_mw": 1694.13,
+      "status": "announced",
+      "queue_ids": [
+        "SPP GEN-2024-377"
+      ],
+      "refs": {
+        "links": [
+          "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The Southwest Power Pool active generation interconnection queue CSV (updated 12/9/2026), row GEN-2024-377: Texas, Harrison County, owner at point of interconnection AEP, Pirkey 345 kV Substation, fuel Gas, nameplate capacity 1694.135, status DISIS STAGE, request received 3/1/2025."
+        }
+      ],
+      "researcher_notes": "Request GEN-2024-377 in the Southwest Power Pool interconnection queue is the only source for this 1694.13 MW gas project in Harrison County.\n\nWhy it is not added yet:\n- The queue does not say who filed it.\n- Add the plant once a source outside the queue names it, or the developer is identified. Close this item if the request is withdrawn.\n\nWhat to check next time:\n- Is the request still active?\n- Has a news story, permit, county record or utility filing named the project or its developer?\n\nApproximate point, not a site: https://www.google.com/maps/search/?api=1&query=32.461,-94.4848\n\nWhat was found:\nSPP request GEN-2024-377 is a thermal gas project in Harrison County with nameplate 1,694.135 MW (1,350 MW injection), connecting at the Pirkey 345 kV substation, AEP as transmission owner, in the 2024 cluster study, requested March 1, 2025, in service January 5, 2030. No developer is named. SWEPCO's Hallsville Natural Gas Plant (L100000104209, 450 MW) is the 138 kV replacement request GEN-2022-GR1 and is not this request. The point is the Pirkey substation point already in GEM. Queue entry only, so announced.",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-tx:plant:monitor-85",
+      "monitor_reason": "Request GEN-2024-377 in the Southwest Power Pool interconnection queue is the only source for this 1694.13 MW gas project in Harrison County.",
+      "proposed_add": {
+        "plant_name": "Harrison County SPP GEN-2024-377 power station",
+        "gem_plant_id": "",
+        "country": "United States",
+        "fields": {
+          "State/Province": "Texas",
+          "Local area (taluk, county)": "Harrison",
+          "Latitude": "32.461",
+          "Longitude": "-94.4848",
+          "Location accuracy": "approximate"
+        },
+        "refs": {
+          "Location Data Source": [
+            "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+          ]
+        },
+        "verifications": [
+          {
+            "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+            "ok": true,
+            "contains_value": true,
+            "name_found": true,
+            "note": "The Southwest Power Pool active generation interconnection queue CSV (updated 12/9/2026), row GEN-2024-377: Texas, Harrison County, owner at point of interconnection AEP, Pirkey 345 kV Substation, fuel Gas, nameplate capacity 1694.135, status DISIS STAGE, request received 3/1/2025."
+          }
+        ],
+        "tier": "medium",
+        "checks": [],
+        "irp": false,
+        "milestones": [
+          {
+            "status": "announced",
+            "year": "2025",
+            "period": "March",
+            "sources": [
+              "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+            ]
+          }
+        ],
+        "not_found": {
+          "Owner(s)": "The queue row names the transmission owner AEP and no project owner. Searched the queue row, the interconnection.fyi listing and news; none names the company.",
+          "Turbine/Engine Technology": "Searched the queue row, the interconnection.fyi listing and news, the same places searched for the owner. The queue gives only fuel type Gas, and none of them names a turbine or engine design."
+        },
+        "researcher_notes": "SPP request GEN-2024-377 is a thermal gas project in Harrison County with nameplate 1,694.135 MW (1,350 MW injection), connecting at the Pirkey 345 kV substation, AEP as transmission owner, in the 2024 cluster study, requested March 1, 2025, in service January 5, 2030. No developer is named. SWEPCO's Hallsville Natural Gas Plant (L100000104209, 450 MW) is the 138 kV replacement request GEN-2022-GR1 and is not this request. The point is the Pirkey substation point already in GEM. Queue entry only, so announced.",
+        "action": "Create Pirkey 345 kV GEN-2024-377 power station with the unit row below.",
+        "units": [
+          {
+            "unit_name": "1",
+            "fields": {
+              "Fuel": "fossil gas: natural gas",
+              "Status": "announced",
+              "Turbine/Engine Technology": "unknown",
+              "Capacity (MW)": "1694.135"
+            },
+            "refs": {
+              "Fuel Data Source": [
+                "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+              ],
+              "Status Data Source": [
+                "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+              ],
+              "Capacity Data Source": [
+                "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+              ]
+            },
+            "verifications": [
+              {
+                "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+                "ok": true,
+                "contains_value": true,
+                "name_found": true,
+                "note": "The Southwest Power Pool active generation interconnection queue CSV (updated 12/9/2026), row GEN-2024-377: Texas, Harrison County, owner at point of interconnection AEP, Pirkey 345 kV Substation, fuel Gas, nameplate capacity 1694.135, status DISIS STAGE, request received 3/1/2025."
+              }
+            ],
+            "milestones": [
+              {
+                "status": "announced",
+                "year": "2025",
+                "period": "March",
+                "sources": [
+                  "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+                ]
+              }
+            ],
+            "researcher_notes": "Queue row GEN-2024-377: fuel type, status and request date are in the same row. Technology is unknown: the queue row, the interconnection.fyi listing and news were searched and none names a turbine or engine design."
+          }
+        ],
+        "record_id": "us-tx:new:harrison-county-spp-gen-2024-377-power-station"
+      }
+    },
+    {
+      "plant_name": "Harrison County SPP GEN-2024-343 power station",
+      "gem_plant_id": "",
+      "watch_case": "grid_queue_only",
+      "recheck_by": "2027-03",
+      "monitor_kind": "new_to_tracker",
+      "irp": false,
+      "owner": "",
+      "capacity_mw": 510,
+      "status": "announced",
+      "queue_ids": [
+        "SPP GEN-2024-343"
+      ],
+      "refs": {
+        "links": [
+          "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The Southwest Power Pool active generation interconnection queue CSV (updated 12/9/2026), row GEN-2024-343: Texas, Harrison County, owner at point of interconnection AEP, LeBrock 345 kV Substation, fuel Gas, nameplate capacity 510, status DISIS STAGE, request received 3/1/2025."
+        }
+      ],
+      "researcher_notes": "Request GEN-2024-343 in the Southwest Power Pool interconnection queue is the only source for this 510 MW gas project in Harrison County.\n\nWhy it is not added yet:\n- The queue does not say who filed it.\n- Add the plant once a source outside the queue names it, or the developer is identified. Close this item if the request is withdrawn.\n\nWhat to check next time:\n- Is the request still active?\n- Has a news story, permit, county record or utility filing named the project or its developer?\n\nApproximate point, not a site: https://www.google.com/maps/search/?api=1&query=32.5449,-94.3674\n\nWhat was found:\nSPP request GEN-2024-343 is a thermal gas project in Harrison County with nameplate 510 MW (235 MW injection), connecting at the LeBrock 345 kV substation, AEP as transmission owner, 2024 cluster study, requested March 1, 2025, in service December 1, 2029. No developer is named. The point is the Marshall area, approximate. Queue entry only, so announced.",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-tx:plant:monitor-86",
+      "monitor_reason": "Request GEN-2024-343 in the Southwest Power Pool interconnection queue is the only source for this 510 MW gas project in Harrison County.",
+      "proposed_add": {
+        "plant_name": "Harrison County SPP GEN-2024-343 power station",
+        "gem_plant_id": "",
+        "country": "United States",
+        "fields": {
+          "State/Province": "Texas",
+          "Local area (taluk, county)": "Harrison",
+          "Latitude": "32.5449",
+          "Longitude": "-94.3674",
+          "Location accuracy": "approximate"
+        },
+        "refs": {
+          "Location Data Source": [
+            "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+          ]
+        },
+        "verifications": [
+          {
+            "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+            "ok": true,
+            "contains_value": true,
+            "name_found": true,
+            "note": "The Southwest Power Pool active generation interconnection queue CSV (updated 12/9/2026), row GEN-2024-343: Texas, Harrison County, owner at point of interconnection AEP, LeBrock 345 kV Substation, fuel Gas, nameplate capacity 510, status DISIS STAGE, request received 3/1/2025."
+          }
+        ],
+        "tier": "medium",
+        "checks": [],
+        "irp": false,
+        "milestones": [
+          {
+            "status": "announced",
+            "year": "2025",
+            "period": "March",
+            "sources": [
+              "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+            ]
+          }
+        ],
+        "not_found": {
+          "Owner(s)": "The queue row names the transmission owner AEP and no project owner. Searched the queue row, the interconnection.fyi listing and news; none names the company.",
+          "Turbine/Engine Technology": "Searched the queue row, the interconnection.fyi listing and news, the same places searched for the owner. The queue gives only fuel type Gas, and none of them names a turbine or engine design."
+        },
+        "researcher_notes": "SPP request GEN-2024-343 is a thermal gas project in Harrison County with nameplate 510 MW (235 MW injection), connecting at the LeBrock 345 kV substation, AEP as transmission owner, 2024 cluster study, requested March 1, 2025, in service December 1, 2029. No developer is named. The point is the Marshall area, approximate. Queue entry only, so announced.",
+        "action": "Create LeBrock 345 kV GEN-2024-343 power station with the unit row below.",
+        "units": [
+          {
+            "unit_name": "1",
+            "fields": {
+              "Fuel": "fossil gas: natural gas",
+              "Status": "announced",
+              "Turbine/Engine Technology": "unknown",
+              "Capacity (MW)": "510.0"
+            },
+            "refs": {
+              "Fuel Data Source": [
+                "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+              ],
+              "Status Data Source": [
+                "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+              ],
+              "Capacity Data Source": [
+                "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+              ]
+            },
+            "verifications": [
+              {
+                "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+                "ok": true,
+                "contains_value": true,
+                "name_found": true,
+                "note": "The Southwest Power Pool active generation interconnection queue CSV (updated 12/9/2026), row GEN-2024-343: Texas, Harrison County, owner at point of interconnection AEP, LeBrock 345 kV Substation, fuel Gas, nameplate capacity 510, status DISIS STAGE, request received 3/1/2025."
+              }
+            ],
+            "milestones": [
+              {
+                "status": "announced",
+                "year": "2025",
+                "period": "March",
+                "sources": [
+                  "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+                ]
+              }
+            ],
+            "researcher_notes": "Queue row GEN-2024-343: fuel type, status and request date are in the same row. Technology is unknown: the queue row, the interconnection.fyi listing and news were searched and none names a turbine or engine design."
+          }
+        ],
+        "record_id": "us-tx:new:harrison-county-spp-gen-2024-343-power-station"
+      }
+    },
+    {
+      "plant_name": "Harrison County SPP GEN-2023-059 power station",
+      "gem_plant_id": "",
+      "watch_case": "grid_queue_only",
+      "recheck_by": "2027-03",
+      "monitor_kind": "new_to_tracker",
+      "irp": false,
+      "owner": "",
+      "capacity_mw": null,
+      "status": "announced",
+      "queue_ids": [
+        "SPP GEN-2023-059"
+      ],
+      "refs": {
+        "links": [
+          "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The Southwest Power Pool active generation interconnection queue CSV (updated 12/9/2026), row GEN-2023-059: Texas, Harrison County, owner at point of interconnection AEP, Tap Rockhill to South Shreveport 138 kV line, fuel Solar and reciprocating engine gas hybrid, nameplate capacity None, status IA PENDING, request received 9/11/2023."
+        }
+      ],
+      "researcher_notes": "Request GEN-2023-059 in the Southwest Power Pool interconnection queue is the only source for this gas project in Harrison County.\n\nWhy it is not added yet:\n- The queue does not say who filed it.\n- Add the plant once a source outside the queue names it, or the developer is identified. Close this item if the request is withdrawn.\n\nWhat to check next time:\n- Is the request still active?\n- Has a news story, permit, county record or utility filing named the project or its developer?\n\nApproximate point, not a site: https://www.google.com/maps/search/?api=1&query=32.5449,-94.3674\n\nWhat was found:\nSPP request GEN-2023-059 is a 200 MW hybrid of solar and reciprocating engines (listed as Solar and RECIP Gas) in Harrison and Panola counties, tapping AEP's Rockhill to South Shreveport 138 kV line, interconnection agreement pending, requested September 11, 2023, requested in service September 30, 2026. SPP's feasibility study says the solar and gas facilities share one tie line. The split between solar and engines is not given, so no capacity is entered. Only the engine part is entered. No developer is named. The point is the Marshall area, approximate.",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-tx:plant:monitor-87",
+      "monitor_reason": "Request GEN-2023-059 in the Southwest Power Pool interconnection queue is the only source for this gas project in Harrison County.",
+      "proposed_add": {
+        "plant_name": "Harrison County SPP GEN-2023-059 power station",
+        "gem_plant_id": "",
+        "country": "United States",
+        "fields": {
+          "State/Province": "Texas",
+          "Local area (taluk, county)": "Harrison",
+          "Latitude": "32.5449",
+          "Longitude": "-94.3674",
+          "Location accuracy": "approximate"
+        },
+        "refs": {
+          "Location Data Source": [
+            "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+          ]
+        },
+        "verifications": [
+          {
+            "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+            "ok": true,
+            "contains_value": true,
+            "name_found": true,
+            "note": "The Southwest Power Pool active generation interconnection queue CSV (updated 12/9/2026), row GEN-2023-059: Texas, Harrison County, owner at point of interconnection AEP, Tap Rockhill to South Shreveport 138 kV line, fuel Solar and reciprocating engine gas hybrid, nameplate capacity None, status IA PENDING, request received 9/11/2023."
+          }
+        ],
+        "tier": "medium",
+        "checks": [],
+        "irp": false,
+        "milestones": [
+          {
+            "status": "announced",
+            "year": "2023",
+            "period": "September",
+            "sources": [
+              "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+            ]
+          }
+        ],
+        "not_found": {
+          "Owner(s)": "The queue row names the transmission owner AEP and no project owner. Searched the queue row, the interconnection.fyi listing and news; none names the company.",
+          "Capacity (MW)": "The row gives 200 MW for a solar and reciprocating engine hybrid with no split between the two, so no gas megawatts are entered."
+        },
+        "researcher_notes": "SPP request GEN-2023-059 is a 200 MW hybrid of solar and reciprocating engines (listed as Solar and RECIP Gas) in Harrison and Panola counties, tapping AEP's Rockhill to South Shreveport 138 kV line, interconnection agreement pending, requested September 11, 2023, requested in service September 30, 2026. SPP's feasibility study says the solar and gas facilities share one tie line. The split between solar and engines is not given, so no capacity is entered. Only the engine part is entered. No developer is named. The point is the Marshall area, approximate.",
+        "action": "Create Tap Rockhill GEN-2023-059 power station with the unit row below.",
+        "units": [
+          {
+            "unit_name": "1",
+            "fields": {
+              "Fuel": "fossil gas: natural gas",
+              "Status": "announced",
+              "Turbine/Engine Technology": "internal combustion"
+            },
+            "refs": {
+              "Fuel Data Source": [
+                "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+              ],
+              "Status Data Source": [
+                "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+              ],
+              "Turbine/Engine Technology Data Source": [
+                "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+              ]
+            },
+            "verifications": [
+              {
+                "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+                "ok": true,
+                "contains_value": true,
+                "name_found": true,
+                "note": "The Southwest Power Pool active generation interconnection queue CSV (updated 12/9/2026), row GEN-2023-059: Texas, Harrison County, owner at point of interconnection AEP, Tap Rockhill to South Shreveport 138 kV line, fuel Solar and reciprocating engine gas hybrid, nameplate capacity None, status IA PENDING, request received 9/11/2023."
+              }
+            ],
+            "milestones": [
+              {
+                "status": "announced",
+                "year": "2023",
+                "period": "September",
+                "sources": [
+                  "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+                ]
+              }
+            ],
+            "researcher_notes": "Queue row GEN-2023-059: fuel type, status and request date are in the same row. Technology is internal combustion because the row lists the gas part as RECIP Gas, reciprocating engines."
+          }
+        ],
+        "record_id": "us-tx:new:harrison-county-spp-gen-2023-059-power-station"
+      }
     }
   ]
 }

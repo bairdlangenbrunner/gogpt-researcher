@@ -28,7 +28,8 @@
         "Latitude": "46.9508",
         "Longitude": "-97.0759",
         "Location accuracy": "approximate",
-        "Owner(s)": "Northern States Power Co [100%]"
+        "Owner(s)": "Northern States Power Co [100%]",
+        "Notes": "MISO queue number J3163"
       },
       "refs": {
         "Location Data Source": [
@@ -36,6 +37,12 @@
         ],
         "Owners Data Source": [
           "https://www.psc.nd.gov/webdocs/case/24-0342/011-010.pdf"
+        ],
+        "links": [
+          "https://www.misoenergy.org/api/giqueue/getprojects",
+          "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+          "https://www.interconnection.fyi/project/miso-j3163",
+          "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
         ]
       },
       "verifications": [
@@ -66,11 +73,29 @@
           "contains_value": true,
           "name_found": true,
           "note": "MISO interconnection queue data. Entry J3163, Northern States Power, Cass County, North Dakota, 481 MW simple cycle combustion turbine, point of interconnection Bison, active, queued July 26, 2022."
+        },
+        {
+          "url": "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+          "ok": true,
+          "contains_value": true,
+          "note": "MISO's own queue page, for people. The Download All to CSV button above the table gives every column of the queue; search the file for J3163."
+        },
+        {
+          "url": "https://www.interconnection.fyi/project/miso-j3163",
+          "ok": true,
+          "contains_value": true,
+          "note": "interconnection.fyi's copy of the MISO queue row for J3163. It is a copy, not a second source."
+        },
+        {
+          "url": "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects",
+          "ok": true,
+          "contains_value": true,
+          "note": "Wayback Machine copy saved December 24, 2026, naming J3163. The live file changes; this copy does not."
         }
       ],
       "tier": "high",
-      "researcher_notes": "GEM does not list this plant. In case PU-24-342 at the North Dakota Public Service Commission, Northern States Power, doing business as Xcel Energy, must build a gas plant of at least 200 MW in eastern North Dakota. Its supplemental filing of August 5, 2025 says it bid 447 MW of firm dispatchable capacity directly adjacent to the Xcel Energy Bison Substation in Harmony Township, Cass County, about 10 miles west of Fargo. The project chart in that filing shows service in the third quarter of 2032. Xcel says it has already spent about 1.6 million dollars on site design, surveys, land options and MISO study payments. The timeline in the filing has the revised plant proposed in 2027, an interconnection agreement and a certificate filing in 2029, construction in 2030 and service late in 2032. The commission order of October 23, 2025 moved the deadline to December 31, 2032. MISO queue entry J3163 is the same project: Northern States Power, Cass County, 481 MW simple cycle combustion turbine, connecting at Bison. The filing gives 447 MW, so that is the capacity used. The status is announced because no certificate application or interconnection agreement exists yet. The point is the Bison Substation, so the location is approximate. The name is chosen to keep it apart from Basin Electric's Bison Generation Station in Williams County. GEM's Xcel Fargo power plant record is a cancelled 400 MW project from an earlier plan. A separate question card covers it.",
-      "action": "Create Xcel Bison Generating Station in Harmony Township, Cass County, North Dakota, owned by Northern States Power Co with parent Xcel Energy Inc, then add the one unit below. Put MISO J3163 in Other IDs.",
+      "researcher_notes": "GEM does not list this plant. In case PU-24-342 at the North Dakota Public Service Commission, Northern States Power, doing business as Xcel Energy, must build a gas plant of at least 200 MW in eastern North Dakota. Its supplemental filing of August 5, 2025 says it bid 447 MW of firm dispatchable capacity directly adjacent to the Xcel Energy Bison Substation in Harmony Township, Cass County, about 10 miles west of Fargo. The project chart in that filing shows service in the third quarter of 2032. Xcel says it has already spent about 1.6 million dollars on site design, surveys, land options and MISO study payments. The timeline in the filing has the revised plant proposed in 2027, an interconnection agreement and a certificate filing in 2029, construction in 2030 and service late in 2032. The commission order of October 23, 2025 moved the deadline to December 31, 2032. MISO queue entry J3163 is the same project: Northern States Power, Cass County, 481 MW simple cycle combustion turbine, connecting at Bison. The filing gives 447 MW, so that is the capacity used. The status is announced because no certificate application or interconnection agreement exists yet. The point is the Bison Substation, so the location is approximate. The name is chosen to keep it apart from Basin Electric's Bison Generation Station in Williams County. GEM's Xcel Fargo power plant record is a cancelled 400 MW project from an earlier plan. A separate question card covers it.\n\nTo see request J3163 yourself: 1. Open https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/ 2. Click Download All to CSV, just above the table. 3. Open the file and search it for J3163. The row gives the status, queue date, in service date, county, connection point, megawatts, fuel and turbine type. When Summer MW and Winter MW show 0, the size is in the Decision Point 1 columns.\n\nSaved copies, because the live pages change:\n- MISO's queue file, saved December 24, 2026: https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects Search it for J3163.\n- The interconnection.fyi page for J3163, saved December 24, 2026: https://web.archive.org/web/20261224155429/https://www.interconnection.fyi/project/miso-j3163",
+      "action": "Create Xcel Bison Generating Station in Harmony Township, Cass County, North Dakota, owned by Northern States Power Co with parent Xcel Energy Inc, then add the one unit below. Fill in the plant's Notes box with this line: \"MISO queue number J3163\"",
       "irp": false,
       "checks": [],
       "units": [
@@ -96,14 +121,19 @@
             "Status Data Source": [
               "https://www.psc.nd.gov/webdocs/case/24-0342/011-010.pdf",
               "https://www.misoenergy.org/api/giqueue/getprojects",
-              "https://www.psc.nd.gov/webdocs/case/24-0342/009-010.pdf"
+              "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+              "https://www.psc.nd.gov/webdocs/case/24-0342/009-010.pdf",
+              "https://www.interconnection.fyi/project/miso-j3163",
+              "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
             ],
             "Start Year Data Source": [
               "https://www.psc.nd.gov/webdocs/case/24-0342/011-010.pdf"
             ],
             "Turbine/Engine Technology Data Source": [
               "https://www.psc.nd.gov/webdocs/case/24-0342/011-010.pdf",
-              "https://www.misoenergy.org/api/giqueue/getprojects"
+              "https://www.misoenergy.org/api/giqueue/getprojects",
+              "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+              "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
             ],
             "Latest Activity Data Source": [
               "https://www.psc.nd.gov/webdocs/case/24-0342/016-010.pdf"
@@ -137,6 +167,24 @@
               "contains_value": true,
               "name_found": true,
               "note": "Queue entry J3163, simple cycle combustion turbine, active."
+            },
+            {
+              "url": "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+              "ok": true,
+              "contains_value": true,
+              "note": "MISO's own queue page, for people. The Download All to CSV button above the table gives every column of the queue; search the file for J3163."
+            },
+            {
+              "url": "https://www.interconnection.fyi/project/miso-j3163",
+              "ok": true,
+              "contains_value": true,
+              "note": "interconnection.fyi's copy of the MISO queue row for J3163. It is a copy, not a second source."
+            },
+            {
+              "url": "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects",
+              "ok": true,
+              "contains_value": true,
+              "note": "Wayback Machine copy saved December 24, 2026, naming J3163. The live file changes; this copy does not."
             }
           ],
           "action": "Add one simple cycle gas turbine unit of 447 MW, natural gas, announced, start year 2032. Milestone timeline: add an announced milestone for January 2024, when Xcel proposed the Bison plant in a bid to the Minnesota Public Utilities Commission, with an Xcel presentation filed in November 2024 as the source.",
@@ -154,7 +202,10 @@
           ]
         }
       ],
-      "record_id": "us-nd:new:xcel-bison-generating-station"
+      "record_id": "us-nd:new:xcel-bison-generating-station",
+      "queue_ids": [
+        "MISO J3163"
+      ]
     },
     {
       "plant_name": "Coal Creek gas plant",

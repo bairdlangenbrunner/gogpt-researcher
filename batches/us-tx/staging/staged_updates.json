@@ -24673,8 +24673,7 @@
       "country": "United States",
       "record_id": "L100000104207:plant:location-source",
       "cluster": "G100001052925",
-      "verdict": "match",
-      "reverified": true,
+      "verdict": "fill",
       "fields": {
         "Latitude": "34.0825940",
         "Longitude": "-99.1758280",
@@ -24714,13 +24713,15 @@
       "independent": false,
       "source_language": "en",
       "researcher_notes": "This is the EIA-860M monthly generator file for October 2026, at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx. I downloaded it and read it with a script. Where to find it: - Open the sheet named Retired, plant ID 127, generator 1, Oklaunion Power Station, Wilbarger County. The Latitude column reads 34.0825. - The point in the database is 34.08259, a difference of about 10 meters. So the database point matches the federal table and stays as it is. Same row of the EIA-860M October 2026 file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Retired, plant ID 127. The Longitude column reads -99.1753. The database value is -99.17583, about 25 meters away, so it stays. A federal government table, the EIA-860M October 2026 file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, publishes coordinates for this plant, plant ID 127 on the Retired sheet. They agree with the database point within about 30 meters. A government-published coordinate is an accepted route to an exact point, so exact stands.",
-      "action": "Leave the point of unit Unit 1, timepoint 2 (G100001052925) as it is. Add the link below to the Location Data Source box. Keep the links already there.",
+      "action": "Leave the coordinates and Location accuracy as they are. The Location Data Source box is empty, and the validation panel reports it. Add the link below to that box.",
       "applies_to_all_units": true,
       "sibling_unit_ids": [],
       "sibling_current": {},
       "checks": [
         7
-      ]
+      ],
+      "location_method": "published",
+      "location_route": "The federal EIA-860M October 2026 file publishes coordinates for this plant, plant ID 127 on the Retired sheet. They match the point GEM already holds."
     },
     {
       "gem_unit_id": "G100001052925",
@@ -29241,6 +29242,49 @@
       "action": "Leave Backup Power of unit 1 (G100001090994) as no. It is still correct. Add the link below to the Backup Power Data Source box. Keep the links already there.",
       "checks": [
         39
+      ]
+    },
+    {
+      "gem_unit_id": "G100001090994",
+      "gem_plant_id": "L100001080969",
+      "plant_name": "Project Horizon power station",
+      "unit_name": "1",
+      "country": "United States",
+      "cluster": "G100001090994",
+      "source_language": "en",
+      "record_id": "L100001080969:G100001090994:milestone-pre-construction",
+      "verdict": "fill",
+      "fields": {},
+      "current": {},
+      "refs": {},
+      "verifications": [
+        {
+          "url": "https://www.co.pecos.tx.us/regular_session_agenda-20251110/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Pecos County regular session agenda of November 10, 2025, item 26. The page names Poolside Inc. and the Tax Abatement Agreement."
+        }
+      ],
+      "tier": "medium",
+      "independent": false,
+      "milestones": [
+        {
+          "status": "pre-construction",
+          "year": 2025,
+          "period": "November",
+          "sources": [
+            "https://www.co.pecos.tx.us/regular_session_agenda-20251110/"
+          ],
+          "note": "Poolside's tax abatement agreement went to the Pecos County Commissioners Court on November 10, 2025"
+        }
+      ],
+      "researcher_notes": "The earliest request for a government approval I found for this project is Poolside's tax abatement. It was on the Pecos County Commissioners Court agenda for November 10, 2025.\n\nWhere to find it:\n- Open https://www.co.pecos.tx.us/regular_session_agenda-20251110/ and go to item 26. It reads \"Accept, Approve, and Execute a Tax Abatement Agreement with Poolside Inc., located within the Longfellow Renewable Energy Reinvestment Zone\".\n- The date is in the page title.\n\nWhat this does not show:\n- The item does not name Project Horizon, a power plant or a phase. Project Horizon is Poolside's campus on Longfellow Ranch in this county.\n- The agenda does not show the vote. I did not find minutes.\n- It is a tax agreement, not a construction permit. GEM's definition of pre-construction includes seeking government approvals, so I used it.\n\nPermits I checked in the state registry:\n- Air permit 183235, dated March 9, 2026, is held by the Phase 2 company, so I did not use it for this unit.\n- The only Phase 1 permit I found is a wastewater permit, RN112570122, dated November 24, 2026.",
+      "action": "In the unit's Milestone Timeline, the pre-construction step has no date. Set its Event Year to 2025 and its month to November. Add the link below to that step's sources and keep the sources already there.",
+      "checks": [
+        7,
+        10,
+        38
       ]
     },
     {

@@ -158,3 +158,19 @@ def test_a_narrow_batch_answers_for_the_plants_it_changes(tmp_path):
     assert [k for k, _ in out] == ["L1:G1"]
     out, info = gate_validation(ix, {"qa": []}, vp, now=NOW)
     assert out == [] and "skipped" in info[0]
+
+
+def test_coal_and_bioenergy_units_are_ignored_even_with_some_gas():
+    import validation_report as vr
+
+    def kind(fuels, tracker):
+        unit = (1, "Unit 1", 9, fuels, None, tracker)
+        return vr.classify("Required", 'Unit "Unit 1" - Capacity', "Required", unit, [], {}, {}, {})[0]
+
+    assert kind([2], "GCPT") == "exception"
+    assert kind([3, 2], "GCPT") == "exception"
+    assert kind([3, 5], "GBPT") == "exception"
+    assert kind([3], "GOGPT") == "fix"          # the gas unit after a coal conversion
+    assert kind([3, 2], "GOGPT") == "fix"
+    # an item about the whole plant has no unit and always counts
+    assert vr.classify("Required", "Latitude", "Required", None, [2, 3], {}, {}, {})[0] == "fix"

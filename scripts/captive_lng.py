@@ -7,22 +7,29 @@ centers, for a US state).
 Usage (from scripts/):
     python captive_lng.py --state Maryland
     python captive_lng.py --country Germany
-    python captive_lng.py --state Texas --refresh           # re-download both workbooks
+    python captive_lng.py --state Texas --refresh           # re-read both workbooks and the LNG database
     python captive_lng.py --state Texas --from-dir ../work/captive   # offline / tests
 
 Reads
     the captive LNG workbook ("Use this - Captive PPs_All Regions_<date>.xlsx",
-    the file checklist row 6 links; CAPTIVE_FILE below) and the LNG tracker
-    download it was built from (LNG_FILE). Both are xlsx files on the work
-    Drive, downloaded through the gws work profile (read-only, never a public
-    export URL) into work/captive/ and kept seven days; --refresh re-downloads.
+    the file checklist row 6 links; CAPTIVE_FILE below) and the LNG team's
+    marked-up tracker workbook (LNG_FILE, built from a March 2026 download).
+    Both are xlsx files on the work Drive, downloaded through the gws work
+    profile (read-only, never a public export URL) into work/captive/ and kept
+    seven days; --refresh re-downloads.
+    the live LNG tracker, pulled read-only from the database with
+    ../gem-db-ops/lng/pull.py into work/captive/lng_live.csv once a day
+    (Baird 2026-12-23). Every status, owner, place and coordinate comes from
+    this pull. The marked-up workbook now supplies only the three columns the
+    LNG team fills in by hand, which the database does not hold: Researched?,
+    Captive gas power plant GEM ID and Additional notes.
     They hold a colleague's working notes: keep them under work/, never commit.
     The captive workbook has one pair of tabs per region: "<Region> -
     Qualifying (>=20MW)" (EU and UK) or "(>=50MW)" (everywhere else), and
     "<Region> - Excluded". Terminal ID is the LNG tracker's Project ID, so the
-    tracker supplies the country, state, status, owner and coordinates for
-    every row, and its "Captive gas power plant GEM ID" column names the GOGPT
-    plant where the LNG team already linked one.
+    live pull supplies the country, state, status, owner and coordinates for
+    every row, and the marked-up workbook's "Captive gas power plant GEM ID"
+    column names the GOGPT plant where the LNG team already linked one.
     the GOGPT-scoped export, for the scope's plants.
 
 Writes  work/captive_<tag>.json and .md (tag = us-<state-slug> or <country-slug>)
@@ -40,8 +47,12 @@ Writes  work/captive_<tag>.json and .md (tag = us-<state-slug> or <country-slug>
                  says LNG, or captive type says liquefaction) but match no row
     data_center  for a US state: the plants GEM already marks as data-center
                  captive, for the row 39 block
+    status_sync  one row per unit of every plant related to an LNG terminal: the
+                 unit's status, the status of the terminal phase it matches, and
+                 a verdict (in_step, out_of_step, check)
     tasks        one whole-plant task per matched GEM plant, in the shape
-                 build_state_brief.py --captive reads (kind fix, checks [6, 44])
+                 build_state_brief.py --captive reads (kind fix, checks [6, 44]),
+                 and one task per unit whose status is out of step
     brief        the block for the scope-wide research agent (also the .md):
                  the matched terminals, the qualifying terminals GEM lacks (new
                  plant candidates), the excluded terminals (do not add), and for
@@ -53,6 +64,12 @@ a lead list. Check its Qualifying rows first (50 MW, or 20 MW in the EU and UK),
 but any captive LNG plant verified at the threshold is an add. Data center
 power, gas or diesel, routine or backup, is added at the summed nameplate
 threshold; a backup engine fleet is never a watch item for being backup.
+
+Status sync (Baird 2026-12-23): a power plant that serves an LNG terminal has
+the same status as that terminal in the LNG database, phase by phase. Terminal
+under construction means the power unit is construction. A plant that is only
+linked to a terminal (it burns gas the terminal delivers) is listed as "check",
+because it is a separate project with its own dates.
 """
 from __future__ import annotations
 
@@ -67,13 +84,15 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from paths import gogpt_scoped_csv, work_dir  # noqa: E402
+from paths import db_ops_repo, gogpt_scoped_csv, work_dir  # noqa: E402
 
 CAPTIVE_FILE = "19YvVT918PYHq_DkdvKWtoXYJ2Xl7l7R3"   # captive LNG workbook (xlsx on Drive)
 LNG_FILE = "1iOrpj-498jLR7QSkNRljUsgmfzRYNUfO"       # LNG tracker download (xlsx on Drive)
 CAPTIVE_URL = f"https://docs.google.com/spreadsheets/d/{CAPTIVE_FILE}"
 LNG_URL = f"https://docs.google.com/spreadsheets/d/{LNG_FILE}"
 CACHE_DAYS = 7
+LNG_PULL = db_ops_repo() / "lng" / "pull.py"
+LNG_LIVE = "lng_live.csv"                            # that script's output, one row per terminal unit
 NEAR_KM = 5.0          # a GEM plant this close to the terminal is a candidate match
 CLOSE_KM = 2.0         # this close counts as the terminal's own plant
 
@@ -190,6 +209,28 @@ def fetch_workbooks(refresh, from_dir=None):
                 "captive_file": CAPTIVE_FILE, "lng_file": LNG_FILE}
         meta_p.write_text(json.dumps(meta, indent=1), encoding="utf-8")
     return cap, trk, meta["read"]
+
+
+def fetch_live(refresh, from_dir=None):
+    """The live LNG tracker as a csv, pulled again when the file is not from
+    today. Returns (path, date), or (None, None) for a --from-dir folder without
+    one. A failed pull stops the run: an old status must never look current."""
+    p = (Path(from_dir) if from_dir else cache_dir()) / LNG_LIVE
+    def day():
+        return datetime.date.fromtimestamp(p.stat().st_mtime).isoformat()
+    if from_dir:
+        return (p, day()) if p.exists() else (None, None)
+    if refresh or not p.exists() or day() != datetime.date.today().isoformat():
+        if not LNG_PULL.exists():
+            sys.exit(f"ERROR: {LNG_PULL} not found; clone the gem-db-ops repo beside this one")
+        tmp = p.with_name("lng_live_new.csv")
+        r = subprocess.run([sys.executable, str(LNG_PULL), "--output", str(tmp)],
+                           capture_output=True, text=True, cwd=str(LNG_PULL.parent))
+        if r.returncode != 0 or not tmp.exists() or tmp.stat().st_size == 0:
+            tail = " | ".join(((r.stderr or r.stdout).strip().splitlines() or ["no output"])[-3:])
+            sys.exit(f"ERROR: the live LNG pull failed: {tail}")
+        tmp.replace(p)
+    return p, day()
 
 
 # ---------------------------------------------------------------- the workbooks
@@ -314,6 +355,173 @@ def read_lng_tracker(path):
     return terms, ws_.title
 
 
+def read_lng_live(path, marked):
+    """The live LNG export, one dict per terminal in read_lng_tracker's shape plus
+    `units`. The LNG team's hand-filled columns are carried over from `marked`,
+    the marked-up workbook. A terminal only the workbook has keeps its place and
+    links but loses its status, because the database no longer holds it."""
+    hand = ("captive_gem_ids", "captive_names", "researched", "notes")
+    terms = {}
+    with open(path, encoding="utf-8-sig", newline="") as f:
+        reader = csv.DictReader(f)
+        for h in ("TerminalID", "TerminalName", "UnitName", "Status", "Country/Area", "State/Province"):
+            if h not in (reader.fieldnames or []):
+                sys.exit(f"ERROR: column {h!r} missing from the live LNG export {path}")
+        for r in reader:
+            tid = ws(r.get("TerminalID"))
+            if not tid.startswith("T"):
+                continue
+            old = marked.get(tid) or {}
+            t = terms.setdefault(tid, {
+                "terminal_id": tid, "name": ws(r.get("TerminalName")), "country": ws(r.get("Country/Area")),
+                "state": ws(r.get("State/Province")), "location": ws(r.get("Location")),
+                "statuses": [], "facility_types": [], "owner": ws(r.get("Owner")),
+                "parent": ws(r.get("Parent")), "operator": ws(r.get("Operator")),
+                "lat": num(r.get("Latitude")), "lon": num(r.get("Longitude")), "units": [],
+                **{k: list(old.get(k) or []) for k in hand}})
+            for key, col in (("statuses", "Status"), ("facility_types", "FacilityType")):
+                v = ws(r.get(col))
+                if v and v not in t[key]:
+                    t[key].append(v)
+            t["units"].append({"unit_id": ws(r.get("UnitID")), "name": ws(r.get("UnitName")),
+                               "status": ws(r.get("Status")).lower(), "type": ws(r.get("FacilityType")).lower(),
+                               "refs": [u for u in split_links(r.get("Status [ref]")) if not is_gem_link(u)]})
+    for tid, old in marked.items():
+        if tid not in terms:
+            terms[tid] = {**old, "statuses": [], "units": []}
+    return terms
+
+
+# ---------------------------------------------------------------- status sync
+
+ROMAN = {"i": 1, "ii": 2, "iii": 3, "iv": 4, "v": 5}
+PHASE_RE = re.compile(r"\bphase\s+(\d+|i{1,3}|iv|v)\b", re.I)
+TRAIN_RE = re.compile(r"\bt?0*(\d+)(?:\s*[-\u2013]\s*t?0*(\d+))?\b", re.I)
+LINK_ID_RE = re.compile(r"\b[LT](\d{12})\b")
+
+
+def unit_parts(name):
+    """What a unit name says about its place in the project: phase number, whether
+    it is an expansion, and the train numbers ("Phase 2 (T27-36)", "T5", "1")."""
+    n = ws(name)
+    m = PHASE_RE.search(n)
+    phase = (ROMAN.get(m.group(1).lower()) or int(m.group(1))) if m else None
+    inner = re.search(r"\(([^)]*)\)", n)
+    src = inner.group(1) if inner else n
+    trains = set()
+    if inner or re.fullmatch(r"t?\d+(\s*[-\u2013]\s*t?\d+)?", n, re.I):
+        if re.fullmatch(r"[\st\d,&\u2013-]+", src, re.I):
+            for a, b in TRAIN_RE.findall(src):
+                a, b = int(a), int(b or a)
+                if a <= b < a + 200:
+                    trains.update(range(a, b + 1))
+    return {"phase": phase, "expansion": "expansion" in n.lower(), "trains": trains,
+            "bare": not m and not inner and bool(trains)}
+
+
+def terminal_units_for(unit_name, units):
+    """The terminal units this power unit serves, and whether that was read from
+    the names (True) or is just every unit of the terminal (False)."""
+    export = [u for u in units if "export" in u["type"]]
+    units = export or units          # an old import dock says nothing about the liquefaction plant
+    if len(units) < 2:
+        return units, True
+    me, parts = unit_parts(unit_name), [(u, unit_parts(u["name"])) for u in units]
+    if me["trains"] and not me["bare"]:
+        hit = [u for u, p in parts if p["trains"] & me["trains"]]
+        if hit:
+            return hit, True
+    n = me["phase"] or (min(me["trains"]) if me["bare"] else None)
+    if n is not None or me["expansion"]:
+        same = [(u, p) for u, p in parts if p["expansion"] == me["expansion"]]
+        hit = [u for u, p in same if p["phase"] is not None and p["phase"] == n]
+        if not hit and me["expansion"]:
+            hit = [u for u, p in same if p["phase"] is None]
+        if not hit and not any(p["phase"] for _, p in same):
+            hit = [u for u, p in same if n in p["trains"]]
+        if hit:
+            return hit, True
+    return units, False
+
+
+def status_group(s):
+    s = re.sub(r"\s*[-\u2013]\s*inferred.*$", "", ws(s).lower())
+    return {"announced": "proposed", "pre-construction": "proposed", "idled": "mothballed"}.get(s, s)
+
+
+def related_terminals(p, tracker, matched):
+    """[(terminal, how, serves)] for one GEM plant. `serves` is True when the plant
+    powers the terminal, False when it is only linked to it. `matched` holds the
+    terminal IDs the captive sheet's rows already matched to the plant."""
+    linked = p["linked_projects"]
+    ids = {"T" + d for d in LINK_ID_RE.findall(linked)}
+    names = {norm_key(x) for x in linked.split(",") if norm_key(x)}
+    captive = (bool(p["captive"].get("Captive industry use")) and not looks_data_center(p)) or looks_lng_type(p)
+    toks, out = name_tokens(p["plant_name"]), []
+    for t in tracker.values():
+        if not t.get("units"):
+            continue
+        tt = name_tokens(t["name"])
+        d = km(t["lat"], t["lon"], p["lat"], p["lon"])
+        own_name = bool(tt) and tt <= toks and "lng" in p["plant_name"].lower() and d is not None and d <= NEAR_KM
+        if p["plant_id"] in t["captive_gem_ids"]:
+            out.append((t, "the LNG team's captive plant ID", True))
+        elif t["terminal_id"] in ids or norm_key(t["name"]) in names:
+            out.append((t, "the plant's Linked Projects field", captive or own_name))
+        elif t["terminal_id"] in matched:
+            out.append((t, "the captive LNG sheet", captive or own_name))
+        elif own_name:
+            out.append((t, "its name and location", captive))
+    # a plant linked to two terminals (Arctic LNG 2 and the port its cargoes reach) follows the one it is named for
+    named = [x for x in out if name_tokens(x[0]["name"]) and name_tokens(x[0]["name"]) <= toks]
+    return named or out
+
+
+def sync_plant(p, tracker, matched):
+    rows = []
+    for t, how, serves in related_terminals(p, tracker, matched):
+        for u in p["units"]:
+            hits, exact = terminal_units_for(u["unit_name"], t["units"])
+            groups = {status_group(h["status"]) for h in hits if h["status"]}
+            mine = status_group(u["status"])
+            if not groups:
+                verdict = "check"
+            elif groups == {mine}:
+                verdict = "in_step"
+            elif not serves or mine in groups or not exact and len(groups) > 1:
+                verdict = "check"
+            else:
+                verdict = "out_of_step"
+            rows.append({"plant_id": p["plant_id"], "plant_name": p["plant_name"], "unit_id": u["unit_id"],
+                         "unit_name": u["unit_name"], "status": u["status"], "terminal": t["name"],
+                         "terminal_id": t["terminal_id"], "related_by": how, "serves_terminal": serves,
+                         "terminal_units": [{"name": h["name"], "status": h["status"]} for h in hits],
+                         "terminal_refs": list(dict.fromkeys(r for h in hits for r in h["refs"])),
+                         "verdict": verdict})
+    return rows
+
+
+def terminal_side(row):
+    return "; ".join(f"{h['name'] or 'the whole terminal'} is {h['status'] or 'blank'}" for h in row["terminal_units"])
+
+
+def sync_task(row, read_date):
+    leads = ", ".join(row["terminal_refs"][:6]) or "none given"
+    text = (f"The LNG database has {row['terminal']} ({row['terminal_id']}) at a different status. "
+            f"Pulled on {read_date}: {terminal_side(row)}. This power unit is {row['status'] or 'blank'}. A power "
+            "plant that serves an LNG terminal has the same status as the terminal phase it serves (Baird, "
+            "December 2026). Change this unit's status to match, with a dated status step. The LNG database is "
+            "never the source: find a public document that supports the status. Construction still needs a "
+            "report of physical work, and operating still needs commercial operation. If the public record "
+            "shows the LNG database is the one that is wrong, or this power unit is truly at another step, do "
+            "not change the status. Write a question on Status that says which record should change and why, so "
+            f"both databases end up the same. Links the LNG database gives for its status, to check: {leads}.")
+    return {"plant_id": row["plant_id"], "plant_name": row["plant_name"], "unit_id": row["unit_id"],
+            "unit_name": row["unit_name"], "source": "captive_lng", "section": "LNG status sync", "kind": "fix",
+            "terminal": row["terminal"], "terminal_id": row["terminal_id"], "task": text,
+            "fields": ["Status", "Status Detail"], "checks": [6, 44], "confidence": "high"}
+
+
 # ---------------------------------------------------------------- the export
 
 def load_export(csv_path, scope):
@@ -347,13 +555,17 @@ def plant_summary(pid, rows):
             "statuses": sorted({ws(r.get("Status")) for r in rows if ws(r.get("Status"))}),
             "capacity_mw": round(sum(c for c in caps if c is not None), 1),
             "captive": {h: ws(first.get(h)) for h in CAPTIVE_COLS},
+            "linked_projects": ws(first.get("Linked Projects")),
             "wiki": ws(first.get("Wiki URL"))}
 
 
-def looks_lng(p):
-    n = p["plant_name"].lower()
+def looks_lng_type(p):
     typ = p["captive"].get("Captive industry type", "").lower()
-    return "lng" in n or any(t in typ for t in LIQ_TYPES)
+    return any(t in typ for t in LIQ_TYPES)
+
+
+def looks_lng(p):
+    return "lng" in p["plant_name"].lower() or looks_lng_type(p)
 
 
 def looks_data_center(p):
@@ -525,7 +737,21 @@ def render_brief(scope, data):
           "threshold; then it is an add like any other.",
           "6. Captive fields are filled for every captive plant, including one that also sends "
           "power or heat out. Captive non-industry use records what is exported: power, heat, "
-          "both or none.", ""]
+          "both or none.",
+          "7. A plant that serves an LNG terminal has the same status as that terminal in the LNG "
+          "database, phase by phase. This holds for plants you add too. The LNG database is never "
+          "the source, so cite a public document. When the public record disagrees with the LNG "
+          "database, write a question that says which record should change.", ""]
+    sync = data.get("status_sync") or []
+    if data.get("lng_live_read") and sync:
+        out_, chk = ([r for r in sync if r["verdict"] == v] for v in ("out_of_step", "check"))
+        L += [f"### Status against the LNG database (pulled {data['lng_live_read']})", "",
+              f"{len(sync) - len(out_) - len(chk)} unit(s) agree with their terminal.", ""]
+        for head, rs in (("Out of step (the plant's own brief carries the task):", out_),
+                         ("Check by hand. The phase is unclear, or the plant is only linked to the terminal:", chk)):
+            if rs:
+                L += [head, ""] + [f"- {r['plant_name']} {r['unit_name']} ({r['unit_id']}) is {r['status'] or 'blank'}. "
+                                   f"{r['terminal']} ({r['terminal_id']}): {terminal_side(r)}." for r in rs] + [""]
     matched = [t for t in data["terminals"] if t["matches"]]
     lacking = [t for t in data["terminals"] if t["qualifying"] and not t["matches"]]
     excluded = [t for t in data["terminals"] if not t["qualifying"]]
@@ -645,7 +871,7 @@ def make_scope(state=None, country=None):
                 "country": country.strip(), "postal": ""}
 
 
-def build(scope, sheet_rows, tracker, tracker_tab, plants, read_date):
+def build(scope, sheet_rows, tracker, tracker_tab, plants, read_date, live_date=None):
     summaries = {pid: plant_summary(pid, rows) for pid, rows in plants.items()}
     terminals, tasks, matched_pids = [], [], set()
     thresholds = set()
@@ -692,13 +918,20 @@ def build(scope, sheet_rows, tracker, tracker_tab, plants, read_date):
     if is_us and scope["kind"] == "state":
         data_center = sorted((p for p in summaries.values() if looks_data_center(p)),
                              key=lambda p: p["plant_name"].lower())
+    status_sync = []
+    for pid, p in sorted(summaries.items(), key=lambda kv: kv[1]["plant_name"].lower()):
+        mine = {t["terminal_id"] for t in terminals for m in t["matches"]
+                if m["plant_id"] == pid and m["confidence"] == "high"}
+        status_sync += sync_plant(p, tracker, mine)
+    tasks += [sync_task(r, live_date) for r in status_sync if r["verdict"] == "out_of_step"]
     eu = {"eu"}
-    data = {"where": scope, "read": read_date,
+    data = {"where": scope, "read": read_date, "lng_live_read": live_date,
             "source": {"captive_file": CAPTIVE_FILE, "captive_url": CAPTIVE_URL,
                        "lng_file": LNG_FILE, "lng_url": LNG_URL, "lng_tab": tracker_tab},
             "threshold_mw": (min(thresholds) if thresholds
                              else (20 if any(t["region"].lower() in eu for t in terminals) else 50)),
-            "terminals": terminals, "gem_only": gem_only, "data_center": data_center, "tasks": tasks}
+            "terminals": terminals, "gem_only": gem_only, "data_center": data_center,
+            "status_sync": status_sync, "tasks": tasks}
     data["brief"] = render_brief(scope, data)
     return data
 
@@ -710,9 +943,9 @@ def main(argv=None):
     who.add_argument("--country", action="append", default=None,
                      help="a whole country, the export's Country/Area value (repeatable)")
     ap.add_argument("--csv", default=str(gogpt_scoped_csv()), help="the GOGPT-scoped export")
-    ap.add_argument("--refresh", action="store_true", help="re-download both workbooks")
+    ap.add_argument("--refresh", action="store_true", help="re-download both workbooks and pull the LNG database again")
     ap.add_argument("--from-dir", default=None,
-                    help="a folder holding captive_lng.xlsx and lng_tracker.xlsx (offline / tests)")
+                    help="a folder holding captive_lng.xlsx, lng_tracker.xlsx and lng_live.csv (offline / tests)")
     ap.add_argument("--out-dir", default=None, help="default: <repo>/work")
     a = ap.parse_args(argv)
     csv_path = Path(a.csv)
@@ -721,9 +954,15 @@ def main(argv=None):
     cap, trk, read_date = fetch_workbooks(a.refresh, a.from_dir)
     sheet_rows = read_captive_sheet(cap)
     tracker, tracker_tab = read_lng_tracker(trk)
-    missing = [r["terminal_id"] for r in sheet_rows if r["terminal_id"] not in tracker]
+    live, live_date = fetch_live(a.refresh, a.from_dir)
+    if live:
+        tracker = read_lng_live(live, tracker)
+    else:
+        print(f"WARNING: no {LNG_LIVE} in {a.from_dir}: statuses come from the old workbook and no status sync is done")
+    missing = [r["terminal_id"] for r in sheet_rows if r["terminal_id"] not in tracker
+               or live and not tracker[r["terminal_id"]]["units"]]
     if missing:
-        print(f"WARNING: {len(missing)} sheet Terminal ID(s) not in the LNG tracker download: "
+        print(f"WARNING: {len(missing)} sheet Terminal ID(s) not in the LNG tracker: "
               f"{', '.join(missing[:8])}{' ...' if len(missing) > 8 else ''}; their country and state "
               "come from the sheet alone")
     out_dir = Path(a.out_dir) if a.out_dir else work_dir()
@@ -732,7 +971,7 @@ def main(argv=None):
               else [make_scope(country=ws(c)) for c in a.country])
     for scope in scopes:
         plants = load_export(csv_path, scope)
-        data = build(scope, sheet_rows, tracker, tracker_tab, plants, read_date)
+        data = build(scope, sheet_rows, tracker, tracker_tab, plants, read_date, live_date)
         tag = f"us-{scope['slug']}" if scope["kind"] == "state" else scope["slug"]
         jp, mp = out_dir / f"captive_{tag}.json", out_dir / f"captive_{tag}.md"
         jp.write_text(json.dumps(data, indent=2, ensure_ascii=False), encoding="utf-8")
@@ -741,11 +980,15 @@ def main(argv=None):
         q = [t for t in terms if t["qualifying"]]
         lacking = [t for t in q if not t["matches"]]
         print(f"{scope['name']}: {len(terms)} sheet row(s) in scope ({len(q)} qualifying at "
-              f"{data['threshold_mw']} MW, {len(terms) - len(q)} excluded); {len(data['tasks'])} plant "
+              f"{data['threshold_mw']} MW, {len(terms) - len(q)} excluded); {len(data['tasks'])} "
               f"task(s) on {len({t['plant_id'] for t in data['tasks']})} GEM plant(s); {len(lacking)} qualifying "
               f"terminal(s) GEM lacks; {len(data['gem_only'])} GEM LNG-looking plant(s) with no sheet row"
               + (f"; {len(data['data_center'])} data-center plant(s) already in GEM" if data["data_center"] is not None else "")
               + f". Wrote {jp} and {mp}")
+        for r in data["status_sync"]:
+            if r["verdict"] != "in_step":
+                print(f"  {r['verdict'].upper().replace('_', ' ')}: {r['plant_name']} {r['unit_name']} "
+                      f"({r['unit_id']}) is {r['status'] or 'blank'}; {r['terminal']}: {terminal_side(r)}")
         for t in terms:
             if t["matches"]:
                 names = "; ".join(f"{m['plant_name']} ({m['plant_id']}, {m['matched_by'][0]})" for m in t["matches"])

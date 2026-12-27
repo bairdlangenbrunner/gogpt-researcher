@@ -1,6 +1,6 @@
 # Access ledger: us-nc
 
-Written 2026-12-10 22:39:45. 21 sources are on the scope's list. 21 opened, 1 opened only in part, 8 could not be opened (0 of those still lack a route). 13 other cited pages load.
+Written 2026-12-24 23:25:19. 21 sources are on the scope's list. 21 opened, 1 opened only in part, 8 could not be opened (0 of those still lack a route). 13 other cited pages load.
 
 ## Opened
 
@@ -26,7 +26,7 @@ Address: https://edocs.deq.nc.gov/AirQuality/Welcome.aspx?dbid=0&repo=AirQuality
 
 Read: 523 saved documents, 3 items listed as read in the run's answers, a test read of 13,110 bytes. Saved copy: scopes/us-nc/work/access/daq-edocs.txt.
 Worked through: a harvester script (523 documents saved; access_check: access proof sample).
-Routes tried: the fetch ladder failed on 2026-12-10 (status 200); the fetch ladder worked on 2026-12-10 (route direct_post, warm_cookie); the site's own data call worked on 2026-12-10 (route direct_post, warm_cookie); a harvester script failed on 2026-12-10 (status 000; HTTP 200, 2126 bytes, not a PDF); a harvester script failed on 2026-12-10 (status 000; HTTP 200, 85860235 bytes); a harvester script worked on 2026-12-10 (523 documents saved; access_check: access proof sample).
+Routes tried: the fetch ladder failed on 2026-12-10 (status 200); the fetch ladder worked on 2026-12-10 (route direct_post, warm_cookie); the site's own data call worked on 2026-12-10 (route direct_post, warm_cookie); a harvester script worked on 2026-12-10 (Facility ID plus Document Group Permitting returns 58 documents for Roxboro (7300029) in a few seconds; Public Participation holds public notices, draft permits and fact sheets); a harvester script failed on 2026-12-10 (status 000; HTTP 200, 2126 bytes, not a PDF); a harvester script failed on 2026-12-10 (status 000; HTTP 200, 85860235 bytes); a harvester script worked on 2026-12-10 (523 documents saved; access_check: access proof sample).
 
 ### NC DEQ air quality public notices and hearings (event cards, newest first)
 
@@ -140,7 +140,7 @@ Address: https://docs.google.com/spreadsheets/
 
 Read: 2 saved documents, 1 items listed as read in the run's answers, a test read of 1,251,549 bytes. Saved copy: scopes/us-nc/work/access/captive-lng-sheet.txt.
 Worked through: a harvester script (2 documents saved; access_check: access proof sample).
-Routes tried: the fetch ladder worked on 2026-12-10 (route curl); a harvester script worked on 2026-12-10 (1 items listed as read in the run's answers); a harvester script worked on 2026-12-10 (2 documents saved; access_check: access proof sample).
+Routes tried: the fetch ladder worked on 2026-12-10 (route curl); a harvester script worked on 2026-12-10 (2 documents saved; access_check: access proof sample).
 What a person must do: Opened only through the work Google profile (captive_lng.py); no script signs in as a person. If it fails, a person shares the workbook rows for North Carolina.
 
 ### North Carolina Secretary of State business entity search (owner names behind project LLCs)

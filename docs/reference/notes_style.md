@@ -31,7 +31,7 @@ note: everything else, including what could not be reached and why.
 
 ## Numbers added to the Notes box go one to a line
 
-When a staged Notes entry adds identifiers, such as a Texas regulated entity number, a permit number or an ERCOT request number, each goes on its own line: "RN100209451" on one line and "permit 175017" on the next, never "RN100209451 permit 175017" (Baird 2026-12-23). `build_review_package.note_id_lines` does this when a batch is assembled, and `repair_staged.py` rule 6 does it for older batches, leaving alone any entry already accepted.
+When a staged Notes entry adds identifiers, such as a Texas regulated entity number, a permit number or an ERCOT request number, each goes on its own line: "RN100209451" on one line and "permit 175017" on the next, never "RN100209451 permit 175017" (Baird 2026-12-23). `build_review_package.note_id_lines` does this when a batch is assembled, and `repair_staged.py` rule 6 does it for older batches, leaving alone any entry already accepted. A new plant from a MISO queue request gets "MISO queue number J4110", with a sentence above it saying the plant was added from a queue request when nothing else backs it (Baird 2026-12-24, `miso_queue.py`, Discovery SOP §3.1).
 
 ## Where the machine words still live
 

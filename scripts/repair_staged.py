@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Bring older staging up to seven rules (Baird 2026-10-08, 2026-10-09; 2026-11-03; 2026-12-15; 2026-12-23).
+"""Bring older staging up to eight rules (Baird 2026-10-08, 2026-10-09; 2026-11-03; 2026-12-15; 2026-12-23; 2026-12-24).
 
 1. Status Detail carries its own links. A Status Detail record whose links
    sit under Status Data Source (which feeds the milestone and scheduled-event
@@ -50,9 +50,17 @@
    other records in the lane, taking first the ones whose check found the
    plant's name, then Status and Capacity sources. They need not state the
    city (Baird 2026-12-23). A record with no other link at all is listed.
+8. MISO queue findings (Baird 2026-12-24, miso_queue.py). A new plant whose
+   `queue_ids` name its own request gets the number in Notes, with a sentence
+   first when nothing but the queue is behind it, and the older "Put MISO
+   J4164 in Other IDs" wording goes. Every record in any lane that cites the
+   queue data file also gets MISO's own queue page and the request's
+   interconnection.fyi page. A new plant also gets a dated Wayback copy of the
+   queue file, saved now when the newest is over a week old. Opens those pages,
+   so it needs the network, in a dry run too. An accepted record is left as it was accepted.
 
-A deterministic repair, not new research: no value other than the link, no
-verification and no `independent` flag changes. record_id stays the same
+A deterministic repair, not new research: no value other than the link (and
+rule 8's Notes entry), no earlier verification and no `independent` flag changes. record_id stays the same
 (rule 3's rekeyed re-verifications excepted), so review decisions keep their
 keys. Dry run by default; --apply writes. Rebuild the review page and any
 deliverable afterwards (a fresh stamp, never an overwrite).
@@ -75,6 +83,7 @@ from assemble_state import (build_action, step_action, note_lines_phrase, field_
 from build_review_package import note_id_lines  # noqa: E402
 from build_review_package import (_ws, additive_value, inline_value,  # noqa: E402
                                   validated_tier, value_cols_for)
+import miso_queue  # noqa: E402
 from paths import gogpt_scoped_csv  # noqa: E402
 from schema_constants import EVIDENCE_KEY, IDENTITY_COLUMNS, is_data_source_column  # noqa: E402
 
@@ -357,6 +366,27 @@ def split_note_ids(rec):
     return changed
 
 
+def miso_repair(path, apply):
+    """Rule 8 on one lane file, any lane. The record ids it changed."""
+    text = path.read_text(encoding="utf-8")
+    data = json.loads(text)
+    m = re.search(r"\n( +)\S", text)
+    accepted, changed = accepted_ids(path), []
+    for rec in (data.get("records") if isinstance(data, dict) else data) or []:
+        rid = rec.get("record_id") or "?"
+        if rid in accepted or rid in SKIP_IDS:
+            continue
+        if path.name == "staged_newplants.json":
+            hit = miso_queue.apply(rec)
+        else:
+            hit = miso_queue.MISO_API in miso_queue.links(rec) and miso_queue.apply_links(rec, miso_queue.item_numbers(rec))
+        if hit:
+            changed.append(rid)
+    if apply and changed:
+        path.write_text(json.dumps(data, indent=len(m.group(1)) if m else 2, ensure_ascii=False) + "\n", encoding="utf-8")
+    return changed
+
+
 def repair_file(path, apply, rules=(1, 2, 3, 4, 5, 6, 7)):
     text = path.read_text(encoding="utf-8")
     data = json.loads(text)
@@ -442,7 +472,7 @@ def main(argv=None):
     ap.add_argument("--apply", action="store_true", help="write the changes")
     ap.add_argument("--skip-ids", help="file of record ids, one per line, that rule 6 leaves alone")
     ap.add_argument("--rules", default="1,2,3,4",
-                    help="which rules to apply, comma-separated (default all seven)")
+                    help="which rules to apply, comma-separated (default 1 to 4)")
     args = ap.parse_args(argv)
     rules = tuple(int(x) for x in args.rules.split(",") if x.strip())
     if args.skip_ids:
@@ -453,6 +483,10 @@ def main(argv=None):
     if not dirs:
         ap.error("give staging dirs or --all")
     for d in dirs:
+        for p in sorted(d.glob("staged_*.json")) if 8 in rules else []:
+            done = miso_repair(p, args.apply)
+            if done:
+                print(f"{p}: MISO queue pages and numbers {len(done)}{'' if args.apply else ' (dry run)'}: " + ", ".join(done))
         for lane in VALUE_LANES:
             p = d / f"staged_{lane}.json"
             if not p.exists():

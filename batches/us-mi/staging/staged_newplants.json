@@ -14,7 +14,13 @@
     "mode": "update",
     "counts": {
       "records": 5
-    }
+    },
+    "edits": [
+      {
+        "date": "2026-12-24",
+        "note": "1 requests found only in a grid queue moved here from the watch list"
+      }
+    ]
   },
   "records": [
     {
@@ -414,104 +420,6 @@
       "record_id": "us-mi:new:george-johnson-power-station"
     },
     {
-      "plant_name": "Hiple Branch County power station",
-      "gem_plant_id": "",
-      "country": "United States",
-      "fields": {
-        "State/Province": "Michigan",
-        "Local area (taluk, county)": "Branch"
-      },
-      "refs": {
-        "Location Data Source": [
-          "https://www.misoenergy.org/api/giqueue/getprojects",
-          "https://www.interconnection.fyi/project/miso-j3922"
-        ]
-      },
-      "verifications": [
-        {
-          "url": "https://www.misoenergy.org/api/giqueue/getprojects",
-          "ok": true,
-          "contains_value": true,
-          "name_found": true,
-          "note": "MISO's own queue data, the data behind the interactive queue page. It lists J3922."
-        },
-        {
-          "url": "https://www.interconnection.fyi/project/miso-j3922",
-          "ok": true,
-          "contains_value": true,
-          "name_found": true,
-          "note": "interconnection.fyi copies the MISO queue. It names J3922 and 1445 MW."
-        }
-      ],
-      "tier": "medium",
-      "researcher_notes": "MISO's generator interconnection queue, read through the data behind its interactive queue page at https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/, lists request J3922 in Branch County, Michigan. It is a gas combined cycle project of 1,445 MW connecting at the Hiple substation on the METC transmission system. It was queued on March 4, 2025, is in the 2025 study cycle, phase 1, with status \"Pending Revision Approval\", and asks for an in-service date of March 1, 2030. The same row is copied at https://www.interconnection.fyi/project/miso-j3922. No developer, plant name, utility filing or air permit names the project. It is not one of the Consumers Energy or DTE Electric gas plants in their 2026 resource plans, which are in Bay, Genesee, Monroe and Livingston counties. The plant is named after its substation and county because the request has no other name. A queue entry is enough to add a plant at announced. Not found: the owner, the turbine model, the exact site and the coordinates. MISO's queue data for request J3922 lists no developer or interconnection customer. The only other public pages for it are copies of the same queue row. No state filing, county record or news report naming a company was found, so the owner is blank.",
-      "action": "Create the plant in Branch County, Michigan, then add the unit below. Leave owner, technology and coordinates blank until a filing names them.",
-      "irp": false,
-      "units": [
-        {
-          "unit_name": "1",
-          "fields": {
-            "Capacity (MW)": "1445",
-            "Fuel": "fossil gas: natural gas",
-            "Status": "announced",
-            "Start year": "2030",
-            "Turbine/Engine Technology": "CC"
-          },
-          "refs": {
-            "Capacity Data Source": [
-              "https://www.misoenergy.org/api/giqueue/getprojects",
-              "https://www.interconnection.fyi/project/miso-j3922"
-            ],
-            "Fuel Data Source": [
-              "https://www.misoenergy.org/api/giqueue/getprojects",
-              "https://www.interconnection.fyi/project/miso-j3922"
-            ],
-            "Status Data Source": [
-              "https://www.misoenergy.org/api/giqueue/getprojects",
-              "https://www.interconnection.fyi/project/miso-j3922"
-            ],
-            "Start Year Data Source": [
-              "https://www.misoenergy.org/api/giqueue/getprojects",
-              "https://www.interconnection.fyi/project/miso-j3922"
-            ],
-            "Turbine/Engine Technology Data Source": [
-              "https://www.misoenergy.org/api/giqueue/getprojects",
-              "https://www.interconnection.fyi/project/miso-j3922"
-            ]
-          },
-          "verifications": [
-            {
-              "url": "https://www.misoenergy.org/api/giqueue/getprojects",
-              "ok": true,
-              "contains_value": true,
-              "name_found": true,
-              "note": "Row J3922: Gas, Combined Cycle, 1445 MW, Branch County, in service 2030-03-01."
-            },
-            {
-              "url": "https://www.interconnection.fyi/project/miso-j3922",
-              "ok": true,
-              "contains_value": true,
-              "name_found": true,
-              "note": "Copy of the same row."
-            }
-          ],
-          "action": "Add one combined cycle unit of 1,445 MW, natural gas, announced, start year 2030. A combined cycle block is one unit. Milestone timeline: add an announced milestone for March 2025, when the Hiple project entered the MISO interconnection queue, with the MISO queue data as the source.",
-          "milestones": [
-            {
-              "status": "announced",
-              "year": 2025,
-              "period": "March",
-              "sources": [
-                "https://www.misoenergy.org/api/giqueue/getprojects"
-              ],
-              "note": "the regional grid operator's interconnection queue lists request J3922 with a queue date of March 4, 2025."
-            }
-          ]
-        }
-      ],
-      "record_id": "us-mi:new:hiple-branch-county-power-station"
-    },
-    {
       "plant_name": "Thomas Township Energy power station",
       "gem_plant_id": "",
       "country": "United States",
@@ -643,6 +551,153 @@
         }
       ],
       "record_id": "us-mi:new:thomas-township-energy-power-station"
+    },
+    {
+      "plant_name": "Hiple Branch County power station",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Michigan",
+        "Local area (taluk, county)": "Branch",
+        "Notes": "Added from a MISO interconnection queue request. No source independent of the queue was found.\nMISO queue number J3922"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://www.misoenergy.org/api/giqueue/getprojects",
+          "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+          "https://www.interconnection.fyi/project/miso-j3922",
+          "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
+        ],
+        "links": [
+          "https://www.misoenergy.org/api/giqueue/getprojects",
+          "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+          "https://www.interconnection.fyi/project/miso-j3922",
+          "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.misoenergy.org/api/giqueue/getprojects",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "MISO's own queue data, the data behind the interactive queue page. It lists J3922."
+        },
+        {
+          "url": "https://www.interconnection.fyi/project/miso-j3922",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "interconnection.fyi copies the MISO queue. It names J3922 and 1445 MW."
+        },
+        {
+          "url": "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+          "ok": true,
+          "contains_value": true,
+          "note": "MISO's own queue page, for people. The Download All to CSV button above the table gives every column of the queue; search the file for J3922."
+        },
+        {
+          "url": "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects",
+          "ok": true,
+          "contains_value": true,
+          "note": "Wayback Machine copy saved December 24, 2026, naming J3922. The live file changes; this copy does not."
+        }
+      ],
+      "tier": "medium",
+      "researcher_notes": "MISO's generator interconnection queue, read through the data behind its interactive queue page at https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/, lists request J3922 in Branch County, Michigan. It is a gas combined cycle project of 1,445 MW connecting at the Hiple substation on the METC transmission system. It was queued on March 4, 2025, is in the 2025 study cycle, phase 1, with status \"Pending Revision Approval\", and asks for an in-service date of March 1, 2030. The same row is copied at https://www.interconnection.fyi/project/miso-j3922. No developer, plant name, utility filing or air permit names the project. It is not one of the Consumers Energy or DTE Electric gas plants in their 2026 resource plans, which are in Bay, Genesee, Monroe and Livingston counties. The plant is named after its substation and county because the request has no other name. A queue entry is enough to add a plant at announced. Not found: the owner, the turbine model, the exact site and the coordinates. MISO's queue data for request J3922 lists no developer or interconnection customer. The only other public pages for it are copies of the same queue row. No state filing, county record or news report naming a company was found, so the owner is blank.\n\nTo see request J3922 yourself: 1. Open https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/ 2. Click Download All to CSV, just above the table. 3. Open the file and search it for J3922. The row gives the status, queue date, in service date, county, connection point, megawatts, fuel and turbine type. When Summer MW and Winter MW show 0, the size is in the Decision Point 1 columns.\n\nSaved copies, because the live pages change:\n- MISO's queue file, saved December 24, 2026: https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects Search it for J3922.\n- The interconnection.fyi page for J3922, saved July 21, 2026: https://web.archive.org/web/20260721100353/https://www.interconnection.fyi/project/miso-j3922\n\nThe queue is the only source:\n- Request J3922 in the MISO interconnection queue is the only source for this 1,445 MW gas project in Branch County.\n- Its status was Pending Revision Approval on December 24, 2026.",
+      "action": "Create the plant in Branch County, Michigan, then add the unit below. Leave owner and coordinates blank until a filing names them. Fill in the plant's Notes box with these lines, each on its own line: \"Added from a MISO interconnection queue request. No source independent of the queue was found.\", then \"MISO queue number J3922\"",
+      "irp": false,
+      "units": [
+        {
+          "unit_name": "1",
+          "fields": {
+            "Capacity (MW)": "1445",
+            "Fuel": "fossil gas: natural gas",
+            "Status": "announced",
+            "Start year": "2030",
+            "Turbine/Engine Technology": "CC"
+          },
+          "refs": {
+            "Capacity Data Source": [
+              "https://www.misoenergy.org/api/giqueue/getprojects",
+              "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+              "https://www.interconnection.fyi/project/miso-j3922",
+              "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
+            ],
+            "Fuel Data Source": [
+              "https://www.misoenergy.org/api/giqueue/getprojects",
+              "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+              "https://www.interconnection.fyi/project/miso-j3922",
+              "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
+            ],
+            "Status Data Source": [
+              "https://www.misoenergy.org/api/giqueue/getprojects",
+              "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+              "https://www.interconnection.fyi/project/miso-j3922",
+              "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
+            ],
+            "Start Year Data Source": [
+              "https://www.misoenergy.org/api/giqueue/getprojects",
+              "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+              "https://www.interconnection.fyi/project/miso-j3922",
+              "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://www.misoenergy.org/api/giqueue/getprojects",
+              "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+              "https://www.interconnection.fyi/project/miso-j3922",
+              "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://www.misoenergy.org/api/giqueue/getprojects",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Row J3922: Gas, Combined Cycle, 1445 MW, Branch County, in service 2030-03-01."
+            },
+            {
+              "url": "https://www.interconnection.fyi/project/miso-j3922",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Copy of the same row."
+            },
+            {
+              "url": "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+              "ok": true,
+              "contains_value": true,
+              "note": "MISO's own queue page, for people. The Download All to CSV button above the table gives every column of the queue; search the file for J3922."
+            },
+            {
+              "url": "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects",
+              "ok": true,
+              "contains_value": true,
+              "note": "Wayback Machine copy saved December 24, 2026, naming J3922. The live file changes; this copy does not."
+            }
+          ],
+          "action": "Add one combined cycle unit of 1,445 MW, natural gas, announced, start year 2030. A combined cycle block is one unit. Milestone timeline: add an announced milestone for March 2025, when the Hiple project entered the MISO interconnection queue, with the MISO queue data as the source.",
+          "milestones": [
+            {
+              "status": "announced",
+              "year": 2025,
+              "period": "March",
+              "sources": [
+                "https://www.misoenergy.org/api/giqueue/getprojects",
+                "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+                "https://www.interconnection.fyi/project/miso-j3922",
+                "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
+              ],
+              "note": "the regional grid operator's interconnection queue lists request J3922 with a queue date of March 4, 2025."
+            }
+          ]
+        }
+      ],
+      "record_id": "us-mi:new:hiple-branch-county-power-station",
+      "queue_ids": [
+        "MISO J3922"
+      ]
     }
   ]
 }

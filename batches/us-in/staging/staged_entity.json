@@ -13,8 +13,14 @@
     "generated": "2026-12-10T23:49:00-05:00",
     "mode": "update",
     "counts": {
-      "records": 21
-    }
+      "records": 22
+    },
+    "edits": [
+      {
+        "date": "2026-12-24",
+        "note": "owners of the added projects"
+      }
+    ]
   },
   "records": [
     {
@@ -140,7 +146,7 @@
     {
       "entity_name": "NAES Corporation",
       "role": "operator",
-      "lookup_result": "not run; operator name reported as stated in the filing, human to check the entity",
+      "lookup_result": "Already in GEM as NAES Corp, entity 100000133063. Its parent there is ITOCHU Corp. No new entity needed.",
       "gem_plant_id": "L100000402036",
       "plant_name": "Montpelier Electric generating station",
       "country": "United States",
@@ -150,7 +156,7 @@
     {
       "entity_name": "RadiusDC",
       "role": "owner",
-      "lookup_result": "entity_lookup.py --pg found no match for 'RadiusDC'; 'Radius' matches only Radius Recycling and Radius Solar Energy, other companies. A new entity is needed.",
+      "lookup_result": "Already in GEM as RadiusDC, entity 100002030963, added December 24, 2026. No new entity needed.",
       "gem_plant_id": "",
       "plant_name": "RadiusDC Plainfield Data Center power station",
       "country": "United States",
@@ -160,7 +166,7 @@
     {
       "entity_name": "Fluidstack Indiana OpCo LLC",
       "role": "owner",
-      "lookup_result": "entity_lookup.py --pg found no match for 'Fluidstack'. A new entity is needed.",
+      "lookup_result": "Already in GEM as Fluidstack Indiana OpCo LLC, entity 100002030964, added December 24, 2026. No new entity needed.",
       "gem_plant_id": "",
       "plant_name": "Fluidstack Sullivan Data Center power station",
       "country": "United States",
@@ -170,7 +176,7 @@
     {
       "entity_name": "Blue Power LLC",
       "role": "owner",
-      "lookup_result": "entity_lookup.py --pg found Blue Power Partners, East Blue Power and Samcheok Blue Power, all other companies. Blue Power LLC, formerly Claybridge Energy LLC, is new.",
+      "lookup_result": "Already in GEM as Blue Power LLC, entity 100002030965, added December 24, 2026. No new entity needed.",
       "gem_plant_id": "",
       "plant_name": "Blue Power Brazil Data Center power station",
       "country": "United States",
@@ -180,7 +186,7 @@
     {
       "entity_name": "NiSource Generation Company LLC",
       "role": "owner",
-      "lookup_result": "entity_lookup.py --pg found no match for 'NiSource Generation'; the parent NiSource exists. A new entity is needed, with NiSource as parent.",
+      "lookup_result": "Already in GEM as NiSource Generation Company LLC, entity 100002030966, added December 24, 2026. No new entity needed.",
       "gem_plant_id": "",
       "plant_name": "Kingsbury power station",
       "country": "United States",
@@ -190,7 +196,7 @@
     {
       "entity_name": "Raeden Acquisitions LLC",
       "role": "owner",
-      "lookup_result": "entity_lookup.py --pg found no match for 'Raeden'. A new entity is needed.",
+      "lookup_result": "Already in GEM as Raeden Acquisitions LLC, entity 100002030967, added December 24, 2026. No new entity needed.",
       "gem_plant_id": "",
       "plant_name": "Raeden Pittsboro Data Center power station",
       "country": "United States",
@@ -210,7 +216,7 @@
     {
       "entity_name": "RWE Clean Energy Land LLC",
       "role": "owner",
-      "lookup_result": "entity_lookup.py --pg matched only the RWE group entities in Europe (RWE AG and its subsidiaries). The United States project company RWE Clean Energy Land LLC is new, with RWE AG as parent.",
+      "lookup_result": "Already in GEM as RWE Clean Energy Land LLC, entity 100002030984, added December 24, 2026, with RWE AG as its parent. No new entity needed.",
       "gem_plant_id": "",
       "plant_name": "RWE St. Joseph County power station",
       "country": "United States",
@@ -226,6 +232,16 @@
       "country": "United States",
       "entity_country": "United States",
       "record_id": "us-in:entity:trotman-energy-center-llc"
+    },
+    {
+      "entity_name": "River's Edge Generating LLC",
+      "role": "owner",
+      "lookup_result": "entity_lookup.py --pg found no match for \"River's Edge Generating\". A new entity is needed. Its parent is Tenaska: reuse an existing Tenaska entity and do not pick one marked TO BE DELETED.",
+      "gem_plant_id": "",
+      "plant_name": "River's Edge Generating Station",
+      "country": "United States",
+      "entity_country": "United States",
+      "record_id": "us-in:entity:river-s-edge-generating-llc"
     }
   ]
 }

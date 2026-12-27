@@ -108,6 +108,7 @@ from build_review_package import URL_RE, entity_to_create, lookup_shown, ref_col
 from schema_constants import milestone_rows  # noqa: E402
 from review_app.checklist import GROUP_BY_ID, MONITOR_KINDS, lead_for, summarize, tag  # noqa: E402
 import geo  # noqa: E402
+import miso_queue  # noqa: E402
 import validation_report  # noqa: E402
 
 ET = ZoneInfo("America/New_York")
@@ -342,6 +343,7 @@ WATCH_WHY = {
     "not_committed": "A plan only studies it as an option. No project is described yet.",
     "other_scope": "It is in another state or country, so it belongs to that batch.",
     "unverified": "No source for it could be opened and checked yet.",
+    "grid_queue_only": "A grid operator's queue is the only source for it.",   # held items only, schema_constants.HELD_QUEUE_CASE
 }
 # the page core's abbreviations (review_core/web/app.js ABBR): a period after one never ends a sentence
 _ABBR_END = re.compile(r"\b(?:[A-Z]|Mr|Mrs|Ms|Dr|St|No|vs|approx|Inc|Co|Corp|Ltd|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec|e\.g|i\.e)\.$")
@@ -582,6 +584,7 @@ def new_row_line(r, label, lane, us=True):
         "publishers": len({host_of(u) for u in proposed_refs if host_of(u)}),
         "default": "hold", "decision": None, "reviewed": False,
         "irp": bool(r.get("irp")),
+        "queue_only": miso_queue.grid_queue_only(r),
         # ready to add: at least one link was verified to state a value on the page
         "ready": any(v.get("contains_value") for v in verifications.values()),
     }, r, lane, None, us)

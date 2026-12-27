@@ -89,7 +89,7 @@ Once the human has applied the batch (or at the natural end of the country's res
 3. Confirm the possible-updates backlog is cleared for the country
 4. Update Country Tips / `docs/country_notes/<country>.md`
 5. Complete the GC/Country Checklist
-6. `python validation_report.py --country <name> --closeout` → CLOSE-OUT CLEAN (only coal-only-unit errors may remain)
+6. `python validation_report.py --country <name> --closeout` → CLOSE-OUT CLEAN (only coal and bioenergy unit errors may remain)
 7. Log the next-cycle time estimate in the roster
 8. Move the roster row to `done`; hand off for PM review
 
@@ -98,7 +98,7 @@ Once the human has applied the batch (or at the natural end of the country's res
 - **`qc_checks.py` passes before every build** — no exceptions, no silent skips (§3).
 - **Every URL re-verified before build**, including previously-verified ones (§4).
 - **Reference edits merge, never replace; no orphan citations; URLs only in reference columns** (§5).
-- **Errors on coal-only units are the ONLY validation errors allowed to ship unresolved** (ignored, Baird 2026-11-06); everything else blocks close-out (§6).
+- **Errors on coal and bioenergy units are the ONLY validation errors allowed to ship unresolved** (ignored, Baird 2026-11-06); everything else blocks close-out (§6).
 - **QC never writes to the live database and never stages edits** — failures route back into the batch already in progress.
 - **The roster row only moves to `done` after every §6 item is confirmed.**
 

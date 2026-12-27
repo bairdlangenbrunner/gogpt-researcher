@@ -57,8 +57,10 @@ prefer blank + a note and a `qa` record.
 **Status is inferred from context — don't require the literal word.** A source
 confirms a status when its prose *entails* it: a commissioning ceremony, a
 generation/dispatch figure, or "supplies power to the grid since March"
-confirms `operating` even if the word never appears; a groundbreaking or EPC
-award confirms `construction`. Make that inference yourself — `url_verifier`'s
+confirms `operating` even if the word never appears; reported foundation
+work or equipment being installed confirms `construction`. A final investment
+decision, a construction contract award, a notice to proceed or a groundbreaking
+does not (`lifecycle_rules.md`). Make that inference yourself — `url_verifier`'s
 "value not found" on a status token is a screen artifact, not a verdict; the
 researcher decides and says why in `researcher_notes`.
 

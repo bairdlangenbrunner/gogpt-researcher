@@ -81,7 +81,7 @@
       "action": "Create the Airworld Kansas City Data Center power station with the three unit rows below.",
       "units": [
         {
-          "unit_name": "EG1-6",
+          "unit_name": "1",
           "fields": {
             "Fuel": "fossil liquids: diesel",
             "Status": "operating",
@@ -133,10 +133,10 @@
               ]
             }
           ],
-          "researcher_notes": "The 2025 permit, Table 1, lists emission points EG-01 to EG-06 as existing emergency generators of 1,250 kW each at the data center, and says they were there under the previous owners. The permit gives no fuel for them; the permit calls them diesel emergency generators with diesel belly tanks. Six at 1.25 MW is 7.5 MW."
+          "researcher_notes": "The 2025 permit, Table 1, lists emission points EG-01 to EG-06 as existing emergency generators of 1,250 kW each at the data center, and says they were there under the previous owners. The permit gives no fuel for them; the permit calls them diesel emergency generators with diesel belly tanks. Six at 1.25 MW is 7.5 MW.\n\nAn earlier version of this record called this unit EG1-6."
         },
         {
-          "unit_name": "EG7-12",
+          "unit_name": "2",
           "fields": {
             "Fuel": "fossil liquids: diesel",
             "Status": "operating",
@@ -188,10 +188,10 @@
               ]
             }
           ],
-          "researcher_notes": "The 2025 permit, Table 1, lists EG-07 to EG-12 as existing emergency generators of 2,000 kW each. Six at 2.0 MW is 12.0 MW."
+          "researcher_notes": "The 2025 permit, Table 1, lists EG-07 to EG-12 as existing emergency generators of 2,000 kW each. Six at 2.0 MW is 12.0 MW.\n\nAn earlier version of this record called this unit EG7-12."
         },
         {
-          "unit_name": "EP1-16",
+          "unit_name": "3",
           "fields": {
             "Fuel": "fossil liquids: diesel",
             "Status": "construction",
@@ -250,7 +250,7 @@
               ]
             }
           ],
-          "researcher_notes": "The 2025 permit, project description, approves sixteen 3 MW diesel emergency generators, EP-01 to EP-16, 48.0 MW. The April 15, 2026 letter to Blitz Data Center says the construction work is ending and commissioning starts June 1, 2026, so the status is construction."
+          "researcher_notes": "The 2025 permit, project description, approves sixteen 3 MW diesel emergency generators, EP-01 to EP-16, 48.0 MW. The April 15, 2026 letter to Blitz Data Center says the construction work is ending and commissioning starts June 1, 2026, so the status is construction.\n\nAn earlier version of this record called this unit EP1-16."
         }
       ],
       "record_id": "us-mo:new:airworld-kansas-city-data-center-power-station",
@@ -821,7 +821,8 @@
         "Latitude": "39.70965",
         "Longitude": "-91.44026",
         "Location accuracy": "approximate",
-        "Owner(s)": "Missouri Joint Municipal Electric Utility Commission [100%]"
+        "Owner(s)": "Missouri Joint Municipal Electric Utility Commission [100%]",
+        "Notes": "MISO queue number J4253\nMISO queue number E0060"
       },
       "refs": {
         "Location Data Source": [
@@ -870,7 +871,7 @@
       ],
       "not_found": {},
       "researcher_notes": "The Missouri Joint Municipal Electric Utility Commission has bought land for a gas turbine peaking plant in Hannibal, Marion County. It is the Hannibal site of its Northeast Project, with Fulton. GEM does not have it.\n\nWhat the sources say:\n- The Missouri Public Utility Alliance page at https://www.mpua.org/page/buildingmopower, section on the Northeast Project, says Hannibal will have four Titan 350 generators. Its December 2026 update says 'Land acquisition is complete' and the construction schedule depends on the power generation module decision.\n- The commission's 2025 audit report at https://cdn.ymaws.com/mpua.org/resource/collection/80C6E64F-F5C5-4EB9-A216-5943C87AB18B/MJMEUC_Audit_2025.pdf, page 12, puts two Titan 350 units in phase 1 and the rest in phase 2 with no date.\n- The EIA monthly generator file for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Planned sheet, plant 69869, lists UNIT1 and UNIT2 at 38 MW each, planned for 2029.\n- Solar Turbines rates the Titan 350 package at 38 MW, at https://www.solarturbines.com/en_US/products/power-generation-packages/titan-350-38mw.html.\n- MISO request J4253, 86 MW, April 1, 2029, matches the earlier request E0060 for the commission's Hannibal turbines.\n\nWhy it is added: each turbine is under 50 MW, but the packaged Solar Titan turbines at one site are counted as one set, 152 MW for four or 76 MW for the two in EIA's list. A separate question asks the reviewer to confirm that.\n\nStatus is pre-construction because the land is bought. No air permit for Hannibal is in the Department of Natural Resources lists. The point is the EIA latitude and longitude, so accuracy is approximate.",
-      "action": "Create Hannibal Energy Center in Marion County, Missouri, with the four unit rows below, all in pre-construction.",
+      "action": "Create Hannibal Energy Center in Marion County, Missouri, with the four unit rows below, all in pre-construction. Fill in the plant's Notes box with these lines, each on its own line: \"MISO queue number J4253\", then \"MISO queue number E0060\"",
       "units": [
         {
           "unit_name": "1",
@@ -1135,7 +1136,11 @@
           "researcher_notes": "Unit 4 is one of four Titan 350 generators the MPUA page says the Hannibal Energy Center will have. A Titan 350 is rated 38 MW (Solar Turbines page). The EIA-860M file lists only two 38 MW units (UNIT1 and UNIT2, planned 2029, Planned sheet, plant 69869), and the page says the design depends on a pending decision on the power generation module, so the unit count may change."
         }
       ],
-      "record_id": "us-mo:new:hannibal-energy-center"
+      "record_id": "us-mo:new:hannibal-energy-center",
+      "queue_ids": [
+        "MISO J4253",
+        "MISO E0060"
+      ]
     },
     {
       "plant_name": "Chillicothe power station",

@@ -86,7 +86,7 @@ Hard gates (any failure exits 1)
               current work/validation_<tag>.json, needs a record in any lane
               for that unit (or a sibling) carrying check 7, or for a
               whole-plant item a record on that plant. There is no optional
-              exemption (Baird 2026-11-06): coal-only units are never in the
+              exemption (Baird 2026-11-06): coal and bioenergy units are never in the
               report's fix list, but every gas or oil unit's item, at a coal
               plant or a coal conversion too, is cleared by an EDIT (an
               updates, newunits or newplants record, or one already applied)
@@ -329,7 +329,7 @@ from build_review_package import (  # noqa: E402
 from schema_constants import (  # noqa: E402
     ADDITIVE_TEXT_COLUMNS, CAPACITY_THRESHOLD_EU_UK_MW, CAPACITY_THRESHOLD_MW,
     EU_UK_COUNTRIES, EVIDENCE_KEY, IDENTITY_COLUMNS, INLINE_SOURCE_COLUMNS,
-    READ_ONLY_COLUMNS, SOURCELESS_TEXT_COLUMNS, WATCH_CASES, is_data_source_column)
+    READ_ONLY_COLUMNS, SOURCELESS_TEXT_COLUMNS, HELD_QUEUE_CASE, WATCH_CASES, is_data_source_column)
 from paths import EXPORT_MAX_AGE_HOURS, gem_export_csv, scope_coverage, scope_permits, work_dir  # noqa: E402
 from geo import decimals, in_state_box, valid_point  # noqa: E402
 from dedup_check import DEDUP_FILE, fingerprint  # noqa: E402
@@ -686,21 +686,88 @@ def gate_dates(lanes):
 UNIT_LABEL_RE = re.compile(r",|\b(generators?|engines?|turbines?|units|buildings?|backup|installed|permitted|expansion|mw|kwe?|to|and)\b", re.I)
 
 
-def gate_unit_names(lanes):
-    """A new unit's name is a plain number (1, 2, 3), or the owner's own unit
-    number, a block (1-1), a phase (Phase 1), an IRP or R suffix, or GT1/CC1
-    (September 2026 Editing Manual, Unit Naming Guidelines). A description of
-    the fleet ("49 generators, 3,000 kW", "CH5 generators", "Units 1 to 66")
-    is not a unit name: the counts belong in Number Of Engines and Capacity
-    Per Engine, and building names in Other Name(s) or Project Links."""
-    out = []
+# Names the manual allows as they stand: 1, 5R, 5A, 1-1, 1 IRP, Phase 1, Block 1, Unit 1, GT1, CT-6,
+# CT31-1 and any of these with a timepoint (fuel conversions).
+UNIT_NAME_OK_RE = re.compile(r"(?:(?:Unit |Phase |Block )?\d+[A-Z]?(?:-\d+)?(?: IRP)?"
+                             r"|(?:GT|CC|ST|IC|CT|CTG|STG)-?\d+[A-Z]?(?:-\d+)?)(?:,? timepoint \d+)?")
+# Labels nobody but the agent uses.
+UNIT_PLACEHOLDER_RE = re.compile(r"(?:EXP|NEW|GAS|OIL|PEAK|PK|ADD|PROP|TBD|UNKNOWN|X)[ -]?\d*[A-Z]?", re.I)
+# A grid operator's request number: SPP, PJM, MISO, TVA, ERCOT.
+UNIT_REQUEST_RE = re.compile(r"(?:GEN|ERAS|GI|ASGI)-?\d{4}-\d+\w*|(?:A[A-Z]|[Q-Z])\d-\d{3}|C\d\d-\d+|J\d{3,5}|TC\d\d-\d+|\d\dINR\d{4}", re.I)
+# A group of machines written as a range with letters in it: EG1-36, GEN-01A-26C, G1-G272.
+UNIT_RANGE_RE = re.compile(r"(?=.*[A-Z])[A-Z-]*(\d+)[A-Z]?-[A-Z]*(\d+)[A-Z]?", re.I)
+UNIT_NAME_SOURCE_FROM = "2026-12-27"   # batches assembled from this date on must source every other name
+
+
+def unit_name_source_strict(lanes_meta):
+    """The unit-name-source gate is hard for a batch whose new units were assembled from
+    UNIT_NAME_SOURCE_FROM on."""
+    gen = max((str(((lanes_meta or {}).get(k) or {}).get("generated") or "")[:10]
+               for k in ("newplants", "newunits")), default="")
+    return gen >= UNIT_NAME_SOURCE_FROM
+
+
+def new_unit_names(lanes, skip=()):
+    """(rid, record, name, lane) for every staged new unit whose record is not in skip."""
     for lane, rid, rec in iter_records(lanes, ("newplants", "newunits")):
         if lane == "newplants" and "/unit[" not in rid:
             continue
         name = ws(rec.get("unit_name") or (rec.get("fields") or {}).get("Unit name"))
-        if name and UNIT_LABEL_RE.search(name):
+        if name and rid.split("/unit[")[0] not in skip:
+            yield rid, rec, name, lane
+
+
+def gate_unit_names(lanes, skip=()):
+    """A new unit's name is the owner's own published unit number, or the next plain
+    number at the plant: "2", never "Unit 2" and never a label the agent made up
+    (September 2026 Editing Manual, Unit Naming Guidelines; Baird 2026-12-27, after GAS1
+    at Scrubgrass). Fails: a description of the fleet ("49 generators, 3,000 kW"), a
+    placeholder (GAS1, NEW1, EXP2), a grid request number (GEN-2024-017, J4005) and a
+    lettered range (EG1-36). A range passes only on a new unit at a plant GEM already has,
+    with `unit_name_source`. `skip` holds the records already accepted or in the database:
+    a person renames those."""
+    out = []
+    for rid, rec, name, lane in new_unit_names(lanes, skip):
+        if UNIT_NAME_OK_RE.fullmatch(name):
+            continue
+        rng = UNIT_RANGE_RE.fullmatch(name)
+        if UNIT_LABEL_RE.search(name):
             out.append((rid, f"unit name {name!r} describes the units; name them 1, 2, 3 as the manual does"))
+        elif UNIT_REQUEST_RE.fullmatch(name):
+            out.append((rid, f"unit name {name!r} is a grid request number; use the next plain number at "
+                             "the plant and keep the request number in Notes and queue_ids"))
+        elif UNIT_PLACEHOLDER_RE.fullmatch(name):
+            out.append((rid, f"unit name {name!r} is a made-up label; use the owner's published unit "
+                             "name, or the next plain number at the plant"))
+        elif (rng and int(rng[2]) > int(rng[1])
+              and not (lane == "newunits" and ws(rec.get("unit_name_source")))):
+            out.append((rid, f"unit name {name!r} is a range of machines; one group is one unit with a "
+                             "plain number, and the machine labels go in researcher_notes"))
     return out
+
+
+def gate_unit_name_source(lanes, skip=()):
+    """Any other name that is not a plain number (S3, EU1, GENA) needs `unit_name_source`:
+    one sentence naming the document that uses it and where in it."""
+    failed = {rid for rid, _ in gate_unit_names(lanes, skip)}
+    return [(rid, f"unit name {name!r} is not a plain number; say in unit_name_source which document "
+                  "uses it and where, or use the next plain number at the plant")
+            for rid, rec, name, _ in new_unit_names(lanes, skip)
+            if rid not in failed and not UNIT_NAME_OK_RE.fullmatch(name)
+            and not ws(rec.get("unit_name_source"))]
+
+
+def accepted_in_log(staging):
+    """record_ids whose latest call in the batch's review log is accept."""
+    last, path = {}, Path(staging) / "review_log.jsonl"
+    for line in (path.read_text(encoding="utf-8").splitlines() if path.exists() else []):
+        try:
+            row = json.loads(line)
+        except ValueError:
+            continue
+        if not ws(row.get("column")):
+            last[ws(row.get("record_id"))] = row.get("decision")
+    return {rid for rid, d in last.items() if d == "accept"}
 
 
 def gate_milestones(lanes):
@@ -1443,6 +1510,15 @@ def _units_captive_dc_in_db(uids):
         return None
 
 
+def gate_miso_queue(lanes):
+    """A new plant from a grid operator's request says so: the number in Notes, and the sentence on where it came
+    from when nothing but the queue is behind it. A MISO request also cites MISO's own queue page beside the data
+    file (Baird 2026-12-24)."""
+    import miso_queue
+    return [(rid_of(rec, "newplants", i), why) for i, rec in enumerate(lanes.get("newplants") or [])
+            for why in miso_queue.problems(rec)]
+
+
 def gate_backup_captive(lanes):
     """Backup Power yes needs the unit itself marked captive with industry type data center:
     the web form shows the Backup Power box only after Captive Unit is ticked on the unit
@@ -1537,6 +1613,8 @@ def gate_watch_case(lanes, index):
                              "record with the sum), never a watch item"))
             continue
         case = rec.get("watch_case")
+        if case == HELD_QUEUE_CASE and rec.get("proposed_add"):
+            continue    # held on 2026-12-24, before a queue request alone was enough
         if case not in WATCH_CASES:
             out.append((rid, "names no watch_case; a project GEM lacks is added unless one "
                              f"of these applies: {cases}"))
@@ -1750,10 +1828,13 @@ def gate_timeline(batch, index, lanes, vpath=None, allow_stale=False, applied=No
 
 
 def gate_lead_only(lanes):
+    import miso_queue
     out = []
     for lane, rid, rec in iter_records(lanes, VALUE_LANES):
         for u in sorted(set(ref_urls(rec))):
             d = is_lead_only(u)
+            if d and miso_queue.has_primary(u, ref_urls(rec)):
+                continue        # the readable copy of a MISO row whose own MISO link is cited beside it (Baird 2026-12-24)
             if d:
                 out.append((rid, f"{d} is a lead site, so this value stays yellow: cite the "
                                  f"primary document it points to (a queue file, a permit, a "
@@ -2681,11 +2762,15 @@ def run(args):
     add("headers", True, gate_headers(lanes, header))
     add("cell-prose", True, gate_cell_prose(lanes))
     add("dates", True, gate_dates(lanes))
-    add("unit-names", True, gate_unit_names(lanes))
     add("latest-activity", True, gate_latest_activity(lanes, export))
     applied_path = staging / "applied_in_db.json"
     applied = (json.loads(applied_path.read_text(encoding="utf-8")).get("records") or []
                if applied_path.exists() else [])
+    settled = {ws(r.get("record_id")) for r in applied} | accepted_in_log(staging)
+    add("unit-names", True, gate_unit_names(lanes, settled))
+    strict_un = unit_name_source_strict(lanes_meta)
+    add("unit-name-source", strict_un, gate_unit_name_source(lanes, settled),
+        info=[] if strict_un else [f"advisory: new units assembled before {UNIT_NAME_SOURCE_FROM}"])
     add("add-basics", True, gate_add_basics(lanes, {ws(r.get("record_id")) for r in applied}))
     add("milestones", False, gate_milestones(lanes))
     add("additive", True, gate_additive(lanes))
@@ -2744,6 +2829,7 @@ def run(args):
     add("concern-types", False, gate_concern_types(lanes))
     add("batteries", True, gate_batteries(lanes))
     add("backup-captive", True, gate_backup_captive(lanes))
+    add("miso-queue", True, gate_miso_queue(lanes))
     add("monitor-fields", False, gate_monitor_fields(lanes))
     add("watch-case", False, gate_watch_case(lanes, index))
     strict_l = local_records_strict(lanes_meta, args.strict_local_records)

@@ -14,7 +14,13 @@
     "mode": "update",
     "counts": {
       "records": 11
-    }
+    },
+    "edits": [
+      {
+        "date": "2026-12-24",
+        "note": "4 requests found only in a grid queue moved here from the watch list"
+      }
+    ]
   },
   "records": [
     {
@@ -1400,200 +1406,6 @@
       ]
     },
     {
-      "record_id": "us-nm:new:kirtland-feus-3-gas-power-station",
-      "plant_name": "Kirtland FEUS-3 gas power station",
-      "gem_plant_id": "",
-      "country": "United States",
-      "fields": {
-        "State/Province": "New Mexico",
-        "Local area (taluk, county)": "San Juan",
-        "City": "Kirtland",
-        "Other Name(s)": "FEUS-3",
-        "Latitude": "36.755",
-        "Longitude": "-108.36",
-        "Location accuracy": "approximate"
-      },
-      "refs": {
-        "Location Data Source": [
-          "https://opsportal.spp.org/Studies/GenerateActiveCSV"
-        ]
-      },
-      "verifications": [
-        {
-          "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
-          "ok": true,
-          "contains_value": true,
-          "name_found": true,
-          "note": "Southwest Power Pool active queue download read on 2026-11-18. It lists FEUS-1 to FEUS-5, the Farmington Electric gas requests, with their points of interconnection such as Hare Switching Station, sizes and dates."
-        },
-        {
-          "url": "https://opsportal.spp.org/Studies/GIActive",
-          "ok": true,
-          "contains_value": true,
-          "name_found": true,
-          "note": "Southwest Power Pool active queue page. It lists the FEUS requests."
-        }
-      ],
-      "tier": "medium",
-      "not_found": {
-        "Owner(s)": "The Southwest Power Pool queue lists the request under Farmington Electric's area but names no developer, and no city, utility board or press document names the company behind it."
-      },
-      "researcher_notes": "GEM does not list this plant. The Southwest Power Pool active queue download read on 2026-11-18 lists request FEUS-3, a 180 megawatt natural gas request in Farmington Electric's area near Kirtland, San Juan County, with a planned in-service year of 2030. It is the only one of the five Farmington Electric gas requests at Kirtland. No permit, city council record or press story names the developer or the machines, so the owner and technology are blank. The point is placed at Kirtland and is approximate.",
-      "action": "Create Kirtland FEUS-3 gas power station near Kirtland, San Juan County, with the owner blank, then add the unit below.",
-      "irp": false,
-      "checks": [],
-      "units": [
-        {
-          "unit_name": "1",
-          "fields": {
-            "Fuel": "fossil gas: natural gas",
-            "Status": "announced",
-            "Start year": "2030",
-            "Turbine/Engine Technology": "unknown",
-            "Capacity (MW)": "180"
-          },
-          "refs": {
-            "Fuel Data Source": [
-              "https://opsportal.spp.org/Studies/GenerateActiveCSV"
-            ],
-            "Status Data Source": [
-              "https://opsportal.spp.org/Studies/GenerateActiveCSV"
-            ],
-            "Capacity Data Source": [
-              "https://opsportal.spp.org/Studies/GenerateActiveCSV"
-            ],
-            "Turbine/Engine Technology Data Source": [
-              "https://opsportal.spp.org/Studies/GenerateActiveCSV"
-            ],
-            "Start Year Data Source": [
-              "https://opsportal.spp.org/Studies/GenerateActiveCSV"
-            ]
-          },
-          "verifications": [
-            {
-              "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
-              "ok": true,
-              "contains_value": true,
-              "name_found": true,
-              "note": "Southwest Power Pool active queue download read on 2026-11-18. It lists FEUS-1 to FEUS-5, the Farmington Electric gas requests, with their points of interconnection such as Hare Switching Station, sizes and dates."
-            }
-          ],
-          "action": "Add unit 1: 180 MW natural gas, announced, planned for 2030.",
-          "researcher_notes": "The Southwest Power Pool queue download, row FEUS-3, gives 180 megawatts of natural gas and an in-service year of 2030. The queue does not say whether the machines are turbines or engines.",
-          "milestones": [
-            {
-              "status": "announced",
-              "year": "2026",
-              "period": "",
-              "period_note": "The queue download read in November 2026 shows the request without a filing month.",
-              "sources": [
-                "https://opsportal.spp.org/Studies/GenerateActiveCSV"
-              ],
-              "note": "Request FEUS-3 is in the Southwest Power Pool active queue."
-            }
-          ],
-          "not_found": {}
-        }
-      ]
-    },
-    {
-      "record_id": "us-nm:new:la-plata-feus-5-gas-power-station",
-      "plant_name": "La Plata FEUS-5 gas power station",
-      "gem_plant_id": "",
-      "country": "United States",
-      "fields": {
-        "State/Province": "New Mexico",
-        "Local area (taluk, county)": "San Juan",
-        "City": "La Plata",
-        "Other Name(s)": "FEUS-5",
-        "Latitude": "36.935",
-        "Longitude": "-108.2",
-        "Location accuracy": "approximate"
-      },
-      "refs": {
-        "Location Data Source": [
-          "https://opsportal.spp.org/Studies/GenerateActiveCSV"
-        ]
-      },
-      "verifications": [
-        {
-          "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
-          "ok": true,
-          "contains_value": true,
-          "name_found": true,
-          "note": "Southwest Power Pool active queue download read on 2026-11-18. It lists FEUS-1 to FEUS-5, the Farmington Electric gas requests, with their points of interconnection such as Hare Switching Station, sizes and dates."
-        },
-        {
-          "url": "https://opsportal.spp.org/Studies/GIActive",
-          "ok": true,
-          "contains_value": true,
-          "name_found": true,
-          "note": "Southwest Power Pool active queue page. It lists the FEUS requests."
-        }
-      ],
-      "tier": "medium",
-      "not_found": {
-        "Owner(s)": "The Southwest Power Pool queue lists the request under Farmington Electric's area but names no developer, and no city, utility board or press document names the company behind it."
-      },
-      "researcher_notes": "GEM does not list this plant. The Southwest Power Pool active queue download read on 2026-11-18 lists request FEUS-5, a 85 megawatt natural gas request in Farmington Electric's area near La Plata, San Juan County, with a planned in-service year of 2028. It is the only one of the five Farmington Electric gas requests at La Plata. No permit, city council record or press story names the developer or the machines, so the owner and technology are blank. The point is placed at La Plata and is approximate.",
-      "action": "Create La Plata FEUS-5 gas power station near La Plata, San Juan County, with the owner blank, then add the unit below.",
-      "irp": false,
-      "checks": [],
-      "units": [
-        {
-          "unit_name": "1",
-          "fields": {
-            "Fuel": "fossil gas: natural gas",
-            "Status": "announced",
-            "Start year": "2028",
-            "Turbine/Engine Technology": "unknown",
-            "Capacity (MW)": "85"
-          },
-          "refs": {
-            "Fuel Data Source": [
-              "https://opsportal.spp.org/Studies/GenerateActiveCSV"
-            ],
-            "Status Data Source": [
-              "https://opsportal.spp.org/Studies/GenerateActiveCSV"
-            ],
-            "Capacity Data Source": [
-              "https://opsportal.spp.org/Studies/GenerateActiveCSV"
-            ],
-            "Turbine/Engine Technology Data Source": [
-              "https://opsportal.spp.org/Studies/GenerateActiveCSV"
-            ],
-            "Start Year Data Source": [
-              "https://opsportal.spp.org/Studies/GenerateActiveCSV"
-            ]
-          },
-          "verifications": [
-            {
-              "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
-              "ok": true,
-              "contains_value": true,
-              "name_found": true,
-              "note": "Southwest Power Pool active queue download read on 2026-11-18. It lists FEUS-1 to FEUS-5, the Farmington Electric gas requests, with their points of interconnection such as Hare Switching Station, sizes and dates."
-            }
-          ],
-          "action": "Add unit 1: 85 MW natural gas, announced, planned for 2028.",
-          "researcher_notes": "The Southwest Power Pool queue download, row FEUS-5, gives 85 megawatts of natural gas and an in-service year of 2028. The queue does not say whether the machines are turbines or engines.",
-          "milestones": [
-            {
-              "status": "announced",
-              "year": "2026",
-              "period": "",
-              "period_note": "The queue download read in November 2026 shows the request without a filing month.",
-              "sources": [
-                "https://opsportal.spp.org/Studies/GenerateActiveCSV"
-              ],
-              "note": "Request FEUS-5 is in the Southwest Power Pool active queue."
-            }
-          ],
-          "not_found": {}
-        }
-      ]
-    },
-    {
       "record_id": "us-nm:new:saddle-butte-eastside-power-station",
       "plant_name": "Saddle Butte Eastside power station",
       "gem_plant_id": "",
@@ -1788,6 +1600,208 @@
       ]
     },
     {
+      "record_id": "us-nm:new:kirtland-feus-3-gas-power-station",
+      "plant_name": "Kirtland FEUS-3 gas power station",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "New Mexico",
+        "Local area (taluk, county)": "San Juan",
+        "City": "Kirtland",
+        "Other Name(s)": "FEUS-3",
+        "Latitude": "36.755",
+        "Longitude": "-108.36",
+        "Location accuracy": "approximate",
+        "Notes": "Added from a Southwest Power Pool interconnection queue request. No source independent of the queue was found.\nSouthwest Power Pool queue number FEUS-3"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Southwest Power Pool active queue download read on 2026-11-18. It lists FEUS-1 to FEUS-5, the Farmington Electric gas requests, with their points of interconnection such as Hare Switching Station, sizes and dates."
+        },
+        {
+          "url": "https://opsportal.spp.org/Studies/GIActive",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Southwest Power Pool active queue page. It lists the FEUS requests."
+        }
+      ],
+      "tier": "medium",
+      "not_found": {
+        "Owner(s)": "The Southwest Power Pool queue lists the request under Farmington Electric's area but names no developer, and no city, utility board or press document names the company behind it."
+      },
+      "researcher_notes": "GEM does not list this plant. The Southwest Power Pool active queue download read on 2026-11-18 lists request FEUS-3, a 180 megawatt natural gas request in Farmington Electric's area near Kirtland, San Juan County, with a planned in-service year of 2030. It is the only one of the five Farmington Electric gas requests at Kirtland. No permit, city council record or press story names the developer or the machines, so the owner and technology are blank. The point is placed at Kirtland and is approximate.\n\nThe queue is the only source:\n- Request FEUS-3 in the Southwest Power Pool interconnection queue is the only source for this 180 MW gas project in San Juan County.\n- The queue does not say who filed it.",
+      "action": "Create Kirtland FEUS-3 gas power station near Kirtland, San Juan County, with the owner blank, then add the unit below. Fill in the plant's Notes box with these lines, each on its own line: \"Added from a Southwest Power Pool interconnection queue request. No source independent of the queue was found.\", then \"Southwest Power Pool queue number FEUS-3\"",
+      "irp": false,
+      "checks": [],
+      "units": [
+        {
+          "unit_name": "1",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "announced",
+            "Start year": "2030",
+            "Turbine/Engine Technology": "unknown",
+            "Capacity (MW)": "180"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+            ],
+            "Status Data Source": [
+              "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+            ],
+            "Capacity Data Source": [
+              "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+            ],
+            "Start Year Data Source": [
+              "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Southwest Power Pool active queue download read on 2026-11-18. It lists FEUS-1 to FEUS-5, the Farmington Electric gas requests, with their points of interconnection such as Hare Switching Station, sizes and dates."
+            }
+          ],
+          "action": "Add unit 1: 180 MW natural gas, announced, planned for 2030.",
+          "researcher_notes": "The Southwest Power Pool queue download, row FEUS-3, gives 180 megawatts of natural gas and an in-service year of 2030. The queue does not say whether the machines are turbines or engines.",
+          "milestones": [
+            {
+              "status": "announced",
+              "year": "2026",
+              "period": "",
+              "period_note": "The queue download read in November 2026 shows the request without a filing month.",
+              "sources": [
+                "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+              ],
+              "note": "Request FEUS-3 is in the Southwest Power Pool active queue."
+            }
+          ],
+          "not_found": {}
+        }
+      ],
+      "queue_ids": [
+        "SPP FEUS-3"
+      ]
+    },
+    {
+      "record_id": "us-nm:new:la-plata-feus-5-gas-power-station",
+      "plant_name": "La Plata FEUS-5 gas power station",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "New Mexico",
+        "Local area (taluk, county)": "San Juan",
+        "City": "La Plata",
+        "Other Name(s)": "FEUS-5",
+        "Latitude": "36.935",
+        "Longitude": "-108.2",
+        "Location accuracy": "approximate",
+        "Notes": "Added from a Southwest Power Pool interconnection queue request. No source independent of the queue was found.\nSouthwest Power Pool queue number FEUS-5"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Southwest Power Pool active queue download read on 2026-11-18. It lists FEUS-1 to FEUS-5, the Farmington Electric gas requests, with their points of interconnection such as Hare Switching Station, sizes and dates."
+        },
+        {
+          "url": "https://opsportal.spp.org/Studies/GIActive",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Southwest Power Pool active queue page. It lists the FEUS requests."
+        }
+      ],
+      "tier": "medium",
+      "not_found": {
+        "Owner(s)": "The Southwest Power Pool queue lists the request under Farmington Electric's area but names no developer, and no city, utility board or press document names the company behind it."
+      },
+      "researcher_notes": "GEM does not list this plant. The Southwest Power Pool active queue download read on 2026-11-18 lists request FEUS-5, a 85 megawatt natural gas request in Farmington Electric's area near La Plata, San Juan County, with a planned in-service year of 2028. It is the only one of the five Farmington Electric gas requests at La Plata. No permit, city council record or press story names the developer or the machines, so the owner and technology are blank. The point is placed at La Plata and is approximate.\n\nThe queue is the only source:\n- Request FEUS-5 in the Southwest Power Pool interconnection queue is the only source for this 85 MW gas project in San Juan County.\n- The queue does not say who filed it.",
+      "action": "Create La Plata FEUS-5 gas power station near La Plata, San Juan County, with the owner blank, then add the unit below. Fill in the plant's Notes box with these lines, each on its own line: \"Added from a Southwest Power Pool interconnection queue request. No source independent of the queue was found.\", then \"Southwest Power Pool queue number FEUS-5\"",
+      "irp": false,
+      "checks": [],
+      "units": [
+        {
+          "unit_name": "1",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "announced",
+            "Start year": "2028",
+            "Turbine/Engine Technology": "unknown",
+            "Capacity (MW)": "85"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+            ],
+            "Status Data Source": [
+              "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+            ],
+            "Capacity Data Source": [
+              "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+            ],
+            "Start Year Data Source": [
+              "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Southwest Power Pool active queue download read on 2026-11-18. It lists FEUS-1 to FEUS-5, the Farmington Electric gas requests, with their points of interconnection such as Hare Switching Station, sizes and dates."
+            }
+          ],
+          "action": "Add unit 1: 85 MW natural gas, announced, planned for 2028.",
+          "researcher_notes": "The Southwest Power Pool queue download, row FEUS-5, gives 85 megawatts of natural gas and an in-service year of 2028. The queue does not say whether the machines are turbines or engines.",
+          "milestones": [
+            {
+              "status": "announced",
+              "year": "2026",
+              "period": "",
+              "period_note": "The queue download read in November 2026 shows the request without a filing month.",
+              "sources": [
+                "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+              ],
+              "note": "Request FEUS-5 is in the Southwest Power Pool active queue."
+            }
+          ],
+          "not_found": {}
+        }
+      ],
+      "queue_ids": [
+        "SPP FEUS-5"
+      ]
+    },
+    {
       "record_id": "us-nm:new:belen-ia-pnm-2026-15-gas-power-station",
       "plant_name": "Belen IA-PNM-2026-15 gas power station",
       "gem_plant_id": "",
@@ -1799,7 +1813,8 @@
         "Latitude": "34.6628",
         "Longitude": "-106.7764",
         "Location accuracy": "approximate",
-        "Other Name(s)": "IA-PNM-2026-15"
+        "Other Name(s)": "IA-PNM-2026-15",
+        "Notes": "Added from a Public Service Company of New Mexico interconnection queue request. No source independent of the queue was found.\nPublic Service Company of New Mexico queue number IA-PNM-2026-15"
       },
       "refs": {
         "Location Data Source": [
@@ -1820,8 +1835,8 @@
         "Owner(s)": "PNM's list names no applicant for this request. A web search found only queue copies on interconnection.fyi, and no commission filing, city or county record, air permit or press story names the company.",
         "Turbine/Engine Technology": "PNM's list gives the fuel only, and no permit or filing for the site was found, so whether the machines are turbines or engines is unknown."
       },
-      "researcher_notes": "GEM does not list this plant. PNM's interconnection request list of October 31, 2026 (https://www.oasis.oati.com/woa/docs/PNM/PNMdocs/10_October_2026_Interconnection_Matrix_Posted_10-30-26.pdf), page 2, row IA-PNM-2026-15: 172 megawatts of gas at the Belen 115 kV Substation in Valencia County, planned in service December 2029, application received in August 2026, cluster study due by March 23, 2027. It is not PNM's La Luz unit 2, which the 2026 PNM plan gives as 40 megawatts for 2031, and not the 172 megawatt Reeves request. No document names the developer. The point is placed at Belen and is approximate. A question card asks whether this belongs to the La Luz or Valencia plants near Belen.",
-      "action": "Create Belen IA-PNM-2026-15 gas power station near Belen, Valencia County, with the owner blank, then add the unit below.",
+      "researcher_notes": "GEM does not list this plant. PNM's interconnection request list of October 31, 2026 (https://www.oasis.oati.com/woa/docs/PNM/PNMdocs/10_October_2026_Interconnection_Matrix_Posted_10-30-26.pdf), page 2, row IA-PNM-2026-15: 172 megawatts of gas at the Belen 115 kV Substation in Valencia County, planned in service December 2029, application received in August 2026, cluster study due by March 23, 2027. It is not PNM's La Luz unit 2, which the 2026 PNM plan gives as 40 megawatts for 2031, and not the 172 megawatt Reeves request. No document names the developer. The point is placed at Belen and is approximate. A question card asks whether this belongs to the La Luz or Valencia plants near Belen.\n\nThe queue is the only source:\n- Request IA-PNM-2026-15 in the Public Service Company of New Mexico interconnection queue is the only source for this 172 MW gas project in Valencia County.\n- The queue does not say who filed it.",
+      "action": "Create Belen IA-PNM-2026-15 gas power station near Belen, Valencia County, with the owner blank, then add the unit below. Fill in the plant's Notes box with these lines, each on its own line: \"Added from a Public Service Company of New Mexico interconnection queue request. No source independent of the queue was found.\", then \"Public Service Company of New Mexico queue number IA-PNM-2026-15\"",
       "irp": false,
       "checks": [],
       "units": [
@@ -1874,6 +1889,9 @@
             }
           ]
         }
+      ],
+      "queue_ids": [
+        "PNM IA-PNM-2026-15"
       ]
     },
     {
@@ -1888,7 +1906,8 @@
         "Latitude": "34.6628",
         "Longitude": "-106.7764",
         "Location accuracy": "approximate",
-        "Other Name(s)": "IA-PNM-2026-19"
+        "Other Name(s)": "IA-PNM-2026-19",
+        "Notes": "Added from a Public Service Company of New Mexico interconnection queue request. No source independent of the queue was found.\nPublic Service Company of New Mexico queue number IA-PNM-2026-19"
       },
       "refs": {
         "Location Data Source": [
@@ -1909,8 +1928,8 @@
         "Owner(s)": "PNM's list names no applicant for this request. A web search found only queue copies on interconnection.fyi, and no commission filing, city or county record, air permit or press story names the company.",
         "Turbine/Engine Technology": "PNM's list gives the fuel only, and no permit or filing for the site was found, so whether the machines are turbines or engines is unknown."
       },
-      "researcher_notes": "GEM does not list this plant. PNM's interconnection request list of October 31, 2026 (https://www.oasis.oati.com/woa/docs/PNM/PNMdocs/10_October_2026_Interconnection_Matrix_Posted_10-30-26.pdf), page 2, row IA-PNM-2026-19: 100.50 megawatts of solar, battery and gas together at the Belen 115 kV Substation in Valencia County, planned in service December 2030, application received in August 2026, cluster study due by March 23, 2027. It is not PNM's La Luz unit 2, which the 2026 PNM plan gives as 40 megawatts for 2031, and not the 172 megawatt Reeves request. No document names the developer. The point is placed at Belen and is approximate. A question card asks whether this belongs to the La Luz or Valencia plants near Belen.",
-      "action": "Create Belen IA-PNM-2026-19 hybrid power station near Belen, Valencia County, with the owner blank, then add the unit below.",
+      "researcher_notes": "GEM does not list this plant. PNM's interconnection request list of October 31, 2026 (https://www.oasis.oati.com/woa/docs/PNM/PNMdocs/10_October_2026_Interconnection_Matrix_Posted_10-30-26.pdf), page 2, row IA-PNM-2026-19: 100.50 megawatts of solar, battery and gas together at the Belen 115 kV Substation in Valencia County, planned in service December 2030, application received in August 2026, cluster study due by March 23, 2027. It is not PNM's La Luz unit 2, which the 2026 PNM plan gives as 40 megawatts for 2031, and not the 172 megawatt Reeves request. No document names the developer. The point is placed at Belen and is approximate. A question card asks whether this belongs to the La Luz or Valencia plants near Belen.\n\nThe queue is the only source:\n- Request IA-PNM-2026-19 in the Public Service Company of New Mexico interconnection queue is the only source for this gas project in Valencia County.\n- The queue does not say who filed it.",
+      "action": "Create Belen IA-PNM-2026-19 hybrid power station near Belen, Valencia County, with the owner blank, then add the unit below. Fill in the plant's Notes box with these lines, each on its own line: \"Added from a Public Service Company of New Mexico interconnection queue request. No source independent of the queue was found.\", then \"Public Service Company of New Mexico queue number IA-PNM-2026-19\"",
       "irp": false,
       "checks": [],
       "units": [
@@ -1963,6 +1982,9 @@
             }
           ]
         }
+      ],
+      "queue_ids": [
+        "PNM IA-PNM-2026-19"
       ]
     }
   ]

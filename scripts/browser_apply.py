@@ -412,7 +412,7 @@ def run_report(out: dict, practice: bool) -> str:
 
 def validation_check(plant_ids: list) -> tuple:
     """(clean, text): what the live database's Validation Report says now for these plants. Items on
-    coal-only and bioenergy-only units belong to other trackers: counted apart, never blocking."""
+    coal and bioenergy units belong to other trackers: counted apart, never blocking."""
     rows = validation_report.check_plants(plant_ids)
     lines, clean = [], 0
     for pid, name, errors in rows:

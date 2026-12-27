@@ -29,7 +29,8 @@ A unit is a technology (or group of technologies) that operates as a single syst
 
 ## Unit naming conventions
 
-- **Default: plain numbers** (1, 2, 3…) for the unit name.
+- **Default: plain numbers** (1, 2, 3…) for the unit name. Write `2`, not `Unit 2` (Baird 2026-12-27).
+- **Never make up a label** (Baird 2026-12-27, after `GAS1` at Scrubgrass). Use the owner's published unit name if a source gives one, otherwise the next plain number at the plant, counting every unit GEM already has there (coal and retired units included) and every other new unit in the batch. Not `GAS1`, `NEW1`, `EXP1` or `RICE1`, not a building name or turbine model, not a range such as `EG1-36`, and not a grid request number (`GEN-2024-017`, `J4005`), which goes in `queue_ids` and Notes. A name that is not a plain number carries `unit_name_source`, one sentence naming the document that uses it and where. Gates `unit-names` and `unit-name-source` in `state_gate.py` check this. A unit already in the database is renamed only by a person.
 - **A description is never a unit name.** Data center backup fleets especially: not `49 generators, 3,000 kW`, `CH5 generators`, `Units 1 to 66` or `Backup generators 3 MW`, but `1`, `2`, `3` in staged order. The engine count and size go in `Number Of Engines` and `Capacity Per Engine`, and a building name such as CH5 goes in Other Name(s) or Project Links. The `unit-names` gate in `state_gate.py` fails a staged new unit whose name reads like a description.
 - If a source (company report, etc.) gives its own designated numbers, use theirs even if
   the order looks unusual (e.g. starts at 4). Convert Roman numerals to Arabic numbers. If
@@ -44,6 +45,7 @@ A unit is a technology (or group of technologies) that operates as a single syst
 - **"R" replacement suffix**: when a new turbine/unit replaces an old one (old one is not kept), append `R` to the unit name, e.g. old unit `5` retires, new unit is named `5R`. In the Replacement/Change of Plans section of the new unit, choose type "replacement" and add the old unit's ID. See "Conversion vs. replacement" below.
 - **"IRP" naming**: the IRP checkbox is ticked for any unit that appears in Integrated Resource Plan data, whatever its status or level of detail (manual, IRP section). Add the suffix `IRP` to the unit name (`1 IRP`, `2 IRP`) only for planning-stage units: they lack the detail for the public data release, so they get status `announced`, the IRP checkbox and the `IRP` name suffix. A unit that meets the threshold for `announced` or beyond keeps the checkbox but has no `IRP` in its name.
 - **Data center and LNG terminal plants**: a plant that will serve a data center or an LNG terminal and has no individual name of its own is named "XYZ Data Center power station" or "XYZ LNG terminal power station" (manual, Project Name section). Name the data center or terminal in the Project Links field.
+- **No "No." before a number in a plant name** (Baird 2026-12-24). When a plant name needs a number to tell it from a sibling, write the bare number: "Venture Global Cameron Campus Data Center 1 power station", not "Data Center No. 1 power station". Keep "No." only when the plant's own official name carries it.
 - **Avoid "CC"/"ST" in the unit name** by default, since the Technology field says it. **Exception**: at bigger stations mixing older simple-cycle steam or gas turbines with newer combined-cycle units, prefacing with the technology type to disambiguate is fine: `ST1`, `GT1`, `CC1`. For a combined-cycle unit assembled from parts each named separately in a source (GT, HRSG, ST), collapse it to one unit named `1` or `CC1`.
 - **Combined-cycle set built from older GT and ST units**: when a gas turbine `GT1` entered operation in simple cycle and a steam turbine `ST1` was added later, they are separate units, each with its own operating milestone. When they are officially switched into a combined-cycle set: add a new unit `CC1` with an operating milestone for that year; add a retired milestone to `GT1` and `ST1` for the same year and **never delete them**; on `GT1` choose the type "Use of GT in a CC set" and on `ST1` "Use of ST in a CC set", and add the CC unit's ID to both (manual, Combined-Cycle Units section). A proposed steam turbine added to older gas turbines is a separate new unit; say in Status Detail that it will combine with them.
 - **Change of plans**: when initial plans change (a coal plant was announced but a gas plant will be built, a plant moves to a different state, a gas-turbine plant becomes a combined-cycle plant), the new unit takes the type "change of plans" and the ID of the unit it replaces. The initial plant must already be in the database to use this option.
@@ -69,13 +71,11 @@ Some power plants have both coal-fired and gas-fired units. These plants are tra
 only one tracker, based on its fuel. All units at such a plant share the **same Project
 ID and the same wiki URL** across trackers.
 
-- Keep new gas-unit naming consistent with existing coal-unit naming when no official
-  names are available — e.g. a coal plant with operating "Unit 1" gets a new gas unit
-  named "Unit 2".
+- A new gas unit takes the next number after the coal units when no official name is available: a coal plant with "Unit 1" gets a new gas unit named `2`. The manual's coal and gas section writes "Unit 2" here; Baird ruled on 2026-12-27 that the plain number is used, as in the manual's general rule.
 - **Gas unit names must not overlap coal unit names.** If a coal plant already has "Unit
   1" and the official name of a newly-added gas unit is also "1", rename the gas unit
   (e.g. "GT1" or otherwise disambiguated) rather than duplicating "1".
-- Validation errors on a unit that burns only coal are ignored. Every other validation error at a co-located plant must be fixed: the ones on its gas and oil units, and the plant-wide ones such as a missing location or owner source (Baird 2026-11-06, Update SOP §3 step 6).
+- Validation errors on a coal or bioenergy unit are ignored, even when it also burns some gas or oil (Baird 2026-12-23). Every other validation error at a co-located plant must be fixed: the ones on its gas and oil units, and the plant-wide ones such as a missing location or owner source (Baird 2026-11-06, Update SOP §3 step 6).
 
 ## Conversion vs. replacement
 

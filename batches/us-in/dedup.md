@@ -1,6 +1,6 @@
 # Duplicate check, us-in
 
-Run 2026-12-10 23:19 against every combustion plant in the export, any fuel. A plant with any line below needs an answer in coverage.json under dedup.
+Run 2026-12-25 07:18 against every combustion plant in the export, any fuel. A plant with any line below needs an answer in coverage.json under dedup.
 
 ## Amazon Hobart Data Center power station
 
@@ -61,15 +61,9 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 
 - In this batch, same county: RadiusDC Plainfield Data Center power station (us-in:new:radiusdc-plainfield-data-center-power-station).
 
-## RWE St. Joseph County power station
-
-- Same name: St Joseph energy center (fossil gas, cancelled, operating), GEM location L100000402303.
-- In this batch, same county: Microsoft Granger Data Center power station (us-in:new:microsoft-granger-data-center-power-station).
-- In this batch, same name: St Joseph energy center (L100000402303:G100000402049:status).
-
 ## Solar Prairie Energy Campus power station
 
-- Same name: Prairie Energy Center (fossil gas, pre-construction), GEM location L100001083433.
+- Same name: Prairie Energy Center (fossil gas, cancelled), GEM location L100001083433.
 - In this batch, same county: Fluidstack Sullivan Data Center power station (us-in:new:fluidstack-sullivan-data-center-power-station).
 - In this batch, same county: Trotman Energy Center power station (us-in:new:trotman-energy-center-power-station).
 - In this batch, same county: Sullivan County MISO J4005 power station (us-in:new:sullivan-county-miso-j4005-power-station).
@@ -78,6 +72,13 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 
 - Nearby: Cleveland Cliffs Burns Harbor (industrial by-product, operating, 2.9 km away), GEM location L100000409275.
 - Nearby: Bailly Generating Station (coal, retired, 4.4 km away), GEM location L100000103879.
+
+## RWE St. Joseph County power station
+
+- Same name: St Joseph energy center (fossil gas, cancelled, operating), GEM location L100000402303.
+- In this batch, same county: Microsoft Granger Data Center power station (us-in:new:microsoft-granger-data-center-power-station).
+- In this batch, same name: St Joseph energy center (L100000402303:G100000402049:status).
+- In this batch, same name: St Joseph energy center (L100000402303:G100000402050:milestone-cancelled).
 
 ## Cortex Sycamore DeKalb County power station
 
@@ -104,3 +105,22 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 ## Morgan County MISO J3666 power station
 
 - Nearby: Eagle Valley Station (coal, fossil gas, operating, retired, 6.4 km away), GEM location L100000103883.
+
+## Vermillion County Generating Facility
+
+- Same name: Vermillion energy facility (fossil gas, operating), GEM location L100000401550.
+- Nearby: Vermillion energy facility (fossil gas, operating, 8.3 km away), GEM location L100000401550.
+- Nearby: Cayuga Generating Station (coal, fossil gas, fossil liquids, construction, operating, 9.1 km away), GEM location L100000103880.
+- In this batch, same county: River's Edge Generating Station (us-in:new:rivers-edge-generating-station).
+- In this batch, same name: Vermillion energy facility (L100000401550:G100000402247:backup-power).
+- In this batch, same name: Vermillion energy facility (L100000401550:G100000402248:backup-power).
+- In this batch, same name: Vermillion energy facility (L100000401550:G100000402249:backup-power).
+- In this batch, same name: Vermillion energy facility (L100000401550:G100000402250:backup-power).
+- In this batch, same name: Vermillion energy facility (L100000401550:G100000402251:backup-power).
+- In this batch, same name: Vermillion energy facility (L100000401550:G100000402252:backup-power).
+- In this batch, same name: Vermillion energy facility (L100000401550:G100000402253:backup-power).
+- In this batch, same name: Vermillion energy facility (L100000401550:G100000402254:backup-power).
+
+## River's Edge Generating Station
+
+- In this batch, same county: Vermillion County Generating Facility (us-in:new:vermillion-county-generating-facility).

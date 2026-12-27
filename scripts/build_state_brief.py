@@ -659,9 +659,8 @@ ADD_RULE = [
     "document, a grid-operator interconnection queue entry or a press announcement is "
     "announced. A permit application, land, financing, a prior-approval docket or a signed "
     "interconnection agreement is pre-construction. A project found already cancelled, shelved "
-    "or retired since 2020 is an add with that status. A queue entry under a shell company's "
-    "name is still an add at announced, named after the queue entry or its site; the database "
-    "already holds such plants.", "",
+    "or retired since 2020 is an add with that status. "
+    "A queue entry has its own test, below.", "",
     "A watch item (monitor, new to the tracker) is only for these cases, and names its case in "
     "watch_case: no_generation (a campus, site or program with no generating unit named yet), "
     "under_threshold (every unit under the bar and not an engine or aeroderivative set that sums "
@@ -670,6 +669,13 @@ ADD_RULE = [
     "not_committed (a plan studies it only as an option), "
     "other_scope (another state or country; the evidence file lists it as a handoff), "
     "unverified (nothing passed the verifier yet). Anything else is an add.", "",
+    "One rule covers every grid operator's queue. Always search news, state filings, permits and local "
+    "records for the project first; interconnection.fyi repeats the queue and is not a second source. "
+    "When an independent source names the project, add it. When the queue is the only source, add it as "
+    "announced when the request is active, reaches the threshold and is not a duplicate, even when nobody "
+    "can say who the developer is. Set queue_ids, leave the owner blank when no source names a company, and "
+    "say in researcher_notes that the queue is the only source and what was searched. The review page puts a "
+    "red tag on it.", "",
     "Batteries and other storage are out of scope. Never propose a battery as a new plant or unit, "
     "never put one on the watch list, and never ask a question about one, not even a question that "
     "recommends leaving it out. A battery at or beside a gas plant can be mentioned in a note as "
@@ -683,6 +689,16 @@ ADD_RULE = [
     "when a permit harvest exists). A record with Backup Power yes also stages Captive industry "
     "type data center and Captive industry use power on the same unit, and its action says to "
     "tick Captive Unit first: the form shows the Backup Power box only after that.", "",
+    "Name every new unit as the manual does (Baird 2026-12-27). Use the owner's own published "
+    "unit name or number when a source gives one. Otherwise use the next plain number at the "
+    "plant: write \"2\", not \"Unit 2\", also at a plant with coal units, and count every unit GEM "
+    "already has there, coal and retired units included, and every other new unit in this batch. "
+    "A new plant starts with unit 1. Never make up a label: not GAS1, NEW1, EXP1, RICE1, a building "
+    "name, a turbine model or a range such as EG1-36. A grid request number is never a unit name; "
+    "it goes in queue_ids and Notes. One group of engines is one unit with a plain number; its "
+    "count and size go in Number Of Engines and Capacity Per Engine, and the permit's own labels "
+    "go in researcher_notes. When you use a name that is not a plain number, add "
+    "unit_name_source: one sentence naming the document that uses it and where in it.", "",
     "Every new record uses exact export headers in fields and keys refs by Data Source column "
     "with a link for every filled field; a grid-operator spreadsheet is cited by the download "
     "address with the matching row quoted in researcher_notes.", "",
@@ -968,7 +984,7 @@ def validation_tasks(items, rows):
     """Split a plant's validation fixes into unit tasks and whole-plant tasks.
     A missing data source the gap list already asks about is not repeated.
     Every item is required (Baird 2026-11-06): no optional marking for a coal
-    plant or a coal conversion; coal-only units never reach this list."""
+    plant or a coal conversion; coal and bioenergy units never reach this list."""
     by_uid = {r[H_UNIT]: r for r in rows}
     per_unit, plant = {}, []
     for uid, e in items:

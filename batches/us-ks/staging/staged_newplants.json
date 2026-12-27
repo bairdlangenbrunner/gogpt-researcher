@@ -14,7 +14,13 @@
     "mode": "update",
     "counts": {
       "records": 1
-    }
+    },
+    "edits": [
+      {
+        "date": "2026-12-24",
+        "note": "1 requests found only in a grid queue moved here from the watch list"
+      }
+    ]
   },
   "records": [
     {
@@ -23,7 +29,8 @@
       "country": "United States",
       "fields": {
         "State/Province": "Kansas",
-        "Local area (taluk, county)": "Labette"
+        "Local area (taluk, county)": "Labette",
+        "Notes": "Added from a Southwest Power Pool interconnection queue request. No source independent of the queue was found.\nSouthwest Power Pool queue number GEN-2024-129"
       },
       "refs": {
         "Location Data Source": [
@@ -40,8 +47,8 @@
         }
       ],
       "tier": "high",
-      "researcher_notes": "The Southwest Power Pool active generator list at https://opsportal.spp.org/Studies/GIActive shows request GEN-2024-129 in Labette County, Kansas. It is a thermal gas project of 910 MW with a nameplate of 969 MW, connecting at the Caney River to Neosho 345 kV line, with Evergy as the transmission owner. The request was received on 3/1/2025 and is in the cluster study. The proposed in-service date is 4/28/2030 and the commercial operation date is 12/31/2030. The list gives no sponsor, plant name, technology or site. The plant is named after its county, as a grid request with no other name. Capacity is the 969 MW nameplate. The grid list's injection figure is 910 MW. A trade press report from August 2026 at https://www.industrialinfo.com/news/article/evergy-sees-opportunities-in-midwests-data-center-buildout--361517 says Evergy plans a 910 MW simple cycle gas plant with batteries for data center demand. It names no site. The 910 MW figure matches, so this may be Evergy's plant, but no filing says so. For that reason owner is left blank and the trade report is not used as a source for any value. Not found: the sponsor, the exact site, the turbine type and the coordinates. The reviewer may change the plant name if an Evergy filing names it. Evergy's two gas plants approved by the Kansas Corporation Commission in July 2025 are in Sumner and Reno counties, so neither is this project.",
-      "action": "Create the plant in Labette County, Kansas, then add the unit below. Leave owner, technology and coordinates blank until a document names them.",
+      "researcher_notes": "The Southwest Power Pool active generator list at https://opsportal.spp.org/Studies/GIActive shows request GEN-2024-129 in Labette County, Kansas. It is a thermal gas project of 910 MW with a nameplate of 969 MW, connecting at the Caney River to Neosho 345 kV line, with Evergy as the transmission owner. The request was received on 3/1/2025 and is in the cluster study. The proposed in-service date is 4/28/2030 and the commercial operation date is 12/31/2030. The list gives no sponsor, plant name, technology or site. The plant is named after its county, as a grid request with no other name. Capacity is the 969 MW nameplate. The grid list's injection figure is 910 MW. A trade press report from August 2026 at https://www.industrialinfo.com/news/article/evergy-sees-opportunities-in-midwests-data-center-buildout--361517 says Evergy plans a 910 MW simple cycle gas plant with batteries for data center demand. It names no site. The 910 MW figure matches, so this may be Evergy's plant, but no filing says so. For that reason owner is left blank and the trade report is not used as a source for any value. Not found: the sponsor, the exact site, the turbine type and the coordinates. The reviewer may change the plant name if an Evergy filing names it. Evergy's two gas plants approved by the Kansas Corporation Commission in July 2025 are in Sumner and Reno counties, so neither is this project.\n\nThe queue is the only source:\n- Request GEN-2024-129 in the Southwest Power Pool interconnection queue is the only source for this 969 MW gas project in Labette County.\n- The queue does not say who filed it.",
+      "action": "Create the plant in Labette County, Kansas, then add the unit below. Leave owner, technology and coordinates blank until a document names them. Fill in the plant's Notes box with these lines, each on its own line: \"Added from a Southwest Power Pool interconnection queue request. No source independent of the queue was found.\", then \"Southwest Power Pool queue number GEN-2024-129\"",
       "irp": false,
       "units": [
         {
@@ -89,7 +96,10 @@
           ]
         }
       ],
-      "record_id": "us-ks:new:labette-county-power-station"
+      "record_id": "us-ks:new:labette-county-power-station",
+      "queue_ids": [
+        "SPP GEN-2024-129"
+      ]
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Access ledger: us-nv
 
-Written 2026-12-10 14:05:31. 13 sources are on the scope's list. 13 opened, 0 opened only in part, 3 could not be opened (3 of those still lack a route). 4 other cited pages load.
+Written 2026-12-24 23:25:19. 13 sources are on the scope's list. 13 opened, 0 opened only in part, 3 could not be opened (3 of those still lack a route). 4 other cited pages load.
 
 ## Opened
 

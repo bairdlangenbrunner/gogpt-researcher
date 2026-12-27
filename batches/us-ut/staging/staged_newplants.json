@@ -2256,7 +2256,8 @@
         "Latitude": "39.37",
         "Longitude": "-111.08",
         "Location accuracy": "approximate",
-        "Other Name(s)": "PacifiCorp surplus interconnection request S0043"
+        "Other Name(s)": "PacifiCorp surplus interconnection request S0043",
+        "Notes": "Added from a PacifiCorp interconnection queue request. No source independent of the queue was found.\nPacifiCorp queue number S0043"
       },
       "refs": {
         "Location Data Source": [
@@ -2301,8 +2302,8 @@
         "Owner(s)": "The S0043 row leaves the customer column blank. Searched the PacifiCorp queue pages, the Federal Energy Regulatory Commission eLibrary, the Securities and Exchange Commission full text search and Utah news for a company behind this gas request; none names one.",
         "City": "The queue row gives only Emery County and the transmission line. No document gives a town or site."
       },
-      "researcher_notes": "This is a new gas request in PacifiCorp's live interconnection queue that GEM does not have. The PacifiCorp surplus interconnection queue page, row S0043, lists a 450 MW gas request in Emery County, queued September 18, 2026 and in progress, with a planned in service date of October 27, 2028. Its point of interconnection is the C1-11 substation on the Huntington to Spanish Fork transmission line. The PacifiCorp cluster 1 queue page shows that C1-11 is a 450 MW solar and battery project of Drunkards Wash Energy, LLC in Emery County on the same line, with a signed interconnection agreement. Surplus interconnection service lets the owner of an existing interconnection add generation behind it, so the gas request very likely belongs to the same company. The S0043 row itself leaves the customer blank, so the owner is left empty here. Drunkards Wash Energy is not in the GEM entity list. The plant is named after that project. The point 39.37 and -111.08 is near the Huntington plant, where the Huntington to Spanish Fork line starts. It is a placeholder for the county, not a site. Searched the unfiltered export by county and distance: the nearest GEM plants are the Huntington coal plant about 9 km away and the Hunter coal plant about 20 km away, neither with a gas unit. No news, permit or Federal Energy Regulatory Commission filing about this gas request was found. The Utah Division of Air Quality record is for the county records agent.",
-      "action": "Create Drunkards Wash Energy power station with one 450 MW gas unit at announced. Leave Owner empty unless the reviewer accepts Drunkards Wash Energy, LLC, the cluster 1 customer at the same substation; that entity would be new.",
+      "researcher_notes": "PacifiCorp's queue is the only source for the gas request.\n\nWho the developer is:\n- Nadara Development, a renewable energy developer, presented the Drunkards Wash Energy Project to the county planning commission: https://www.utah.gov/pmn/files/1461375.pdf The gas request connects at that project's own substation.\n- The county minutes describe the solar project and do not mention gas.\n\nWhat was found:\nThis is a new gas request in PacifiCorp's live interconnection queue that GEM does not have. The PacifiCorp surplus interconnection queue page, row S0043, lists a 450 MW gas request in Emery County, queued September 18, 2026 and in progress, with a planned in service date of October 27, 2028. Its point of interconnection is the C1-11 substation on the Huntington to Spanish Fork transmission line. The PacifiCorp cluster 1 queue page shows that C1-11 is a 450 MW solar and battery project of Drunkards Wash Energy, LLC in Emery County on the same line, with a signed interconnection agreement. Surplus interconnection service lets the owner of an existing interconnection add generation behind it, so the gas request very likely belongs to the same company. The S0043 row itself leaves the customer blank, so the owner is left empty here. Drunkards Wash Energy is not in the GEM entity list. The plant is named after that project. The point 39.37 and -111.08 is near the Huntington plant, where the Huntington to Spanish Fork line starts. It is a placeholder for the county, not a site. Searched the unfiltered export by county and distance: the nearest GEM plants are the Huntington coal plant about 9 km away and the Hunter coal plant about 20 km away, neither with a gas unit. No news, permit or Federal Energy Regulatory Commission filing about this gas request was found. The Utah Division of Air Quality record is for the county records agent.",
+      "action": "Create Drunkards Wash Energy power station with one 450 MW gas unit at announced. Leave Owner empty unless the reviewer accepts Drunkards Wash Energy, LLC, the cluster 1 customer at the same substation; that entity would be new. In the Notes box, enter the sentence saying the project came from a PacifiCorp queue request, then the queue number, each on its own line.",
       "units": [
         {
           "unit_name": "1",
@@ -2353,7 +2354,11 @@
         }
       ],
       "record_id": "us-ut:new:drunkards-wash-energy-power-station",
-      "source_task": "ut-federal"
+      "source_task": "ut-federal",
+      "queue_ids": [
+        "PACE S0043"
+      ],
+      "developer_known": "Nadara Development, a renewable energy developer, presented the Drunkards Wash Energy Project to the county planning commission: https://www.utah.gov/pmn/files/1461375.pdf The gas request connects at that project's own substation."
     },
     {
       "plant_name": "Pronghorn Antelope Data Center power station",

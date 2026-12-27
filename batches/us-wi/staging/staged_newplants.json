@@ -14,7 +14,13 @@
     "mode": "update",
     "counts": {
       "records": 6
-    }
+    },
+    "edits": [
+      {
+        "date": "2026-12-24",
+        "note": "4 requests found only in a grid queue moved here from the watch list"
+      }
+    ]
   },
   "records": [
     {
@@ -354,11 +360,21 @@
       "country": "United States",
       "fields": {
         "State/Province": "Wisconsin",
-        "Local area (taluk, county)": "Dane"
+        "Local area (taluk, county)": "Dane",
+        "Notes": "Added from a MISO interconnection queue request. No source independent of the queue was found.\nMISO queue number J4164"
       },
       "refs": {
         "Location Data Source": [
-          "https://www.misoenergy.org/api/giqueue/getprojects"
+          "https://www.misoenergy.org/api/giqueue/getprojects",
+          "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+          "https://www.interconnection.fyi/project/miso-j4164",
+          "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
+        ],
+        "links": [
+          "https://www.misoenergy.org/api/giqueue/getprojects",
+          "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+          "https://www.interconnection.fyi/project/miso-j4164",
+          "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
         ]
       },
       "not_found": {
@@ -374,11 +390,29 @@
           "contains_value": true,
           "name_found": true,
           "note": "MISO interconnection queue file read on 2026-11-18, request J4164: Dane County, fuel Gas, simple cycle combustion turbine, 1,203 MW, point of interconnection North Madison 345/138 kV, queued September 29, 2025, requested in service date May 1, 2030, active in the 2025 study cycle."
+        },
+        {
+          "url": "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+          "ok": true,
+          "contains_value": true,
+          "note": "MISO's own queue page, for people. The Download All to CSV button above the table gives every column of the queue; search the file for J4164."
+        },
+        {
+          "url": "https://www.interconnection.fyi/project/miso-j4164",
+          "ok": true,
+          "contains_value": true,
+          "note": "interconnection.fyi's copy of the MISO queue row for J4164. It is a copy, not a second source."
+        },
+        {
+          "url": "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects",
+          "ok": true,
+          "contains_value": true,
+          "note": "Wayback Machine copy saved December 24, 2026, naming J4164. The live file changes; this copy does not."
         }
       ],
       "tier": "medium",
-      "researcher_notes": "GEM does not list this project. The MISO interconnection queue file read on 2026-11-18 shows request J4164: Dane County, fuel Gas, simple cycle combustion turbine, 1,203 MW, point of interconnection North Madison 345/138 kV, queued September 29, 2025, requested in service date May 1, 2030, active in the 2025 study cycle. No developer is named in the queue file. Searches of the state utility commission filing system, the state air permit system and news found no project at the North Madison substation. Neither We Energies nor Alliant nor Madison Gas and Electric names a plant this size in Dane County in its 2026 plans. The plant name is made from the queue number and the substation until a developer names it.",
-      "action": "Add a new plant from MISO request J4164 with one announced unit of 1203 MW. Put MISO J4164 in Other IDs.",
+      "researcher_notes": "GEM does not list this project. The MISO interconnection queue file read on 2026-11-18 shows request J4164: Dane County, fuel Gas, simple cycle combustion turbine, 1,203 MW, point of interconnection North Madison 345/138 kV, queued September 29, 2025, requested in service date May 1, 2030, active in the 2025 study cycle. No developer is named in the queue file. Searches of the state utility commission filing system, the state air permit system and news found no project at the North Madison substation. Neither We Energies nor Alliant nor Madison Gas and Electric names a plant this size in Dane County in its 2026 plans. The plant name is made from the queue number and the substation until a developer names it.\n\nTo see request J4164 yourself: 1. Open https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/ 2. Click Download All to CSV, just above the table. 3. Open the file and search it for J4164. The row gives the status, queue date, in service date, county, connection point, megawatts, fuel and turbine type. When Summer MW and Winter MW show 0, the size is in the Decision Point 1 columns.\n\nSaved copies, because the live pages change:\n- MISO's queue file, saved December 24, 2026: https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects Search it for J4164.\n- The interconnection.fyi page for J4164, saved March 11, 2026: https://web.archive.org/web/20260311194856/https://www.interconnection.fyi/project/miso-j4164\n\nThe queue is the only source:\n- Request J4164 in the MISO interconnection queue is the only source for this 1,203 MW gas project in Dane County.\n- Its status was Active on December 24, 2026.",
+      "action": "Add a new plant from MISO request J4164 with one announced unit of 1203 MW. Fill in the plant's Notes box with these lines, each on its own line: \"Added from a MISO interconnection queue request. No source independent of the queue was found.\", then \"MISO queue number J4164\"",
       "irp": false,
       "checks": [],
       "units": [
@@ -394,19 +428,33 @@
           },
           "refs": {
             "Capacity Data Source": [
-              "https://www.misoenergy.org/api/giqueue/getprojects"
+              "https://www.misoenergy.org/api/giqueue/getprojects",
+              "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+              "https://www.interconnection.fyi/project/miso-j4164",
+              "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
             ],
             "Fuel Data Source": [
-              "https://www.misoenergy.org/api/giqueue/getprojects"
+              "https://www.misoenergy.org/api/giqueue/getprojects",
+              "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+              "https://www.interconnection.fyi/project/miso-j4164",
+              "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
             ],
             "Status Data Source": [
-              "https://www.misoenergy.org/api/giqueue/getprojects"
+              "https://www.misoenergy.org/api/giqueue/getprojects",
+              "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+              "https://www.interconnection.fyi/project/miso-j4164",
+              "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
             ],
             "Start Year Data Source": [
-              "https://www.misoenergy.org/api/giqueue/getprojects"
+              "https://www.misoenergy.org/api/giqueue/getprojects",
+              "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+              "https://www.interconnection.fyi/project/miso-j4164",
+              "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
             ],
             "Turbine/Engine Technology Data Source": [
-              "https://www.misoenergy.org/api/giqueue/getprojects"
+              "https://www.misoenergy.org/api/giqueue/getprojects",
+              "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+              "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
             ]
           },
           "verifications": [
@@ -416,6 +464,24 @@
               "contains_value": true,
               "name_found": true,
               "note": "MISO interconnection queue file read on 2026-11-18, request J4164: Dane County, fuel Gas, simple cycle combustion turbine, 1,203 MW, point of interconnection North Madison 345/138 kV, queued September 29, 2025, requested in service date May 1, 2030, active in the 2025 study cycle."
+            },
+            {
+              "url": "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+              "ok": true,
+              "contains_value": true,
+              "note": "MISO's own queue page, for people. The Download All to CSV button above the table gives every column of the queue; search the file for J4164."
+            },
+            {
+              "url": "https://www.interconnection.fyi/project/miso-j4164",
+              "ok": true,
+              "contains_value": true,
+              "note": "interconnection.fyi's copy of the MISO queue row for J4164. It is a copy, not a second source."
+            },
+            {
+              "url": "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects",
+              "ok": true,
+              "contains_value": true,
+              "note": "Wayback Machine copy saved December 24, 2026, naming J4164. The live file changes; this copy does not."
             }
           ],
           "milestones": [
@@ -424,7 +490,10 @@
               "year": "2025",
               "period": "September",
               "sources": [
-                "https://www.misoenergy.org/api/giqueue/getprojects"
+                "https://www.misoenergy.org/api/giqueue/getprojects",
+                "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+                "https://www.interconnection.fyi/project/miso-j4164",
+                "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
               ],
               "note": "MISO request J4164 entered the queue in September 2025."
             }
@@ -432,6 +501,9 @@
           "action": "Add unit 1: 1203 MW, announced, natural gas, simple cycle combustion turbine, start year 2030.",
           "researcher_notes": "MISO interconnection queue file, request J4164: fuel Gas, simple cycle combustion turbine, 1203 MW, requested in service date in 2030. A queue entry sets the status to announced."
         }
+      ],
+      "queue_ids": [
+        "MISO J4164"
       ]
     },
     {
@@ -441,11 +513,21 @@
       "country": "United States",
       "fields": {
         "State/Province": "Wisconsin",
-        "Local area (taluk, county)": "Kenosha"
+        "Local area (taluk, county)": "Kenosha",
+        "Notes": "Added from a MISO interconnection queue request. No source independent of the queue was found.\nMISO queue number J4165"
       },
       "refs": {
         "Location Data Source": [
-          "https://www.misoenergy.org/api/giqueue/getprojects"
+          "https://www.misoenergy.org/api/giqueue/getprojects",
+          "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+          "https://www.interconnection.fyi/project/miso-j4165",
+          "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
+        ],
+        "links": [
+          "https://www.misoenergy.org/api/giqueue/getprojects",
+          "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+          "https://www.interconnection.fyi/project/miso-j4165",
+          "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
         ]
       },
       "not_found": {
@@ -461,11 +543,29 @@
           "contains_value": true,
           "name_found": true,
           "note": "MISO interconnection queue file read on 2026-11-18, request J4165: Kenosha County, fuel Gas, simple cycle combustion turbine, 1,203 MW, point of interconnection shown only as Other, queued September 29, 2025, requested in service date May 1, 2030, active."
+        },
+        {
+          "url": "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+          "ok": true,
+          "contains_value": true,
+          "note": "MISO's own queue page, for people. The Download All to CSV button above the table gives every column of the queue; search the file for J4165."
+        },
+        {
+          "url": "https://www.interconnection.fyi/project/miso-j4165",
+          "ok": true,
+          "contains_value": true,
+          "note": "interconnection.fyi's copy of the MISO queue row for J4165. It is a copy, not a second source."
+        },
+        {
+          "url": "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects",
+          "ok": true,
+          "contains_value": true,
+          "note": "Wayback Machine copy saved December 24, 2026, naming J4165. The live file changes; this copy does not."
         }
       ],
       "tier": "medium",
-      "researcher_notes": "GEM does not list this project. The MISO interconnection queue file read on 2026-11-18 shows request J4165: Kenosha County, fuel Gas, simple cycle combustion turbine, 1,203 MW, point of interconnection shown only as Other, queued September 29, 2025, requested in service date May 1, 2030, active. No developer is named in the queue file. It is not Red Oak Ridge, which has its own requests and is in GEM, and not the Paris engines, which are request S1090 and J3936. Searches of the state utility commission filing system, the state air permit system, the Kenosha County and Village of Pleasant Prairie and Town of Paris meeting records and news found no other project of this size. The plant name is made from the queue number and the substation until a developer names it.",
-      "action": "Add a new plant from MISO request J4165 with one announced unit of 1203 MW. Put MISO J4165 in Other IDs.",
+      "researcher_notes": "GEM does not list this project. The MISO interconnection queue file read on 2026-11-18 shows request J4165: Kenosha County, fuel Gas, simple cycle combustion turbine, 1,203 MW, point of interconnection shown only as Other, queued September 29, 2025, requested in service date May 1, 2030, active. No developer is named in the queue file. It is not Red Oak Ridge, which has its own requests and is in GEM, and not the Paris engines, which are request S1090 and J3936. Searches of the state utility commission filing system, the state air permit system, the Kenosha County and Village of Pleasant Prairie and Town of Paris meeting records and news found no other project of this size. The plant name is made from the queue number and the substation until a developer names it.\n\nTo see request J4165 yourself: 1. Open https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/ 2. Click Download All to CSV, just above the table. 3. Open the file and search it for J4165. The row gives the status, queue date, in service date, county, connection point, megawatts, fuel and turbine type. When Summer MW and Winter MW show 0, the size is in the Decision Point 1 columns.\n\nSaved copies, because the live pages change:\n- MISO's queue file, saved December 24, 2026: https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects Search it for J4165.\n- The interconnection.fyi page for J4165, saved March 7, 2026: https://web.archive.org/web/20260307152632/https://www.interconnection.fyi/project/miso-j4165\n\nThe queue is the only source:\n- Request J4165 in the MISO interconnection queue is the only source for this 1,203 MW gas project in Kenosha County.\n- Its status was Active on December 24, 2026.",
+      "action": "Add a new plant from MISO request J4165 with one announced unit of 1203 MW. Fill in the plant's Notes box with these lines, each on its own line: \"Added from a MISO interconnection queue request. No source independent of the queue was found.\", then \"MISO queue number J4165\"",
       "irp": false,
       "checks": [],
       "units": [
@@ -481,19 +581,33 @@
           },
           "refs": {
             "Capacity Data Source": [
-              "https://www.misoenergy.org/api/giqueue/getprojects"
+              "https://www.misoenergy.org/api/giqueue/getprojects",
+              "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+              "https://www.interconnection.fyi/project/miso-j4165",
+              "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
             ],
             "Fuel Data Source": [
-              "https://www.misoenergy.org/api/giqueue/getprojects"
+              "https://www.misoenergy.org/api/giqueue/getprojects",
+              "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+              "https://www.interconnection.fyi/project/miso-j4165",
+              "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
             ],
             "Status Data Source": [
-              "https://www.misoenergy.org/api/giqueue/getprojects"
+              "https://www.misoenergy.org/api/giqueue/getprojects",
+              "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+              "https://www.interconnection.fyi/project/miso-j4165",
+              "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
             ],
             "Start Year Data Source": [
-              "https://www.misoenergy.org/api/giqueue/getprojects"
+              "https://www.misoenergy.org/api/giqueue/getprojects",
+              "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+              "https://www.interconnection.fyi/project/miso-j4165",
+              "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
             ],
             "Turbine/Engine Technology Data Source": [
-              "https://www.misoenergy.org/api/giqueue/getprojects"
+              "https://www.misoenergy.org/api/giqueue/getprojects",
+              "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+              "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
             ]
           },
           "verifications": [
@@ -503,6 +617,24 @@
               "contains_value": true,
               "name_found": true,
               "note": "MISO interconnection queue file read on 2026-11-18, request J4165: Kenosha County, fuel Gas, simple cycle combustion turbine, 1,203 MW, point of interconnection shown only as Other, queued September 29, 2025, requested in service date May 1, 2030, active."
+            },
+            {
+              "url": "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+              "ok": true,
+              "contains_value": true,
+              "note": "MISO's own queue page, for people. The Download All to CSV button above the table gives every column of the queue; search the file for J4165."
+            },
+            {
+              "url": "https://www.interconnection.fyi/project/miso-j4165",
+              "ok": true,
+              "contains_value": true,
+              "note": "interconnection.fyi's copy of the MISO queue row for J4165. It is a copy, not a second source."
+            },
+            {
+              "url": "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects",
+              "ok": true,
+              "contains_value": true,
+              "note": "Wayback Machine copy saved December 24, 2026, naming J4165. The live file changes; this copy does not."
             }
           ],
           "milestones": [
@@ -511,7 +643,10 @@
               "year": "2025",
               "period": "September",
               "sources": [
-                "https://www.misoenergy.org/api/giqueue/getprojects"
+                "https://www.misoenergy.org/api/giqueue/getprojects",
+                "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+                "https://www.interconnection.fyi/project/miso-j4165",
+                "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
               ],
               "note": "MISO request J4165 entered the queue in September 2025."
             }
@@ -519,6 +654,9 @@
           "action": "Add unit 1: 1203 MW, announced, natural gas, simple cycle combustion turbine, start year 2030.",
           "researcher_notes": "MISO interconnection queue file, request J4165: fuel Gas, simple cycle combustion turbine, 1203 MW, requested in service date in 2030. A queue entry sets the status to announced."
         }
+      ],
+      "queue_ids": [
+        "MISO J4165"
       ]
     },
     {
@@ -528,11 +666,21 @@
       "country": "United States",
       "fields": {
         "State/Province": "Wisconsin",
-        "Local area (taluk, county)": "Fond du Lac"
+        "Local area (taluk, county)": "Fond du Lac",
+        "Notes": "Added from a MISO interconnection queue request. No source independent of the queue was found.\nMISO queue number J4115"
       },
       "refs": {
         "Location Data Source": [
-          "https://www.misoenergy.org/api/giqueue/getprojects"
+          "https://www.misoenergy.org/api/giqueue/getprojects",
+          "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+          "https://www.interconnection.fyi/project/miso-j4115",
+          "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
+        ],
+        "links": [
+          "https://www.misoenergy.org/api/giqueue/getprojects",
+          "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+          "https://www.interconnection.fyi/project/miso-j4115",
+          "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
         ]
       },
       "not_found": {
@@ -548,11 +696,29 @@
           "contains_value": true,
           "name_found": true,
           "note": "MISO interconnection queue file read on 2026-11-18, request J4115: Fond du Lac County, fuel Gas, simple cycle combustion turbine, 525 MW, point of interconnection South Fond du Lac to Fitzgerald 345 kV line, queued October 6, 2025, requested in service date June 30, 2028, active."
+        },
+        {
+          "url": "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+          "ok": true,
+          "contains_value": true,
+          "note": "MISO's own queue page, for people. The Download All to CSV button above the table gives every column of the queue; search the file for J4115."
+        },
+        {
+          "url": "https://www.interconnection.fyi/project/miso-j4115",
+          "ok": true,
+          "contains_value": true,
+          "note": "interconnection.fyi's copy of the MISO queue row for J4115. It is a copy, not a second source."
+        },
+        {
+          "url": "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects",
+          "ok": true,
+          "contains_value": true,
+          "note": "Wayback Machine copy saved December 24, 2026, naming J4115. The live file changes; this copy does not."
         }
       ],
       "tier": "medium",
-      "researcher_notes": "GEM does not list this project. The MISO interconnection queue file read on 2026-11-18 shows request J4115: Fond du Lac County, fuel Gas, simple cycle combustion turbine, 525 MW, point of interconnection South Fond du Lac to Fitzgerald 345 kV line, queued October 6, 2025, requested in service date June 30, 2028, active. No developer is named in the queue file. GEM's South Fond du Lac plant has four older turbines of about 350 MW in all, and no source ties a 525 MW addition to it. Searches of the state utility commission filing system, the state air permit system and news found no project. The plant name is made from the queue number and the substation until a developer names it.",
-      "action": "Add a new plant from MISO request J4115 with one announced unit of 525 MW. Put MISO J4115 in Other IDs.",
+      "researcher_notes": "GEM does not list this project. The MISO interconnection queue file read on 2026-11-18 shows request J4115: Fond du Lac County, fuel Gas, simple cycle combustion turbine, 525 MW, point of interconnection South Fond du Lac to Fitzgerald 345 kV line, queued October 6, 2025, requested in service date June 30, 2028, active. No developer is named in the queue file. GEM's South Fond du Lac plant has four older turbines of about 350 MW in all, and no source ties a 525 MW addition to it. Searches of the state utility commission filing system, the state air permit system and news found no project. The plant name is made from the queue number and the substation until a developer names it.\n\nTo see request J4115 yourself: 1. Open https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/ 2. Click Download All to CSV, just above the table. 3. Open the file and search it for J4115. The row gives the status, queue date, in service date, county, connection point, megawatts, fuel and turbine type. When Summer MW and Winter MW show 0, the size is in the Decision Point 1 columns.\n\nSaved copies, because the live pages change:\n- MISO's queue file, saved December 24, 2026: https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects Search it for J4115.\n- The interconnection.fyi page for J4115, saved March 8, 2026: https://web.archive.org/web/20260308165741/https://www.interconnection.fyi/project/miso-j4115\n\nThe queue is the only source:\n- Request J4115 in the MISO interconnection queue is the only source for this 525 MW gas project in Fond du Lac County.\n- Its status was Active on December 24, 2026.",
+      "action": "Add a new plant from MISO request J4115 with one announced unit of 525 MW. Fill in the plant's Notes box with these lines, each on its own line: \"Added from a MISO interconnection queue request. No source independent of the queue was found.\", then \"MISO queue number J4115\"",
       "irp": false,
       "checks": [],
       "units": [
@@ -568,19 +734,32 @@
           },
           "refs": {
             "Capacity Data Source": [
-              "https://www.misoenergy.org/api/giqueue/getprojects"
+              "https://www.misoenergy.org/api/giqueue/getprojects",
+              "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+              "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
             ],
             "Fuel Data Source": [
-              "https://www.misoenergy.org/api/giqueue/getprojects"
+              "https://www.misoenergy.org/api/giqueue/getprojects",
+              "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+              "https://www.interconnection.fyi/project/miso-j4115",
+              "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
             ],
             "Status Data Source": [
-              "https://www.misoenergy.org/api/giqueue/getprojects"
+              "https://www.misoenergy.org/api/giqueue/getprojects",
+              "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+              "https://www.interconnection.fyi/project/miso-j4115",
+              "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
             ],
             "Start Year Data Source": [
-              "https://www.misoenergy.org/api/giqueue/getprojects"
+              "https://www.misoenergy.org/api/giqueue/getprojects",
+              "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+              "https://www.interconnection.fyi/project/miso-j4115",
+              "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
             ],
             "Turbine/Engine Technology Data Source": [
-              "https://www.misoenergy.org/api/giqueue/getprojects"
+              "https://www.misoenergy.org/api/giqueue/getprojects",
+              "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+              "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
             ]
           },
           "verifications": [
@@ -590,6 +769,24 @@
               "contains_value": true,
               "name_found": true,
               "note": "MISO interconnection queue file read on 2026-11-18, request J4115: Fond du Lac County, fuel Gas, simple cycle combustion turbine, 525 MW, point of interconnection South Fond du Lac to Fitzgerald 345 kV line, queued October 6, 2025, requested in service date June 30, 2028, active."
+            },
+            {
+              "url": "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+              "ok": true,
+              "contains_value": true,
+              "note": "MISO's own queue page, for people. The Download All to CSV button above the table gives every column of the queue; search the file for J4115."
+            },
+            {
+              "url": "https://www.interconnection.fyi/project/miso-j4115",
+              "ok": true,
+              "contains_value": true,
+              "note": "interconnection.fyi's copy of the MISO queue row for J4115. It is a copy, not a second source."
+            },
+            {
+              "url": "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects",
+              "ok": true,
+              "contains_value": true,
+              "note": "Wayback Machine copy saved December 24, 2026, naming J4115. The live file changes; this copy does not."
             }
           ],
           "milestones": [
@@ -598,7 +795,10 @@
               "year": "2025",
               "period": "October",
               "sources": [
-                "https://www.misoenergy.org/api/giqueue/getprojects"
+                "https://www.misoenergy.org/api/giqueue/getprojects",
+                "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+                "https://www.interconnection.fyi/project/miso-j4115",
+                "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
               ],
               "note": "MISO request J4115 entered the queue in October 2025."
             }
@@ -606,6 +806,9 @@
           "action": "Add unit 1: 525 MW, announced, natural gas, simple cycle combustion turbine, start year 2028.",
           "researcher_notes": "MISO interconnection queue file, request J4115: fuel Gas, simple cycle combustion turbine, 525 MW, requested in service date in 2028. A queue entry sets the status to announced."
         }
+      ],
+      "queue_ids": [
+        "MISO J4115"
       ]
     },
     {
@@ -615,11 +818,21 @@
       "country": "United States",
       "fields": {
         "State/Province": "Wisconsin",
-        "Local area (taluk, county)": "Walworth"
+        "Local area (taluk, county)": "Walworth",
+        "Notes": "Added from a MISO interconnection queue request. No source independent of the queue was found.\nMISO queue number J4116"
       },
       "refs": {
         "Location Data Source": [
-          "https://www.misoenergy.org/api/giqueue/getprojects"
+          "https://www.misoenergy.org/api/giqueue/getprojects",
+          "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+          "https://www.interconnection.fyi/project/miso-j4116",
+          "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
+        ],
+        "links": [
+          "https://www.misoenergy.org/api/giqueue/getprojects",
+          "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+          "https://www.interconnection.fyi/project/miso-j4116",
+          "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
         ]
       },
       "not_found": {
@@ -635,11 +848,29 @@
           "contains_value": true,
           "name_found": true,
           "note": "MISO interconnection queue file read on 2026-11-18, request J4116: Walworth County, fuel Gas, combined cycle, 950 MW, point of interconnection Sugar Creek 345 kV, queued October 6, 2025, requested in service date December 31, 2030, active."
+        },
+        {
+          "url": "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+          "ok": true,
+          "contains_value": true,
+          "note": "MISO's own queue page, for people. The Download All to CSV button above the table gives every column of the queue; search the file for J4116."
+        },
+        {
+          "url": "https://www.interconnection.fyi/project/miso-j4116",
+          "ok": true,
+          "contains_value": true,
+          "note": "interconnection.fyi's copy of the MISO queue row for J4116. It is a copy, not a second source."
+        },
+        {
+          "url": "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects",
+          "ok": true,
+          "contains_value": true,
+          "note": "Wayback Machine copy saved December 24, 2026, naming J4116. The live file changes; this copy does not."
         }
       ],
       "tier": "medium",
-      "researcher_notes": "GEM does not list this project. The MISO interconnection queue file read on 2026-11-18 shows request J4116: Walworth County, fuel Gas, combined cycle, 950 MW, point of interconnection Sugar Creek 345 kV, queued October 6, 2025, requested in service date December 31, 2030, active. No developer is named in the queue file. It is not Foundry Ridge, a 270 MW turbine plant at the North Creek substation that is in GEM, and not Fox North, a 750 MW combined cycle in Outagamie County. Searches of the state utility commission filing system, the state air permit system, the Walworth County meeting records and news found no project at Sugar Creek. The plant name is made from the queue number and the substation until a developer names it.",
-      "action": "Add a new plant from MISO request J4116 with one announced unit of 950 MW. Put MISO J4116 in Other IDs.",
+      "researcher_notes": "GEM does not list this project. The MISO interconnection queue file read on 2026-11-18 shows request J4116: Walworth County, fuel Gas, combined cycle, 950 MW, point of interconnection Sugar Creek 345 kV, queued October 6, 2025, requested in service date December 31, 2030, active. No developer is named in the queue file. It is not Foundry Ridge, a 270 MW turbine plant at the North Creek substation that is in GEM, and not Fox North, a 750 MW combined cycle in Outagamie County. Searches of the state utility commission filing system, the state air permit system, the Walworth County meeting records and news found no project at Sugar Creek. The plant name is made from the queue number and the substation until a developer names it.\n\nTo see request J4116 yourself: 1. Open https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/ 2. Click Download All to CSV, just above the table. 3. Open the file and search it for J4116. The row gives the status, queue date, in service date, county, connection point, megawatts, fuel and turbine type. When Summer MW and Winter MW show 0, the size is in the Decision Point 1 columns.\n\nSaved copies, because the live pages change:\n- MISO's queue file, saved December 24, 2026: https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects Search it for J4116.\n- The interconnection.fyi page for J4116, saved March 5, 2026: https://web.archive.org/web/20260305143102/https://www.interconnection.fyi/project/miso-j4116\n\nThe queue is the only source:\n- Request J4116 in the MISO interconnection queue is the only source for this 950 MW gas project in Walworth County.\n- Its status was Active on December 24, 2026.",
+      "action": "Add a new plant from MISO request J4116 with one announced unit of 950 MW. Fill in the plant's Notes box with these lines, each on its own line: \"Added from a MISO interconnection queue request. No source independent of the queue was found.\", then \"MISO queue number J4116\"",
       "irp": false,
       "checks": [],
       "units": [
@@ -655,19 +886,32 @@
           },
           "refs": {
             "Capacity Data Source": [
-              "https://www.misoenergy.org/api/giqueue/getprojects"
+              "https://www.misoenergy.org/api/giqueue/getprojects",
+              "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+              "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
             ],
             "Fuel Data Source": [
-              "https://www.misoenergy.org/api/giqueue/getprojects"
+              "https://www.misoenergy.org/api/giqueue/getprojects",
+              "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+              "https://www.interconnection.fyi/project/miso-j4116",
+              "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
             ],
             "Status Data Source": [
-              "https://www.misoenergy.org/api/giqueue/getprojects"
+              "https://www.misoenergy.org/api/giqueue/getprojects",
+              "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+              "https://www.interconnection.fyi/project/miso-j4116",
+              "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
             ],
             "Start Year Data Source": [
-              "https://www.misoenergy.org/api/giqueue/getprojects"
+              "https://www.misoenergy.org/api/giqueue/getprojects",
+              "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+              "https://www.interconnection.fyi/project/miso-j4116",
+              "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
             ],
             "Turbine/Engine Technology Data Source": [
-              "https://www.misoenergy.org/api/giqueue/getprojects"
+              "https://www.misoenergy.org/api/giqueue/getprojects",
+              "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+              "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
             ]
           },
           "verifications": [
@@ -677,6 +921,24 @@
               "contains_value": true,
               "name_found": true,
               "note": "MISO interconnection queue file read on 2026-11-18, request J4116: Walworth County, fuel Gas, combined cycle, 950 MW, point of interconnection Sugar Creek 345 kV, queued October 6, 2025, requested in service date December 31, 2030, active."
+            },
+            {
+              "url": "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+              "ok": true,
+              "contains_value": true,
+              "note": "MISO's own queue page, for people. The Download All to CSV button above the table gives every column of the queue; search the file for J4116."
+            },
+            {
+              "url": "https://www.interconnection.fyi/project/miso-j4116",
+              "ok": true,
+              "contains_value": true,
+              "note": "interconnection.fyi's copy of the MISO queue row for J4116. It is a copy, not a second source."
+            },
+            {
+              "url": "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects",
+              "ok": true,
+              "contains_value": true,
+              "note": "Wayback Machine copy saved December 24, 2026, naming J4116. The live file changes; this copy does not."
             }
           ],
           "milestones": [
@@ -685,7 +947,10 @@
               "year": "2025",
               "period": "October",
               "sources": [
-                "https://www.misoenergy.org/api/giqueue/getprojects"
+                "https://www.misoenergy.org/api/giqueue/getprojects",
+                "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+                "https://www.interconnection.fyi/project/miso-j4116",
+                "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
               ],
               "note": "MISO request J4116 entered the queue in October 2025."
             }
@@ -693,6 +958,9 @@
           "action": "Add unit 1: 950 MW, announced, natural gas, combined cycle, start year 2030.",
           "researcher_notes": "MISO interconnection queue file, request J4116: fuel Gas, combined cycle, 950 MW, requested in service date in 2030. A queue entry sets the status to announced."
         }
+      ],
+      "queue_ids": [
+        "MISO J4116"
       ]
     }
   ]

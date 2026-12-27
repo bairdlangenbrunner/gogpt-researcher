@@ -59,6 +59,16 @@ def test_named_case_passes():
     assert offenders(watch(watch_case="other_scope")) == []
 
 
+def test_a_queue_request_alone_is_an_add_not_a_watch_item():
+    # Baird 2026-12-24: the queue is enough, so waiting for a second source is no longer a case
+    assert len(offenders(watch(watch_case="grid_queue_only", capacity_mw=1203))) == 1
+    # the requests held before that ruling keep the case, and carry the add they would become
+    assert offenders(watch(watch_case="grid_queue_only", proposed_add={"record_id": "us-ks:new:x"})) == []
+    pjm = "https://www.interconnection.fyi/project/pjm-c01-1192"
+    rec = {"record_id": "us-pa:new:x", "refs": {"Owners Data Source": [pjm]}}
+    assert gate_watch_case({"newplants": [rec], "newunits": [rec]}, US) == []
+
+
 def test_existing_plant_items_need_no_case():
     assert offenders(watch(monitor_kind="existing_plant", gem_plant_id="L1")) == []
 

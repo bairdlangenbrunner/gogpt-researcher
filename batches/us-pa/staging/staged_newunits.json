@@ -13,14 +13,20 @@
     "generated": "2026-12-10T14:04:48-05:00",
     "mode": "update",
     "counts": {
-      "records": 7
-    }
+      "records": 6
+    },
+    "edits": [
+      {
+        "date": "2026-12-24",
+        "note": "grid queue requests at existing plants added"
+      }
+    ]
   },
   "records": [
     {
       "gem_plant_id": "L100000402203",
       "plant_name": "Hunterstown power plant",
-      "unit_name": "EXP1",
+      "unit_name": "2",
       "fields": {
         "Fuel": "fossil gas: natural gas",
         "Status": "announced",
@@ -30,16 +36,21 @@
       },
       "refs": {
         "Fuel Data Source": [
-          "https://www.interconnection.fyi/project/pjm-c01-1398"
+          "https://www.interconnection.fyi/project/pjm-c01-1398",
+          "https://pa.gov/governor/newsroom/2026-press-releases/shapiro-administration-helps-cut-red-tape-for-three-key-energy-p",
+          "https://www.abc27.com/local-news/adams-county-plant-project-among-expedited-pennsylvania-power-upgrades/"
         ],
         "Status Data Source": [
-          "https://www.interconnection.fyi/project/pjm-c01-1398"
+          "https://www.interconnection.fyi/project/pjm-c01-1398",
+          "https://pa.gov/governor/newsroom/2026-press-releases/shapiro-administration-helps-cut-red-tape-for-three-key-energy-p",
+          "https://www.abc27.com/local-news/adams-county-plant-project-among-expedited-pennsylvania-power-upgrades/"
         ],
         "Capacity Data Source": [
           "https://www.interconnection.fyi/project/pjm-c01-1398"
         ],
         "Owners Data Source": [
-          "https://www.interconnection.fyi/project/pjm-c01-1398"
+          "https://www.interconnection.fyi/project/pjm-c01-1398",
+          "https://pa.gov/governor/newsroom/2026-press-releases/shapiro-administration-helps-cut-red-tape-for-three-key-energy-p"
         ]
       },
       "verifications": [
@@ -49,6 +60,20 @@
           "contains_value": true,
           "name_found": true,
           "note": "Interconnection.fyi page for PJM request C01-1398. Header gives gas, 455 MW, developer Hunterstown Generation, LLC, active, and the county. The queue ID and developer name are on the page."
+        },
+        {
+          "url": "https://pa.gov/governor/newsroom/2026-press-releases/shapiro-administration-helps-cut-red-tape-for-three-key-energy-p",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Pennsylvania governor press release of November 5, 2026. Names the Hunterstown Expansion, Hunterstown Generation, natural gas, 367 MW."
+        },
+        {
+          "url": "https://www.abc27.com/local-news/adams-county-plant-project-among-expedited-pennsylvania-power-upgrades/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "ABC27 article of November 5, 2026. Names the Hunterstown Generating Station expansion, natural gas, 367 MW."
         }
       ],
       "milestones": [
@@ -65,268 +90,8 @@
         "Start year": "The queue page gives a proposed in service date of 2028-06-01 only; no filing or release was found that states a start year.",
         "Turbine/Engine Technology": "Searched the PJM queue listing on interconnection.fyi, which gives fuel, size and connection point but no turbine design, and ran a web search for the developer and the connection point; no page names the design."
       },
-      "researcher_notes": "PJM request C01-1398 from Hunterstown Generation, LLC, connecting at Hunterstown 500 kV, queue date 2026-04-25, energy size 455 MW and capacity size 366.8 MW. The energy size is used. The developer matches the owner of the existing GEM plant. A Pennsylvania governor press release of November 5, 2026 lists a Hunterstown Expansion of 367 MW of natural gas, Adams County, developer Hunterstown Generation, as a project PJM approved as of October 28, 2026; 367 matches the capacity size. The release page is https://pa.gov/governor/newsroom/2026-press-releases/shapiro-administration-helps-cut-red-tape-for-three-key-energy-p.",
+      "researcher_notes": "PJM request C01-1398 from Hunterstown Generation, LLC, connecting at Hunterstown 500 kV, queue date 2026-04-25, energy size 455 MW and capacity size 366.8 MW. The energy size is used. The database lists LS Power Development LLC as the owner of the existing plant. A Pennsylvania governor press release of November 5, 2026 lists a Hunterstown Expansion of 367 MW of natural gas, Adams County, developer Hunterstown Generation, as a project PJM approved as of October 28, 2026; 367 matches the capacity size. The release page is https://pa.gov/governor/newsroom/2026-press-releases/shapiro-administration-helps-cut-red-tape-for-three-key-energy-p.\n\nTwo sources outside the PJM queue name this expansion, so it stays an add:\n- The governor's press release, in the paragraph \"Hunterstown Expansion (Adams County)\": \"this project would conduct an update at an existing natural gas power plant, adding 367 MW of generating capacity.\" https://pa.gov/governor/newsroom/2026-press-releases/shapiro-administration-helps-cut-red-tape-for-three-key-energy-p\n- An ABC27 article of November 5, 2026, opening paragraphs: the expansion would update the plant and add 367 MW. https://www.abc27.com/local-news/adams-county-plant-project-among-expedited-pennsylvania-power-upgrades/\n\nBoth give 367 MW, which is close to the 366.8 MW capacity size in the queue. The 455 MW used here is the energy size in the queue. Neither source gives 455 MW.\n\nAn earlier version of this record called this unit EXP1.",
       "record_id": "L100000402203:new:exp1",
-      "country": "United States"
-    },
-    {
-      "gem_plant_id": "L100000402203",
-      "plant_name": "Hunterstown power plant",
-      "unit_name": "EXP2",
-      "fields": {
-        "Fuel": "fossil gas: natural gas",
-        "Status": "announced",
-        "Turbine/Engine Technology": "unknown",
-        "Capacity (MW)": "976.1",
-        "Owner(s)": "Hunterstown II Generation LLC [100%]"
-      },
-      "refs": {
-        "Fuel Data Source": [
-          "https://www.interconnection.fyi/project/pjm-c01-1881"
-        ],
-        "Status Data Source": [
-          "https://www.interconnection.fyi/project/pjm-c01-1881"
-        ],
-        "Capacity Data Source": [
-          "https://www.interconnection.fyi/project/pjm-c01-1881"
-        ],
-        "Owners Data Source": [
-          "https://www.interconnection.fyi/project/pjm-c01-1881"
-        ]
-      },
-      "verifications": [
-        {
-          "url": "https://www.interconnection.fyi/project/pjm-c01-1881",
-          "ok": true,
-          "contains_value": true,
-          "name_found": true,
-          "note": "Interconnection.fyi page for PJM request C01-1881. Header gives gas, 976.1 MW, developer Hunterstown II Generation, LLC, active, and the county. The queue ID and developer name are on the page."
-        }
-      ],
-      "milestones": [
-        {
-          "status": "announced",
-          "year": "2026",
-          "period": "April",
-          "sources": [
-            "https://www.interconnection.fyi/project/pjm-c01-1881"
-          ]
-        }
-      ],
-      "not_found": {
-        "Start year": "The queue page gives a proposed in service date of 2031-05-31 only; no filing or release was found that states a start year.",
-        "Turbine/Engine Technology": "Searched the PJM queue listing on interconnection.fyi, which gives fuel, size and connection point but no turbine design, and ran a web search for the developer and the connection point; no page names the design."
-      },
-      "researcher_notes": "PJM request C01-1881 from Hunterstown II Generation, LLC, connecting at Hunterstown 230 kV, queue date 2026-04-24, energy size 976.1 MW and capacity size 931.1 MW. The energy size is used. The developer matches the owner of the existing GEM plant. ",
-      "record_id": "L100000402203:new:exp2",
-      "country": "United States"
-    },
-    {
-      "gem_plant_id": "L100000401722",
-      "plant_name": "Armstrong Gas power station",
-      "unit_name": "5",
-      "fields": {
-        "Fuel": "fossil gas: natural gas",
-        "Status": "announced",
-        "Turbine/Engine Technology": "unknown",
-        "Capacity (MW)": "338.889",
-        "Owner(s)": "Armstrong Power LLC [100%]"
-      },
-      "refs": {
-        "Fuel Data Source": [
-          "https://www.interconnection.fyi/project/pjm-c01-1750"
-        ],
-        "Status Data Source": [
-          "https://www.interconnection.fyi/project/pjm-c01-1750"
-        ],
-        "Capacity Data Source": [
-          "https://www.interconnection.fyi/project/pjm-c01-1750"
-        ],
-        "Owners Data Source": [
-          "https://www.interconnection.fyi/project/pjm-c01-1750"
-        ]
-      },
-      "verifications": [
-        {
-          "url": "https://www.interconnection.fyi/project/pjm-c01-1750",
-          "ok": true,
-          "contains_value": true,
-          "name_found": true,
-          "note": "Interconnection.fyi page for PJM request C01-1750. Header gives gas, 338.889 MW, developer Armstrong Power, LLC, active, and the county. The queue ID and developer name are on the page."
-        }
-      ],
-      "milestones": [
-        {
-          "status": "announced",
-          "year": "2026",
-          "period": "April",
-          "sources": [
-            "https://www.interconnection.fyi/project/pjm-c01-1750"
-          ]
-        }
-      ],
-      "not_found": {
-        "Start year": "The queue page gives a proposed in service date of 2031-05-31 only; no filing or release was found that states a start year.",
-        "Turbine/Engine Technology": "Searched the PJM queue listing on interconnection.fyi, which gives fuel, size and connection point but no turbine design, and ran a web search for the developer and the connection point; no page names the design."
-      },
-      "researcher_notes": "PJM request C01-1750 from Armstrong Power, LLC, connecting at South Bend 500 kV, queue date 2026-04-27, energy size 338.889 MW and capacity size 327.56 MW. The energy size is used. The developer matches the owner of the existing GEM plant. GEM already holds the earlier request AH1-734 at 268.6 MW as unit ST; this is a second, separate request from the same developer. The merge named the unit 5, after units 1 to 4 and ST, because the queue does not say it is a steam turbine.",
-      "record_id": "L100000401722:new:5",
-      "country": "United States"
-    },
-    {
-      "gem_plant_id": "L100000401618",
-      "plant_name": "TalenEnergy Martins Creek power station",
-      "unit_name": "NEW1",
-      "fields": {
-        "Fuel": "fossil gas: natural gas",
-        "Status": "announced",
-        "Turbine/Engine Technology": "unknown",
-        "Capacity (MW)": "300",
-        "Owner(s)": "MC Project Company LLC [100%]"
-      },
-      "refs": {
-        "Fuel Data Source": [
-          "https://www.interconnection.fyi/project/pjm-c01-1800"
-        ],
-        "Status Data Source": [
-          "https://www.interconnection.fyi/project/pjm-c01-1800"
-        ],
-        "Capacity Data Source": [
-          "https://www.interconnection.fyi/project/pjm-c01-1800"
-        ],
-        "Owners Data Source": [
-          "https://www.interconnection.fyi/project/pjm-c01-1800"
-        ]
-      },
-      "verifications": [
-        {
-          "url": "https://www.interconnection.fyi/project/pjm-c01-1800",
-          "ok": true,
-          "contains_value": true,
-          "name_found": true,
-          "note": "Interconnection.fyi page for PJM request C01-1800. Header gives gas, 300 MW, developer MC Project Company LLC, active, and the county. The queue ID and developer name are on the page."
-        }
-      ],
-      "milestones": [
-        {
-          "status": "announced",
-          "year": "2026",
-          "period": "April",
-          "sources": [
-            "https://www.interconnection.fyi/project/pjm-c01-1800"
-          ]
-        }
-      ],
-      "not_found": {
-        "Start year": "The queue page gives a proposed in service date of 2030-08-31 only; no filing or release was found that states a start year.",
-        "Turbine/Engine Technology": "Searched the PJM queue listing on interconnection.fyi, which gives fuel, size and connection point but no turbine design, and ran a web search for the developer and the connection point; no page names the design."
-      },
-      "researcher_notes": "PJM request C01-1800 from MC Project Company LLC, connecting at Martins Creek 230 kV, queue date 2026-04-24, energy size 300 MW and capacity size 265.25 MW. The energy size is used. The developer matches the owner of the existing GEM plant. The developer is the owner of the existing Martins Creek units in GEM. It may be an uprate or new unit; the queue page does not say.",
-      "record_id": "L100000401618:new:new1",
-      "country": "United States"
-    },
-    {
-      "gem_plant_id": "L100000402104",
-      "plant_name": "Moxie Freedom Generation Plant",
-      "unit_name": "NEW1",
-      "fields": {
-        "Fuel": "fossil gas: natural gas",
-        "Status": "announced",
-        "Turbine/Engine Technology": "unknown",
-        "Capacity (MW)": "250",
-        "Owner(s)": "Moxie Freedom [100%]"
-      },
-      "refs": {
-        "Fuel Data Source": [
-          "https://www.interconnection.fyi/project/pjm-c01-1801"
-        ],
-        "Status Data Source": [
-          "https://www.interconnection.fyi/project/pjm-c01-1801"
-        ],
-        "Capacity Data Source": [
-          "https://www.interconnection.fyi/project/pjm-c01-1801"
-        ],
-        "Owners Data Source": [
-          "https://www.interconnection.fyi/project/pjm-c01-1801"
-        ]
-      },
-      "verifications": [
-        {
-          "url": "https://www.interconnection.fyi/project/pjm-c01-1801",
-          "ok": true,
-          "contains_value": true,
-          "name_found": true,
-          "note": "Interconnection.fyi page for PJM request C01-1801. Header gives gas, 250 MW, developer Moxie Freedom LLC, active, and the county. The queue ID and developer name are on the page."
-        }
-      ],
-      "milestones": [
-        {
-          "status": "announced",
-          "year": "2026",
-          "period": "April",
-          "sources": [
-            "https://www.interconnection.fyi/project/pjm-c01-1801"
-          ]
-        }
-      ],
-      "not_found": {
-        "Start year": "The queue page gives a proposed in service date of 2030-08-31 only; no filing or release was found that states a start year.",
-        "Turbine/Engine Technology": "Searched the PJM queue listing on interconnection.fyi, which gives fuel, size and connection point but no turbine design, and ran a web search for the developer and the connection point; no page names the design."
-      },
-      "researcher_notes": "PJM request C01-1801 from Moxie Freedom LLC, connecting at Shickshinny 500 kV, queue date 2026-04-24, energy size 250 MW and capacity size 216.75 MW. The energy size is used. The developer matches the owner of the existing GEM plant. It may be an uprate or new unit at the existing plant; the queue page does not say.",
-      "record_id": "L100000402104:new:new1",
-      "country": "United States"
-    },
-    {
-      "gem_plant_id": "L100000104159",
-      "plant_name": "Scrubgrass Generating Plant",
-      "unit_name": "GAS1",
-      "fields": {
-        "Fuel": "fossil gas: natural gas",
-        "Status": "announced",
-        "Turbine/Engine Technology": "unknown",
-        "Capacity (MW)": "550",
-        "Owner(s)": "Scrubgrass Reclamation Company LP [100%]"
-      },
-      "refs": {
-        "Fuel Data Source": [
-          "https://www.interconnection.fyi/project/pjm-c01-2224"
-        ],
-        "Status Data Source": [
-          "https://www.interconnection.fyi/project/pjm-c01-2224"
-        ],
-        "Capacity Data Source": [
-          "https://www.interconnection.fyi/project/pjm-c01-2224"
-        ],
-        "Owners Data Source": [
-          "https://www.interconnection.fyi/project/pjm-c01-2224"
-        ]
-      },
-      "verifications": [
-        {
-          "url": "https://www.interconnection.fyi/project/pjm-c01-2224",
-          "ok": true,
-          "contains_value": true,
-          "name_found": true,
-          "note": "Interconnection.fyi page for PJM request C01-2224. Header gives gas, 550 MW, developer Scrubgrass Reclamation Company, L.P., active, and the county. The queue ID and developer name are on the page."
-        }
-      ],
-      "milestones": [
-        {
-          "status": "announced",
-          "year": "2026",
-          "period": "April",
-          "sources": [
-            "https://www.interconnection.fyi/project/pjm-c01-2224"
-          ]
-        }
-      ],
-      "not_found": {
-        "Start year": "The queue page gives a proposed in service date of 2030-04-30 only; no filing or release was found that states a start year.",
-        "Turbine/Engine Technology": "Searched the PJM queue listing on interconnection.fyi, which gives fuel, size and connection point but no turbine design, and ran a web search for the developer and the connection point; no page names the design."
-      },
-      "researcher_notes": "PJM request C01-2224 from Scrubgrass Reclamation Company, L.P., connecting at Handsome Lake 345 kV, queue date 2026-04-26, energy size 550 MW and capacity size 466 MW. The energy size is used. The developer matches the owner of the existing GEM plant. The existing GEM plant burns waste coal; this request is for gas. The Handsome Lake plant check found the same request in the harvest and could not open the PJM page. The developer is Scrubgrass Reclamation Company, the owner of the Scrubgrass waste coal plant in Venango County, so the request is a new gas unit at Scrubgrass, not at Handsome Lake.",
-      "record_id": "L100000104159:new:gas1",
       "country": "United States"
     },
     {
@@ -403,6 +168,259 @@
       "researcher_notes": "Phase 2 of the Amazon Falls Township data center. Plan approval 09-0261A of November 10, 2026 covers 280 INNIO Jenbacher J620 natural gas engines. The Section A inventory row 104 reads '280-4287 HP INNIO CRITICAL BACK-UP ENGINES' and condition #011 under Source ID 104 says each generator set has an electrical output of 3,000 ekW, so 280 times 3.0 MW is 840 MW. The permit calls them critical back-up power engines for a main utility power interruption, so Backup Power is yes. The same plan approval adds three diesel ancillary engines of 1,600, 400 and 250 ekW (Source IDs 105 to 107, 2.25 MW together), which are left out of this unit because they are small. The Bulletin notice of November 28, 2026 on the 09-0261A row confirms issue on November 10, 2026. GEM's note says Amazon filed for 280 gas generators in April 2026 and that the capacity was not known; the permit now gives it. The Falls Township plant check also listed this unit from the April 2026 application and the July 2026 state news release, before the permit was issued. This record, from the issued permit, is the one to use; the plant check's copy is the same unit.",
       "country": "United States",
       "record_id": "L100001083192:new:2"
+    },
+    {
+      "gem_plant_id": "L100000402203",
+      "plant_name": "Hunterstown power plant",
+      "unit_name": "3",
+      "fields": {
+        "Fuel": "fossil gas: natural gas",
+        "Status": "announced",
+        "Turbine/Engine Technology": "unknown",
+        "Capacity (MW)": "976.1",
+        "Owner(s)": "Hunterstown II Generation LLC [100%]"
+      },
+      "refs": {
+        "Fuel Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-1881"
+        ],
+        "Status Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-1881"
+        ],
+        "Capacity Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-1881"
+        ],
+        "Owners Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-1881"
+        ],
+        "Turbine/Engine Technology Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-1881"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.interconnection.fyi/project/pjm-c01-1881",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Interconnection.fyi page for PJM request C01-1881. Header gives gas, 976.1 MW, developer Hunterstown II Generation, LLC, active, and the county. The queue ID and developer name are on the page."
+        }
+      ],
+      "milestones": [
+        {
+          "status": "announced",
+          "year": "2026",
+          "period": "April",
+          "sources": [
+            "https://www.interconnection.fyi/project/pjm-c01-1881"
+          ]
+        }
+      ],
+      "not_found": {
+        "Start year": "The queue page gives a proposed in service date of 2031-05-31 only; no filing or release was found that states a start year.",
+        "Turbine/Engine Technology": "Searched the PJM queue listing on interconnection.fyi, which gives fuel, size and connection point but no turbine design, and ran a web search for the developer and the connection point; no page names the design."
+      },
+      "researcher_notes": "A proposed 976.1 MW gas unit at this plant, from PJM interconnection request C01-1881. The queue is the only source found for it.\n\nWhat the queue says:\n- Request C01-1881: natural gas, developer Hunterstown II Generation LLC, Active on December 24, 2026. https://www.interconnection.fyi/project/pjm-c01-1881\n\nWhat else was found:\n- The developer name and the connection point match the existing Hunterstown plant.\n- This request is separate from request C01-1398 for 455 MW, which is the other new unit at this plant.\n\nCheck next time whether the request is still active. If it is withdrawn and nothing else supports the project, change the status.\n\nAn earlier version of this record called this unit EXP2.",
+      "record_id": "L100000402203:new:exp2",
+      "country": "United States",
+      "queue_ids": [
+        "PJM C01-1881"
+      ],
+      "tier": "low",
+      "queue_only": true,
+      "action": "Add the new unit 3 to this plant as announced. At the top of the plant's Notes box, above any text already there, add these lines, each on its own line: \"New unit added from a PJM interconnection queue request. No source independent of the queue was found.\", then \"PJM queue number C01-1881\""
+    },
+    {
+      "gem_plant_id": "L100000401618",
+      "plant_name": "TalenEnergy Martins Creek power station",
+      "unit_name": "5",
+      "fields": {
+        "Fuel": "fossil gas: natural gas",
+        "Status": "announced",
+        "Turbine/Engine Technology": "unknown",
+        "Capacity (MW)": "300",
+        "Owner(s)": "MC Project Company LLC [100%]"
+      },
+      "refs": {
+        "Fuel Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-1800"
+        ],
+        "Status Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-1800"
+        ],
+        "Capacity Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-1800"
+        ],
+        "Owners Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-1800"
+        ],
+        "Turbine/Engine Technology Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-1800"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.interconnection.fyi/project/pjm-c01-1800",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Interconnection.fyi page for PJM request C01-1800. Header gives gas, 300 MW, developer MC Project Company LLC, active, and the county. The queue ID and developer name are on the page."
+        }
+      ],
+      "milestones": [
+        {
+          "status": "announced",
+          "year": "2026",
+          "period": "April",
+          "sources": [
+            "https://www.interconnection.fyi/project/pjm-c01-1800"
+          ]
+        }
+      ],
+      "not_found": {
+        "Start year": "The queue page gives a proposed in service date of 2030-08-31 only; no filing or release was found that states a start year.",
+        "Turbine/Engine Technology": "Searched the PJM queue listing on interconnection.fyi, which gives fuel, size and connection point but no turbine design, and ran a web search for the developer and the connection point; no page names the design."
+      },
+      "researcher_notes": "A proposed 300 MW gas unit at this plant, from PJM interconnection request C01-1800. The queue is the only source found for it.\n\nWhat the queue says:\n- Request C01-1800: natural gas, developer MC Project Company LLC, Active on December 24, 2026. https://www.interconnection.fyi/project/pjm-c01-1800\n\nWhat else was found:\n- The developer already owns the plant's two operating units.\n- This looks like a new unit, not an increase in output at the existing units. PJM's cycle request file gives a maximum facility output of 300 MW, the same as the energy requested. For an increase, that figure would cover the whole plant, about 2,000 MW.\n- The plant's owner, Talen Energy, said on its first quarter 2026 earnings call that it had just filed several new projects in this PJM cycle, including combustion turbines and combined cycle units. It did not name the sites. https://www.fool.com/earnings/call-transcripts/2026/05/05/talen-energy-tln-q1-2026-earnings-transcript/ The turbine type is not stated for this request.\n\nCheck next time whether the request is still active. If it is withdrawn and nothing else supports the project, change the status.\n\nAn earlier version of this record called this unit NEW1.",
+      "record_id": "L100000401618:new:new1",
+      "country": "United States",
+      "queue_ids": [
+        "PJM C01-1800"
+      ],
+      "tier": "low",
+      "queue_only": true,
+      "action": "Add the new unit 5 to this plant as announced. At the top of the plant's Notes box, above any text already there, add these lines, each on its own line: \"New unit added from a PJM interconnection queue request. No source independent of the queue was found.\", then \"PJM queue number C01-1800\""
+    },
+    {
+      "gem_plant_id": "L100000402104",
+      "plant_name": "Moxie Freedom Generation Plant",
+      "unit_name": "3",
+      "fields": {
+        "Fuel": "fossil gas: natural gas",
+        "Status": "announced",
+        "Turbine/Engine Technology": "unknown",
+        "Capacity (MW)": "250",
+        "Owner(s)": "Moxie Freedom LLC [100%]"
+      },
+      "refs": {
+        "Fuel Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-1801"
+        ],
+        "Status Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-1801"
+        ],
+        "Capacity Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-1801"
+        ],
+        "Owners Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-1801"
+        ],
+        "Turbine/Engine Technology Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-1801"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.interconnection.fyi/project/pjm-c01-1801",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Interconnection.fyi page for PJM request C01-1801. Header gives gas, 250 MW, developer Moxie Freedom LLC, active, and the county. The queue ID and developer name are on the page."
+        }
+      ],
+      "milestones": [
+        {
+          "status": "announced",
+          "year": "2026",
+          "period": "April",
+          "sources": [
+            "https://www.interconnection.fyi/project/pjm-c01-1801"
+          ]
+        }
+      ],
+      "not_found": {
+        "Start year": "The queue page gives a proposed in service date of 2030-08-31 only; no filing or release was found that states a start year.",
+        "Turbine/Engine Technology": "Searched the PJM queue listing on interconnection.fyi, which gives fuel, size and connection point but no turbine design, and ran a web search for the developer and the connection point; no page names the design."
+      },
+      "researcher_notes": "A proposed 250 MW gas unit at this plant, from PJM interconnection request C01-1801. The queue is the only source found for it.\n\nWhat the queue says:\n- Request C01-1801: natural gas, developer Moxie Freedom LLC, Active on December 24, 2026. https://www.interconnection.fyi/project/pjm-c01-1801\n\nWhat else was found:\n- The developer name matches the existing plant.\n- This looks like a new unit, not an increase in output at the existing units. PJM's cycle request file gives a maximum facility output of 250 MW, the same as the energy requested. For an increase, that figure would cover the whole plant, about 1,350 MW.\n- The plant's owner, Talen Energy, said on its first quarter 2026 earnings call that it had just filed several new projects in this PJM cycle, including combustion turbines and combined cycle units. It did not name the sites. https://www.fool.com/earnings/call-transcripts/2026/05/05/talen-energy-tln-q1-2026-earnings-transcript/ The turbine type is not stated for this request.\n\nCheck next time whether the request is still active. If it is withdrawn and nothing else supports the project, change the status.\n\nAn earlier version of this record called this unit NEW1.",
+      "record_id": "L100000402104:new:new1",
+      "country": "United States",
+      "queue_ids": [
+        "PJM C01-1801"
+      ],
+      "tier": "low",
+      "queue_only": true,
+      "action": "Add the new unit 3 to this plant as announced. At the top of the plant's Notes box, above any text already there, add these lines, each on its own line: \"New unit added from a PJM interconnection queue request. No source independent of the queue was found.\", then \"PJM queue number C01-1801\""
+    },
+    {
+      "gem_plant_id": "L100000104159",
+      "plant_name": "Scrubgrass Generating Plant",
+      "unit_name": "2",
+      "fields": {
+        "Fuel": "fossil gas: natural gas",
+        "Status": "announced",
+        "Turbine/Engine Technology": "unknown",
+        "Capacity (MW)": "550",
+        "Owner(s)": "Scrubgrass Reclamation Company LP [100%]"
+      },
+      "refs": {
+        "Fuel Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-2224",
+          "https://www.butlereagle.com/20260922/developers-propose-data-center-in-scrubgrass-township-venango-county/"
+        ],
+        "Status Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-2224",
+          "https://www.butlereagle.com/20260922/developers-propose-data-center-in-scrubgrass-township-venango-county/"
+        ],
+        "Capacity Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-2224",
+          "https://www.butlereagle.com/20260922/developers-propose-data-center-in-scrubgrass-township-venango-county/"
+        ],
+        "Owners Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-2224"
+        ],
+        "Turbine/Engine Technology Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-2224"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.interconnection.fyi/project/pjm-c01-2224",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Interconnection.fyi page for PJM request C01-2224. Header gives gas, 550 MW, developer Scrubgrass Reclamation Company, L.P., active, and the county. The queue ID and developer name are on the page."
+        },
+        {
+          "url": "https://www.butlereagle.com/20260922/developers-propose-data-center-in-scrubgrass-township-venango-county/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Butler Eagle story of September 22, 2026: Keel is looking at converting the Scrubgrass waste coal plant into a natural gas plant of up to 550 megawatts."
+        }
+      ],
+      "milestones": [
+        {
+          "status": "announced",
+          "year": "2026",
+          "period": "April",
+          "sources": [
+            "https://www.interconnection.fyi/project/pjm-c01-2224"
+          ]
+        }
+      ],
+      "not_found": {
+        "Start year": "The queue page gives a proposed in service date of 2030-04-30 only; no filing or release was found that states a start year.",
+        "Turbine/Engine Technology": "Searched the PJM queue listing on interconnection.fyi, which gives fuel, size and connection point but no turbine design, and ran a web search for the developer and the connection point; no page names the design."
+      },
+      "researcher_notes": "A proposed 550 MW gas unit at this plant, from PJM interconnection request C01-2224.\n\nWhat the queue says:\n- Request C01-2224: natural gas, developer Scrubgrass Reclamation Company LP, Active on December 24, 2026. https://www.interconnection.fyi/project/pjm-c01-2224\n\nWhat else was found:\n- A Butler Eagle story of September 22, 2026 says Keel, formerly Bitfarms, is looking \"very closely\" at converting the waste coal plant into a natural gas plant of up to 550 megawatts. https://www.butlereagle.com/20260922/developers-propose-data-center-in-scrubgrass-township-venango-county/\n- The queue lists the request at the Handsome Lake 345 kV line. It belongs to the owner of Scrubgrass, so it is entered here and not at the Handsome Lake plant.\n- A Yahoo Finance summary of a company conference talk says the company is \"working on an additional 550 MW of on-site natural gas generation\" at Scrubgrass, in the section on Pennsylvania sites. Near the end it describes \"the potential for co-located combined-cycle gas turbine generation at Scrubgrass as an expansion opportunity given proximity to the Tennessee Gas Pipeline\". https://finance.yahoo.com/markets/crypto/articles/bitfarms-conference-bitf-rebrand-keel-152018354.html\n\nConversion or new plant:\n- The sources do not settle this. The newspaper says converting. The conference summary describes new gas turbines beside the existing plant.\n- The existing waste coal unit is 94.7 MW. Its boiler cannot give 550 MW, so this is not a simple change of fuel.\n- Do not mark the new unit as a conversion for now. Link it as a replacement only if a source says the coal unit will retire for it.\n- No final plan or permit was found. No source says whether the coal unit will be reused or retired.\n\nCheck next time whether the request is still active. If it is withdrawn and nothing else supports the project, change the status.\n\nAn earlier version of this record called this unit GAS1.",
+      "record_id": "L100000104159:new:gas1",
+      "country": "United States",
+      "queue_ids": [
+        "PJM C01-2224"
+      ],
+      "tier": "medium",
+      "action": "Add the new unit 2 to this plant as announced. At the top of the plant's Notes box, above any text already there, add this line: \"PJM queue number C01-2224\""
     }
   ]
 }

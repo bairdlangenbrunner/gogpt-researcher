@@ -13,14 +13,20 @@
     "generated": "2026-12-10T14:04:48-05:00",
     "mode": "update",
     "counts": {
-      "records": 6
-    }
+      "records": 7
+    },
+    "edits": [
+      {
+        "date": "2026-12-24",
+        "note": "grid queue requests with a known developer or at a GEM plant moved to the add lists"
+      }
+    ]
   },
   "records": [
     {
       "gem_plant_id": "L100000401997",
       "monitor_kind": "existing_plant",
-      "monitor_reason": "A grid operator queue entry for 466 MW of natural gas at the Handsome Lake 345 kV point could not be opened and checked.",
+      "monitor_reason": "PJM request C01-2224 connects at Handsome Lake 345 kV, but it was filed by the owner of the Scrubgrass plant, not by this plant.",
       "recheck_by": "2027-03",
       "watch_case": "unverified",
       "capacity_mw": 466,
@@ -28,8 +34,11 @@
       "plant_name": "Handsome Lake Energy power station",
       "country": "United States",
       "fields": {},
-      "researcher_notes": "The harvest lists PJM request C01-2224, natural gas, 466 MW, active, queued April 2026, in service April 2030, at Handsome Lake 345 kV in Venango County, from https://www.pjm.com/planning/m/cycle-service-request-status. That page is drawn by scripts and the page check did not find the number C01-2224. The older queue file at https://www.pjm.com/pub/planning/downloads/xml/PlanningQueues.xml has no such entry. It does list S34 (20 MW, in service 2007, Handsome Lake Energy 345kV) and AA1-045 (308 MW, withdrawn 2015, a different 138 kV point), which are not new units. I could not tell whether C01-2224 is a new unit or an addition at the existing plant, so I did not add it.",
-      "record_id": "L100000401997:plant:monitor-1"
+      "researcher_notes": "PJM request C01-2224 is probably not a unit at Handsome Lake. PJM's queue file on December 24, 2026 names the developer as Scrubgrass Reclamation Company, L.P. Handsome Lake 345 kV is only the point where it connects to the grid. The same request is followed on the Scrubgrass Generating Plant card, so this card can be dismissed.\n\nThe file gives 550 MW of energy and 466 MW of capacity, natural gas, active, Venango County, submitted April 26, 2026.\n\nEarlier note, written before the developer was known:\nThe harvest lists PJM request C01-2224, natural gas, 466 MW, active, queued April 2026, in service April 2030, at Handsome Lake 345 kV in Venango County, from https://www.pjm.com/planning/m/cycle-service-request-status. That page is drawn by scripts and the page check did not find the number C01-2224. The older queue file at https://www.pjm.com/pub/planning/downloads/xml/PlanningQueues.xml has no such entry. It does list S34 (20 MW, in service 2007, Handsome Lake Energy 345kV) and AA1-045 (308 MW, withdrawn 2015, a different 138 kV point), which are not new units. I could not tell whether C01-2224 is a new unit or an addition at the existing plant, so I did not add it.",
+      "record_id": "L100000401997:plant:monitor-1",
+      "queue_ids": [
+        "PJM C01-2224"
+      ]
     },
     {
       "gem_plant_id": "L100000402000",
@@ -185,6 +194,43 @@
       "fields": {},
       "record_id": "us-pa:plant:monitor-2",
       "monitor_reason": "Amazon Data Services proposes 36 data centers on about 2,200 acres at the Homer City Energy Campus in Center and Black Lick Townships, Indiana County, in six phases from December 2026 to 2036."
+    },
+    {
+      "plant_name": "Iron City 3 Power Generator and Compute Center",
+      "gem_plant_id": "",
+      "watch_case": "unverified",
+      "recheck_by": "2027-03",
+      "monitor_kind": "new_to_tracker",
+      "irp": false,
+      "owner": "Iron City Wells LLC",
+      "capacity_mw": null,
+      "country": "United States",
+      "fields": {},
+      "refs": {
+        "links": [
+          "https://clearfieldcountypa.gov/AgendaCenter/ViewFile/Agenda/_05282025-332#page=5",
+          "https://clearfieldcountypa.gov/AgendaCenter/ViewFile/Agenda/_10282026-454#page=7"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://clearfieldcountypa.gov/AgendaCenter/ViewFile/Agenda/_05282025-332#page=5",
+          "ok": true,
+          "contains_value": false,
+          "name_found": true,
+          "note": "Clearfield County Planning Commission agenda of May 28, 2025, PDF page 5. It lists a notice for Iron City #3 in Woodward Township and gives no fuel, engines or size."
+        },
+        {
+          "url": "https://clearfieldcountypa.gov/AgendaCenter/ViewFile/Agenda/_10282026-454#page=7",
+          "ok": true,
+          "contains_value": false,
+          "name_found": true,
+          "note": "Clearfield County Planning Commission agenda of October 28, 2026, PDF page 7. It lists a water withdrawal for Iron City Wells gas wells in Woodward Township. It does not mention a power plant."
+        }
+      ],
+      "monitor_reason": "The state has no facility or permit on file for Iron City 3, and no source says it has gas engines.",
+      "researcher_notes": "Iron City 3 is a possible third site for the same company in Woodward Township, Clearfield County. It is not ready to add.\n\nWhat was found:\n- The Clearfield County Planning Commission agenda of May 28, 2025, PDF page 5, Air Quality section, lists notices for Iron City #1 in Karthaus Township, #2 in Beccaria Township and #3 in Woodward Township. Link: https://clearfieldcountypa.gov/AgendaCenter/ViewFile/Agenda/_05282025-332#page=5. It gives no fuel, engine count or size.\n- The county agenda of October 28, 2026, PDF page 7, lists a water withdrawal by Iron City Wells for gas wells in Woodward Township. Link: https://clearfieldcountypa.gov/AgendaCenter/ViewFile/Agenda/_10282026-454#page=7. That is for drilling and not for a power plant.\n\nWhat was not found:\n- The state permit system and the state map data list only Iron City #1 and #2 for this company, client number 393015.\n- I searched the text of 224 of the 229 Clearfield County planning agendas and minutes for 2025 and 2026. No other page describes Iron City #3. The files that could not be read include February 3, 2026, April 14, 2026 and April 22, 2025.\n- Woodward Township's own records were not opened.\n\nWhat to do next:\n- Search the state permit system for client 393015 again. Add the plant once a state application or approval names gas engines at this site.",
+      "record_id": "us-pa:plant:monitor-17"
     }
   ]
 }

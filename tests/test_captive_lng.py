@@ -179,7 +179,7 @@ def test_sheet_row_missing_from_tracker_falls_back_to_sheet_columns(fixture_dir,
          "aggregate", ""])
     wb.save(fixture_dir / "captive_lng.xlsx")
     out = run(fixture_dir, "--country", "Puerto Rico")
-    assert "not in the LNG tracker download: T9" in capsys.readouterr().out
+    assert "not in the LNG tracker: T9" in capsys.readouterr().out
     d = json.loads((out / "captive_puerto-rico.json").read_text(encoding="utf-8"))
     assert [t["terminal_id"] for t in d["terminals"]] == ["T9"]
     assert d["terminals"][0]["in_tracker"] is False
@@ -191,3 +191,62 @@ def test_mechanical_only_rule():
     assert captive_lng.mechanical_only(dict(base, basis="Individual >=50 MW (mechanical drive)"))
     assert not captive_lng.mechanical_only(dict(base, basis="Qualifies both ways (generation AND mechanical drive)"))
     assert not captive_lng.mechanical_only(dict(base, qualifying=False, basis="mechanical drive"))
+
+
+LIVE = ["TerminalID", "UnitID", "TerminalName", "UnitName", "FacilityType", "Status", "Status [ref]",
+        "Country/Area", "State/Province", "Location", "Latitude", "Longitude", "Owner", "Parent", "Operator"]
+
+
+def _live(fixture_dir, units):
+    with open(fixture_dir / "lng_live.csv", "w", encoding="utf-8-sig", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(LIVE)
+        for i, (tid, name, unit, typ, status, lat, lon) in enumerate(units):
+            w.writerow([tid, f"G{i}", name, unit, typ, status,
+                        "https://example.org/a, https://www.gem.wiki/x", "United States", "Louisiana", "Cameron",
+                        lat, lon, "Venture Global", "", ""])
+
+
+def test_status_sync_uses_the_live_pull(fixture_dir):
+    _live(fixture_dir, [("T4", "Calcasieu Pass LNG Terminal", "", "Export", "operating", 29.77, -93.33),
+                        ("T5", "CP2 LNG Terminal", "", "Export", "proposed", 29.78, -93.33)])
+    d = json.loads((run(fixture_dir, "--state", "Louisiana") / "captive_us-louisiana.json").read_text(encoding="utf-8"))
+    # the old workbook says construction for CP2; the live pull wins
+    assert {t["terminal_id"]: t["tracker_status"] for t in d["terminals"]} == {"T4": "operating", "T5": "proposed"}
+    assert {r["unit_id"]: r["verdict"] for r in d["status_sync"]} == {"G5": "in_step", "G6": "out_of_step"}
+    sync = [t for t in d["tasks"] if t["section"] == "LNG status sync"]
+    assert [t["unit_id"] for t in sync] == ["G6"] and sync[0]["kind"] == "fix"
+    assert "https://example.org/a" in sync[0]["task"] and "gem.wiki" not in sync[0]["task"]
+    assert "Out of step" in d["brief"]
+
+
+def _units(*pairs):
+    return [{"name": n, "status": s, "type": "export", "refs": []} for n, s in pairs]
+
+
+@pytest.mark.parametrize("unit,units,want", [
+    ("Phase II", _units(("Expansion (T37-68)", "p"), ("Phase 1 (T1\u201324)", "o"), ("Phase 2 (T25\u201336)", "c")), ["c"]),
+    ("Expansion Phase II", _units(("Expansion (T37-68)", "p"), ("Phase 2 (T25\u201336)", "c")), ["p"]),
+    ("Phase 2 (Beregovaya GTES)", _units(("T1", "a"), ("T2", "b"), ("T3", "c")), ["b"]),
+    ("Stage 5 Expansion Project Phase 1 (8-9)",
+     _units(("Stage 5 Expansion Project Phase 1 (T7)", "c"), ("Stage 5 Expansion Project Phase 2 (T8\u2013T9)", "p")), ["p"]),
+    ("1", _units(("Phase 1 (T1-T6)", "c"), ("Phase 2 (T7-T11)", "p")), ["c"]),
+])
+def test_phase_and_train_names_pair_up(unit, units, want):
+    hits, exact = captive_lng.terminal_units_for(unit, units)
+    assert exact and [h["status"] for h in hits] == want
+
+
+def test_a_plant_that_only_burns_the_terminals_gas_is_a_check():
+    p = {"plant_id": "L1", "plant_name": "Harbor power station", "linked_projects": "Harbor LNG Terminal",
+         "lat": 1.0, "lon": 1.0, "captive": {}, "units": [{"unit_id": "G1", "unit_name": "1", "status": "announced"}]}
+    t = {"terminal_id": "T1", "name": "Harbor LNG Terminal", "lat": 1.0, "lon": 1.0, "captive_gem_ids": [],
+         "units": _units(("", "operating"))}
+    assert [r["verdict"] for r in captive_lng.sync_plant(p, {"T1": t}, set())] == ["check"]
+    p["captive"] = {"Captive industry use": "power"}
+    assert [r["verdict"] for r in captive_lng.sync_plant(p, {"T1": t}, set())] == ["out_of_step"]
+
+
+def test_inferred_and_early_statuses_group():
+    g = captive_lng.status_group
+    assert g("shelved - inferred 2 y") == "shelved" and g("pre-construction") == g("announced") == "proposed"

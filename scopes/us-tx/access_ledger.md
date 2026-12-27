@@ -1,6 +1,6 @@
 # Access ledger: us-tx
 
-Written 2026-12-22 16:36:08. 25 sources are on the scope's list. 22 opened, 2 opened only in part, 25 could not be opened (0 of those still lack a route). 12 other cited pages load.
+Written 2026-12-24 23:25:20. 25 sources are on the scope's list. 22 opened, 2 opened only in part, 25 could not be opened (0 of those still lack a route). 12 other cited pages load.
 
 ## Opened
 
@@ -24,9 +24,9 @@ Routes tried: the fetch ladder worked on 2026-12-14 (OK); the fetch ladder worke
 
 Address: https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/titlev-pending-permits.html
 
-Read: 44 saved documents, 5 items listed as read in the run's answers, a test read of 102,078 bytes. Saved copy: scopes/us-tx/work/access/tceq-titlev-pending.txt.
-Worked through: the fetch ladder (OK).
-Routes tried: the fetch ladder worked on 2026-12-14 (OK); the fetch ladder worked on 2026-12-17 (5 items listed as read in the run's answers); the fetch ladder worked on 2026-12-17 (route disk_cache); the fetch ladder worked on 2026-12-17 (OK); a harvester script worked on 2026-12-17 (44 documents saved; tx-watch-local); a Wayback copy worked on 2026-12-10 (A 2025-05-24 Wayback copy loaded with 350 rows of applicant, area, permit number and received date); a Wayback copy worked on 2026-12-14 (2 saved copies); a Wayback copy worked on 2026-12-14 (5 saved copies); a Wayback copy worked on 2026-12-14 (1 saved copies).
+Read: 46 saved documents, 5 items listed as read in the run's answers, a test read of 102,078 bytes. Saved copy: scopes/us-tx/work/access/tceq-titlev-pending.txt.
+Worked through: a harvester script (46 documents saved; permian-owner-check (text copy)).
+Routes tried: the fetch ladder worked on 2026-12-14 (OK); the fetch ladder worked on 2026-12-17 (5 items listed as read in the run's answers); the fetch ladder worked on 2026-12-17 (route disk_cache); the fetch ladder worked on 2026-12-17 (OK); a harvester script worked on 2026-12-23 (46 documents saved; permian-owner-check (text copy)); a Wayback copy worked on 2026-12-10 (A 2025-05-24 Wayback copy loaded with 350 rows of applicant, area, permit number and received date); a Wayback copy worked on 2026-12-14 (2 saved copies); a Wayback copy worked on 2026-12-14 (5 saved copies); a Wayback copy worked on 2026-12-14 (1 saved copies).
 
 ### TCEQ NSR pending applications list
 

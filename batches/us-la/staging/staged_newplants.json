@@ -13,8 +13,14 @@
     "generated": "2026-12-10T13:38:27-05:00",
     "mode": "update",
     "counts": {
-      "records": 11
-    }
+      "records": 10
+    },
+    "edits": [
+      {
+        "date": "2026-12-24",
+        "note": "1 requests found only in a grid queue moved here from the watch list"
+      }
+    ]
   },
   "records": [
     {
@@ -1032,7 +1038,7 @@
           "ok": true,
           "contains_value": false,
           "name_found": false,
-          "note": "Part 70 (Title V) air permit application of September 2026: description of processes (OCR page 69) says the data center will run on 1,368 natural gas-fired generator engines of 773.103 horsepower each, 1,057,605 horsepower in all, until grid power arrives; the equipment list on page 39 repeats 773.103 horsepower each and the 1,368 engine total. The state document viewer shows page images only, and its whole-document download asks for a reCAPTCHA check, so the address checker cannot read the text. The merge read the same pages by text recognition and found the value where this note says."
+          "note": "Part 70 (Title V) air permit application of September 2026, 115 pages. PDF page 86, the maker's specification sheet, gives \"Electrical Power per Unit 500.000 kWe\" beside \"Crankshaft Power 576.503 kWm\" and \"Engine Power 773.103 hp\" for the Mesa GX22. PDF page 87 says six generators make 3 MW and shows 228 sets, 1,368 generators in all. PDF page 69 says the data center will run on 1,368 natural gas-fired generator engines of 773.103 horsepower each, 1,057,605 horsepower in all, until grid power arrives. The address checker cannot read this link, because the state viewer shows page images and its full download asks for a reCAPTCHA check. Baird downloaded the full PDF on December 24, 2026, and pages 85, 86, 87 and 89 were read from the page images."
         }
       ],
       "tier": "medium",
@@ -1051,12 +1057,10 @@
         }
       ],
       "not_found": {
-        "Start year": "Searched the Title V application and the completeness letters; none gives a start year.",
-        "Capacity (MW)": "Searched the Title V application of September 2026, its equipment list on page 39 and the process description on page 69, and its completeness letters. They give only engine horsepower, 773.103 horsepower each and 1,057,605 horsepower in all, which is shaft power, not the electrical rating of the generators, so the capacity is left blank.",
-        "Capacity Per Engine": "The application gives 773.103 horsepower per engine; the electrical rating is not stated."
+        "Start year": "Searched the Title V application and the completeness letters; none gives a start year."
       },
-      "researcher_notes": "West Richland Data Center Development, about 6.6 miles northeast of Rayville, by RDIV Renewables Resource Development LLC of Shreveport (RDIV Power). The Title V application of September 2026 says the data center will eventually take grid power but, until it does, 1,368 natural gas generator engines will power it. The application says the number and size of engines may change as long as the total stays at or under 1,057,605 horsepower. These are prime power engines, not backup. This site is separate from the Meta Hyperion data center and from Entergy's Richland Parish plant already in GEM. No GEM entity exists for RDIV (searched 'RDIV Renewables' and 'RDIV'). The owner is not yet a company in the GEM entity list; a search for RDIV found nothing, so a new entity is needed for RDIV Renewables Resource Development LLC of Shreveport.",
-      "action": "Create the plant with one unit row and capacity blank. Backup Power is no.",
+      "researcher_notes": "West Richland Data Center Development is a proposed data center about 6.6 miles northeast of Rayville, Louisiana. The developer is RDIV Renewables Resource Development LLC of Shreveport. Its September 2026 air permit application says 1,368 natural gas generators will power the site until grid power arrives. They are the main supply, not backup.\n\nCapacity\n- 684 MW in all. This is 1,368 generators at 500 kW each.\n- The 500 kW electrical rating is on PDF page 86, in the maker's specification sheet: \"Electrical Power per Unit 500.000 kWe\".\n- The count is on PDF pages 69 and 87.\n- The horsepower in the application is engine shaft power, so it is not used for capacity. It is 773.103 horsepower, or 576.5 kW, per engine.\n- PDF pages 87 and 89 also give 525 MW. The maker calls it a notional figure for a site with spare generators running at 80% load. It is not the nameplate total.\n- PDF page 85 lists a standby rating of 550 kW and a continuous rating of 410 kW. The 500 kW prime power rating is used because it goes with the 773.103 horsepower in the permit.\n- The number and size of engines may change, as long as the total stays at or under 1,057,605 horsepower (PDF page 69).\n\nEquipment\n- Mesa Power Solutions GX22, a 12-cylinder gas engine (PDF pages 85 and 86).\n\nOwner\n- A search of the GEM entity list for \"RDIV Renewables\" and \"RDIV\" found nothing. A new entity is needed for RDIV Renewables Resource Development LLC.\n\nOther plants nearby\n- This site is separate from the Meta Hyperion data center and from Entergy's Richland Parish plant already in GEM.\n\nSource\n- Air permit application, September 2026: https://edms.deq.louisiana.gov/app/doc/view?doc=15371277\n- To open the whole document, use the link, choose download and pass the reCAPTCHA check. The specification sheets are PDF pages 85 to 89.",
+      "action": "Create the plant with one unit row. Enter 1368 engines and 0.5 MW per engine; the form works out the 684 MW total. Backup Power is no.",
       "units": [
         {
           "unit_name": "1",
@@ -1068,7 +1072,10 @@
             "Captive industry type": "data center",
             "Captive non-industry use": "none",
             "Backup Power": "no",
-            "Number Of Engines": "1368"
+            "Number Of Engines": "1368",
+            "Capacity Per Engine": "0.5",
+            "Capacity (MW)": "684.0",
+            "Equipment Manufacturer/Model": "Mesa Power Solutions: GX22"
           },
           "refs": {
             "Fuel Data Source": [
@@ -1085,6 +1092,9 @@
             ],
             "Capacity Data Source": [
               "https://edms.deq.louisiana.gov/app/doc/view?doc=15371277"
+            ],
+            "Turbine/Engine Equipment Data Source": [
+              "https://edms.deq.louisiana.gov/app/doc/view?doc=15371277"
             ]
           },
           "verifications": [
@@ -1093,7 +1103,7 @@
               "ok": true,
               "contains_value": false,
               "name_found": false,
-              "note": "Part 70 (Title V) air permit application of September 2026: description of processes (OCR page 69) says the data center will run on 1,368 natural gas-fired generator engines of 773.103 horsepower each, 1,057,605 horsepower in all, until grid power arrives; the equipment list on page 39 repeats 773.103 horsepower each and the 1,368 engine total. The state document viewer shows page images only, and its whole-document download asks for a reCAPTCHA check, so the address checker cannot read the text. The merge read the same pages by text recognition and found the value where this note says."
+              "note": "Part 70 (Title V) air permit application of September 2026, 115 pages. PDF page 86, the maker's specification sheet, gives \"Electrical Power per Unit 500.000 kWe\" beside \"Crankshaft Power 576.503 kWm\" and \"Engine Power 773.103 hp\" for the Mesa GX22. PDF page 87 says six generators make 3 MW and shows 228 sets, 1,368 generators in all. PDF page 69 says the data center will run on 1,368 natural gas-fired generator engines of 773.103 horsepower each, 1,057,605 horsepower in all, until grid power arrives. The address checker cannot read this link, because the state viewer shows page images and its full download asks for a reCAPTCHA check. Baird downloaded the full PDF on December 24, 2026, and pages 85, 86, 87 and 89 were read from the page images."
             }
           ],
           "milestones": [
@@ -1106,7 +1116,7 @@
               ]
             }
           ],
-          "researcher_notes": "Unit 1 is the 1,368 engines Train 1-Engine 1 to Train 228-Engine 6, each 773.103 horsepower. That is 576.5 kW of shaft power each and 788.6 MW in all, but the electrical rating of the generators is not in the application, so the capacity cells are blank."
+          "researcher_notes": "Unit 1 is the 1,368 generators named Train 1-Engine 1 to Train 228-Engine 6. Each is a Mesa GX22 rated at 500 kW electrical (PDF page 86), so the total is 684 MW."
         }
       ],
       "record_id": "us-la:new:rdiv-west-richland-data-center-power-station"
@@ -1177,7 +1187,7 @@
       "action": "Create the plant with the unit rows below, one per power island. Backup Power is no: the design has one or a few emergency generators and no backup fleet.",
       "units": [
         {
-          "unit_name": "PI1",
+          "unit_name": "1",
           "fields": {
             "Fuel": "fossil gas: natural gas",
             "Status": "pre-construction",
@@ -1224,7 +1234,7 @@
               ]
             }
           ],
-          "researcher_notes": "Power island 1: five natural gas combustion turbines, each with a heat recovery boiler, and two steam turbines, 720 MW in all. Three of the five turbines start in simple cycle and are later converted to combined cycle. The turbine maker is not in the pages read."
+          "researcher_notes": "Power island 1: five natural gas combustion turbines, each with a heat recovery boiler, and two steam turbines, 720 MW in all. Three of the five turbines start in simple cycle and are later converted to combined cycle. The turbine maker is not in the pages read.\n\nAn earlier version of this record called this unit PI1."
         }
       ],
       "record_id": "us-la:new:venture-global-cameron-campus-data-center-no-1-power-station"
@@ -1295,7 +1305,7 @@
       "action": "Create the plant with the unit rows below, one per power island. Backup Power is no: the design has one or a few emergency generators and no backup fleet.",
       "units": [
         {
-          "unit_name": "PI1",
+          "unit_name": "1",
           "fields": {
             "Fuel": "fossil gas: natural gas",
             "Status": "pre-construction",
@@ -1342,10 +1352,10 @@
               ]
             }
           ],
-          "researcher_notes": "Power island 1: five natural gas combustion turbines, each with a heat recovery boiler, and two steam turbines, 720 MW in all. Three of the five turbines start in simple cycle and are later converted to combined cycle. The turbine maker is not in the pages read."
+          "researcher_notes": "Power island 1: five natural gas combustion turbines, each with a heat recovery boiler, and two steam turbines, 720 MW in all. Three of the five turbines start in simple cycle and are later converted to combined cycle. The turbine maker is not in the pages read.\n\nAn earlier version of this record called this unit PI1."
         },
         {
-          "unit_name": "PI2",
+          "unit_name": "2",
           "fields": {
             "Fuel": "fossil gas: natural gas",
             "Status": "pre-construction",
@@ -1392,10 +1402,10 @@
               ]
             }
           ],
-          "researcher_notes": "Power island 2: five natural gas combustion turbines, each with a heat recovery boiler, and two steam turbines, 720 MW in all. Three of the five turbines start in simple cycle and are later converted to combined cycle. The turbine maker is not in the pages read."
+          "researcher_notes": "Power island 2: five natural gas combustion turbines, each with a heat recovery boiler, and two steam turbines, 720 MW in all. Three of the five turbines start in simple cycle and are later converted to combined cycle. The turbine maker is not in the pages read.\n\nAn earlier version of this record called this unit PI2."
         },
         {
-          "unit_name": "PI3",
+          "unit_name": "3",
           "fields": {
             "Fuel": "fossil gas: natural gas",
             "Status": "pre-construction",
@@ -1442,13 +1452,13 @@
               ]
             }
           ],
-          "researcher_notes": "Power island 3: five natural gas combustion turbines, each with a heat recovery boiler, and two steam turbines, 720 MW in all. Three of the five turbines start in simple cycle and are later converted to combined cycle. The turbine maker is not in the pages read."
+          "researcher_notes": "Power island 3: five natural gas combustion turbines, each with a heat recovery boiler, and two steam turbines, 720 MW in all. Three of the five turbines start in simple cycle and are later converted to combined cycle. The turbine maker is not in the pages read.\n\nAn earlier version of this record called this unit PI3."
         }
       ],
       "record_id": "us-la:new:venture-global-cameron-campus-data-center-no-2-power-station"
     },
     {
-      "plant_name": "Venture Global Plaquemines Campus Data Center No. 1 power station",
+      "plant_name": "Venture Global Plaquemines Campus Data Center 1 power station",
       "gem_plant_id": "",
       "country": "United States",
       "fields": {
@@ -1513,7 +1523,7 @@
       "action": "Create the plant with the unit rows below, one per power island. Backup Power is no: the design has one or a few emergency generators and no backup fleet.",
       "units": [
         {
-          "unit_name": "PI1",
+          "unit_name": "1",
           "fields": {
             "Fuel": "fossil gas: natural gas",
             "Status": "pre-construction",
@@ -1560,10 +1570,10 @@
               ]
             }
           ],
-          "researcher_notes": "Power island 1: five natural gas combustion turbines, each with a heat recovery boiler, and two steam turbines, 720 MW in all. Three of the five turbines start in simple cycle and are later converted to combined cycle. The turbine maker is not in the pages read."
+          "researcher_notes": "Power island 1: five natural gas combustion turbines, each with a heat recovery boiler, and two steam turbines, 720 MW in all. Three of the five turbines start in simple cycle and are later converted to combined cycle. The turbine maker is not in the pages read.\n\nAn earlier version of this record called this unit PI1."
         },
         {
-          "unit_name": "PI2",
+          "unit_name": "2",
           "fields": {
             "Fuel": "fossil gas: natural gas",
             "Status": "pre-construction",
@@ -1610,10 +1620,10 @@
               ]
             }
           ],
-          "researcher_notes": "Power island 2: five natural gas combustion turbines, each with a heat recovery boiler, and two steam turbines, 720 MW in all. Three of the five turbines start in simple cycle and are later converted to combined cycle. The turbine maker is not in the pages read."
+          "researcher_notes": "Power island 2: five natural gas combustion turbines, each with a heat recovery boiler, and two steam turbines, 720 MW in all. Three of the five turbines start in simple cycle and are later converted to combined cycle. The turbine maker is not in the pages read.\n\nAn earlier version of this record called this unit PI2."
         },
         {
-          "unit_name": "PI3",
+          "unit_name": "3",
           "fields": {
             "Fuel": "fossil gas: natural gas",
             "Status": "pre-construction",
@@ -1660,10 +1670,10 @@
               ]
             }
           ],
-          "researcher_notes": "Power island 3: five natural gas combustion turbines, each with a heat recovery boiler, and two steam turbines, 720 MW in all. Three of the five turbines start in simple cycle and are later converted to combined cycle. The turbine maker is not in the pages read."
+          "researcher_notes": "Power island 3: five natural gas combustion turbines, each with a heat recovery boiler, and two steam turbines, 720 MW in all. Three of the five turbines start in simple cycle and are later converted to combined cycle. The turbine maker is not in the pages read.\n\nAn earlier version of this record called this unit PI3."
         },
         {
-          "unit_name": "PI4",
+          "unit_name": "4",
           "fields": {
             "Fuel": "fossil gas: natural gas",
             "Status": "pre-construction",
@@ -1710,7 +1720,7 @@
               ]
             }
           ],
-          "researcher_notes": "Power island 4: five natural gas combustion turbines, each with a heat recovery boiler, and two steam turbines, 720 MW in all. Three of the five turbines start in simple cycle and are later converted to combined cycle. The turbine maker is not in the pages read."
+          "researcher_notes": "Power island 4: five natural gas combustion turbines, each with a heat recovery boiler, and two steam turbines, 720 MW in all. Three of the five turbines start in simple cycle and are later converted to combined cycle. The turbine maker is not in the pages read.\n\nAn earlier version of this record called this unit PI4."
         }
       ],
       "record_id": "us-la:new:venture-global-plaquemines-campus-data-center-no-1-power-station"
@@ -1791,7 +1801,7 @@
         "Start year": "Only an estimated commercial operation date of March 1, 2031 is given, in the gas supply request for proposals; no permit or filing gives a firm year.",
         "Turbine/Engine Equipment Data Source": "Searched the request for proposals, the modeling protocol pages read and the AEP release; none names a turbine maker or model."
       },
-      "researcher_notes": "Southwestern Electric Power Company, called SWEPCO, plans a new gas combined cycle plant at Benton in Bossier Parish. An AEP release of May 18, 2026 says SWEPCO is asking for bids on a gas pipeline lateral for the Benton Unit 1 combined cycle project. The final request for proposals of June 15, 2026 gives the plant's gas delivery point as 32 44 02.11 N, 93 44 14.94 W in its first paragraph, a commercial operation estimate of March 1, 2031, and test fuel from about April 30, 2030. A modeling protocol filed with the Louisiana Department of Environmental Quality on August 26, 2026, page 6, gives the size: approximately 1.3 gigawatts gross. The air permit application itself is not filed yet, and no Public Service Commission certification docket was found, so the status is announced. Capacity, 1,300 MW, is the protocol's gross figure; the number of units is not stated, so one unit row holds the whole plant. This is not one of GEM's three SWEPCO 2024 IRP placeholder plants. Those are simple cycle gas turbine blocks of 240, 240 and 480 MW for 2037 to 2040 from SWEPCO's 2023 system wide plan, which names no Louisiana site and no combined cycle in the preferred plan. Benton is a 1.3 GW combined cycle for 2031, so it is a new plant and the placeholders stay. The Southwest Power Pool queue request GEN-2024-379 in Bossier Parish, gas, capacity 1,350 MW, nameplate 1,694 MW, with AEP as the transmission owner and a 2030-05-01 in-service date, is very likely this plant: the size, parish, owner and the April 30, 2030 test fuel date all line up. No document ties the request number to Benton by name, so the queue figure is not used for capacity.",
+      "researcher_notes": "Southwestern Electric Power Company, called SWEPCO, plans a new gas combined cycle plant at Benton in Bossier Parish. An AEP release of May 18, 2026 says SWEPCO is asking for bids on a gas pipeline lateral for the Benton Unit 1 combined cycle project. The final request for proposals of June 15, 2026 gives the plant's gas delivery point as 32 44 02.11 N, 93 44 14.94 W in its first paragraph, a commercial operation estimate of March 1, 2031, and test fuel from about April 30, 2030. A modeling protocol filed with the Louisiana Department of Environmental Quality on August 26, 2026, page 6, gives the size: approximately 1.3 gigawatts gross. The air permit application itself is not filed yet, and no Public Service Commission certification docket was found, so the status is announced. Capacity, 1,300 MW, is the protocol's gross figure; the number of units is not stated, so one unit row holds the whole plant. Benton is not SWEPCO 2024 IRP power stations 4, 5 or 6 in GEM. Those are simple cycle gas turbines of 240, 240 and 480 MW for 2037 to 2040. It may be SWEPCO 2024 IRP power station 2 (L100001063523), which GEM lists in Arkansas. That plant is the one combined cycle in SWEPCO's 2024 plan, 1,100 MW in planning year 2032/33. See page 121, Table 41, of https://www.swepco.com/lib/docs/community/projects/SWEPCO_AR_2024_IRP_Final_Draft_Report_2-14-2025.pdf . The plan names no site for it. A separate question on this plant covers the possible duplicate. The Southwest Power Pool queue request GEN-2024-379 in Bossier Parish, gas, capacity 1,350 MW, nameplate 1,694 MW, with AEP as the transmission owner and a 2030-05-01 in-service date, is very likely this plant: the size, parish, owner and the April 30, 2030 test fuel date all line up. No document ties the request number to Benton by name, so the queue figure is not used for capacity.",
       "action": "Create the Benton power station in Bossier Parish with one combined cycle unit of 1,300 MW, status announced, owned by Southwestern Electric Power.",
       "units": [
         {
@@ -1861,121 +1871,6 @@
       "record_id": "us-la:new:benton-power-station"
     },
     {
-      "plant_name": "Project Cayman power station",
-      "gem_plant_id": "",
-      "country": "United States",
-      "fields": {
-        "State/Province": "Louisiana",
-        "Local area (taluk, county)": "Ascension",
-        "Other Name(s)": "Project Cayman",
-        "Latitude": "30.11",
-        "Longitude": "-90.97",
-        "Location accuracy": "approximate",
-        "Owner(s)": "One Nuclear Energy [100%]"
-      },
-      "refs": {
-        "Location Data Source": [
-          "https://powermag.com/one-nuclear-signs-deal-for-2-88-gw-gas-fired-plant-large-bess-for-louisiana-data-center-campus"
-        ],
-        "Owners Data Source": [
-          "https://powermag.com/one-nuclear-signs-deal-for-2-88-gw-gas-fired-plant-large-bess-for-louisiana-data-center-campus"
-        ],
-        "links": [
-          "https://powermag.com/one-nuclear-signs-deal-for-2-88-gw-gas-fired-plant-large-bess-for-louisiana-data-center-campus",
-          "https://www.wbrz.com/news/louisiana-natural-gas-and-battery-storage-project-planned-near-riverplex-megapark"
-        ]
-      },
-      "verifications": [
-        {
-          "url": "https://powermag.com/one-nuclear-signs-deal-for-2-88-gw-gas-fired-plant-large-bess-for-louisiana-data-center-campus",
-          "ok": true,
-          "contains_value": true,
-          "name_found": true,
-          "note": "A POWER magazine article of September 2, 2026 on a One Nuclear Energy news release of August 31, 2026. It says One Nuclear signed a binding letter of intent for site control of Project Cayman, a 2.88 GW gas-fired plant with a 700 MW battery system beside a data center campus near the RiverPlex MegaPark in Ascension Parish."
-        },
-        {
-          "url": "https://www.wbrz.com/news/louisiana-natural-gas-and-battery-storage-project-planned-near-riverplex-megapark",
-          "ok": true,
-          "contains_value": true,
-          "name_found": true,
-          "note": "A WBRZ report of September 1, 2026 on the same BusinessWire release. It names Project Cayman, 2.88 GW natural gas plant, near the RiverPlex MegaPark."
-        }
-      ],
-      "tier": "medium",
-      "checks": [],
-      "irp": false,
-      "milestones": [
-        {
-          "status": "announced",
-          "year": "2026",
-          "period": "August",
-          "sources": [
-            "https://powermag.com/one-nuclear-signs-deal-for-2-88-gw-gas-fired-plant-large-bess-for-louisiana-data-center-campus"
-          ]
-        }
-      ],
-      "not_found": {
-        "Start year": "Searched the POWER magazine article, the WBRZ report and the Ascension Parish Council agendas and packets since January 2024; none gives a start year.",
-        "Turbine/Engine Technology": "Searched the same articles and the Ascension Parish Council files; none says whether the plant is combined cycle, simple cycle or engines.",
-        "City": "The articles place the site only near the RiverPlex MegaPark in Ascension Parish and name no town."
-      },
-      "researcher_notes": "One Nuclear Energy announced Project Cayman on August 31, 2026 as a 2.88 GW natural gas plant beside a data center campus near the RiverPlex MegaPark in Ascension Parish. The POWER magazine article says the company signed a binding letter of intent with a Louisiana landowner group for site control and plans public meetings with parishes through December 2026. No air permit, commission docket or Ascension Parish Council record naming the project was found. All 60 Ascension Parish Council meetings since January 2024, 120 agenda, packet and minutes files, were searched for Cayman, One Nuclear, power plant and generator. The only data center item is the council's November 19, 2026 vote to pause data center approvals until January 21, 2027. The point is a rough one in the parish's river corridor near the megapark, because no mapped site is public. The nearest GEM plants are Clean Hydrogen Works LA-2 about 7 km away and Geismar cogeneration about 11 km away, so this is not a duplicate. Unit 1 is the whole 2,880 MW plant because no unit count is given.",
-      "action": "Create the Project Cayman power station with one unit row at 2,880 MW, announced, owned by One Nuclear Energy.",
-      "units": [
-        {
-          "unit_name": "1",
-          "fields": {
-            "Fuel": "fossil gas: natural gas",
-            "Status": "announced",
-            "Turbine/Engine Technology": "unknown",
-            "Capacity (MW)": "2880.0"
-          },
-          "refs": {
-            "Fuel Data Source": [
-              "https://powermag.com/one-nuclear-signs-deal-for-2-88-gw-gas-fired-plant-large-bess-for-louisiana-data-center-campus"
-            ],
-            "Status Data Source": [
-              "https://powermag.com/one-nuclear-signs-deal-for-2-88-gw-gas-fired-plant-large-bess-for-louisiana-data-center-campus"
-            ],
-            "Capacity Data Source": [
-              "https://powermag.com/one-nuclear-signs-deal-for-2-88-gw-gas-fired-plant-large-bess-for-louisiana-data-center-campus"
-            ],
-            "Turbine/Engine Technology Data Source": [
-              "https://powermag.com/one-nuclear-signs-deal-for-2-88-gw-gas-fired-plant-large-bess-for-louisiana-data-center-campus"
-            ]
-          },
-          "verifications": [
-            {
-              "url": "https://powermag.com/one-nuclear-signs-deal-for-2-88-gw-gas-fired-plant-large-bess-for-louisiana-data-center-campus",
-              "ok": true,
-              "contains_value": true,
-              "name_found": true,
-              "note": "A POWER magazine article of September 2, 2026 on a One Nuclear Energy news release of August 31, 2026. It says One Nuclear signed a binding letter of intent for site control of Project Cayman, a 2.88 GW gas-fired plant with a 700 MW battery system beside a data center campus near the RiverPlex MegaPark in Ascension Parish."
-            },
-            {
-              "url": "https://www.wbrz.com/news/louisiana-natural-gas-and-battery-storage-project-planned-near-riverplex-megapark",
-              "ok": true,
-              "contains_value": true,
-              "name_found": true,
-              "note": "A WBRZ report of September 1, 2026 on the same BusinessWire release. It names Project Cayman, 2.88 GW natural gas plant, near the RiverPlex MegaPark."
-            }
-          ],
-          "milestones": [
-            {
-              "status": "announced",
-              "year": "2026",
-              "period": "August",
-              "sources": [
-                "https://powermag.com/one-nuclear-signs-deal-for-2-88-gw-gas-fired-plant-large-bess-for-louisiana-data-center-campus"
-              ]
-            }
-          ],
-          "researcher_notes": "The POWER magazine article gives the plant as a 2.88-GW gas-fired power plant, in its first paragraph. Fuel is gas because the release calls it a natural gas plant. Status is announced because the document is a letter of intent for site control and no permit or filing exists."
-        }
-      ],
-      "record_id": "us-la:new:project-cayman-power-station"
-    },
-    {
       "plant_name": "Lafayette Rork-Sellers Road power station",
       "gem_plant_id": "",
       "country": "United States",
@@ -1985,14 +1880,21 @@
         "Other Name(s)": "MISO J4110",
         "Latitude": "30.2241",
         "Longitude": "-92.0198",
-        "Location accuracy": "approximate"
+        "Location accuracy": "approximate",
+        "Notes": "Added from a MISO interconnection queue request. No source independent of the queue was found.\nMISO queue number J4110"
       },
       "refs": {
         "Location Data Source": [
-          "https://www.misoenergy.org/api/giqueue/getprojects"
+          "https://www.misoenergy.org/api/giqueue/getprojects",
+          "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+          "https://www.interconnection.fyi/project/miso-j4110",
+          "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
         ],
         "links": [
-          "https://www.misoenergy.org/api/giqueue/getprojects"
+          "https://www.misoenergy.org/api/giqueue/getprojects",
+          "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+          "https://www.interconnection.fyi/project/miso-j4110",
+          "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
         ]
       },
       "verifications": [
@@ -2002,6 +1904,24 @@
           "contains_value": true,
           "name_found": true,
           "note": "MISO interconnection queue file. Row for project J4110: Cleco Power LLC, Lafayette County, LA, fuel Gas, Combustion Turbine (Simple Cycle), 400 MW, point of interconnection Rork - Sellers Road 230.0kV, queued 2025-10-07, in service date 2030-06-30, cycle DPP-2026, status Active."
+        },
+        {
+          "url": "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+          "ok": true,
+          "contains_value": true,
+          "note": "MISO's own queue page, for people. The Download All to CSV button above the table gives every column of the queue; search the file for J4110."
+        },
+        {
+          "url": "https://www.interconnection.fyi/project/miso-j4110",
+          "ok": true,
+          "contains_value": true,
+          "note": "interconnection.fyi's copy of the MISO queue row for J4110. It is a copy, not a second source."
+        },
+        {
+          "url": "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects",
+          "ok": true,
+          "contains_value": true,
+          "note": "Wayback Machine copy saved December 24, 2026, naming J4110. The live file changes; this copy does not."
         }
       ],
       "tier": "low",
@@ -2013,7 +1933,10 @@
           "year": "2025",
           "period": "October",
           "sources": [
-            "https://www.misoenergy.org/api/giqueue/getprojects"
+            "https://www.misoenergy.org/api/giqueue/getprojects",
+            "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+            "https://www.interconnection.fyi/project/miso-j4110",
+            "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
           ]
         }
       ],
@@ -2022,8 +1945,8 @@
         "Start year": "Searched the queue row, Cleco's interim resource plan list and news; the queue gives an in-service date of June 30, 2030 but it is a study date, not a plan, so no start year is entered.",
         "Owner(s)": "Searched the MISO queue row, Cleco's releases and resource plan, the Public Service Commission docket list and news. The queue names Cleco Power only as the transmission owner of the Rork to Sellers Road line, and MISO does not publish the company that asked for the connection, so the owner is left blank."
       },
-      "researcher_notes": "A request in the MISO interconnection queue, number J4110, filed October 7, 2025, lists a new 400 MW simple cycle gas turbine in Lafayette Parish, connecting to the Rork to Sellers Road 230 kV line, with an in-service date of June 30, 2030. The queue row is the only source. It names Cleco Power as the transmission owner, not as the developer, so the plant is named for its place and the owner is blank. It is not a second unit at Lafayette Utilities System's Bonin plant: Bonin's own request, J2791, connects at the Doc Bonin 69 kV substation with Lafayette Utilities System as the owner, while J4110 connects to a Cleco line. That answers the Bonin plant check's question about J4110. It is not one of the four Cleco plan placeholder plants either; those are 665 and 230 MW units for 2033 to 2046. The point is approximate, near the Rork to Sellers Road line in Lafayette Parish.",
-      "action": "Create the plant Lafayette Rork-Sellers Road power station in Lafayette Parish with one gas turbine unit of 400 MW, status announced, owner blank.",
+      "researcher_notes": "A request in the MISO interconnection queue, number J4110, filed October 7, 2025, lists a new 400 MW simple cycle gas turbine in Lafayette Parish, connecting to the Rork to Sellers Road 230 kV line, with an in-service date of June 30, 2030. The queue row is the only source. It names Cleco Power as the transmission owner, not as the developer, so the plant is named for its place and the owner is blank. It is not a second unit at Lafayette Utilities System's Bonin plant: Bonin's own request, J2791, connects at the Doc Bonin 69 kV substation with Lafayette Utilities System as the owner, while J4110 connects to a Cleco line. That answers the Bonin plant check's question about J4110. It is not one of the four Cleco plan placeholder plants either; those are 665 and 230 MW units for 2033 to 2046. The point is approximate, near the Rork to Sellers Road line in Lafayette Parish.\n\nTo see request J4110 yourself: 1. Open https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/ 2. Click Download All to CSV, just above the table. 3. Open the file and search it for J4110. The row gives the status, queue date, in service date, county, connection point, megawatts, fuel and turbine type. When Summer MW and Winter MW show 0, the size is in the Decision Point 1 columns.\n\nSaved copies, because the live pages change:\n- MISO's queue file, saved December 24, 2026: https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects Search it for J4110.\n- The interconnection.fyi page for J4110, saved January 16, 2026: https://web.archive.org/web/20260116163929/https://www.interconnection.fyi/project/miso-j4110\n\nThe queue is the only source:\n- Request J4110 in the MISO interconnection queue is the only source for this 400 MW gas project in Lafayette County.\n- Its status was Active on December 24, 2026.",
+      "action": "Create the plant Lafayette Rork-Sellers Road power station in Lafayette Parish with one gas turbine unit of 400 MW, status announced, owner blank. Fill in the plant's Notes box with these lines, each on its own line: \"Added from a MISO interconnection queue request. No source independent of the queue was found.\", then \"MISO queue number J4110\"",
       "units": [
         {
           "unit_name": "1",
@@ -2035,16 +1958,27 @@
           },
           "refs": {
             "Fuel Data Source": [
-              "https://www.misoenergy.org/api/giqueue/getprojects"
+              "https://www.misoenergy.org/api/giqueue/getprojects",
+              "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+              "https://www.interconnection.fyi/project/miso-j4110",
+              "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
             ],
             "Status Data Source": [
-              "https://www.misoenergy.org/api/giqueue/getprojects"
+              "https://www.misoenergy.org/api/giqueue/getprojects",
+              "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+              "https://www.interconnection.fyi/project/miso-j4110",
+              "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
             ],
             "Capacity Data Source": [
-              "https://www.misoenergy.org/api/giqueue/getprojects"
+              "https://www.misoenergy.org/api/giqueue/getprojects",
+              "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+              "https://www.interconnection.fyi/project/miso-j4110",
+              "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
             ],
             "Turbine/Engine Technology Data Source": [
-              "https://www.misoenergy.org/api/giqueue/getprojects"
+              "https://www.misoenergy.org/api/giqueue/getprojects",
+              "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+              "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
             ]
           },
           "verifications": [
@@ -2054,6 +1988,24 @@
               "contains_value": true,
               "name_found": true,
               "note": "MISO interconnection queue file. Row for project J4110: Cleco Power LLC, Lafayette County, LA, fuel Gas, Combustion Turbine (Simple Cycle), 400 MW, point of interconnection Rork - Sellers Road 230.0kV, queued 2025-10-07, in service date 2030-06-30, cycle DPP-2026, status Active."
+            },
+            {
+              "url": "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+              "ok": true,
+              "contains_value": true,
+              "note": "MISO's own queue page, for people. The Download All to CSV button above the table gives every column of the queue; search the file for J4110."
+            },
+            {
+              "url": "https://www.interconnection.fyi/project/miso-j4110",
+              "ok": true,
+              "contains_value": true,
+              "note": "interconnection.fyi's copy of the MISO queue row for J4110. It is a copy, not a second source."
+            },
+            {
+              "url": "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects",
+              "ok": true,
+              "contains_value": true,
+              "note": "Wayback Machine copy saved December 24, 2026, naming J4110. The live file changes; this copy does not."
             }
           ],
           "milestones": [
@@ -2062,14 +2014,20 @@
               "year": "2025",
               "period": "October",
               "sources": [
-                "https://www.misoenergy.org/api/giqueue/getprojects"
+                "https://www.misoenergy.org/api/giqueue/getprojects",
+                "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+                "https://www.interconnection.fyi/project/miso-j4110",
+                "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
               ]
             }
           ],
           "researcher_notes": "In the MISO queue file, the row for J4110 gives summer net MW 400, fuel Gas, facility type Combustion Turbine (Simple Cycle), queue date 2025-10-07."
         }
       ],
-      "record_id": "us-la:new:lafayette-rork-sellers-road-power-station"
+      "record_id": "us-la:new:lafayette-rork-sellers-road-power-station",
+      "queue_ids": [
+        "MISO J4110"
+      ]
     }
   ]
 }

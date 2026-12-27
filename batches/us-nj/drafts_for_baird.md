@@ -9,7 +9,7 @@ Rebuilt 2026-12-10 against that morning's export. Warda added DataOne Vineland a
 ## Most important
 
 1. Three new plants. The Passaic Valley Sewerage Commission standby plant in Newark: three turbines, 84 MW, pre-construction, construction halted by a court stay. Carlls Corner (retired June 2024), a peaker GEM lacked. JVS Energy Parlin, from PJM queue request C01-1075. DataOne Vineland and Forked River were also found but Warda has since added both; see the section above for where her entries differ.
-2. Two new units from PJM requests: C01-1086 at Sewaren (1,389 MW) and C01-1495 at Linden (750 MW).
+2. Two new units from PJM requests: Sewaren 8 (1,389 MW, request C01-1086) and Linden 9 (750 MW, request C01-1495).
 3. Owners change at Newark (Hartree Partners), and at Bergen, Burlington and Kearny (Parkway Generation Operating); Sewaren goes to a Parkway company proposed as a new entity.
 4. Open database comments: Red Oak, Ocean Peaking and Bayonne each get one card. The sales were announced or approved, but no closing was found.
 5. Equinix Secaucus NY4 and NY5 (about 65 MW of diesel backup together) were not added; one card asks whether to treat them as one site. Sentinel South Brunswick is a watch item at 43.4 MW from its draft permit.

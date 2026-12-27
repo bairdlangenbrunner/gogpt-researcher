@@ -28,11 +28,11 @@ Every error is sorted into one of three kinds:
              value that is blank, a status step with no date, a replacement
              link to a unit that does not exist, a fuel or owner share problem,
              a unit named "--" on a plant with several units.
-  exception  ignored (Baird 2026-11-06): an error on a unit of another
-             tracker (coal or bioenergy) with no oil or gas fuel (the coal side
-             of a shared plant, or a coal phase before a conversion). Nobody researches these. A plant-level
-             error is never an exception, and neither is an error on a gas or
-             oil unit at a coal plant or on a coal conversion: those are fixes.
+  exception  ignored: an error on a coal or bioenergy unit, one that belongs to
+             another tracker, even when it also burns some gas or oil (Baird
+             2026-12-23). A plant-level error is never an exception, since the
+             plant has a GOGPT unit, and neither is an error on a gas or oil
+             unit at a coal plant or on the gas unit after a coal conversion.
   person     needs a click in the web UI, not research: plant-name rules,
              hydrogen data sources (hydrogen columns are never researched here),
              and any error on a unit with no fuel at all (usually a blank unit
@@ -215,13 +215,12 @@ def classify(sec, key, warning, unit, plant_fuels, undated, replaced, current):
     lands in the brief a research agent reads and in the person's list."""
     label = label_of(key)
     base = re.sub(r"\s+\d+$", "", label)            # 'Owner 2' -> 'Owner'
-    gas_or_oil = {FOSSIL_GAS, FOSSIL_LIQUIDS}
     if unit is not None and not unit[3]:
         return "person", None, []
-    if unit is not None and unit[5] != "GOGPT" and not (set(unit[3]) & gas_or_oil):
-        # a coal-only or bioenergy-only unit of another tracker: not researched here
-        # (Baird 2026-11-06 for coal). Any unit with gas or oil fuel stays a fix, even a
-        # coal unit that also burns gas or a coal-to-gas conversion.
+    if unit is not None and unit[5] != "GOGPT":
+        # a coal or bioenergy unit, which belongs to another tracker: never ours to fix, even
+        # when it burns some gas or oil too (Baird 2026-12-23). A gas unit after a coal-to-gas
+        # conversion is a GOGPT unit and stays a fix.
         return "exception", None, []
     if base == "Hydrogen":
         return "person", None, []
@@ -495,8 +494,7 @@ def errors_for(rec, errors, tasks=None):
 
 def why_exception(e):
     if e["unit_id"]:
-        return ("Ignored: this unit burns no oil or gas. It is the coal side of the "
-                "plant or a coal phase before a conversion.")
+        return "Ignored: this is a coal or bioenergy unit, which GOGPT does not track."
     return "Ignored: coal side of the plant."
 
 
@@ -510,10 +508,10 @@ def memo(scope, plants, errors, stamp):
          f"- Plants with errors: {len(flagged)}",
          f"- To fix by research: {kinds['fix']}",
          f"- To fix by hand in the web UI: {kinds['person']}",
-         f"- Ignored, coal-only units: {kinds['exception']}", ""]
+         f"- Ignored, coal and bioenergy units: {kinds['exception']}", ""]
     titles = {"fix": "To fix by research",
               "person": "To fix by hand in the web UI",
-              "exception": "Ignored: coal-only units"}
+              "exception": "Ignored: coal and bioenergy units"}
     for kind in ("fix", "person", "exception"):
         rows = [e for e in errors if e["kind"] == kind]
         if not rows:
@@ -571,7 +569,7 @@ def main():
     print(f"{scope['kind']}: {scope['name']}  plants: {len(plants)}  "
           f"with errors: {len({e['plant_id'] for e in errors})}")
     print(f"fix: {kinds['fix']}  person: {kinds['person']}  "
-          f"exception (ignored, coal or bioenergy only): {kinds['exception']}")
+          f"exception (ignored, coal or bioenergy): {kinds['exception']}")
     print(f"wrote {jpath}\nwrote {mpath}")
     if a.closeout:
         blocking = kinds["fix"] + kinds["person"]

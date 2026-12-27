@@ -423,6 +423,17 @@ Cite the live URL when it works. When the live page is gone or refuses every rou
   each of these as hard as the status. A required value you cannot find goes in \`not_found\` as
   {"field": "what you searched and where"}, never left silently blank. CHP is yes,
   no or not found, and "no" only when a dataset explicitly says so.
+- Name every new unit as the manual does (Baird 2026-12-27). Use the owner's own published unit
+  name or number when a source gives one. Otherwise use the next plain number at the plant: write
+  "2", not "Unit 2", also at a plant with coal units, and count every unit GEM already has there,
+  coal and retired units included, and every other new unit in this batch. A new plant starts with
+  unit 1. Never make up a label: not GAS1, NEW1, EXP1, RICE1, a building name, a turbine model or a
+  range such as EG1-36. A grid request number is never a unit name; it goes in queue_ids and
+  Notes. One group of engines is one unit with a plain number; its count and size go in Number Of
+  Engines and Capacity Per Engine, and the permit's own labels go in researcher_notes. When you
+  use a name that is not a plain number, add unit_name_source: one sentence naming the document
+  that uses it and where in it.
+  state_gate.py gates \`unit-names\` and \`unit-name-source\` check this.
 - Never cite gem.wiki, globalenergymonitor.org, abarrelfull, or anything that footnotes GEM.
   Wikipedia, GridInfo, plant-map sites and the Sierra Club ID sheet are for finding leads only;
   cite the document they point to.
@@ -683,7 +694,10 @@ python json.dump or your Write tool, then check it parses with
   aeroderivative set that sums to it), drive_or_storage (generator vs mechanical drive, or thermal
   vs storage, unresolved), duplicate_check (it may be a unit GEM already has; prefer a \`qa\`
   question), not_committed (a plan studies it only as an option), other_scope (another state or country),
-  unverified (nothing passed the verifier yet). A data center is not a watch case: a gas or diesel
+  unverified (nothing passed the verifier yet). In every grid operator's queue, search for another source first; interconnection.fyi repeats the queue and
+  is not one. A request with no other source is still an add at announced when it is active, at the threshold and
+  not a duplicate, whoever filed it: record \`queue_ids\`, and say in researcher_notes that the queue is the only
+  source. The review page puts a red tag on it. A data center is not a watch case: a gas or diesel
   plant at a data center, routine power or a backup engine fleet, is an add when the summed
   nameplate reaches ${THRESHOLD_MW} MW (capacity blank when unknown), with \`"checks": [39]\`.
 - \`source_log\` lists every URL you tried, including failures, with outcome verified, failed,

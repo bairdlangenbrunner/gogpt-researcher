@@ -14,7 +14,13 @@
     "mode": "update",
     "counts": {
       "records": 3
-    }
+    },
+    "edits": [
+      {
+        "date": "2026-12-24",
+        "note": "1 requests found only in a grid queue moved here from the watch list"
+      }
+    ]
   },
   "records": [
     {
@@ -414,106 +420,6 @@
       "record_id": "us-sd:new:ben-french-power-station"
     },
     {
-      "plant_name": "Astoria 345kV substation power station",
-      "gem_plant_id": "",
-      "country": "United States",
-      "fields": {
-        "State/Province": "South Dakota",
-        "Local area (taluk, county)": "Deuel",
-        "City": "Astoria",
-        "Other Name(s)": "MISO J3941",
-        "Latitude": "44.574965",
-        "Longitude": "-96.55942",
-        "Location accuracy": "approximate"
-      },
-      "refs": {
-        "Location Data Source": [
-          "https://www.misoenergy.org/api/giqueue/getprojects"
-        ],
-        "links": [
-          "https://www.misoenergy.org/api/giqueue/getprojects"
-        ]
-      },
-      "verifications": [
-        {
-          "url": "https://www.misoenergy.org/api/giqueue/getprojects",
-          "ok": true,
-          "contains_value": true,
-          "name_found": true,
-          "note": "The Midcontinent Independent System Operator queue file in JSON. The row with projectNumber J3941 reads: South Dakota, Deuel County, Gas, Combustion Turbine (Simple Cycle), 1144 MW, Active, DPP-2025 Phase 1, queue date 2025-03-26, in service 2030-05-01, point of interconnection Astoria 345kV substation."
-        }
-      ],
-      "tier": "low",
-      "checks": [],
-      "irp": false,
-      "milestones": [
-        {
-          "status": "announced",
-          "year": "2025",
-          "period": "March",
-          "sources": [
-            "https://www.misoenergy.org/api/giqueue/getprojects"
-          ]
-        }
-      ],
-      "not_found": {
-        "Owner(s)": "Searched the queue row, the Otter Tail Power ten-year plan, the South Dakota Public Utilities Commission dockets for 2025 and 2026, and news about Deuel County. The queue row names Otter Tail Power only as the transmission owner at the connection point. No source names the company that wants to build the plant.",
-        "Turbine/Engine Equipment": "The queue row gives no turbine make or model, and no other document was found."
-      },
-      "researcher_notes": "This is a large gas project that exists only as a queue request. It is new to GEM and is not the existing Astoria plant.\n\nWhat the queue says\n- Open the queue file at https://www.misoenergy.org/api/giqueue/getprojects and find projectNumber J3941. It reads Gas, Combustion Turbine (Simple Cycle), 1144 MW, Deuel County, Astoria 345kV substation, in service 2030-05-01, queued 2025-03-26.\n- The existing Astoria plant is 349 MW (GEM) and is a different request. J3400 is a separate 142.2 MW request at the same substation, which the Toronto plant's owners hold.\n\nWhat I could not find\n- No owner, developer or name. The Otter Tail Power ten-year plan filed in July 2026 says Otter Tail has no energy conversion facilities proposed under South Dakota law, so the request is probably not Otter Tail's own plant.\n- A data center developer named Applied Digital had planned a campus near Toronto in Deuel County. Reporting at https://www.newsfromthestates.com/article/one-data-center-project-unchanged-while-another-doesnt-make-sense-after-rejected-incentives says it dropped that project. No source ties J3941 to any data center.\n- The point is set at the existing Astoria plant, which is where the substation sits. Accuracy is approximate.\n\nThe unit is one simple cycle turbine row with the full 1,144 MW because the queue does not split it.",
-      "action": "Create the plant Astoria 345kV substation power station in Deuel County, South Dakota with the one unit row below, status announced. Leave the owner blank.",
-      "units": [
-        {
-          "unit_name": "1",
-          "fields": {
-            "Fuel": "fossil gas: natural gas",
-            "Status": "announced",
-            "Turbine/Engine Technology": "gas turbine",
-            "Capacity (MW)": "1144.0",
-            "Start year": "2030"
-          },
-          "refs": {
-            "Fuel Data Source": [
-              "https://www.misoenergy.org/api/giqueue/getprojects"
-            ],
-            "Status Data Source": [
-              "https://www.misoenergy.org/api/giqueue/getprojects"
-            ],
-            "Capacity Data Source": [
-              "https://www.misoenergy.org/api/giqueue/getprojects"
-            ],
-            "Turbine/Engine Technology Data Source": [
-              "https://www.misoenergy.org/api/giqueue/getprojects"
-            ],
-            "Start Year Data Source": [
-              "https://www.misoenergy.org/api/giqueue/getprojects"
-            ]
-          },
-          "verifications": [
-            {
-              "url": "https://www.misoenergy.org/api/giqueue/getprojects",
-              "ok": true,
-              "contains_value": true,
-              "name_found": true,
-              "note": "The Midcontinent Independent System Operator queue file in JSON. The row with projectNumber J3941 reads: South Dakota, Deuel County, Gas, Combustion Turbine (Simple Cycle), 1144 MW, Active, DPP-2025 Phase 1, queue date 2025-03-26, in service 2030-05-01, point of interconnection Astoria 345kV substation."
-            }
-          ],
-          "milestones": [
-            {
-              "status": "announced",
-              "year": "2025",
-              "period": "March",
-              "sources": [
-                "https://www.misoenergy.org/api/giqueue/getprojects"
-              ]
-            }
-          ],
-          "researcher_notes": "Open https://www.misoenergy.org/api/giqueue/getprojects and find projectNumber J3941. Fuel reads Gas, facility type Combustion Turbine (Simple Cycle), size 1144 MW, queue date 2025-03-26 and in service date 2030-05-01. The start year 2030 is the queue's planned in service date, not a confirmed date."
-        }
-      ],
-      "record_id": "us-sd:new:astoria-345kv-substation-power-station"
-    },
-    {
       "plant_name": "Basin Electric Brookings County power station",
       "gem_plant_id": "",
       "country": "United States",
@@ -608,6 +514,172 @@
         }
       ],
       "record_id": "us-sd:new:basin-electric-brookings-county-power-station"
+    },
+    {
+      "plant_name": "Astoria 345kV substation power station",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "South Dakota",
+        "Local area (taluk, county)": "Deuel",
+        "City": "Astoria",
+        "Other Name(s)": "MISO J3941",
+        "Latitude": "44.574965",
+        "Longitude": "-96.55942",
+        "Location accuracy": "approximate",
+        "Notes": "Added from a MISO interconnection queue request. No source independent of the queue was found.\nMISO queue number J3941"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://www.misoenergy.org/api/giqueue/getprojects",
+          "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+          "https://www.interconnection.fyi/project/miso-j3941",
+          "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
+        ],
+        "links": [
+          "https://www.misoenergy.org/api/giqueue/getprojects",
+          "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+          "https://www.interconnection.fyi/project/miso-j3941",
+          "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.misoenergy.org/api/giqueue/getprojects",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The Midcontinent Independent System Operator queue file in JSON. The row with projectNumber J3941 reads: South Dakota, Deuel County, Gas, Combustion Turbine (Simple Cycle), 1144 MW, Active, DPP-2025 Phase 1, queue date 2025-03-26, in service 2030-05-01, point of interconnection Astoria 345kV substation."
+        },
+        {
+          "url": "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+          "ok": true,
+          "contains_value": true,
+          "note": "MISO's own queue page, for people. The Download All to CSV button above the table gives every column of the queue; search the file for J3941."
+        },
+        {
+          "url": "https://www.interconnection.fyi/project/miso-j3941",
+          "ok": true,
+          "contains_value": true,
+          "note": "interconnection.fyi's copy of the MISO queue row for J3941. It is a copy, not a second source."
+        },
+        {
+          "url": "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects",
+          "ok": true,
+          "contains_value": true,
+          "note": "Wayback Machine copy saved December 24, 2026, naming J3941. The live file changes; this copy does not."
+        }
+      ],
+      "tier": "low",
+      "checks": [],
+      "irp": false,
+      "milestones": [
+        {
+          "status": "announced",
+          "year": "2025",
+          "period": "March",
+          "sources": [
+            "https://www.misoenergy.org/api/giqueue/getprojects",
+            "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+            "https://www.interconnection.fyi/project/miso-j3941",
+            "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
+          ]
+        }
+      ],
+      "not_found": {
+        "Owner(s)": "Searched the queue row, the Otter Tail Power ten-year plan, the South Dakota Public Utilities Commission dockets for 2025 and 2026, and news about Deuel County. The queue row names Otter Tail Power only as the transmission owner at the connection point. No source names the company that wants to build the plant.",
+        "Turbine/Engine Equipment": "The queue row gives no turbine make or model, and no other document was found."
+      },
+      "researcher_notes": "This is a large gas project that exists only as a queue request. It is new to GEM and is not the existing Astoria plant.\n\nWhat the queue says\n- Open the queue file at https://www.misoenergy.org/api/giqueue/getprojects and find projectNumber J3941. It reads Gas, Combustion Turbine (Simple Cycle), 1144 MW, Deuel County, Astoria 345kV substation, in service 2030-05-01, queued 2025-03-26.\n- The existing Astoria plant is 349 MW (GEM) and is a different request. J3400 is a separate 142.2 MW request at the same substation, which the Toronto plant's owners hold.\n\nWhat I could not find\n- No owner, developer or name. The Otter Tail Power ten-year plan filed in July 2026 says Otter Tail has no energy conversion facilities proposed under South Dakota law, so the request is probably not Otter Tail's own plant.\n- A data center developer named Applied Digital had planned a campus near Toronto in Deuel County. Reporting at https://www.newsfromthestates.com/article/one-data-center-project-unchanged-while-another-doesnt-make-sense-after-rejected-incentives says it dropped that project. No source ties J3941 to any data center.\n- The point is set at the existing Astoria plant, which is where the substation sits. Accuracy is approximate.\n\nThe unit is one simple cycle turbine row with the full 1,144 MW because the queue does not split it.\n\nTo see request J3941 yourself: 1. Open https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/ 2. Click Download All to CSV, just above the table. 3. Open the file and search it for J3941. The row gives the status, queue date, in service date, county, connection point, megawatts, fuel and turbine type. When Summer MW and Winter MW show 0, the size is in the Decision Point 1 columns.\n\nSaved copies, because the live pages change:\n- MISO's queue file, saved December 24, 2026: https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects Search it for J3941.\n- The interconnection.fyi page for J3941, saved July 16, 2025: https://web.archive.org/web/20250716013154/https://www.interconnection.fyi/project/miso-j3941\n\nThe queue is the only source:\n- Request J3941 in the MISO interconnection queue is the only source for this 1,144 MW gas project in Deuel County.\n- Its status was Active on December 24, 2026.",
+      "action": "Create the plant Astoria 345kV substation power station in Deuel County, South Dakota with the one unit row below, status announced. Leave the owner blank. Fill in the plant's Notes box with these lines, each on its own line: \"Added from a MISO interconnection queue request. No source independent of the queue was found.\", then \"MISO queue number J3941\"",
+      "units": [
+        {
+          "unit_name": "1",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "announced",
+            "Turbine/Engine Technology": "gas turbine",
+            "Capacity (MW)": "1144.0",
+            "Start year": "2030"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://www.misoenergy.org/api/giqueue/getprojects",
+              "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+              "https://www.interconnection.fyi/project/miso-j3941",
+              "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
+            ],
+            "Status Data Source": [
+              "https://www.misoenergy.org/api/giqueue/getprojects",
+              "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+              "https://www.interconnection.fyi/project/miso-j3941",
+              "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
+            ],
+            "Capacity Data Source": [
+              "https://www.misoenergy.org/api/giqueue/getprojects",
+              "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+              "https://www.interconnection.fyi/project/miso-j3941",
+              "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://www.misoenergy.org/api/giqueue/getprojects",
+              "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+              "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
+            ],
+            "Start Year Data Source": [
+              "https://www.misoenergy.org/api/giqueue/getprojects",
+              "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+              "https://www.interconnection.fyi/project/miso-j3941",
+              "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://www.misoenergy.org/api/giqueue/getprojects",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "The Midcontinent Independent System Operator queue file in JSON. The row with projectNumber J3941 reads: South Dakota, Deuel County, Gas, Combustion Turbine (Simple Cycle), 1144 MW, Active, DPP-2025 Phase 1, queue date 2025-03-26, in service 2030-05-01, point of interconnection Astoria 345kV substation."
+            },
+            {
+              "url": "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+              "ok": true,
+              "contains_value": true,
+              "note": "MISO's own queue page, for people. The Download All to CSV button above the table gives every column of the queue; search the file for J3941."
+            },
+            {
+              "url": "https://www.interconnection.fyi/project/miso-j3941",
+              "ok": true,
+              "contains_value": true,
+              "note": "interconnection.fyi's copy of the MISO queue row for J3941. It is a copy, not a second source."
+            },
+            {
+              "url": "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects",
+              "ok": true,
+              "contains_value": true,
+              "note": "Wayback Machine copy saved December 24, 2026, naming J3941. The live file changes; this copy does not."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "announced",
+              "year": "2025",
+              "period": "March",
+              "sources": [
+                "https://www.misoenergy.org/api/giqueue/getprojects",
+                "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+                "https://www.interconnection.fyi/project/miso-j3941",
+                "https://web.archive.org/web/20261224151827/https://www.misoenergy.org/api/giqueue/getprojects"
+              ]
+            }
+          ],
+          "researcher_notes": "Open https://www.misoenergy.org/api/giqueue/getprojects and find projectNumber J3941. Fuel reads Gas, facility type Combustion Turbine (Simple Cycle), size 1144 MW, queue date 2025-03-26 and in service date 2030-05-01. The start year 2030 is the queue's planned in service date, not a confirmed date."
+        }
+      ],
+      "record_id": "us-sd:new:astoria-345kv-substation-power-station",
+      "queue_ids": [
+        "MISO J3941"
+      ]
     }
   ]
 }

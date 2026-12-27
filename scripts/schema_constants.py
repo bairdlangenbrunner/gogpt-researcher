@@ -261,13 +261,13 @@ def milestone_rows(rec):
 # prior-approval docket or a signed interconnection agreement is
 # `pre-construction`. Start year, owner, turbine model and exact coordinates
 # never hold an add back; they stay blank with a note saying what was not
-# found. The live database already holds queue-only entries this way (18 US
-# units whose only status source is an ERCOT, MISO, SPP or PJM document,
-# counted 2026-10-23). A gas-fired data center plant is added like any other
+# found. A gas-fired data center plant is added like any other
 # project, and a backup or emergency engine fleet at a data center is a plant
 # at its summed nameplate (Baird 2026-10-27; the old data_center_hold case is
-# gone). A watch item (monitor, new_to_tracker or lead_for) is
-# only for the seven cases below, and names its case in `watch_case`; state_gate.py
+# gone). A request in any grid operator's queue is enough on its own when it is
+# active, at the threshold and no duplicate, whoever filed it; the review page
+# puts a red tag on it (Baird 2026-12-24). A watch item (monitor, new_to_tracker or lead_for) is
+# only for the cases below, and names its case in `watch_case`; state_gate.py
 # gate `watch-case` (advisory) flags a watch item that names none or whose
 # case the record's own values contradict.
 WATCH_CASES = {
@@ -284,3 +284,8 @@ WATCH_CASES = {
                    "handoff",
     "unverified": "no source has passed the verifier yet; a lead for the next batch",
 }
+# Queue requests moved to the watch list on 2026-12-24, before a request alone became
+# enough. Baird moved them back to adds in every state on 2026-12-25, except six Texas
+# requests with no identifiable company, which stay on watch. They carry the add they would become
+# in `proposed_add`. Never used for new work.
+HELD_QUEUE_CASE = "grid_queue_only"

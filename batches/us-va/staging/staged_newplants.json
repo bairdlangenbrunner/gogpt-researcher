@@ -14,7 +14,17 @@
     "mode": "update",
     "counts": {
       "records": 109
-    }
+    },
+    "edits": [
+      {
+        "date": "2026-12-24",
+        "note": "grid queue requests with a known developer added"
+      },
+      {
+        "date": "2026-12-24",
+        "note": "1 requests found only in a grid queue moved here from the watch list"
+      }
+    ]
   },
   "records": [
     {
@@ -958,262 +968,6 @@
         }
       ],
       "record_id": "us-va:new:tallmadge-power-station"
-    },
-    {
-      "plant_name": "Stack Danville power station",
-      "gem_plant_id": "",
-      "country": "United States",
-      "fields": {
-        "State/Province": "Virginia",
-        "Local area (taluk, county)": "Henry",
-        "City": "",
-        "Owner(s)": "STACK Danville Gen Power 4, LLC [100%]"
-      },
-      "refs": {
-        "Location Data Source": [
-          "https://www.interconnection.fyi/project/pjm-c01-1931"
-        ],
-        "Owners Data Source": [
-          "https://www.interconnection.fyi/project/pjm-c01-1931"
-        ]
-      },
-      "verifications": [
-        {
-          "url": "https://www.interconnection.fyi/project/pjm-c01-1931",
-          "ok": true,
-          "contains_value": true,
-          "name_found": true,
-          "note": "interconnection.fyi page for PJM C01-1931: STACK Danville Gen Power 4, 520 MW gas, active, Henry County. A lead site, so the value is marked as needing a second source."
-        },
-        {
-          "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
-          "ok": true,
-          "contains_value": false,
-          "name_found": true,
-          "note": "PJM cycle queue list; C01-1931 row read from the open XML, the page itself is script-built."
-        }
-      ],
-      "tier": "low",
-      "checks": [],
-      "irp": false,
-      "milestones": [
-        {
-          "status": "announced",
-          "year": "2026",
-          "period": "April",
-          "sources": [
-            "https://www.interconnection.fyi/project/pjm-c01-1931"
-          ]
-        }
-      ],
-      "not_found": {
-        "Start year": "the queue row gives a requested in-service date only; no permit or order was found for a firm date.",
-        "Turbine/Engine Technology": "searched PJM rows, interconnection.fyi, web news; no source gives it",
-        "City and exact point": "only the Axton 765 kV substation area (Henry County) is named",
-        "Latitude": "searched; only the substation name is known, a person should place the point at the substation",
-        "Longitude": "searched; only the substation name is known, a person should place the point at the substation",
-        "Location accuracy": "searched; only the substation name is known, a person should place the point at the substation"
-      },
-      "researcher_notes": "PJM cycle queue row C01-1931: Henry County, natural gas, 520 MW capacity and energy, AXTON 765 kV, developer STACK Danville Gen Power 4, LLC, Active, phase C01 Phase 1, queued 2026-04-27. The same developer filed C01-1714 (Gen Power 3, 520 MW) which is withdrawn, so only one 520 MW unit is counted. interconnection.fyi (a lead site) also lists C01-2109 (Gen Power 1, 650 MW gas, withdrawn) and a battery C01-2108. No DEQ permit, county record or press story was found for a gas plant in Henry County, so the technology is not known and the point is the Axton area only. Entity search found no entity named STACK Danville.",
-      "action": "Create the plant with the unit rows below.",
-      "units": [
-        {
-          "unit_name": "Unit 1",
-          "fields": {
-            "Fuel": "fossil gas: natural gas",
-            "Status": "announced",
-            "Turbine/Engine Technology": "unknown",
-            "Capacity (MW)": "520.0"
-          },
-          "refs": {
-            "Fuel Data Source": [
-              "https://www.interconnection.fyi/project/pjm-c01-1931"
-            ],
-            "Status Data Source": [
-              "https://www.interconnection.fyi/project/pjm-c01-1931"
-            ],
-            "Capacity Data Source": [
-              "https://www.interconnection.fyi/project/pjm-c01-1931"
-            ]
-          },
-          "verifications": [
-            {
-              "url": "https://www.interconnection.fyi/project/pjm-c01-1931",
-              "ok": true,
-              "contains_value": true,
-              "name_found": true,
-              "note": "interconnection.fyi page for PJM C01-1931: STACK Danville Gen Power 4, 520 MW gas, active, Henry County. A lead site, so the value is marked as needing a second source."
-            }
-          ],
-          "milestones": [
-            {
-              "status": "announced",
-              "year": "2026",
-              "period": "April",
-              "sources": [
-                "https://www.interconnection.fyi/project/pjm-c01-1931"
-              ]
-            }
-          ],
-          "researcher_notes": "interconnection.fyi page for PJM C01-1931: STACK Danville Gen Power 4, 520 MW gas, active, Henry County. A lead site, so the value is marked as needing a second source."
-        }
-      ],
-      "record_id": "us-va:new:stack-danville-power-station"
-    },
-    {
-      "plant_name": "Excursion Generating Station",
-      "gem_plant_id": "",
-      "country": "United States",
-      "fields": {
-        "State/Province": "Virginia",
-        "Local area (taluk, county)": "Fluvanna",
-        "City": "",
-        "Owner(s)": "Excursion Generating I, LLC [50%], Excursion Generating II, LLC [50%]"
-      },
-      "refs": {
-        "Location Data Source": [
-          "https://www.interconnection.fyi/project/pjm-c01-2125"
-        ],
-        "Owners Data Source": [
-          "https://www.interconnection.fyi/project/pjm-c01-2125"
-        ]
-      },
-      "verifications": [
-        {
-          "url": "https://www.interconnection.fyi/project/pjm-c01-2124",
-          "ok": true,
-          "contains_value": true,
-          "name_found": true,
-          "note": "interconnection.fyi page for PJM C01-2124: Excursion Generating I, 800 MW gas, Bremo 230 kV (lead site)."
-        },
-        {
-          "url": "https://www.interconnection.fyi/project/pjm-c01-2125",
-          "ok": true,
-          "contains_value": true,
-          "name_found": true,
-          "note": "interconnection.fyi page for PJM C01-2125: Excursion Generating II, Bremo 230 kV (lead site)."
-        },
-        {
-          "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
-          "ok": true,
-          "contains_value": false,
-          "name_found": true,
-          "note": "PJM cycle queue list; rows read from the open XML, the page itself is script-built."
-        }
-      ],
-      "tier": "low",
-      "checks": [],
-      "irp": false,
-      "milestones": [
-        {
-          "status": "announced",
-          "year": "2026",
-          "period": "April",
-          "sources": [
-            "https://www.interconnection.fyi/project/pjm-c01-2124"
-          ]
-        }
-      ],
-      "not_found": {
-        "Start year": "the queue row gives a requested in-service date only; no permit or order was found for a firm date.",
-        "Turbine/Engine Technology": "searched PJM rows, interconnection.fyi, SCC and DEQ pages; no source",
-        "City and exact point": "only the Bremo 230 kV substation area is named",
-        "Latitude": "searched; only the substation name is known, a person should place the point at the substation",
-        "Longitude": "searched; only the substation name is known, a person should place the point at the substation",
-        "Location accuracy": "searched; only the substation name is known, a person should place the point at the substation"
-      },
-      "researcher_notes": "PJM cycle queue rows C01-2124 and C01-2125: Fluvanna County, natural gas, 780 MW capacity and 800 MW energy each, Bremo 230 kV, developers Excursion Generating I, LLC and Excursion Generating II, LLC, Active, queued 2026-04-27. interconnection.fyi (a lead site) shows C01-2124 with a proposed completion of March 31, 2033. The companies and point of interconnection differ from Expedition Generating Station (Cunningham 500 kV, rows AH1-712, AH1-723), a neighbor project at the same Tenaska site. No State Corporation Commission, DEQ or county document was found naming Excursion, so the site is the Bremo substation area, Fluvanna County. Tenaska is an existing entity but no source ties Excursion to it, so the owners are the two project companies. Technology not known.",
-      "action": "Create the plant with the unit rows below.",
-      "units": [
-        {
-          "unit_name": "Unit 1",
-          "fields": {
-            "Fuel": "fossil gas: natural gas",
-            "Status": "announced",
-            "Turbine/Engine Technology": "unknown",
-            "Capacity (MW)": "780.0"
-          },
-          "refs": {
-            "Fuel Data Source": [
-              "https://www.interconnection.fyi/project/pjm-c01-2124"
-            ],
-            "Status Data Source": [
-              "https://www.interconnection.fyi/project/pjm-c01-2124"
-            ],
-            "Capacity Data Source": [
-              "https://www.interconnection.fyi/project/pjm-c01-2124"
-            ]
-          },
-          "verifications": [
-            {
-              "url": "https://www.interconnection.fyi/project/pjm-c01-2124",
-              "ok": true,
-              "contains_value": true,
-              "name_found": true,
-              "note": "interconnection.fyi page for PJM C01-2124: Excursion Generating I, 800 MW gas, Bremo 230 kV (lead site)."
-            }
-          ],
-          "milestones": [
-            {
-              "status": "announced",
-              "year": "2026",
-              "period": "April",
-              "sources": [
-                "https://www.interconnection.fyi/project/pjm-c01-2124"
-              ]
-            }
-          ],
-          "researcher_notes": "interconnection.fyi page for PJM C01-2124: Excursion Generating I, 800 MW gas, Bremo 230 kV (lead site)."
-        },
-        {
-          "unit_name": "Unit 2",
-          "fields": {
-            "Fuel": "fossil gas: natural gas",
-            "Status": "announced",
-            "Turbine/Engine Technology": "unknown",
-            "Capacity (MW)": "780.0"
-          },
-          "refs": {
-            "Fuel Data Source": [
-              "https://www.interconnection.fyi/project/pjm-c01-2125"
-            ],
-            "Status Data Source": [
-              "https://www.interconnection.fyi/project/pjm-c01-2125"
-            ],
-            "Capacity Data Source": [
-              "https://www.interconnection.fyi/project/pjm-c01-2125"
-            ]
-          },
-          "verifications": [
-            {
-              "url": "https://www.interconnection.fyi/project/pjm-c01-2125",
-              "ok": true,
-              "contains_value": true,
-              "name_found": true,
-              "note": "interconnection.fyi page for PJM C01-2125: Excursion Generating II, Bremo 230 kV (lead site)."
-            },
-            {
-              "url": "https://www.interconnection.fyi/project/pjm-c01-2124",
-              "ok": true,
-              "contains_value": true,
-              "name_found": true,
-              "note": "interconnection.fyi page for PJM C01-2124: Excursion Generating I, 800 MW gas, Bremo 230 kV (lead site)."
-            }
-          ],
-          "milestones": [
-            {
-              "status": "announced",
-              "year": "2026",
-              "period": "April",
-              "sources": [
-                "https://www.interconnection.fyi/project/pjm-c01-2124"
-              ]
-            }
-          ],
-          "researcher_notes": "interconnection.fyi page for PJM C01-2125: Excursion Generating II, Bremo 230 kV (lead site). interconnection.fyi page for PJM C01-2124: Excursion Generating I, 800 MW gas, Bremo 230 kV (lead site)."
-        }
-      ],
-      "record_id": "us-va:new:excursion-generating-station"
     },
     {
       "plant_name": "Digital Dulles power station",
@@ -26769,6 +26523,282 @@
         }
       ],
       "record_id": "us-va:new:mamac-tech-campus-one-data-center-power-station"
+    },
+    {
+      "plant_name": "Stack Danville power station",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Virginia",
+        "Local area (taluk, county)": "Henry",
+        "Owner(s)": "STACK Danville Gen Power 4, LLC [100%]",
+        "Latitude": "36.65958",
+        "Longitude": "-79.71198",
+        "Location accuracy": "approximate",
+        "Notes": "Added from a PJM interconnection queue request. No source independent of the queue was found.\nPJM queue number C01-1931"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-1931"
+        ],
+        "Owners Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-1931"
+        ],
+        "links": [
+          "https://www.interconnection.fyi/project/pjm-c01-1931"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.interconnection.fyi/project/pjm-c01-1931",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "interconnection.fyi page for PJM C01-1931: STACK Danville Gen Power 4, 520 MW gas, active, Henry County. A lead site, so the value is marked as needing a second source."
+        },
+        {
+          "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+          "ok": true,
+          "contains_value": false,
+          "name_found": true,
+          "note": "PJM cycle queue list; C01-1931 row read from the open XML, the page itself is script-built."
+        }
+      ],
+      "tier": "low",
+      "checks": [],
+      "irp": false,
+      "milestones": [
+        {
+          "status": "announced",
+          "year": "2026",
+          "period": "April",
+          "sources": [
+            "https://www.interconnection.fyi/project/pjm-c01-1931"
+          ]
+        }
+      ],
+      "not_found": {
+        "Start year": "the queue row gives a requested in-service date only; no permit or order was found for a firm date.",
+        "Turbine/Engine Technology": "searched PJM rows, interconnection.fyi, web news; no source gives it",
+        "City": "No source names a town or township. The queue gives the county and the grid connection point only."
+      },
+      "researcher_notes": "A proposed 520 MW gas plant in Henry County, from PJM interconnection request C01-1931. The queue is the only source found for it.\n\nWhat the queue says:\n- Request C01-1931: natural gas, developer STACK Danville Gen Power 4, LLC, Active on December 24, 2026. https://www.interconnection.fyi/project/pjm-c01-1931\n\nWhat else was found:\n- STACK plans a large data center campus in neighboring Pittsylvania County, according to a Cardinal News story of October 20, 2026. That story does not name this gas plant. https://cardinalnews.org/2026/10/20/pittsylvania-countys-stack-data-center-project-to-include-21-buildings-use-up-to-3000-megawatts-of-power-and-7-million-gallons-a-day-of-water/\n- The same developer's earlier request for 520 MW, C01-1714, is withdrawn, so only one unit is counted.\n- No state air permit or county record for a gas plant in Henry County was found.\n- The point is the community of Axton, where the grid connection is. It is not the site.\n\nApproximate point, not a confirmed site: https://www.google.com/maps/search/?api=1&query=36.65958,-79.71198\n\nCheck next time whether the request is still active. If it is withdrawn and nothing else supports the project, change the status.",
+      "action": "Create the plant Stack Danville power station with the unit row below as announced. Fill in the plant's Notes box with these lines, each on its own line: \"Added from a PJM interconnection queue request. No source independent of the queue was found.\", then \"PJM queue number C01-1931\"",
+      "units": [
+        {
+          "unit_name": "1",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "announced",
+            "Turbine/Engine Technology": "unknown",
+            "Capacity (MW)": "520.0"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://www.interconnection.fyi/project/pjm-c01-1931"
+            ],
+            "Status Data Source": [
+              "https://www.interconnection.fyi/project/pjm-c01-1931"
+            ],
+            "Capacity Data Source": [
+              "https://www.interconnection.fyi/project/pjm-c01-1931"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://www.interconnection.fyi/project/pjm-c01-1931"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://www.interconnection.fyi/project/pjm-c01-1931",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "interconnection.fyi page for PJM C01-1931: STACK Danville Gen Power 4, 520 MW gas, active, Henry County. A lead site, so the value is marked as needing a second source."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "announced",
+              "year": "2026",
+              "period": "April",
+              "sources": [
+                "https://www.interconnection.fyi/project/pjm-c01-1931"
+              ]
+            }
+          ],
+          "researcher_notes": "Unit 1 is PJM request C01-1931. The top of the queue page gives the fuel as natural gas, the size as 520 MW, the developer and the status, which was Active on December 24, 2026. https://www.interconnection.fyi/project/pjm-c01-1931",
+          "not_found": {
+            "Turbine/Engine Technology": "Read the PJM queue page, which gives fuel, size and connection point but no design. A web search for the developer and the connection point found no page that names one.",
+            "Start year": "The queue page gives only a proposed in-service date. No permit, filing or company statement gives a start year."
+          }
+        }
+      ],
+      "record_id": "us-va:new:stack-danville-power-station",
+      "queue_ids": [
+        "PJM C01-1931"
+      ],
+      "developer_known": true,
+      "queue_only": true
+    },
+    {
+      "plant_name": "Excursion Generating Station",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Virginia",
+        "Local area (taluk, county)": "Fluvanna",
+        "City": "",
+        "Owner(s)": "Excursion Generating I, LLC [50%], Excursion Generating II, LLC [50%]",
+        "Notes": "Added from a PJM interconnection queue request. No source independent of the queue was found.\nPJM queue number C01-2124\nPJM queue number C01-2125"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-2125"
+        ],
+        "Owners Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-2125"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.interconnection.fyi/project/pjm-c01-2124",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "interconnection.fyi page for PJM C01-2124: Excursion Generating I, 800 MW gas, Bremo 230 kV (lead site)."
+        },
+        {
+          "url": "https://www.interconnection.fyi/project/pjm-c01-2125",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "interconnection.fyi page for PJM C01-2125: Excursion Generating II, Bremo 230 kV (lead site)."
+        },
+        {
+          "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+          "ok": true,
+          "contains_value": false,
+          "name_found": true,
+          "note": "PJM cycle queue list; rows read from the open XML, the page itself is script-built."
+        }
+      ],
+      "tier": "low",
+      "checks": [],
+      "irp": false,
+      "milestones": [
+        {
+          "status": "announced",
+          "year": "2026",
+          "period": "April",
+          "sources": [
+            "https://www.interconnection.fyi/project/pjm-c01-2124"
+          ]
+        }
+      ],
+      "not_found": {
+        "Start year": "the queue row gives a requested in-service date only; no permit or order was found for a firm date.",
+        "Turbine/Engine Technology": "searched PJM rows, interconnection.fyi, SCC and DEQ pages; no source",
+        "City and exact point": "only the Bremo 230 kV substation area is named",
+        "Latitude": "searched; only the substation name is known, a person should place the point at the substation",
+        "Longitude": "searched; only the substation name is known, a person should place the point at the substation",
+        "Location accuracy": "searched; only the substation name is known, a person should place the point at the substation"
+      },
+      "researcher_notes": "PJM cycle queue rows C01-2124 and C01-2125: Fluvanna County, natural gas, 780 MW capacity and 800 MW energy each, Bremo 230 kV, developers Excursion Generating I, LLC and Excursion Generating II, LLC, Active, queued 2026-04-27. interconnection.fyi (a lead site) shows C01-2124 with a proposed completion of March 31, 2033. The companies and point of interconnection differ from Expedition Generating Station (Cunningham 500 kV, rows AH1-712, AH1-723), a neighbor project at the same Tenaska site. No State Corporation Commission, DEQ or county document was found naming Excursion, so the site is the Bremo substation area, Fluvanna County. Tenaska is an existing entity but no source ties Excursion to it, so the owners are the two project companies. Technology not known.\n\nThe queue is the only source:\n- Requests C01-2124 and C01-2125 in the PJM interconnection queue are the only source for this 1,560 MW gas project in Fluvanna County.\n- Their status was Active on December 24, 2026.",
+      "action": "Create the plant with the unit rows below. Fill in the plant's Notes box with these lines, each on its own line: \"Added from a PJM interconnection queue request. No source independent of the queue was found.\", then \"PJM queue number C01-2124\", then \"PJM queue number C01-2125\"",
+      "units": [
+        {
+          "unit_name": "Unit 1",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "announced",
+            "Turbine/Engine Technology": "unknown",
+            "Capacity (MW)": "780.0"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://www.interconnection.fyi/project/pjm-c01-2124"
+            ],
+            "Status Data Source": [
+              "https://www.interconnection.fyi/project/pjm-c01-2124"
+            ],
+            "Capacity Data Source": [
+              "https://www.interconnection.fyi/project/pjm-c01-2124"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://www.interconnection.fyi/project/pjm-c01-2124",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "interconnection.fyi page for PJM C01-2124: Excursion Generating I, 800 MW gas, Bremo 230 kV (lead site)."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "announced",
+              "year": "2026",
+              "period": "April",
+              "sources": [
+                "https://www.interconnection.fyi/project/pjm-c01-2124"
+              ]
+            }
+          ],
+          "researcher_notes": "interconnection.fyi page for PJM C01-2124: Excursion Generating I, 800 MW gas, Bremo 230 kV (lead site)."
+        },
+        {
+          "unit_name": "Unit 2",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "announced",
+            "Turbine/Engine Technology": "unknown",
+            "Capacity (MW)": "780.0"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://www.interconnection.fyi/project/pjm-c01-2125"
+            ],
+            "Status Data Source": [
+              "https://www.interconnection.fyi/project/pjm-c01-2125"
+            ],
+            "Capacity Data Source": [
+              "https://www.interconnection.fyi/project/pjm-c01-2125"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://www.interconnection.fyi/project/pjm-c01-2125",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "interconnection.fyi page for PJM C01-2125: Excursion Generating II, Bremo 230 kV (lead site)."
+            },
+            {
+              "url": "https://www.interconnection.fyi/project/pjm-c01-2124",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "interconnection.fyi page for PJM C01-2124: Excursion Generating I, 800 MW gas, Bremo 230 kV (lead site)."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "announced",
+              "year": "2026",
+              "period": "April",
+              "sources": [
+                "https://www.interconnection.fyi/project/pjm-c01-2124"
+              ]
+            }
+          ],
+          "researcher_notes": "interconnection.fyi page for PJM C01-2125: Excursion Generating II, Bremo 230 kV (lead site). interconnection.fyi page for PJM C01-2124: Excursion Generating I, 800 MW gas, Bremo 230 kV (lead site)."
+        }
+      ],
+      "record_id": "us-va:new:excursion-generating-station",
+      "queue_ids": [
+        "PJM C01-2124",
+        "PJM C01-2125"
+      ]
     }
   ]
 }

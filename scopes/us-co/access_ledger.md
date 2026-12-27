@@ -1,6 +1,6 @@
 # Access ledger: us-co
 
-Written 2026-12-10 14:15:19. 17 sources are on the scope's list. 17 opened, 3 opened only in part, 7 could not be opened (7 of those still lack a route). 3 other cited pages load.
+Written 2026-12-24 23:25:19. 17 sources are on the scope's list. 17 opened, 3 opened only in part, 7 could not be opened (7 of those still lack a route). 3 other cited pages load.
 
 ## Opened
 

@@ -160,6 +160,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from build_review_package import (_split_urls, additive_value, note_id_lines, entity_to_create, inline_value,  # noqa: E402
                                   ref_col_for, validated_tier, value_cols_for)
 from geo import MAPS_URL, distance_m, fmt5, parse_coord, pin_is_source, pin_link, pin_point, valid_point  # noqa: E402
+import miso_queue  # noqa: E402
 from paths import gogpt_scoped_csv  # noqa: E402
 from schema_constants import (ADDITIVE_TEXT_COLUMNS, EVIDENCE_KEY, IDENTITY_COLUMNS, INLINE_SOURCE_COLUMNS,  # noqa: E402
                               LOCATION_METHODS, RESEARCH_FIELDS, is_data_source_column,
@@ -1468,6 +1469,8 @@ class Assembler:
             lane, item = self.confirmed_or_lead("newplants", dict(item))
             rec = self.passthrough(self.tag, item.get("plant_name") or wide, lane, item, i)
             rec["gem_plant_id"] = ""
+            if lane == "newplants":
+                miso_queue.apply(rec)       # queue number and provenance in Notes, the readable queue pages (Baird 2026-12-24)
             self.lanes[lane].append(rec)
         for i, item in enumerate(st.get("newunits") or []):
             pid = ws(item.get("gem_plant_id"))

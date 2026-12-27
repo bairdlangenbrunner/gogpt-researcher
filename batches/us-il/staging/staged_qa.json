@@ -566,7 +566,7 @@
   {
    "gem_unit_id": "G100000403786",
    "concern_type": "Owner(s)",
-   "recommendation": "Keep Zion Energy LLC as owner at 100 percent, and look up Constellation Energy Generation LLC in the entity system as the parent.",
+   "recommendation": "Keep Zion Energy LLC as owner at 100 percent, and set Constellation Energy Generation LLC (entity 100001010043) as its parent.",
    "refs": {
     "links": [
      "https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/zion-ct1-ct2-ct3-deactivation-notice.pdf"
@@ -577,11 +577,11 @@
    "country": "United States",
    "unit_name": "CTG1",
    "fields": {},
-   "researcher_notes": "Constellation's June 2026 letter to PJM says Constellation Energy Generation, LLC is the upstream owner of Zion Energy LLC, which owns and operates the plant. The EIA table for August 2026 still lists Zion Energy LLC as the owner. So the owning entity did not change. Only the parent changed after the Calpine purchase closed on January 7, 2026. The parent is a computed field, so I did not report it as a value. The entity lookup found no entity named Constellation Energy or Constellation Energy Generation in the local export, so the parent entity may need to be checked in the entity system.",
+   "researcher_notes": "Constellation's June 2026 letter to PJM says Constellation Energy Generation, LLC is the upstream owner of Zion Energy LLC, which owns and operates the plant. The EIA table for August 2026 still lists Zion Energy LLC as the owner. So the owning entity did not change. Only the parent changed after the Calpine purchase closed on January 7, 2026. The parent is a computed field, so I did not report it as a value. GEM has Constellation Energy Generation LLC as entity 100001010043, and its parent there is Constellation Energy Corp.",
    "record_id": "L100000402389:G100000403786:qa-owner-s-2",
    "recommendation_raw": "Keep Zion Energy LLC as owner at 100 percent. Consider adding Constellation Energy Generation LLC as the parent.",
    "question": "Should Constellation Energy Generation LLC be added as the parent of Zion Energy LLC?",
-   "finding": "Constellation's June 2026 letter to PJM says Constellation Energy Generation, LLC is the upstream owner of Zion Energy LLC. EIA still lists Zion Energy LLC as the owner, so the owning entity did not change. No entity named Constellation Energy or Constellation Energy Generation was found in the local export."
+   "finding": "Constellation's June 2026 letter to PJM says Constellation Energy Generation, LLC is the upstream owner of Zion Energy LLC. EIA still lists Zion Energy LLC as the owner, so the owning entity did not change. GEM has Constellation Energy Generation LLC as entity 100001010043."
   },
   {
    "gem_unit_id": "G100001017993",
@@ -855,8 +855,10 @@
    "refs": {
     "links": [
      "https://www.misoenergy.org/api/giqueue/getprojects",
+     "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
      "https://cdn.misoenergy.org/20260903%20CSPM%20Item%2004b%20Illinois779204.pdf",
-     "https://webapps.illinois.gov/EPA/WebSiteApi/api/PublicNotices/GetAirPermitDocument/10283"
+     "https://webapps.illinois.gov/EPA/WebSiteApi/api/PublicNotices/GetAirPermitDocument/10283",
+     "https://www.interconnection.fyi/project/miso-j1839"
     ]
    },
    "gem_plant_id": "L100000407695",
@@ -889,6 +891,18 @@
      "contains_value": true,
      "name_found": true,
      "note": "Broadwing project summary: 452 MW gross, about 418 MW net at 102 F and 467 MW at 18 F, power not sold to ADM goes to MISO"
+    },
+    {
+     "url": "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+     "ok": true,
+     "contains_value": true,
+     "note": "MISO's own queue page, for people. The Download All to CSV button above the table gives every column of the queue; search the file for J1839."
+    },
+    {
+     "url": "https://www.interconnection.fyi/project/miso-j1839",
+     "ok": true,
+     "contains_value": true,
+     "note": "interconnection.fyi's copy of the MISO queue row for J1839. It is a copy, not a second source."
     }
    ]
   },

@@ -806,6 +806,10 @@ class Match:
             name = ws(r.get("Power Plant"))
             cap = num(r.get("Unit Nameplate Capacity (MW)"))
             status = ws(r.get(scol)) if scol else ""
+            # The row's owner goes in every task: rows match on a name alone, and
+            # a different owner is the first sign of a different project.
+            owner = ws(r.get("Owner"))
+            says_owner = f" The list gives the owner as {owner}." if owner else ""
             check = ws(r.get("Check against Jan 26 SC data")) or next(
                 (ws(v) for k, v in r.items() if k.lower().startswith("check against")), "")
             p = self.plants.get(loc) if loc.startswith("L") else None
@@ -872,7 +876,7 @@ class Match:
                 if sg and groups_differ(gg, sg):
                     self.add_task(p, u, "sierra_club", "Status",
                                   f"{cap1(label)} shows this unit as {status.lower()}, "
-                                  f"while GEM says {ws(u.get('Status'))}. Find a public source "
+                                  f"while GEM says {ws(u.get('Status'))}.{says_owner} Find a public source "
                                   "that settles the status; never cite the Sierra Club data.",
                                   ["Status", "Status Detail"] + self.year_fields(sg))
                     continue
@@ -885,7 +889,7 @@ class Match:
                               f"{cap1(label)} has a row \"{name}\" unit {ucode or '?'} "
                               f"({status.lower()}"
                               + (f", {cap:g} MW" if cap else "") + ") matched to this plant, "
-                              f"but no GEM unit here has that status (GEM units: {units}). It "
+                              f"but no GEM unit here has that status (GEM units: {units}).{says_owner} It "
                               "may be a project GEM holds under another plant or not at all. "
                               "Say in a question what it is and whether GEM should hold it; "
                               "never cite the Sierra Club data.", [], "medium")
@@ -897,7 +901,7 @@ class Match:
                               + ("this unit" if u is not None else f"unit {ucode or '?'}")
                               + f", with status {status.lower() or 'not given'}"
                               + (f" and {cap:g} MW" if cap else "")
-                              + ". Look for a public source that shows what changed and "
+                              + f".{says_owner} Look for a public source that shows what changed and "
                               "report it; never cite the Sierra Club data.",
                               ["Status", "Capacity (MW)", "Turbine/Engine Technology",
                                "Owner(s)"], "medium")

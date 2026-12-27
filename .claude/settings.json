@@ -5,7 +5,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python3 \"$CLAUDE_PROJECT_DIR\"/review_app/build_all.py --hook SessionStart"
+            "command": "PATH=\"$HOME/miniconda3/bin:$PATH\" python3 \"$CLAUDE_PROJECT_DIR\"/review_app/build_all.py --hook SessionStart"
           }
         ]
       }
@@ -15,7 +15,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python3 \"$CLAUDE_PROJECT_DIR\"/review_app/build_all.py --hook UserPromptSubmit"
+            "command": "PATH=\"$HOME/miniconda3/bin:$PATH\" python3 \"$CLAUDE_PROJECT_DIR\"/review_app/build_all.py --hook UserPromptSubmit"
           }
         ]
       }
@@ -25,7 +25,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python3 \"$CLAUDE_PROJECT_DIR\"/review_app/build_all.py --hook Stop"
+            "command": "PATH=\"$HOME/miniconda3/bin:$PATH\" python3 \"$CLAUDE_PROJECT_DIR\"/review_app/build_all.py --hook Stop"
           }
         ]
       }

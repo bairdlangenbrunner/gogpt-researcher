@@ -1,6 +1,6 @@
 # Duplicate check, us-va
 
-Run 2026-12-02 10:33 against every combustion plant in the export, any fuel. A plant with any line below needs an answer in coverage.json under dedup.
+Run 2026-12-24 10:28 against every combustion plant in the export, any fuel. A plant with any line below needs an answer in coverage.json under dedup.
 
 ## Low Moor power station
 
@@ -18,21 +18,16 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 
 No GEM plant of any fuel shares its name or sits within 10 kilometers of its point. No other record in this batch overlaps it. gem.wiki shows no page with its name.
 
-## Stack Danville power station
-
-No GEM plant of any fuel shares its name or sits in Henry county. No other record in this batch overlaps it. gem.wiki shows no page with its name.
-
-## Excursion Generating Station
-
-- Nearby: Expedition Generating Station (fossil gas, pre-construction, same county), GEM location L100001064676.
-- Nearby: Tenaska Virginia generating station (fossil gas, operating, same county), GEM location L100000401626.
-
 ## Digital Dulles power station
 
+- Same name: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction), GEM location L100001090431.
+- Nearby: Amazon IAD243–292 Data Center power station (fossil liquids, pre-construction, 2.7 km away), GEM location L100001098856.
 - Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 3.2 km away), GEM location L100001083421.
 - Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 3.5 km away), GEM location L100001083422.
 - Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 3.6 km away), GEM location L100001083424.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 7.9 km away), GEM location L100001104373.
 - Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 8.2 km away), GEM location L100001083423.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 9.3 km away), GEM location L100001090431.
 - In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
 - In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
 - In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
@@ -97,6 +92,9 @@ No GEM plant of any fuel shares its name or sits in Henry county. No other recor
 - Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 1.2 km away), GEM location L100001083424.
 - Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 1.4 km away), GEM location L100001083421.
 - Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 1.4 km away), GEM location L100001083422.
+- Nearby: Amazon IAD243–292 Data Center power station (fossil liquids, pre-construction, 2.1 km away), GEM location L100001098856.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 4.8 km away), GEM location L100001104373.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 5.3 km away), GEM location L100001090431.
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 6.2 km away), GEM location L100001090128.
 - In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
 - In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
@@ -153,9 +151,12 @@ No GEM plant of any fuel shares its name or sits in Henry county. No other recor
 
 ## Aligned Ashburn UUNET Data Center power station
 
+- Nearby: Amazon IAD243–292 Data Center power station (fossil liquids, pre-construction, 2.3 km away), GEM location L100001098856.
 - Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 2.7 km away), GEM location L100001083424.
 - Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 3.0 km away), GEM location L100001083421.
 - Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 3.9 km away), GEM location L100001083422.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 4.3 km away), GEM location L100001104373.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 6.2 km away), GEM location L100001090431.
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 6.8 km away), GEM location L100001090128.
 - Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 7.4 km away), GEM location L100001083423.
 - Nearby: Potomac Energy Center (fossil gas, operating, 8.2 km away), GEM location L100000401992.
@@ -217,6 +218,9 @@ No GEM plant of any fuel shares its name or sits in Henry county. No other recor
 - Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 0.6 km away), GEM location L100001083421.
 - Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 0.6 km away), GEM location L100001083422.
 - Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 0.7 km away), GEM location L100001083424.
+- Nearby: Amazon IAD243–292 Data Center power station (fossil liquids, pre-construction, 1.4 km away), GEM location L100001098856.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 5.4 km away), GEM location L100001104373.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 6.1 km away), GEM location L100001090431.
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 7.0 km away), GEM location L100001090128.
 - In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
 - In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
@@ -273,10 +277,13 @@ No GEM plant of any fuel shares its name or sits in Henry county. No other recor
 
 ## Amazon Ashburn IAD-50 Data Center power station
 
+- Nearby: Amazon IAD243–292 Data Center power station (fossil liquids, pre-construction, 2.6 km away), GEM location L100001098856.
 - Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 3.3 km away), GEM location L100001083421.
 - Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 3.4 km away), GEM location L100001083424.
 - Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 4.1 km away), GEM location L100001083422.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 6.0 km away), GEM location L100001104373.
 - Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 6.6 km away), GEM location L100001083423.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 7.9 km away), GEM location L100001090431.
 - Nearby: Potomac Energy Center (fossil gas, operating, 8.2 km away), GEM location L100000401992.
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 8.5 km away), GEM location L100001090128.
 - In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
@@ -337,6 +344,9 @@ No GEM plant of any fuel shares its name or sits in Henry county. No other recor
 - Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 2.2 km away), GEM location L100001083422.
 - Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 3.0 km away), GEM location L100001083421.
 - Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 3.4 km away), GEM location L100001083424.
+- Nearby: Amazon IAD243–292 Data Center power station (fossil liquids, pre-construction, 3.5 km away), GEM location L100001098856.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 8.2 km away), GEM location L100001104373.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 8.7 km away), GEM location L100001090431.
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 9.6 km away), GEM location L100001090128.
 - In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
 - In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
@@ -394,8 +404,9 @@ No GEM plant of any fuel shares its name or sits in Henry county. No other recor
 ## Amazon Manassas IAD-100 Data Center power station
 
 - Nearby: CloudHQ MDC Campus power station (fossil liquids, construction, 0.4 km away), GEM location L100001089783.
-- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, 0.4 km away), GEM location L100001090129.
+- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, pre-construction, 0.4 km away), GEM location L100001090129.
 - Nearby: Cloud HQ MCC Campus power station (fossil liquids, operating, 2.1 km away), GEM location L100001083417.
+- Nearby: Amazon IAD45 Data Center power station (fossil liquids, pre-construction, 4.2 km away), GEM location L100001096653.
 - Nearby: Iron Mountain Manassas Data Centers power station (fossil liquids, operating, 5.3 km away), GEM location L100001089943.
 - In this batch, same county: Amazon Manassas IAD-132 Data Center power station (us-va:new:amazon-manassas-iad-132-data-center-power-station).
 - In this batch, same county: Amazon Manassas IAD-14 Data Center power station (us-va:new:amazon-manassas-iad-14-data-center-power-station).
@@ -419,11 +430,14 @@ No GEM plant of any fuel shares its name or sits in Henry county. No other recor
 
 ## Amazon Ashburn IAD-114 Data Center power station
 
+- Nearby: Amazon IAD243–292 Data Center power station (fossil liquids, pre-construction, 3.2 km away), GEM location L100001098856.
 - Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 4.0 km away), GEM location L100001083421.
 - Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 4.1 km away), GEM location L100001083424.
 - Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 4.6 km away), GEM location L100001083422.
 - Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 6.4 km away), GEM location L100001083423.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 7.4 km away), GEM location L100001104373.
 - Nearby: Potomac Energy Center (fossil gas, operating, 8.6 km away), GEM location L100000401992.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 9.2 km away), GEM location L100001090431.
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 9.8 km away), GEM location L100001090128.
 - In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
 - In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
@@ -481,8 +495,11 @@ No GEM plant of any fuel shares its name or sits in Henry county. No other recor
 ## Amazon Sterling IAD-116 Data Center power station
 
 - Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 3.0 km away), GEM location L100001083422.
+- Nearby: Amazon IAD243–292 Data Center power station (fossil liquids, pre-construction, 3.1 km away), GEM location L100001098856.
 - Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 3.2 km away), GEM location L100001083421.
 - Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 3.6 km away), GEM location L100001083424.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 8.4 km away), GEM location L100001104373.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 9.5 km away), GEM location L100001090431.
 - Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 9.7 km away), GEM location L100001083423.
 - In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
 - In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
@@ -543,6 +560,9 @@ No GEM plant of any fuel shares its name or sits in Henry county. No other recor
 - Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 1.3 km away), GEM location L100001083424.
 - Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 1.7 km away), GEM location L100001083421.
 - Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 2.0 km away), GEM location L100001083422.
+- Nearby: Amazon IAD243–292 Data Center power station (fossil liquids, pre-construction, 2.1 km away), GEM location L100001098856.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 4.1 km away), GEM location L100001104373.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 4.7 km away), GEM location L100001090431.
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 5.6 km away), GEM location L100001090128.
 - In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
 - In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
@@ -599,7 +619,8 @@ No GEM plant of any fuel shares its name or sits in Henry county. No other recor
 
 ## Amazon Manassas IAD-132 Data Center power station
 
-- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, 2.7 km away), GEM location L100001090129.
+- Nearby: Amazon IAD45 Data Center power station (fossil liquids, pre-construction, 1.5 km away), GEM location L100001096653.
+- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, pre-construction, 2.7 km away), GEM location L100001090129.
 - Nearby: Iron Mountain Manassas Data Centers power station (fossil liquids, operating, 2.7 km away), GEM location L100001089943.
 - Nearby: CloudHQ MDC Campus power station (fossil liquids, construction, 3.2 km away), GEM location L100001089783.
 - Nearby: Cloud HQ MCC Campus power station (fossil liquids, operating, 4.8 km away), GEM location L100001083417.
@@ -627,7 +648,8 @@ No GEM plant of any fuel shares its name or sits in Henry county. No other recor
 
 - Same name: Vantage Ashburn I Data Center power station (fossil liquids, operating), GEM location L100001083421.
 - Nearby: Iron Mountain Manassas Data Centers power station (fossil liquids, operating, 2.2 km away), GEM location L100001089943.
-- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, 6.9 km away), GEM location L100001090129.
+- Nearby: Amazon IAD45 Data Center power station (fossil liquids, pre-construction, 3.5 km away), GEM location L100001096653.
+- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, pre-construction, 6.9 km away), GEM location L100001090129.
 - Nearby: CloudHQ MDC Campus power station (fossil liquids, construction, 7.7 km away), GEM location L100001089783.
 - Nearby: Cloud HQ MCC Campus power station (fossil liquids, operating, 9.4 km away), GEM location L100001083417.
 - In this batch, same county: Amazon Manassas IAD-100 Data Center power station (us-va:new:amazon-manassas-iad-100-data-center-power-station).
@@ -655,6 +677,9 @@ No GEM plant of any fuel shares its name or sits in Henry county. No other recor
 - Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 2.1 km away), GEM location L100001083422.
 - Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 2.9 km away), GEM location L100001083421.
 - Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 3.0 km away), GEM location L100001083424.
+- Nearby: Amazon IAD243–292 Data Center power station (fossil liquids, pre-construction, 3.6 km away), GEM location L100001098856.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 6.6 km away), GEM location L100001090431.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 6.7 km away), GEM location L100001104373.
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 7.5 km away), GEM location L100001090128.
 - In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
 - In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
@@ -714,6 +739,9 @@ No GEM plant of any fuel shares its name or sits in Henry county. No other recor
 - Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 2.0 km away), GEM location L100001083422.
 - Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 2.6 km away), GEM location L100001083421.
 - Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 2.6 km away), GEM location L100001083424.
+- Nearby: Amazon IAD243–292 Data Center power station (fossil liquids, pre-construction, 3.4 km away), GEM location L100001098856.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 5.9 km away), GEM location L100001104373.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 5.9 km away), GEM location L100001090431.
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 6.8 km away), GEM location L100001090128.
 - In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
 - In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
@@ -770,6 +798,7 @@ No GEM plant of any fuel shares its name or sits in Henry county. No other recor
 
 ## Amazon Chantilly IAD-150 Data Center power station
 
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 8.7 km away), GEM location L100001090431.
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 9.1 km away), GEM location L100001090128.
 - Nearby: Dominion Energy VA and NC 2025 IRP power station 1 (fossil gas, announced, 9.7 km away), GEM location L100001080154.
 - In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
@@ -830,6 +859,9 @@ No GEM plant of any fuel shares its name or sits in Henry county. No other recor
 - Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 1.3 km away), GEM location L100001083424.
 - Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 1.4 km away), GEM location L100001083422.
 - Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 1.5 km away), GEM location L100001083421.
+- Nearby: Amazon IAD243–292 Data Center power station (fossil liquids, pre-construction, 2.2 km away), GEM location L100001098856.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 4.9 km away), GEM location L100001104373.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 5.4 km away), GEM location L100001090431.
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 6.2 km away), GEM location L100001090128.
 - In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
 - In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
@@ -911,6 +943,9 @@ No GEM plant of any fuel shares its name or sits in Henry county. No other recor
 - Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 1.3 km away), GEM location L100001083424.
 - Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 1.6 km away), GEM location L100001083421.
 - Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 1.6 km away), GEM location L100001083422.
+- Nearby: Amazon IAD243–292 Data Center power station (fossil liquids, pre-construction, 2.2 km away), GEM location L100001098856.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 4.7 km away), GEM location L100001104373.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 5.2 km away), GEM location L100001090431.
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 6.1 km away), GEM location L100001090128.
 - In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
 - In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
@@ -967,8 +1002,11 @@ No GEM plant of any fuel shares its name or sits in Henry county. No other recor
 
 ## Amazon Ashburn IAD-6 Data Center power station
 
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 2.7 km away), GEM location L100001104373.
+- Nearby: Amazon IAD243–292 Data Center power station (fossil liquids, pre-construction, 3.6 km away), GEM location L100001098856.
 - Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 3.7 km away), GEM location L100001083424.
 - Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 4.1 km away), GEM location L100001083421.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 4.9 km away), GEM location L100001090431.
 - Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 4.9 km away), GEM location L100001083422.
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 5.3 km away), GEM location L100001090128.
 - Nearby: Potomac Energy Center (fossil gas, operating, 8.0 km away), GEM location L100000401992.
@@ -1029,6 +1067,8 @@ No GEM plant of any fuel shares its name or sits in Henry county. No other recor
 ## Amazon Chantilly IAD-61 Data Center power station
 
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 4.6 km away), GEM location L100001090128.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 4.9 km away), GEM location L100001090431.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 7.1 km away), GEM location L100001104373.
 - In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
 - In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
 - In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
@@ -1087,6 +1127,9 @@ No GEM plant of any fuel shares its name or sits in Henry county. No other recor
 - Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 2.2 km away), GEM location L100001083422.
 - Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 3.0 km away), GEM location L100001083421.
 - Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 3.4 km away), GEM location L100001083424.
+- Nearby: Amazon IAD243–292 Data Center power station (fossil liquids, pre-construction, 3.5 km away), GEM location L100001098856.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 8.2 km away), GEM location L100001104373.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 8.7 km away), GEM location L100001090431.
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 9.6 km away), GEM location L100001090128.
 - In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
 - In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
@@ -1144,7 +1187,8 @@ No GEM plant of any fuel shares its name or sits in Henry county. No other recor
 ## Amazon Manassas IAD-7 Data Center power station
 
 - Nearby: Iron Mountain Manassas Data Centers power station (fossil liquids, operating, 2.1 km away), GEM location L100001089943.
-- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, 6.5 km away), GEM location L100001090129.
+- Nearby: Amazon IAD45 Data Center power station (fossil liquids, pre-construction, 3.2 km away), GEM location L100001096653.
+- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, pre-construction, 6.5 km away), GEM location L100001090129.
 - Nearby: CloudHQ MDC Campus power station (fossil liquids, construction, 7.3 km away), GEM location L100001089783.
 - Nearby: Cloud HQ MCC Campus power station (fossil liquids, operating, 9.0 km away), GEM location L100001083417.
 - In this batch, same county: Amazon Manassas IAD-100 Data Center power station (us-va:new:amazon-manassas-iad-100-data-center-power-station).
@@ -1194,7 +1238,8 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 ## Amazon Manassas IAD-73 Data Center power station
 
 - Nearby: Iron Mountain Manassas Data Centers power station (fossil liquids, operating, 1.4 km away), GEM location L100001089943.
-- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, 6.3 km away), GEM location L100001090129.
+- Nearby: Amazon IAD45 Data Center power station (fossil liquids, pre-construction, 2.5 km away), GEM location L100001096653.
+- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, pre-construction, 6.3 km away), GEM location L100001090129.
 - Nearby: CloudHQ MDC Campus power station (fossil liquids, construction, 6.9 km away), GEM location L100001089783.
 - Nearby: Cloud HQ MCC Campus power station (fossil liquids, operating, 8.6 km away), GEM location L100001083417.
 - In this batch, same county: Amazon Manassas IAD-100 Data Center power station (us-va:new:amazon-manassas-iad-100-data-center-power-station).
@@ -1220,7 +1265,8 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 ## Amazon Manassas IAD-75 Data Center power station
 
 - Nearby: Iron Mountain Manassas Data Centers power station (fossil liquids, operating, 0.7 km away), GEM location L100001089943.
-- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, 5.0 km away), GEM location L100001090129.
+- Nearby: Amazon IAD45 Data Center power station (fossil liquids, pre-construction, 1.6 km away), GEM location L100001096653.
+- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, pre-construction, 5.0 km away), GEM location L100001090129.
 - Nearby: CloudHQ MDC Campus power station (fossil liquids, construction, 5.7 km away), GEM location L100001089783.
 - Nearby: Cloud HQ MCC Campus power station (fossil liquids, operating, 7.5 km away), GEM location L100001083417.
 - In this batch, same county: Amazon Manassas IAD-100 Data Center power station (us-va:new:amazon-manassas-iad-100-data-center-power-station).
@@ -1248,6 +1294,9 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 - Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 1.8 km away), GEM location L100001083422.
 - Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 2.6 km away), GEM location L100001083421.
 - Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 3.0 km away), GEM location L100001083424.
+- Nearby: Amazon IAD243–292 Data Center power station (fossil liquids, pre-construction, 3.1 km away), GEM location L100001098856.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 7.9 km away), GEM location L100001104373.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 8.4 km away), GEM location L100001090431.
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 9.3 km away), GEM location L100001090128.
 - In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
 - In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
@@ -1304,8 +1353,9 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 
 ## Amazon Manassas IAD-130 Data Center power station
 
+- Nearby: Amazon IAD45 Data Center power station (fossil liquids, pre-construction, 2.0 km away), GEM location L100001096653.
 - Nearby: Iron Mountain Manassas Data Centers power station (fossil liquids, operating, 2.7 km away), GEM location L100001089943.
-- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, 2.8 km away), GEM location L100001090129.
+- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, pre-construction, 2.8 km away), GEM location L100001090129.
 - Nearby: CloudHQ MDC Campus power station (fossil liquids, construction, 3.6 km away), GEM location L100001089783.
 - Nearby: Cloud HQ MCC Campus power station (fossil liquids, operating, 5.4 km away), GEM location L100001083417.
 - In this batch, same county: Amazon Manassas IAD-100 Data Center power station (us-va:new:amazon-manassas-iad-100-data-center-power-station).
@@ -1330,9 +1380,12 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 
 ## Amazon Ashburn IAD-215 Data Center power station
 
+- Nearby: Amazon IAD243–292 Data Center power station (fossil liquids, pre-construction, 3.0 km away), GEM location L100001098856.
 - Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 3.5 km away), GEM location L100001083424.
 - Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 3.7 km away), GEM location L100001083421.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 4.6 km away), GEM location L100001104373.
 - Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 4.6 km away), GEM location L100001083422.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 6.7 km away), GEM location L100001090431.
 - Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 6.7 km away), GEM location L100001083423.
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 7.1 km away), GEM location L100001090128.
 - Nearby: Potomac Energy Center (fossil gas, operating, 7.4 km away), GEM location L100000401992.
@@ -1391,6 +1444,7 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 
 ## Amazon Fredericksburg IAD-870 Data Center power station
 
+- Nearby: Amazon IAD870–876 Data Center power station (fossil liquids, pre-construction, 9.0 km away), GEM location L100001097659.
 - Nearby: Vantage Fredericksburg Data Center power station (fossil liquids, construction, 10.0 km away), GEM location L100001083425.
 - In this batch, same county: Amazon Spotsylvania Cosner Data Center power station (us-va:new:amazon-spotsylvania-cosner-data-center-power-station).
 
@@ -1410,10 +1464,13 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 
 ## Amazon Herndon IAD-500 Data Center power station
 
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 6.1 km away), GEM location L100001090431.
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 6.8 km away), GEM location L100001090128.
 - Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 7.2 km away), GEM location L100001083422.
 - Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 7.5 km away), GEM location L100001083424.
 - Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 7.6 km away), GEM location L100001083421.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 7.9 km away), GEM location L100001104373.
+- Nearby: Amazon IAD243–292 Data Center power station (fossil liquids, pre-construction, 8.3 km away), GEM location L100001098856.
 - In this batch, same county: Amazon Springfield DCA-64 Data Center power station (us-va:new:amazon-springfield-dca-64-data-center-power-station).
 - In this batch, same county: Amazon Chantilly IAD-134 Data Center power station (us-va:new:amazon-chantilly-iad-134-data-center-power-station).
 - In this batch, same county: Amazon Herndon IAD-165 Data Center power station (us-va:new:amazon-herndon-iad-165-data-center-power-station).
@@ -1425,9 +1482,10 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 
 ## Amazon Manassas IAD-104 Data Center power station
 
-- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, 3.2 km away), GEM location L100001090129.
+- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, pre-construction, 3.2 km away), GEM location L100001090129.
 - Nearby: CloudHQ MDC Campus power station (fossil liquids, construction, 3.6 km away), GEM location L100001089783.
 - Nearby: Cloud HQ MCC Campus power station (fossil liquids, operating, 4.4 km away), GEM location L100001083417.
+- Nearby: Amazon IAD45 Data Center power station (fossil liquids, pre-construction, 5.6 km away), GEM location L100001096653.
 - Nearby: Iron Mountain Manassas Data Centers power station (fossil liquids, operating, 6.4 km away), GEM location L100001089943.
 - In this batch, same county: Amazon Manassas IAD-100 Data Center power station (us-va:new:amazon-manassas-iad-100-data-center-power-station).
 - In this batch, same county: Amazon Manassas IAD-132 Data Center power station (us-va:new:amazon-manassas-iad-132-data-center-power-station).
@@ -1451,7 +1509,9 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 
 ## Amazon Chantilly IAD-134 Data Center power station
 
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 6.8 km away), GEM location L100001090431.
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 7.0 km away), GEM location L100001090128.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 9.0 km away), GEM location L100001104373.
 - In this batch, same county: Amazon Springfield DCA-64 Data Center power station (us-va:new:amazon-springfield-dca-64-data-center-power-station).
 - In this batch, same county: Amazon Herndon IAD-500 Data Center power station (us-va:new:amazon-herndon-iad-500-data-center-power-station).
 - In this batch, same county: Amazon Herndon IAD-165 Data Center power station (us-va:new:amazon-herndon-iad-165-data-center-power-station).
@@ -1459,9 +1519,12 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 
 ## Amazon Sterling IAD-163 Data Center power station
 
+- Nearby: Amazon IAD243–292 Data Center power station (fossil liquids, pre-construction, 1.3 km away), GEM location L100001098856.
 - Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 1.4 km away), GEM location L100001083421.
 - Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 1.5 km away), GEM location L100001083422.
 - Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 1.8 km away), GEM location L100001083424.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 6.6 km away), GEM location L100001104373.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 7.7 km away), GEM location L100001090431.
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 8.5 km away), GEM location L100001090128.
 - Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 9.6 km away), GEM location L100001083423.
 - In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
@@ -1519,10 +1582,13 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 
 ## Amazon Herndon IAD-165 Data Center power station
 
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 6.6 km away), GEM location L100001090431.
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 7.2 km away), GEM location L100001090128.
 - Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 8.2 km away), GEM location L100001083422.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 8.5 km away), GEM location L100001104373.
 - Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 8.5 km away), GEM location L100001083424.
 - Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 8.6 km away), GEM location L100001083421.
+- Nearby: Amazon IAD243–292 Data Center power station (fossil liquids, pre-construction, 9.4 km away), GEM location L100001098856.
 - In this batch, same county: Amazon Springfield DCA-64 Data Center power station (us-va:new:amazon-springfield-dca-64-data-center-power-station).
 - In this batch, same county: Amazon Herndon IAD-500 Data Center power station (us-va:new:amazon-herndon-iad-500-data-center-power-station).
 - In this batch, same county: Amazon Chantilly IAD-134 Data Center power station (us-va:new:amazon-chantilly-iad-134-data-center-power-station).
@@ -1533,6 +1599,9 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 - Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 1.8 km away), GEM location L100001083422.
 - Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 2.6 km away), GEM location L100001083421.
 - Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 3.0 km away), GEM location L100001083424.
+- Nearby: Amazon IAD243–292 Data Center power station (fossil liquids, pre-construction, 3.1 km away), GEM location L100001098856.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 7.9 km away), GEM location L100001104373.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 8.4 km away), GEM location L100001090431.
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 9.3 km away), GEM location L100001090128.
 - In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
 - In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
@@ -1647,7 +1716,8 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 ## Amazon Gainesville IAD-110 Data Center power station
 
 - Nearby: Iron Mountain Manassas Data Centers power station (fossil liquids, operating, 4.0 km away), GEM location L100001089943.
-- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, 8.7 km away), GEM location L100001090129.
+- Nearby: Amazon IAD45 Data Center power station (fossil liquids, pre-construction, 4.9 km away), GEM location L100001096653.
+- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, pre-construction, 8.7 km away), GEM location L100001090129.
 - Nearby: CloudHQ MDC Campus power station (fossil liquids, construction, 9.2 km away), GEM location L100001089783.
 - In this batch, same county: Amazon Manassas IAD-100 Data Center power station (us-va:new:amazon-manassas-iad-100-data-center-power-station).
 - In this batch, same county: Amazon Manassas IAD-132 Data Center power station (us-va:new:amazon-manassas-iad-132-data-center-power-station).
@@ -1672,6 +1742,8 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 ## Amazon Aldie IAD-124 Data Center power station
 
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 5.4 km away), GEM location L100001090128.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 6.4 km away), GEM location L100001090431.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 6.8 km away), GEM location L100001104373.
 - In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
 - In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
 - In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
@@ -1728,6 +1800,8 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 ## Amazon Chantilly IAD-156 Data Center power station
 
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 4.1 km away), GEM location L100001090128.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 4.2 km away), GEM location L100001090431.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 6.5 km away), GEM location L100001104373.
 - Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 9.5 km away), GEM location L100001083424.
 - Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 9.8 km away), GEM location L100001083421.
 - Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 9.9 km away), GEM location L100001083422.
@@ -1786,11 +1860,14 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 
 ## Amazon Ashburn IAD-161 Data Center power station
 
+- Nearby: Amazon IAD243–292 Data Center power station (fossil liquids, pre-construction, 3.6 km away), GEM location L100001098856.
 - Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 4.3 km away), GEM location L100001083424.
 - Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 4.4 km away), GEM location L100001083421.
 - Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 5.3 km away), GEM location L100001083422.
 - Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 5.6 km away), GEM location L100001083423.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 5.8 km away), GEM location L100001104373.
 - Nearby: Potomac Energy Center (fossil gas, operating, 6.9 km away), GEM location L100000401992.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 7.9 km away), GEM location L100001090431.
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 8.3 km away), GEM location L100001090128.
 - In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
 - In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
@@ -1847,9 +1924,12 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 
 ## Amazon Ashburn IAD-169 Data Center power station
 
+- Nearby: Amazon IAD243–292 Data Center power station (fossil liquids, pre-construction, 1.1 km away), GEM location L100001098856.
 - Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 1.9 km away), GEM location L100001083421.
 - Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 1.9 km away), GEM location L100001083424.
 - Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 2.8 km away), GEM location L100001083422.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 5.3 km away), GEM location L100001104373.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 6.9 km away), GEM location L100001090431.
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 7.6 km away), GEM location L100001090128.
 - Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 8.0 km away), GEM location L100001083423.
 - Nearby: Potomac Energy Center (fossil gas, operating, 9.3 km away), GEM location L100000401992.
@@ -1909,6 +1989,8 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 ## Amazon Stone Ridge IAD-170 Data Center power station
 
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 4.7 km away), GEM location L100001090128.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 5.6 km away), GEM location L100001090431.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 6.2 km away), GEM location L100001104373.
 - In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
 - In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
 - In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
@@ -1966,9 +2048,12 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 
 - Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 3.7 km away), GEM location L100001083423.
 - Nearby: Potomac Energy Center (fossil gas, operating, 5.2 km away), GEM location L100000401992.
+- Nearby: Amazon IAD243–292 Data Center power station (fossil liquids, pre-construction, 5.5 km away), GEM location L100001098856.
 - Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 6.2 km away), GEM location L100001083424.
 - Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 6.3 km away), GEM location L100001083421.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 7.1 km away), GEM location L100001104373.
 - Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 7.2 km away), GEM location L100001083422.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 9.4 km away), GEM location L100001090431.
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 9.7 km away), GEM location L100001090128.
 - In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
 - In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
@@ -2025,8 +2110,9 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 
 ## Amazon Prince William IAD-195 Data Center power station
 
-- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, 1.5 km away), GEM location L100001090129.
+- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, pre-construction, 1.5 km away), GEM location L100001090129.
 - Nearby: CloudHQ MDC Campus power station (fossil liquids, construction, 2.2 km away), GEM location L100001089783.
+- Nearby: Amazon IAD45 Data Center power station (fossil liquids, pre-construction, 3.6 km away), GEM location L100001096653.
 - Nearby: Cloud HQ MCC Campus power station (fossil liquids, operating, 3.7 km away), GEM location L100001083417.
 - Nearby: Iron Mountain Manassas Data Centers power station (fossil liquids, operating, 4.5 km away), GEM location L100001089943.
 - In this batch, same county: Amazon Manassas IAD-100 Data Center power station (us-va:new:amazon-manassas-iad-100-data-center-power-station).
@@ -2051,15 +2137,17 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 
 ## Amazon Manassas IAD-205 Data Center power station
 
-- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, 3.2 km away), GEM location L100001090129.
+- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, pre-construction, 3.2 km away), GEM location L100001090129.
 - Nearby: CloudHQ MDC Campus power station (fossil liquids, construction, 3.6 km away), GEM location L100001089783.
 - Nearby: Cloud HQ MCC Campus power station (fossil liquids, operating, 4.4 km away), GEM location L100001083417.
+- Nearby: Amazon IAD45 Data Center power station (fossil liquids, pre-construction, 5.6 km away), GEM location L100001096653.
 - Nearby: Iron Mountain Manassas Data Centers power station (fossil liquids, operating, 6.4 km away), GEM location L100001089943.
 
 ## Amazon Prince William IAD-210 Data Center power station
 
-- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, 1.5 km away), GEM location L100001090129.
+- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, pre-construction, 1.5 km away), GEM location L100001090129.
 - Nearby: CloudHQ MDC Campus power station (fossil liquids, construction, 2.2 km away), GEM location L100001089783.
+- Nearby: Amazon IAD45 Data Center power station (fossil liquids, pre-construction, 3.6 km away), GEM location L100001096653.
 - Nearby: Cloud HQ MCC Campus power station (fossil liquids, operating, 3.7 km away), GEM location L100001083417.
 - Nearby: Iron Mountain Manassas Data Centers power station (fossil liquids, operating, 4.5 km away), GEM location L100001089943.
 - In this batch, same county: Amazon Manassas IAD-100 Data Center power station (us-va:new:amazon-manassas-iad-100-data-center-power-station).
@@ -2085,6 +2173,7 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 ## Amazon Gainesville IAD-264 Data Center power station
 
 - Nearby: Iron Mountain Manassas Data Centers power station (fossil liquids, operating, 6.7 km away), GEM location L100001089943.
+- Nearby: Amazon IAD45 Data Center power station (fossil liquids, pre-construction, 7.5 km away), GEM location L100001096653.
 - In this batch, same county: Amazon Manassas IAD-100 Data Center power station (us-va:new:amazon-manassas-iad-100-data-center-power-station).
 - In this batch, same county: Amazon Manassas IAD-132 Data Center power station (us-va:new:amazon-manassas-iad-132-data-center-power-station).
 - In this batch, same county: Amazon Manassas IAD-14 Data Center power station (us-va:new:amazon-manassas-iad-14-data-center-power-station).
@@ -2111,8 +2200,10 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 
 ## Amazon Prince William IAD-45 Data Center power station
 
-- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, 1.5 km away), GEM location L100001090129.
+- Same name: Amazon IAD45 Data Center power station (fossil liquids, pre-construction), GEM location L100001096653.
+- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, pre-construction, 1.5 km away), GEM location L100001090129.
 - Nearby: CloudHQ MDC Campus power station (fossil liquids, construction, 2.2 km away), GEM location L100001089783.
+- Nearby: Amazon IAD45 Data Center power station (fossil liquids, pre-construction, 3.6 km away), GEM location L100001096653.
 - Nearby: Cloud HQ MCC Campus power station (fossil liquids, operating, 3.7 km away), GEM location L100001083417.
 - Nearby: Iron Mountain Manassas Data Centers power station (fossil liquids, operating, 4.5 km away), GEM location L100001089943.
 - In this batch, same county: Amazon Manassas IAD-100 Data Center power station (us-va:new:amazon-manassas-iad-100-data-center-power-station).
@@ -2137,13 +2228,17 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 
 ## Amazon Spotsylvania Cosner Data Center power station
 
+- Nearby: Amazon IAD870–876 Data Center power station (fossil liquids, pre-construction, 6.5 km away), GEM location L100001097659.
 - In this batch, same county: Amazon Fredericksburg IAD-870 Data Center power station (us-va:new:amazon-fredericksburg-iad-870-data-center-power-station).
 
 ## Quality Technology Services Sterling Ashburn Lockridge Data Center power station
 
 - Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 0.9 km away), GEM location L100001083422.
 - Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 1.0 km away), GEM location L100001083421.
+- Nearby: Amazon IAD243–292 Data Center power station (fossil liquids, pre-construction, 1.3 km away), GEM location L100001098856.
 - Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 1.5 km away), GEM location L100001083424.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 6.4 km away), GEM location L100001104373.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 7.3 km away), GEM location L100001090431.
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 8.1 km away), GEM location L100001090128.
 - In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
 - In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
@@ -2259,7 +2354,10 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 
 - Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 2.0 km away), GEM location L100001083422.
 - Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 2.6 km away), GEM location L100001083421.
+- Nearby: Amazon IAD243–292 Data Center power station (fossil liquids, pre-construction, 2.9 km away), GEM location L100001098856.
 - Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 3.1 km away), GEM location L100001083424.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 8.0 km away), GEM location L100001104373.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 8.8 km away), GEM location L100001090431.
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 9.6 km away), GEM location L100001090128.
 - In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
 - In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
@@ -2318,7 +2416,10 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 
 - Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 0.9 km away), GEM location L100001083422.
 - Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 1.0 km away), GEM location L100001083421.
+- Nearby: Amazon IAD243–292 Data Center power station (fossil liquids, pre-construction, 1.3 km away), GEM location L100001098856.
 - Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 1.5 km away), GEM location L100001083424.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 6.4 km away), GEM location L100001104373.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 7.3 km away), GEM location L100001090431.
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 8.1 km away), GEM location L100001090128.
 - In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
 - In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
@@ -2375,9 +2476,12 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 
 ## CyrusOne Sterling NVA9-NVA11 Data Center power station
 
+- Nearby: Amazon IAD243–292 Data Center power station (fossil liquids, pre-construction, 2.3 km away), GEM location L100001098856.
 - Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 2.6 km away), GEM location L100001083424.
 - Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 2.9 km away), GEM location L100001083421.
 - Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 3.8 km away), GEM location L100001083422.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 3.9 km away), GEM location L100001104373.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 5.8 km away), GEM location L100001090431.
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 6.4 km away), GEM location L100001090128.
 - Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 7.7 km away), GEM location L100001083423.
 - Nearby: Potomac Energy Center (fossil gas, operating, 8.4 km away), GEM location L100000401992.
@@ -2437,9 +2541,12 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 ## CyrusOne NVA14 Data Center power station
 
 - Same name: Vantage Ashburn I Data Center power station (fossil liquids, operating), GEM location L100001083421.
+- Nearby: Amazon IAD243–292 Data Center power station (fossil liquids, pre-construction, 1.2 km away), GEM location L100001098856.
 - Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 1.2 km away), GEM location L100001083421.
 - Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 1.3 km away), GEM location L100001083422.
 - Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 1.6 km away), GEM location L100001083424.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 6.5 km away), GEM location L100001104373.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 7.5 km away), GEM location L100001090431.
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 8.3 km away), GEM location L100001090128.
 - Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 9.6 km away), GEM location L100001083423.
 - In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
@@ -2504,9 +2611,12 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 
 - Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 3.7 km away), GEM location L100001083423.
 - Nearby: Potomac Energy Center (fossil gas, operating, 5.2 km away), GEM location L100000401992.
+- Nearby: Amazon IAD243–292 Data Center power station (fossil liquids, pre-construction, 5.5 km away), GEM location L100001098856.
 - Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 6.2 km away), GEM location L100001083424.
 - Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 6.3 km away), GEM location L100001083421.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 7.1 km away), GEM location L100001104373.
 - Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 7.2 km away), GEM location L100001083422.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 9.4 km away), GEM location L100001090431.
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 9.7 km away), GEM location L100001090128.
 - In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
 - In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
@@ -2565,9 +2675,12 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 
 - Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 3.7 km away), GEM location L100001083423.
 - Nearby: Potomac Energy Center (fossil gas, operating, 5.2 km away), GEM location L100000401992.
+- Nearby: Amazon IAD243–292 Data Center power station (fossil liquids, pre-construction, 5.5 km away), GEM location L100001098856.
 - Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 6.2 km away), GEM location L100001083424.
 - Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 6.3 km away), GEM location L100001083421.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 7.1 km away), GEM location L100001104373.
 - Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 7.2 km away), GEM location L100001083422.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 9.4 km away), GEM location L100001090431.
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 9.7 km away), GEM location L100001090128.
 - In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
 - In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
@@ -2627,9 +2740,12 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 - Same name: C4GT power station (fossil gas, cancelled), GEM location L100000402394.
 - Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 3.7 km away), GEM location L100001083423.
 - Nearby: Potomac Energy Center (fossil gas, operating, 5.2 km away), GEM location L100000401992.
+- Nearby: Amazon IAD243–292 Data Center power station (fossil liquids, pre-construction, 5.5 km away), GEM location L100001098856.
 - Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 6.2 km away), GEM location L100001083424.
 - Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 6.3 km away), GEM location L100001083421.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 7.1 km away), GEM location L100001104373.
 - Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 7.2 km away), GEM location L100001083422.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 9.4 km away), GEM location L100001090431.
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 9.7 km away), GEM location L100001090128.
 - In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
 - In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
@@ -2689,9 +2805,12 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 
 - Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 3.7 km away), GEM location L100001083423.
 - Nearby: Potomac Energy Center (fossil gas, operating, 5.2 km away), GEM location L100000401992.
+- Nearby: Amazon IAD243–292 Data Center power station (fossil liquids, pre-construction, 5.5 km away), GEM location L100001098856.
 - Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 6.2 km away), GEM location L100001083424.
 - Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 6.3 km away), GEM location L100001083421.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 7.1 km away), GEM location L100001104373.
 - Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 7.2 km away), GEM location L100001083422.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 9.4 km away), GEM location L100001090431.
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 9.7 km away), GEM location L100001090128.
 - In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
 - In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
@@ -2750,7 +2869,10 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 
 - Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 0.9 km away), GEM location L100001083422.
 - Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 1.0 km away), GEM location L100001083421.
+- Nearby: Amazon IAD243–292 Data Center power station (fossil liquids, pre-construction, 1.2 km away), GEM location L100001098856.
 - Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 1.4 km away), GEM location L100001083424.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 6.3 km away), GEM location L100001104373.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 7.3 km away), GEM location L100001090431.
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 8.1 km away), GEM location L100001090128.
 - Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 10.0 km away), GEM location L100001083423.
 - In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
@@ -2808,9 +2930,13 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 
 ## Digital Western Lands Data Center power station
 
+- Same name: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction), GEM location L100001090431.
 - Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 0.9 km away), GEM location L100001083422.
 - Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 1.0 km away), GEM location L100001083421.
+- Nearby: Amazon IAD243–292 Data Center power station (fossil liquids, pre-construction, 1.2 km away), GEM location L100001098856.
 - Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 1.4 km away), GEM location L100001083424.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 6.3 km away), GEM location L100001104373.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 7.3 km away), GEM location L100001090431.
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 8.1 km away), GEM location L100001090128.
 - Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 10.0 km away), GEM location L100001083423.
 - In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
@@ -2870,9 +2996,12 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 
 - Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 3.7 km away), GEM location L100001083423.
 - Nearby: Potomac Energy Center (fossil gas, operating, 5.2 km away), GEM location L100000401992.
+- Nearby: Amazon IAD243–292 Data Center power station (fossil liquids, pre-construction, 5.5 km away), GEM location L100001098856.
 - Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 6.2 km away), GEM location L100001083424.
 - Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 6.3 km away), GEM location L100001083421.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 7.1 km away), GEM location L100001104373.
 - Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 7.2 km away), GEM location L100001083422.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 9.4 km away), GEM location L100001090431.
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 9.7 km away), GEM location L100001090128.
 - In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
 - In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
@@ -2930,6 +3059,7 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 ## Gainesville Crossing Data Campus power station
 
 - Nearby: Iron Mountain Manassas Data Centers power station (fossil liquids, operating, 6.6 km away), GEM location L100001089943.
+- Nearby: Amazon IAD45 Data Center power station (fossil liquids, pre-construction, 7.5 km away), GEM location L100001096653.
 - In this batch, same county: Amazon Manassas IAD-100 Data Center power station (us-va:new:amazon-manassas-iad-100-data-center-power-station).
 - In this batch, same county: Amazon Manassas IAD-132 Data Center power station (us-va:new:amazon-manassas-iad-132-data-center-power-station).
 - In this batch, same county: Amazon Manassas IAD-14 Data Center power station (us-va:new:amazon-manassas-iad-14-data-center-power-station).
@@ -2954,9 +3084,12 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 
 - Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 3.7 km away), GEM location L100001083423.
 - Nearby: Potomac Energy Center (fossil gas, operating, 5.2 km away), GEM location L100000401992.
+- Nearby: Amazon IAD243–292 Data Center power station (fossil liquids, pre-construction, 5.5 km away), GEM location L100001098856.
 - Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 6.2 km away), GEM location L100001083424.
 - Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 6.3 km away), GEM location L100001083421.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 7.1 km away), GEM location L100001104373.
 - Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 7.2 km away), GEM location L100001083422.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 9.4 km away), GEM location L100001090431.
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 9.7 km away), GEM location L100001090128.
 - In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
 - In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
@@ -3014,8 +3147,11 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 ## Kincora Data Center power station
 
 - Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 0.6 km away), GEM location L100001083424.
+- Nearby: Amazon IAD243–292 Data Center power station (fossil liquids, pre-construction, 1.0 km away), GEM location L100001098856.
 - Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 1.0 km away), GEM location L100001083421.
 - Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 1.9 km away), GEM location L100001083422.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 4.4 km away), GEM location L100001104373.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 5.6 km away), GEM location L100001090431.
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 6.3 km away), GEM location L100001090128.
 - Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 9.5 km away), GEM location L100001083423.
 - In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
@@ -3082,9 +3218,12 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 
 - Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 3.7 km away), GEM location L100001083423.
 - Nearby: Potomac Energy Center (fossil gas, operating, 5.2 km away), GEM location L100000401992.
+- Nearby: Amazon IAD243–292 Data Center power station (fossil liquids, pre-construction, 5.5 km away), GEM location L100001098856.
 - Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 6.2 km away), GEM location L100001083424.
 - Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 6.3 km away), GEM location L100001083421.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 7.1 km away), GEM location L100001104373.
 - Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 7.2 km away), GEM location L100001083422.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 9.4 km away), GEM location L100001090431.
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 9.7 km away), GEM location L100001090128.
 - In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
 - In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
@@ -3143,9 +3282,12 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 
 - Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 3.7 km away), GEM location L100001083423.
 - Nearby: Potomac Energy Center (fossil gas, operating, 5.2 km away), GEM location L100000401992.
+- Nearby: Amazon IAD243–292 Data Center power station (fossil liquids, pre-construction, 5.5 km away), GEM location L100001098856.
 - Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 6.2 km away), GEM location L100001083424.
 - Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 6.3 km away), GEM location L100001083421.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 7.1 km away), GEM location L100001104373.
 - Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 7.2 km away), GEM location L100001083422.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 9.4 km away), GEM location L100001090431.
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 9.7 km away), GEM location L100001090128.
 - In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
 - In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
@@ -3203,8 +3345,9 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 ## Microsoft Gainesville Data Center power station
 
 - Nearby: CloudHQ MDC Campus power station (fossil liquids, construction, 2.9 km away), GEM location L100001089783.
-- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, 3.2 km away), GEM location L100001090129.
+- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, pre-construction, 3.2 km away), GEM location L100001090129.
 - Nearby: Cloud HQ MCC Campus power station (fossil liquids, operating, 3.5 km away), GEM location L100001083417.
+- Nearby: Amazon IAD45 Data Center power station (fossil liquids, pre-construction, 4.3 km away), GEM location L100001096653.
 - Nearby: Iron Mountain Manassas Data Centers power station (fossil liquids, operating, 5.5 km away), GEM location L100001089943.
 - In this batch, same county: Amazon Manassas IAD-100 Data Center power station (us-va:new:amazon-manassas-iad-100-data-center-power-station).
 - In this batch, same county: Amazon Manassas IAD-132 Data Center power station (us-va:new:amazon-manassas-iad-132-data-center-power-station).
@@ -3229,7 +3372,8 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 ## Microsoft Manassas Data Center power station
 
 - Nearby: Iron Mountain Manassas Data Centers power station (fossil liquids, operating, 2.7 km away), GEM location L100001089943.
-- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, 6.8 km away), GEM location L100001090129.
+- Nearby: Amazon IAD45 Data Center power station (fossil liquids, pre-construction, 3.8 km away), GEM location L100001096653.
+- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, pre-construction, 6.8 km away), GEM location L100001090129.
 - Nearby: CloudHQ MDC Campus power station (fossil liquids, construction, 7.6 km away), GEM location L100001089783.
 - Nearby: Cloud HQ MCC Campus power station (fossil liquids, operating, 9.3 km away), GEM location L100001083417.
 - In this batch, same county: Amazon Manassas IAD-100 Data Center power station (us-va:new:amazon-manassas-iad-100-data-center-power-station).
@@ -3345,6 +3489,8 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 ## Microsoft Aldie Blue Ridge Data Center power station
 
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 5.1 km away), GEM location L100001090128.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 6.0 km away), GEM location L100001090431.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 6.4 km away), GEM location L100001104373.
 - In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
 - In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
 - In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
@@ -3467,7 +3613,8 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 ## Nova Mango Farms Bristow Data Center power station
 
 - Nearby: Iron Mountain Manassas Data Centers power station (fossil liquids, operating, 3.4 km away), GEM location L100001089943.
-- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, 7.9 km away), GEM location L100001090129.
+- Nearby: Amazon IAD45 Data Center power station (fossil liquids, pre-construction, 4.2 km away), GEM location L100001096653.
+- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, pre-construction, 7.9 km away), GEM location L100001090129.
 - Nearby: CloudHQ MDC Campus power station (fossil liquids, construction, 8.4 km away), GEM location L100001089783.
 - In this batch, same county: Amazon Manassas IAD-100 Data Center power station (us-va:new:amazon-manassas-iad-100-data-center-power-station).
 - In this batch, same county: Amazon Manassas IAD-132 Data Center power station (us-va:new:amazon-manassas-iad-132-data-center-power-station).
@@ -3491,9 +3638,12 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 
 ## NTT Ashburn Gigabit Plaza Data Center power station
 
+- Nearby: Amazon IAD243–292 Data Center power station (fossil liquids, pre-construction, 2.6 km away), GEM location L100001098856.
 - Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 3.1 km away), GEM location L100001083424.
 - Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 3.2 km away), GEM location L100001083421.
 - Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 4.2 km away), GEM location L100001083422.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 4.6 km away), GEM location L100001104373.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 6.6 km away), GEM location L100001090431.
 - Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 7.0 km away), GEM location L100001083423.
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 7.1 km away), GEM location L100001090128.
 - Nearby: Potomac Energy Center (fossil gas, operating, 7.9 km away), GEM location L100000401992.
@@ -3553,6 +3703,7 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 ## NTT Gainesville VA10 VA11 Data Center power station
 
 - Nearby: Iron Mountain Manassas Data Centers power station (fossil liquids, operating, 6.6 km away), GEM location L100001089943.
+- Nearby: Amazon IAD45 Data Center power station (fossil liquids, pre-construction, 7.5 km away), GEM location L100001096653.
 - In this batch, same county: Amazon Manassas IAD-100 Data Center power station (us-va:new:amazon-manassas-iad-100-data-center-power-station).
 - In this batch, same county: Amazon Manassas IAD-132 Data Center power station (us-va:new:amazon-manassas-iad-132-data-center-power-station).
 - In this batch, same county: Amazon Manassas IAD-14 Data Center power station (us-va:new:amazon-manassas-iad-14-data-center-power-station).
@@ -3576,8 +3727,11 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 ## QTS Sterling Data Center power station
 
 - Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 0.5 km away), GEM location L100001083424.
+- Nearby: Amazon IAD243–292 Data Center power station (fossil liquids, pre-construction, 0.9 km away), GEM location L100001098856.
 - Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 0.9 km away), GEM location L100001083421.
 - Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 1.7 km away), GEM location L100001083422.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 4.5 km away), GEM location L100001104373.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 5.7 km away), GEM location L100001090431.
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 6.4 km away), GEM location L100001090128.
 - Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 9.5 km away), GEM location L100001083423.
 - In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
@@ -3635,8 +3789,9 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 
 ## QTS Manassas Data Center power station
 
-- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, 1.6 km away), GEM location L100001090129.
+- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, pre-construction, 1.6 km away), GEM location L100001090129.
 - Nearby: CloudHQ MDC Campus power station (fossil liquids, construction, 2.4 km away), GEM location L100001089783.
+- Nearby: Amazon IAD45 Data Center power station (fossil liquids, pre-construction, 2.5 km away), GEM location L100001096653.
 - Nearby: Iron Mountain Manassas Data Centers power station (fossil liquids, operating, 3.5 km away), GEM location L100001089943.
 - Nearby: Cloud HQ MCC Campus power station (fossil liquids, operating, 4.2 km away), GEM location L100001083417.
 - In this batch, same county: Amazon Manassas IAD-100 Data Center power station (us-va:new:amazon-manassas-iad-100-data-center-power-station).
@@ -3662,8 +3817,11 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 ## QTS Ashburn Shellhorn Data Center power station
 
 - Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 2.8 km away), GEM location L100001083424.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 2.9 km away), GEM location L100001104373.
+- Nearby: Amazon IAD243–292 Data Center power station (fossil liquids, pre-construction, 2.9 km away), GEM location L100001098856.
 - Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 3.2 km away), GEM location L100001083421.
 - Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 4.1 km away), GEM location L100001083422.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 4.8 km away), GEM location L100001090431.
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 5.3 km away), GEM location L100001090128.
 - Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 8.5 km away), GEM location L100001083423.
 - Nearby: Potomac Energy Center (fossil gas, operating, 8.7 km away), GEM location L100000401992.
@@ -3722,18 +3880,17 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 
 ## QTS Richmond Data Center power station
 
-- Same name: QTS Richmond V Data Center power station (fossil liquids, construction), GEM location L100001089971.
+- Same name: QTS Richmond V Data Center power station (fossil liquids, pre-construction), GEM location L100001089971.
 - Nearby: Iron Mountain Henrico Data Center power station (fossil liquids, pre-construction, 1.5 km away), GEM location L100001089955.
-- Nearby: QTS Richmond V Data Center power station (fossil liquids, construction, 2.6 km away), GEM location L100001089971.
+- Nearby: QTS Richmond V Data Center power station (fossil liquids, pre-construction, 2.6 km away), GEM location L100001089971.
 - Nearby: C4GT power station (fossil gas, cancelled, 8.5 km away), GEM location L100000402394.
 - In this batch, same county: Meta Sandston Data Center power station (us-va:new:meta-sandston-data-center-power-station).
 - In this batch, same name: QTS Richmond V Data Center power station (L100001089971:G100001102650:status).
 - In this batch, same name: QTS Richmond V Data Center power station (L100001089971:G100001102650:status-detail).
-- In this batch, same name: QTS Richmond V Data Center power station (L100001089971:G100001102650:status-timeline).
 
 ## Meta Sandston Data Center power station
 
-- Nearby: QTS Richmond V Data Center power station (fossil liquids, construction, 0.0 km away), GEM location L100001089971.
+- Nearby: QTS Richmond V Data Center power station (fossil liquids, pre-construction, 0.0 km away), GEM location L100001089971.
 - Nearby: Iron Mountain Henrico Data Center power station (fossil liquids, pre-construction, 2.7 km away), GEM location L100001089955.
 - Nearby: Darbytown power station (fossil gas, operating, 9.5 km away), GEM location L100000402353.
 - In this batch, same county: QTS Richmond Data Center power station (us-va:new:qts-richmond-data-center-power-station).
@@ -3798,6 +3955,8 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 ## Wheeler Survey Sterling Data Center power station
 
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 4.6 km away), GEM location L100001090128.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 5.5 km away), GEM location L100001090431.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 5.9 km away), GEM location L100001104373.
 - In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
 - In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
 - In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
@@ -3856,6 +4015,9 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 - Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 3.6 km away), GEM location L100001083422.
 - Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 4.0 km away), GEM location L100001083424.
 - Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 4.1 km away), GEM location L100001083421.
+- Nearby: Amazon IAD243–292 Data Center power station (fossil liquids, pre-construction, 4.8 km away), GEM location L100001098856.
+- Nearby: Digital Dulles Data Center power station (fossil gas, fossil liquids, announced, pre-construction, 5.5 km away), GEM location L100001090431.
+- Nearby: Amazon IAD180–183 Data Center power station (fossil liquids, construction, 6.1 km away), GEM location L100001104373.
 - Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 6.4 km away), GEM location L100001090128.
 - In this batch, same county: Amazon Springfield DCA-64 Data Center power station (us-va:new:amazon-springfield-dca-64-data-center-power-station).
 - In this batch, same county: Amazon Herndon IAD-500 Data Center power station (us-va:new:amazon-herndon-iad-500-data-center-power-station).
@@ -3924,3 +4086,12 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 ## MAMaC Tech Campus One Data Center power station
 
 - In this batch, same county: Otterdam Technology Group Data Center power station (us-va:new:otterdam-technology-group-data-center-power-station).
+
+## Stack Danville power station
+
+No GEM plant of any fuel shares its name or sits within 10 kilometers of its point. No other record in this batch overlaps it. gem.wiki shows no page with its name.
+
+## Excursion Generating Station
+
+- Nearby: Expedition Generating Station (fossil gas, pre-construction, same county), GEM location L100001064676.
+- Nearby: Tenaska Virginia generating station (fossil gas, operating, same county), GEM location L100000401626.

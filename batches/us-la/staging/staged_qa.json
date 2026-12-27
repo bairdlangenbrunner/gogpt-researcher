@@ -13,12 +13,16 @@
     "generated": "2026-12-10T13:38:27-05:00",
     "mode": "update",
     "counts": {
-      "records": 100
+      "records": 102
     },
     "edits": [
       {
         "date": "2026-12-22",
         "note": "1 questions removed because the date was found, 1 cut down to the part still open, 1 marked as the answer for a step no source dates"
+      },
+      {
+        "date": "2026-12-23",
+        "note": "1 question added: the LNG database lists Plaquemines Phase 2 as operating"
       }
     ]
   },
@@ -255,17 +259,30 @@
     {
       "gem_unit_id": "G100001073961",
       "concern_type": "location",
-      "question": "Should this placeholder plant's coordinates be left as they are?",
-      "finding": "The plan gives no street address or parcel for this unit. It says only that the unit follows retirements at the Brame Energy Center.",
-      "recommendation": "Leave the coordinates and the approximate accuracy as they are until Cleco names a site in a filing.",
-      "refs": {},
+      "question": "Is the center of Boyce the right point until Cleco names a site?",
+      "finding": "The 2025 plan named no site. A December 8, 2026 news story now places the plant near Boyce in Rapides Parish. No source gives an address or parcel.",
+      "recommendation": "Move the point to the center of Boyce and keep the accuracy approximate. Look for the site plan in docket U-38035 at the next update.",
+      "refs": {
+        "links": [
+          "https://www.bicmagazine.com/industry/powergen/cleco-advances-756-mw-power-plant-louisiana/"
+        ]
+      },
       "gem_plant_id": "L100001064292",
       "plant_name": "Cleco Power 2025 IRP power station 1",
       "country": "United States",
       "unit_name": "1 IRP",
       "fields": {},
-      "researcher_notes": "I searched the plan at https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d for an address, parcel or site name. I also tried geocoding the Brame Energy Center, but the geocoder returned no match. The satellite step was skipped because there is no named site to look at.",
-      "record_id": "L100001064292:G100001073961:qa-location-1"
+      "researcher_notes": "The proposed location edit on this plant makes this change.\n\nWhere to find it:\n- BIC Magazine, December 8, 2026: https://www.bicmagazine.com/industry/powergen/cleco-advances-756-mw-power-plant-louisiana/\n\nThe earlier advice was to leave the old point alone because the plan named no site. The news story changes that.",
+      "record_id": "L100001064292:G100001073961:qa-location-1",
+      "verifications": [
+        {
+          "url": "https://www.bicmagazine.com/industry/powergen/cleco-advances-756-mw-power-plant-louisiana/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "BIC Magazine story of December 8, 2026. It says the plant will be near Boyce in Rapides Parish."
+        }
+      ]
     },
     {
       "gem_unit_id": "G100001073961",
@@ -619,13 +636,13 @@
     {
       "gem_unit_id": "G100001094546",
       "concern_type": "Status",
-      "question": "Is the Pointe Coupee air permit application recent enough to note in Status Detail?",
-      "finding": "Entergy Louisiana filed a Title V air permit initial application on April 7, 2026 for agency interest 250611, and added modeling information in August 2026. The IEEFA report of November 2026 says the commission case U-37882 filed March 25, 2026 was still pending.",
-      "recommendation": "Add a Status Detail line on top for each unit noting the April 2026 air permit application and the pending commission case, with the links in the note.",
+      "question": "Should the April 2026 air permit application also go in Status Detail?",
+      "finding": "Entergy Louisiana filed the first Title V air permit application for Pointe Coupee on April 7, 2026 and added modeling information in August 2026. The utility commission approved the plants on December 16, 2026 in docket U-37882.",
+      "recommendation": "Accept the proposed Status Detail entry on the commission approval for all three units. Add a line under it on the April 2026 air permit application, with the state link in the note.",
       "refs": {
         "links": [
-          "https://ieefa.org/sites/default/files/2026-11/Entergy%27s%20Natural%20Gas%20Buildout_November%202026.pdf",
-          "https://edms.deq.louisiana.gov/app/doc/view?doc=15325201"
+          "https://edms.deq.louisiana.gov/app/doc/view?doc=15325201",
+          "https://www.utilitydive.com/news/louisiana-psc-approves-52-gw-entergy-gas-plants-for-meta-data-center-campu/886172/"
         ]
       },
       "gem_plant_id": "L100001083552",
@@ -633,7 +650,7 @@
       "country": "United States",
       "unit_name": "1",
       "fields": {},
-      "researcher_notes": "Permit list: https://edms.deq.louisiana.gov/app/doc/view?doc=15179153 (390 pages, not read in full). IEEFA report: https://ieefa.org/sites/default/files/2026-11/Entergy%27s%20Natural%20Gas%20Buildout_November%202026.pdf page 5, paragraph starting 'In March 2026, Entergy filed another application'. This is not a status change.",
+      "researcher_notes": "Where to find it:\n- Air permit application, agency interest number 250611: https://edms.deq.louisiana.gov/app/doc/view?doc=15325201\n- Permit list: https://edms.deq.louisiana.gov/app/doc/view?doc=15179153 (390 pages, not read in full)\n- Commission vote, Utility Dive, December 17, 2026: https://www.utilitydive.com/news/louisiana-psc-approves-52-gw-entergy-gas-plants-for-meta-data-center-campu/886172/\n\nThis is not a status change. The air permit has not been issued as far as I found.",
       "record_id": "L100001083552:G100001094546:qa-status-3",
       "checks": [
         10,
@@ -1496,7 +1513,9 @@
       "recommendation": "Do not attach J4110 to Hargis-Hebert. Handle it as a separate Cleco gas project in the statewide queue review, and check whether it matches the Bonin Generating Station entry.",
       "refs": {
         "links": [
-          "https://www.misoenergy.org/api/giqueue/getprojects"
+          "https://www.misoenergy.org/api/giqueue/getprojects",
+          "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+          "https://www.interconnection.fyi/project/miso-j4110"
         ]
       },
       "proposed_value": {},
@@ -1506,7 +1525,21 @@
       "unit_name": "U-1",
       "fields": {},
       "researcher_notes": "Open https://www.misoenergy.org/api/giqueue/getprojects and find projectNumber J4110. It reads fuelType Gas, facilityType Combustion Turbine (Simple Cycle), summerNetMW 400.0, transmissionOwner CLECO POWER LLC, poiName Rork - Sellers Road 230.0kV, applicationStatus Active. The pre-sweep harvest also listed this entry under the Bonin Generating Station plant. The queue page itself is drawn by scripts, so I read the data file it loads.",
-      "record_id": "L100000402040:G100000403060:qa-identity-1"
+      "record_id": "L100000402040:G100000403060:qa-identity-1",
+      "verifications": [
+        {
+          "url": "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+          "ok": true,
+          "contains_value": true,
+          "note": "MISO's own queue page, for people. The Download All to CSV button above the table gives every column of the queue; search the file for J4110."
+        },
+        {
+          "url": "https://www.interconnection.fyi/project/miso-j4110",
+          "ok": true,
+          "contains_value": true,
+          "note": "interconnection.fyi's copy of the MISO queue row for J4110. It is a copy, not a second source."
+        }
+      ]
     },
     {
       "gem_unit_id": "G100000403546",
@@ -2052,10 +2085,10 @@
       "gem_plant_id": "L100001064292",
       "plant_name": "Cleco Power 2025 IRP power station 1",
       "concern_type": "Capacity (MW)",
-      "question": "Should this placeholder become Cleco's 756 MW combined cycle plant near Boyce that Cleco asked the commission to certify in docket U-38035?",
+      "question": "Is Cleco's 756 MW plant near Boyce the same project as this 665 MW plan placeholder?",
       "finding": "Cleco filed on July 1, 2026 for a new combined cycle plant that it says is needed for its whole system whether or not the Applied Digital data center is built, and that its interim resource plan shows. Testimony of November 20, 2026 gives 756 MW and commercial operation as early as March 2033, and a December 8, 2026 news story places it near Boyce in Rapides Parish. This placeholder is that plan's 665 MW combined cycle for 2033, so the docket plant and the placeholder are the same resource.",
-      "recommendation": "Update this plant, not a new one: rename it Cleco Delta Forge power station and keep the old name under Other Name(s), set Capacity to 756 MW, change Status to pre-construction with a July 2026 milestone, keep Start year 2033, move the point to Boyce at 31.3885, -92.6718 with approximate accuracy and Local area Rapides, keep Cleco Power LLC as owner, and add the application, the testimony and the news story as sources.",
-      "researcher_notes": "The merge chose an update over a new plant for three reasons. First, the application, page 12, says Cleco's long term resource planning, including the Interim Integrated Resource Plan filed September 5, 2025, shows the company needs new dispatchable generation, and that the project reinforces that need but does not create it. Second, the same page says the combined cycle generator is required regardless of the project and will serve as a system resource. Third, the plan's preferred portfolio has exactly one combined cycle before 2039, the 665 MW unit in 2033 in Table 8.5 on page 62, and the testimony gives March 2033 as the earliest operation date. Cleco also extended its 2027 plan schedule on October 27, 2026 because this docket will change its resource planning. Where the values sit: the application of July 1, 2026, first pages, asks for construction of new generation, a combined cycle gas turbine, in Rapides Parish. The Dauphinais testimony of November 20, 2026 reads a new 756 MW CCGT generation facility located near Applied Digital's project, with operation as early as March 2033; Cleco's own cost model uses mid 2034. The BIC Magazine story of December 8, 2026 says the plant will be near Boyce and that Cleco wants a decision by March 2027. Data Center Dynamics reported the same 756 MW plant on July 22, 2026. The status change rests on the application and the testimony, both commission filings, and the news reports. The name Delta Forge comes from Applied Digital's data center campus, Delta Forge 1, which the plant will serve. MISO request J4299, 770 MW with Cleco as the transmission owner, may be this plant, but the queue shows no fuel or site, so it is not cited. The earlier plant check on this placeholder confirmed the plan values and did not have this docket; this question replaces its capacity and status values.",
+      "recommendation": "Treat them as one plant and do not create a second one. Accept the proposed name, capacity, status, location and Status Detail edits on this plant together.",
+      "researcher_notes": "The merge chose an update over a new plant for three reasons. First, the application, page 12, says Cleco's long term resource planning, including the Interim Integrated Resource Plan filed September 5, 2025, shows the company needs new dispatchable generation, and that the project reinforces that need but does not create it. Second, the same page says the combined cycle generator is required regardless of the project and will serve as a system resource. Third, the plan's preferred portfolio has exactly one combined cycle before 2039, the 665 MW unit in 2033 in Table 8.5 on page 62, and the testimony gives March 2033 as the earliest operation date. Cleco also extended its 2027 plan schedule on October 27, 2026 because this docket will change its resource planning. Where the values sit: the application of July 1, 2026, first pages, asks for construction of new generation, a combined cycle gas turbine, in Rapides Parish. The Dauphinais testimony of November 20, 2026 reads a new 756 MW CCGT generation facility located near Applied Digital's project, with operation as early as March 2033; Cleco's own cost model uses mid 2034. The BIC Magazine story of December 8, 2026 says the plant will be near Boyce and that Cleco wants a decision by March 2027. Data Center Dynamics reported the same 756 MW plant on July 22, 2026. The status change rests on the application and the testimony, both commission filings, and the news reports. The name Delta Forge comes from Applied Digital's data center campus, Delta Forge 1, which the plant will serve. MISO request J4299, 770 MW with Cleco as the transmission owner, may be this plant, but the queue shows no fuel or site, so it is not cited. The earlier plant check on this placeholder confirmed the plan values and did not have this docket; this question replaces its capacity and status values. Keep Start year at 2033 and keep Cleco Power LLC as the owner. The five edits this question once asked for are now proposed on this plant as separate changes.",
       "refs": {
         "links": [
           "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=i0LkBf6bqsU%3D",
@@ -2283,6 +2316,51 @@
       "concern_type_raw": "capacity"
     },
     {
+      "gem_unit_id": "G100001073246",
+      "concern_type": "Status",
+      "checks": [
+        6,
+        44
+      ],
+      "question": "Should Plaquemines Phase II stay at construction, with the LNG database changed to match?",
+      "finding": "GEM's LNG database lists Phase 2 of the terminal as operating since October 2025. This power unit is listed as construction. The owner reported in October 2026 that construction and commissioning continue, and it expects commercial operation of the second phase in mid-2027.",
+      "recommendation": "Keep this unit at construction. Ask the LNG team to move Phase 2 of the terminal back to construction until the owner declares commercial operation.",
+      "refs": {
+        "Status": [
+          "https://www.energy.gov/sites/default/files/2026-10/VG%20Plaquemines%20October%202026%20DOE%20Progress%20Report.pdf",
+          "https://www.energy.gov/sites/default/files/2026-03/VG%20Plaquemines%20Uprate%20DOE%20Application%20%283.4.26%29.pdf",
+          "https://s205.q4cdn.com/622838971/files/content_files/VG-Quarterly-Investor-Presentation_3Q2026_vF.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.energy.gov/sites/default/files/2026-10/VG%20Plaquemines%20October%202026%20DOE%20Progress%20Report.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://www.energy.gov/sites/default/files/2026-03/VG%20Plaquemines%20Uprate%20DOE%20Application%20%283.4.26%29.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://s205.q4cdn.com/622838971/files/content_files/VG-Quarterly-Investor-Presentation_3Q2026_vF.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "gem_plant_id": "L100001063717",
+      "plant_name": "Plaquemines LNG Terminal power station",
+      "country": "United States",
+      "unit_name": "Phase II",
+      "fields": {},
+      "researcher_notes": "A power plant that serves an LNG terminal should have the same status as the terminal phase it serves. Here the two databases differ.\n\nWhat the sources say:\n- Report to the Department of Energy, October 1, 2026, page 4: https://www.energy.gov/sites/default/files/2026-10/VG%20Plaquemines%20October%202026%20DOE%20Progress%20Report.pdf. It says the terminal exports commissioning cargos \"as the construction and commissioning of its facility continue\". It expects commercial operation of the second phase in mid-2027.\n- Application to the Department of Energy, March 2026: https://www.energy.gov/sites/default/files/2026-03/VG%20Plaquemines%20Uprate%20DOE%20Application%20%283.4.26%29.pdf. It says the remaining Phase 2 facilities will be in service by mid-2027.\n- Venture Global investor presentation for the third quarter of 2026: https://s205.q4cdn.com/622838971/files/content_files/VG-Quarterly-Investor-Presentation_3Q2026_vF.pdf. It lists \"significant Phase II construction, commissioning, and rectification work at Plaquemines\" for 2027.\n\nWhy the LNG database may say operating:\n- The terminal is already shipping cargoes. These are commissioning cargoes, sold before commercial operation. GEM counts a unit as operating from commercial operation.\n\nWhat was not found:\n- No source says the Phase II power plant itself is running.",
+      "record_id": "L100001063717:G100001073246:qa-status-1"
+    },
+    {
       "gem_plant_id": "L100000103958",
       "plant_name": "Roy S. Nelson Generating Plant",
       "concern_type": "Conversion/replacement?",
@@ -2351,6 +2429,59 @@
       "fields": {},
       "record_id": "us-la:plant:qa-planned-retire-8",
       "irp": true
+    },
+    {
+      "gem_plant_id": "",
+      "plant_name": "Benton power station",
+      "country": "United States",
+      "concern_type": "duplicate",
+      "question": "Is Benton the same project as SWEPCO 2024 IRP power station 2, which GEM already lists in Arkansas?",
+      "finding": "SWEPCO's 2024 plan has one new combined cycle plant, 1,100 MW in planning year 2032/33, and GEM holds it as SWEPCO 2024 IRP power station 2 (L100001063523). Benton is a SWEPCO combined cycle of about 1,300 MW due in March 2031. I found no document that says the two are the same.",
+      "recommendation": "Hold the Benton add until this is answered. If they are the same project, update SWEPCO 2024 IRP power station 2 with the Benton details instead of adding a second plant.",
+      "researcher_notes": "Where to look:\n- The plan is at https://www.swepco.com/lib/docs/community/projects/SWEPCO_AR_2024_IRP_Final_Draft_Report_2-14-2025.pdf . Table 41 on page 121 shows 1,100 MW in the New CC column for 2032/33. The table is an image, so a text search will not find it.\n- The database note on station 2 says the researcher spread the plan's plants across Louisiana, Texas and Arkansas. Its Arkansas location is not from the plan.\n- The Benton project is named in the AEP release at https://www.aep.com/news/stories/view/11946/ .\n\nWhy they may match: same owner, same technology and close start years.\n\nWhy they may differ: Benton is about 200 MW larger and starts a year or more earlier.",
+      "refs": {
+        "links": [
+          "https://www.swepco.com/lib/docs/community/projects/SWEPCO_AR_2024_IRP_Final_Draft_Report_2-14-2025.pdf",
+          "https://www.aep.com/news/stories/view/11946/"
+        ]
+      },
+      "proposed_value": {},
+      "fields": {},
+      "checks": [
+        39
+      ],
+      "related_record_ids": [
+        "us-la:new:benton-power-station"
+      ],
+      "record_id": "us-la:new:benton-power-station:qa-duplicate-1"
+    },
+    {
+      "gem_unit_id": "G100001122505",
+      "concern_type": "Turbine/Engine Technology",
+      "question": "Should Project Cayman be split into an engine unit and a turbine unit?",
+      "finding": "ONE Nuclear said on November 16, 2026 that the 1,800 MW project will combine reciprocating gas engines with simple cycle gas turbines. It gives no megawatts for either type and says final equipment is still to be chosen.",
+      "recommendation": "Keep one unit with Technology unknown for now. Split it when a permit application or company filing gives the size of each type.",
+      "refs": {
+        "links": [
+          "https://www.sec.gov/Archives/edgar/data/1846416/000149315226052554/ex99-1.htm"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1846416/000149315226052554/ex99-1.htm",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "ONE Nuclear release of November 16, 2026, Project Cayman section."
+        }
+      ],
+      "gem_plant_id": "L100001106383",
+      "plant_name": "Project Cayman power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Where to find it:\n- The November 16, 2026 release, Project Cayman section: https://www.sec.gov/Archives/edgar/data/1846416/000149315226052554/ex99-1.htm\n\nThe web form takes one technology for a unit, and neither engines nor turbines alone would be right.",
+      "record_id": "L100001106383:G100001122505:qa-technology-1"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Access ledger: us-ga
 
-Written 2026-12-11 00:36:09. 21 sources are on the scope's list. 21 opened, 44 opened only in part, 7 could not be opened (0 of those still lack a route). 82 other cited pages load.
+Written 2026-12-24 23:25:19. 21 sources are on the scope's list. 21 opened, 44 opened only in part, 7 could not be opened (0 of those still lack a route). 82 other cited pages load.
 
 ## Opened
 
