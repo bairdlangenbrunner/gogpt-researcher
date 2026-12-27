@@ -5,48 +5,60 @@
   "country": "Germany",
   "mode": "update",
   "model": "sonnet",
-  "generated": "2026-10-05T15:29:09-04:00",
+  "generated": "2026-11-17T14:55:00-05:00",
   "done": true,
-  "urls_attempted": 7,
+  "urls_attempted": 4,
   "urls_verified": 4
  },
  "units": [
   {
    "gem_unit_id": "G100000412873",
    "unit_name": "CC1, timepoint 1",
+   "findings": {},
+   "not_found": [
+    "Start year",
+    "Turbine/Engine Technology",
+    "Equipment Manufacturer/Model",
+    "Latest Activity"
+   ],
+   "notes": "The old Leag pages in the brief did not show the values. I did not change the cancelled status. A question is raised about the status and the start year."
+  },
+  {
+   "gem_unit_id": "G100001102000",
+   "unit_name": "Unit A, timepoint 2",
    "findings": {
-    "Latest Activity": {
-     "value": "Year: 2026, Month: 9, Day: 9",
+    "Status Detail": {
+     "value": "In November 2026 the Bundesnetzagentur capacity tender awarded Lausitz Energie Kraftwerke AG four contracts for the Jänschwalde conversions to gas (list dated 3 November 2026). The list does not say which coal unit each award belongs to.",
      "refs": [
-      "https://www.leag.de/de/news/details/leag-beteiligt-sich-mit-mehreren-projekten-und-standorten-an-der-ausschreibung-fuer-zukunftskraftwerke/",
-      "https://www.lausitz.tv/2026/09/09/leag-bewirbt-sich-mit-mehreren-kraftwerksprojekten-fuer-zukunftskraftwerke/"
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3",
+      "https://www.volksstimme.de/panorama/leag-gewinnt-zuschlag-fur-sieben-gaskraftwerks-projekte-4349786"
      ],
      "verifications": [
       {
-       "url": "https://www.leag.de/de/news/details/leag-beteiligt-sich-mit-mehreren-projekten-und-standorten-an-der-ausschreibung-fuer-zukunftskraftwerke/",
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3",
        "ok": true,
        "contains_value": true,
        "name_found": true
       },
       {
-       "url": "https://www.lausitz.tv/2026/09/09/leag-bewirbt-sich-mit-mehreren-kraftwerksprojekten-fuer-zukunftskraftwerke/",
+       "url": "https://www.volksstimme.de/panorama/leag-gewinnt-zuschlag-fur-sieben-gaskraftwerks-projekte-4349786",
        "ok": true,
        "contains_value": true,
        "name_found": true
       }
      ],
-     "tier": "medium",
-     "independent": true,
-     "note": "On 9 September 2026 LEAG said it is bidding in the first capacity tender for new power plants, with sites including Jänschwalde. The Bundesnetzagentur will publish awards by 3 November 2026. No project details were given."
+     "tier": "high",
+     "independent": false,
+     "note": "The Bundesnetzagentur award list for the capacity tender with bid date 8 September 2026 (https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3) lists four awards to Lausitz Energie Kraftwerke AG in Brandenburg (LZK-0926-13, LZK-0926-17, LZK-0926-21 and LZK-0926-40). A dpa report in the Volksstimme of 3 November 2026 (https://www.volksstimme.de/panorama/leag-gewinnt-zuschlag-fur-sieben-gaskraftwerks-projekte-4349786) says four of the seven winning projects are at Jänschwalde. The award list gives no unit names, so I cannot tie an award to this unit."
     },
-    "Status Detail": {
-     "value": "LEAG has entered the Jänschwalde site in the first capacity tender. Awards are due by 3 November 2026.",
+    "Fuel": {
+     "value": "fossil gas: natural gas",
      "refs": [
-      "https://www.leag.de/de/news/details/leag-beteiligt-sich-mit-mehreren-projekten-und-standorten-an-der-ausschreibung-fuer-zukunftskraftwerke/"
+      "https://www.volksstimme.de/panorama/leag-gewinnt-zuschlag-fur-sieben-gaskraftwerks-projekte-4349786"
      ],
      "verifications": [
       {
-       "url": "https://www.leag.de/de/news/details/leag-beteiligt-sich-mit-mehreren-projekten-und-standorten-an-der-ausschreibung-fuer-zukunftskraftwerke/",
+       "url": "https://www.volksstimme.de/panorama/leag-gewinnt-zuschlag-fur-sieben-gaskraftwerks-projekte-4349786",
        "ok": true,
        "contains_value": true,
        "name_found": true
@@ -54,26 +66,381 @@
      ],
      "tier": "medium",
      "independent": false,
-     "note": "This is a bid, not a decision. The status stays pre-construction."
+     "note": "The dpa report in the Volksstimme (https://www.volksstimme.de/panorama/leag-gewinnt-zuschlag-fur-sieben-gaskraftwerks-projekte-4349786) says the new plants are to burn natural gas at first and hydrogen by 2045 at the latest. It names natural gas for the winning plants in general, not this unit by name."
+    },
+    "Conversion/replacement?": {
+     "value": "conversion",
+     "refs": [
+      "https://www.zfk.de/politik/regulierung/neue-gaskraftwerke-ueberblick-gewinner-standorte-preise"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.zfk.de/politik/regulierung/neue-gaskraftwerke-ueberblick-gewinner-standorte-preise",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "A zfk article of November 2026 (https://www.zfk.de/politik/regulierung/neue-gaskraftwerke-ueberblick-gewinner-standorte-preise) says Leag bid for Jänschwalde and Boxberg with a conversion of existing plants rather than new builds. It does not name this unit."
     }
    },
    "not_found": [
-    "Status",
-    "Start year",
     "Capacity (MW)",
-    "Equipment Manufacturer/Model"
+    "Turbine/Engine Technology",
+    "Equipment Manufacturer/Model",
+    "Latest Activity"
    ],
-   "notes": "Status stays pre-construction. An AFRY page of 5 July 2023 says the plant uses an H-class gas turbine of the newest generation, but names no maker."
+   "notes": "The award list and press name four conversion awards at Jänschwalde but no unit. The project is moving, so Latest Activity is left alone. No turbine model or nameplate figure was found."
+  },
+  {
+   "gem_unit_id": "G100001102001",
+   "unit_name": "Unit B, timepoint 2",
+   "findings": {
+    "Status Detail": {
+     "value": "In November 2026 the Bundesnetzagentur capacity tender awarded Lausitz Energie Kraftwerke AG four contracts for the Jänschwalde conversions to gas (list dated 3 November 2026). The list does not say which coal unit each award belongs to.",
+     "refs": [
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3",
+      "https://www.volksstimme.de/panorama/leag-gewinnt-zuschlag-fur-sieben-gaskraftwerks-projekte-4349786"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.volksstimme.de/panorama/leag-gewinnt-zuschlag-fur-sieben-gaskraftwerks-projekte-4349786",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Bundesnetzagentur award list for the capacity tender with bid date 8 September 2026 (https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3) lists four awards to Lausitz Energie Kraftwerke AG in Brandenburg (LZK-0926-13, LZK-0926-17, LZK-0926-21 and LZK-0926-40). A dpa report in the Volksstimme of 3 November 2026 (https://www.volksstimme.de/panorama/leag-gewinnt-zuschlag-fur-sieben-gaskraftwerks-projekte-4349786) says four of the seven winning projects are at Jänschwalde. The award list gives no unit names, so I cannot tie an award to this unit."
+    },
+    "Fuel": {
+     "value": "fossil gas: natural gas",
+     "refs": [
+      "https://www.volksstimme.de/panorama/leag-gewinnt-zuschlag-fur-sieben-gaskraftwerks-projekte-4349786"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.volksstimme.de/panorama/leag-gewinnt-zuschlag-fur-sieben-gaskraftwerks-projekte-4349786",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The dpa report in the Volksstimme (https://www.volksstimme.de/panorama/leag-gewinnt-zuschlag-fur-sieben-gaskraftwerks-projekte-4349786) says the new plants are to burn natural gas at first and hydrogen by 2045 at the latest. It names natural gas for the winning plants in general, not this unit by name."
+    },
+    "Conversion/replacement?": {
+     "value": "conversion",
+     "refs": [
+      "https://www.zfk.de/politik/regulierung/neue-gaskraftwerke-ueberblick-gewinner-standorte-preise"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.zfk.de/politik/regulierung/neue-gaskraftwerke-ueberblick-gewinner-standorte-preise",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "A zfk article of November 2026 (https://www.zfk.de/politik/regulierung/neue-gaskraftwerke-ueberblick-gewinner-standorte-preise) says Leag bid for Jänschwalde and Boxberg with a conversion of existing plants rather than new builds. It does not name this unit."
+    },
+    "Start year": {
+     "value": "2031",
+     "refs": [
+      "https://www.volksstimme.de/panorama/leag-gewinnt-zuschlag-fur-sieben-gaskraftwerks-projekte-4349786"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.volksstimme.de/panorama/leag-gewinnt-zuschlag-fur-sieben-gaskraftwerks-projekte-4349786",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The dpa report (https://www.volksstimme.de/panorama/leag-gewinnt-zuschlag-fur-sieben-gaskraftwerks-projekte-4349786) says the new gas plants are to deliver power from 2031. It does not name this unit."
+    }
+   },
+   "not_found": [
+    "Capacity (MW)",
+    "Turbine/Engine Technology",
+    "Equipment Manufacturer/Model",
+    "Latest Activity"
+   ],
+   "notes": "The award list and press name four conversion awards at Jänschwalde but no unit. The project is moving, so Latest Activity is left alone. No turbine model or nameplate figure was found."
+  },
+  {
+   "gem_unit_id": "G100001102002",
+   "unit_name": "Unit C, timepoint 2",
+   "findings": {
+    "Status Detail": {
+     "value": "In November 2026 the Bundesnetzagentur capacity tender awarded Lausitz Energie Kraftwerke AG four contracts for the Jänschwalde conversions to gas (list dated 3 November 2026). The list does not say which coal unit each award belongs to.",
+     "refs": [
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3",
+      "https://www.volksstimme.de/panorama/leag-gewinnt-zuschlag-fur-sieben-gaskraftwerks-projekte-4349786"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.volksstimme.de/panorama/leag-gewinnt-zuschlag-fur-sieben-gaskraftwerks-projekte-4349786",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Bundesnetzagentur award list for the capacity tender with bid date 8 September 2026 (https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3) lists four awards to Lausitz Energie Kraftwerke AG in Brandenburg (LZK-0926-13, LZK-0926-17, LZK-0926-21 and LZK-0926-40). A dpa report in the Volksstimme of 3 November 2026 (https://www.volksstimme.de/panorama/leag-gewinnt-zuschlag-fur-sieben-gaskraftwerks-projekte-4349786) says four of the seven winning projects are at Jänschwalde. The award list gives no unit names, so I cannot tie an award to this unit."
+    },
+    "Fuel": {
+     "value": "fossil gas: natural gas",
+     "refs": [
+      "https://www.volksstimme.de/panorama/leag-gewinnt-zuschlag-fur-sieben-gaskraftwerks-projekte-4349786"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.volksstimme.de/panorama/leag-gewinnt-zuschlag-fur-sieben-gaskraftwerks-projekte-4349786",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The dpa report in the Volksstimme (https://www.volksstimme.de/panorama/leag-gewinnt-zuschlag-fur-sieben-gaskraftwerks-projekte-4349786) says the new plants are to burn natural gas at first and hydrogen by 2045 at the latest. It names natural gas for the winning plants in general, not this unit by name."
+    },
+    "Conversion/replacement?": {
+     "value": "conversion",
+     "refs": [
+      "https://www.zfk.de/politik/regulierung/neue-gaskraftwerke-ueberblick-gewinner-standorte-preise"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.zfk.de/politik/regulierung/neue-gaskraftwerke-ueberblick-gewinner-standorte-preise",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "A zfk article of November 2026 (https://www.zfk.de/politik/regulierung/neue-gaskraftwerke-ueberblick-gewinner-standorte-preise) says Leag bid for Jänschwalde and Boxberg with a conversion of existing plants rather than new builds. It does not name this unit."
+    }
+   },
+   "not_found": [
+    "Capacity (MW)",
+    "Turbine/Engine Technology",
+    "Equipment Manufacturer/Model",
+    "Latest Activity"
+   ],
+   "notes": "The award list and press name four conversion awards at Jänschwalde but no unit. The project is moving, so Latest Activity is left alone. No turbine model or nameplate figure was found."
+  },
+  {
+   "gem_unit_id": "G100001102003",
+   "unit_name": "Unit D, timepoint 2",
+   "findings": {
+    "Status Detail": {
+     "value": "In November 2026 the Bundesnetzagentur capacity tender awarded Lausitz Energie Kraftwerke AG four contracts for the Jänschwalde conversions to gas (list dated 3 November 2026). The list does not say which coal unit each award belongs to.",
+     "refs": [
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3",
+      "https://www.volksstimme.de/panorama/leag-gewinnt-zuschlag-fur-sieben-gaskraftwerks-projekte-4349786"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.volksstimme.de/panorama/leag-gewinnt-zuschlag-fur-sieben-gaskraftwerks-projekte-4349786",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Bundesnetzagentur award list for the capacity tender with bid date 8 September 2026 (https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3) lists four awards to Lausitz Energie Kraftwerke AG in Brandenburg (LZK-0926-13, LZK-0926-17, LZK-0926-21 and LZK-0926-40). A dpa report in the Volksstimme of 3 November 2026 (https://www.volksstimme.de/panorama/leag-gewinnt-zuschlag-fur-sieben-gaskraftwerks-projekte-4349786) says four of the seven winning projects are at Jänschwalde. The award list gives no unit names, so I cannot tie an award to this unit."
+    },
+    "Fuel": {
+     "value": "fossil gas: natural gas",
+     "refs": [
+      "https://www.volksstimme.de/panorama/leag-gewinnt-zuschlag-fur-sieben-gaskraftwerks-projekte-4349786"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.volksstimme.de/panorama/leag-gewinnt-zuschlag-fur-sieben-gaskraftwerks-projekte-4349786",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The dpa report in the Volksstimme (https://www.volksstimme.de/panorama/leag-gewinnt-zuschlag-fur-sieben-gaskraftwerks-projekte-4349786) says the new plants are to burn natural gas at first and hydrogen by 2045 at the latest. It names natural gas for the winning plants in general, not this unit by name."
+    },
+    "Conversion/replacement?": {
+     "value": "conversion",
+     "refs": [
+      "https://www.zfk.de/politik/regulierung/neue-gaskraftwerke-ueberblick-gewinner-standorte-preise"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.zfk.de/politik/regulierung/neue-gaskraftwerke-ueberblick-gewinner-standorte-preise",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "A zfk article of November 2026 (https://www.zfk.de/politik/regulierung/neue-gaskraftwerke-ueberblick-gewinner-standorte-preise) says Leag bid for Jänschwalde and Boxberg with a conversion of existing plants rather than new builds. It does not name this unit."
+    },
+    "Status": {
+     "value": "pre-construction",
+     "refs": [
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3",
+      "https://www.volksstimme.de/panorama/leag-gewinnt-zuschlag-fur-sieben-gaskraftwerks-projekte-4349786"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.volksstimme.de/panorama/leag-gewinnt-zuschlag-fur-sieben-gaskraftwerks-projekte-4349786",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Bundesnetzagentur award list for the capacity tender with bid date 8 September 2026 (https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3) lists four awards to Lausitz Energie Kraftwerke AG in Brandenburg (LZK-0926-13, LZK-0926-17, LZK-0926-21 and LZK-0926-40). A dpa report in the Volksstimme of 3 November 2026 (https://www.volksstimme.de/panorama/leag-gewinnt-zuschlag-fur-sieben-gaskraftwerks-projekte-4349786) says four of the seven winning projects are at Jänschwalde. The status is already pre-construction, so this is not a change.",
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2026,
+       "period": "November",
+       "sources": [
+        "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3"
+       ],
+       "note": "The Bundesnetzagentur announced the award on 3 November 2026."
+      }
+     ]
+    }
+   },
+   "not_found": [
+    "Capacity (MW)",
+    "Turbine/Engine Technology",
+    "Equipment Manufacturer/Model",
+    "Latest Activity"
+   ],
+   "notes": "The award list and press name four conversion awards at Jänschwalde but no unit. The project is moving, so Latest Activity is left alone. No turbine model or nameplate figure was found."
   }
  ],
  "plant_findings": {},
  "qa": [
   {
    "gem_unit_id": "G100000412873",
-   "concern_type": "start_year",
-   "recommendation": "Check the start year of 2028.",
-   "note": "A search summary said construction from 2026 and operation in 2029. I could not confirm this on a page. A 2022 LEAG release says operation was expected in 2028.",
-   "refs": []
+   "concern_type": "Status",
+   "question": "Is the 900 MW new-build plant CC1 still cancelled?",
+   "finding": "GEM has this unit as cancelled with a 2028 start year. The German environmental impact register (https://www.uvp-verbund.de/trefferanzeige?docuuid=b4869244-3748-4ded-b0ed-0150faa7985a) shows a public consultation from 22 April to 6 May 2026 for a gas and steam turbine plant with 1,445 MW fuel input at Neuendorf, with start-up planned for June 2029. The 2026 award went to conversions, and the register says the main permit procedure was stopped.",
+   "recommendation": "Keep the status as cancelled for now. Ask the project manager whether the 2026 consultation means the project is alive, and if so move it back to pre-construction.",
+   "note": "I found no 2026 statement from Leag that drops or confirms the new-build plan. The Leag project pages in the brief no longer show the values.",
+   "refs": [
+    "https://www.uvp-verbund.de/trefferanzeige?docuuid=b4869244-3748-4ded-b0ed-0150faa7985a"
+   ],
+   "proposed_value": {}
+  },
+  {
+   "gem_unit_id": "G100000412873",
+   "concern_type": "Start year",
+   "question": "Should the 2028 start year be cleared on cancelled unit CC1?",
+   "finding": "The unit is cancelled but still shows a start year of 2028. The manual says cancelled units carry no start year.",
+   "recommendation": "If the cancelled status stays, clear the start year 2028 and keep the old source link.",
+   "note": "The status question for this unit is raised separately.",
+   "refs": [],
+   "proposed_value": {
+    "Start year": ""
+   }
+  },
+  {
+   "gem_unit_id": "G100001102000",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Does Unit A need a separate fuel data source?",
+   "finding": "The fuel value in this batch for this unit already cites the dpa report of 3 November 2026 on the LEAG gas power plant awards. The validation report flags the fuel data source as empty in the database.",
+   "recommendation": "Add the dpa report link to the Fuel Data Source box. This is optional under the manual.",
+   "note": "Optional under the manual, because the plant also has coal units. The report is linked here and in the fuel entry.",
+   "refs": [
+    "https://www.volksstimme.de/panorama/leag-gewinnt-zuschlag-fur-sieben-gaskraftwerks-projekte-4349786"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001102001",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Does Unit B need a separate fuel data source?",
+   "finding": "The fuel value in this batch for this unit already cites the dpa report of 3 November 2026 on the LEAG gas power plant awards. The validation report flags the fuel data source as empty in the database.",
+   "recommendation": "Add the dpa report link to the Fuel Data Source box. This is optional under the manual.",
+   "note": "Optional under the manual, because the plant also has coal units. The report is linked here and in the fuel entry.",
+   "refs": [
+    "https://www.volksstimme.de/panorama/leag-gewinnt-zuschlag-fur-sieben-gaskraftwerks-projekte-4349786"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001102002",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Does Unit C need a separate fuel data source?",
+   "finding": "The fuel value in this batch for this unit already cites the dpa report of 3 November 2026 on the LEAG gas power plant awards. The validation report flags the fuel data source as empty in the database.",
+   "recommendation": "Add the dpa report link to the Fuel Data Source box. This is optional under the manual.",
+   "note": "Optional under the manual, because the plant also has coal units. The report is linked here and in the fuel entry.",
+   "refs": [
+    "https://www.volksstimme.de/panorama/leag-gewinnt-zuschlag-fur-sieben-gaskraftwerks-projekte-4349786"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001102003",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Does Unit D need a separate fuel data source?",
+   "finding": "The fuel value in this batch for this unit already cites the dpa report of 3 November 2026 on the LEAG gas power plant awards. The validation report flags the fuel data source as empty in the database.",
+   "recommendation": "Add the dpa report link to the Fuel Data Source box. This is optional under the manual.",
+   "note": "Optional under the manual, because the plant also has coal units. The report is linked here and in the fuel entry.",
+   "refs": [
+    "https://www.volksstimme.de/panorama/leag-gewinnt-zuschlag-fur-sieben-gaskraftwerks-projekte-4349786"
+   ]
   }
  ],
  "monitor": [],
@@ -81,33 +448,48 @@
  "entities": [],
  "source_log": [
   {
-   "url": "https://www.leag.de/de/news/details/leag-beteiligt-sich-mit-mehreren-projekten-und-standorten-an-der-ausschreibung-fuer-zukunftskraftwerke/",
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3",
    "used_for": [
-    "Latest Activity",
+    "Status",
     "Status Detail"
    ],
    "outcome": "verified",
-   "note": "Found Jänschwalde and 03. November 2026."
+   "note": "Award list; four rows for Lausitz Energie Kraftwerke AG in Brandenburg."
   },
   {
-   "url": "https://www.lausitz.tv/2026/09/09/leag-bewirbt-sich-mit-mehreren-kraftwerksprojekten-fuer-zukunftskraftwerke/",
+   "url": "https://www.volksstimme.de/panorama/leag-gewinnt-zuschlag-fur-sieben-gaskraftwerks-projekte-4349786",
    "used_for": [
-    "Latest Activity"
+    "Status Detail",
+    "Fuel",
+    "Start year"
    ],
    "outcome": "verified",
-   "note": "Found Jänschwalde."
+   "note": "dpa report of 3 November 2026."
+  },
+  {
+   "url": "https://www.zfk.de/politik/regulierung/neue-gaskraftwerke-ueberblick-gewinner-standorte-preise",
+   "used_for": [
+    "Conversion/replacement?"
+   ],
+   "outcome": "verified",
+   "note": "Trade press overview of winners."
+  },
+  {
+   "url": "https://www.uvp-verbund.de/trefferanzeige?docuuid=b4869244-3748-4ded-b0ed-0150faa7985a",
+   "used_for": [
+    "qa"
+   ],
+   "outcome": "verified",
+   "note": "Permit register entry for the storage power plant."
   },
   {
    "url": "https://www.leag.de/de/gigawattfactory/innovationskraftwerk/",
-   "used_for": [],
-   "outcome": "dead",
-   "note": "Existing source. Returns not found. Kept in the source list."
-  },
-  {
-   "url": "https://afry.com/de-de/newsroom/news/leag-reicht-den-mit-afrys-unterstutzung-erarbeiteten-genehmigungsantrag-fur-eine-der",
-   "used_for": [],
-   "outcome": "verified",
-   "note": "Found H-Klasse. No maker named, so not used as a finding."
+   "used_for": [
+    "Status",
+    "Capacity (MW)"
+   ],
+   "outcome": "not relevant",
+   "note": "Existing database link; not retried in this budget, the brief says the saved copy does not show the values."
   }
  ]
 }

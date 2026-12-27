@@ -104,12 +104,14 @@ for p in (ROOT / "scripts", HERE, ROOT):
         sys.path.insert(0, str(p))
 
 import paths  # noqa: E402
-from build_review_package import URL_RE, entity_to_create, lookup_shown, ref_col_for  # noqa: E402
-from schema_constants import milestone_rows  # noqa: E402
+from build_review_package import URL_RE, entity_to_create, lookup_shown, notes_with_pointer, ref_col_for  # noqa: E402
+from schema_constants import CANCELLED_INFERRED_YEARS, SHELVED_INFERRED_YEARS, STATUSES_IN_DEVELOPMENT, milestone_rows  # noqa: E402
+from worklist import _add_years, evidence_date  # noqa: E402
 from review_app.checklist import GROUP_BY_ID, MONITOR_KINDS, lead_for, summarize, tag  # noqa: E402
 import geo  # noqa: E402
 import miso_queue  # noqa: E402
 import validation_report  # noqa: E402
+import bff_ids  # noqa: E402
 
 ET = ZoneInfo("America/New_York")
 KIND_ORDER = {"plant": 0, "addition": 1, "watch": 2}
@@ -200,6 +202,114 @@ def host_of(url):
     except ValueError:
         return ""
     return h[4:] if h.startswith("www.") else h
+
+
+# A Latest Activity edit is major only when it bites (Dan O'Beirne 2026-12-21): when, with the date the database has now or with
+# the proposed one, an in-development unit is past the two-year (shelved, inferred) or four-year (cancelled, inferred) mark today
+# or will be within LA_SOON_MONTHS, or when the new date would undo a shelved or cancelled inferred status. Otherwise it is minor.
+LA_SOON_MONTHS = 6
+_INFERRED = [(CANCELLED_INFERRED_YEARS, "cancelled (inferred)", "four"), (SHELVED_INFERRED_YEARS, "shelved (inferred)", "two")]
+
+
+def _la_date(value):
+    return evidence_date(value, "") if value and str(value).strip() else None
+
+
+def _plus_months(d, n):
+    y, m = divmod(d.month - 1 + n, 12)
+    return d.replace(year=d.year + y, month=m + 1, day=min(d.day, 28))
+
+
+def _month(d):
+    return d.strftime("%B %Y")
+
+
+def _inferred_at(la, when):
+    """(years, status name, word) of the inferred status an in-development unit with Latest Activity `la` has on `when`, or None."""
+    if la is None:
+        return None
+    return next((x for x in _INFERRED if when >= _add_years(la, x[0])), None)
+
+
+def latest_activity_bite(status, was, now, today=None):
+    """One plain sentence saying how a Latest Activity edit changes, or is about to change, the unit's status through the
+    inferred statuses; "" when it does not (the edit is then minor)."""
+    today = today or datetime.now(ET).date()
+    soon = _plus_months(today, LA_SOON_MONTHS)
+    s = re.sub(r"\s+", " ", (status or "").strip().lower().replace("\u2013", "-"))
+    old, new = _la_date(was), _la_date(now)
+    if new is None:
+        return ""
+    if s.startswith("shelved - inferred") or s.startswith("cancelled - inferred"):
+        years = SHELVED_INFERRED_YEARS if s.startswith("shelved") else CANCELLED_INFERRED_YEARS
+        if today < _add_years(new, years):
+            back = _inferred_at(new, today)
+            return (f"The unit is {s.split(' - ')[0]} (inferred). A report from {_month(new)} is under {'two' if years == 2 else 'four'} years old, "
+                    f"so this date undoes that status: the unit goes back to {'shelved (inferred)' if back else 'its last status in development'}.")
+        return ""
+    if s not in STATUSES_IN_DEVELOPMENT:
+        return ""
+    hit = _inferred_at(new, today)
+    if hit:
+        return (f"Even with this date the unit is past the {hit[2]}-year mark ({_month(_add_years(new, hit[0]))}), "
+                f"so it should now be {hit[1]}.")
+    hit = _inferred_at(old, today)
+    if hit:
+        return (f"Without this date the unit is already past the {hit[2]}-year mark: its Latest Activity is {_month(old)}, "
+                f"so it would be {hit[1]}. The new date keeps it in development until {_month(_add_years(new, SHELVED_INFERRED_YEARS))}.")
+    hit = _inferred_at(new, soon)
+    if hit:
+        return (f"With this date the unit reaches the {hit[2]}-year mark in {_month(_add_years(new, hit[0]))} and becomes {hit[1]} "
+                f"unless a newer report turns up.")
+    hit = _inferred_at(old, soon)
+    if hit:
+        return (f"With the date the database has now ({_month(old)}) the unit becomes {hit[1]} in {_month(_add_years(old, hit[0]))}. "
+                f"The new date moves that to {_month(_add_years(new, SHELVED_INFERRED_YEARS))}.")
+    return ""
+
+
+def refs_for_fields(fields, refs, current=None):
+    """({value column: [links]}, {value column: its Data Source column}) for a record's fields, so the
+    page can put each value's own sources beside it (source tags, Dan O'Beirne 2026-12-18). A
+    milestone row takes its own "<row> Data Source"; Status Detail carries its links in its text,
+    so a staged Status Detail with no refs entry gives the links its new text adds."""
+    by, cols = {}, {}
+    for c, v in (fields or {}).items():
+        rc = f"{c} Data Source" if c.startswith("Milestone: ") else ref_col_for(c)
+        raw = (refs or {}).get(rc)
+        urls = list(raw) if isinstance(raw, list) else split_urls(raw) if raw else []
+        if not urls and rc == c:
+            had = set(URL_RE.findall(str((current or {}).get(c) or "")))
+            urls = [u for u in URL_RE.findall(str(v or "")) if u not in had]
+        seen = []
+        for u in urls:
+            if u and u not in seen:
+                seen.append(u)
+        by[c], cols[c] = seen, rc
+    return by, cols
+
+
+def db_refs_of(rows):
+    """{GEM location ID: {link: {column: [unit ids]}}}: every link the database holds now for each
+    plant, from its export rows' Data Source cells and the links written into Status Detail and
+    Notes, so the page can say whether a proposed source is already in the database and where."""
+    out = {}
+    for uid, row in (rows or {}).items():
+        lid = str(row.get("GEM location ID") or "").strip()
+        if not lid:
+            continue
+        plant = out.setdefault(lid, {})
+        for col, cell in row.items():
+            if not cell or not (col.endswith("Data Source") or col in ("Status Detail", "Notes")):
+                continue
+            urls = URL_RE.findall(str(cell)) if col in ("Status Detail", "Notes") else split_urls(cell)
+            for u in urls:
+                if not u.lower().startswith("http"):
+                    continue
+                units = plant.setdefault(u, {}).setdefault(col, [])
+                if uid not in units:
+                    units.append(uid)
+    return out
 
 
 def load_lane(d, lane):
@@ -509,6 +619,7 @@ def update_line(r, label, export_rows, us=True):
         if c not in current and row:
             current[c] = row.get(c, "")
     reverified = bool(r.get("reverified") or r.get("verdict") == "match")
+    refs_for, field_ref_cols = refs_for_fields(fields, refs, current)
     line = {
         "key": f"{label}::{r['record_id']}", "dir": label, "record_id": r["record_id"],
         "kind": kind, "reverified": reverified,
@@ -519,6 +630,7 @@ def update_line(r, label, export_rows, us=True):
         "current": current, "current_ref": current_ref,
         "remove_refs": [u for u in (r.get("remove_refs") or [])],
         "proposed_values": fields, "proposed_refs": proposed_refs,
+        "refs_for": refs_for, "field_ref_cols": field_ref_cols,
         "verifications": verification_map(r),
         "tier": tier_of(r), "independent": bool(r.get("independent")),
         "validation_errors": list(r.get("_validation_errors") or []),
@@ -533,6 +645,10 @@ def update_line(r, label, export_rows, us=True):
     }
     if m_refs:
         line["milestone_refs"] = _refs_by_col(m_refs)
+    if cols == ["Latest Activity"] and kind in ("fill", "change") and not r.get("milestones"):
+        unit_status = (row or next((export_rows[s_] for s_ in r.get("sibling_unit_ids") or [] if s_ in export_rows), {})).get("Status")
+        line["bite"] = latest_activity_bite(unit_status, current.get("Latest Activity"), fields.get("Latest Activity"))
+        line["severity"] = "major" if line["bite"] else "minor"
     if "Latitude" in fields:
         line["location"] = location_block(r, label, current)
     # a plant-level record may have no unit row of its own: any sibling's row tells the status
@@ -559,9 +675,11 @@ def new_row_line(r, label, lane, us=True):
     refs = {**refs, **m_refs}
     for u in r.get("units") or []:
         uf, ur = milestone_rows(u)
-        units.append({"unit_name": u.get("unit_name") or "", "fields": {**(u.get("fields") or {}), **uf},
-                      "refs_by_col": {**_refs_by_col(u.get("refs")), **ur},
-                      "notes": u.get("researcher_notes") or "", "action": u.get("action") or ""})
+        u_fields, u_refs = {**(u.get("fields") or {}), **uf}, {**_refs_by_col(u.get("refs")), **ur}
+        u_for, u_cols = refs_for_fields(u_fields, u_refs)
+        units.append({"unit_name": u.get("unit_name") or "", "fields": u_fields,
+                      "refs_by_col": u_refs, "refs_for": u_for, "field_ref_cols": u_cols,
+                      "notes": notes_with_pointer(u), "action": u.get("action") or ""})
         verifications.update(verification_map(u))
     for rc, urls in list(refs.items()) + [kv for u in units for kv in u["refs_by_col"].items()]:
         for u in (urls if isinstance(urls, list) else split_urls(urls)):
@@ -576,10 +694,11 @@ def new_row_line(r, label, lane, us=True):
         "current": {}, "current_ref": None,
         "proposed_values": fields, "proposed_refs": proposed_refs,
         "refs_by_col": _refs_by_col(refs), "units": units,
+        "refs_for": refs_for_fields(fields, refs)[0], "field_ref_cols": refs_for_fields(fields, refs)[1],
         "verifications": verifications,
         "tier": tier_of(r), "independent": bool(r.get("independent")),
         "source_language": r.get("source_language") or "",
-        "notes": r.get("researcher_notes") or "", "action": r.get("action") or "",
+        "notes": notes_with_pointer(r), "action": r.get("action") or "",
         "sibling_unit_ids": [], "sibling_current": {},
         "publishers": len({host_of(u) for u in proposed_refs if host_of(u)}),
         "default": "hold", "decision": None, "reviewed": False,
@@ -671,6 +790,8 @@ def validation_fix_line(r, label, export_rows, us=True):
 def build(dirs, export_csv=None):
     plants = {}
     scope_rows = {}      # (country, state) -> (dir label, state name, export rows) of the first staging dir of that scope
+    db_refs = {}         # GEM location ID -> {link: {column: [unit ids]}}: what the database holds now (db_refs_of)
+    plant_rows = {}      # GEM location ID -> {unit id: export row}, for the plant's Beyond Fossil Fuels IDs (bff_ids.py)
     labels, states, quarters, country = [], [], [], ""
     columns = []
     candidates = {}      # candidate slug -> the first watch item staged for it (for duplicate marks)
@@ -702,6 +823,16 @@ def build(dirs, export_csv=None):
         scope_country = scope.get("country") or ""
         scope_state = scope.get("state") or ""
         header, rows = load_export(csv_path, uids, scope_country, "" if scope_state == scope_country else scope_state)
+        for lid, links in db_refs_of(rows).items():
+            have_links = db_refs.setdefault(lid, {})
+            for u, cols in links.items():
+                for col, us_ in cols.items():
+                    keep = have_links.setdefault(u, {}).setdefault(col, [])
+                    keep.extend(x for x in us_ if x not in keep)
+        for uid_, row_ in rows.items():
+            lid_ = str(row_.get("GEM location ID") or "").strip()
+            if lid_:
+                plant_rows.setdefault(lid_, {})[uid_] = row_
         if header and not columns:
             columns = header
         if rows and (scope_country, scope_state) not in scope_rows and "discovery" not in d.name:
@@ -850,8 +981,49 @@ def build(dirs, export_csv=None):
                 have["no_changes"] = True
         by_plant = {}
 
+    # the whole plant from the unfiltered export (coal and bioenergy units too: a new gas unit at a coal plant, a coal unit's BFF code),
+    # or the scope's own rows when that file is missing
+    bff_cards = [p for p in plants.values() if p["card_kind"] == "plant" and not p.get("no_changes")
+                 and p.get("plant_pid") in plant_rows and any(l.get("kind") != "checked" for l in p["lines"])]
+    new_units = [(p, l) for p in plants.values() if p["card_kind"] == "addition" and p.get("plant_pid")
+                 for l in p["lines"] if l.get("lane") == "newunits"]
+    new_plants = [(p, l) for p in plants.values() if p["card_kind"] == "addition" and not p.get("plant_pid")
+                  for l in p["lines"] if l.get("lane") == "newplants"]
+    if bff_cards or new_units or new_plants:
+        full = paths.gem_export_csv()
+        all_rows = bff_ids._read(full) if Path(full).exists() else [r_ for rs in plant_rows.values() for r_ in rs.values()]
+        whole = {}
+        for r_ in all_rows:
+            whole.setdefault(str(r_.get("GEM location ID") or "").strip(), []).append(r_)
+        # a new unit at a plant GEM tracks: the plant's owners now, for the card's key rows
+        for p, l in new_units:
+            owners = [str(r_.get("Owner(s)") or "").strip() for r_ in whole.get(p["plant_pid"], [])]
+            l["plant_current"] = {"Owner(s)": next((o for o in owners if o), "")}
+        # Beyond Fossil Fuels IDs on every plant with a suggested change: the ones GEM holds and the missing ones
+        # the GEM-BFF crosswalk is sure of (bff_ids.py; Dan O'Beirne 2026-12-21). Never a line of its own
+        cw = bff_ids.Crosswalk(all_rows)
+        # a new row that BFF already has: its BFF codes, so the two datasets stay matched (Dan O'Beirne 2026-12-21)
+        for p, l in new_plants:
+            pv = l.get("proposed_values") or {}
+            us_ = [(u.get("unit_name") or "", bff_ids._num((u.get("fields") or {}).get("Capacity (MW)"))) for u in l.get("units") or []] or \
+                [(l.get("unit_name") or "", bff_ids._num(pv.get("Capacity (MW)")))]
+            b = cw.new_plant(p.get("country") or "", l.get("plant_name") or p.get("name") or "", (pv.get("Latitude"), pv.get("Longitude")), us_)
+            if b:
+                l["bff"] = b
+        for p, l in new_units:
+            b = cw.new_units(p["plant_pid"], whole.get(p["plant_pid"]) or [],
+                             [(l.get("unit_name") or "", bff_ids._num((l.get("proposed_values") or {}).get("Capacity (MW)")))])
+            if b:
+                l["bff"] = b
+        if bff_cards:
+            for p in bff_cards:
+                b = cw.plant(p["plant_pid"], whole.get(p["plant_pid"]) or list(plant_rows[p["plant_pid"]].values()))
+                if b:
+                    p["bff"] = b
     out = []
     for p in plants.values():
+        if p.get("plant_pid") in db_refs:
+            p["db_refs"] = db_refs[p["plant_pid"]]
         for u in p["units"]:
             u["n"] = sum(1 for l in p["lines"] if l["gem_unit_id"] == u["gem_unit_id"])
         p["units"].sort(key=lambda u: (u["unit_name"], u["gem_unit_id"]))

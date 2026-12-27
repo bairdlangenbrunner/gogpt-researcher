@@ -1,0 +1,154 @@
+{
+ "meta": {
+  "plant_id": "L100001023456",
+  "plant_name": "Exeter Peaker power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T21:15:34-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001027810",
+   "unit_name": "ICCC",
+   "findings": {
+    "Status Detail": {
+     "value": "Peak Gen's website lists a 20 MW site at Exeter in its generation fleet. The Capacity Market Register lists a new-build 20 MW power plant at Matford Park, Yeoford Way, Exeter, as unit group PGP14E in the 2017-18 one-year-ahead auction.",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+      "https://peakgen.com/power-generation/"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://peakgen.com/power-generation/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "This adds the Capacity Market entry and the owner's fleet listing to Status Detail. GEM's Status Detail is blank.\n\nCapacity Market:\n- Open the register file of 16 December 2026 at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and find the row with CMU ID PGP14E, auction 2017-18 (T-1) One Year Ahead Capacity Auction. The description reads 'Construction of new 20MW power plant, with associated civil works, switchgear and electrical connection'. The location reads 'Matford Park Yeoford Way Exeter EX2 8LB', grid reference SX 931 895. That is about 0.5 km from GEM's point.\n- The Capacity Market Register is the grid operator's list of units entered in the capacity auctions. A listing there is not by itself proof of an award, and it never changes the status. Its capacity figures are derated, so none is recorded as capacity.\n- The register does not name the owner. I matched it by place and by the 'PGP' prefix, which fits Peak Gen Power, so this link is likely but not certain.\n\nOwner's page:\n- Open https://peakgen.com/power-generation/. The map near the end of the page has a marker named Exeter with capacity 20MW. The page text says the fleet is 184 MW across 12 locations."
+    }
+   },
+   "not_found": [
+    "Start year"
+   ],
+   "notes": "No start year was found. See the validation question for where I looked."
+  }
+ ],
+ "plant_findings": {
+  "City": {
+   "value": "Exeter",
+   "refs": [
+    "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+    "https://www.google.com/maps/search/?api=1&query=50.6964328,-3.5122208"
+   ],
+   "verifications": [
+    {
+     "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "The register row for PGP14E at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv gives the location 'Matford Park Yeoford Way Exeter EX2 8LB'."
+  },
+  "Local area (taluk, county)": {
+   "value": "Exeter",
+   "refs": [
+    "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+    "https://www.google.com/maps/search/?api=1&query=50.6964328,-3.5122208"
+   ],
+   "verifications": [
+    {
+     "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "The Exeter postcode EX2 in the register row for PGP14E at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv places the site in the city of Exeter, which is its own local authority."
+  },
+  "Major area (prefecture, district)": {
+   "value": "Devon",
+   "refs": [
+    "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+    "https://www.google.com/maps/search/?api=1&query=50.6964328,-3.5122208"
+   ],
+   "verifications": [
+    {
+     "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "Exeter is in the county of Devon. The register row at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv gives an Exeter address; the county name itself is general geography and is not stated on that page."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100001027810",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a document that dates when Exeter Peaker began operating?",
+   "finding": "I searched for the year this 20 MW unit began commercial operation and found no document that states it. I looked at the Capacity Market Register file, Peak Gen's fleet page, the government power station table, the Ofgem licence notices and local news, and nothing named a start year.",
+   "recommendation": "Leave Start year blank for now. Ask Peak Gen for the commissioning year.",
+   "note": "Sources opened: https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv row PGP14E, a 2017 new-build entry with no start date, and https://peakgen.com/power-generation/, which lists the Exeter site at 20 MW with no year. The government table at https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx lists major producers only and has no Exeter peaker row. A Capacity Market line for the same CMU in later auctions was not found.",
+   "refs": [
+    "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+    "https://peakgen.com/power-generation/"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+   "used_for": [
+    "Status Detail",
+    "City",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Row PGP14E."
+  },
+  {
+   "url": "https://peakgen.com/power-generation/",
+   "used_for": [
+    "Status Detail",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Peak Gen fleet page. The old innovergy.energy link redirects here."
+  },
+  {
+   "url": "https://www.ofgem.gov.uk/publications/peak-gen-power-14-limited-notice-grant-electricity-generation-licence",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "not relevant",
+   "note": "A licence for Peak Gen Power 14 Limited dated 16 August 2019. It does not name a site, so it does not date the Exeter plant."
+  }
+ ]
+}

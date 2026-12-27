@@ -1,0 +1,134 @@
+{
+ "meta": {
+  "plant_id": "L100000400740",
+  "plant_name": "Coryton power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T12:30:00-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400740",
+   "unit_name": "Unit 1, timepoint 1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://finance.yahoo.com/news/ge-vernova-completes-turbine-upgrades-180841703.html"
+     ],
+     "verifications": [
+      {
+       "url": "https://finance.yahoo.com/news/ge-vernova-completes-turbine-upgrades-180841703.html",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [],
+     "note": "A GE Vernova news release dated 12 February 2026, reposted at https://finance.yahoo.com/news/ge-vernova-completes-turbine-upgrades-180841703.html, says GE Vernova finished turbine upgrades at InterGen's Coryton plant and that the plant now delivers up to 85 MW more. So the unit was still running in February 2026. This replaces the dead capacity auction results link. The unit status is unchanged."
+    },
+    "Planned retire": {
+     "value": "2027",
+     "refs": [
+      "https://finance.yahoo.com/news/ge-vernova-completes-turbine-upgrades-180841703.html"
+     ],
+     "verifications": [
+      {
+       "url": "https://finance.yahoo.com/news/ge-vernova-completes-turbine-upgrades-180841703.html",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Planned retirement:\n- GEM shows 2026. No document I found says the unit retired or will retire in 2026. The February 2026 GE Vernova release at https://finance.yahoo.com/news/ge-vernova-completes-turbine-upgrades-180841703.html describes upgrades just completed, which points to continued operation.\n- Under the December rule the human adds a new scheduled retirement event with Event Year 2027 and Source Year 2026. The existing event is not edited."
+    },
+    "Status Detail": {
+     "value": "Dec 2026: Checked whether the unit retired in 2026. No retirement is reported. GE Vernova said in February 2026 that turbine upgrades were finished and the plant was running with up to 85 MW more output.",
+     "refs": [
+      "https://finance.yahoo.com/news/ge-vernova-completes-turbine-upgrades-180841703.html"
+     ],
+     "verifications": [
+      {
+       "url": "https://finance.yahoo.com/news/ge-vernova-completes-turbine-upgrades-180841703.html",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open https://finance.yahoo.com/news/ge-vernova-completes-turbine-upgrades-180841703.html. The release says GE Vernova completed upgrades at the Coryton plant and that the plant now delivers up to an additional 85 MW. No source shows a retirement in 2026."
+    }
+   },
+   "not_found": [
+    "Retired year",
+    "Conversion/replacement?"
+   ],
+   "notes": "Unit still operating. I could not find a document saying this unit was converted from another fuel or replaced an earlier unit. Searches covered GE Vernova, Environment Agency permit pages and Wikipedia mirrors. The word timepoint in the unit name probably reflects the turbine upgrades, which is not a conversion."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000400740",
+   "concern_type": "conversion-link",
+   "question": "Is Coryton Unit 1 a conversion or replacement, or is the timepoint name a leftover?",
+   "finding": "No document I opened says Unit 1 was converted from another fuel or replaced an earlier unit. The GE Vernova release at https://finance.yahoo.com/news/ge-vernova-completes-turbine-upgrades-180841703.html only describes turbine upgrades. The database holds a Beyond Fossil Fuels code for a converted unit, UK-8-3.",
+   "recommendation": "Leave Conversion/replacement? blank. Ask the project manager whether the timepoint naming and the UK-8-3 code come from the earlier gas turbine upgrade, and rename or relink the unit if so.",
+   "note": "Searched: the GE Vernova upgrade release, the Environment Agency permit variation pages and public plant profiles. None names an earlier unit.",
+   "refs": [
+    "https://finance.yahoo.com/news/ge-vernova-completes-turbine-upgrades-180841703.html"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://finance.yahoo.com/news/ge-vernova-completes-turbine-upgrades-180841703.html",
+   "used_for": [
+    "Status",
+    "Planned retire",
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "GE Vernova release reposted, February 2026."
+  },
+  {
+   "url": "https://www.energydashboard.co.uk/sites/coryton-power-station",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Plant profile loads; used for lead only, not cited."
+  },
+  {
+   "url": "https://www.emrdeliverybody.com/Capacity%20Markets%20Document%20Library/T4%20DY2024-25%20Final%20Results.xlsx",
+   "used_for": [
+    "Status",
+    "Start year"
+   ],
+   "outcome": "dead",
+   "note": "The live address is dead (checked with fetch.py on 22 December 2026). A saved copy was opened from the Wayback Machine; the entry for the web.archive.org address says what it shows."
+  },
+  {
+   "url": "https://web.archive.org/web/20260107163857/https://www.emrdeliverybody.com/Capacity%20Markets%20Document%20Library/T4%20DY2024-25%20Final%20Results.xlsx",
+   "used_for": [
+    "Status",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy of https://www.emrdeliverybody.com/Capacity%20Markets%20Document%20Library/T4%20DY2024-25%20Final%20Results.xlsx. Capacity Market T-4 2024-25 results spreadsheet, saved 7 January 2026, opened. Coryton Energy Company (CMU IGCE20) appears as an Existing Generating CMU of 720 MW, gas. It gives no start year."
+  }
+ ],
+ "capacity_auctions_note": "No capacity auction result found for this plant in this pass."
+}

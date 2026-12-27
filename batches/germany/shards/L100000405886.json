@@ -1,0 +1,87 @@
+{
+ "meta": {
+  "plant_id": "L100000405886",
+  "plant_name": "Leipzig Süd power station",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-17T12:30:00-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000405836",
+   "unit_name": "GT1, timepoint 1",
+   "findings": {},
+   "not_found": [
+    "Status",
+    "Status Detail"
+   ],
+   "notes": "No change to status or Status Detail. I read the Bundesnetzagentur list of awards from the first capacity tender, published on 3 November 2026, at https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3 and the press release at https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261103_StromVKG.html. It names eleven awards to RWE Generation SE, Lausitz Energie Kraftwerke AG, Gaskraftwerk Leipheim 20 GmbH and Stadtwerke Karlsruhe GmbH. None of them is this plant's owner, so I found no bid or award for this plant and changed nothing. The question about the replaced unit is raised in the questions list."
+  },
+  {
+   "gem_unit_id": "G100000405837",
+   "unit_name": "GT2, timepoint 1",
+   "findings": {},
+   "not_found": [
+    "Status",
+    "Status Detail"
+   ],
+   "notes": "No change to status or Status Detail. I read the Bundesnetzagentur list of awards from the first capacity tender, published on 3 November 2026, at https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3 and the press release at https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261103_StromVKG.html. It names eleven awards to RWE Generation SE, Lausitz Energie Kraftwerke AG, Gaskraftwerk Leipheim 20 GmbH and Stadtwerke Karlsruhe GmbH. None of them is this plant's owner, so I found no bid or award for this plant and changed nothing. The question about the replaced unit is raised in the questions list."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000405836",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Which unit did GT1, timepoint 1 replace, if any?",
+   "finding": "The Leipziger Stadtwerke page at https://zukunft-fernwaerme.de/heizkraftwerk-leipzig-sued/ says the site on Bornaische Strasse once held the lignite plant Ernst Thälmann, with 50 MW, which was shut down in 1996. After that Leipzig took most of its district heat from Lippendorf. I found no unit at this site in the database that the new gas turbines replaced.",
+   "recommendation": "Clear the replacement link on this unit, or set it to a new retired record for the Ernst Thälmann plant only if you want a 1996 closure kept, which is before the 2020 tracking start. The Lippendorf coal units are a heat source that was replaced in part, not a replaced unit.",
+   "note": "The Ernst Thälmann plant closed 27 years before the new plant started in 2023 and is not in the database, which only tracks closures from 2020. I searched the database export for any Leipzig or Lippendorf record other than Leipzig Nord and the Lippendorf units and found nothing for the old site. I did not find a document that says the turbines replaced Lippendorf coal units one for one.",
+   "refs": [
+    "https://zukunft-fernwaerme.de/heizkraftwerk-leipzig-sued/"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000405837",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Which unit did GT2, timepoint 1 replace, if any?",
+   "finding": "The Leipziger Stadtwerke page at https://zukunft-fernwaerme.de/heizkraftwerk-leipzig-sued/ says the site on Bornaische Strasse once held the lignite plant Ernst Thälmann, with 50 MW, which was shut down in 1996. After that Leipzig took most of its district heat from Lippendorf. I found no unit at this site in the database that the new gas turbines replaced.",
+   "recommendation": "Clear the replacement link on this unit, or set it to a new retired record for the Ernst Thälmann plant only if you want a 1996 closure kept, which is before the 2020 tracking start. The Lippendorf coal units are a heat source that was replaced in part, not a replaced unit.",
+   "note": "The Ernst Thälmann plant closed 27 years before the new plant started in 2023 and is not in the database, which only tracks closures from 2020. I searched the database export for any Leipzig or Lippendorf record other than Leipzig Nord and the Lippendorf units and found nothing for the old site. I did not find a document that says the turbines replaced Lippendorf coal units one for one.",
+   "refs": [
+    "https://zukunft-fernwaerme.de/heizkraftwerk-leipzig-sued/"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://zukunft-fernwaerme.de/heizkraftwerk-leipzig-sued/",
+   "used_for": [
+    "validation"
+   ],
+   "outcome": "verified",
+   "note": "Loaded through the browser route. Timeline names the old Ernst Thälmann lignite plant, 50 MW, closed 1996. The page address redirects to l.de."
+  },
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Award list read in full. No award to this plant's owner."
+  }
+ ]
+}

@@ -67,8 +67,14 @@ an older harvest still in work/permits/<tag>/ is read and written there for one 
     scope, tag, generated, threshold_mw, sites[]. Each site: site_id, name, operator, address,
     city, permit_numbers, permit_urls, issue_date, fuel (diesel | natural gas | dual |
     unknown), engine_count, capacity_per_engine_mw (the most common engine size),
-    summed_nameplate_mw, phases [{label, engines, mw, status_hint}], gem_plant_id,
-    gem_plant_name, verdict, source_notes.
+    summed_nameplate_mw, thermal_input_mwth, thermal_input_note, phases [{label, engines, mw,
+    status_hint}], gem_plant_id, gem_plant_name, verdict, source_notes.
+    thermal_input_mwth is the fuel burned (heat input), never electrical output, and is never
+    used for the threshold or the capacity. It is read from the documents (a stated site total,
+    else the per-generator figures added up) so a person knows the fleet's size when the
+    electrical rating is missing, as in the Environment Agency's permits (Dan O'Beirne
+    2026-12-23). The Markdown table shows it as "Electrical capacity unknown. 280 MWth" with
+    MWth in red, so it is never read as MW electrical.
     verdict:
         at_threshold      the sum is at or above the threshold
         unknown_capacity  generators are listed but no usable electrical nameplate, or the
@@ -1142,10 +1148,52 @@ def doc_issue_date(d):
     return m.group(1) if m else (d.get("date") or "")
 
 
+MWTH = r"(?:MW\s?th\b|MWt\b|megawatts?\s+thermal)"
+NUM = r"(\d[\d,]*(?:\.\d+)?)"
+# "total installed thermal capacity ... approximately 324.6 megawatts thermal", "combined rated
+# thermal input of approximately 280 MWth", "total thermal input of the site is now approximately
+# 199 MWth". A ">" before the figure is a legal band ("aggregate to >50MWth"), not a size.
+THERMAL_TOTAL_RX = re.compile(r"\b(?:total|combined|aggregated?|aggregate|site)\b[^.;]{0,60}?thermal\s+"
+                              r"(?:input|capacity)[^.;\d>]{0,50}?(?<![>\d.])" + NUM + r"\s*" + MWTH, re.I)
+# "40 ... generators each with a thermal input of 8 MWth"; "3 x 4.17MWth"
+THERMAL_EACH_RX = re.compile(r"(?<![\d.])(\d{1,3})\s+[^.;]{0,90}?\b(?:generators?|engines?|units?|sets?|plant)\s+"
+                             r"each\s+(?:with|having|rated at)\s+(?:a\s+|an\s+)?(?:net\s+)?(?:rated\s+)?thermal\s+"
+                             r"input(?:\s+capacity)?\s+of\s+(?:approximately\s+|about\s+|up to\s+)?" + NUM + r"\s*" + MWTH, re.I)
+THERMAL_TIMES_RX = re.compile(r"(?<![\d.])(\d{1,3})\s*[x×]\s*" + NUM + r"\s*" + MWTH, re.I)
+
+
+def thermal_input_of(text):
+    """(MWth, how) from one document: the largest stated site total, else the per-generator
+    figures added up; (None, "") when the document gives neither."""
+    t = collapse(text or "")
+    totals = [num(m.group(1)) for m in THERMAL_TOTAL_RX.finditer(t)]
+    totals = [x for x in totals if x and x < 20000]
+    if totals:
+        return max(totals), "a total stated in the document"
+    # A permit often lists the same generators twice (an emission point table and a plant list),
+    # so an exact repeat of a count and rating is counted once (Equinix Slough, EPR/LP3303PR).
+    groups, spans = set(), []
+    for rx in (THERMAL_EACH_RX, THERMAL_TIMES_RX):
+        for m in rx.finditer(t):
+            if any(a < m.end() and m.start() < b for a, b in spans):
+                continue
+            spans.append((m.start(), m.end()))
+            groups.add((int(m.group(1)), num(m.group(2)) or 0))
+    parts = sum(n * mw for n, mw in groups)
+    if parts:
+        return round(parts, 2), "the per-generator figures added up (an estimate; check against the permit)"
+    return None, ""
+
+
+def thermal_words(mwth):
+    return f"{mwth:,.1f}".rstrip("0").rstrip(".")
+
+
 def analyze_site(site, gem_plants, threshold, max_docs, cache, offline=False):
     """Build the contract record for one candidate site."""
     docs = [d for d in site["docs"] if not SKIP_DOC_RX.search(d.get("name", ""))][:max_docs]
     readings, urls, notes = [], [], []
+    named_unrated, thermals = [], []
     for d in docs:
         if offline:
             ok, text, route = False, "", "not fetched (offline run)"
@@ -1157,8 +1205,19 @@ def analyze_site(site, gem_plants, threshold, max_docs, cache, offline=False):
             continue
         fleet = extract_fleet(text)
         label = d["name"] or "a permit document"
+        mwth, how_th = thermal_input_of(text)
+        if mwth is not None:
+            thermals.append((mwth, how_th, label))
         if fleet is None:
-            notes.append(f"Read {label}. It names no generator or engine.")
+            # A document can name the generators and give only thermal input (MWth) or kVA, as the
+            # Environment Agency's decision documents do. That is a fleet of unknown electrical size,
+            # never "no generators" (docstring: generators listed but no usable nameplate).
+            if re.search(r"\bgenerat(?:or|ing set)s?\b|\bgen-?sets?\b|\bengines?\b", text or "", re.I):
+                named_unrated.append(label)
+                notes.append(f"Read {label}. It names generators or engines but gives no electrical rating "
+                             "(thermal input or kVA only); take the kWe from the application or the planning file.")
+            else:
+                notes.append(f"Read {label}. It names no generator or engine.")
             continue
         total = sum_fleet(fleet["units"])
         engines = sum(u["count"] for u in fleet["units"] if not u.get("total_only"))
@@ -1192,9 +1251,16 @@ def analyze_site(site, gem_plants, threshold, max_docs, cache, offline=False):
         "site_id": "", "name": site["name"], "operator": site["operator"], "address": site["address"],
         "city": site["city"], "permit_numbers": site["permits"], "permit_urls": urls,
         "issue_date": "", "fuel": "unknown", "engine_count": None, "capacity_per_engine_mw": None,
-        "summed_nameplate_mw": None, "phases": [], "gem_plant_id": None, "gem_plant_name": None,
+        "summed_nameplate_mw": None, "thermal_input_mwth": None, "thermal_input_note": "",
+        "phases": [], "gem_plant_id": None, "gem_plant_name": None,
         "verdict": "", "source_notes": "",
     }
+    if thermals:
+        # a stated total beats a figure added up here; a later permit version restates the site
+        stated = [x for x in thermals if x[1].startswith("a total")]
+        mwth, how_th, label = max(stated or thermals, key=lambda x: x[0])
+        rec["thermal_input_mwth"] = mwth
+        rec["thermal_input_note"] = f"{label}, {how_th}"
     incomplete = False
     if best:
         fleet = best["fleet"]
@@ -1237,6 +1303,8 @@ def analyze_site(site, gem_plants, threshold, max_docs, cache, offline=False):
         notes.append("None of the documents on record loaded, so the generators are not counted yet. "
                      "Run each through fetch.py and the Wayback lookup before deciding.")
         verdict = "unknown_capacity"
+    elif not best and named_unrated:
+        verdict = "unknown_capacity"
     elif not best and readings == [] and any("names no generator" in n for n in notes):
         verdict = "no_generators"
     if site.get("lead_notes"):
@@ -1253,6 +1321,10 @@ def analyze_site(site, gem_plants, threshold, max_docs, cache, offline=False):
             notes.append(f"Without the GEM match the verdict would be {verdict.replace('_', ' ')}.")
     else:
         rec["verdict"] = verdict
+    if rec["thermal_input_mwth"] is not None and rec["summed_nameplate_mw"] is None:
+        notes.insert(0, f"Electrical capacity unknown. Thermal input {thermal_words(rec['thermal_input_mwth'])} MWth "
+                        f"(fuel burned, not electrical output; from {rec['thermal_input_note']}). "
+                        "Never enter it as the capacity.")
     if rec["summed_nameplate_mw"] is not None:
         rec["summed_nameplate_mw"] = round(rec["summed_nameplate_mw"], 2)
     if rec["capacity_per_engine_mw"] is not None:
@@ -1270,7 +1342,8 @@ def gem_only_site(p):
         "address": "", "city": p["city"], "permit_numbers": [], "permit_urls": [], "issue_date": "",
         "fuel": fuel_of(" ".join((r.get("Fuel") or "") for r in p["rows"])),
         "engine_count": engines or None, "capacity_per_engine_mw": None,
-        "summed_nameplate_mw": round(mw, 2) if mw else None, "phases": [],
+        "summed_nameplate_mw": round(mw, 2) if mw else None, "thermal_input_mwth": None,
+        "thermal_input_note": "", "phases": [],
         "gem_plant_id": p["id"], "gem_plant_name": p["name"], "verdict": "in_gem",
         "source_notes": f"This is a GEM data center plant in the scope ({len(p['rows'])} unit rows, {mw:,.1f} MW in GEM). "
                         f"No permit in the harvest matched it, so the check against the newest permit is still to do. "
@@ -1294,6 +1367,18 @@ def verdict_words(v):
     return v.replace("_", " ")
 
 
+RED_MWTH = '<span style="color:#d00000"><b>MWth</b></span>'
+
+
+def mw_cell(s):
+    """The MW column: the electrical sum, else the thermal input marked in red as MWth."""
+    if s.get("summed_nameplate_mw") is not None:
+        return f"{s['summed_nameplate_mw']:,.1f}"
+    if s.get("thermal_input_mwth") is not None:
+        return f"Electrical capacity unknown. {thermal_words(s['thermal_input_mwth'])} {RED_MWTH}"
+    return "unknown"
+
+
 def write_outputs(scope, threshold, sites, unread, out_dir):
     out_dir = Path(out_dir)
     r = out_dir.resolve()
@@ -1307,14 +1392,16 @@ def write_outputs(scope, threshold, sites, unread, out_dir):
 
     L = [f"# Data center backup fleets: {scope['name']}", "",
          f"Written {doc['generated']}. A fleet counts when the generator nameplate adds up to {threshold:g} MW or more. "
-         "Only the electrical rating of each generator is added. Horsepower and mechanical kilowatts are not converted.", ""]
+         "Only the electrical rating of each generator is added. Horsepower and mechanical kilowatts are not converted. "
+         f"Where a permit gives only heat input, the MW column says the electrical capacity is unknown and shows the "
+         f"thermal input in {RED_MWTH} (fuel burned, not power out); it is never the capacity.", ""]
     L += ["| Site | Operator | City | Permits | Engines | MW | Fuel | Verdict | GEM plant |",
           "|---|---|---|---|---|---|---|---|---|"]
     for s in sites:
         L.append("| " + " | ".join([
             s["name"], s["operator"], s["city"] or "", ", ".join(s["permit_numbers"]) or "none found",
             str(s["engine_count"]) if s["engine_count"] is not None else "unknown",
-            f"{s['summed_nameplate_mw']:,.1f}" if s["summed_nameplate_mw"] is not None else "unknown",
+            mw_cell(s),
             s["fuel"], verdict_words(s["verdict"]),
             f"{s['gem_plant_name']} ({s['gem_plant_id']})" if s["gem_plant_id"] else "not in GEM"]) + " |")
     L += ["", "## What each permit says", ""]

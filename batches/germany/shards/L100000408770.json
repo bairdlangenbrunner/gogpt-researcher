@@ -1,0 +1,111 @@
+{
+ "meta": {
+  "plant_id": "L100000408770",
+  "plant_name": "Altchemnitz power station",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-17T12:30:00-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000412910",
+   "unit_name": "IC1-5",
+   "findings": {
+    "Turbine/Engine Technology": {
+     "value": "internal combustion",
+     "refs": [
+      "https://www.zfk.de/energie/waerme/eins-energie-nimmt-motorenheizkraftwerke-in-betrieb"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.zfk.de/energie/waerme/eins-energie-nimmt-motorenheizkraftwerke-in-betrieb",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "A trade press article from September 2023 at https://www.zfk.de/energie/waerme/eins-energie-nimmt-motorenheizkraftwerke-in-betrieb reports that eins energie put two engine-driven combined heat and power plants into operation in Chemnitz, one of them in Altchemnitz. The plant has five gas engines and no steam turbine that I could find, so ICCC looks wrong and internal combustion fits. The article calls them engine plants but does not name the unit by its code, so the match is implied."
+    }
+   },
+   "not_found": [
+    "Status",
+    "Status Detail"
+   ],
+   "notes": "Status stays operating, which the 2023 article supports. No award in the first capacity tender (results of 3 November 2026) was found for this plant."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000412910",
+   "concern_type": "location",
+   "question": "Is the point for Altchemnitz power station near Südstraße in Chemnitz right?",
+   "finding": "A search summary pointed to Südstraße 1 in Altchemnitz as the site of the engine plants, about 0.4 km from GEM's point. The Beyond Fossil Fuels database puts it 4.4 km away, in the city centre. Satellite pictures at both points showed an industrial area but I could not pick out engine halls or stacks.",
+   "recommendation": "Leave the point as it is and approximate. Ask the owner or check the Chemnitz permit register for the exact plot before making it exact.",
+   "note": "I could not open a document that states the address, so the Südstraße lead is unconfirmed. Imagery date is unknown. Pictures are in work/sweep_germany/maps/L100000408770_1.png and _2.png.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.zfk.de/energie/waerme/eins-energie-nimmt-motorenheizkraftwerke-in-betrieb",
+   "used_for": [
+    "Turbine/Engine Technology",
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Passes for Altchemnitz and Motorenheizkraftwerke."
+  },
+  {
+   "url": "https://www.zfk.de/energie/waerme/man-baut-fuer-eins-zwei-heizkraftwerke-in-chemnitz",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Existing source, names Altchemnitz."
+  },
+  {
+   "url": "https://www.hansa-klima.de/en/references/industry/blockheizkraftwerke-altchemnitz-und-chemnitz-nord",
+   "used_for": [
+    "Fuel"
+   ],
+   "outcome": "verified",
+   "note": "Existing source, names Altchemnitz; no gas engine text match."
+  },
+  {
+   "url": "https://www.man-es.com/company/press-releases/press-details/2019/08/21/man-energy-solutions-is-building-two-combined-heat-and-power-plants-in-chemnitz",
+   "used_for": [
+    "Fuel"
+   ],
+   "outcome": "failed",
+   "note": "Existing source loads but expected words not found by the checker."
+  }
+ ],
+ "external_checks": [
+  {
+   "record": "DE-166",
+   "field": "location",
+   "verdict": "gem_right",
+   "pattern": "gem_confirmed",
+   "correct_gem_unit_id": "",
+   "reason": "The site lead near Südstraße in Altchemnitz is 0.4 km from GEM's point and 4 km from the other database's point, though no cited document states the address."
+  },
+  {
+   "record": "DE-166-1",
+   "field": "Turbine/Engine Technology",
+   "verdict": "not_settled",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "The plant uses gas engines, so neither ICCC nor steam turbine fits and internal combustion is proposed."
+  }
+ ]
+}

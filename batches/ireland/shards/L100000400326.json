@@ -1,0 +1,254 @@
+{
+ "meta": {
+  "plant_id": "L100000400326",
+  "plant_name": "Dublin Bay power station",
+  "country": "Ireland",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-24T12:00:00-05:00",
+  "done": true,
+  "urls_attempted": 6,
+  "urls_verified": 5
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400326",
+   "unit_name": "1",
+   "findings": {
+    "CHP": {
+     "value": "no",
+     "refs": [
+      "https://esb.ie/what-we-do/generation-and-trading/dublin-bay-power---thermal"
+     ],
+     "verifications": [
+      {
+       "url": "https://esb.ie/what-we-do/generation-and-trading/dublin-bay-power---thermal",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "ESB's own plant page at https://esb.ie/what-we-do/generation-and-trading/dublin-bay-power---thermal describes Dublin Bay Power as a combined cycle gas turbine plant that generates electricity, and it mentions no heat supply. The page does not say outright that there is no heat output, so this supports the current value of no but does not state it."
+    },
+    "Owner(s)": {
+     "value": "Synergen Power Ltd [100%]",
+     "refs": [
+      "https://www.epa.ie/publications/licensing--permitting/climate-change/IE-GHG016-10346-4.pdf",
+      "https://esb.ie/what-we-do/generation-and-trading/dublin-bay-power---thermal"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.epa.ie/publications/licensing--permitting/climate-change/IE-GHG016-10346-4.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://esb.ie/what-we-do/generation-and-trading/dublin-bay-power---thermal",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": true,
+     "note": "The Environmental Protection Agency greenhouse gas permit at https://www.epa.ie/publications/licensing--permitting/climate-change/IE-GHG016-10346-4.pdf names Synergen Power Limited as the operator. ESB's plant page at https://esb.ie/what-we-do/generation-and-trading/dublin-bay-power---thermal says Dublin Bay Power was previously known as Synergen and lists it as an ESB plant. Neither states a share, so the legal owner is implied, not stated. This gives a live replacement link for the dead Owners Data Source link."
+    }
+   },
+   "not_found": [],
+   "notes": "Existing unit. The only validation task was the missing CHP source, answered above. I found no document that states the CHP value outright. The capacity in the database is 405 MW but ESB and GE Vernova both say 415 MW, see the question."
+  },
+  {
+   "gem_unit_id": "G100001074356",
+   "unit_name": "1 - Upgrade",
+   "findings": {
+    "Status Detail": {
+     "value": "In the T-4 capacity auction for 2029/2030, the unit registered as GU_400500 Dublin Bay Generator Unit won an award of 16.185 derated MW for 1 year, per the final results report of 5 May 2026. On 8 September 2025 ESB and GE Vernova announced a contract for a GT26 high efficiency upgrade, adding up to 30 MW, expected to finish in 2026.",
+     "refs": [
+      "https://www.sem-o.com/sites/semo/files/2026-05/2029_2030%20T-4%20Final%20Capacity%20Auction%20Results%20Report%20FCAR2930T-4.pdf",
+      "https://www.gevernova.com/news/press-releases/ge-vernova-esb-modernize-dublin-bay-power-plant-help-boost-efficiency-grid"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.sem-o.com/sites/semo/files/2026-05/2029_2030%20T-4%20Final%20Capacity%20Auction%20Results%20Report%20FCAR2930T-4.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": false
+      },
+      {
+       "url": "https://www.gevernova.com/news/press-releases/ge-vernova-esb-modernize-dublin-bay-power-plant-help-boost-efficiency-grid",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The auction award is Status Detail only and is not capacity or a status change. The results report at https://www.sem-o.com/sites/semo/files/2026-05/2029_2030%20T-4%20Final%20Capacity%20Auction%20Results%20Report%20FCAR2930T-4.pdf lists capacity market unit code GU_400500 with 16.185 derated MW. It lists codes, not plant names, so the name match comes from SEMO's list of registered units and the brief. The GE Vernova press release at https://www.gevernova.com/news/press-releases/ge-vernova-esb-modernize-dublin-bay-power-plant-help-boost-efficiency-grid gives the upgrade scope, up to 30 MW and completion in 2026."
+    },
+    "Equipment Manufacturer/Model": {
+     "value": "GE Vernova: GT26",
+     "refs": [
+      "https://www.gevernova.com/news/press-releases/ge-vernova-esb-modernize-dublin-bay-power-plant-help-boost-efficiency-grid"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.gevernova.com/news/press-releases/ge-vernova-esb-modernize-dublin-bay-power-plant-help-boost-efficiency-grid",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The GE Vernova press release at https://www.gevernova.com/news/press-releases/ge-vernova-esb-modernize-dublin-bay-power-plant-help-boost-efficiency-grid says the plant uses a single-shaft GT26 gas turbine and that the GT26 High Efficiency upgrade will be installed. This re-verifies the current value with a source not yet cited as the model source."
+    },
+    "Start year": {
+     "value": "2026",
+     "refs": [
+      "https://www.gevernova.com/news/press-releases/ge-vernova-esb-modernize-dublin-bay-power-plant-help-boost-efficiency-grid"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.gevernova.com/news/press-releases/ge-vernova-esb-modernize-dublin-bay-power-plant-help-boost-efficiency-grid",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The press release at https://www.gevernova.com/news/press-releases/ge-vernova-esb-modernize-dublin-bay-power-plant-help-boost-efficiency-grid dated 8 September 2025 says the life extension project is expected to be completed in 2026. This supports the current start year of 2026. The human adds a new scheduled event with Event Year 2026 and Source Year 2025, never changing an existing one. The SEMO implementation plan in the brief gives mechanical completion on 19 September 2026."
+    }
+   },
+   "not_found": [
+    "Status",
+    "Owner(s)",
+    "Latest Activity"
+   ],
+   "notes": "The status stays announced. The contract and a 2026 completion are reported, but I found no report that work has started, and the capacity award alone does not change status. Latest Activity is left alone because the newest report, from September 2025 and the May 2026 auction report, is within about a year. No new owner source found beyond the EPA permit and ESB page."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001074356",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "When did the Dublin Bay upgrade unit reach the announced step?",
+   "finding": "ESB and GE Vernova announced the GT26 high efficiency upgrade in a press release dated 8 September 2025 at https://www.gevernova.com/news/press-releases/ge-vernova-esb-modernize-dublin-bay-power-plant-help-boost-efficiency-grid .",
+   "recommendation": "Date the announced step September 2025 and cite the press release.",
+   "note": "No earlier public report of the project was found in the searches done.",
+   "refs": [
+    "https://www.gevernova.com/news/press-releases/ge-vernova-esb-modernize-dublin-bay-power-plant-help-boost-efficiency-grid"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000400326",
+   "concern_type": "Capacity (MW)",
+   "question": "Should unit 1 capacity be 415 MW instead of 405 MW?",
+   "finding": "ESB's plant page at https://esb.ie/what-we-do/generation-and-trading/dublin-bay-power---thermal and the GE Vernova press release at https://www.gevernova.com/news/press-releases/ge-vernova-esb-modernize-dublin-bay-power-plant-help-boost-efficiency-grid both say the plant generates 415 MW. The database shows 405 MW.",
+   "recommendation": "Change capacity to 415 MW and add the ESB page as the capacity source. Keep the older sources.",
+   "note": "The upgrade unit then adds 30 MW on top of 415 MW. The ENTSO-E figure the database cites could not be re-read.",
+   "refs": [
+    "https://esb.ie/what-we-do/generation-and-trading/dublin-bay-power---thermal",
+    "https://www.gevernova.com/news/press-releases/ge-vernova-esb-modernize-dublin-bay-power-plant-help-boost-efficiency-grid"
+   ],
+   "proposed_value": {
+    "Capacity (MW)": "415"
+   }
+  },
+  {
+   "gem_unit_id": "G100000400326",
+   "concern_type": "Owner(s)",
+   "question": "Is the owner Synergen Power Ltd or an ESB company?",
+   "finding": "The Environmental Protection Agency permit at https://www.epa.ie/publications/licensing--permitting/climate-change/IE-GHG016-10346-4.pdf names Synergen Power Limited as operator, and ESB's page at https://esb.ie/what-we-do/generation-and-trading/dublin-bay-power---thermal lists the plant as ESB's. No document found states who owns the shares or when ESB took full control.",
+   "recommendation": "Leave the owner as is. Ask the project manager whether ESB Generation and Trading should be recorded as owner.",
+   "note": "A data provider reportedly lists ESB International at 100 percent, but that was not citable.",
+   "refs": [
+    "https://www.epa.ie/publications/licensing--permitting/climate-change/IE-GHG016-10346-4.pdf",
+    "https://esb.ie/what-we-do/generation-and-trading/dublin-bay-power---thermal"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001074356",
+   "concern_type": "duplicate",
+   "question": "Is the T-4 award unit GU_400500 really the upgrade unit?",
+   "finding": "The award is for 16.185 derated MW in Greater Dublin, matched by name and owner. It could also be new capacity separate from the GT26 upgrade.",
+   "recommendation": "Keep the award in Status Detail of the upgrade unit unless ESB shows it is a different project.",
+   "note": "The results report at https://www.sem-o.com/sites/semo/files/2026-05/2029_2030%20T-4%20Final%20Capacity%20Auction%20Results%20Report%20FCAR2930T-4.pdf gives codes only.",
+   "refs": [
+    "https://www.sem-o.com/sites/semo/files/2026-05/2029_2030%20T-4%20Final%20Capacity%20Auction%20Results%20Report%20FCAR2930T-4.pdf"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.gevernova.com/news/press-releases/ge-vernova-esb-modernize-dublin-bay-power-plant-help-boost-efficiency-grid",
+   "used_for": [
+    "Start year",
+    "Equipment Manufacturer/Model",
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Press release 8 September 2025."
+  },
+  {
+   "url": "https://esb.ie/what-we-do/generation-and-trading/dublin-bay-power---thermal",
+   "used_for": [
+    "CHP",
+    "Owner(s)",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "ESB plant page."
+  },
+  {
+   "url": "https://www.epa.ie/publications/licensing--permitting/climate-change/IE-GHG016-10346-4.pdf",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Greenhouse gas permit naming Synergen Power Limited."
+  },
+  {
+   "url": "https://www.sem-o.com/sites/semo/files/2026-05/2029_2030%20T-4%20Final%20Capacity%20Auction%20Results%20Report%20FCAR2930T-4.pdf",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Code GU_400500 found; plant name absent because the report lists codes."
+  },
+  {
+   "url": "https://www.modernpowersystems.com/news/ge-vernova-and-esb-to-upgrade-dublin-bay-power-plant/",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Trade press copy of the same announcement."
+  },
+  {
+   "url": "https://esbremit.wpcomstaging.com/2019/05/21/dublin-bay-power/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Verified through a saved copy (bot-blocked live)."
+  },
+  {
+   "url": "https://www.semcommittee.com/sites/semc/files/media-files/SEM-19-004%20Updated%20Information%20Note%20on%20Synergen%20GSA%20End%20Date.pdf",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "dead",
+   "note": "Not re-tried in this budget; replacement sources are the EPA permit and ESB page."
+  }
+ ]
+}

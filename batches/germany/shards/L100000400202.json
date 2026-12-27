@@ -5,7 +5,7 @@
   "country": "Germany",
   "mode": "update",
   "model": "sonnet",
-  "generated": "2026-10-05T15:27:31-04:00",
+  "generated": "2026-11-17T12:00:00-05:00",
   "done": true,
   "urls_attempted": 3,
   "urls_verified": 3
@@ -18,16 +18,38 @@
     "Status": {
      "value": "operating",
      "refs": [
-      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
       "https://www.l.de/stadtwerke/erzeugung/gud/"
      ],
      "verifications": [
       {
-       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+       "url": "https://www.l.de/stadtwerke/erzeugung/gud/",
        "ok": true,
        "contains_value": true,
        "name_found": true
-      },
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 1995,
+       "period": "",
+       "sources": [
+        "https://www.l.de/stadtwerke/erzeugung/gud/"
+       ],
+       "note": "The owner's page gives 1995 as the start of the combined cycle plant",
+       "period_note": "The page gives only the year. No month was found."
+      }
+     ],
+     "note": "The Stadtwerke Leipzig page for the gas and steam turbine plant (https://www.l.de/stadtwerke/erzeugung/gud/) says the plant stands in the Heizkraftwerk Nord, is still used almost daily, and was modernised in 2014 and 2022. That means it is running, not mothballed. This is a status change from one source, so it is rated medium. I could not load a second independent publisher: a 2026 European tender notice that reportedly says the owner still runs the Nord plant would not load."
+    },
+    "Status Detail": {
+     "value": "The owner's website says the Nord combined cycle plant is still used almost daily and was modernised in 2014 and 2022. https://www.l.de/stadtwerke/erzeugung/gud/",
+     "refs": [
+      "https://www.l.de/stadtwerke/erzeugung/gud/"
+     ],
+     "verifications": [
       {
        "url": "https://www.l.de/stadtwerke/erzeugung/gud/",
        "ok": true,
@@ -36,75 +58,61 @@
       }
      ],
      "tier": "high",
-     "independent": true,
-     "note": "The national power plant list dated 26 June 2026 shows the Stadtwerke Leipzig units Heizkraftwerk Leipzig Nord GT81, GT82, DT8B and DT8C as in operation. GT81 started in 1996. The owner's own web page says the combined cycle plant at Heizkraftwerk Nord started in 1995 and was modernized in 2014 and 2022. It also says the plant produces power and district heat around the clock. So the unit is operating, not mothballed. This is a change from the current status, and two independent publishers agree."
-    },
-    "Latest Activity": {
-     "value": "Year: 2026, Month: 6, Day: 26",
-     "refs": [
-      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
-     ],
-     "verifications": [
-      {
-       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
-       "ok": true,
-       "contains_value": true,
-       "name_found": true
-      }
-     ],
-     "tier": "medium",
      "independent": false,
-     "note": "The national power plant list, with data dated 26 June 2026, shows the plant units in operation. This is the newest dated report I found. The owner's page also mentions a modernization in 2022."
-    },
-    "Status Detail": {
-     "value": "Gas turbines and steam turbines modernized in 2022. Heat and power produced all year for the Leipzig district heating network.",
-     "refs": [
-      "https://www.l.de/stadtwerke/erzeugung/gud/"
-     ],
-     "verifications": [
-      {
-       "url": "https://www.l.de/stadtwerke/erzeugung/gud/",
-       "ok": true,
-       "contains_value": true,
-       "name_found": true
-      }
-     ],
-     "tier": "medium",
-     "independent": false,
-     "note": "The Stadtwerke Leipzig page says the plant was modernized in 2014 and 2022 and runs around the clock."
+     "note": "Taken from the Stadtwerke Leipzig page at https://www.l.de/stadtwerke/erzeugung/gud/, read in November 2026."
     }
    },
    "not_found": [
     "Retired year"
    ],
-   "notes": "The register and the owner both show the plant running, so the mothballed status looks wrong. The register splits the plant into four units, and the GEM unit of 172 MW is the whole combined cycle block. A 2022 steam turbine upgrade may have changed the capacity, which was not part of this check."
+   "notes": "The owner says the plant runs almost daily, so it is not mothballed or retired and no retired year applies. No capacity tender award was found for this plant."
   }
  ],
  "plant_findings": {},
  "qa": [
   {
    "gem_unit_id": "G100000400202",
-   "concern_type": "wrong_value",
-   "recommendation": "Check whether the capacity of 172 MW is still right after the 2022 modernization.",
-   "note": "The register lists gross capacity of 64.8 MW for GT81, 65.9 MW for GT82, 25.7 MW for DT8B and 26.1 MW for DT8C. That adds up to about 182 MW gross. The brief did not ask for a capacity check.",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "When did unit 1 at Leipzig Nord reach its mothballed step?",
+   "finding": "I found no document that dates a mothballed step for this unit. The owner's page at https://www.l.de/stadtwerke/erzeugung/gud/ says the plant is used almost daily, so it may never have been mothballed.",
+   "recommendation": "Answer not found, and if the operating status is accepted, remove the undated mothballed step from the status history.",
+   "note": "Searched the owner's website, the industrial heritage page and general news. Nothing dated a shutdown or reserve step.",
    "refs": [
-    "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+    "https://www.l.de/stadtwerke/erzeugung/gud/"
    ]
+  },
+  {
+   "gem_unit_id": "G100000400202",
+   "concern_type": "Capacity (MW)",
+   "question": "Should capacity for Leipzig Nord unit 1 be 174 MW, not 172 MW?",
+   "finding": "The owner's page at https://www.l.de/stadtwerke/erzeugung/gud/ gives total electric output of 174 MW, from two gas turbines of 64 MW and two steam turbines of 27 MW. GEM shows 172 MW.",
+   "recommendation": "Leave as is unless a reviewer prefers the owner's figure, and then change it to 174.",
+   "note": "Not in this batch's fields, so it is raised only as a question. The page also gives 1995 as the start of operation, while GEM has 1996.",
+   "refs": [
+    "https://www.l.de/stadtwerke/erzeugung/gud/"
+   ],
+   "proposed_value": {
+    "Capacity (MW)": "174"
+   }
   }
  ],
  "monitor": [],
  "newunits": [],
  "entities": [],
- "source_log": [
+ "external_checks": [
   {
-   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
-   "used_for": [
-    "Status",
-    "Latest Activity"
-   ],
-   "outcome": "verified",
-   "note": "Register file read with pandas. Rows: Stadtwerke Leipzig, Heizkraftwerk Leipzig Nord GT81 (1996), GT82, DT8B and DT8C (all 2022), all in operation. DT83 (1996) is listed as closed in 2021."
-  },
+   "record": "DE-76-1",
+   "field": "Status",
+   "verdict": "other_right",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "The owner's own page says the plant is still used almost daily, which matches the other database's operating status."
+  }
+ ],
+ "source_log": [
   {
    "url": "https://www.l.de/stadtwerke/erzeugung/gud/",
    "used_for": [
@@ -112,13 +120,23 @@
     "Status Detail"
    ],
    "outcome": "verified",
-   "note": "Stadtwerke Leipzig page on the gas and steam turbine plant. Read through the browser-impersonation route."
+   "note": "Loaded through the real-browser route of the fetch tool."
   },
   {
-   "url": "https://leipziger-industriekultur.de/heizkraftwerknord/",
-   "used_for": [],
-   "outcome": "verified",
-   "note": "Catalog of Leipzig industrial heritage. Confirms 172 MW and start in 1995. Dated, so not cited for status."
+   "url": "https://ted.europa.eu/en/notice/97180-2026/pdf",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "blocked",
+   "note": "WebFetch gave 429 and the repo fetcher timed out twice; not used."
+  },
+  {
+   "url": "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261103_StromVKG.html",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "not relevant",
+   "note": "Capacity tender results, 3 November 2026. No award names Leipzig Nord in the text read."
   }
  ]
 }

@@ -1,0 +1,60 @@
+{
+ "meta": {
+  "plant_id": "L100000401445",
+  "plant_name": "Hillhouse Enterprise Zone power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T12:30:00-05:00",
+  "done": true,
+  "urls_attempted": 0,
+  "urls_verified": 0
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401125",
+   "unit_name": "CC 1",
+   "findings": {},
+   "not_found": [
+    "Capacity auction award",
+    "Latitude",
+    "Longitude",
+    "Location accuracy"
+   ],
+   "notes": "Nothing else to check on this unit. I did not find a capacity auction entry for this cancelled project. I could not place the site more precisely than GEM's point, which sits next to Thornton Roundabout on the edge of the Hillhouse Enterprise Zone."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401125",
+   "concern_type": "location",
+   "question": "Can a document place the Wyre Power site more precisely than GEM's point?",
+   "finding": "I found no address, parcel or site map for the proposed Wyre Power station. The geocoder knows only Thornton Roundabout, about 0.1 km from GEM's point at 53.87371, -3.02137, which is inside the Hillhouse Enterprise Zone area.",
+   "recommendation": "Leave the point approximate. If a person wants it exact, open the 2010 Wyre Power planning application at the Infrastructure Planning Commission and read its site location plan.",
+   "note": "Searched: the repo geocoder for 'Hillhouse Technology Enterprise Zone' and 'Thornton-Cleveleys', and web search for the project. The Wyre Council page https://www.wyre.gov.uk/economic-development-1/hillhouse-international-enterprise-zone describes the zone but gave no power station address. The project was withdrawn in April 2022, so no permit point exists. No satellite look was made because no document named a plot.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.wyre.gov.uk/economic-development-1/hillhouse-international-enterprise-zone",
+   "used_for": [
+    "Location"
+   ],
+   "outcome": "not relevant",
+   "note": "No site address for the power station."
+  },
+  {
+   "url": "https://www.visitfyldecoast.info/about-the-fylde-coast/business/wyre-power-station/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "dead",
+   "note": "The page returns 404 through the fetch ladder. I asked the Wayback Machine for a saved copy of this exact address and it holds none, so there is nothing to read. Not used."
+  }
+ ]
+}

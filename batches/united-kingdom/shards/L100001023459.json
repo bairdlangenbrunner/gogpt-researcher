@@ -1,0 +1,111 @@
+{
+ "meta": {
+  "plant_id": "L100001023459",
+  "plant_name": "Erskine power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T21:15:34-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001027835",
+   "unit_name": "ICCC",
+   "findings": {
+    "Status Detail": {
+     "value": "The Capacity Market Register lists a new-build gas fuelled station on land next to Old Greenock Road and M8 Junction 30 as unit group ERSK01 in the 2021-22 four-year-ahead auction. Forsa Energy's company history says construction at Erskine was complete in 2024.",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+      "https://www.forsaenergy.com/history"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.forsaenergy.com/history",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "This adds the Capacity Market entry and the completion report to Status Detail. GEM already holds the text 'Reserve'.\n\nCapacity Market:\n- Open the register file of 16 December 2026 at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and find the row with CMU ID ERSK01. The auction name is 2021-22 (T-4) Four Year Ahead Capacity Auction. The description reads 'A new build, gas fuelled generation station.' The location reads 'On land adjacent to Old Greenock Road and M8 Junction 30, Renfrewshire'.\n- The Capacity Market Register is the grid operator's list of units entered in the capacity auctions. A listing there is not by itself proof of an award, and it never changes the status. Its capacity figures are derated, so none is recorded as capacity.\n- Three later rows at the same location, CMU IDs SPWR75 and SPWR76, list reciprocating engines in the 2022-23 and 2023-24 auctions. I could not tell whether they are the same station.\n\nCompletion:\n- Open https://www.forsaenergy.com/history and read the 2024 entry. It says 'Construction on Abercorn, Erskine and Drumcross is complete'. The 2022 entry gives Erskine as 20.7 MW."
+    }
+   },
+   "not_found": [
+    "Major area (prefecture, district)"
+   ],
+   "notes": "Nothing else was checked on this unit, as the brief asked."
+  }
+ ],
+ "plant_findings": {
+  "City": {
+   "value": "Bishopton",
+   "refs": [
+    "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+    "https://www.google.com/maps/search/?api=1&query=55.9028107,-4.4838745"
+   ],
+   "verifications": [
+    {
+     "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "The register row for ERSK01 at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv gives the postcode PA7 5NP for the site at Old Greenock Road. The PA7 postcode area is Bishopton. The harvested permit index also gives a Scottish environmental permit for Erskine Generation Ltd at 'Old Greenock Road, Linburn, Bishopton, Renfrewshire PA7 5NT', 0.02 km from GEM's point."
+  },
+  "Local area (taluk, county)": {
+   "value": "Renfrewshire",
+   "refs": [
+    "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+    "https://www.google.com/maps/search/?api=1&query=55.9028107,-4.4838745"
+   ],
+   "verifications": [
+    {
+     "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "The register row for ERSK01 at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv says the location is 'On land adjacent to Old Greenock Road and M8 Junction 30, Renfrewshire'."
+  }
+ },
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+   "used_for": [
+    "Status Detail",
+    "City",
+    "Local area (taluk, county)"
+   ],
+   "outcome": "verified",
+   "note": "Capacity Market Register component file, row ERSK01."
+  },
+  {
+   "url": "https://www.forsaenergy.com/history",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Forsa company history, 2022 and 2024 entries."
+  }
+ ]
+}

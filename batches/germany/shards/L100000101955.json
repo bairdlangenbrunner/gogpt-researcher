@@ -1,0 +1,71 @@
+{
+ "meta": {
+  "plant_id": "L100000101955",
+  "plant_name": "Merkenich (Nord) power station",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-17T12:30:00-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400215",
+   "unit_name": "1",
+   "findings": {},
+   "not_found": [
+    "Status",
+    "Status Detail"
+   ],
+   "notes": "No change to status or Status Detail. I read the Bundesnetzagentur list of awards from the first capacity tender, published on 3 November 2026, at https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3 and the press release at https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261103_StromVKG.html. It names eleven awards to RWE Generation SE, Lausitz Energie Kraftwerke AG, Gaskraftwerk Leipheim 20 GmbH and Stadtwerke Karlsruhe GmbH. None of them is this plant's owner, so I found no bid or award for this plant and changed nothing. The question about the replaced unit is raised in the questions list."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000400215",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Which unit did the Merkenich combined cycle unit replace, if any?",
+   "finding": "The permit authority decision of 16 January 2023 at https://www.bezreg-koeln.nrw.de/system/files/media/document/file/bekanntmachung_immissionsschutz_ausnahmezulassungsverfahren_rheinernergie_ag_20230126_bescheid.pdf says the site has a lignite boiler 6 built in 1990, a gas and oil boiler 4, and the combined cycle plant. A German Wikipedia article on the plant, used only as a lead, says the combined cycle plant was built from 1998 to 2000 to replace the old boiler 5, which closed in 2004. I found no GEM unit ID for boiler 5.",
+   "recommendation": "Clear the replacement link on this unit, since boiler 5 closed in 2004, before the 2020 tracking start, and is not in the database. Add boiler 5 as a retired record first if you want the link kept.",
+   "note": "The lignite boiler 6 is a coal unit at this site and the decision says it was to run until the end of 2025. It is not in the database export, which is worth a look by the coal team. It is not the unit that was replaced. I could not open a primary document that names boiler 5 as the replaced unit, so this part rests on the Wikipedia article.",
+   "refs": [
+    "https://www.bezreg-koeln.nrw.de/system/files/media/document/file/bekanntmachung_immissionsschutz_ausnahmezulassungsverfahren_rheinernergie_ag_20230126_bescheid.pdf"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.bezreg-koeln.nrw.de/system/files/media/document/file/bekanntmachung_immissionsschutz_ausnahmezulassungsverfahren_rheinernergie_ag_20230126_bescheid.pdf",
+   "used_for": [
+    "validation"
+   ],
+   "outcome": "verified",
+   "note": "Permit authority decision naming the site's boilers and the combined cycle plant."
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Heizkraftwerk_K%C3%B6ln-Merkenich",
+   "used_for": [
+    "validation"
+   ],
+   "outcome": "not relevant",
+   "note": "Used only as a lead for boiler 5. Not cited."
+  },
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Award list read in full. No award to this plant's owner."
+  }
+ ]
+}

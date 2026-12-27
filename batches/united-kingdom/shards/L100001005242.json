@@ -1,0 +1,140 @@
+{
+  "meta": {
+    "plant_id": "L100001005242",
+    "plant_name": "Southampton power station",
+    "country": "United Kingdom",
+    "mode": "update",
+    "model": "sonnet",
+    "generated": "2026-12-21T19:16:06-07:00",
+    "done": true,
+    "urls_attempted": 4,
+    "urls_verified": 2
+  },
+  "units": [
+    {
+      "gem_unit_id": "G100001006229",
+      "unit_name": "ICCC",
+      "findings": {
+        "Start year": {
+          "value": "2019",
+          "refs": [
+            "https://www.bdaily.co.uk/articles/2019/06/03/peaking-plants-generate-growth-for-energy-assets-utilities"
+          ],
+          "verifications": [
+            {
+              "url": "https://www.bdaily.co.uk/articles/2019/06/03/peaking-plants-generate-growth-for-energy-assets-utilities",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true
+            }
+          ],
+          "tier": "medium",
+          "independent": false,
+          "note": "A trade article dated 3 June 2019 at https://www.bdaily.co.uk/articles/2019/06/03/peaking-plants-generate-growth-for-energy-assets-utilities says Energy Assets Utilities worked 'to bring a 20MW gas peaking plant online near Southampton'. It says the plant has '10 gas fired reciprocating engines'.\n\nStart year:\n- The article was published in June 2019 and says the plant was recently brought online, so 2019 is the best year. It does not give an exact commissioning date."
+        }
+      },
+      "not_found": [
+        "Status Detail"
+      ],
+      "notes": "No commissioning date, street address or Capacity Market register entry was reachable. The Capacity Market register link in the database returns HTTP 404 and the Wayback copies do not show the plant name. An electrical trade article at https://electricalreview.co.uk/?p=59553 mentions the capacity market obligation but the verifier could not read it. The Fuel and Owner links to the register are therefore not replaced."
+    }
+  ],
+  "plant_findings": {
+    "City": {
+      "value": "Southampton",
+      "refs": [
+        "https://www.bdaily.co.uk/articles/2019/06/03/peaking-plants-generate-growth-for-energy-assets-utilities",
+        "https://www.energyassets.co.uk/peaking-plants-southampton/"
+      ],
+      "verifications": [
+        {
+          "url": "https://www.bdaily.co.uk/articles/2019/06/03/peaking-plants-generate-growth-for-energy-assets-utilities",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://www.energyassets.co.uk/peaking-plants-southampton/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "medium",
+      "independent": false,
+      "note": "The same article at https://www.bdaily.co.uk/articles/2019/06/03/peaking-plants-generate-growth-for-energy-assets-utilities and the Energy Assets page at https://www.energyassets.co.uk/peaking-plants-southampton/ both place the plant 'near Southampton'. Neither gives a street address, so the city is Southampton and the exact site is not known."
+    }
+  },
+  "qa": [
+    {
+      "gem_unit_id": "G100001006229",
+      "concern_type": "location",
+      "question": "Where is the Southampton peaking plant, since GEM's point is in the city centre shopping area?",
+      "finding": "GEM's point 50.90493, -1.40964 is in a satellite picture of the Westquay shopping and car park area. It shows no engine halls, stacks or switchyard. Sources only say the 20 MW plant is 'near Southampton'.",
+      "recommendation": "Leave the point as approximate for now. Search Southampton City Council or Eastleigh planning records for the Keekle Power or Peak Gen application to find the real address.",
+      "note": "I looked at the picture saved at work/sweep_united-kingdom/maps/L100001005242_1.png. The articles at https://www.bdaily.co.uk/articles/2019/06/03/peaking-plants-generate-growth-for-energy-assets-utilities and https://www.energyassets.co.uk/peaking-plants-southampton/ give no address. The Environment Agency permit index has no match, because plants of this size need no permit. The geocoder gave only Westquay Retail Park. I did not move the point.",
+      "refs": [
+        "https://www.bdaily.co.uk/articles/2019/06/03/peaking-plants-generate-growth-for-energy-assets-utilities"
+      ]
+    }
+  ],
+  "monitor": [],
+  "newunits": [],
+  "entities": [],
+  "location": {
+    "method": "imagery",
+    "location_route": "Satellite look at GEM's point showed shops and car parks, no plant footprint, so the point is not confirmed.",
+    "moved_m": null,
+    "control_points": [],
+    "fit_m": null,
+    "image": "work/sweep_united-kingdom/maps/L100001005242_1.png",
+    "needs_review": true,
+    "review_note": "No address found; GEM's point looks wrong but no better point was found."
+  },
+  "source_log": [
+    {
+      "url": "https://www.bdaily.co.uk/articles/2019/06/03/peaking-plants-generate-growth-for-energy-assets-utilities",
+      "used_for": [
+        "Start year",
+        "City"
+      ],
+      "outcome": "verified",
+      "note": "Article of 3 June 2019."
+    },
+    {
+      "url": "https://www.energyassets.co.uk/peaking-plants-southampton/",
+      "used_for": [
+        "City",
+        "Capacity (MW)"
+      ],
+      "outcome": "verified",
+      "note": "Existing link, says 20MW near Southampton."
+    },
+    {
+      "url": "https://electricalreview.co.uk/?p=59553",
+      "used_for": [
+        "Start year"
+      ],
+      "outcome": "failed",
+      "note": "Verifier did not find expected words; page is script-heavy."
+    },
+    {
+      "url": "https://www.emrdeliverybody.com/CM/Registers.aspx",
+      "used_for": [
+        "Fuel",
+        "Owner(s)"
+      ],
+      "outcome": "dead",
+      "note": "The live address is dead (checked with fetch.py on 22 December 2026). A saved copy was opened from the Wayback Machine; the entry for the web.archive.org address says what it shows."
+    },
+    {
+      "url": "https://web.archive.org/web/20260103114948/https://www.emrdeliverybody.com/CM/Registers.aspx",
+      "used_for": [
+        "Fuel",
+        "Owner(s)"
+      ],
+      "outcome": "not relevant",
+      "note": "Saved copy of https://www.emrdeliverybody.com/CM/Registers.aspx. Saved copy of 3 January 2026 opened. It is the Electricity Market Reform portal register page with a notice about a sealed bid window. It lists no plant, so it shows none of the values this link was cited for."
+    }
+  ]
+}

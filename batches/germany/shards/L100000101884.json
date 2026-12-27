@@ -5,100 +5,91 @@
   "country": "Germany",
   "mode": "update",
   "model": "sonnet",
-  "generated": "2026-10-05T15:32:51-04:00",
+  "generated": "2026-11-17T09:53:50-07:00",
   "done": true,
-  "urls_attempted": 8,
-  "urls_verified": 4
+  "urls_attempted": 5,
+  "urls_verified": 3
  },
  "units": [
   {
    "gem_unit_id": "G100001017978",
    "unit_name": "Unit 2, timepoint 2",
    "findings": {
-    "Planned retire": {
-     "value": "2035",
-     "refs": [
-      "https://www.swm.de/unternehmen/kraft-waerme-kopplung",
-      "https://www.gruene-fraktion-muenchen.de/faq-umstellung-von-kohle-auf-gas-im-heizkraftwerk-nord/"
-     ],
-     "verifications": [
-      {
-       "url": "https://www.swm.de/unternehmen/kraft-waerme-kopplung",
-       "ok": true,
-       "contains_value": true,
-       "name_found": true
-      },
-      {
-       "url": "https://www.gruene-fraktion-muenchen.de/faq-umstellung-von-kohle-auf-gas-im-heizkraftwerk-nord/",
-       "ok": true,
-       "contains_value": true,
-       "name_found": true
-      }
-     ],
-     "tier": "high",
-     "independent": false,
-     "note": "The Stadtwerke München page on combined heat and power says block 2 runs on natural gas as a bridge technology. Its use will be cut back step by step. It is expected to reach the end of its technical life in 2035. A Munich city council group FAQ repeats the same 2035 end of life, quoting the utility. So the plan still holds as of the current utility page."
-    },
-    "Equipment Manufacturer/Model": {
-     "value": "Siemens",
-     "refs": [
-      "https://www.power-technology.com/data-insights/power-plant-profile-swm-hkw-nord-2-power-plant-germany/"
-     ],
-     "verifications": [
-      {
-       "url": "https://www.power-technology.com/data-insights/power-plant-profile-swm-hkw-nord-2-power-plant-germany/",
-       "ok": true,
-       "contains_value": true,
-       "name_found": true
-      }
-     ],
-     "tier": "high",
-     "independent": false,
-     "note": "A power plant profile from Power Technology says Siemens was chosen as turbine supplier for the coal fired block, which began operation in 1991. No turbine model name is given. The profile is for block 2 of the Stadtwerke München Nord plant. The Babcock boiler is not the turbine, so it is not reported."
-    },
     "Conversion/replacement?": {
      "value": "conversion",
      "refs": [
-      "https://www.energie-und-management.de/nachrichten/technik/detail/muenchen-steigt-am-1.-juli-aus-der-kohle-aus-222779",
-      "https://www.swm.de/unternehmen/kraft-waerme-kopplung"
+      "https://www.swm.de/unternehmen/magazin/energie/klimaneutralitaet-energieerzeugung-muenchen",
+      "https://web.archive.org/web/20240914134202/https://www.swm.de/presse/pressemitteilungen/2024/04-2024/swm-hkw-nord"
      ],
      "verifications": [
       {
-       "url": "https://www.energie-und-management.de/nachrichten/technik/detail/muenchen-steigt-am-1.-juli-aus-der-kohle-aus-222779",
+       "url": "https://www.swm.de/unternehmen/magazin/energie/klimaneutralitaet-energieerzeugung-muenchen",
        "ok": true,
        "contains_value": true,
        "name_found": true
       },
       {
-       "url": "https://www.swm.de/unternehmen/kraft-waerme-kopplung",
+       "url": "https://web.archive.org/web/20240914134202/https://www.swm.de/presse/pressemitteilungen/2024/04-2024/swm-hkw-nord",
        "ok": true,
        "contains_value": true,
        "name_found": true
       }
      ],
      "tier": "high",
-     "independent": true,
-     "note": "Energie und Management reported in June 2024 that coal block 2 of the Nord plant would be switched to natural gas on 1 July 2024, with no new construction. The Stadtwerke München page says block 2 now runs on natural gas. This confirms the unit was converted in place, so conversion is right."
+     "independent": false,
+     "note": "The Stadtwerke Muenchen magazine page (https://www.swm.de/unternehmen/magazin/energie/klimaneutralitaet-energieerzeugung-muenchen) says the summer 2024 revision was used to switch block 2 of the Heizkraftwerk Nord from coal to gas, ready for the 2024 to 2025 heating season. The last coal train arrived on 2 April 2024."
+    },
+    "Start year": {
+     "value": "2024",
+     "refs": [
+      "https://www.swm.de/unternehmen/magazin/energie/klimaneutralitaet-energieerzeugung-muenchen"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.swm.de/unternehmen/magazin/energie/klimaneutralitaet-energieerzeugung-muenchen",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Stadtwerke Muenchen magazine page (https://www.swm.de/unternehmen/magazin/energie/klimaneutralitaet-energieerzeugung-muenchen) says the summer 2024 revision was used to switch block 2 of the Heizkraftwerk Nord from coal to gas, ready for the 2024 to 2025 heating season. The last coal train arrived on 2 April 2024. So the start year of the gas unit is 2024. The Beyond Fossil Fuels year 1991 is the year the block first started on coal."
     }
    },
-   "not_found": [],
-   "notes": "The planned closure year of 2035 is still stated by the utility. Siemens is named as turbine supplier but no model was found. The conversion is confirmed by a trade press article and the utility's own page."
+   "not_found": [
+    "CCS attachment?"
+   ],
+   "notes": "Conversion and start year confirmed. No document found that states whether carbon capture is attached. The retirement plan is covered in a question."
   }
  ],
  "plant_findings": {},
  "qa": [
   {
    "gem_unit_id": "G100001017978",
-   "concern_type": "capacity",
-   "recommendation": "Check whether 365 MW should stay.",
-   "note": "The Bundesnetzagentur power plant list dated 26 June 2026 shows SWM HKW Nord 2 T20 with 363 MW gross and 333 MW net, started in 1991. GEM shows 365 MW. Trade press says about 360 MW electric. The difference is small and the list says gross is 363, so this is only a question.",
-   "refs": []
+   "concern_type": "Planned retire",
+   "question": "Does the 2035 retirement plan for block 2 still hold?",
+   "finding": "A Sueddeutsche Zeitung article of 13 November 2024 (https://www.sueddeutsche.de/muenchen/muenchen-waermeversorgung-stromversorgung-heizkraftwerk-nord-lux.Xch8jdzGTaCCXVwf39XMLi) quotes the utility's head of generation saying the gas block is needed until 2035 for district heating. The utility's own magazine page (https://www.swm.de/unternehmen/magazin/energie/klimaneutralitaet-energieerzeugung-muenchen) counts emissions through 2028 and says closure depends on grid relevance and geothermal growth.",
+   "recommendation": "Leave Planned retire at 2035 and add no new event. Recheck when the city council or the regulator sets an end to the grid relevance status.",
+   "note": "I found no newer statement than November 2024. No capacity tender award for this plant was found either. The utility's April 2024 press release is gone from its live address. A saved copy on the Wayback Machine was read. It shows the plan to switch the block to gas and gives no end date.",
+   "refs": [
+    "https://www.sueddeutsche.de/muenchen/muenchen-waermeversorgung-stromversorgung-heizkraftwerk-nord-lux.Xch8jdzGTaCCXVwf39XMLi",
+    "https://www.swm.de/unternehmen/magazin/energie/klimaneutralitaet-energieerzeugung-muenchen"
+   ],
+   "proposed_value": {
+    "Planned retire": "2035"
+   }
   },
   {
    "gem_unit_id": "G100001017978",
-   "concern_type": "owner",
-   "recommendation": "No change.",
-   "note": "The power plant list names SWM Services GmbH as operator. GEM shows Stadtwerke München GmbH as owner. This is a different role, so no change is suggested.",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Does Unit 2 need a data source for its carbon capture value?",
+   "finding": "The validation report asks for a data source for the carbon capture field. The unit is a gas unit at a plant that also has coal units, and no document about carbon capture was found.",
+   "recommendation": "Leave the carbon capture source blank. This is optional under the manual.",
+   "note": "Optional under the manual, because the plant also has coal units. Searched the linked project pages and the web for carbon capture at München Nord and found nothing.",
    "refs": []
   }
  ],
@@ -107,70 +98,48 @@
  "entities": [],
  "source_log": [
   {
-   "url": "https://www.swm.de/presse/pressemitteilungen/2024/04-2024/swm-hkw-nord",
+   "url": "https://www.swm.de/unternehmen/magazin/energie/klimaneutralitaet-energieerzeugung-muenchen",
    "used_for": [
-    "Status"
+    "Conversion/replacement?",
+    "Start year",
+    "Planned retire"
    ],
-   "outcome": "dead",
-   "note": "The page now shows a 404 not found message. The link is kept by the researcher team and not dropped."
+   "outcome": "verified",
+   "note": "Gas conversion in summer 2024 stated."
   },
   {
-   "url": "https://www.bayern-innovativ.de/en/page/stadtwerke-muenchen-reconsiders-rapid-phase-out-of-coal-use",
+   "url": "https://www.sueddeutsche.de/muenchen/muenchen-waermeversorgung-stromversorgung-heizkraftwerk-nord-lux.Xch8jdzGTaCCXVwf39XMLi",
    "used_for": [
-    "Capacity (MW)",
-    "Status"
+    "Planned retire"
    ],
-   "outcome": "dead",
-   "note": "The page returns HTTP 404."
+   "outcome": "verified",
+   "note": "Gas block needed until 2035, 13 November 2024."
+  },
+  {
+   "url": "https://web.archive.org/web/20240914134202/https://www.swm.de/presse/pressemitteilungen/2024/04-2024/swm-hkw-nord",
+   "used_for": [
+    "Conversion/replacement?"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy of the Stadtwerke Muenchen press release of April 2024, read from the Wayback Machine because the live page returns not found (the original address was https://www.swm.de/presse/pressemitteilungen/2024/04-2024/swm-hkw-nord). It says block 2 of Heizkraftwerk Nord switches from coal to gas with no new build, during the summer 2024 revision, ready for the 2024 to 2025 heating season. It names no end date for the block."
   },
   {
    "url": "https://www.energie-und-management.de/nachrichten/technik/detail/muenchen-steigt-am-1.-juli-aus-der-kohle-aus-222779",
    "used_for": [
-    "Conversion/replacement?"
-   ],
-   "outcome": "verified",
-   "note": "Article from June 2024. It does not state 2035, so it is not used for the planned retirement."
-  },
-  {
-   "url": "https://www.swm.de/unternehmen/kraft-waerme-kopplung",
-   "used_for": [
-    "Planned retire",
-    "Conversion/replacement?"
-   ],
-   "outcome": "verified",
-   "note": "States end of technical life in 2035."
-  },
-  {
-   "url": "https://www.gruene-fraktion-muenchen.de/faq-umstellung-von-kohle-auf-gas-im-heizkraftwerk-nord/",
-   "used_for": [
     "Planned retire"
-   ],
-   "outcome": "verified",
-   "note": "Group FAQ that quotes the utility."
-  },
-  {
-   "url": "https://www.power-technology.com/data-insights/power-plant-profile-swm-hkw-nord-2-power-plant-germany/",
-   "used_for": [
-    "Equipment Manufacturer/Model"
-   ],
-   "outcome": "verified",
-   "note": "Read through browser impersonation."
-  },
-  {
-   "url": "https://www.oeko.de/fileadmin/oekodoc/Hintergrundinformationen_HKW-Muenchen-Nord_Update.pdf",
-   "used_for": [
-    "Equipment Manufacturer/Model"
    ],
    "outcome": "failed",
-   "note": "The word Siemens was not found in the extracted text."
-  },
+   "note": "Page does not contain 2035."
+  }
+ ],
+ "external_checks": [
   {
-   "url": "https://www.energiejobs.de/news/ticker/brennstoffwechsel-im-kraftwerk-muenchen-nord-stadtwerke-muenchen-stellen-heizkraftwerk-jetzt-von-kohle-auf-gas-um-artikel6530",
-   "used_for": [
-    "Planned retire"
-   ],
-   "outcome": "not relevant",
-   "note": "Does not mention 2035."
+   "record": "DE-157-2",
+   "field": "Start year",
+   "verdict": "gem_right",
+   "pattern": "gem_confirmed",
+   "correct_gem_unit_id": "",
+   "reason": "The 1991 year is the first start on coal, and GEM's 2024 is the year the block started on gas after the conversion."
   }
  ]
 }

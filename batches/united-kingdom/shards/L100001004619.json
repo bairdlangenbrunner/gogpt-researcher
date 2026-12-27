@@ -1,0 +1,182 @@
+{
+ "meta": {
+  "plant_id": "L100001004619",
+  "plant_name": "Leven power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T19:14:00-07:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001005420",
+   "unit_name": "IC1-9",
+   "findings": {
+    "Status Detail": {
+     "value": "Capacity Market: Leven Generation Limited won a 15 year agreement, CAN-2020-WATE02-001, issued on 20 January 2017 for delivery from 2020-21, for the gas engines at Duniface Farm, with 20.28 MW connection capacity and 19.098 MW derated capacity.",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/25a5fa2e-873d-41c5-8aaf-fbc2b06d79e6/download/cmu_20261216.csv"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/25a5fa2e-873d-41c5-8aaf-fbc2b06d79e6/download/cmu_20261216.csv",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This is the Capacity Market record for the Leven gas engine plant at Duniface Farm. The status stays operating.\n\nWhere to find it:\n- Open the register file at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/25a5fa2e-873d-41c5-8aaf-fbc2b06d79e6/download/cmu_20261216.csv and filter the column CMU ID for WATE02. The applicant is LEVEN GENERATION LIMITED, the technology is OCGT and Reciprocating Engines, and the location is Land within Duniface Farm Leven KY8 5RH.\n- Column Unique Agreement Identifier reads CAN-2020-WATE02-001. Column Date of Issue of Capacity Agreement reads 20/01/2017. Duration of Capacity Agreement Awarded reads 15. Connection or DSR Capacity reads 20.28 and De Rated Capacity reads 19.098.\n- Row SPWR69 for delivery year 2022-23 is the same address, but it shows no agreement award, so it is not reported.\n\nRule applied:\n- The agreement is in derated MW. It goes in Status Detail only and does not change the status or capacity. The agreement is for delivery from 2020-21, earlier than the 2021 start year in the database. I did not change the start year."
+    },
+    "City": {
+     "value": "Leven",
+     "refs": [
+      "https://webservices.sepa.org.uk/web.SEPA.PublicRegister.api.live/api/authorisations?regulatoryArea=Industrial%20Activities&pageSize=100&pageNumber=1&searchTerm=Duniface",
+      "https://www.google.com/maps/search/?api=1&query=56.19919,-3.04418"
+     ],
+     "verifications": [
+      {
+       "url": "https://webservices.sepa.org.uk/web.SEPA.PublicRegister.api.live/api/authorisations?regulatoryArea=Industrial%20Activities&pageSize=100&pageNumber=1&searchTerm=Duniface",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.google.com/maps/search/?api=1&query=56.19919,-3.04418",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Scottish environmental regulator's register entry PPC/B/1192100, read at https://webservices.sepa.org.uk/web.SEPA.PublicRegister.api.live/api/authorisations?regulatoryArea=Industrial%20Activities&pageSize=100&pageNumber=1&searchTerm=Duniface , gives the address 'Leven Gas Peaking Plant, Land North of Duniface Farm, Leven, Fife, KY8 5RH'. The nearest town is Leven. The Capacity Market register row WATE02 also gives 'Land within Duniface Farm Leven KY8 5RH'."
+    }
+   },
+   "not_found": [],
+   "notes": "Capacity Market agreement, city and location are reported."
+  }
+ ],
+ "plant_findings": {
+  "Latitude": {
+   "value": "56.19919",
+   "refs": [
+    "https://webservices.sepa.org.uk/web.SEPA.PublicRegister.api.live/api/authorisations?regulatoryArea=Industrial%20Activities&pageSize=100&pageNumber=1&searchTerm=Duniface",
+    "https://www.google.com/maps/search/?api=1&query=56.19919,-3.04418"
+   ],
+   "verifications": [
+    {
+     "url": "https://webservices.sepa.org.uk/web.SEPA.PublicRegister.api.live/api/authorisations?regulatoryArea=Industrial%20Activities&pageSize=100&pageNumber=1&searchTerm=Duniface",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=56.19919,-3.04418",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "Location: the plant is placed at the point published in the Scottish environmental regulator's register. This is 1.4 km from the database point.\n\nWhere to find it:\n- The register service behind https://search-the-register.sepa.org.uk/find-authorisations returns the entry, which is read at https://webservices.sepa.org.uk/web.SEPA.PublicRegister.api.live/api/authorisations?regulatoryArea=Industrial%20Activities&pageSize=100&pageNumber=1&searchTerm=Duniface . Authorisation PPC/B/1192100 is held by Leven Generation Limited for 'Leven Gas Peaking Plant, Land North of Duniface Farm, Leven, Fife, KY8 5RH', granted 19 January 2022. The register gives the grid reference NO 35310 01223, which is 56.19919, -3.044182.\n- The Capacity Market register at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/25a5fa2e-873d-41c5-8aaf-fbc2b06d79e6/download/cmu_20261216.csv gives the same address for Leven Generation Limited, row WATE02: 'Land within Duniface Farm Leven KY8 5RH'.\n- The database point 56.1999, -3.0208 falls in a solar array and industrial estate in the town of Leven, which is not this plant.\n\nRoute: the point is published by a government body in a permit register, so it is exact. The satellite picture at the new point shows an open field north of the Duniface Farm buildings and no plant, so the imagery is older than the build. The imagery date is unknown. The point therefore rests on the register entry and not on the picture."
+  },
+  "Longitude": {
+   "value": "-3.04418",
+   "refs": [
+    "https://webservices.sepa.org.uk/web.SEPA.PublicRegister.api.live/api/authorisations?regulatoryArea=Industrial%20Activities&pageSize=100&pageNumber=1&searchTerm=Duniface",
+    "https://www.google.com/maps/search/?api=1&query=56.19919,-3.04418"
+   ],
+   "verifications": [
+    {
+     "url": "https://webservices.sepa.org.uk/web.SEPA.PublicRegister.api.live/api/authorisations?regulatoryArea=Industrial%20Activities&pageSize=100&pageNumber=1&searchTerm=Duniface",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=56.19919,-3.04418",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "See the note on Latitude. The register point is -3.044182."
+  },
+  "Location accuracy": {
+   "value": "exact",
+   "refs": [
+    "https://webservices.sepa.org.uk/web.SEPA.PublicRegister.api.live/api/authorisations?regulatoryArea=Industrial%20Activities&pageSize=100&pageNumber=1&searchTerm=Duniface",
+    "https://www.google.com/maps/search/?api=1&query=56.19919,-3.04418"
+   ],
+   "verifications": [
+    {
+     "url": "https://webservices.sepa.org.uk/web.SEPA.PublicRegister.api.live/api/authorisations?regulatoryArea=Industrial%20Activities&pageSize=100&pageNumber=1&searchTerm=Duniface",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=56.19919,-3.04418",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "See the note on Latitude. A government register publishes the point, so it is exact."
+  }
+ },
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/25a5fa2e-873d-41c5-8aaf-fbc2b06d79e6/download/cmu_20261216.csv",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Capacity Market Unit register of 16 December 2026."
+  },
+  {
+   "url": "https://webservices.sepa.org.uk/web.SEPA.PublicRegister.api.live/api/authorisations?regulatoryArea=Industrial%20Activities&pageSize=100&pageNumber=1&searchTerm=Duniface",
+   "used_for": [
+    "Latitude",
+    "Longitude",
+    "Location accuracy",
+    "City"
+   ],
+   "outcome": "verified",
+   "note": "Scottish register data service entry PPC/B/1192100."
+  },
+  {
+   "url": "https://www.google.com/maps/search/?api=1&query=56.19919,-3.04418",
+   "used_for": [
+    "Latitude",
+    "Longitude"
+   ],
+   "outcome": "verified",
+   "note": "Map pin."
+  }
+ ],
+ "location": {
+  "method": "published",
+  "location_route": "The Scottish environmental regulator's public register publishes the grid reference for the plant's authorisation.",
+  "moved_m": 1400,
+  "control_points": [],
+  "fit_m": null,
+  "image": "work/sweep_united-kingdom/maps/L100001004619_1.png",
+  "needs_review": true,
+  "review_note": "Satellite imagery at the register point shows an open field and no plant, so it predates construction. The move is 1.4 km."
+ }
+}

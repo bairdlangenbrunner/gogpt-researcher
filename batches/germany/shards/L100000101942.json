@@ -1,0 +1,66 @@
+{
+ "meta": {
+  "plant_id": "L100000101942",
+  "plant_name": "Herne power station",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-17T12:00:00-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400887",
+   "unit_name": "Unit 6, timepoint 1",
+   "findings": {},
+   "not_found": [],
+   "notes": "The first StromVKG award list of 3 November 2026 does not name Herne or STEAG, so there is no award to add to Status Detail. Status stays operating."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000400887",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Which unit did Herne unit 6 replace, and what is its ID?",
+   "finding": "GEM's own Status Detail and a trade press article about the start of Herne 6 (https://www.energate-messenger.com/news/225333/new-ccgt-herne-6-starts-in-the-electricity-market) tie the new combined cycle plant to the old coal unit 4. GEM's coal unit 4 at this plant has the unit ID G100000103850 and is still operating as a system-relevant reserve.",
+   "recommendation": "Set the replacement link on Unit 6, timepoint 1 to G100000103850 (Unit 4, coal, 500 MW). This is optional under the manual because the plant also has coal units.",
+   "note": "The current link points at ID 0, which does not exist. Unit 4 has not been retired, so the replacement link is a plant-level relationship only and its status and retired year stay as they are.",
+   "refs": [
+    "https://www.energate-messenger.com/news/225333/new-ccgt-herne-6-starts-in-the-electricity-market"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Official award list for the first long-duration capacity tender of 3 November 2026. It lists 11 awards (RWE, Lausitz Energie, Stadtwerke Karlsruhe, Leipheim). Neither Herne nor STEAG appears. Bidders not on the list won nothing, and whether STEAG bid is not published."
+  },
+  {
+   "url": "https://www.energate-messenger.com/news/225333/new-ccgt-herne-6-starts-in-the-electricity-market",
+   "used_for": [
+    "Conversion/replacement?"
+   ],
+   "outcome": "verified",
+   "note": "Page loaded through the real-browser route and contains Herne 4."
+  },
+  {
+   "url": "https://www.steag.com/en/modalcontent/02-leistung/german-power-plants/herne-power-plant/",
+   "used_for": [],
+   "outcome": "failed",
+   "note": "The verifier run did not finish in the time allowed, so it was not used."
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "meta": {
+  "plant_id": "L100000401442",
+  "plant_name": "Baglan Bay power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T20:00:00-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400724",
+   "unit_name": "1",
+   "findings": {
+    "Status Detail": {
+     "value": "The 2026 Digest of UK Energy Statistics says Baglan CCGT 'ceased generation 2020, closed permanently 2023'.",
+     "refs": [
+      "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx and go to the sheet 'Changed and converted stations'. The row for 2023, Baglan, CCGT, Closed, 520 MW to 0, reads 'Ceased generation 2020, closed permanently 2023'."
+    },
+    "CHP": {
+     "value": "yes",
+     "refs": [
+      "https://www.power-technology.com/projects/baglan/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.power-technology.com/projects/baglan/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "A trade press project profile at https://www.power-technology.com/projects/baglan/ says in the paragraph that begins 'The power plant has one 9H gas turbine' that 'The plant has combined heat and power (CHP) capability, a heat recovery steam generator (HRSG)'. Another paragraph says efficiency is enhanced by district heating to the surrounding area. GEM shows no. The profile is old and says capability, not actual heat sales, so this is a medium finding."
+    }
+   },
+   "not_found": [
+    "Retired year"
+   ],
+   "notes": "DUKES gives 2023 as permanent closure and 2020 as the end of generation. Retired year is raised as a question."
+  },
+  {
+   "gem_unit_id": "G100000400725",
+   "unit_name": "2",
+   "findings": {
+    "CHP": {
+     "value": "yes",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Open https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and filter the CMU description for Baglan Bay. CMU BAGE-2 (2017-18 to 2019-20 auctions) is described as 'Existing CHP module' and BAG_2b as 'Existing CHP/OCGT module'. GEM shows no. The register labels the second module as CHP, which implies the value."
+    }
+   },
+   "not_found": [
+    "Retired year"
+   ],
+   "notes": "The Capacity Market Register calls the second module a CHP module. No document gives its closure year separately from unit 1."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000400724",
+   "concern_type": "Retired year",
+   "question": "Should the Baglan Bay retired year be 2023 rather than 2020?",
+   "finding": "DUKES 2026 says the station 'ceased generation 2020, closed permanently 2023'. The gov.uk liquidator notice says the station stopped generating in July 2020. Beyond Fossil Fuels has 2023.",
+   "recommendation": "Keep 2020 if GEM dates retirement by the end of generation, and add the DUKES line to Status Detail. Change to 2023 only if the team dates retirement by permanent closure.",
+   "note": "DUKES: Open https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx and go to the sheet 'Changed and converted stations'. The row for 2023, Baglan, CCGT, Closed, 520 MW to 0, reads 'Ceased generation 2020, closed permanently 2023'. Liquidator notice https://www.gov.uk/government/news/update-baglan-group-of-companies-power-supply-to-the-energy-park says 'in July 2020 the power station ceased generating electricity'. Existing notes also say a source showed generation into 2021, which I could not confirm.",
+   "proposed_value": {
+    "Retired year": "2023"
+   },
+   "refs": [
+    "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+    "https://www.gov.uk/government/news/update-baglan-group-of-companies-power-supply-to-the-energy-park"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+   "used_for": [
+    "Status Detail",
+    "Retired year"
+   ],
+   "outcome": "verified",
+   "note": "Read sheet in python."
+  },
+  {
+   "url": "https://www.power-technology.com/projects/baglan/",
+   "used_for": [
+    "CHP"
+   ],
+   "outcome": "verified",
+   "note": "CHP capability text."
+  },
+  {
+   "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+   "used_for": [
+    "CHP"
+   ],
+   "outcome": "verified",
+   "note": "BAGE-2 CHP module."
+  },
+  {
+   "url": "https://www.gov.uk/government/news/update-baglan-group-of-companies-power-supply-to-the-energy-park",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "July 2020 ceased."
+  },
+  {
+   "url": "https://transparency.entso.eu/",
+   "used_for": [
+    "Status",
+    "Retired year"
+   ],
+   "outcome": "dead",
+   "note": "Typo host in the database link; the real site transparency.entsoe.eu is a script app with no static page to cite. Not replaced."
+  }
+ ],
+ "external_checks": [
+  {
+   "record": "UK-1-1",
+   "field": "Retired year",
+   "verdict": "not_settled",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "DUKES gives 2020 for the end of generation and 2023 for permanent closure."
+  },
+  {
+   "record": "UK-1-2",
+   "field": "Retired year",
+   "verdict": "not_settled",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "DUKES lists only the 520 MW CCGT closure, nothing separate for the small module."
+  }
+ ]
+}

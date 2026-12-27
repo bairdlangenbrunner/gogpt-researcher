@@ -1,0 +1,237 @@
+{
+ "meta": {
+  "plant_id": "L100001004614",
+  "plant_name": "Hartmoor power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T21:20:00-05:00",
+  "done": true,
+  "urls_attempted": 8,
+  "urls_verified": 6
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001005416",
+   "unit_name": "IC",
+   "findings": {
+    "Fuel": {
+     "value": "fossil gas: natural gas",
+     "refs": [
+      "https://www.clarke-energy.com/2023/expertise-in-epc-hartmoor-50mw-peaking-plant/",
+      "https://assets.publishing.service.gov.uk/media/5cb48bcaed915d3f4ee595f3/Decision_Document_YP3133QK.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.clarke-energy.com/2023/expertise-in-epc-hartmoor-50mw-peaking-plant/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://assets.publishing.service.gov.uk/media/5cb48bcaed915d3f4ee595f3/Decision_Document_YP3133QK.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Fuel:\n- The old Clarke Energy link in the database is gone. Clarke Energy's current page at https://www.clarke-energy.com/2023/expertise-in-epc-hartmoor-50mw-peaking-plant/ covers the same project, titled 'Expertise in EPC - Hartmoor 50MW Peaking Plant'.\n- The Environment Agency decision document at https://assets.publishing.service.gov.uk/media/5cb48bcaed915d3f4ee595f3/Decision_Document_YP3133QK.pdf says 'Engines will be fuelled by natural gas' and describes 'The Installation comprises 11 gas fired engines'. It places the site on grid reference NZ 45753 34416. That grid reference is within 40 m of GEM's point."
+    },
+    "Status Detail": {
+     "value": "Capacity Market: the Capacity Market Register component file of 16 December 2026 lists land off Worset Lane, Hartlepool, grid reference NZ 457 344, under CMU SPWR24 (2017-18 T-1 and 2020-21 T-4 rounds) and CMU HRT049 (2021-22 T-4 round, gas reciprocating engines). Forsa Energy states the site has been operational since December 2021. Agreements are in derated MW and are not capacity.",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+      "https://assets.publishing.service.gov.uk/media/5cb48bcaed915d3f4ee595f3/Decision_Document_YP3133QK.pdf",
+      "https://www.forsaenergy.com/sites-database-1/hartmoor"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      },
+      {
+       "url": "https://assets.publishing.service.gov.uk/media/5cb48bcaed915d3f4ee595f3/Decision_Document_YP3133QK.pdf",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      },
+      {
+       "url": "https://www.forsaenergy.com/sites-database-1/hartmoor",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Source and where to find it:\n- Open the register file at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and filter the 'CMU ID' column for 'SPWR24' and 'HRT049'. Both show the grid reference 'NZ 457 344'.\n- The permit decision document at https://assets.publishing.service.gov.uk/media/5cb48bcaed915d3f4ee595f3/Decision_Document_YP3133QK.pdf centres the site on 'National Grid Reference NZ 45753 34416', so the register entries are this plant.\n- Forsa Energy's page at https://www.forsaenergy.com/sites-database-1/hartmoor reads 'Operational Since : December 2021'.\n- A Capacity Market entry does not change the status, which stays operating."
+    }
+   },
+   "not_found": [],
+   "notes": "The two Fuel links already in the database are gone, so I give two live replacements. Capacity of 50 MW against Forsa's 49.5 MW is not changed."
+  }
+ ],
+ "plant_findings": {
+  "City": {
+   "value": "Hartlepool",
+   "refs": [
+    "https://api.postcodes.io/postcodes/TS273BH",
+    "https://www.google.com/maps/search/?api=1&query=54.70266,-1.29101"
+   ],
+   "verifications": [
+    {
+     "url": "https://api.postcodes.io/postcodes/TS273BH",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=54.70266,-1.29101",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "Place fields:\n- The postcode lookup at https://api.postcodes.io/postcodes/TS273BH gives postcode TS27 3BH, Worset Lane, in the parish and ward of Hart, district of Hartlepool.\n- The decision document at https://assets.publishing.service.gov.uk/media/5cb48bcaed915d3f4ee595f3/Decision_Document_YP3133QK.pdf says the site is 'approximately five kilometres to the north-west of the centre of Hartlepool'. So the nearest city is Hartlepool."
+  },
+  "Local area (taluk, county)": {
+   "value": "Hart",
+   "refs": [
+    "https://api.postcodes.io/postcodes/TS273BH",
+    "https://www.google.com/maps/search/?api=1&query=54.70266,-1.29101"
+   ],
+   "verifications": [
+    {
+     "url": "https://api.postcodes.io/postcodes/TS273BH",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=54.70266,-1.29101",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "The postcode lookup at https://api.postcodes.io/postcodes/TS273BH shows the ward and parish as Hart for Worset Lane."
+  },
+  "Major area (prefecture, district)": {
+   "value": "Tees Valley",
+   "refs": [
+    "https://api.postcodes.io/postcodes/TS273BH",
+    "https://assets.publishing.service.gov.uk/media/5cb48bcaed915d3f4ee595f3/Decision_Document_YP3133QK.pdf"
+   ],
+   "verifications": [
+    {
+     "url": "https://api.postcodes.io/postcodes/TS273BH",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    },
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/5cb48bcaed915d3f4ee595f3/Decision_Document_YP3133QK.pdf",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "Hartlepool is in the Tees Valley area. The decision document at https://assets.publishing.service.gov.uk/media/5cb48bcaed915d3f4ee595f3/Decision_Document_YP3133QK.pdf and the Geocoding result for Worset Lane at the pin give 'Hartlepool, Tees Valley, England'."
+  }
+ },
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "Forsa Energy Gas Holdings Ltd",
+   "role": "owner",
+   "lookup_result": "Not looked up. No owner change was proposed. The 2019 permit names Hartmoor Generation Limited as operator."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.forsaenergy.com/sites-database-1/hartmoor",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Forsa site page, 49.5 MW, operational since December 2021."
+  },
+  {
+   "url": "https://assets.publishing.service.gov.uk/media/5cb48bcaed915d3f4ee595f3/Decision_Document_YP3133QK.pdf",
+   "used_for": [
+    "Fuel",
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "2019 permit decision, natural gas, 11 engines, grid reference."
+  },
+  {
+   "url": "https://www.clarke-energy.com/2023/expertise-in-epc-hartmoor-50mw-peaking-plant/",
+   "used_for": [
+    "Fuel"
+   ],
+   "outcome": "verified",
+   "note": "Current Clarke Energy page for the same project."
+  },
+  {
+   "url": "https://www.clarke-energy.com/fr/2023/expertise-in-epc-hatmoor-peaking-plant/",
+   "used_for": [
+    "Fuel"
+   ],
+   "outcome": "dead",
+   "note": "The live address is dead (checked with fetch.py on 22 December 2026). A saved copy was opened from the Wayback Machine; the entry for the web.archive.org address says what it shows. Live page returns 404. Saved copy exists at web.archive.org/web/20250613005811 but does not state the fuel."
+  },
+  {
+   "url": "https://eastgateengineering.com/projects/power-renewables/hartmoor-50mw-peaking-plant",
+   "used_for": [
+    "Technology"
+   ],
+   "outcome": "dead",
+   "note": "The live address is dead (checked with fetch.py on 22 December 2026). A saved copy was opened from the Wayback Machine; the entry for the web.archive.org address says what it shows."
+  },
+  {
+   "url": "https://api.postcodes.io/postcodes/TS273BH",
+   "used_for": [
+    "City"
+   ],
+   "outcome": "verified",
+   "note": "Postcode lookup."
+  },
+  {
+   "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Capacity Market component file."
+  },
+  {
+   "url": "https://web.archive.org/web/20250613005811/https://www.clarke-energy.com/fr/2023/expertise-in-epc-hatmoor-peaking-plant/",
+   "used_for": [
+    "Fuel"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy of https://www.clarke-energy.com/fr/2023/expertise-in-epc-hatmoor-peaking-plant/. Clarke Energy page, saved 13 June 2025, opened. It says Clarke Energy completed a 50 MW gas engine peaking plant for Forsa Energy at Hartlepool, which is the Hartmoor plant, and that the auction results favour gas engine peaking plants."
+  },
+  {
+   "url": "https://web.archive.org/web/20250120023639/https://eastgateengineering.com/projects/power-renewables/hartmoor-50mw-peaking-plant",
+   "used_for": [
+    "Technology"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy of https://eastgateengineering.com/projects/power-renewables/hartmoor-50mw-peaking-plant. Eastgate Engineering page, saved 20 January 2025, opened. It says Hartmoor is a 50 MW gas fired peaking station owned by Forsa Energy at Hartlepool. It does not name the technology."
+  }
+ ]
+}

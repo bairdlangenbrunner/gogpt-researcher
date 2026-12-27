@@ -1,0 +1,205 @@
+{
+ "meta": {
+  "plant_id": "L100001005338",
+  "plant_name": "Bracknell power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T21:07:37-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001006362",
+   "unit_name": "ICCC",
+   "findings": {
+    "Status Detail": {
+     "value": "The Capacity Market register of December 2026 lists a new 20MW power plant at Hazelwood Lane, Binfield, Bracknell, RG42 4NA, in the one-year-ahead auction for delivery year 2017-18 (unit PGP11B, described as construction of a new 20MW power plant). No later round in the register names this unit code.",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": false,
+       "name_found": false
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "This is a Capacity Market entry for the plant.\n\nWhere to find it:\n- Download the register file at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and filter the column CMU ID for PGP11B.\n- The row is in the auction named 2017-18 (T-1) One Year Ahead Capacity Auction. The Description column reads 'Construction of new 20MW power plant, with associated civil works, switchgear and electrical connection'. The Location column reads 'Hazelwood Lane Binfield Bracknell RG42 4NA' and the grid reference is SU 857 716.\n\nHow sure the match is:\n- The file does not name the owner. I matched it by the 20MW size, the Bracknell address and the unit code prefix PGP, which fits Peak Gen. The Peak Gen page at https://peakgen.com/power-generation/ lists a Bracknell site at 20MW.\n\nEffect: Agreement megawatts are derated figures, so they are not recorded as capacity. The agreement does not change the status."
+    }
+   },
+   "not_found": [],
+   "notes": "Status Detail added from the Capacity Market register. Location and city found from the same row."
+  }
+ ],
+ "plant_findings": {
+  "Latitude": {
+   "value": "51.43692",
+   "refs": [
+    "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+    "https://www.google.com/maps/search/?api=1&query=51.43692,-0.76846"
+   ],
+   "verifications": [
+    {
+     "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=51.43692,-0.76846",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    }
+   ],
+   "tier": "low",
+   "independent": false,
+   "note": "GEM's point is about 2.2 kilometres south of the address in the Capacity Market register.\n\nWhere to find it:\n- The register row for unit PGP11B at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv gives 'Hazelwood Lane Binfield Bracknell RG42 4NA' and the grid reference SU 857 716. Converted to latitude and longitude, that is 51.43692, -0.76846.\n- A street search for Hazelwood Lane, Binfield, RG42 4NA puts the lane at 51.43496, -0.76911, which agrees.\n\nWhat the satellite picture shows:\n- A small compound with a few buildings sits just south of the crosshair, beside a large sewage treatment works. I could not tell for certain that it is the engine plant. The imagery date is unknown.\n\nSo the point stays approximate. Because the move is over 2 kilometres, a second person should look at it."
+  },
+  "Longitude": {
+   "value": "-0.76846",
+   "refs": [
+    "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+    "https://www.google.com/maps/search/?api=1&query=51.43692,-0.76846"
+   ],
+   "verifications": [
+    {
+     "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=51.43692,-0.76846",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    }
+   ],
+   "tier": "low",
+   "independent": false,
+   "note": "GEM's point is about 2.2 kilometres south of the address in the Capacity Market register.\n\nWhere to find it:\n- The register row for unit PGP11B at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv gives 'Hazelwood Lane Binfield Bracknell RG42 4NA' and the grid reference SU 857 716. Converted to latitude and longitude, that is 51.43692, -0.76846.\n- A street search for Hazelwood Lane, Binfield, RG42 4NA puts the lane at 51.43496, -0.76911, which agrees.\n\nWhat the satellite picture shows:\n- A small compound with a few buildings sits just south of the crosshair, beside a large sewage treatment works. I could not tell for certain that it is the engine plant. The imagery date is unknown.\n\nSo the point stays approximate. Because the move is over 2 kilometres, a second person should look at it."
+  },
+  "Location accuracy": {
+   "value": "approximate",
+   "refs": [
+    "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+    "https://www.google.com/maps/search/?api=1&query=51.43692,-0.76846"
+   ],
+   "verifications": [
+    {
+     "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=51.43692,-0.76846",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    }
+   ],
+   "tier": "low",
+   "independent": false,
+   "note": "The point comes from a grid reference rounded to about 100 metres in the Capacity Market row for PGP11B at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv, and the picture was not conclusive. So it stays approximate."
+  },
+  "City": {
+   "value": "Bracknell",
+   "refs": [
+    "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+    "https://www.google.com/maps/search/?api=1&query=51.43692,-0.76846"
+   ],
+   "verifications": [
+    {
+     "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=51.43692,-0.76846",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "The register row for unit PGP11B at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv gives the location 'Hazelwood Lane Binfield Bracknell RG42 4NA'. The nearest city is Bracknell."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100001006362",
+   "concern_type": "Fuel",
+   "question": "Does Bracknell power station burn natural gas or diesel?",
+   "finding": "Peak Gen's own about us page describes the operations engineer role as running '20 MW diesel power generation plants in Wales and the South West', and its power generation page says all machines can run on hydrotreated vegetable oil. GEM records fossil gas.",
+   "recommendation": "Ask Peak Gen to confirm the fuel. If it is diesel, change the fuel to fossil liquids: diesel; do not change it until confirmed.",
+   "note": "The about us page is at https://peakgen.com/about-us/ in the team biography that starts 'Andrew joined PeakGen in 2015'. The power generation page is at https://peakgen.com/power-generation/. Neither page names the Bracknell fuel directly. The old links in GEM point to the National Grid ESO document https://www.nationalgrideso.com/document/183631/download which I did not manage to replace in this pass.",
+   "refs": [
+    "https://peakgen.com/about-us/",
+    "https://peakgen.com/power-generation/"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.nationalgrideso.com/document/183631/download",
+   "used_for": [
+    "Fuel",
+    "Status",
+    "Owner(s)"
+   ],
+   "outcome": "not relevant",
+   "note": "Old existing link. I did not retest it because this batch's fields to report are Status Detail, location and City only. It is not dropped."
+  },
+  {
+   "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+   "used_for": [
+    "Status Detail",
+    "Latitude",
+    "Longitude",
+    "City"
+   ],
+   "outcome": "verified",
+   "note": "Register file downloaded 21 December 2026; row PGP11B read."
+  },
+  {
+   "url": "https://peakgen.com/power-generation/",
+   "used_for": [
+    "match"
+   ],
+   "outcome": "verified",
+   "note": "Lists Bracknell at 20MW."
+  },
+  {
+   "url": "https://peakgen.com/about-us/",
+   "used_for": [
+    "Fuel question"
+   ],
+   "outcome": "verified",
+   "note": "Mentions diesel plants."
+  }
+ ],
+ "location": {
+  "method": "dataset",
+  "location_route": "The Capacity Market register row gives an address and a grid reference, which I converted to a point and looked at in satellite imagery.",
+  "moved_m": 2240,
+  "control_points": [],
+  "fit_m": null,
+  "image": "work/sweep_united-kingdom/maps/L100001005338_1.png",
+  "needs_review": true,
+  "review_note": "The move is over 2 km and the picture shows only a small compound beside a sewage works, so the reviewer can check the point on the map."
+ }
+}

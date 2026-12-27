@@ -1,0 +1,335 @@
+{
+ "sources": {
+  "epa-licences": {
+   "status": "searched",
+   "how": "Pulled the whole EPA Energy sector list from the LEAP service with scopes/ireland/harvest_permits.py (116 licence records, 74 licence numbers). Downloaded and read the final determination, inspector's report, application summary or LCP section for the 24 licences with no GEM plant (P1033, P1143, P1165, P1168, P1170 to P1173, P1177, P1181, P1182, P1186, P1189, P1192, P1202, P1203, P1204, P1210, P1222, P1227, P1229, P1238 to P1242) with pdftotext, and searched the register for Lanesborough.",
+   "found": "Every data center site now has engine counts and thermal input in dc_findings.json. Gas-fired plants found: Grange Backup Power (6 engines, 111 MW), Data and Power Hub Newcastle (7 engines, about 116 MWe), Equinix DB5 (9 turbines), EdgeConneX Lucan (20 gas engines), South Dublin Routing 4 Orion (9 engines), Vantage DUB11 (11 engines, 107 MWe); all staged as new plants. The diesel backup fleets of the Dublin licences are staged too (the user decided to add them in this batch), except Microsoft Huntstown, which GEM already holds under Huntstown power station. ESB Lanesborough P0610-03 is the closed peat station (Lough Ree Power, no generation since December 2020, site being demolished and turned into storage), so there is no gas or oil unit to add. P0610 is licensed and the other Ceased (Never Commenced) licences with no GEM plant (P0569 Damastown, P0543 Dungarvan, P0863 Toomes, P0629 Lanesborough 2003) are surrendered or never built and need no record."
+  },
+  "planning-notices": {
+   "status": "searched",
+   "how": "Used the harvest of 2026-11-24: the national sweep of planning board cases with power wording (scopes/ireland/work/permits/_pleanala_power_cases.md) and of council applications from the Department of Housing service (_planning_power_applications.md, 265 applications). Read every gas turbine, gas engine and power plant item and matched it to GEM by name, place and owner; opened the case pages for the ones GEM lacks.",
+   "found": "Five projects GEM lacks were staged: Cultaca Limited at Barrigone (385 MW) and Redbog (385 MW), SDC Piperstown II (380 MW), Woodsmane Limited at Drybridge, Drogheda (3 gas turbines) and Flamewell Limited at Clonmel (up to 6 engines). Cultaca's Creeves site was withdrawn (watch item). Items already in GEM: Kilshane phase 2 (680 MW = GT2 and GT3), Polarisgate's 180 MW at Brownstown (Kentstown power plant), Bord Gais at Athenry (Cashla Peaker), Tarbert next generation, Platin, Moneypoint OCGT, Huntstown OCGT (council grant 9 October 2026) and Derrygreenagh; those go to the plant agents. A 2020 application for a 50 MW gas engine plant at Belcamp, Dublin 17 was withdrawn in 2021 and the applicant could not be read (the council portal blocked the fetch), so it is not staged."
+  },
+  "cru-licences": {
+   "status": "searched",
+   "how": "Downloaded both October 2026 CRU PDFs (authorisations to construct, 34 pages; licences to generate, 22 pages) with curl and read them with pdftotext; listed every gas, oil or engine row of 20 MW or more issued from 2019 and matched it to GEM. Opened the CRU2025236 decision paper page.",
+   "found": "New to GEM: Grange Back Up Power 111 MW (issued 19 September 2024), Data & Power Hub Services 140 MW (12 December 2024) and Crag Digital Avoca 128 MW HVO/gas (9 October 2025, questioned on the DUB20 plant). Ronaver Energy's 27.5 MW at Kilpaddoge is listed under storage. All other gas rows match GEM plants (Huntstown 54.3 MW, Poolbeg, Kilshane, Tarbert, Platin, Castlelost, Corduff, Ringsend, Monksland and Profile Park engines). The CRU2025236 decision paper (12 December 2025) was opened; it sets the on-site generation rule for new data centers and names no plants."
+  },
+  "eirgrid-soni": {
+   "status": "searched",
+   "how": "Downloaded the contracted non-wind list correct as of 5 August 2026 (9 pages) and read every gas and oil row; searched the planning and EPA records for Bulmer, Cuilleen Power and Moor.",
+   "found": "Bulmer 50 MW is the Peamount node entry, most likely the Data and Power Hub Newcastle plant (Bulmer is a house on that site); staged as a new plant with a note. Cuilleen Power 100 MW is the Greener Ideas plant at Monksland, Athlone, already GEM's Monksland power station (L100000401436); the Cuilleen substation case is for Greener Ideas. Moor OCGT 340 MW at Cashla is GEM's Cashla Peaker (question raised). Castlelost, Kilshane, Platin, Poolbeg, Derrygreenagh, Greener Ideas Profile Park and the two TEG2 plants are in GEM. The all-island adequacy assessment and the TEG note were not read in full; they give outlooks and the TEG plants GEM already has."
+  },
+  "capacity-auctions": {
+   "status": "searched",
+   "how": "Downloaded and read the T-4 2029/30 final report (5 May 2026), the T-1 2026/27 final report (26 August 2026), the T-4 final reports for 2026/27, 2027/28 and 2028/29 and SEMO's list of registered units (October 2024); matched each gas or oil unit to GEM. The T-1 2026/2027 final report is at https://www.sem-o.com/sites/semo/files/2026-08/Final%20Capacity%20Auction%20Results%20report%20FCAR2627T-1.pdf (linked from the SEMO capacity market overview page).",
+   "found": "T-1 2026/27: all new capacity awarded (29.957 derated MW) is demand side units; no new gas unit. Existing gas awards (for example GU_400181 ESB 75.78 MW) belong to GEM plants and go to the plant agents. T-4 2029/30: Crag Digital Avoca (20 derated MW) is the Arklow energy centre already in GEM as Echelon DUB20; the three SSE units of 4.431 derated MW are the 13 MW extra de-rated capacity SSE reports for Platin power station; Ronaver's GU_403000 Kilpaddoge (1.76 derated MW) is a storage project per the CRU list. No award is used to set a status (ruling of 17 November 2026)."
+  },
+  "gas-networks-ireland": {
+   "status": "searched",
+   "how": "Opened the large industrial connections page and the Gas to Grange Backup Power project page with fetch.py and read the project text.",
+   "found": "The large connections page lists no named plants. The Grange project page says Gas Networks Ireland is contracted to connect twelve peaking power plants and had delivered four, and that the Grange Castle Business Park dual-fuel plant was connected. That supports adding Grange Backup Power as an operating plant."
+  },
+  "entsoe-transparency": {
+   "status": "blocked",
+   "how": "Opened the page with fetch.py. The page is a JavaScript application that showed only its error shell; the table needs the ENTSO-E web service with a free security token, and there is no token on this machine.",
+   "found": "Not read. The EirGrid contracted list and the CRU lists cover the same Irish units, and no unit of 100 MW or more was found missing from GEM in them. A token would allow a script to read this table.",
+   "access": "fetch.py loaded https://transparency.entsoe.eu/ (HTTP 200) but returned only an empty page shell titled Transparency Platform with no generation table. The Wayback lookup found a saved copy dated 17 November 2026 (https://web.archive.org/web/20261117154050/https://transparency.entsoe.eu/), which is the same empty shell. The data sits behind the ENTSO-E web service, which needs a free security token that is not available on this machine."
+  },
+  "operator-pages": {
+   "status": "searched",
+   "how": "Read the ESB temporary emergency generation page and the SSE April 2026 auction release with fetch.py, the Collen and Gas Networks Ireland project pages, and searched for Bord Gais, Tynagh, Statkraft and Flogas pages through the web search.",
+   "found": "SSE: Platin gets 13 MW of additional de-rated capacity (T-4 2029/30); Great Island 342 MW; Rhode 88 MW; Tawnaghmore 89 MW (plant agents). No operator page showed a plant GEM lacks. Energia's site was not tried again after the bot block noted in the brief."
+  },
+  "trade-press": {
+   "status": "searched",
+   "how": "Searched the web for Bulmer, Cuilleen, Grange Backup Power, Echelon, Vantage DUB11, Red Admiral, CyrusOne Dublin, Kilpaddoge and the Cashla project, and read the Westmeath Independent, Data Center Dynamics (through fetch.py) and Collen pages.",
+   "found": "Red Admiral: planning granted June 2026 and appealed; fuel cells for main power; no combustion capacity named (watch item). Data Center Dynamics reported in 2023 that an earlier 100 MW gas plant plan at Newcastle was shelved, which is older than the 2025 EPA licence. CyrusOne's Dublin page and the Data Center Dynamics article on its planning request returned 403 and could not be read."
+  },
+  "possible-updates-sheet": {
+   "status": "searched",
+   "how": "Used batches/ireland/pu_leads.md (the sheet rows read 2026-11-16) and answered every row from the EPA documents, the CRU lists and web searches.",
+   "found": "Grange Back Up Power: not in GEM; staged (6 engines, 111.2 MW, operating 2024); it is not Echelon DUB40 or Microsoft. Red Admiral: watch item (fuel cells; no backup count found). CyrusOne Dublin 1: no EPA licence on record and its Data Center Dynamics page could not be read, so no record; recorded in dc_findings.json. Google Grange Castle 1 and 2: licence P1189, 24 diesel generators (backup, staged). EdgeConneX: P1204 has 20 gas engines (staged) and 48 diesel backup generators. Amazon: ten licences or applications, all diesel backup, 111 to 673 MWth each (staged). Vantage DUB11: 11 gas engines staged; 35 backup generators staged as a unit."
+  },
+  "captive-lng-sheet": {
+   "status": "searched",
+   "how": "Read batches/ireland/briefs/_captive.md and the Ireland scope in work/captive_ireland.json, and checked the planning board record for the Shannon LNG power plant.",
+   "found": "The sheet has no Ireland row. Shannon LNG (Mag Mell) is already GEM plant L100000407710 (600 MW, pre-construction); the planning board case 319566 names a 600 MW power plant with a 120 MW battery. No other LNG terminal in Ireland has on-site generation. Nothing to add."
+  },
+  "data-centers": {
+   "status": "searched",
+   "how": "Read the harvest list (scopes/ireland/work/permits/_data_centers.md) and the EPA documents for every Energy licence held by a data center, then wrote batches/ireland/dc_findings.json.",
+   "found": "Six gas-fired data center plants and the diesel backup fleets of the Dublin licences were staged as new plants (see dc_findings.json for the counts). Microsoft Huntstown is already in GEM under Huntstown power station. The harvester printed no_generators for 17 sites because it could not parse the counts; the real counts are in dc_findings.json."
+  }
+ },
+ "external_followup": {
+  "bff:IE-35": {
+   "decision": "add",
+   "record_id": "Grange Backup Power power station",
+   "evidence": "The EPA licence P1033-02 (5 September 2018), the CRU authorisation (111 MW, 19 September 2024), the builder Collen and Gas Networks Ireland all describe a six-engine dual-fuel plant at Grange Castle. GEM's Grange Castle Echelon power station (L100001000738) is Echelon's DUB40 plant with a different owner, so this is a new plant; only the BFF ID IE-35 goes on the new plant."
+  },
+  "bff:L100000407711": {
+   "decision": "not_found",
+   "evidence": "I found no planning permission, EPA licence or auction award for new units at Cushaling. SEMO's 2026/27 T-4 report shows Cushaling Power's unit GU_405010 bid and won 0 MW, and the planning board has a gas pipeline case at Ballykilleen (321356, scanned report unreadable). A question on Cushaling power station asks the project manager to follow it up."
+  },
+  "ie-t4-2029-30:GU_403000 Kilpaddoge": {
+   "decision": "out_of_scope",
+   "evidence": "The CRU list of authorisations to construct lists Ronaver Energy's 27.5 MW at Tullahennel North, Larha, Ballylongford and Kilpaddoge under storage, not under gas or oil. SEMO's register tags the unit as distillate. The award is 1.762 derated MW. If a distillate generator exists there it is not described in any document I found."
+  },
+  "ie-t4-2029-30:GU_404840 Crag Digital Avoca Limited unit (new)": {
+   "decision": "already_in_gem",
+   "gem_plant_id": "L100001000016",
+   "evidence": "Crag Digital Avoca Limited is the Arklow campus of Echelon. The EPA application for its gas energy centre (30 engines, 250 MWe, Avoca River Park, Arklow) matches GEM's Echelon DUB20 power station. The 128 MW CRU authorisation of October 2025 is raised as a question on that plant."
+  },
+  "ie-t4-2029-30:GU_405780 SSE Generation Ireland new gas turbine unit": {
+   "decision": "already_in_gem",
+   "gem_plant_id": "L100001064615",
+   "evidence": "SSE's April 2026 release says Platin power station receives 13 MW of additional de-rated capacity in this auction; three units of 4.431 derated MW add to 13.3 MW. They are extra capacity at Platin (GEM L100001064615), not separate plants."
+  },
+  "ie-t4-2029-30:GU_407610 SSE Generation Ireland new gas turbine unit": {
+   "decision": "already_in_gem",
+   "gem_plant_id": "L100001064615",
+   "evidence": "Same as GU_405780: part of the 13 MW of extra de-rated capacity SSE reports for Platin power station."
+  },
+  "ie-t4-2029-30:GU_407620 SSE Generation Ireland new gas turbine unit": {
+   "decision": "already_in_gem",
+   "gem_plant_id": "L100001064615",
+   "evidence": "Same as GU_405780: part of the 13 MW of extra de-rated capacity SSE reports for Platin power station."
+  }
+ },
+ "data_centers": {
+  "echelon-data-centres-ltd-echelon-dub30-p": {
+   "decision": "already_in_gem",
+   "plant_id": "L100001000737",
+   "note": "Echelon DUB30 power station has no EPA Energy licence of its own in the list (it matches only the Crag Arklow and Echelon Clondalkin applications by name). The plant agent compares the engine counts and Backup Power box."
+  },
+  "echelon-data-centres-ltd-arklow": {
+   "decision": "already_in_gem",
+   "plant_id": "L100001000016",
+   "note": "Echelon DUB20 matches the Crag Arklow application P1202 (withdrawn): 30 natural gas engines of 19.355 MWth, total electrical output 250 MWe. GEM holds 99.6 and 149.4 MW (249 MW). The diesel backup fleet in the new application P1240 (60 generators of 7.6 MWth) is listed in dc_findings.json. A question on the plant asks about the 128 MW CRU authorisation."
+  },
+  "echelon-data-centres-ltd-dublin": {
+   "decision": "already_in_gem",
+   "plant_id": "L100001000015",
+   "note": "Echelon DUB10 (Crag Avenue, Clondalkin) holds EPA licence P1113-02 (issued 22 June 2026). I did not read its engine counts; the plant agent compares them and the Backup Power box."
+  },
+  "echelon-data-centres-ltd-dublin-2": {
+   "decision": "already_in_gem",
+   "plant_id": "L100001000738",
+   "note": "Grange Castle Echelon power station is Echelon DUB40 (120 MW natural gas). No EPA Energy licence names it. It is a different plant from Grange Backup Power (staged as a new plant)."
+  },
+  "microsoft-dublin": {
+   "decision": "already_in_gem",
+   "plant_id": "L100001000017",
+   "note": "Microsoft's Grange Castle campus holds EPA licences P1187, P1190 and P1191 (all licensed in 2023). I did not compare the 179 engines in GEM with the licences; the plant agent does. It is not the Grange Backup Power plant."
+  },
+  "winthrop-dublin": {
+   "decision": "already_in_gem",
+   "plant_id": "L100001026097",
+   "note": "Winthrop Dublin power station: no EPA Energy licence found for it (the 59.4 MW fleet is probably below 50 MW thermal or licensed elsewhere). The plant agent compares it."
+  },
+  "art-data-centres-ltd-100-ennis": {
+   "decision": "already_in_gem",
+   "plant_id": "L100001026098",
+   "note": "Art Data Centre power station (Ennis): no EPA Energy licence found for it. The plant agent compares it."
+  },
+  "herbata-ltd-100-naas": {
+   "decision": "already_in_gem",
+   "plant_id": "L100001061550",
+   "note": "Herbata Data Centre power station (Naas): no EPA Energy licence found for it. The plant agent compares it."
+  },
+  "amazon-grange-castle-south-business-park": {
+   "decision": "add",
+   "record_id": "Amazon Grange Castle South Data Center power station",
+   "note": "Staged as new plant Amazon Grange Castle South Data Center power station (licence P1170, three buildings) with the generator count and thermal input from the EPA documents; capacity blank because only thermal input is given."
+  },
+  "amazon-grange-castle-business-park-south": {
+   "decision": "add",
+   "record_id": "Amazon Baldonnell Data Center power station",
+   "note": "Staged as new plant Amazon Baldonnell Data Center power station (licence P1184, one building) with the generator count and thermal input from the EPA documents; capacity blank because only thermal input is given."
+  },
+  "amazon-clonshaugh-business-technology-park": {
+   "decision": "add",
+   "record_id": "Amazon Clonshaugh Data Center power station",
+   "note": "Staged as new plant Amazon Clonshaugh Data Center power station (licence P1171) with the generator count and thermal input from the EPA documents; capacity blank because only thermal input is given."
+  },
+  "amazon-clonshaugh-business-and-technology-park": {
+   "decision": "add",
+   "record_id": "Amazon Clonshaugh II Data Center power station",
+   "note": "Staged as new plant Amazon Clonshaugh II Data Center power station (licence P1186) with the generator count and thermal input from the EPA documents; capacity blank because only thermal input is given."
+  },
+  "amazon-blanchardstown-industrial-park": {
+   "decision": "add",
+   "record_id": "Amazon Blanchardstown Data Center power station",
+   "note": "Staged as new plant Amazon Blanchardstown Data Center power station (licence P1172) with the generator count and thermal input from the EPA documents; capacity blank because only thermal input is given."
+  },
+  "amazon-airton-road": {
+   "decision": "add",
+   "record_id": "Amazon Airton Road Data Center power station",
+   "note": "Staged as new plant Amazon Airton Road Data Center power station (licence P1173) with the generator count and thermal input from the EPA documents; capacity blank because only thermal input is given."
+  },
+  "amazon-hibernian-industrial-estate": {
+   "decision": "add",
+   "record_id": "Amazon Hibernian Data Center power station",
+   "note": "Staged as new plant Amazon Hibernian Data Center power station (licence P1177) with the generator count and thermal input from the EPA documents; capacity blank because only thermal input is given."
+  },
+  "amazon-drogheda-ida-business-and-technology-park": {
+   "decision": "add",
+   "record_id": "Amazon Drogheda Data Center power station",
+   "note": "Staged as new plant Amazon Drogheda Data Center power station (licence P1181, two buildings) with the generator count and thermal input from the EPA documents; capacity blank because only thermal input is given."
+  },
+  "amazon-cruiserath-road": {
+   "decision": "add",
+   "record_id": "Amazon Cruiserath Data Center power station",
+   "note": "Staged as new plant Amazon Cruiserath Data Center power station (licence P1182, existing buildings and a proposed extension) with the generator count and thermal input from the EPA documents; capacity blank because only thermal input is given."
+  },
+  "amazon-data-centre-building-b1": {
+   "decision": "add",
+   "record_id": "Amazon Kildare Innovation Campus Data Center power station",
+   "note": "Staged as new plant Amazon Kildare Innovation Campus Data Center power station (applications P1222 and P1238, one site) with the generator count and thermal input from the EPA documents; capacity blank because only thermal input is given."
+  },
+  "amazon-data-centre-building-b1-2": {
+   "decision": "add",
+   "record_id": "Amazon Kildare Innovation Campus Data Center power station",
+   "note": "Same site and plant as the other Building B1 entry: applications P1222 (refused for consideration) and P1238 (replacement) are one plant."
+  },
+  "edgeconnex-ireland-limit-newcastle-road": {
+   "decision": "add",
+   "record_id": "EdgeConneX Lucan Data Center power station",
+   "note": "Staged as new plant EdgeConneX Lucan Data Center power station: the 20-engine gas energy centre and, as two more units, the 48 gas-oil backup generators of licence P1204."
+  },
+  "vantage-data-centers-dub-profile-park": {
+   "decision": "add",
+   "record_id": "Vantage DUB11 Profile Park Data Center power station",
+   "note": "Staged as new plant Vantage DUB11 Profile Park Data Center power station: 11 gas engines (107.4 MWe) and 35 backup generators (licence application P1227)."
+  },
+  "vantage-data-centers-dub-profile-park-2": {
+   "decision": "add",
+   "record_id": "Vantage DUB11 Profile Park Data Center power station",
+   "note": "Same plant as the other Vantage entry (the earlier application P1203 failed and P1227 replaced it)."
+  },
+  "equinix-hyperscale-1-db5": {
+   "decision": "add",
+   "record_id": "Equinix DB5 Blanchardstown Data Center power station",
+   "note": "Staged as new plant Equinix DB5 Blanchardstown Data Center power station: nine dual-fuel gas turbines (licence P1168); no separate backup fleet."
+  },
+  "crag-digital-avoca-limit-avoca-river-park": {
+   "decision": "add",
+   "record_id": "Echelon DUB20 power station: Backup generators",
+   "note": "Staged as a new unit on GEM's Echelon DUB20 power station (L100001000016): 60 diesel backup generators of 7.6 MWth in licence application P1240. The campus is already in GEM for its gas energy centre, so no new plant."
+  }
+ },
+ "data_centers_note": "Answered 2026-11-26 by the scope-wide agent. The user decided to stage the diesel backup fleets in this batch, so every licence site in dc_findings.json at or above the threshold is staged: 14 new plants, three extra unit sets on the gas plants, and one new unit at Echelon DUB20. Microsoft Huntstown (application P1242) was not added because GEM already holds those two buildings as Huntstown power station DC1 and DC2 Backup; a question on Huntstown power station asks the project manager to reconcile them. Not staged: Crag Digital Limited at Crag Avenue (P1066, withdrawn, no generator counts) and CyrusOne Dublin 1 (no licence). Capacity is blank for every fleet because the documents give thermal input only.",
+ "dedup": {
+  "ireland:new:grange-backup-power-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-11-27",
+   "evidence": "Checked the plants GEM already holds near this record (Echelon DUB10 power station; Grange Castle Echelon power station; Huntstown power station; Microsoft Dublin Data Center power station; Winthrop Dublin power station) and the other new plants in this batch. This record is Grange Backup Power Limited's own plant at Dublin, County Dublin, under its own licence or planning case, with a different owner and site from each of them. The other new plants in the batch are other operators' sites; no same-name plant exists in GEM."
+  },
+  "ireland:new:data-and-power-hub-newcastle-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-11-27",
+   "evidence": "Checked the plants GEM already holds near this record (Echelon DUB10 power station; Grange Castle Echelon power station; Huntstown power station; Microsoft Dublin Data Center power station; Winthrop Dublin power station) and the other new plants in this batch. This record is Data And Power Hub Services Limited's own plant at Newcastle, County Dublin, under its own licence or planning case, with a different owner and site from each of them. The other new plants in the batch are other operators' sites; no same-name plant exists in GEM."
+  },
+  "ireland:new:equinix-db5-blanchardstown-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-11-27",
+   "evidence": "Checked the plants GEM already holds near this record (Echelon DUB10 power station; Grange Castle Echelon power station; Huntstown power station; Microsoft Dublin Data Center power station; Winthrop Dublin power station) and the other new plants in this batch. This record is Equinix's own plant at Dublin, County Dublin, under its own licence or planning case, with a different owner and site from each of them. The other new plants in the batch are other operators' sites; no same-name plant exists in GEM."
+  },
+  "ireland:new:edgeconnex-lucan-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-11-27",
+   "evidence": "Checked the plants GEM already holds near this record (Echelon DUB10 power station; Grange Castle Echelon power station; Huntstown power station; Microsoft Dublin Data Center power station; Winthrop Dublin power station) and the other new plants in this batch. This record is EdgeConneX's own plant at Lucan, County Dublin, under its own licence or planning case, with a different owner and site from each of them. The other new plants in the batch are other operators' sites; no same-name plant exists in GEM."
+  },
+  "ireland:new:south-dublin-routing-4-orion-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-11-27",
+   "evidence": "Checked the plants GEM already holds near this record (Huntstown power station; Kilshane power station; Corduff Flexgen power station; Echelon DUB10 power station) and the other new plants in this batch. This record is South Dublin Routing 4 No. 2 Limited's own plant at Dublin, County Dublin, under its own licence or planning case, with a different owner and site from each of them. The other new plants in the batch are other operators' sites; no same-name plant exists in GEM."
+  },
+  "ireland:new:vantage-dub11-profile-park-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-11-27",
+   "evidence": "The only same-name hit is Profile Park power station (L100001018003), the 100 MW Greener Ideas Ltd plant under licence P1196. This record is Vantage Data Centers' own 11-engine plant and 35 backup generators for its DUB11 data centers, a separate EPA application with a different owner and different engines. The two share a business park, not a plant."
+  },
+  "ireland:new:redbog-ocgt-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-11-27",
+   "evidence": "Checked the plants GEM already holds near this record (Herbata Data Centre power station) and the other new plants in this batch. This record is Cultaca Limited's own plant at Redbog, County Kildare, under its own licence or planning case, with a different owner and site from each of them. The other new plants in the batch are other operators' sites; no same-name plant exists in GEM."
+  },
+  "ireland:new:piperstown-ocgt-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-11-27",
+   "evidence": "Checked the plants GEM already holds near this record (Echelon DUB10 power station; Grange Castle Echelon power station; Huntstown power station; Microsoft Dublin Data Center power station; Winthrop Dublin power station) and the other new plants in this batch. This record is SDC Piperstown II Limited's own plant at Finglas, County Dublin, under its own licence or planning case, with a different owner and site from each of them. The other new plants in the batch are other operators' sites; no same-name plant exists in GEM."
+  },
+  "ireland:new:amazon-grange-castle-south-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-11-27",
+   "evidence": "Checked the plants GEM already holds near this record (Echelon DUB10 power station; Grange Castle Echelon power station; Huntstown power station; Microsoft Dublin Data Center power station; Winthrop Dublin power station) and the other new plants in this batch. This record is Amazon Data Services's own plant at Dublin, County Dublin, under its own licence or planning case, with a different owner and site from each of them. The other new plants in the batch are other operators' sites; no same-name plant exists in GEM."
+  },
+  "ireland:new:amazon-baldonnell-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-11-27",
+   "evidence": "Checked the plants GEM already holds near this record (Echelon DUB10 power station; Grange Castle Echelon power station; Huntstown power station; Microsoft Dublin Data Center power station; Winthrop Dublin power station) and the other new plants in this batch. This record is Amazon Data Services's own plant at Dublin, County Dublin, under its own licence or planning case, with a different owner and site from each of them. The other new plants in the batch are other operators' sites; no same-name plant exists in GEM."
+  },
+  "ireland:new:amazon-clonshaugh-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-11-27",
+   "evidence": "Checked the plants GEM already holds near this record (Echelon DUB10 power station; Grange Castle Echelon power station; Huntstown power station; Microsoft Dublin Data Center power station; Winthrop Dublin power station) and the other new plants in this batch. This record is Amazon Data Services's own plant at Dublin, County Dublin, under its own licence or planning case, with a different owner and site from each of them. The other new plants in the batch are other operators' sites; no same-name plant exists in GEM."
+  },
+  "ireland:new:amazon-clonshaugh-ii-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-11-27",
+   "evidence": "Checked the plants GEM already holds near this record (Echelon DUB10 power station; Grange Castle Echelon power station; Huntstown power station; Microsoft Dublin Data Center power station; Winthrop Dublin power station) and the other new plants in this batch. This record is Amazon Data Services's own plant at Dublin, County Dublin, under its own licence or planning case, with a different owner and site from each of them. The other new plants in the batch are other operators' sites; no same-name plant exists in GEM."
+  },
+  "ireland:new:amazon-blanchardstown-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-11-27",
+   "evidence": "Checked the plants GEM already holds near this record (Echelon DUB10 power station; Grange Castle Echelon power station; Huntstown power station; Microsoft Dublin Data Center power station; Winthrop Dublin power station) and the other new plants in this batch. This record is Amazon Data Services's own plant at Dublin, County Dublin, under its own licence or planning case, with a different owner and site from each of them. The other new plants in the batch are other operators' sites; no same-name plant exists in GEM."
+  },
+  "ireland:new:amazon-airton-road-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-11-27",
+   "evidence": "Checked the plants GEM already holds near this record (Echelon DUB10 power station; Grange Castle Echelon power station; Huntstown power station; Microsoft Dublin Data Center power station; Winthrop Dublin power station) and the other new plants in this batch. This record is Amazon Data Services's own plant at Dublin, County Dublin, under its own licence or planning case, with a different owner and site from each of them. The other new plants in the batch are other operators' sites; no same-name plant exists in GEM."
+  },
+  "ireland:new:amazon-hibernian-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-11-27",
+   "evidence": "Checked the plants GEM already holds near this record (Echelon DUB10 power station; Grange Castle Echelon power station; Huntstown power station; Microsoft Dublin Data Center power station; Winthrop Dublin power station) and the other new plants in this batch. This record is Amazon Data Services's own plant at Dublin, County Dublin, under its own licence or planning case, with a different owner and site from each of them. The other new plants in the batch are other operators' sites; no same-name plant exists in GEM."
+  },
+  "ireland:new:amazon-drogheda-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-11-27",
+   "evidence": "Checked the plants GEM already holds near this record (Kentstown power plant; Platin power station) and the other new plants in this batch. This record is Amazon Data Services's own plant at Drogheda, County Meath, under its own licence or planning case, with a different owner and site from each of them. The other new plants in the batch are other operators' sites; no same-name plant exists in GEM."
+  },
+  "ireland:new:amazon-cruiserath-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-11-27",
+   "evidence": "Checked the plants GEM already holds near this record (Echelon DUB10 power station; Grange Castle Echelon power station; Huntstown power station; Microsoft Dublin Data Center power station; Winthrop Dublin power station) and the other new plants in this batch. This record is Amazon Data Services's own plant at Dublin, County Dublin, under its own licence or planning case, with a different owner and site from each of them. The other new plants in the batch are other operators' sites; no same-name plant exists in GEM."
+  },
+  "ireland:new:amazon-kildare-innovation-campus-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-11-27",
+   "evidence": "Checked the plants GEM already holds near this record (Herbata Data Centre power station) and the other new plants in this batch. This record is Amazon Data Services's own plant at Leixlip, County Kildare, under its own licence or planning case, with a different owner and site from each of them. The other new plants in the batch are other operators' sites; no same-name plant exists in GEM."
+  },
+  "ireland:new:k2-ballycoolin-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-11-27",
+   "evidence": "Checked the plants GEM already holds near this record (Echelon DUB10 power station; Grange Castle Echelon power station; Huntstown power station; Microsoft Dublin Data Center power station; Winthrop Dublin power station) and the other new plants in this batch. This record is K2 Strategic Infrastructure Ireland Limited's own plant at Dublin, County Dublin, under its own licence or planning case, with a different owner and site from each of them. The other new plants in the batch are other operators' sites; no same-name plant exists in GEM."
+  },
+  "ireland:new:runways-clonee-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-11-27",
+   "evidence": "Checked the plants GEM already holds near this record (Kentstown power plant; Platin power station) and the other new plants in this batch. This record is Runways Information Services Limited's own plant at Clonee, County Meath, under its own licence or planning case, with a different owner and site from each of them. The other new plants in the batch are other operators' sites; no same-name plant exists in GEM."
+  },
+  "ireland:new:sdc-en-meath-bracetown-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-11-27",
+   "evidence": "The only same-name hit is Meath power station (L100001047409), a 17 MW municipal waste plant owned by Indaver. This record is a fleet of HVO or diesel generators for the SDC-EN data center campus at Bracetown, Clonee, with a different owner, fuel and site."
+  },
+  "ireland:new:google-grange-castle-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-11-27",
+   "evidence": "Checked the plants GEM already holds near this record (Echelon DUB10 power station; Grange Castle Echelon power station; Huntstown power station; Microsoft Dublin Data Center power station; Winthrop Dublin power station) and the other new plants in this batch. This record is Google's own plant at Dublin, County Dublin, under its own licence or planning case, with a different owner and site from each of them. The other new plants in the batch are other operators' sites; no same-name plant exists in GEM."
+  }
+ }
+}

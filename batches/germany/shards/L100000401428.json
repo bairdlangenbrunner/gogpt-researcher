@@ -5,47 +5,44 @@
   "country": "Germany",
   "mode": "update",
   "model": "sonnet",
-  "generated": "2026-10-05T15:50:00-04:00",
+  "generated": "2026-11-17T12:30:00-05:00",
   "done": true,
   "urls_attempted": 2,
-  "urls_verified": 1
+  "urls_verified": 0
  },
  "units": [
   {
    "gem_unit_id": "G100000400884",
    "unit_name": "CC",
-   "findings": {
-    "Latest Activity": {
-     "value": "Year: 2018, Month: 4",
-     "refs": [
-      "https://www.bdew.de/media/documents/20180427_Fakten-Argumente-Kraftwerkspark-Deutschland.pdf"
-     ],
-     "verifications": [
-      {
-       "url": "https://www.bdew.de/media/documents/20180427_Fakten-Argumente-Kraftwerkspark-Deutschland.pdf",
-       "ok": true,
-       "contains_value": true,
-       "name_found": true
-      }
-     ],
-     "tier": "medium",
-     "independent": false,
-     "note": "A federal energy industry association report dated 27 April 2018 still lists EDF Deutschland's 400 MW Premnitz gas plant as in the permit procedure. That is the newest dated mention I could verify. A federal environment agency table dated April 2019 was cited in GEM for status, but that link no longer works, so the 2019 date could not be checked. The report names the plant but does not say what happened that month, so this is medium."
-    }
-   },
+   "findings": {},
    "not_found": [
-    "Cancellation year"
+    "Cancellation year",
+    "Latest Activity"
    ],
-   "notes": "I found no document that says the project was dropped, so there is no cancellation year. The newest verified mention is from April 2018."
+   "notes": "I found no document newer than 2017 and none that states the project was dropped. Search results show only an Alpiq approval in 2009 for a 400 MW plant near Berlin, and that page and a trade press page both failed the check."
   }
  ],
  "plant_findings": {},
  "qa": [
   {
    "gem_unit_id": "G100000400884",
-   "concern_type": "dead link",
-   "recommendation": "Find the current address of the federal environment agency table dated 4 April 2019, which may hold a later activity date.",
-   "note": "The link in GEM now returns page not found. Earlier history: Brandenburg issued the permit in the mid 2000s to a subsidiary of Alpiq, and Alpiq sold the project to EDF Deutschland at the end of 2012.",
+   "concern_type": "Status",
+   "question": "Has the Premnitz 400 MW project been cancelled, and when?",
+   "finding": "I found no report after 2017. A 2009 approval was given to an Alpiq subsidiary, while GEM lists EDF as owner. Neither page I tried passed the check, and the Bundesnetzagentur award list from November 2026 does not name this plant.",
+   "recommendation": "Leave the status as it is. Ask the project manager whether the status history step needs a date, since no document gives one.",
+   "note": "This answers the validation task for the undated cancelled-inferred step: not found. I searched in German and English for the plant, Alpiq, EDF and Premnitz. I did not find a permit denial or a company statement. The Alpiq page, https://www.alpiq.it:443/alpiq-group/media-relations/media-releases/media-release-detail/alpiq-receives-initial-approval-to-build-a-gas-fired-combined-cycle-power-station-near-berlin, did not show the town name to the checker.",
+   "refs": [],
+   "checks": [
+    7
+   ]
+  },
+  {
+   "gem_unit_id": "G100000400884",
+   "concern_type": "location",
+   "question": "Can the Premnitz point be made exact?",
+   "finding": "No document gave an address or parcel for the project. A geocoder only finds the Premnitz industrial park near the current point.",
+   "recommendation": "Leave the point and accuracy as they are.",
+   "note": "I did not run a satellite look because there was no named site to compare.",
    "refs": []
   }
  ],
@@ -54,37 +51,28 @@
  "entities": [],
  "source_log": [
   {
-   "url": "https://www.bdew.de/media/documents/20180427_Fakten-Argumente-Kraftwerkspark-Deutschland.pdf",
+   "url": "https://www.alpiq.it:443/alpiq-group/media-relations/media-releases/media-release-detail/alpiq-receives-initial-approval-to-build-a-gas-fired-combined-cycle-power-station-near-berlin",
    "used_for": [
     "Latest Activity"
+   ],
+   "outcome": "failed",
+   "note": "Loaded but did not contain the word Premnitz."
+  },
+  {
+   "url": "https://www.power-eng.com/gas/alpiq-subsidiary-to-build-400-mw-ccgt-plant-in-germany/",
+   "used_for": [
+    "Latest Activity"
+   ],
+   "outcome": "blocked",
+   "note": "Refused with HTTP 403 and the archive lookup was refused. Retry later."
+  },
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.html",
+   "used_for": [
+    "capacity auction check"
    ],
    "outcome": "verified",
-   "note": "Lists EDF Deutschland, Premnitz, 400 MW, in the permit procedure."
-  },
-  {
-   "url": "https://www.umweltbundesamt.de/sites/default/files/medien/384/bilder/dateien/4_tab_genehmigte-in_genehmigung-kraftwerksprojekte_2019-04-04.pdf",
-   "used_for": [
-    "Latest Activity",
-    "Cancellation year"
-   ],
-   "outcome": "dead",
-   "note": "Existing source in the brief. It answers with page not found. It is kept in GEM."
-  },
-  {
-   "url": "https://www.energie-und-management.de/nachrichten/suche/detail//vorlaeufige-genehmigung-fuer-alpiq-kraftwerk-bei-berlin-81337",
-   "used_for": [
-    "Latest Activity"
-   ],
-   "outcome": "not relevant",
-   "note": "Older article on the first permit decision. Not dated in the text I read. Not cited."
-  },
-  {
-   "url": "https://www.brandenburg.de/cms/detail.php?gsid=bb1.c.173161.de",
-   "used_for": [
-    "Latest Activity"
-   ],
-   "outcome": "not relevant",
-   "note": "Older state government release on the permit. Not cited."
+   "note": "The Bundesnetzagentur list of awards from 3 November 2026 for the first StromVKG round names twelve awards. None of them is this plant, its owner or its town."
   }
  ]
 }

@@ -5,142 +5,90 @@
   "country": "Germany",
   "mode": "update",
   "model": "sonnet",
-  "generated": "2026-10-05T15:30:00-04:00",
+  "generated": "2026-11-17T13:00:00-05:00",
   "done": true,
-  "urls_attempted": 9,
-  "urls_verified": 4
+  "urls_attempted": 2,
+  "urls_verified": 1
  },
  "units": [
   {
    "gem_unit_id": "G100001071682",
    "unit_name": "Block 1",
-   "findings": {
-    "Latest Activity": {
-     "value": "Year: 2024, Month: 6, Day: 13",
-     "refs": [
-      "https://www.hildesheimer-allgemeine.de/meldung/plaene-fuer-riesen-gaskraftwerk-noerdlich-von-hildesheim-nehmen-erste-wichtige-huerde.html"
-     ],
-     "verifications": [
-      {
-       "url": "https://www.hildesheimer-allgemeine.de/meldung/plaene-fuer-riesen-gaskraftwerk-noerdlich-von-hildesheim-nehmen-erste-wichtige-huerde.html",
-       "ok": true,
-       "contains_value": true,
-       "name_found": true,
-       "note": "Page shows the date 13 June 2024 and the words Mehrum and Vorbescheid."
-      }
-     ],
-     "tier": "medium",
-     "independent": false,
-     "note": "A local newspaper article of 13 June 2024 reports that the state trade supervision office issued its preliminary decision on the gas plant plans. I found no newer report on the new plant. The page is partly behind a subscription, so I could not read the full article."
-    },
-    "Status Detail": {
-     "value": "A preliminary decision under the emissions law was issued in May 2024. No full permit, construction start or bid announcement found.",
-     "refs": [
-      "https://www.hildesheimer-allgemeine.de/meldung/plaene-fuer-riesen-gaskraftwerk-noerdlich-von-hildesheim-nehmen-erste-wichtige-huerde.html"
-     ],
-     "verifications": [
-      {
-       "url": "https://www.hildesheimer-allgemeine.de/meldung/plaene-fuer-riesen-gaskraftwerk-noerdlich-von-hildesheim-nehmen-erste-wichtige-huerde.html",
-       "ok": true,
-       "contains_value": true,
-       "name_found": true
-      }
-     ],
-     "tier": "medium",
-     "independent": false,
-     "note": "Based on the local newspaper article of 13 June 2024. The owner's own news page now only covers the demolition of the old coal plant."
-    },
-    "City": {
-     "value": "Hohenhameln",
-     "refs": [
-      "https://kraftwerk-mehrum.de/aktuelles/"
-     ],
-     "verifications": [
-      {
-       "url": "https://kraftwerk-mehrum.de/aktuelles/",
-       "ok": true,
-       "contains_value": true,
-       "name_found": true,
-       "note": "The page footer gives the address Triftstrasse 25, 31249 Hohenhameln for Kraftwerk Mehrum."
-      }
-     ],
-     "tier": "high",
-     "independent": false,
-     "note": "The plant's own website gives its address as Triftstrasse 25 in 31249 Hohenhameln. This matches the current city."
-    }
-   },
+   "findings": {},
    "not_found": [
     "Status",
     "Capacity (MW)",
     "Turbine/Engine Technology",
     "Equipment Manufacturer/Model",
     "Start year",
-    "Owner(s)",
-    "Latitude",
-    "Longitude",
-    "Location accuracy"
+    "Latest Activity",
+    "Owner(s)"
    ],
-   "notes": "The status stays announced. I found no permit, construction start or tender bid for the new plant. The official notice that names the owner and the two capacity options could not be loaded because the site refused requests. Coordinates were not found in any readable document."
+   "notes": "No verified document was read for this unit. The permit register is rate limited, and no newer step than the 2024 preliminary decision was found."
   }
  ],
  "plant_findings": {},
  "qa": [
   {
    "gem_unit_id": "G100001071682",
-   "concern_type": "source",
-   "recommendation": "Open the official notice by hand and confirm the owner and capacity options.",
-   "note": "A search result for the Lower Saxony environmental impact notice says Kraftwerk Mehrum GmbH plans either one combined cycle plant up to 1200 MW or two gas turbines of up to 550 MW each. That matches GEM. The notice page returned a too many requests error on every try, so I could not verify it.",
-   "refs": [
-    "https://www.uvp-verbund.de/trefferanzeige?docuuid=8aa50135-8a84-4107-8510-4ef885430b90&rstart=380&currentSelectorPage=1&f="
-   ]
-  }
- ],
- "monitor": [
+   "concern_type": "Status",
+   "question": "Has the Mehrum gas plant moved past announced?",
+   "finding": "A web search shows the Gewerbeaufsichtsamt Braunschweig issued a preliminary decision on 29 May 2024 for a new gas plant at Mehrum, but I could not open the document to read it. The plant's own news page only reports demolition of coal Block 3 on 7 November 2026. I found no building permit and no auction award.",
+   "recommendation": "Leave the status as announced. If the preliminary decision is read and shows a permit application, consider pre-construction.",
+   "note": "Searched the plant website, the Lower Saxony permit portal and general news. The register returned too many requests errors on every route tried. I found no StromVKG award naming Mehrum.",
+   "refs": []
+  },
   {
-   "note": "Watch for a full permit application, a bid in the capacity tender, or a construction decision. The old coal plant is being demolished, with the boiler house blast planned for 7 November 2026.",
-   "recheck_by": "2027-04-01",
-   "refs": [
-    "https://kraftwerk-mehrum.de/aktuelles/"
+   "gem_unit_id": "G100001071682",
+   "concern_type": "validation",
+   "question": "When did the Mehrum gas unit reach the announced step?",
+   "finding": "I did not find a document that gives the month or year of the announcement. The permit application is dated 2023 according to search snippets.",
+   "recommendation": "Answer not found and ask the project manager to check the permit register page.",
+   "note": "Registry documents were not reachable in budget.",
+   "refs": [],
+   "checks": [
+    7
    ]
+  },
+  {
+   "gem_unit_id": "G100001071682",
+   "concern_type": "Owner(s)",
+   "question": "Which document supports Kraftwerk Mehrum GmbH as owner?",
+   "finding": "A web search result describes the applicant for the 2024 preliminary decision as Kraftwerk Mehrum GmbH, but I could not open the document.",
+   "recommendation": "Keep the owner as is and add the preliminary decision as the Owners source once it can be read.",
+   "note": "Not verified.",
+   "refs": []
+  },
+  {
+   "gem_unit_id": "G100001071682",
+   "concern_type": "location",
+   "question": "Which document supports the Mehrum coordinates?",
+   "finding": "The harvested permit register shows a gas pipeline procedure for the new plant 0.5 km from GEM's point, and the preliminary decision gives the address Triftstrasse 25 in Hohenhameln. I did not open either source.",
+   "recommendation": "Leave the point as is and add the preliminary decision as the Location source once read.",
+   "note": "Not verified.",
+   "refs": []
   }
  ],
+ "monitor": [],
  "newunits": [],
  "entities": [],
  "source_log": [
   {
-   "url": "https://www.hildesheimer-allgemeine.de/meldung/plaene-fuer-riesen-gaskraftwerk-noerdlich-von-hildesheim-nehmen-erste-wichtige-huerde.html",
-   "used_for": [
-    "Latest Activity",
-    "Status Detail"
-   ],
-   "outcome": "verified",
-   "note": "Local newspaper article of 13 June 2024."
-  },
-  {
    "url": "https://kraftwerk-mehrum.de/aktuelles/",
    "used_for": [
-    "City"
+    "Status"
    ],
    "outcome": "verified",
-   "note": "Plant website. Address confirmed. News is about demolition only."
+   "note": "Loads. Reports only demolition of coal Block 3 on 7 November 2026, nothing on the gas plant."
   },
   {
-   "url": "https://www.uvp-verbund.de/trefferanzeige?docuuid=8aa50135-8a84-4107-8510-4ef885430b90&rstart=380&currentSelectorPage=1&f=",
+   "url": "https://uvp.niedersachsen.de/documents-ige-ng/igc_ni/8aa50135-8a84-4107-8510-4ef885430b90/BS%2023-066%20Vorbescheid.pdf",
    "used_for": [
     "Owner(s)",
-    "Capacity (MW)",
-    "Location"
+    "Status"
    ],
    "outcome": "blocked",
-   "note": "Returned HTTP 429 on several tries with waits, also through the repo fetch tool and the PDF form of the notice. No archive copy. Not concluded to lack the values."
-  },
-  {
-   "url": "https://bund-region-hannover.de/service/meldungen/detail/news/neubau-eines-mega-gaskraftwerks-in-mehrum-droht-warum-fragt-niemand-nach-dem-sinn/",
-   "used_for": [
-    "Capacity (MW)"
-   ],
-   "outcome": "failed",
-   "note": "Loaded, but the capacity figure and the town name were not found in the text I could read."
+   "note": "Rate limited after many retries on live fetch and Chrome load. Wayback not tried within budget."
   }
  ]
 }

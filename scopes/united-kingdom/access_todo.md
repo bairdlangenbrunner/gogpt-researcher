@@ -1,0 +1,47 @@
+# Access to-do: united-kingdom
+
+Written 2026-12-22 02:23:07. 43 sources could not be opened and have had every route a script can run. Two routes are left for a person or a research agent. Look for the site's own data call (the JSON or XHR request the page makes, an API, RSS, a sitemap, a bulk download, or a document address built from the site's naming pattern), and look for the same document somewhere else (a federal or regional copy, the utility's site, the county or city site, a news story that attaches it, a filing that quotes it). Record each try with `python scripts/access_ledger.py --add --scope united-kingdom --source <id> --url <address> --route site_api|other_copy --result ok|partial|fail|na --detail "..."`.
+
+- cited page on ableuk.com (https://www.ableuk.com/sites/land-sites/thorpe-marsh/). Still to try: the site's own data call, another copy of the document.
+- cited page on belfasttelegraph.co.uk (https://www.belfasttelegraph.co.uk/business/northern-ireland/kilroot-power-station-owner-wins-major-supply-contracts-39184052.html). Still to try: the site's own data call, another copy of the document.
+- cited page on clarke-energy.com (https://www.clarke-energy.com/fr/2023/expertise-in-epc-hatmoor-peaking-plant/). Still to try: the site's own data call, another copy of the document.
+- cited page on cogeneurope.eu (http://www.cogeneurope.eu/medialibrary/2012/01/30/0408ccaa/CODE_CS%20-%20Port%20of%20Liverpool.pdf). Still to try: the site's own data call, another copy of the document.
+- cited page on consult.environment-agency.gov.uk (https://consult.environment-agency.gov.uk/psc/dn31-2sw-rwe-generation-uk-plc/supporting_documents/Application%20Variation%20%20WP3036QH%20Grimsby%20Main%20Supporting%20Document%20150223%20%20EPR%20WP3036QH%20V003.pdf). Still to try: the site's own data call, another copy of the document.
+- cited page on consult.environment-agency.gov.uk (https://consult.environment-agency.gov.uk/psc/sl1-4qz-virtus-holdco-limited/supporting_documents/Application%20%20Variation%20V003%20%2070114956LON12ERA%20final%2025102024.pdf). Still to try: the site's own data call, another copy of the document.
+- cited page on consult.environment-agency.gov.uk (https://consult.environment-agency.gov.uk/psc/ts23-4hs-saltholme-south-power-limited/supporting_documents/Permit%20Application%20Supporting%20Info%20South.pdf). Still to try: the site's own data call, another copy of the document.
+- cited page on democracy.durham.gov.uk (https://democracy.durham.gov.uk/documents/s111170/070919-CEPlanning-Item5c-MillHill.pdf). Still to try: the site's own data call, another copy of the document.
+- cited page on dwdllp.com (https://dwdllp.com/projects/ferrybridge-d-ccgt-west-yorkshire/). Still to try: the site's own data call, another copy of the document.
+- cited page on dwdllp.com (https://dwdllp.com/projects/keadby3/). Still to try: the site's own data call, another copy of the document.
+- cited page on electricityproduction.uk (https://electricityproduction.uk/plant/GBR0000132/). Still to try: the site's own data call, another copy of the document.
+- cited page on emrdeliverybody.com (https://www.emrdeliverybody.com/Capacity%20Markets%20Document%20Library/Capacity%20Market%20Register%202024-25%20(T-4)%20-%2013_04_2021.xlsx). Still to try: the site's own data call, another copy of the document.
+- cited page on emrdeliverybody.com (https://www.emrdeliverybody.com/Capacity%20Markets%20Document%20Library/Capacity%20Market%20Register%202026-27%20(T-4)%20-%2027_03_2024.xlsx). Still to try: the site's own data call, another copy of the document.
+- cited page on emrdeliverybody.com (https://www.emrdeliverybody.com/Capacity%20Markets%20Document%20Library/T4%20DY2024-25%20Final%20Results.xlsx). Still to try: the site's own data call, another copy of the document.
+- cited page on emrdeliverybody.com (https://www.emrdeliverybody.com/CM/Registers.aspx). Still to try: the site's own data call, another copy of the document.
+- cited page on epholding.cz (https://www.epholding.cz/wp-content/uploads/eph_results_presentation_hy2025_vf-1.pdf). Still to try: the site's own data call, another copy of the document.
+- cited page on evermoreenergy.com (http://evermoreenergy.com/belfastpowerstation/). Still to try: the site's own data call, another copy of the document.
+- cited page on industryabout.com (https://www.industryabout.com/country-territories-3/725-england/fossil-fuels-energy/6588-fort-dunlop-gas-power-plant). Still to try: the site's own data call, another copy of the document.
+- cited page on inverclyde.gov.uk (https://www.inverclyde.gov.uk/meetings/documents/10628/02 land east of the B788 adjacent to Devol Moor Substation, Greenock.pdf). Still to try: the site's own data call, another copy of the document.
+- cited page on keadbynextgen.com (https://keadbynextgen.com/news/major-boost-for-ccs-and-hydrogen-projects-as-east-coast-cluster-captures-track1-status-y3f7n). Still to try: the site's own data call, another copy of the document.
+- cited page on lmph-uk.com (https://www.lmph-uk.com/projects/mill-hill/). Still to try: the site's own data call, another copy of the document.
+- cited page on montelnews.com (https://www.montelnews.com/news/1500716/rwe-plans-5-gw-of-ccs-projects-in-the-uk). Still to try: the site's own data call, another copy of the document.
+- cited page on nationalgrideso.com (https://www.nationalgrideso.com/document/125951/download). Still to try: the site's own data call, another copy of the document.
+- cited page on nationalgrideso.com (https://www.nationalgrideso.com/document/178496/download). Still to try: the site's own data call, another copy of the document.
+- cited page on nationalgrideso.com (https://www.nationalgrideso.com/document/183631/download). Still to try: the site's own data call, another copy of the document.
+- cited page on nationalgrideso.com (https://www.nationalgrideso.com/news/deeside-power-station-begins-world-first-power-system-stability-contract-national-grid-eso). Still to try: the site's own data call, another copy of the document.
+- cited page on northernpowergrid.com (https://www.northernpowergrid.com/embedded-capacity-register). Still to try: the site's own data call, another copy of the document.
+- cited page on oceangateway.co.uk (https://www.oceangateway.co.uk/projects/saica-paper-mill/). Still to try: the site's own data call, another copy of the document.
+- cited page on pembroke-refinery-cogen.co.uk (http://www.pembroke-refinery-cogen.co.uk/). Still to try: the site's own data call, another copy of the document.
+- cited page on planning.data.gov.uk (https://www.planning.data.gov.uk/entity/11010000217). Still to try: the site's own data call, another copy of the document.
+- cited page on planningregister.westmorlandandfurness.gov.uk (https://planningregister.westmorlandandfurness.gov.uk/planning/display/2024/1062/FPA). Still to try: the site's own data call, another copy of the document.
+- cited page on planpub.eppingforestdc.gov.uk (http://planpub.eppingforestdc.gov.uk/NorthgatePublicDocs/00728965.pdf). Still to try: the site's own data call, another copy of the document.
+- cited page on platinum-energy.co.uk (https://platinum-energy.co.uk/projects/pencoed/). Still to try: the site's own data call, another copy of the document.
+- cited page on plota.co.uk (https://plota.co.uk/application/t9yq91be/committee). Still to try: the site's own data call, another copy of the document.
+- cited page on regs.thurrock.gov.uk (https://regs.thurrock.gov.uk/online-applications/files/EF00EA6E72F9B352D00419D7F107F411/pdf/25_00573_OUT-ES_-_CHAPTER_4_-_AIR_QUALITY-1113561.pdf). Still to try: the site's own data call, another copy of the document.
+- cited page on remit-uniper.energy (https://remit-uniper.energy/Umm). Still to try: the site's own data call, another copy of the document.
+- cited page on shbenergycentre.co.uk (https://shbenergycentre.co.uk/project-overview/). Still to try: the site's own data call, another copy of the document.
+- cited page on sse.com (https://sse.com/whatwedo/ourprojectsandassets/thermal/peterhead/). Still to try: the site's own data call, another copy of the document.
+- cited page on theddlethorpeflexgen.co.uk (https://theddlethorpeflexgen.co.uk/assets/documents/tfg-programme-document-(pins)(v1).pdf). Still to try: the site's own data call, another copy of the document.
+- cited page on thurrock.gov.uk (https://www.thurrock.gov.uk/sites/default/files/publicnotice/arena_essex_press_ad_-25.00573.out_.pdf). Still to try: the site's own data call, another copy of the document.
+- cited page on transparency.entso.eu (https://transparency.entso.eu/). Still to try: the site's own data call, another copy of the document.
+- cited page on visitfyldecoast.info (https://www.visitfyldecoast.info/about-the-fylde-coast/business/wyre-power-station/). Still to try: the site's own data call, another copy of the document.
+- cited page on whiteroseccs.co.uk (http://www.whiteroseccs.co.uk/about-white-rose). Still to try: the site's own data call, another copy of the document.

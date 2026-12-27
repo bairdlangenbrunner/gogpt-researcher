@@ -1,0 +1,183 @@
+{
+ "meta": {
+  "plant_id": "L100001023455",
+  "plant_name": "Barry Peaker power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T21:07:37-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001027809",
+   "unit_name": "ICCC",
+   "findings": {
+    "Status Detail": {
+     "value": "The Capacity Market register of December 2026 lists a power plant at Sully Moors Road, Barry, CF64 5RP, with the one-year-ahead auction for delivery year 2017-18 (unit PGP6BA, described as a recently completed power plant). No later round in the register names this address under that unit code.",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": false,
+       "name_found": false
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "This is a Capacity Market entry for the plant.\n\nWhere to find it:\n- Download the register file at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and filter the column CMU ID for PGP6BA.\n- The row is in the auction named 2017-18 (T-1) One Year Ahead Capacity Auction. The Description column reads 'A recently completed power plant, with associated civil works, switchgear and electrical connection.' The Location column reads 'Sully Moors Road Barry Vale of Glamorgan CF64 5RP' and the grid reference is ST 145 686.\n\nHow sure the match is:\n- The file does not name the owner. I matched it by the address, the grid reference about 170 metres from GEM's point and the unit code prefix PGP, which fits Peak Gen. The same postcode also holds the former Centrica station, so this is a good but not certain match.\n- The file gives no capacity for this row.\n\nEffect: Agreement megawatts are derated figures, so they are not recorded as capacity. The agreement does not change the status."
+    }
+   },
+   "not_found": [
+    "Start year"
+   ],
+   "notes": "Status Detail added from the Capacity Market register. The start year was not found in any source I could open."
+  }
+ ],
+ "plant_findings": {
+  "City": {
+   "value": "Barry",
+   "refs": [
+    "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+    "https://www.google.com/maps/search/?api=1&query=51.4111,-3.22934"
+   ],
+   "verifications": [
+    {
+     "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=51.4111,-3.22934",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "The register row for unit PGP6BA at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv gives the location 'Sully Moors Road Barry Vale of Glamorgan CF64 5RP'. So the nearest town is Barry."
+  },
+  "Local area (taluk, county)": {
+   "value": "Sully",
+   "refs": [
+    "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+    "https://www.google.com/maps/search/?api=1&query=51.4111,-3.22934"
+   ],
+   "verifications": [
+    {
+     "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=51.4111,-3.22934",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "Sully Moors Road runs through the village of Sully, which is next to the site. This is my reading of the road name in the register row for PGP6BA at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv."
+  },
+  "Major area (prefecture, district)": {
+   "value": "Vale of Glamorgan",
+   "refs": [
+    "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+    "https://www.google.com/maps/search/?api=1&query=51.4111,-3.22934"
+   ],
+   "verifications": [
+    {
+     "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=51.4111,-3.22934",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "The register row for PGP6BA at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv reads 'Sully Moors Road Barry Vale of Glamorgan CF64 5RP'."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100001027809",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Can the undated operating step for the Barry Peaker unit be dated?",
+   "finding": "The Capacity Market register calls the plant recently completed in its 2017-18 one-year-ahead auction entry, but no document I found gives the year operation began.",
+   "recommendation": "Leave the Start year blank for now. Ask whether a Vale of Glamorgan Council planning file for Sully Moors Road can be searched for the completion date.",
+   "note": "I could not find the year this unit began operating.\n\nWhere I looked:\n- The Peak Gen power generation page at https://peakgen.com/power-generation/ lists Barry with 20MW and no year.\n- The Peak Gen about us page at https://peakgen.com/about-us/ gives no commissioning dates for sites.\n- The Capacity Market register row for unit PGP6BA at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv calls the plant 'recently completed' in the auction for delivery year 2017-18, so it was built before that auction, but it gives no year.\n- Web searches for the plant name, the owner and the road found no planning record or news story in the time available.\n\nRecommendation: leave the start year blank. The planning file at the Vale of Glamorgan Council for Sully Moors Road is the next place to look.",
+   "refs": [
+    "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001027809",
+   "concern_type": "Fuel",
+   "question": "Does Barry Peaker burn natural gas or diesel?",
+   "finding": "Peak Gen's own about us page describes the operations engineer role as running '20 MW diesel power generation plants in Wales and the South West', and its power generation page says all machines can run on hydrotreated vegetable oil. GEM records fossil gas.",
+   "recommendation": "Ask the project manager to confirm the fuel with Peak Gen. If it is diesel, change the fuel to fossil liquids: diesel, and not before it is confirmed.",
+   "note": "The about us page is at https://peakgen.com/about-us/ in the team biography that starts 'Andrew joined PeakGen in 2015'. The power generation page is at https://peakgen.com/power-generation/ and mentions hydrotreated vegetable oil. Neither page names the Barry site's fuel directly, and the Barry marker shows only 20MW. The existing GEM source is the same site, which does not say natural gas.",
+   "refs": [
+    "https://peakgen.com/about-us/",
+    "https://peakgen.com/power-generation/"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://innovergy.energy/power-generation/",
+   "used_for": [
+    "existing source"
+   ],
+   "outcome": "verified",
+   "note": "The old address redirects to https://peakgen.com/power-generation/, which lists Barry at 20MW with no year."
+  },
+  {
+   "url": "https://peakgen.com/power-generation/",
+   "used_for": [
+    "Fuel question"
+   ],
+   "outcome": "verified",
+   "note": "Lists Barry at 20MW. Mentions hydrotreated vegetable oil."
+  },
+  {
+   "url": "https://peakgen.com/about-us/",
+   "used_for": [
+    "Fuel question"
+   ],
+   "outcome": "verified",
+   "note": "Mentions 20 MW diesel plants in Wales."
+  },
+  {
+   "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+   "used_for": [
+    "Status Detail",
+    "City"
+   ],
+   "outcome": "verified",
+   "note": "Register file downloaded 21 December 2026; row PGP6BA read."
+  }
+ ]
+}

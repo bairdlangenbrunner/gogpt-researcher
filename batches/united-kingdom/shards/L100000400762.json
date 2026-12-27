@@ -1,0 +1,105 @@
+{
+ "meta": {
+  "plant_id": "L100000400762",
+  "plant_name": "Knapton power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T12:30:00-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400762",
+   "unit_name": "1",
+   "findings": {
+    "CHP": {
+     "value": "no",
+     "refs": [
+      "https://www.thegazette.co.uk/notice/3436987"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.thegazette.co.uk/notice/3436987",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The Gazette notice at https://www.thegazette.co.uk/notice/3436987 describes Knapton Generating Station as an open cycle gas turbine plant. Open cycle plants make power only, so the notice implies there was no heat supply. It does not use the words combined heat and power, so this is an implied value and not a stated one.\n\nCHP:\n- The current database value is no. This source supports it but does not state it."
+    },
+    "Status Detail": {
+     "value": "Centrica acquired the four-acre Knapton Generating Station site from Third Energy in 2025 to develop it as an energy storage site. The gas plant was already shut and dismantled.",
+     "refs": [
+      "https://www.solarpowerportal.co.uk/battery-storage/centrica-to-develop-28mw-battery-asset-at-former-gas-fired-power-plant-in-north-yorkshire"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.solarpowerportal.co.uk/battery-storage/centrica-to-develop-28mw-battery-asset-at-former-gas-fired-power-plant-in-north-yorkshire",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "A Solar Power Portal article at https://www.solarpowerportal.co.uk/battery-storage/centrica-to-develop-28mw-battery-asset-at-former-gas-fired-power-plant-in-north-yorkshire says in its opening paragraphs: 'Through the acquisition of the four-acre Knapton Generating Station from Third Energy, Centrica will concentrate efforts to create battery energy storage capabilities at the former gas plant.'\n\nDate:\n- The page text does not show a visible date. The image file in the page code was uploaded in May 2025, so the year 2025 is likely but not confirmed. The human should confirm the date when adding the line.\n- The battery is background only and is not tracked."
+    }
+   },
+   "not_found": [
+    "Status (replacement for the dead third-energy.com history link)"
+   ],
+   "notes": "Status stays retired. The third-energy.com history link could not be replaced with a live source in this pass. The Scarborough News demolition article already in the database was not opened because it did not appear in search results."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000400762",
+   "concern_type": "CHP",
+   "question": "Should Knapton unit 1 keep CHP as no given only an implied source?",
+   "finding": "The Gazette notice at https://www.thegazette.co.uk/notice/3436987 calls the plant an open cycle gas turbine station. No document says outright that no heat was supplied.",
+   "recommendation": "Keep CHP as no and cite the Gazette notice as the data source.",
+   "note": "No dataset or owner page was found that states a heat supply either way.",
+   "refs": [
+    "https://www.thegazette.co.uk/notice/3436987"
+   ],
+   "proposed_value": {
+    "CHP": "no"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.thegazette.co.uk/notice/3436987",
+   "used_for": [
+    "CHP"
+   ],
+   "outcome": "verified",
+   "note": "Gazette notice calls it an open cycle gas turbine plant."
+  },
+  {
+   "url": "https://www.solarpowerportal.co.uk/battery-storage/centrica-to-develop-28mw-battery-asset-at-former-gas-fired-power-plant-in-north-yorkshire",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Centrica acquisition of the site."
+  },
+  {
+   "url": "https://third-energy.com/history",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "not relevant",
+   "note": "Not retried; no live replacement found in this pass."
+  }
+ ]
+}

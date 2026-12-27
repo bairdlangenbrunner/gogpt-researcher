@@ -1,0 +1,316 @@
+{
+ "meta": {
+  "plant_id": "L100001005243",
+  "plant_name": "Havant power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T21:20:00-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001006230",
+   "unit_name": "ICCC",
+   "findings": {
+    "Start year": {
+     "value": "2017",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Start year:\n- Open the register file at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and filter for CMU 'PGP18H' and 'PG1718' at Harts Farm Way, PO9 1HS. For delivery year 2017-18 the plant is 'A new power plant'. In the 2018-19 T-1 round it is a 'Recently completed power plant'.\n- This implies the plant was built during 2017. It does not give a month or the exact start. No owner or press page stating the start year was found. I searched the Environment Agency permit pages, the connection register and trade press.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2017,
+       "period": "",
+       "sources": [
+        "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+       ],
+       "note": "The Capacity Market Register lists the Harts Farm Way plant as a 'new power plant' for delivery year 2017-18 and as a 'Recently completed power plant' in the 2018-19 round.",
+       "period_note": "No month or quarter found. The register gives only the auction rounds."
+      }
+     ]
+    },
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "http://web.archive.org/web/20240126062700/https://www.nationalgrideso.com/document/183631/download",
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+     ],
+     "verifications": [
+      {
+       "url": "http://web.archive.org/web/20240126062700/https://www.nationalgrideso.com/document/183631/download",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      },
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Status:\nSource and where to find it:\n- This is a saved copy of the National Grid connection register that the database links to. It is a spreadsheet at http://web.archive.org/web/20240126062700/https://www.nationalgrideso.com/document/183631/download . Find the row 'Peak Gen Havant'. Customer 'PEAK GEN POWER 18 LIMITED', connection site 'Lovedean 132KV Substation', MW connected 21, plant type 'Oil & AGT (Advanced Gas Turbine)'.\n- I used a saved copy because the live address is gone.\n- The register lists 21 MW as connected, and the Capacity Market Register calls the plant 'Recently completed' in the 2018-19 round. Together these imply the plant operates. No page states 'operating' in those words.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2017,
+       "period": "",
+       "sources": [
+        "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+       ],
+       "note": "The Capacity Market Register lists the Harts Farm Way plant as a 'new power plant' for delivery year 2017-18 and as a 'Recently completed power plant' in the 2018-19 round.",
+       "period_note": "No month or quarter found. The register gives only the auction rounds."
+      }
+     ]
+    },
+    "Capacity (MW)": {
+     "value": "21.0",
+     "refs": [
+      "http://web.archive.org/web/20240126062700/https://www.nationalgrideso.com/document/183631/download"
+     ],
+     "verifications": [
+      {
+       "url": "http://web.archive.org/web/20240126062700/https://www.nationalgrideso.com/document/183631/download",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Capacity:\nSource and where to find it:\n- This is a saved copy of the National Grid connection register that the database links to. It is a spreadsheet at http://web.archive.org/web/20240126062700/https://www.nationalgrideso.com/document/183631/download . Find the row 'Peak Gen Havant'. Customer 'PEAK GEN POWER 18 LIMITED', connection site 'Lovedean 132KV Substation', MW connected 21, plant type 'Oil & AGT (Advanced Gas Turbine)'.\n- I used a saved copy because the live address is gone.\n- The 21 MW figure matches GEM. It is a connection figure, which is the best available electrical figure."
+    },
+    "Status Detail": {
+     "value": "Capacity Market: the Capacity Market Register component file of 16 December 2026 lists a power plant at Harts Farm Way, Havant, PO9 1HS, grid reference SU 705 059. CMU PGP18H (2017-18 T-1) is described as 'A new power plant'. CMU PG1718 (2018-19 T-1) is described as 'Recently completed power plant'. CMU PGP18L (2019-20 T-4) and CMU PGP28H (2020-21 T-4) follow. Agreements are in derated MW and are not capacity.",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Source and where to find it:\n- Open the register file at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and filter the 'CMU ID' column for 'PGP18H', 'PG1718', 'PGP18L' and 'PGP28H'. Each shows 'Harts Farm Way, Havant, Hampshire, PO9 1HS' and grid reference 'SU 705 059', about 250 m from GEM's point.\n- The register does not name the company. The prefix PGP and the Peak Gen name in the connection register suggest Peak Gen Power. This match is an inference.\n- The register class for PG1718 reads 'OCGT and Reciprocating Engines (Fuel Type - Diesel)'. See the question on fuel.\n- A Capacity Market entry does not change the status, which stays operating.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2017,
+       "period": "",
+       "sources": [
+        "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+       ],
+       "note": "The Capacity Market Register lists the Harts Farm Way plant as a 'new power plant' for delivery year 2017-18 and as a 'Recently completed power plant' in the 2018-19 round.",
+       "period_note": "No month or quarter found. The register gives only the auction rounds."
+      }
+     ]
+    }
+   },
+   "not_found": [
+    "Fuel",
+    "Location accuracy",
+    "Turbine/Engine Technology",
+    "Owner(s)"
+   ],
+   "notes": "The old register links are gone. A saved copy of the connection register confirms the name, capacity and owner company, but its plant type reads oil and advanced gas turbine, not gas engines. Fuel, technology and owner are raised as questions."
+  }
+ ],
+ "plant_findings": {
+  "City": {
+   "value": "Havant",
+   "refs": [
+    "https://api.postcodes.io/postcodes/PO91JN",
+    "https://www.google.com/maps/search/?api=1&query=50.847,-0.9979"
+   ],
+   "verifications": [
+    {
+     "url": "https://api.postcodes.io/postcodes/PO91JN",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=50.847,-0.9979",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "Place fields:\n- The postcode lookup at https://api.postcodes.io/postcodes/PO91JN for PO9 1JN, a postcode next to Harts Farm Way, gives district Havant, ward Bedhampton and county Hampshire. The register places the plant at Harts Farm Way, Havant."
+  },
+  "Local area (taluk, county)": {
+   "value": "Bedhampton",
+   "refs": [
+    "https://api.postcodes.io/postcodes/PO91JN",
+    "https://www.google.com/maps/search/?api=1&query=50.847,-0.9979"
+   ],
+   "verifications": [
+    {
+     "url": "https://api.postcodes.io/postcodes/PO91JN",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=50.847,-0.9979",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "The postcode lookup at https://api.postcodes.io/postcodes/PO91JN gives the ward as Bedhampton for the postcode beside the plant."
+  },
+  "Major area (prefecture, district)": {
+   "value": "Hampshire",
+   "refs": [
+    "https://api.postcodes.io/postcodes/PO91JN",
+    "https://www.google.com/maps/search/?api=1&query=50.847,-0.9979"
+   ],
+   "verifications": [
+    {
+     "url": "https://api.postcodes.io/postcodes/PO91JN",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=50.847,-0.9979",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "The postcode lookup at https://api.postcodes.io/postcodes/PO91JN gives the county as Hampshire."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100001006230",
+   "concern_type": "Fuel",
+   "question": "Does Havant burn diesel or oil rather than only natural gas?",
+   "finding": "The Capacity Market Register lists the plant's class as reciprocating engines with fuel type diesel in the 2018-19 round. The saved National Grid connection register lists plant type 'Oil & AGT'. I found no source saying natural gas.",
+   "recommendation": "Find the Environment Agency permit for Harts Farm Way, PO9 1HS, and confirm the fuel before changing GEM. Until then leave the fuel as it is.",
+   "note": "Sources: the register file at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv, CMU ID PG1718, and the saved connection register at http://web.archive.org/web/20240126062700/https://www.nationalgrideso.com/document/183631/download, row 'Peak Gen Havant'. GEM's old fuel link to the Capacity Market page is gone and no saved copy shows the fuel.",
+   "refs": [
+    "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+    "http://web.archive.org/web/20240126062700/https://www.nationalgrideso.com/document/183631/download"
+   ],
+   "proposed_value": {}
+  },
+  {
+   "gem_unit_id": "G100001006230",
+   "concern_type": "Owner(s)",
+   "question": "Should the owner be Peak Gen Power 18 Limited instead of Peak Gen Power Ltd?",
+   "finding": "The saved connection register names the customer 'PEAK GEN POWER 18 LIMITED' for 'Peak Gen Havant'. GEM has 'Peak Gen Power Ltd'.",
+   "recommendation": "Check Companies House for the exact company that holds the plant and, if it is Peak Gen Power 18 Limited, change the owner to that name.",
+   "note": "Source: the saved copy of the connection register at http://web.archive.org/web/20240126062700/https://www.nationalgrideso.com/document/183631/download, row 'Peak Gen Havant'. I made no change because one register is not a dated, closed transaction.",
+   "refs": [
+    "http://web.archive.org/web/20240126062700/https://www.nationalgrideso.com/document/183631/download"
+   ],
+   "proposed_value": {
+    "Owner(s)": "Peak Gen Power 18 Limited [100%]"
+   }
+  },
+  {
+   "gem_unit_id": "G100001006230",
+   "concern_type": "Turbine/Engine Technology",
+   "question": "Is Havant a set of reciprocating engines, not an ICCC?",
+   "finding": "The Capacity Market Register describes reciprocating engines at the site, and the connection register says oil and advanced gas turbine. Neither says ICCC, which GEM uses.",
+   "recommendation": "Leave as is until the permit is found, then set the technology to internal combustion if engines are confirmed.",
+   "note": "Sources: the register file at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and the connection register at http://web.archive.org/web/20240126062700/https://www.nationalgrideso.com/document/183631/download.",
+   "refs": [
+    "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+    "http://web.archive.org/web/20240126062700/https://www.nationalgrideso.com/document/183631/download"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "Peak Gen Power 18 Limited",
+   "role": "owner",
+   "lookup_result": "Not looked up yet. Raised as a question."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+   "used_for": [
+    "Start year",
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Capacity Market component file."
+  },
+  {
+   "url": "http://web.archive.org/web/20240126062700/https://www.nationalgrideso.com/document/183631/download",
+   "used_for": [
+    "Capacity (MW)",
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Wayback copy of the National Grid connection register, January 2024."
+  },
+  {
+   "url": "https://api.postcodes.io/postcodes/PO91JN",
+   "used_for": [
+    "City"
+   ],
+   "outcome": "verified",
+   "note": "Postcode lookup."
+  },
+  {
+   "url": "https://www.emrdeliverybody.com/CM/Registers.aspx",
+   "used_for": [
+    "Fuel"
+   ],
+   "outcome": "dead",
+   "note": "The old address is dead (404 or gone). Tried: the current address through the fetch ladder, then the Wayback Machine copy listed next in this log."
+  },
+  {
+   "url": "https://www.nationalgrideso.com/document/183631/download",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Live address gone; the Wayback copy of 26 January 2024 is cited."
+  },
+  {
+   "url": "https://web.archive.org/web/20260103114948/https://www.emrdeliverybody.com/CM/Registers.aspx",
+   "used_for": [
+    "Fuel"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy: the address no longer opens, so I read the Wayback Machine copy of 3 January 2026 through the fetch ladder and the link checker. It is the index page of the Capacity Market registers (it lists the register files). It holds no row for this plant, so it does not itself state the value; the value rests on the other sources in this log."
+  }
+ ]
+}

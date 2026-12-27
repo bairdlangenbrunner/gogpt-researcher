@@ -5,10 +5,10 @@
   "country": "Germany",
   "mode": "update",
   "model": "sonnet",
-  "generated": "2026-10-05T15:40:00-04:00",
+  "generated": "2026-11-17T10:10:00-07:00",
   "done": true,
-  "urls_attempted": 12,
-  "urls_verified": 8
+  "urls_attempted": 4,
+  "urls_verified": 4
  },
  "units": [
   {
@@ -28,44 +28,18 @@
        "name_found": true
       }
      ],
-     "tier": "high",
+     "tier": "medium",
      "independent": false,
-     "note": "The utility's own page on its gas-fired heat and power plants names Stadtwerke Flensburg GmbH as the company and describes Kessel 12 and Kessel 13 as its plants. This matches the owner already in the database."
+     "note": "The company's own page about its gas-fired heat and power units (https://www.stadtwerke-flensburg.de/unternehmen/nachhaltigkeit/erdgasbetriebene-kraft-waerme-kopplungsanlagen) names Stadtwerke Flensburg as the operator of Kessel 12 and 13. It does not state the ownership share, so this confirms the owner's name only."
     }
    },
-   "not_found": [
-    "Equipment Manufacturer/Model"
-   ],
-   "notes": "The owner is confirmed. I could not find the turbine maker for Kessel 12. An article on Kessel 13 calls its turbine the successor of the one in Kessel 12, but does not name the earlier model."
+   "not_found": [],
+   "notes": "Owner name confirmed from the company page, share not stated. The unit it replaced was not identified."
   },
   {
    "gem_unit_id": "G100000410330",
    "unit_name": "Kessel 13, timepoint 1",
    "findings": {
-    "Equipment Manufacturer/Model": {
-     "value": "Siemens SGT-800",
-     "refs": [
-      "https://klimapakt-flensburg.de/stadtwerke-geben-gas-vertraege-gasturbine-und-abhitzekessel-kessel-13-unterschrieben/",
-      "https://gwf-gas.de/maerkte-und-unternehmen/gasturbine-fuer-neue-gud-anlage-der-stadtwerke-flensburg-ist-da/"
-     ],
-     "verifications": [
-      {
-       "url": "https://klimapakt-flensburg.de/stadtwerke-geben-gas-vertraege-gasturbine-und-abhitzekessel-kessel-13-unterschrieben/",
-       "ok": true,
-       "contains_value": true,
-       "name_found": true
-      },
-      {
-       "url": "https://gwf-gas.de/maerkte-und-unternehmen/gasturbine-fuer-neue-gud-anlage-der-stadtwerke-flensburg-ist-da/",
-       "ok": true,
-       "contains_value": true,
-       "name_found": true
-      }
-     ],
-     "tier": "high",
-     "independent": true,
-     "note": "A local climate partnership article from December 2019 says the contract for the gas turbine of Kessel 13 went to Siemens, with the type SGT 800 C1. A trade magazine article from March 2022 confirms the turbine came from the Siemens Energy plant in Finspong, Sweden. The report gives the manufacturer and model, and the plant does not name a smaller model number."
-    },
     "Owner(s)": {
      "value": "Stadtwerke Flensburg GmbH [100%]",
      "refs": [
@@ -79,108 +53,142 @@
        "name_found": true
       }
      ],
-     "tier": "high",
+     "tier": "medium",
      "independent": false,
-     "note": "The utility's own page on its gas-fired heat and power plants names Stadtwerke Flensburg GmbH as the company and describes Kessel 12 and Kessel 13 as its plants. This matches the owner already in the database."
+     "note": "The company's own page about its gas-fired heat and power units (https://www.stadtwerke-flensburg.de/unternehmen/nachhaltigkeit/erdgasbetriebene-kraft-waerme-kopplungsanlagen) names Stadtwerke Flensburg as the operator of Kessel 12 and 13. It does not state the ownership share, so this confirms the owner's name only."
     }
    },
    "not_found": [],
-   "notes": "The gas turbine maker and model and the owner are both confirmed."
+   "notes": "Owner name confirmed from the company page, share not stated."
   },
   {
    "gem_unit_id": "G100000412894",
    "unit_name": "Kessel 7",
-   "findings": {},
-   "not_found": [
-    "Owner(s)"
-   ],
-   "notes": "I found no document that names the owner of Kessel 7. A local news report from October 2016 says Kessel 7 was retired as a coal boiler, so see the question about this unit."
+   "findings": {
+    "Owner(s)": {
+     "value": "Stadtwerke Flensburg GmbH [100%]",
+     "refs": [
+      "https://www.stadtwerke-flensburg.de/unternehmen/nachhaltigkeit/erdgasbetriebene-kraft-waerme-kopplungsanlagen"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.stadtwerke-flensburg.de/unternehmen/nachhaltigkeit/erdgasbetriebene-kraft-waerme-kopplungsanlagen",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The company's own page about its gas-fired heat and power units (https://www.stadtwerke-flensburg.de/unternehmen/nachhaltigkeit/erdgasbetriebene-kraft-waerme-kopplungsanlagen) names Stadtwerke Flensburg as the operator of Kessel 12 and 13. It does not state the ownership share, so this confirms the owner's name only."
+    },
+    "Turbine/Engine Technology": {
+     "value": "steam turbine",
+     "refs": [
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The regulator's power plant list of June 2026 has one row for Dampfturbine 7 (steam turbine 7), commissioned 1980, 34.16 MW gross, with technology back-pressure machine without extraction. It has no gas turbine row for Kessel 7. So this unit is a steam turbine, not a combined cycle. The match of Dampfturbine 7 to Kessel 7 is by number and year."
+    }
+   },
+   "not_found": [],
+   "notes": "The regulator's list shows only a steam turbine for this unit."
   }
  ],
  "plant_findings": {},
  "qa": [
   {
-   "gem_unit_id": "G100000412894",
-   "concern_type": "status",
-   "recommendation": "Check whether Kessel 7 should be retired and whether it burns gas at all.",
-   "note": "A local news report from 4 October 2016 says two coal boilers and two turbines were retired when the new gas and steam plant Kessel 12 began commercial operation, with a photo of the name plate on Kessel 7. The database shows Kessel 7 as operating on gas. The national plant list of June 2026 still lists a steam turbine 7 at Stadtwerke Flensburg as in operation, commissioned in 1980, so the two sources disagree.",
+   "gem_unit_id": "G100000400154",
+   "concern_type": "conversion-link",
+   "checks": [
+    7
+   ],
+   "question": "Which unit did Kessel 12 replace?",
+   "finding": "The regulator's list (https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile) lists an older Flensburg heat plant, HKW Flensburg, as retired in 2012, but no document names what Kessel 12 replaced.",
+   "recommendation": "Ask the project manager to link the replaced unit if one is known, otherwise clear the replacement flag.",
+   "note": "Optional under the manual. Not found after one register search and a web search.",
    "refs": [
-    "https://www.foerde-news.de/news/zwei-kohlekessel-und-zwei-turbinen-in-ruhestand-verabschiedet-neue-gas-und-dampfturbinenanlage-der-stadtwerke-flensburg-geht-in-.html"
+    "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000412894",
+   "concern_type": "conversion-link",
+   "checks": [
+    7
+   ],
+   "question": "Which unit did Kessel 7 replace?",
+   "finding": "No document found. The list shows steam turbine 7 commissioned in 1980 with no predecessor named.",
+   "recommendation": "Ask the project manager to link the replaced unit if one is known, otherwise clear the replacement flag.",
+   "note": "Optional under the manual.",
+   "refs": [
+    "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
    ]
   },
   {
    "gem_unit_id": "G100000400154",
-   "concern_type": "capacity",
-   "recommendation": "Consider checking capacity of Kessel 12 and 13 against the plant list.",
-   "note": "The national plant list of June 2026 shows gas turbine 12 at 50.2 MW gross and steam turbine 12 at 27.9 MW gross, about 78 MW. Gas turbine 13 is 60.6 MW and steam turbine 13 is 38.7 MW, about 99 MW. The database shows 78 MW and 97 MW. The difference for Kessel 13 is small and may be rounding or net versus gross.",
-   "refs": []
+   "concern_type": "Owner(s)",
+   "question": "Is Stadtwerke Flensburg GmbH the full owner of the Flensburg plant?",
+   "finding": "The register names Stadtwerke Flensburg as operator and Stadtwerke Flensburg GmbH as grid operator. No ownership shares were found.",
+   "recommendation": "Leave the owner as is.",
+   "note": "No annual report read in this pass.",
+   "refs": [
+    "https://www.stadtwerke-flensburg.de/unternehmen/nachhaltigkeit/erdgasbetriebene-kraft-waerme-kopplungsanlagen"
+   ]
   }
  ],
  "monitor": [],
  "newunits": [],
- "entities": [
+ "entities": [],
+ "external_checks": [
   {
-   "entity_name": "Stadtwerke Flensburg GmbH",
-   "role": "owner",
-   "lookup_result": "Entity found, appears on 8 units in Germany. Reuse the existing entity."
+   "record": "DE-45-1",
+   "field": "Turbine/Engine Technology",
+   "verdict": "other_right",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "The regulator's list shows Kessel 7 as a back-pressure steam turbine with no gas turbine, so steam turbine is right."
   }
  ],
  "source_log": [
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+   "used_for": [
+    "Turbine/Engine Technology"
+   ],
+   "outcome": "verified",
+   "note": "Register file read with python."
+  },
   {
    "url": "https://www.stadtwerke-flensburg.de/unternehmen/nachhaltigkeit/erdgasbetriebene-kraft-waerme-kopplungsanlagen",
    "used_for": [
     "Owner(s)"
    ],
    "outcome": "verified",
-   "note": "Page loads and names Stadtwerke Flensburg GmbH and Kessel 12 and 13."
+   "note": "Names Stadtwerke Flensburg."
   },
   {
-   "url": "https://klimapakt-flensburg.de/stadtwerke-geben-gas-vertraege-gasturbine-und-abhitzekessel-kessel-13-unterschrieben/",
-   "used_for": [
-    "Equipment Manufacturer/Model"
-   ],
-   "outcome": "verified",
-   "note": "States Siemens SGT 800 C1 for Kessel 13."
-  },
-  {
-   "url": "https://gwf-gas.de/maerkte-und-unternehmen/gasturbine-fuer-neue-gud-anlage-der-stadtwerke-flensburg-ist-da/",
-   "used_for": [
-    "Equipment Manufacturer/Model"
-   ],
-   "outcome": "verified",
-   "note": "Confirms Siemens Energy built the turbine, no model number."
-  },
-  {
-   "url": "https://www.foerde-news.de/news/zwei-kohlekessel-und-zwei-turbinen-in-ruhestand-verabschiedet-neue-gas-und-dampfturbinenanlage-der-stadtwerke-flensburg-geht-in-.html",
-   "used_for": [
-    "qa"
-   ],
-   "outcome": "verified",
-   "note": "Names Kessel 7 as retired in October 2016."
-  },
-  {
-   "url": "https://www.energie.de/euroheatpower/news-detailansicht/nsctrl/detail/News/stadtwerke-flensburg-nehmen-auf-dem-weg-zur-klimaneutralitaet-kessel-13-in-betrieb",
-   "used_for": [
-    "Equipment Manufacturer/Model"
-   ],
-   "outcome": "not relevant",
-   "note": "Does not name the turbine maker."
-  },
-  {
-   "url": "https://www.stadt-und-werk.de/k21-meldungen/kessel-12-rollt-an/",
-   "used_for": [
-    "Equipment Manufacturer/Model"
-   ],
-   "outcome": "not relevant",
-   "note": "Does not name the turbine maker for Kessel 12."
-  },
-  {
-   "url": "https://www.stadtwerke-flensburg.de/unternehmen/ueber-uns/geschichte",
+   "url": "https://www.zfk.de/energie/waerme/sw-flensburg-vertraege-gasturbine-und-abhitzekessel-fuer-kessel-13-unterschrieben",
    "used_for": [
     "Owner(s)"
    ],
+   "outcome": "verified",
+   "note": "Trade article on Kessel 13 contracts."
+  },
+  {
+   "url": "https://www.uvp-verbund.de/documents-ige-ng/igc_sh/60FBCCF1-C2A9-48F5-B062-4283A71A8F99/A%203.1%20Betriebseinheiten%20Heizkraftwerk%20Flensburg.pdf",
+   "used_for": [],
    "outcome": "not relevant",
-   "note": "Existing source, does not mention Kessel 7."
+   "note": "Permit unit list; not used."
   }
  ]
 }

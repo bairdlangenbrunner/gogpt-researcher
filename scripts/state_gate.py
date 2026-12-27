@@ -201,7 +201,17 @@ Hard gates (any failure exits 1)
               plant name, or an `ids_followup` entry in coverage.json with
               decision add, below_threshold, out_of_scope or already_in_gem
               and evidence text. Update mode, US states only.
-  dedup       every new plant has a current entry in <batch>/dedup.json,
+  external_followup
+              every lead from a comparison with another database
+              (external_compare.py; copied into briefs/_index.json as
+              external_followup by build_state_brief.py --external) needs an
+              answer: a staged record naming its record ID or plant name (for
+              units missing at a GEM plant, a newunits record on that plant), or
+              an `external_followup` entry in coverage.json keyed by the lead ID
+              with decision add, already_in_gem (with gem_plant_id),
+              below_threshold, out_of_scope or not_found and evidence text.
+              Skipped when the briefs were built without --external.
+  dedup      every new plant has a current entry in <batch>/dedup.json,
               written by dedup_check.py (Discovery SOP §5): the unfiltered
               export searched by name and by county or distance, gem.wiki
               searched by name, the batch's other records compared. An entry
@@ -245,6 +255,13 @@ Advisory gates (reported, never fail the run)
                 period_note), and a source that loaded (Baird 2026-11-02;
                 schema_constants.MILESTONE_PERIODS). To become hard once the
                 sweep prompt writes milestones.
+  grid-register-only  a new plant not yet built whose every source, apart
+                from a map link, is the GB transmission entry capacity register
+                (NESO). A register row shows a grid agreement, not a project;
+                in the UK it is a watch item until another document names the
+                project (Dan O'Beirne 2026-12-23, after Nursling, Protos, Didcot
+                and Severn Road; UK scope note). Only GB register addresses
+                match, so no other scope is affected.
   lead-only     a cited link in updates, newunits or newplants on a lead site
                 (build_review_package.LEAD_ONLY: cleanview.co,
                 interconnection.fyi, gridstatus.io, GridInfo, Wikipedia, the
@@ -325,7 +342,7 @@ from assemble_state import (  # noqa: E402
     resolve_csv, ws)
 from schema_constants import LOCATION_METHODS, MILESTONE_PERIODS, STATUSES_IN_DEVELOPMENT  # noqa: E402
 from build_review_package import (  # noqa: E402
-    URL_RE, additive_errors, is_lead_only, load_lanes, ref_col_for, validate)
+    URL_RE, additive_errors, capacity_pointer_text, is_lead_only, load_lanes, ref_col_for, validate)
 from schema_constants import (  # noqa: E402
     ADDITIVE_TEXT_COLUMNS, CAPACITY_THRESHOLD_EU_UK_MW, CAPACITY_THRESHOLD_MW,
     EU_UK_COUNTRIES, EVIDENCE_KEY, IDENTITY_COLUMNS, INLINE_SOURCE_COLUMNS,
@@ -438,10 +455,13 @@ def gate_coverage(batch, index):
 
 
 def saved_copy_cited(shard, url):
-    """True when the shard cites a Wayback snapshot of this address as verified."""
+    """True when the shard records a Wayback snapshot of this address as read:
+    verified when it shows the value, "not relevant" when it was opened and
+    holds no value (a portal front page, a parked domain), with a note saying
+    what it shows. Labelling an empty copy "verified" to pass is never right."""
     path = url.split("://", 1)[-1]
     path = path[4:] if path.startswith("www.") else path   # Wayback may hold the bare host
-    return any(isinstance(x, dict) and x.get("outcome") == "verified"
+    return any(isinstance(x, dict) and x.get("outcome") in ("verified", "not relevant")
                and "web.archive.org/web/" in (x.get("url") or "") and path in x["url"]
                for x in shard.get("source_log") or [])
 
@@ -495,7 +515,9 @@ def gate_access(batch):
                     out.append((where, f"dead, but saved copies exist ({len(arch['snapshots'])}); "
                                        f"the newest is {arch['snapshots'][-1]}. Read them. If one shows the value, "
                                        "add it to source_log as verified with its web.archive.org "
-                                       "address, and say in this entry's note what you tried"))
+                                       "address; if none does, add the newest one read as not relevant "
+                                       "with a note saying what it shows; and say in this entry's note "
+                                       "what you tried"))
     info.append(f"pages given up on: {gave_up}; retried and still failing: {still}")
     return out, info
 
@@ -1572,6 +1594,23 @@ def gate_monitor_fields(lanes):
     return out
 
 
+def gate_capacity_pointer(lanes):
+    """Advisory (Dan O'Beirne, 2026-11-17): a new plant or new unit whose electrical capacity is
+    blank, with no capacity_pointer telling the reviewer where in the sources the heat input,
+    engine count, engine model or per-engine rating sits."""
+    out = []
+    for lane, rid, rec in iter_records(lanes, ("newplants", "newunits")):
+        units = rec.get("units") if lane == "newplants" else [rec]
+        for u in units or []:
+            if ws((u.get("fields") or {}).get("Capacity (MW)")):
+                continue
+            if capacity_pointer_text(u) or capacity_pointer_text(rec):
+                continue
+            out.append((rid, f"unit {u.get('unit_name') or '?'}: capacity blank and no capacity_pointer "
+                             "(list where the sources give heat input, engine count, engine model or rating)"))
+    return out
+
+
 def scope_threshold_mw(index):
     """The add threshold for the batch's country: 20 MW in the EU and UK, 50
     elsewhere (schema_constants)."""
@@ -1827,6 +1866,31 @@ def gate_timeline(batch, index, lanes, vpath=None, allow_stale=False, applied=No
     return out, info
 
 
+GB_GRID_REGISTER_RE = re.compile(r"api\.neso\.energy/.*tec-register|neso\.energy/data-portal/transmission-entry-capacity", re.I)
+BUILT_STATUSES = {"operating", "mothballed", "retired"}
+
+
+def gate_grid_register_only(lanes):
+    """A new plant not yet built that rests on the GB transmission register alone."""
+    out = []
+    for i, rec in enumerate(lanes.get("newplants") or []):
+        urls = set(ref_urls(rec))
+        for u in rec.get("units") or []:
+            urls |= set(ref_urls(u))
+        urls = {u for u in urls if "google.com/maps" not in u}
+        if not urls or not all(GB_GRID_REGISTER_RE.search(u) for u in urls):
+            continue
+        statuses = {str((u.get("fields") or {}).get("Status", "")).strip().lower()
+                    for u in rec.get("units") or []}
+        if statuses and statuses <= BUILT_STATUSES:
+            continue
+        out.append((rid_of(rec, "newplants", i),
+                    f"{rec.get('plant_name', '')}: every source is the GB transmission register, which "
+                    "shows a grid agreement, not a project; find a planning record, permit, developer "
+                    "page or news report, or make it a watch item"))
+    return out
+
+
 def gate_lead_only(lanes):
     import miso_queue
     out = []
@@ -1992,6 +2056,11 @@ def gate_source_coverage(batch, index, coverage_dir=None, strict_proof=False):
         wanted = json.loads(lp.read_text(encoding="utf-8"))
     except (ValueError, OSError) as e:
         return [(lp.name, f"the source list does not parse: {e}")], []
+    # the country's capacity auction results (capacity_auctions.py, copied into the index by
+    # build_state_brief.py) are a source to search too, unless the scope list already names it
+    auction = (index.get("capacity_auctions") or {}).get("source")
+    if auction and auction.get("id") not in {w.get("id") for w in wanted}:
+        wanted = list(wanted) + [auction]
     entries, _, err = load_coverage_file(batch)
     if entries is None:
         return [("coverage.json", err)], [f"sources to search: {len(wanted)}"]
@@ -2477,6 +2546,54 @@ def gate_ids_followup(index, lanes, batch, ids_file=None, applied=None):
     return out, info
 
 
+EXTERNAL_DECISIONS = DECISIONS + ("not_found",)
+
+
+def gate_external_followup(index, lanes, batch, applied=None):
+    """Every lead from a comparison with another database (external_compare.py, copied into the
+    index as external_followup by build_state_brief.py --external) needs an answer: a staged
+    record naming its record ID or plant name (for units missing at a GEM plant, a newunits record
+    on that plant), or an `external_followup` entry in coverage.json keyed by the lead ID."""
+    out, info = [], []
+    leads = index.get("external_followup")
+    if leads is None:
+        return out, ["skipped: the briefs were not built with --external"]
+    if narrow_focus(index):
+        return out, [f"skipped: narrow batch ({narrow_focus(index)}); the full batch answers the comparison leads"]
+    lanes = dict(lanes or {})
+    if applied:
+        lanes["applied"] = list(applied)
+    texts = [json.dumps(rec, ensure_ascii=False).lower() for _, _, rec in iter_records(lanes)]
+    unit_plants = {ws(rec.get("gem_plant_id") or rec.get("gem_location_id"))
+                   for lane, _, rec in iter_records(lanes) if lane == "newunits"}
+    p = Path(batch) / "coverage.json"
+    try:
+        cov = json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
+    except (ValueError, OSError):
+        cov = {}
+    answers = cov.get("external_followup") if isinstance(cov, dict) else None
+    answers = answers if isinstance(answers, dict) else {}
+    for d in leads:
+        lid, name = ws(d.get("lead_id")), ws(d.get("name")).lower()
+        recs = [ws(r).lower() for r in d.get("records") or [] if ws(r)]
+        if d.get("kind") == "missing_unit" and ws(d.get("gem_plant_id")) in unit_plants:
+            continue
+        if any(any(r in t for r in recs) or (name and f'"{name}"' in t) for t in texts):
+            continue
+        a = answers.get(lid) or {}
+        dec = ws(a.get("decision")).lower()
+        label = f"{lid} {d.get('name')} ({d.get('capacity_mw')} MW, {d.get('status') or 'status not given'})"
+        if dec not in EXTERNAL_DECISIONS:
+            out.append((lid, f"{label} has no staged record and no answer: stage it, or record a decision "
+                             f"in coverage.json external_followup ({', '.join(EXTERNAL_DECISIONS)}) with evidence"))
+        elif not ws(a.get("evidence")):
+            out.append((lid, f"{label}: decision {dec} has no evidence text"))
+        elif dec == "already_in_gem" and not ws(a.get("gem_plant_id")):
+            out.append((lid, f"{label}: already_in_gem needs the gem_plant_id it sits under"))
+    info.append(f"comparison leads: {len(leads)}")
+    return out, info
+
+
 def gate_dedup(lanes, batch):
     out = []
     recs = [(rid_of(r, "newplants", i), r) for i, r in enumerate(lanes.get("newplants") or [])]
@@ -2788,9 +2905,12 @@ def run(args):
     add("timeline", True, tl, info=tl_info)
     idf, idf_info = gate_ids_followup(index, lanes, batch, applied=applied)
     add("ids_followup", True, idf, info=idf_info)
+    exf, exf_info = gate_external_followup(index, lanes, batch, applied=applied)
+    add("external_followup", True, exf, info=exf_info)
     dc, dc_info = gate_data_centers(index, lanes, batch, applied=applied)
     add("data-centers", True, dc, info=dc_info)
     add("lead-only", False, gate_lead_only(lanes))
+    add("grid-register-only", False, gate_grid_register_only(lanes))
     cov_entries, _, _ = load_coverage_file(batch)
     add("chase", True, gate_chase(lanes, cov_entries) + gate_chase_memos(batch))
     sc, sc_info = gate_source_coverage(batch, index, strict_proof=proof_strict(lanes_meta, args.strict_proof))
@@ -2831,6 +2951,7 @@ def run(args):
     add("backup-captive", True, gate_backup_captive(lanes))
     add("miso-queue", True, gate_miso_queue(lanes))
     add("monitor-fields", False, gate_monitor_fields(lanes))
+    add("capacity-pointer", False, gate_capacity_pointer(lanes))
     add("watch-case", False, gate_watch_case(lanes, index))
     strict_l = local_records_strict(lanes_meta, args.strict_local_records)
     add("local-records", strict_l, gate_local_records(lanes, batch),

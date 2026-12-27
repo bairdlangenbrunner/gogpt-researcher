@@ -5,24 +5,24 @@
   "country": "Germany",
   "mode": "update",
   "model": "sonnet",
-  "generated": "2026-10-05T15:35:12-04:00",
+  "generated": "2026-11-17T12:00:00-05:00",
   "done": true,
-  "urls_attempted": 2,
-  "urls_verified": 1
+  "urls_attempted": 4,
+  "urls_verified": 2
  },
  "units": [
   {
    "gem_unit_id": "G100000410323",
    "unit_name": "ICCC",
    "findings": {
-    "City": {
-     "value": "Cottbus",
+    "Status": {
+     "value": "operating",
      "refs": [
-      "https://www.stadtwerke-cottbus.de/de/privatkunden/themen/unternehmen/standort/artikel-anfahrt-heizkraftwerk-cottbus.html"
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
      ],
      "verifications": [
       {
-       "url": "https://www.stadtwerke-cottbus.de/de/privatkunden/themen/unternehmen/standort/artikel-anfahrt-heizkraftwerk-cottbus.html",
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
        "ok": true,
        "contains_value": true,
        "name_found": true
@@ -30,28 +30,26 @@
      ],
      "tier": "high",
      "independent": false,
-     "note": "The Stadtwerke Cottbus page on how to reach the power plant gives the address Werner-von-Siemens-Strasse 16, 03052 Cottbus. So the city is Cottbus."
+     "note": "The Bundesnetzagentur power plant list, edition of June 2026, was read from the downloaded Excel file at https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile. The row for Stadtwerke Cottbus GmbH, named BHKW-Anlage, shows status in operation, commissioned 2022, 53.481 MW net, internal combustion engines, with heat extraction. GEM already says operating, so nothing changes."
     }
    },
    "not_found": [
-    "Latitude",
-    "Longitude",
-    "Location accuracy"
+    "Status Detail"
    ],
-   "notes": "I found an address but no document that states coordinates. The address points to a spot about 2 kilometers east of GEM's coordinates, so I raised a question."
+   "notes": "Status confirmed from the regulator's list. Location is reported once at plant level. No capacity tender award names this plant: the results page I could read lists awards mostly to LEAG and RWE, and I found no Cottbus entry in the press material."
   },
   {
    "gem_unit_id": "G100001027841",
    "unit_name": "ST1",
    "findings": {
-    "City": {
-     "value": "Cottbus",
+    "Status": {
+     "value": "operating",
      "refs": [
-      "https://www.stadtwerke-cottbus.de/de/privatkunden/themen/unternehmen/standort/artikel-anfahrt-heizkraftwerk-cottbus.html"
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
      ],
      "verifications": [
       {
-       "url": "https://www.stadtwerke-cottbus.de/de/privatkunden/themen/unternehmen/standort/artikel-anfahrt-heizkraftwerk-cottbus.html",
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
        "ok": true,
        "contains_value": true,
        "name_found": true
@@ -59,48 +57,106 @@
      ],
      "tier": "high",
      "independent": false,
-     "note": "The Stadtwerke Cottbus page on how to reach the power plant gives the address Werner-von-Siemens-Strasse 16, 03052 Cottbus. So the city is Cottbus."
+     "note": "The Bundesnetzagentur power plant list, edition of June 2026, was read from the downloaded Excel file at https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile. The row for Stadtwerke Cottbus GmbH, named Mittel-Niederdruckdampfturbine, shows status in operation, commissioned 1999, 45 MW net, steam turbine with extraction. GEM already says operating, so nothing changes."
     }
    },
    "not_found": [
-    "Latitude",
-    "Longitude",
-    "Location accuracy"
+    "Status Detail"
    ],
-   "notes": "Same as the other unit at this plant."
+   "notes": "Status confirmed from the regulator's list. Location is reported once at plant level. No capacity tender award names this plant: the results page I could read lists awards mostly to LEAG and RWE, and I found no Cottbus entry in the press material."
   }
  ],
- "plant_findings": {},
- "qa": [
-  {
-   "gem_unit_id": "G100000410323",
-   "concern_type": "other",
-   "recommendation": "Check the plant coordinates on a map and move them if confirmed.",
-   "note": "GEM shows 51.7627400, 14.3453979 as approximate. The plant address is Werner-von-Siemens-Strasse 16 in Cottbus, in the Sandow district. A map search of that street puts it near longitude 14.37 to 14.39, and the German Wikipedia article on the plant gives 51.7603, 14.3699. Both are about 2 kilometers east of GEM's point. Wikipedia is a lead only. No official document I found states coordinates. I did not change the location.",
+ "plant_findings": {
+  "Latitude": {
+   "value": "51.76028",
    "refs": [
-    "https://www.stadtwerke-cottbus.de/de/privatkunden/themen/unternehmen/standort/artikel-anfahrt-heizkraftwerk-cottbus.html"
-   ]
+    "https://www.google.com/maps/search/?api=1&query=51.76028,14.36980"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=51.76028,14.36980",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "The plant was found by name in OpenStreetMap search, which places Heizkraftwerk Cottbus as an industrial site at 51.76028, 14.36980. A satellite picture at that point shows a power station with stacks, a boiler and turbine buildings, coal-era rail sidings and a large solar field next to it. GEM's old point 51.76274, 14.34540 falls in an apartment district with no plant. The imagery date is unknown. The move is about 1.7 kilometres."
+  },
+  "Longitude": {
+   "value": "14.36980",
+   "refs": [
+    "https://www.google.com/maps/search/?api=1&query=51.76028,14.36980"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=51.76028,14.36980",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "Same point as the latitude: the plant footprint is visible in satellite imagery at 51.76028, 14.36980."
+  },
+  "Location accuracy": {
+   "value": "exact",
+   "refs": [
+    "https://www.google.com/maps/search/?api=1&query=51.76028,14.36980"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=51.76028,14.36980",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "The plant footprint is seen in satellite imagery at this point, so the accuracy is exact by the imagery route."
   }
- ],
+ },
+ "qa": [],
  "monitor": [],
  "newunits": [],
  "entities": [],
  "source_log": [
   {
-   "url": "https://www.stadtwerke-cottbus.de/de/privatkunden/themen/unternehmen/standort/artikel-anfahrt-heizkraftwerk-cottbus.html",
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
    "used_for": [
-    "City"
+    "Status"
    ],
    "outcome": "verified",
-   "note": "Official Stadtwerke Cottbus page with the plant address."
+   "note": "Excel file read; both Cottbus rows found."
   },
   {
-   "url": "https://de.wikipedia.org/wiki/Heizkraftwerk_Cottbus",
+   "url": "https://ted.europa.eu/en/notice/36238-2026/pdf",
    "used_for": [
     "Latitude"
    ],
-   "outcome": "not relevant",
-   "note": "Lead only. Gives coordinates of 51.7603, 14.3699. The verifier did not match the GEM longitude, which is the point of the question."
+   "outcome": "failed",
+   "note": "A search result said this European tender notice gives the address Werner-von-Siemens-Strasse 16, Cottbus. The verifier got HTTP 429 and the Wayback lookup was also refused, so it is not cited."
+  },
+  {
+   "url": "https://heizkraftwerk-cottbus.de/heizkraftwerk-morgen/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "blocked",
+   "note": "Existing source. Fetch returned status 0 on curl, impersonation and the verifier, and the Wayback lookup was unavailable. Not dropped; retry later."
   }
- ]
+ ],
+ "location": {
+  "method": "imagery",
+  "location_route": "A name search placed the plant, and the satellite picture at that point shows the plant's stacks and buildings.",
+  "moved_m": 1700,
+  "control_points": [],
+  "fit_m": null,
+  "image": "work/sweep_germany/maps/L100000101891_2.png",
+  "needs_review": false,
+  "review_note": ""
+ }
 }

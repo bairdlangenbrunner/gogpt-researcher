@@ -1,0 +1,88 @@
+{
+ "meta": {
+  "plant_id": "L100000407944",
+  "plant_name": "Buchmann Karton Paper Mill power station",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-17T09:58:45-07:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 0
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000410781",
+   "unit_name": "KWK Anlage",
+   "findings": {},
+   "not_found": [
+    "Turbine/Engine Technology",
+    "Start year",
+    "Latitude",
+    "Longitude",
+    "Location accuracy"
+   ],
+   "notes": "I found no document that gives the start year or the turbine type for this plant. A trade article places the mill at Annweiler-Sarnstall but gives no street address."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000410781",
+   "concern_type": "location",
+   "question": "Where exactly is the Buchmann Karton power plant in Annweiler?",
+   "finding": "A trade article puts the mill in the Sarnstall district of Annweiler. I found no street address or coordinates in a primary document, and I did not complete a satellite check.",
+   "recommendation": "Leave the point as approximate and have a person look up the mill's address on the company website, then check it in satellite view.",
+   "note": "A Siemens Energy press release about a paper mill gas turbine plant did not name Buchmann on the page, so it is not used.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "external_checks": [
+  {
+   "record": "DE-3-1",
+   "field": "Start year",
+   "verdict": "not_settled",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "No document found for the 1976 or the 2010 start; a 2013 trade article describes a rebuild of the power system, which could explain two dates."
+  },
+  {
+   "record": "DE-3-1",
+   "field": "Turbine/Engine Technology",
+   "verdict": "not_settled",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "No page naming Buchmann states the turbine setup."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.reinstein-energy.de/downloads/referenzen/referenz_09_kl.pdf",
+   "used_for": [
+    "Start year",
+    "Turbine/Engine Technology"
+   ],
+   "outcome": "failed",
+   "note": "Existing link. The verifier run stalled over five minutes and was stopped, so it is not a verdict on the document."
+  },
+  {
+   "url": "https://www.euwid-paper.com/news/companies/rebuild-at-buchmann-to-improve-energy-efficiency-130814/",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "not relevant",
+   "note": "Names Buchmann, but not Annweiler and gives no turbine or start year."
+  },
+  {
+   "url": "https://www.siemens-energy.com/de/de/home/press-releases/holistic-energy-concept-increases-efficiency-of-paper-mills-in-germany.html",
+   "used_for": [
+    "Turbine/Engine Technology"
+   ],
+   "outcome": "not relevant",
+   "note": "Does not name Buchmann."
+  }
+ ]
+}

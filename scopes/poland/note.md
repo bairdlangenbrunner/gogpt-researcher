@@ -51,6 +51,7 @@ Scope: 60 unit rows across 45 plants in the pull of 2026-10-29 at 14:51 Eastern.
 
 - Polish plant names carry diacritics (Ł, ą, ę, ó, ś, ź, ż, ń). Match names with and without them.
 - Capacity auction MW are obligation (de-rated) MW, not nameplate. Never stage them as capacity; use them only to find a project and its year.
+- What a capacity contract means for GEM's status in Poland is not yet agreed with the GOGPT leads (docs/reference/capacity_auctions.md); until it is, a contract goes in Status Detail and the status follows the usual ladder.
 - PSE connection list MW are connection capacity. Cite them for capacity only when no nameplate figure exists, and say so in the note.
 - Polish numbers use a comma for decimals and a space for thousands (`518,370 MW` is 518.37 MW).
 - `kobize.pl` has a bad security certificate; `fetch.py` handles it.

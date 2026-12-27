@@ -1,0 +1,424 @@
+{
+ "meta": {
+  "plant_id": "L100000400773",
+  "plant_name": "Peterhead power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T21:02:10-05:00",
+  "done": true,
+  "urls_attempted": 8,
+  "urls_verified": 8
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400773",
+   "unit_name": "1",
+   "findings": {
+    "CHP": {
+     "value": "no",
+     "refs": [
+      "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This is the answer to the database's check that the combined heat and power value has no source.\n\nWhere to find it:\n- Open the 2026 edition of the government's Digest of UK Energy Statistics table 5.11 workbook at https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx and go to the sheet named '5.11 Full list'. The row for company 'SSE Group', site 'Peterhead', type 'Fossil Fuel', technology 'CCGT', has the CHP column set to 'No', installed capacity 1180 MW, grid reference NK 127 430 and year commissioned 1980. \n- The value 'no' matches what the database already holds. The row covers the whole station, which is the same site and the same 1,180 MW."
+    },
+    "Planned retire": {
+     "value": "2040",
+     "refs": [
+      "https://www.ssethermal.com/media/cb1ddp5y/peterhead-low-carbon-power-station-additional-information-report.pdf",
+      "https://www.thenational.scot/news/25291815.plans-keep-peterhead-gas-plant-open-blow-hole-targets/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.ssethermal.com/media/cb1ddp5y/peterhead-low-carbon-power-station-additional-information-report.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.thenational.scot/news/25291815.plans-keep-peterhead-gas-plant-open-blow-hole-targets/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The retirement year of 2040 is still the planning figure, but it is a worst case and not a firm date.\n\nWhere to find it:\n- Open the SSE Thermal additional information report at https://www.ssethermal.com/media/cb1ddp5y/peterhead-low-carbon-power-station-additional-information-report.pdf and read the summary of the assessment. It says it includes 'a worst case scenario of the existing station remaining operational until 2040'.\n- A local news article at https://www.thenational.scot/news/25291815.plans-keep-peterhead-gas-plant-open-blow-hole-targets/ quotes the same environmental document: the old plant is 'expected' to stay open with its 'existing total capacity available up to 2040'. It also says SSE expects the station to run until the mid-2030s and calls 2040 the worst case.\n- So 2040 holds as the latest planned date. The human adds nothing new to the scheduled events unless the team wants a mid-2030s entry."
+    },
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+      "https://www.ssethermal.com/flexible-generation/operational/peterhead/"
+     ],
+     "verifications": [
+      {
+       "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.ssethermal.com/flexible-generation/operational/peterhead/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "This gives a live source for the operating status, because the old SSE page address no longer opens.\n\nWhere to find it:\n- The workbook at https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx, sheet '5.11 Full list', lists Peterhead as a station operational at the end of May 2026 (the sheet title says so), 1180 MW, CCGT.\n- The SSE Thermal page at https://www.ssethermal.com/flexible-generation/operational/peterhead/ says 'Our 1,180MW Peterhead Power Station is a flexible gas-fired plant'.\n- Status is unchanged, so this is not a status change."
+    }
+   },
+   "not_found": [
+    "Latest Activity",
+    "Status Detail"
+   ],
+   "notes": "Unit 1 is the operating combined cycle block. The Capacity Market register file of 16 December 2026 (https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv) lists Peterhead only for the 2017 to 2018 one year ahead auction, rows PEH117 and PEHE02. No current agreement was found, so nothing is added to Status Detail. The old start year link could not be replaced: the government workbook gives 1980 as the year commissioned, the SSE page says the plant was repowered in the 2000s, and the existing value of 2000 was left alone."
+  },
+  {
+   "gem_unit_id": "G100000406363",
+   "unit_name": "2",
+   "findings": {
+    "CHP": {
+     "value": "no",
+     "refs": [
+      "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "This answers the database's check that the combined heat and power value has no source.\n\nWhere to find it:\n- Open the 2026 edition of the government's Digest of UK Energy Statistics table 5.11 workbook at https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx and go to the sheet named '5.11 Full list'. The row for company 'SSE Group', site 'Peterhead', type 'Fossil Fuel', technology 'CCGT', has the CHP column set to 'No', installed capacity 1180 MW, grid reference NK 127 430 and year commissioned 1980. \n- The row is for the whole station and does not name unit 2, because the workbook lists operating stations only. It says the station is not combined heat and power, so the value 'no' is implied for this unit and is not stated for it."
+    },
+    "Status Detail": {
+     "value": "March 2010: SSE released most of the grid connection rights at Peterhead, which limited the site to 1,180 MW. This is the step that left the 660 MW second unit without a grid connection. The unit has stayed out of service since. Source: https://www.sse.com/news-and-views/2013/03/review-of-thermal-generation-operations/",
+     "refs": [
+      "https://www.sse.com/news-and-views/2013/03/review-of-thermal-generation-operations/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.sse.com/news-and-views/2013/03/review-of-thermal-generation-operations/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "This dates the undated mothballed step. The date is an inference and the source does not use the word mothballed.\n\nWhere to find it:\n- Open the SSE news release of 21 March 2013 at https://www.sse.com/news-and-views/2013/03/review-of-thermal-generation-operations/. The paragraph under 'Peterhead, Aberdeenshire (gas-fired)' says the station 'technically has an installed capacity of 1,840MW' and that 'SSE took the decision in March 2010 to release TEC at Peterhead, effectively constraining the available generation capacity of the site to 1,180MW'. 1,840 minus 1,180 is 660 MW, the size of unit 2.\n- A web search also found accounts that the unit was closed in 2010, but no second page was opened that says so.\n- The human should add this line at the top of Status Detail. Do not add a retired year while the unit stays mothballed.",
+     "milestones": [
+      {
+       "status": "mothballed",
+       "year": 2010,
+       "period": "March",
+       "sources": [
+        "https://www.sse.com/news-and-views/2013/03/review-of-thermal-generation-operations/"
+       ],
+       "note": "SSE decided in March 2010 to release grid capacity at Peterhead, taking the site from 1,840 MW to 1,180 MW"
+      }
+     ]
+    },
+    "Status": {
+     "value": "mothballed",
+     "refs": [
+      "https://www.sse.com/news-and-views/2013/03/review-of-thermal-generation-operations/",
+      "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.sse.com/news-and-views/2013/03/review-of-thermal-generation-operations/",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      },
+      {
+       "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Nothing shows unit 2 back in service or retired, so the status stays mothballed. This is not a change.\n\nWhere to find it:\n- The 2013 SSE release at https://www.sse.com/news-and-views/2013/03/review-of-thermal-generation-operations/ gives the 1,840 MW installed and 1,180 MW usable split.\n- The 2026 government workbook at https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx lists Peterhead at 1180 MW only, which fits a unit 2 that is not operating.\n- Neither page uses the word mothballed, so this is implied."
+    }
+   },
+   "not_found": [
+    "Retired year",
+    "Latest Activity"
+   ],
+   "notes": "I found no document that says unit 2 returned to service or was formally retired. The SSE Thermal station page at https://www.ssethermal.com/flexible-generation/operational/peterhead/ lists only 1,180 MW. A second independent publisher for the status was not found, and none is needed because the status does not change."
+  },
+  {
+   "gem_unit_id": "G100000409410",
+   "unit_name": "5",
+   "findings": {
+    "Status": {
+     "value": "pre-construction",
+     "refs": [
+      "https://energyconsents.scot/ApplicationDetails.aspx?cr=ECU00003433",
+      "https://carbonherald.com/scotland-approves-910-mw-peterhead-carbon-capture-power-station/"
+     ],
+     "verifications": [
+      {
+       "url": "https://energyconsents.scot/ApplicationDetails.aspx?cr=ECU00003433",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://carbonherald.com/scotland-approves-910-mw-peterhead-carbon-capture-power-station/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "The status stays pre-construction. The Scottish Ministers have now consented the plant, but a consent only allows construction.\n\nWhere to find it:\n- The Scottish Government Energy Consents Unit case page at https://energyconsents.scot/ApplicationDetails.aspx?cr=ECU00003433 shows Application Outcome 'Consented', application received 18 Feb 2022 and determined 27 Oct 2026, ECU Reference ECU00003433.\n- A Carbon Herald article of 17 November 2026 at https://carbonherald.com/scotland-approves-910-mw-peterhead-carbon-capture-power-station/ reports the approval of the 910 MW plant.\n- No source shows work started on site, and SSE says a final investment decision depends on the Acorn carbon storage network.",
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2022,
+       "period": "February",
+       "sources": [
+        "https://energyconsents.scot/ApplicationDetails.aspx?cr=ECU00003433"
+       ],
+       "note": "the section 36 consent application was received by the Energy Consents Unit on 18 February 2022"
+      }
+     ]
+    },
+    "Capacity (MW)": {
+     "value": "910.0",
+     "refs": [
+      "https://energyconsents.scot/ApplicationDetails.aspx?cr=ECU00003433"
+     ],
+     "verifications": [
+      {
+       "url": "https://energyconsents.scot/ApplicationDetails.aspx?cr=ECU00003433",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This replaces the dead news link for capacity.\n\nWhere to find it:\n- On the case page at https://energyconsents.scot/ApplicationDetails.aspx?cr=ECU00003433, the Application Description says a 'low carbon Combined Cycle Gas Turbine generating station with a capacity of up to 910 megawatts electrical output'. The field 'Max Total MW Of Development Applied For' reads 910."
+    },
+    "Turbine/Engine Technology": {
+     "value": "combined cycle",
+     "refs": [
+      "https://energyconsents.scot/ApplicationDetails.aspx?cr=ECU00003433"
+     ],
+     "verifications": [
+      {
+       "url": "https://energyconsents.scot/ApplicationDetails.aspx?cr=ECU00003433",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The case page at https://energyconsents.scot/ApplicationDetails.aspx?cr=ECU00003433 describes a 'low carbon Combined Cycle Gas Turbine generating station'."
+    },
+    "Equipment Manufacturer/Model": {
+     "value": "Mitsubishi Power: M701JAC",
+     "refs": [
+      "https://www.mhi.com/news/22083001.html"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.mhi.com/news/22083001.html",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Mitsubishi Heavy Industries news release at https://www.mhi.com/news/22083001.html names Peterhead and the M701JAC gas turbine. The page loaded and both words were found."
+    },
+    "Status Detail": {
+     "value": "27 October 2026: the Scottish Ministers granted consent for the 910 MW Peterhead low carbon combined cycle plant with carbon capture. The application had been received on 18 February 2022. Sources: https://energyconsents.scot/ApplicationDetails.aspx?cr=ECU00003433 and https://carbonherald.com/scotland-approves-910-mw-peterhead-carbon-capture-power-station/",
+     "refs": [
+      "https://energyconsents.scot/ApplicationDetails.aspx?cr=ECU00003433",
+      "https://carbonherald.com/scotland-approves-910-mw-peterhead-carbon-capture-power-station/"
+     ],
+     "verifications": [
+      {
+       "url": "https://energyconsents.scot/ApplicationDetails.aspx?cr=ECU00003433",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://carbonherald.com/scotland-approves-910-mw-peterhead-carbon-capture-power-station/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This is the new line for the top of Status Detail.\n\nWhere to find it:\n- The case page at https://energyconsents.scot/ApplicationDetails.aspx?cr=ECU00003433 gives 'Application Outcome: Consented' and 'Application Detemined Date: 27 Oct 2026'.\n- The Carbon Herald article at https://carbonherald.com/scotland-approves-910-mw-peterhead-carbon-capture-power-station/ reports the approval.\n- The existing Status Detail text stays below this line unchanged."
+    }
+   },
+   "not_found": [
+    "Latest Activity",
+    "CHP",
+    "Start year"
+   ],
+   "notes": "Latest Activity is left alone because the consent of October 2026 shows the project is moving. The start year of 2026 looks out of date: the 2025 additional information report at https://www.ssethermal.com/media/cb1ddp5y/peterhead-low-carbon-power-station-additional-information-report.pdf says construction takes three and a half years and consent runs up to seven years to commence, and no source gives a new start year. See the questions."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000409410",
+   "concern_type": "Start year",
+   "question": "Should the 2026 start year for Peterhead unit 5 be changed or removed?",
+   "finding": "The plant was only consented on 27 October 2026 and no final investment decision has been reported, so an operating year of 2026 cannot be met. No source gives a new start year.",
+   "recommendation": "Leave the value for now and ask the project manager to replace it with a later year once SSE or Equinor give one.",
+   "note": "Where to look:\n- The case page at https://energyconsents.scot/ApplicationDetails.aspx?cr=ECU00003433 shows consent on 27 October 2026.\n- The report at https://www.ssethermal.com/media/cb1ddp5y/peterhead-low-carbon-power-station-additional-information-report.pdf says the build takes three and a half years after it starts.\n- The Carbon Herald article at https://carbonherald.com/scotland-approves-910-mw-peterhead-carbon-capture-power-station/ says the investment decision depends on the regional carbon cluster.",
+   "refs": [
+    "https://energyconsents.scot/ApplicationDetails.aspx?cr=ECU00003433",
+    "https://carbonherald.com/scotland-approves-910-mw-peterhead-carbon-capture-power-station/",
+    "https://www.ssethermal.com/media/cb1ddp5y/peterhead-low-carbon-power-station-additional-information-report.pdf"
+   ],
+   "proposed_value": {}
+  },
+  {
+   "gem_unit_id": "G100000409410",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a document stating whether Peterhead unit 5 is combined heat and power?",
+   "finding": "I searched the consent case page, the 2025 additional information report and the Mitsubishi release, and none of them says the plant exports heat.",
+   "recommendation": "Leave the value as no and add no source. I looked in the Energy Consents Unit case page, the SSE Thermal additional information report and the Mitsubishi Heavy Industries release and found nothing that states the value.",
+   "note": "The consent describes a combined cycle plant for electricity with carbon capture only, so no is likely, but no document says so in words.",
+   "refs": [
+    "https://energyconsents.scot/ApplicationDetails.aspx?cr=ECU00003433",
+    "https://www.ssethermal.com/media/cb1ddp5y/peterhead-low-carbon-power-station-additional-information-report.pdf",
+    "https://www.mhi.com/news/22083001.html"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://energyconsents.scot/ApplicationDetails.aspx?cr=ECU00003433",
+   "used_for": [
+    "Status",
+    "Capacity (MW)",
+    "Turbine/Engine Technology",
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Read the case page."
+  },
+  {
+   "url": "https://carbonherald.com/scotland-approves-910-mw-peterhead-carbon-capture-power-station/",
+   "used_for": [
+    "Status",
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "News report of the consent."
+  },
+  {
+   "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+   "used_for": [
+    "CHP",
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Government workbook read with python."
+  },
+  {
+   "url": "https://www.ssethermal.com/flexible-generation/operational/peterhead/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Station page."
+  },
+  {
+   "url": "https://www.sse.com/news-and-views/2013/03/review-of-thermal-generation-operations/",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "News release of March 2013."
+  },
+  {
+   "url": "https://www.ssethermal.com/media/cb1ddp5y/peterhead-low-carbon-power-station-additional-information-report.pdf",
+   "used_for": [
+    "Planned retire"
+   ],
+   "outcome": "verified",
+   "note": "Additional information report."
+  },
+  {
+   "url": "https://www.thenational.scot/news/25291815.plans-keep-peterhead-gas-plant-open-blow-hole-targets/",
+   "used_for": [
+    "Planned retire"
+   ],
+   "outcome": "verified",
+   "note": "News article."
+  },
+  {
+   "url": "https://www.mhi.com/news/22083001.html",
+   "used_for": [
+    "Equipment Manufacturer/Model"
+   ],
+   "outcome": "verified",
+   "note": "Release names the turbine."
+  },
+  {
+   "url": "https://sse.com/whatwedo/ourprojectsandassets/thermal/peterhead/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "dead",
+   "note": "The old address is dead (404 or gone). Tried: the current address through the fetch ladder, then the Wayback Machine copy listed next in this log."
+  },
+  {
+   "url": "https://web.archive.org/web/20200502231938/https://sse.com/whatwedo/ourprojectsandassets/thermal/Peterhead/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy: the old address no longer opens. I read the Wayback Machine copy of 2 May 2020. It is the SSE Peterhead power station page of that date. It is two years old for a status, so the status rests on the current SSE Thermal page cited in this log."
+  },
+  {
+   "url": "https://web.archive.org/web/20200502231938/https://sse.com/whatwedo/ourprojectsandassets/thermal/peterhead/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy: the old address no longer opens. I read the Wayback Machine copy of 2 May 2020 of this exact address. It is the SSE Peterhead power station page of that date, too old to give today's status, so the status rests on the current SSE Thermal page cited in this log."
+  }
+ ]
+}

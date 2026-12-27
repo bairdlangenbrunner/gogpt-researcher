@@ -1,0 +1,284 @@
+{
+ "meta": {
+  "plant_id": "L100001000017",
+  "plant_name": "Microsoft Dublin Data Center power station",
+  "country": "Ireland",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-24T15:00:00-07:00",
+  "done": true,
+  "urls_attempted": 7,
+  "urls_verified": 7
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001000359",
+   "unit_name": "1",
+   "findings": {
+    "Status Detail": {
+     "value": "The Environmental Protection Agency annual report for 2025 says 10 of the 22 gas engines became operational in January 2025. The other 12 engines are unavailable because of a delay in high pressure gas. The 2025 report says the rest of the data center was still under construction and commissioning.",
+     "refs": [
+      "https://leap.epa.ie/docs/756ed289-739f-4a3f-85ce-c0e411c991ab.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://leap.epa.ie/docs/756ed289-739f-4a3f-85ce-c0e411c991ab.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The 2025 annual environmental report for licence P1187-01 states this. The status stays construction because the full set of engines is not yet running."
+    },
+    "Turbine/Engine Technology": {
+     "value": "internal combustion",
+     "refs": [
+      "https://www.man-es.com/company/press-releases/press-details/2023/01/12/man-energy-solutions-to-supply-dual-fuel-engines-for-irish-power-plants",
+      "https://leap.epa.ie/docs/06c51b0b-6eb8-4102-ab23-4946868c97b1.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.man-es.com/company/press-releases/press-details/2023/01/12/man-energy-solutions-to-supply-dual-fuel-engines-for-irish-power-plants",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://leap.epa.ie/docs/06c51b0b-6eb8-4102-ab23-4946868c97b1.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The MAN Energy Solutions press release names dual fuel engines, and the Environmental Protection Agency amendment report of 2026 describes 22 gas engines. GEM's value of internal combustion is right."
+    }
+   },
+   "not_found": [
+    "Latest Activity",
+    "Start year",
+    "Owner(s)",
+    "Capacity (MW)",
+    "Equipment Manufacturer/Model"
+   ],
+   "notes": "The unit is still partly commissioned, so no status change. The project is moving, so Latest Activity is left alone. No document found that dates the start of construction."
+  },
+  {
+   "gem_unit_id": "G100001070484",
+   "unit_name": "DUB 14 Backup",
+   "findings": {
+    "Backup Power": {
+     "value": "yes",
+     "refs": [
+      "https://leap.epa.ie/docs/756ed289-739f-4a3f-85ce-c0e411c991ab.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://leap.epa.ie/docs/756ed289-739f-4a3f-85ce-c0e411c991ab.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The 2025 annual report for licence P1187-01 says the backup generators run only in emergencies such as loss of grid supply, and lists 21 backup generator emission points. So Backup Power is yes."
+    }
+   },
+   "not_found": [],
+   "notes": "Backup Power is yes according to the 2025 annual report. The 2026 amendment report also lists 21 diesel generators."
+  },
+  {
+   "gem_unit_id": "G100001070485",
+   "unit_name": "DUB 3-5 Backup",
+   "findings": {
+    "Backup Power": {
+     "value": "yes",
+     "refs": [
+      "https://epawebapp.epa.ie/licences/lic_eDMS/090151b28086a720.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://epawebapp.epa.ie/licences/lic_eDMS/090151b28086a720.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The licence application summary for buildings DB 3, 4 and 5 says the 41 generators are emergency backup generators. So Backup Power is yes."
+    }
+   },
+   "not_found": [
+    "Start year"
+   ],
+   "notes": "I could not find a document that gives the year these generators began operation. The licence papers only say the site is existing."
+  },
+  {
+   "gem_unit_id": "G100001070486",
+   "unit_name": "DUB 6-13 Backup",
+   "findings": {
+    "Backup Power": {
+     "value": "yes",
+     "refs": [
+      "https://epawebapp.epa.ie/licences/lic_eDMS/090151b280876422.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://epawebapp.epa.ie/licences/lic_eDMS/090151b280876422.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The licence application summary for Dub 6 to 13 says the 95 generators are emergency backup generators. So Backup Power is yes."
+    }
+   },
+   "not_found": [
+    "Start year"
+   ],
+   "notes": "I could not find a document that gives the year these generators began operation. The licence summary says only that the buildings were built in phases."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001000359",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "When did unit 1 reach the construction step?",
+   "finding": "No document I could open dates the start of construction for the gas engines. The Environmental Protection Agency annual report for 2024 says the gas plant was not yet operational and the site was under construction.",
+   "recommendation": "Leave the construction date blank unless a person can date it from the planning file for the Dublin 14 and 15 campus.",
+   "note": "Searched the existing sources, the licence register and the annual reports for 2024 and 2025.",
+   "refs": [
+    "https://leap.epa.ie/docs/0c36fae7-a803-44cc-b035-5d0465cf3ba4.pdf"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001070485",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "When did unit DUB 3-5 Backup reach the operating step?",
+   "finding": "No document I opened states a start year for the generators at buildings 3, 4 and 5. A web search suggested building 3 opened in July 2009 and building 4 around the end of 2012, but I could not open a page that confirms it.",
+   "recommendation": "Leave the start year blank until a dated source is found.",
+   "note": "The licence application summary treats the site as existing and gives no dates.",
+   "refs": [
+    "https://epawebapp.epa.ie/licences/lic_eDMS/090151b28086a720.pdf"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001070486",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "When did unit DUB 6-13 Backup reach the operating step?",
+   "finding": "No document I opened states a start year for the generators at Dub 6 to 13. The licence summary describes the site as built in phases without dates.",
+   "recommendation": "Leave the start year blank until a dated source is found.",
+   "note": "Searched the licence summary and the web.",
+   "refs": [
+    "https://epawebapp.epa.ie/licences/lic_eDMS/090151b280876422.pdf"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001070484",
+   "concern_type": "existence",
+   "question": "Should the four temporary diesel generators at the Microsoft campus be added?",
+   "finding": "The 2025 annual report says four temporary generators of 8.8 MW thermal each were installed because of the gas supply delay. They are to be removed when high pressure gas arrives.",
+   "recommendation": "Do not add them now. Check again when the 2026 annual report is out.",
+   "note": "The permit fleet otherwise matches GEM: 22 gas engines, 21, 41 and 95 diesel generators, 179 in all.",
+   "refs": [
+    "https://leap.epa.ie/docs/756ed289-739f-4a3f-85ce-c0e411c991ab.pdf"
+   ]
+  }
+ ],
+ "external_checks": [
+  {
+   "record": "IE-11-10",
+   "field": "Capacity (MW)",
+   "verdict": "not_settled",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "The 170 MW comes from a news headline that rounds the plan, while GEM's 167.2 MW is 22 engines at 7.6 MW and no document states the electrical rating."
+  },
+  {
+   "record": "IE-11-10",
+   "field": "Turbine/Engine Technology",
+   "verdict": "gem_right",
+   "pattern": "gem_confirmed",
+   "correct_gem_unit_id": "",
+   "reason": "The MAN press release and the Environmental Protection Agency report describe 22 gas engines, not turbines."
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://leap.epa.ie/docs/756ed289-739f-4a3f-85ce-c0e411c991ab.pdf",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Read and verified."
+  },
+  {
+   "url": "https://leap.epa.ie/docs/0c36fae7-a803-44cc-b035-5d0465cf3ba4.pdf",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Read and verified."
+  },
+  {
+   "url": "https://leap.epa.ie/docs/06c51b0b-6eb8-4102-ab23-4946868c97b1.pdf",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Read and verified."
+  },
+  {
+   "url": "https://epawebapp.epa.ie/licences/lic_eDMS/090151b28086a720.pdf",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Read and verified."
+  },
+  {
+   "url": "https://epawebapp.epa.ie/licences/lic_eDMS/090151b280876422.pdf",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Read and verified."
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/microsoft-planning-170mw-gas-power-plant-at-dublin-campus/",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Read and verified."
+  },
+  {
+   "url": "https://www.man-es.com/company/press-releases/press-details/2023/01/12/man-energy-solutions-to-supply-dual-fuel-engines-for-irish-power-plants",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Read and verified."
+  }
+ ]
+}

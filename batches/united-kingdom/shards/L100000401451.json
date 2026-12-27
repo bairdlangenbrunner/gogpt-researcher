@@ -1,0 +1,86 @@
+{
+ "meta": {
+  "plant_id": "L100000401451",
+  "plant_name": "Marchwood power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T19:13:19-07:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400765",
+   "unit_name": "1",
+   "findings": {
+    "Status Detail": {
+     "value": "The Capacity Market Register shows this unit's Marchwood CCGT holds four-year-ahead agreements for delivery years 2021-22 to 2029-30, for example 840.328 MW derated for 2026-27 and 835.268 MW derated for 2029-30. The register file is dated 16 December 2026.",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Capacity Market Register shows the Marchwood combined cycle plant has held agreements in the four-year-ahead auctions for every delivery year from 2021-22 to 2029-30.\n\nWhere to find it:\n- Open the register component file dated 16 December 2026 at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and filter the column Description of CMU Components for 'Marchwood CCGT'.\n- 2026-27 T-4, CMU MRWD26: connection capacity 920, derated 840.328. 2027-28, MRWD27: 920 and 842.628. 2028-29, MRWD28: 920 and 836.74. 2029-30, MRWD29: 920 and 835.268.\n- The location reads 'Marchwood Power, Marchwood Industrial Park, Oceanic Way, Marchwood, Southampton, SO40 4BD'. There is also a 2022-23 three-year-ahead agreement, MWD22D.\n\nWhat it means:\n- Agreements are derated capacity and are not recorded as capacity. They do not change the status, which stays operating.\n- The connection capacity of 920 MW matches GEM's 920 MW."
+    },
+    "CHP": {
+     "value": "no",
+     "refs": [
+      "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The 2026 Digest of UK Energy Statistics says this plant is not a combined heat and power plant.\n\nWhere to find it:\n- Open the workbook at https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx and go to the sheet '5.11 Full list'.\n- The row with Company Name Marchwood Power and Site Name Marchwood Power reads Technology Fossil Fuel, Type CCGT, CHP No, Primary Fuel Natural Gas, Installed Capacity 898, commissioned 2009.\n- GEM's value is no, so it is unchanged. The Digest shows 898 MW and GEM shows 920 MW. The register's connection capacity of 920 MW supports GEM, so I left capacity as it is."
+    }
+   },
+   "not_found": [],
+   "notes": "Capacity auction and CHP tasks done."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "The Capacity Market Register component file dated 16 December 2026, downloaded with curl and read with python. Rows were found by plant name, postcode and grid reference."
+  },
+  {
+   "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+   "used_for": [
+    "CHP"
+   ],
+   "outcome": "verified",
+   "note": "Digest table 5.11 workbook read with python."
+  },
+  {
+   "url": "https://sse.com/whatwedo/ourprojectsandassets/thermal/marchwood/",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "The dead links in the brief were not worked, because the brief's fields to report list holds only the fields named in this record."
+  }
+ ]
+}

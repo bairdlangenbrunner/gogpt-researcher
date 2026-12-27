@@ -5,24 +5,24 @@
   "country": "Germany",
   "mode": "update",
   "model": "sonnet",
-  "generated": "2026-10-05T15:50:00-04:00",
+  "generated": "2026-11-07T14:50:00-05:00",
   "done": true,
-  "urls_attempted": 6,
-  "urls_verified": 4
+  "urls_attempted": 5,
+  "urls_verified": 3
  },
  "units": [
   {
    "gem_unit_id": "G100000401331",
    "unit_name": "GuD-West1",
    "findings": {
-    "City": {
-     "value": "Wolfsburg",
+    "Status": {
+     "value": "operating",
      "refs": [
-      "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-realigns-energy-supplies-company-power-stations-to-change-over-from-coal-to-gas-16552"
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
      ],
      "verifications": [
       {
-       "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-realigns-energy-supplies-company-power-stations-to-change-over-from-coal-to-gas-16552",
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
        "ok": true,
        "contains_value": true,
        "name_found": true
@@ -30,28 +30,60 @@
      ],
      "tier": "high",
      "independent": false,
-     "note": "The Volkswagen Group press release places the power stations at Wolfsburg. GEM currently shows the text Volkswagen Wolfsburg facility in the city field, and the city is Wolfsburg."
+     "note": "The national power plant list from the Bundesnetzagentur shows the Volkswagen AG block GuD West 40 at Wolfsburg West (gas turbine 101 MW and steam turbine 48.99 MW) as in operation, commissioned in 2023. This matches GEM's status. I read the rows in the downloaded file.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2023,
+       "period": "",
+       "sources": [
+        "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+       ],
+       "note": "The register gives commissioning year 2023, no month. GEM shows 2022."
+      }
+     ]
+    },
+    "Capacity (MW)": {
+     "value": "144.0",
+     "refs": [
+      "https://power.mhi.com/regions/emea/news/2019/20190703.html"
+     ],
+     "verifications": [
+      {
+       "url": "https://power.mhi.com/regions/emea/news/2019/20190703.html",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "A Mitsubishi Hitachi Power Systems press release from July 2019 says the two new combined cycle blocks at Heizkraftwerk Wolfsburg-West have 288 MW of electricity in total, which is 144 MW per block. It is a planning figure, and the register shows about 150 MW per block (101 MW gas turbine plus 48.99 MW steam turbine), so I leave GEM's 144.0 as is."
     }
    },
    "not_found": [
+    "Owner(s)",
     "Latitude",
     "Longitude",
-    "Location accuracy"
+    "Location accuracy",
+    "Captive industry use",
+    "Captive industry type",
+    "Captive non-industry use"
    ],
-   "notes": "Owner, city and captive use are backed by a Volkswagen Group press release. I found no document that states the plant's coordinates."
+   "notes": "Status and capacity re-checked. No document that passed the checks states the owner, the location or the captive use, so those data source boxes stay empty. The results list of the first long-duration capacity tender, published on 3 November 2026 at https://www.bundesnetzagentur.de/1111198, does not name this plant or its owner, so no award is reported."
   },
   {
    "gem_unit_id": "G100000401332",
    "unit_name": "GuD-West2",
    "findings": {
-    "City": {
-     "value": "Wolfsburg",
+    "Status": {
+     "value": "operating",
      "refs": [
-      "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-realigns-energy-supplies-company-power-stations-to-change-over-from-coal-to-gas-16552"
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
      ],
      "verifications": [
       {
-       "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-realigns-energy-supplies-company-power-stations-to-change-over-from-coal-to-gas-16552",
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
        "ok": true,
        "contains_value": true,
        "name_found": true
@@ -59,96 +91,133 @@
      ],
      "tier": "high",
      "independent": false,
-     "note": "The Volkswagen Group press release places the power stations at Wolfsburg. GEM currently shows the text Volkswagen Wolfsburg facility in the city field, and the city is Wolfsburg."
+     "note": "The national power plant list from the Bundesnetzagentur shows the Volkswagen AG block GuD West 50 at Wolfsburg West (gas turbine 101 MW and steam turbine 48.99 MW) as in operation, commissioned in 2023. This matches GEM's status. I read the rows in the downloaded file.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2023,
+       "period": "",
+       "sources": [
+        "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+       ],
+       "note": "The register gives commissioning year 2023, no month. GEM shows 2022."
+      }
+     ]
+    },
+    "Capacity (MW)": {
+     "value": "144.0",
+     "refs": [
+      "https://power.mhi.com/regions/emea/news/2019/20190703.html"
+     ],
+     "verifications": [
+      {
+       "url": "https://power.mhi.com/regions/emea/news/2019/20190703.html",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "A Mitsubishi Hitachi Power Systems press release from July 2019 says the two new combined cycle blocks at Heizkraftwerk Wolfsburg-West have 288 MW of electricity in total, which is 144 MW per block. It is a planning figure, and the register shows about 150 MW per block (101 MW gas turbine plus 48.99 MW steam turbine), so I leave GEM's 144.0 as is."
     }
    },
    "not_found": [
+    "Owner(s)",
     "Latitude",
     "Longitude",
-    "Location accuracy"
+    "Location accuracy",
+    "Captive industry use",
+    "Captive industry type",
+    "Captive non-industry use"
    ],
-   "notes": "Owner, city and captive use are backed by a Volkswagen Group press release. I found no document that states the plant's coordinates."
+   "notes": "Status and capacity re-checked. No document that passed the checks states the owner, the location or the captive use, so those data source boxes stay empty. The results list of the first long-duration capacity tender, published on 3 November 2026 at https://www.bundesnetzagentur.de/1111198, does not name this plant or its owner, so no award is reported."
   }
  ],
- "plant_findings": {
-  "Owner(s)": {
-   "value": "VW Kraftwerk GmbH [100%]",
-   "refs": [
-    "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-realigns-energy-supplies-company-power-stations-to-change-over-from-coal-to-gas-16552"
-   ],
-   "verifications": [
-    {
-     "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-realigns-energy-supplies-company-power-stations-to-change-over-from-coal-to-gas-16552",
-     "ok": true,
-     "contains_value": true,
-     "name_found": true
-    }
-   ],
-   "tier": "medium",
-   "independent": false,
-   "note": "A Volkswagen Group press release says VW Kraftwerk GmbH is a wholly owned subsidiary of Volkswagen AG and runs the power stations at Wolfsburg. The regulator's list dated 26 June 2026 also names VW Kraftwerk GmbH as the operator of the Wolfsburg gas units. The release does not say in so many words that the company owns the plant, so this is medium."
-  },
-  "Captive industry use": {
-   "value": "both",
-   "refs": [
-    "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-realigns-energy-supplies-company-power-stations-to-change-over-from-coal-to-gas-16552"
-   ],
-   "verifications": [
-    {
-     "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-realigns-energy-supplies-company-power-stations-to-change-over-from-coal-to-gas-16552",
-     "ok": true,
-     "contains_value": true,
-     "name_found": true
-    }
-   ],
-   "tier": "medium",
-   "independent": false,
-   "note": "The Volkswagen Group press release says the Wolfsburg power stations supply most of the power for Volkswagen plants, and supply heat to the Wolfsburg plant and to the city of Wolfsburg. That fits a plant serving both an industrial site and non-industry users. The release does not use the words in GEM's fields, so this is medium."
-  },
-  "Captive industry type": {
-   "value": "automobiles",
-   "refs": [
-    "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-realigns-energy-supplies-company-power-stations-to-change-over-from-coal-to-gas-16552"
-   ],
-   "verifications": [
-    {
-     "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-realigns-energy-supplies-company-power-stations-to-change-over-from-coal-to-gas-16552",
-     "ok": true,
-     "contains_value": true,
-     "name_found": true
-    }
-   ],
-   "tier": "medium",
-   "independent": false,
-   "note": "The press release says the power goes to Volkswagen car and commercial vehicle plants and component plants."
-  },
-  "Captive non-industry use": {
-   "value": "both",
-   "refs": [
-    "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-realigns-energy-supplies-company-power-stations-to-change-over-from-coal-to-gas-16552"
-   ],
-   "verifications": [
-    {
-     "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-realigns-energy-supplies-company-power-stations-to-change-over-from-coal-to-gas-16552",
-     "ok": true,
-     "contains_value": true,
-     "name_found": true
-    }
-   ],
-   "tier": "medium",
-   "independent": false,
-   "note": "The press release says the stations also supply heat to the city of Wolfsburg. It does not say whether that heat is district heating or power, so the existing value is kept."
-  }
- },
+ "plant_findings": {},
  "qa": [
   {
    "gem_unit_id": "G100000401331",
-   "concern_type": "identity",
-   "recommendation": "Check how the register units map to GEM's units.",
-   "note": "The regulator's list dated 26 June 2026 shows two combined cycle units named GT 31 and GT32 GuD Süd Wolfsburg at 49.4 MW net each, built in 2021 and fed fully into the grid. GEM's West units are 144 MW each. They look like different plants. I did not find a register row for the West units under VW Kraftwerk GmbH.",
+   "concern_type": "Owner(s)",
+   "question": "Is the owner of Wolfsburg West Volkswagen AG, not VW Kraftwerk GmbH?",
+   "finding": "The Bundesnetzagentur power plant list at https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile names Volkswagen AG as operator of the GuD West 40 and 50 units. The same list names VW Kraftwerk GmbH for the Süd units and others. I found no document that states the owner of the West blocks.",
+   "recommendation": "Leave the owner as is until a document names the holder of the West blocks. Ask the project manager if the VW annual report can be used.",
+   "note": "An operator in a register is not proof of ownership. A search found a statement that VW Kraftwerk GmbH is a 100 percent Volkswagen AG subsidiary, but the Volkswagen press release page I tried did not show it.",
    "refs": [
     "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
    ]
+  },
+  {
+   "gem_unit_id": "G100000401331",
+   "concern_type": "Start year",
+   "question": "Should the Wolfsburg West start year be 2023, not 2022?",
+   "finding": "The Bundesnetzagentur power plant list gives commissioning year 2023 for both blocks. The 2019 plan said fall 2022 (https://power.mhi.com/regions/emea/news/2019/20190703.html).",
+   "recommendation": "Check the owner's own commissioning report, then change the start year to 2023 for both units if it agrees.",
+   "note": "I did not find a month or an owner statement.",
+   "refs": [
+    "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+    "https://power.mhi.com/regions/emea/news/2019/20190703.html"
+   ],
+   "proposed_value": {
+    "Start year": "2023"
+   }
+  },
+  {
+   "gem_unit_id": "G100000401331",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Which unit did Wolfsburg West GuD-West1 and GuD-West2 replace?",
+   "finding": "The Volkswagen press release from 2018 (saved copy at https://web.archive.org/web/20230602221644/https://www.volkswagen-newsroom.com/en/press-releases/volkswagen-group-realigns-energy-supplies-company-power-stations-to-change-over-from-coal-to-gas-2108) says the combined cycle blocks replace the coal-fired boilers at Heizkraftwerk West. I did not find the GEM unit IDs of those coal units.",
+   "recommendation": "Look up the coal units of Wolfsburg West in the GEM coal tracker and link each new block to one of them, or clear the link.",
+   "note": "Not found in the sources I read. The coal units are probably listed as separate units at this plant.",
+   "refs": [
+    "https://web.archive.org/web/20230602221644/https://www.volkswagen-newsroom.com/en/press-releases/volkswagen-group-realigns-energy-supplies-company-power-stations-to-change-over-from-coal-to-gas-2108"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000401331",
+   "concern_type": "Capacity (MW)",
+   "question": "Is the Beyond Fossil Fuels capacity of 49.4 MW a different plant's unit?",
+   "finding": "The register lists 49.4 MW net for the gas turbines GT31 and GT32 of the Süd plant, not West. The West blocks have 101 MW gas turbines.",
+   "recommendation": "Keep 144.0 MW for both units and treat the Beyond Fossil Fuels match as wrong.",
+   "note": "Source: https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+   "refs": [
+    "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000401332",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Which older unit did GuD-West2 replace, and what is its ID?",
+   "finding": "The replacement link points at ID 0, which does not exist. No document naming an older unit it replaced was found.",
+   "recommendation": "Clear the replacement link on GuD-West2 unless a coal unit ID is confirmed. This is optional under the manual.",
+   "note": "Optional under the manual, because the plant also has coal units. The same question was answered for GuD-West1 on this plant.",
+   "refs": []
+  }
+ ],
+ "external_checks": [
+  {
+   "record": "DE-124-1",
+   "field": "Capacity (MW)",
+   "verdict": "wrong_match",
+   "reason": "The 49.4 MW figure is the register's value for the Wolfsburg Süd gas turbines, not the West block."
+  },
+  {
+   "record": "DE-124-2",
+   "field": "Capacity (MW)",
+   "verdict": "wrong_match",
+   "reason": "The 49.4 MW figure is the register's value for the Wolfsburg Süd gas turbines, not the West block."
+  },
+  {
+   "record": "DE-124",
+   "field": "location",
+   "verdict": "not_settled",
+   "reason": "I did not find a document with the plant's coordinates, so I did not move GEM's point."
   }
  ],
  "monitor": [],
@@ -156,48 +225,52 @@
  "entities": [],
  "source_log": [
   {
-   "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-realigns-energy-supplies-company-power-stations-to-change-over-from-coal-to-gas-16552",
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
    "used_for": [
-    "Owner(s)",
-    "City",
-    "Captive industry use",
-    "Captive industry type",
-    "Captive non-industry use"
+    "Status"
    ],
    "outcome": "verified",
-   "note": "Names VW Kraftwerk GmbH and the Wolfsburg stations."
+   "note": "Excel file read directly."
   },
   {
-   "url": "https://www.zfk.de/energie/waerme/vw-gas-statt-kohle-im-hkw-west",
+   "url": "https://power.mhi.com/regions/emea/news/2019/20190703.html",
    "used_for": [
-    "City"
+    "Capacity (MW)"
    ],
    "outcome": "verified",
-   "note": "Trade press article on the coal to gas switch at the West plant. Not cited in the findings."
-  },
-  {
-   "url": "https://www.sgs-industrial.com/en/references/construction-of-a-combined-cycle-power-plant-in-wolfsburg/",
-   "used_for": [
-    "City"
-   ],
-   "outcome": "verified",
-   "note": "Contractor reference page. Not cited."
+   "note": "Names Wolfsburg-West and 288 MW."
   },
   {
    "url": "https://www.volkswagen-newsroom.com/en/press-releases/volkswagen-group-realigns-energy-supplies-company-power-stations-to-change-over-from-coal-to-gas-2108",
    "used_for": [
-    "Owner(s)"
+    "Status"
    ],
    "outcome": "dead",
-   "note": "Existing source in the brief. It now answers with page not found. The same press release is cited from the Volkswagen Group site. The old link is kept in GEM."
+   "note": "Live page gives 404. Saved copy cited instead."
   },
   {
-   "url": "https://www.waz-online.de/lokales/wolfsburg/vw-kraftwerk-wolfsburgs-wahrzeichen-laeuft-jetzt-mit-erdgas-PNMXZKRB7DD6FVZPIIMNCRXV6E.html",
+   "url": "https://web.archive.org/web/20230602221644/https://www.volkswagen-newsroom.com/en/press-releases/volkswagen-group-realigns-energy-supplies-company-power-stations-to-change-over-from-coal-to-gas-2108",
    "used_for": [
-    "City"
+    "qa"
    ],
-   "outcome": "blocked",
-   "note": "Access denied on the verifier and no archived copy exists. The existing link is kept in GEM."
+   "outcome": "verified",
+   "note": "Saved copy of the 2018 press release."
+  },
+  {
+   "url": "https://www.volkswagen-group.com/de/pressemitteilungen/volkswagen-ag-stellt-heizkraftwerk-west-auf-erdgas-um-16148",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "failed",
+   "note": "Loads but does not contain VW Kraftwerk."
+  },
+  {
+   "url": "https://www.bundesnetzagentur.de/1111198",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "not relevant",
+   "note": "Award list read; this plant is not on it."
   }
  ]
 }

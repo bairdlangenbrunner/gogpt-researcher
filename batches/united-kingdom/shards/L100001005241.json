@@ -1,0 +1,173 @@
+{
+ "meta": {
+  "plant_id": "L100001005241",
+  "plant_name": "Llandarcy power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T19:13:19-07:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001006228",
+   "unit_name": "ICCC",
+   "findings": {
+    "Status Detail": {
+     "value": "The Capacity Market Register shows a 2017-18 one-year-ahead agreement, CMU PGP5LL, for a recently completed power plant at Darcy Business Park, Llandarcy, Neath, postcode SA10 6EJ. No capacity is given. The register file is dated 16 December 2026.",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The Capacity Market Register has one agreement that appears to belong to this plant, in the 2017-18 one-year-ahead auction.\n\nWhere to find it:\n- Open the register component file dated 16 December 2026 at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and filter CMU ID for PGP5LL.\n- The row is in the 2017-18 T-1 auction. The description reads 'A recently completed power plant, with associated civil works, switchgear and electrical connection.' The location reads 'Darcy Business Park Llandarcy Neath SA10 6EJ' and the grid reference is SS 718 961.\n- The file gives no capacity for this row.\n- The Natural Resources Wales permit record at https://publicregister.naturalresources.wales/Search/Download?RecordId=189738 names 'PeakGen Llandarcy, Llandarcy Business Park, Llandarcy, Neath Port Talbot, SA10 6EJ', the same postcode.\n\nWhat it means:\n- The register does not name the owner. The postcode and the permit match the plant, so I judge it the same site.\n- The agreement is not recorded as capacity and does not change the status.\n- A second register entry, CMU UKSR21 in the 2019-20 T-4 auction, is at 'Edward Works, Llandarcy SA10 6JY'. It is a group of units controlled centrally and I could not tie it to this plant, so I left it out."
+    }
+   },
+   "not_found": [],
+   "notes": "Capacity auction task done. The dead emrdeliverybody.com register link is replaced in practice by the NESO register file, but the brief did not ask for findings on Status or Start year."
+  }
+ ],
+ "plant_findings": {
+  "City": {
+   "value": "Neath",
+   "refs": [
+    "https://publicregister.naturalresources.wales/Search/Download?RecordId=189738",
+    "https://www.google.com/maps/search/?api=1&query=51.64958,-3.85432"
+   ],
+   "verifications": [
+    {
+     "url": "https://publicregister.naturalresources.wales/Search/Download?RecordId=189738",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=51.64958,-3.85432",
+     "ok": true,
+     "contains_value": true,
+     "name_found": false
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "The place fields come from the Natural Wales permit record for the plant and the Capacity Market Register row.\n\nWhere to find it:\n- Open the permit record at https://publicregister.naturalresources.wales/Search/Download?RecordId=189738. The site address block reads 'PeakGen Llandarcy, Llandarcy Business Park, Llandarcy, Neath Port Talbot, SA10 6EJ'.\n- The Capacity Market Register row for CMU PGP5LL gives the postal town as Neath.\n\nChoice:\n- City is Neath, the postal town. Local area is Neath Port Talbot, the local authority named in the permit. Major area is West Glamorgan, the traditional county of the area, which is how other United Kingdom plants in GEM use this box.\n- The coordinate is already exact and is not changed. Map pin: https://www.google.com/maps/search/?api=1&query=51.64958,-3.85432"
+  },
+  "Local area (taluk, county)": {
+   "value": "Neath Port Talbot",
+   "refs": [
+    "https://publicregister.naturalresources.wales/Search/Download?RecordId=189738",
+    "https://www.google.com/maps/search/?api=1&query=51.64958,-3.85432"
+   ],
+   "verifications": [
+    {
+     "url": "https://publicregister.naturalresources.wales/Search/Download?RecordId=189738",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=51.64958,-3.85432",
+     "ok": true,
+     "contains_value": true,
+     "name_found": false
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "The place fields come from the Natural Wales permit record for the plant and the Capacity Market Register row.\n\nWhere to find it:\n- Open the permit record at https://publicregister.naturalresources.wales/Search/Download?RecordId=189738. The site address block reads 'PeakGen Llandarcy, Llandarcy Business Park, Llandarcy, Neath Port Talbot, SA10 6EJ'.\n- The Capacity Market Register row for CMU PGP5LL gives the postal town as Neath.\n\nChoice:\n- City is Neath, the postal town. Local area is Neath Port Talbot, the local authority named in the permit. Major area is West Glamorgan, the traditional county of the area, which is how other United Kingdom plants in GEM use this box.\n- The coordinate is already exact and is not changed. Map pin: https://www.google.com/maps/search/?api=1&query=51.64958,-3.85432"
+  },
+  "Major area (prefecture, district)": {
+   "value": "West Glamorgan",
+   "refs": [
+    "https://publicregister.naturalresources.wales/Search/Download?RecordId=189738",
+    "https://www.google.com/maps/search/?api=1&query=51.64958,-3.85432"
+   ],
+   "verifications": [
+    {
+     "url": "https://publicregister.naturalresources.wales/Search/Download?RecordId=189738",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=51.64958,-3.85432",
+     "ok": true,
+     "contains_value": true,
+     "name_found": false
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "The place fields come from the Natural Wales permit record for the plant and the Capacity Market Register row.\n\nWhere to find it:\n- Open the permit record at https://publicregister.naturalresources.wales/Search/Download?RecordId=189738. The site address block reads 'PeakGen Llandarcy, Llandarcy Business Park, Llandarcy, Neath Port Talbot, SA10 6EJ'.\n- The Capacity Market Register row for CMU PGP5LL gives the postal town as Neath.\n\nChoice:\n- City is Neath, the postal town. Local area is Neath Port Talbot, the local authority named in the permit. Major area is West Glamorgan, the traditional county of the area, which is how other United Kingdom plants in GEM use this box.\n- The coordinate is already exact and is not changed. Map pin: https://www.google.com/maps/search/?api=1&query=51.64958,-3.85432"
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100001006228",
+   "concern_type": "Start year",
+   "question": "Is 2021 the right start year when a 2017 register entry calls the plant recently completed?",
+   "finding": "The Capacity Market Register has a 2017-18 agreement at Darcy Business Park, Llandarcy, whose description is 'A recently completed power plant'. GEM shows start year 2021.",
+   "recommendation": "Look for the commissioning date of the PeakGen Llandarcy plant. If it was running by 2017, change the start year to the commissioning year and keep the old source.",
+   "note": "Register file: https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv, row CMU PGP5LL, 2017-18 T-1 auction. The permit record at https://publicregister.naturalresources.wales/Search/Download?RecordId=189738 says the Llandarcy Balancing Plant moved from permit PAN-010516 to EPR/DB3499CW but gives no date of first operation. I did not find another source for the start year.",
+   "refs": [
+    "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+    "https://publicregister.naturalresources.wales/Search/Download?RecordId=189738"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "The Capacity Market Register component file dated 16 December 2026, downloaded with curl and read with python. Rows were found by plant name, postcode and grid reference."
+  },
+  {
+   "url": "https://publicregister.naturalresources.wales/Search/Download?RecordId=189738",
+   "used_for": [
+    "City",
+    "Local area (taluk, county)",
+    "Major area (prefecture, district)"
+   ],
+   "outcome": "verified",
+   "note": "Permit record names Neath Port Talbot and SA10 6EJ."
+  },
+  {
+   "url": "https://www.emrdeliverybody.com/CM/Registers.aspx",
+   "used_for": [],
+   "outcome": "dead",
+   "note": "The old address is dead (404 or gone). Tried: the current address through the fetch ladder, then the Wayback Machine copy listed next in this log."
+  },
+  {
+   "url": "https://web.archive.org/web/20260103114948/https://www.emrdeliverybody.com/CM/Registers.aspx",
+   "used_for": [],
+   "outcome": "verified",
+   "note": "Saved copy: the address no longer opens, so I read the Wayback Machine copy of 3 January 2026 through the fetch ladder and the link checker. It is the index page of the Capacity Market registers (it lists the register files). It holds no row for this plant, so it does not itself state the value; the value rests on the other sources in this log."
+  }
+ ],
+ "location": {
+  "method": "published",
+  "location_route": "The place names come from the operator's permit record and the Capacity Market Register postal address, not from a map.",
+  "moved_m": 0,
+  "control_points": [],
+  "fit_m": null,
+  "image": "",
+  "needs_review": false,
+  "review_note": ""
+ }
+}

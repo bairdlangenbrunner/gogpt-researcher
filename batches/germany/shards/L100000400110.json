@@ -1,0 +1,76 @@
+{
+ "meta": {
+  "plant_id": "L100000400110",
+  "plant_name": "Akzo Obernburg power station",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-07T14:50:00-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 0
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400110",
+   "unit_name": "1",
+   "findings": {},
+   "not_found": [
+    "Status",
+    "Start year",
+    "Status Detail"
+   ],
+   "notes": "The start year could not be settled. A search result from the Umweltbundesamt plant list gives 1996 for commissioning or upgrade, and a 1990s paper describes a new gas turbine built by Kraftwerk Obernburg, so 1956 probably refers to older boiler plant. The Bundesnetzagentur award list shows no award for this plant. Added later: the Bundesnetzagentur power plant list has one Kraftwerk Obernburg gas and steam turbine row, in operation, commissioned 1956, 112.719 MW net. It does not settle whether the 1995 or 1996 dates belong to the gas turbine."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000400110",
+   "concern_type": "Start year",
+   "question": "Is the start year of Obernburg unit 1 1995, 1996 or 1956?",
+   "finding": "The Beyond Fossil Fuels database says 1956. A search result from the Umweltbundesamt plant list gives 1996 and a 1990s technical paper at https://www.osti.gov/etdeweb/biblio/640738 describes building a gas turbine at Obernburg. I could not open a document that states the date.",
+   "recommendation": "Leave 1995 as it is until the Bundesnetzagentur plant list or the owner gives the commissioning date.",
+   "note": "The osti.gov page failed in the verifier. A saved copy exists at https://web.archive.org/web/20250314032145/https://www.osti.gov/etdeweb/biblio/640738.",
+   "refs": []
+  }
+ ],
+ "external_checks": [
+  {
+   "record": "DE-43-1",
+   "field": "Start year",
+   "verdict": "not_settled",
+   "reason": "Evidence points to a gas turbine built in the mid 1990s, but no citable document gave the exact year."
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.osti.gov/etdeweb/biblio/640738",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "failed",
+   "note": "Live page refused every route; Wayback copy exists at web.archive.org/web/20250314032145."
+  },
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Sachgebiete/ElektrizitaetundGas/Unternehmen_Institutionen/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/kraftwerksliste-node.html",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "failed",
+   "note": "The old page address is gone. I read the saved copy of 1 July 2026 at https://web.archive.org/web/20260701145632/https://www.bundesnetzagentur.de/DE/Sachgebiete/ElektrizitaetundGas/Unternehmen_Institutionen/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/kraftwerksliste-node.html. It loads and is the landing page for the Bundesnetzagentur power plant list. It lists no plant itself and links the list as a spreadsheet and a CSV file. The plant values come from that spreadsheet, which is cited as its own source."
+  },
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+   "used_for": [
+    "Status",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Spreadsheet downloaded 17 November 2026 and read. One row for Kraftwerk Obernburg, named Sammelschienen-Kraftwerk Gas- und Dampfturbinen: in operation, commissioned 1956, natural gas, with heat supply, gas turbines with a downstream steam turbine, 116.149 MW gross and 112.719 MW net."
+  }
+ ]
+}

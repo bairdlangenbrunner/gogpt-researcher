@@ -1,0 +1,124 @@
+{
+ "meta": {
+  "plant_id": "L100001018003",
+  "plant_name": "Profile Park power station",
+  "country": "Ireland",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-24T16:49:50-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001020015",
+   "unit_name": "ICCC",
+   "findings": {
+    "Status Detail": {
+     "value": "Gas Networks Ireland reports that in 2026 it completed the gas connection for Greener Ideas Ltd at Profile Park.",
+     "refs": [
+      "https://www.gasnetworks.ie/about/projects/profile-park"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.gasnetworks.ie/about/projects/profile-park",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Gas Networks Ireland project page (https://www.gasnetworks.ie/about/projects/profile-park) says the 1.45 km pipeline and the above ground installation at the Profile Park site were completed in 2026. This shows the plant is close to running. It does not say the plant is operating, so the status stays construction."
+    }
+   },
+   "not_found": [
+    "Capacity (MW)",
+    "Start year",
+    "Owner(s)",
+    "Latitude",
+    "Longitude",
+    "Location accuracy"
+   ],
+   "notes": "No document found that states the plant has begun commercial operation, so the status is left as construction. Latest Activity is left alone because 2026 reports show activity."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001020015",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "When did Profile Park unit ICCC reach the construction step?",
+   "finding": "No document found gives the month construction started. Gas Networks Ireland says (https://www.gasnetworks.ie/about/projects/profile-park) the gas connection works began in July 2025 and finished in 2026. The EPA site visit report of 30 October 2025 still described the plant as under construction.",
+   "recommendation": "Date the construction step to 2025 and leave the month blank, unless the owner or the EPA gives a start date.",
+   "note": "I searched the Gas Networks Ireland page, news searches and the EPA register for a start of works. The planning permission dates only the pre-construction step.",
+   "refs": [
+    "https://www.gasnetworks.ie/about/projects/profile-park"
+   ],
+   "proposed_value": {}
+  },
+  {
+   "gem_unit_id": "G100001020015",
+   "concern_type": "location",
+   "question": "Can the Profile Park plant point be made exact?",
+   "finding": "No document gave a street address or coordinates. The EPA licence documents say only Profile Park, Dublin 22. A satellite picture at GEM's point shows a data center and building cluster in Profile Park, and the plant footprint could not be told apart from the other buildings.",
+   "recommendation": "Leave the point approximate. Look for the site layout drawing in the planning file 317297 on pleanala.ie to place it.",
+   "note": "The picture is at work/sweep_ireland/maps/L100001018003_1.png and the imagery date is unknown. Geocoding Profile Park gives points within 250 m of GEM's point, so no move is needed.",
+   "refs": [],
+   "proposed_value": {}
+  },
+  {
+   "gem_unit_id": "G100001020015",
+   "concern_type": "Capacity (MW)",
+   "question": "Is Profile Park 100 MW, 102 MW or 125 MW?",
+   "finding": "The MAN Energy Solutions order report names five 18V51/60DF engines for 100 MW. The EPA licence calls it about 102 MW. A later permission amendment described up to 125 MW with six engines.",
+   "recommendation": "Keep 100 MW until a document shows the built engine count.",
+   "note": "I could not confirm which design was built.",
+   "refs": [
+    "https://www.powerprogress.com/news/man-energy-solutions-wins-irish-power-order/8025968.article"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.gasnetworks.ie/about/projects/profile-park",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Gas connection completed 2026."
+  },
+  {
+   "url": "https://www.powerprogress.com/news/man-energy-solutions-wins-irish-power-order/8025968.article",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Existing-type source for engines; used in qa only."
+  },
+  {
+   "url": "https://www.sem-o.com/sites/semo/files/2026-05/2029_2030%20T-4%20Final%20Capacity%20Auction%20Results%20Report%20FCAR2930T-4.pdf",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "not relevant",
+   "note": "The auction report lists no unit matching Profile Park or Greener Ideas by name; codes were not matched."
+  },
+  {
+   "url": "https://leap.epa.ie/docs/79c447fb-6a95-49b0-b21e-a2832acceb68.pdf",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "failed",
+   "note": "Verifier did not find the word noise; page loaded."
+  }
+ ]
+}

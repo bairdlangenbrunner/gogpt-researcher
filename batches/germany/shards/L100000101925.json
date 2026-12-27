@@ -5,78 +5,40 @@
   "country": "Germany",
   "mode": "update",
   "model": "sonnet",
-  "generated": "2026-10-05T15:24:30-04:00",
+  "generated": "2026-11-17T13:10:00-07:00",
   "done": true,
-  "urls_attempted": 3,
-  "urls_verified": 2
+  "urls_attempted": 1,
+  "urls_verified": 1
  },
  "units": [
   {
    "gem_unit_id": "G100001020493",
-   "unit_name": "CC1, timepoint 1",
-   "findings": {
-    "Capacity (MW)": {
-     "value": "880.0",
-     "refs": [
-      "https://www.steag-iqony-group.com/en/ccgt-bergkamen"
-     ],
-     "verifications": [
-      {
-       "url": "https://www.steag-iqony-group.com/en/ccgt-bergkamen",
-       "ok": true,
-       "contains_value": true,
-       "name_found": true
-      }
-     ],
-     "tier": "high",
-     "independent": false,
-     "note": "The Steag Iqony Group project page for Bergkamen gives the planned power as approximately 880 MW."
-    },
-    "Status Detail": {
-     "value": "Iqony is planning a hydrogen-capable gas plant of about 880 MW on the Bergkamen site to replace the old coal unit. It has begun planning work and plans to take part in the federal capacity tenders.",
-     "refs": [
-      "https://www.steag-iqony-group.com/en/ccgt-bergkamen",
-      "https://www.energie-und-management.de/nachrichten/energieerzeugung/detail/iqony-will-gaskraftwerke-mit-2.500-mw-bauen-212250"
-     ],
-     "verifications": [
-      {
-       "url": "https://www.steag-iqony-group.com/en/ccgt-bergkamen",
-       "ok": true,
-       "contains_value": true,
-       "name_found": true
-      },
-      {
-       "url": "https://www.energie-und-management.de/nachrichten/energieerzeugung/detail/iqony-will-gaskraftwerke-mit-2.500-mw-bauen-212250",
-       "ok": true,
-       "contains_value": true,
-       "name_found": true
-      }
-     ],
-     "tier": "medium",
-     "independent": false,
-     "note": "Both pages were read. No permit or construction was found, so pre-construction is not supported by new evidence, but the status was not changed."
-    }
-   },
+   "unit_name": "G100001020493",
+   "findings": {},
    "not_found": [
     "Status",
+    "Capacity (MW)",
+    "Turbine/Engine Technology",
     "Equipment Manufacturer/Model",
     "Start year",
     "Latest Activity",
-    "Turbine/Engine Technology",
+    "Status Detail",
     "Owner(s)"
    ],
-   "notes": "I found no turbine maker or model. The project page only credits Siemens for the artist images, which does not name the equipment. No dated 2026 report was found, so no Latest Activity is given."
+   "notes": "No change found. The first long-term capacity auction results of 3 November 2026 did not include this project, so no award moves the status. The turbine make and model were not found."
   }
  ],
  "plant_findings": {},
  "qa": [
   {
    "gem_unit_id": "G100001020493",
-   "concern_type": "status",
-   "recommendation": "Review status",
-   "note": "The owner's pages describe the plant as in planning. A search showed a gas pipeline planning application to the Arnsberg district government in spring 2026. I found no building permit or construction start for the power plant itself. A pre-construction status may be too advanced.",
+   "concern_type": "Status",
+   "question": "Did the Bergkamen gas plant win a capacity auction award?",
+   "finding": "A trade-press commentary of 3 November 2026 says the Bundesnetzagentur announced 11 awards, all to Leag, RWE and Stadtwerke Karlsruhe. It says Iqony and Steag projects, Bergkamen among them, have to wait for the next round expected on 29 December.",
+   "recommendation": "Leave the status as pre-construction and add no award to Status Detail. Check the next award list in January 2027.",
+   "note": "The source is a commentary, not the Bundesnetzagentur notice itself, which I did not find. The article is at https://www.ingenieur.de/3360-mw-kraftwerksleistung-fur-die-lausitz-warum-der-osten-jetzt-absahnt-120803a1-71fb-4d22-a58e-eebba18b7976/ . Capacity, start year and owner were not rechecked beyond the existing sources.",
    "refs": [
-    "https://www.steag-iqony-group.com/en/ccgt-bergkamen"
+    "https://www.ingenieur.de/3360-mw-kraftwerksleistung-fur-die-lausitz-warum-der-osten-jetzt-absahnt-120803a1-71fb-4d22-a58e-eebba18b7976/"
    ]
   }
  ],
@@ -85,29 +47,12 @@
  "entities": [],
  "source_log": [
   {
-   "url": "https://www.steag-iqony-group.com/en/ccgt-bergkamen",
+   "url": "https://www.ingenieur.de/3360-mw-kraftwerksleistung-fur-die-lausitz-warum-der-osten-jetzt-absahnt-120803a1-71fb-4d22-a58e-eebba18b7976/",
    "used_for": [
-    "Capacity (MW)",
-    "Status Detail"
+    "Status"
    ],
    "outcome": "verified",
-   "note": "Owner project page, 880 MW."
-  },
-  {
-   "url": "https://www.energie-und-management.de/nachrichten/energieerzeugung/detail/iqony-will-gaskraftwerke-mit-2.500-mw-bauen-212250",
-   "used_for": [
-    "Status Detail"
-   ],
-   "outcome": "verified",
-   "note": "Trade article from March 2024 on the 2,500 MW tender plan."
-  },
-  {
-   "url": "https://www.iqony.energy/h2-ready-gaskraftwerke",
-   "used_for": [
-    "Capacity (MW)"
-   ],
-   "outcome": "failed",
-   "note": "Page loads but the verifier did not find the expected 2.500 text. Not used."
+   "note": "Page loads and names Bergkamen and 880 MW. It shows no award for the project."
   }
  ]
 }

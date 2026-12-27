@@ -1,0 +1,389 @@
+{
+  "meta": {
+    "plant_id": "L100000103775",
+    "plant_name": "Killingholme Power Station",
+    "country": "United Kingdom",
+    "mode": "update",
+    "model": "sonnet",
+    "generated": "2026-12-21T19:14:00-07:00",
+    "done": true,
+    "urls_attempted": 5,
+    "urls_verified": 5
+  },
+  "units": [
+    {
+      "gem_unit_id": "G100000409895",
+      "unit_name": "GT1",
+      "findings": {
+        "Status Detail": {
+          "value": "Capacity Market: each of the two modules holds a one year agreement in every delivery year from 2017-18 to 2029-30. The newest agreements, CAN-2029-KILH61-001 and CAN-2029-KILH62-001, were issued on 7 April 2026 for delivery year 2029-30, with derated capacity of 285.925 MW and 289.498 MW.",
+          "refs": [
+            "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/25a5fa2e-873d-41c5-8aaf-fbc2b06d79e6/download/cmu_20261216.csv"
+          ],
+          "verifications": [
+            {
+              "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/25a5fa2e-873d-41c5-8aaf-fbc2b06d79e6/download/cmu_20261216.csv",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true
+            }
+          ],
+          "tier": "high",
+          "independent": false,
+          "note": "This is the Capacity Market record for the two Killingholme modules. The status stays operating.\n\nWhere to find it:\n- Open the register file at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/25a5fa2e-873d-41c5-8aaf-fbc2b06d79e6/download/cmu_20261216.csv and filter the column CMU ID for KILHM1 and KILHM2 (delivery year 2017) up to KILH61 and KILH62 (delivery year 2029). Address in every row: Chase Hill Road Killingholme North Lincolnshire DN40 3LU.\n- The newest rows are KILH61 and KILH62. Column Unique Agreement Identifier reads CAN-2029-KILH61-001 and CAN-2029-KILH62-001. Column Date of Issue of Capacity Agreement reads 07/04/2026. Column De Rated Capacity reads 285.925 and 289.498. Column Connection or DSR Capacity reads 307.578 and 311.422.\n\nRule applied:\n- A Capacity Market agreement goes in Status Detail only. It is in derated MW, so it is not recorded as capacity and it does not change the status."
+        },
+        "Status": {
+          "value": "operating",
+          "refs": [
+            "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+            "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/25a5fa2e-873d-41c5-8aaf-fbc2b06d79e6/download/cmu_20261216.csv"
+          ],
+          "verifications": [
+            {
+              "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true
+            },
+            {
+              "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/25a5fa2e-873d-41c5-8aaf-fbc2b06d79e6/download/cmu_20261216.csv",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true
+            }
+          ],
+          "tier": "high",
+          "independent": false,
+          "note": "The 2026 table of power stations from the government's Digest of UK Energy Statistics lists Killingholme, Uniper UK, DN40 3LU, as operational at the end of May 2026. This is table 5.11, sheet '5.11 Full list', at https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx . Open the row for Site Name Killingholme. The Capacity Market register at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/25a5fa2e-873d-41c5-8aaf-fbc2b06d79e6/download/cmu_20261216.csv also shows agreements for delivery year 2026-27 and later for this site. This replaces the dead link and confirms the status already in the database.",
+          "milestones": [
+            {
+              "status": "operating",
+              "year": 1992,
+              "period": "",
+              "sources": [
+                "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx"
+              ],
+              "note": "DUKES column Year Commissioned reads 1992",
+              "period_note": "The digest gives the year only."
+            }
+          ]
+        },
+        "Fuel": {
+          "value": "fossil gas: natural gas",
+          "refs": [
+            "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx"
+          ],
+          "verifications": [
+            {
+              "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true
+            }
+          ],
+          "tier": "high",
+          "independent": false,
+          "note": "In the same digest sheet at https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx the row for Killingholme shows Primary Fuel as Natural Gas. This replaces the dead link."
+        },
+        "Start year": {
+          "value": "1992",
+          "refs": [
+            "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx"
+          ],
+          "verifications": [
+            {
+              "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true
+            }
+          ],
+          "tier": "high",
+          "independent": false,
+          "note": "In the same digest sheet at https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx the row for Killingholme shows Year Commissioned as 1992. This replaces the dead link."
+        },
+        "Capacity (MW)": {
+          "value": "311.0",
+          "refs": [
+            "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/25a5fa2e-873d-41c5-8aaf-fbc2b06d79e6/download/cmu_20261216.csv"
+          ],
+          "verifications": [
+            {
+              "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/25a5fa2e-873d-41c5-8aaf-fbc2b06d79e6/download/cmu_20261216.csv",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true
+            }
+          ],
+          "tier": "medium",
+          "independent": false,
+          "note": "The Capacity Market Unit register at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/25a5fa2e-873d-41c5-8aaf-fbc2b06d79e6/download/cmu_20261216.csv shows Connection or DSR Capacity 311 for module KILHM1 and for KILHM2, delivery year 2017, and 311 again for KILH01, KILH02, KILH11 and KILH12. This replaces the dead link. It is the grid connection figure, not a named nameplate. The government digest at https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx gives 619 MW for the whole station, which is close to two modules of 311 MW."
+        }
+      },
+      "not_found": [],
+      "notes": "Capacity Market agreements, location and the dead link replacements are reported. No other change found."
+    },
+    {
+      "gem_unit_id": "G100000409894",
+      "unit_name": "GT2",
+      "findings": {
+        "Status Detail": {
+          "value": "Capacity Market: each of the two modules holds a one year agreement in every delivery year from 2017-18 to 2029-30. The newest agreements, CAN-2029-KILH61-001 and CAN-2029-KILH62-001, were issued on 7 April 2026 for delivery year 2029-30, with derated capacity of 285.925 MW and 289.498 MW.",
+          "refs": [
+            "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/25a5fa2e-873d-41c5-8aaf-fbc2b06d79e6/download/cmu_20261216.csv"
+          ],
+          "verifications": [
+            {
+              "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/25a5fa2e-873d-41c5-8aaf-fbc2b06d79e6/download/cmu_20261216.csv",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true
+            }
+          ],
+          "tier": "high",
+          "independent": false,
+          "note": "This is the Capacity Market record for the two Killingholme modules. The status stays operating.\n\nWhere to find it:\n- Open the register file at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/25a5fa2e-873d-41c5-8aaf-fbc2b06d79e6/download/cmu_20261216.csv and filter the column CMU ID for KILHM1 and KILHM2 (delivery year 2017) up to KILH61 and KILH62 (delivery year 2029). Address in every row: Chase Hill Road Killingholme North Lincolnshire DN40 3LU.\n- The newest rows are KILH61 and KILH62. Column Unique Agreement Identifier reads CAN-2029-KILH61-001 and CAN-2029-KILH62-001. Column Date of Issue of Capacity Agreement reads 07/04/2026. Column De Rated Capacity reads 285.925 and 289.498. Column Connection or DSR Capacity reads 307.578 and 311.422.\n\nRule applied:\n- A Capacity Market agreement goes in Status Detail only. It is in derated MW, so it is not recorded as capacity and it does not change the status."
+        },
+        "Status": {
+          "value": "operating",
+          "refs": [
+            "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+            "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/25a5fa2e-873d-41c5-8aaf-fbc2b06d79e6/download/cmu_20261216.csv"
+          ],
+          "verifications": [
+            {
+              "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true
+            },
+            {
+              "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/25a5fa2e-873d-41c5-8aaf-fbc2b06d79e6/download/cmu_20261216.csv",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true
+            }
+          ],
+          "tier": "high",
+          "independent": false,
+          "note": "The 2026 table of power stations from the government's Digest of UK Energy Statistics lists Killingholme, Uniper UK, DN40 3LU, as operational at the end of May 2026. This is table 5.11, sheet '5.11 Full list', at https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx . Open the row for Site Name Killingholme. The Capacity Market register at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/25a5fa2e-873d-41c5-8aaf-fbc2b06d79e6/download/cmu_20261216.csv also shows agreements for delivery year 2026-27 and later for this site. This replaces the dead link and confirms the status already in the database.",
+          "milestones": [
+            {
+              "status": "operating",
+              "year": 1992,
+              "period": "",
+              "sources": [
+                "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx"
+              ],
+              "note": "DUKES column Year Commissioned reads 1992",
+              "period_note": "The digest gives the year only."
+            }
+          ]
+        },
+        "Fuel": {
+          "value": "fossil gas: natural gas",
+          "refs": [
+            "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx"
+          ],
+          "verifications": [
+            {
+              "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true
+            }
+          ],
+          "tier": "high",
+          "independent": false,
+          "note": "In the same digest sheet at https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx the row for Killingholme shows Primary Fuel as Natural Gas. This replaces the dead link."
+        },
+        "Start year": {
+          "value": "1992",
+          "refs": [
+            "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx"
+          ],
+          "verifications": [
+            {
+              "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true
+            }
+          ],
+          "tier": "high",
+          "independent": false,
+          "note": "In the same digest sheet at https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx the row for Killingholme shows Year Commissioned as 1992. This replaces the dead link."
+        },
+        "Capacity (MW)": {
+          "value": "311.0",
+          "refs": [
+            "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/25a5fa2e-873d-41c5-8aaf-fbc2b06d79e6/download/cmu_20261216.csv"
+          ],
+          "verifications": [
+            {
+              "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/25a5fa2e-873d-41c5-8aaf-fbc2b06d79e6/download/cmu_20261216.csv",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true
+            }
+          ],
+          "tier": "medium",
+          "independent": false,
+          "note": "The Capacity Market Unit register at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/25a5fa2e-873d-41c5-8aaf-fbc2b06d79e6/download/cmu_20261216.csv shows Connection or DSR Capacity 311 for module KILHM1 and for KILHM2, delivery year 2017, and 311 again for KILH01, KILH02, KILH11 and KILH12. This replaces the dead link. It is the grid connection figure, not a named nameplate. The government digest at https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx gives 619 MW for the whole station, which is close to two modules of 311 MW."
+        }
+      },
+      "not_found": [],
+      "notes": "Capacity Market agreements, location and the dead link replacements are reported. No other change found."
+    }
+  ],
+  "plant_findings": {
+    "Latitude": {
+      "value": "53.65477",
+      "refs": [
+        "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-VP3933RJ",
+        "https://www.google.com/maps/search/?api=1&query=53.65477,-0.25545"
+      ],
+      "verifications": [
+        {
+          "url": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-VP3933RJ",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=53.65477,-0.25545",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "note": "Location: the plant is now exact, and the point moves about 250 m north of the database point.\n\nWhere to find it:\n- The Environment Agency public register entry for permit EPR/VP3933RJ at https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-VP3933RJ names the site as Killingholme Power Station, Chase Hill Road, North Killingholme, North Lincolnshire, DN40 3LU, held by Uniper UK Limited. The harvested register point is 53.653325, -0.25527.\n- The satellite picture at the point 53.65477, -0.25545 shows the plant footprint: a long turbine hall with two rows of stacks, a switchyard and a laydown area, beside Chase Hill Road. The imagery date is unknown.\n- The point is the centre of the turbine hall. The second large plant to the north west in the same picture is the separate C.GEN site and is not this plant.\n\nRoute: the point was seen on the plant footprint in satellite imagery, so it is exact. The Google Maps pin link is https://www.google.com/maps/search/?api=1&query=53.65477,-0.25545 ."
+    },
+    "Longitude": {
+      "value": "-0.25545",
+      "refs": [
+        "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-VP3933RJ",
+        "https://www.google.com/maps/search/?api=1&query=53.65477,-0.25545"
+      ],
+      "verifications": [
+        {
+          "url": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-VP3933RJ",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=53.65477,-0.25545",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "note": "See the note on Latitude. The point 53.65477, -0.25545 is the centre of the turbine hall in the satellite picture."
+    },
+    "Location accuracy": {
+      "value": "exact",
+      "refs": [
+        "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-VP3933RJ",
+        "https://www.google.com/maps/search/?api=1&query=53.65477,-0.25545"
+      ],
+      "verifications": [
+        {
+          "url": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-VP3933RJ",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=53.65477,-0.25545",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "note": "See the note on Latitude. The plant footprint was seen at the point, and the permit register names the same site, so the point is exact."
+    }
+  },
+  "qa": [],
+  "monitor": [],
+  "newunits": [],
+  "entities": [],
+  "source_log": [
+    {
+      "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/25a5fa2e-873d-41c5-8aaf-fbc2b06d79e6/download/cmu_20261216.csv",
+      "used_for": [
+        "Status Detail",
+        "Capacity (MW)"
+      ],
+      "outcome": "verified",
+      "note": "Capacity Market Unit register of 16 December 2026, read as a file."
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+      "used_for": [
+        "Status",
+        "Fuel",
+        "Start year"
+      ],
+      "outcome": "verified",
+      "note": "Digest of UK Energy Statistics table 5.11, 2026 edition, read as a file."
+    },
+    {
+      "url": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-VP3933RJ",
+      "used_for": [
+        "Latitude",
+        "Longitude",
+        "Location accuracy"
+      ],
+      "outcome": "verified",
+      "note": "Public register page for the Killingholme permit."
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=53.65477,-0.25545",
+      "used_for": [
+        "Latitude",
+        "Longitude"
+      ],
+      "outcome": "verified",
+      "note": "Map pin."
+    },
+    {
+      "url": "https://remit-uniper.energy/Umm",
+      "used_for": [
+        "Fuel",
+        "Capacity (MW)",
+        "Status",
+        "Start year"
+      ],
+      "outcome": "dead",
+      "note": "The old address is dead (404 or gone). Tried: the current address through the fetch ladder, then the Wayback Machine copy listed next in this log."
+    },
+    {
+      "url": "https://web.archive.org/web/20221128185847/https://remit-uniper.energy/Umm",
+      "used_for": [
+        "Fuel",
+        "Capacity (MW)",
+        "Status",
+        "Start year"
+      ],
+      "outcome": "not relevant",
+      "note": "Saved copy: the live page is gone. I read the Wayback Machine copy of 28 November 2022. It is the shell of the Uniper urgent market messages page and lists no plant rows, so it does not show Killingholme's fuel, capacity, status or start year. The values rest on the other sources in this log."
+    }
+  ],
+  "location": {
+    "method": "imagery",
+    "location_route": "The turbine hall and stacks were seen in satellite imagery at the point, and the Environment Agency permit register names the same address.",
+    "moved_m": 250,
+    "control_points": [],
+    "fit_m": null,
+    "image": "work/sweep_united-kingdom/maps/L100000103775_2.png",
+    "needs_review": false,
+    "review_note": ""
+  }
+}

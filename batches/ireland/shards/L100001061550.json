@@ -1,0 +1,107 @@
+{
+ "meta": {
+  "plant_id": "L100001061550",
+  "plant_name": "Herbata Data Centre power station",
+  "country": "Ireland",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-24T14:47:59-07:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 5
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001070533",
+   "unit_name": "1",
+   "findings": {},
+   "not_found": [
+    "Start year",
+    "Equipment Manufacturer/Model",
+    "Number Of Engines",
+    "Capacity Per Engine",
+    "Backup Power"
+   ],
+   "notes": "Kildare County Council granted permission on 20 August 2025. The grant was appealed, and the appeals board case page still shows the case as due for decision by 28 January 2026 with no outcome. I found no start year, turbine make or model, or engine count, and no capacity auction entry for this plant."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001070533",
+   "concern_type": "Capacity (MW)",
+   "question": "Is 180 MW the gas plant size or the data hall capacity?",
+   "finding": "A trade press article from August 2025 says each of six data halls offers 30 MW, giving 180 MW for the campus at full buildout. It says half the power comes from an on-site gas plant with gas turbines and engines, so 180 MW may be the data load and not the generating nameplate.",
+   "recommendation": "Keep 180 MW for now and ask the project manager to check the permit documents for the gas plant's electrical rating. Do not change the value until a document states it.",
+   "note": "The article is at https://www.datacenterdynamics.com/en/news/kildare-county-council-grants-permission-for-3bn-data-center-near-naas-ireland/ . The campus site is also described in a Kildare Nationalist article from September 2025 at https://www.kildare-nationalist.ie/news/plans-for-3bn-data-centre-campus-stalled_arid-72032.html . I could not read the council's engine schedule.",
+   "refs": [
+    "https://www.datacenterdynamics.com/en/news/kildare-county-council-grants-permission-for-3bn-data-center-near-naas-ireland/",
+    "https://www.kildare-nationalist.ie/news/plans-for-3bn-data-centre-campus-stalled_arid-72032.html"
+   ],
+   "proposed_value": {}
+  },
+  {
+   "gem_unit_id": "G100001070533",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "When did this unit reach the pre-construction step?",
+   "finding": "The planning application was decided by Kildare County Council on 20 August 2025, which granted permission with 77 conditions. The application itself was lodged earlier, but I did not find its lodging date.",
+   "recommendation": "Date the pre-construction step August 2025, the council's grant decision, unless the council's register gives an earlier lodging date.",
+   "note": "Sources are the trade press article at https://www.datacenterdynamics.com/en/news/kildare-county-council-grants-permission-for-3bn-data-center-near-naas-ireland/ and the appeals board case page at https://www.pleanala.ie/en-ie/case/323677 . The appeals were lodged in September 2025 according to https://www.kildare-nationalist.ie/news/plans-for-3bn-data-centre-campus-stalled_arid-72032.html . I did not find a later decision on the appeals.",
+   "refs": [
+    "https://www.datacenterdynamics.com/en/news/kildare-county-council-grants-permission-for-3bn-data-center-near-naas-ireland/",
+    "https://www.pleanala.ie/en-ie/case/323677",
+    "https://www.kildare-nationalist.ie/news/plans-for-3bn-data-centre-campus-stalled_arid-72032.html"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.pleanala.ie/en-ie/case/323677",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Case still listed as due for decision by 28 January 2026."
+  },
+  {
+   "url": "https://www.irishtimes.com/business/2025/08/21/planners-back-3bn-herbata-data-centre/",
+   "used_for": [
+    "Status",
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Existing source, loads and names the plant."
+  },
+  {
+   "url": "https://www.eplanning.ie/KildareCC/AppFileRefDetails/2460787/0",
+   "used_for": [
+    "Fuel"
+   ],
+   "outcome": "verified",
+   "note": "Existing source, loads."
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/kildare-county-council-grants-permission-for-3bn-data-center-near-naas-ireland/",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Six 30 MW data halls, 180 MW campus."
+  },
+  {
+   "url": "https://www.kildare-nationalist.ie/news/plans-for-3bn-data-centre-campus-stalled_arid-72032.html",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Appeals lodged September 2025."
+  }
+ ]
+}

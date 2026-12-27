@@ -5,41 +5,48 @@
   "country": "Germany",
   "mode": "update",
   "model": "sonnet",
-  "generated": "2026-10-05T15:26:00-04:00",
+  "generated": "2026-11-17T14:00:00-05:00",
   "done": true,
-  "urls_attempted": 8,
-  "urls_verified": 5
+  "urls_attempted": 2,
+  "urls_verified": 2
  },
  "units": [
   {
    "gem_unit_id": "G100000409747",
    "unit_name": "CC1",
    "findings": {
-    "Latest Activity": {
-     "value": "Year: 2026, Month: 4, Day: 20",
-     "refs": [
-      "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101221074/kohlekraftwerk-wedel-soll-mitte-2027-stillgelegt-werden.html"
-     ],
-     "verifications": [
-      {
-       "url": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101221074/kohlekraftwerk-wedel-soll-mitte-2027-stillgelegt-werden.html",
-       "ok": true,
-       "contains_value": true,
-       "name_found": true
-      }
-     ],
-     "tier": "high",
-     "independent": false,
-     "note": "A t-online news article from 20 April 2026 reports that Hamburger Energiewerke expects the Energiepark Hafen, built around the new gas plant on the Dradenau peninsula, to be in operation at the end of 2026. The coal plant at Wedel is now planned to close from 1 July 2027."
-    },
     "Status Detail": {
-     "value": "Delayed. Hamburger Energiewerke expected the Energiepark Hafen gas plant to be in operation at the end of 2026, as reported in April 2026. The Wedel coal plant is planned to close from 1 July 2027.",
+     "value": "In mid-June 2026 the contractor reported 92.3 percent overall progress on the Dradenau plant, with the water treatment plant commissioned and most gas turbine testing done. The operator has asked to close the Wedel coal plant on 1 July 2027, but only once the Dradenau plant is fully in operation.",
      "refs": [
-      "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101221074/kohlekraftwerk-wedel-soll-mitte-2027-stillgelegt-werden.html"
+      "https://www.enka.com/progress-at-germanys-dradenau-combined-heat-and-power-plant-project/",
+      "https://www.ndr.de/nachrichten/schleswig-holstein/pinneberg_segeberg_stormarn/kohlekraftwerk-wedel-betreiber-beantragen-stilllegung,regionnorderstedtnews-2542.html"
      ],
      "verifications": [
       {
-       "url": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101221074/kohlekraftwerk-wedel-soll-mitte-2027-stillgelegt-werden.html",
+       "url": "https://www.enka.com/progress-at-germanys-dradenau-combined-heat-and-power-plant-project/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.ndr.de/nachrichten/schleswig-holstein/pinneberg_segeberg_stormarn/kohlekraftwerk-wedel-betreiber-beantragen-stilllegung,regionnorderstedtnews-2542.html",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "The contractor ENKA's progress report of 3 July 2026 (https://www.enka.com/progress-at-germanys-dradenau-combined-heat-and-power-plant-project/) gives 92.3 percent progress as of mid-June 2026, a 2x2x1 layout with two Siemens SGT-800 gas turbines, and 180 MW electrical output. An NDR news article of 20 April 2026 (https://www.ndr.de/nachrichten/schleswig-holstein/pinneberg_segeberg_stormarn/kohlekraftwerk-wedel-betreiber-beantragen-stilllegung,regionnorderstedtnews-2542.html) says the operator applied to shut the Wedel plant on 1 July 2027, but only after the Dradenau energy park is fully in operation."
+    },
+    "Capacity (MW)": {
+     "value": "180.0",
+     "refs": [
+      "https://www.enka.com/progress-at-germanys-dradenau-combined-heat-and-power-plant-project/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.enka.com/progress-at-germanys-dradenau-combined-heat-and-power-plant-project/",
        "ok": true,
        "contains_value": true,
        "name_found": true
@@ -47,117 +54,118 @@
      ],
      "tier": "high",
      "independent": false,
-     "note": "This replaces the older text that expected 2025 or 2026. It comes from the 20 April 2026 article."
+     "note": "The ENKA report of 3 July 2026 (https://www.enka.com/progress-at-germanys-dradenau-combined-heat-and-power-plant-project/) states the new plant will deliver 180 MW of electrical output. This matches GEM's 180 MW for CC1, so GEM's unit value is confirmed. The comparison database's 180 MW is the CC1 figure only, while GEM's 281 MW is the plant total with the two old gas turbines."
     },
-    "Start year": {
-     "value": "2026",
+    "Turbine/Engine Technology": {
+     "value": "combined cycle",
      "refs": [
-      "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101221074/kohlekraftwerk-wedel-soll-mitte-2027-stillgelegt-werden.html"
+      "https://www.enka.com/progress-at-germanys-dradenau-combined-heat-and-power-plant-project/"
      ],
      "verifications": [
       {
-       "url": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101221074/kohlekraftwerk-wedel-soll-mitte-2027-stillgelegt-werden.html",
+       "url": "https://www.enka.com/progress-at-germanys-dradenau-combined-heat-and-power-plant-project/",
        "ok": true,
        "contains_value": true,
        "name_found": true
       }
      ],
-     "tier": "medium",
+     "tier": "high",
      "independent": false,
-     "note": "The article says the plant should be in operation at the end of 2026. That supports 2026 as the start year but is a plan and not a confirmed start."
+     "note": "ENKA describes a 2x2x1 layout with two gas turbines, two heat recovery boilers and one steam turbine, so it is a combined cycle."
+    },
+    "Equipment Manufacturer/Model": {
+     "value": "Siemens Energy: SGT-800, Siemens Energy: SGT-800",
+     "refs": [
+      "https://www.enka.com/progress-at-germanys-dradenau-combined-heat-and-power-plant-project/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.enka.com/progress-at-germanys-dradenau-combined-heat-and-power-plant-project/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "ENKA names two Siemens SGT-800 gas turbines. GEM already shows this value."
     }
    },
    "not_found": [
-    "Capacity (MW)",
-    "Turbine/Engine Technology",
-    "Equipment Manufacturer/Model"
+    "Start year",
+    "Owner(s)"
    ],
-   "notes": "Status stays construction. The operator reported delays and gave end of 2026 as the target. I could not read a page that states 180 MW, so capacity is not reported."
+   "notes": "The unit is still under construction. No source gives a commissioning date newer than the end-of-2026 target in earlier reports, and the project is visibly moving, so Latest Activity is left blank. The undated construction step in the validation report was not dated: no document found gives the month construction began."
   },
   {
    "gem_unit_id": "G100000412831",
    "unit_name": "GT1",
    "findings": {},
    "not_found": [],
-   "notes": "Nothing to check for this unit, so it was not researched."
+   "notes": "Nothing to check for this unit."
   },
   {
    "gem_unit_id": "G100000412830",
    "unit_name": "GT2",
    "findings": {},
    "not_found": [],
-   "notes": "Nothing to check for this unit, so it was not researched."
+   "notes": "Nothing to check for this unit."
   }
  ],
  "plant_findings": {},
  "qa": [
   {
    "gem_unit_id": "G100000409747",
-   "concern_type": "owner",
-   "recommendation": "Update the owner after confirming a second source.",
-   "note": "The article says the city of Hamburg bought the Wedel plant back from Vattenfall in 2019 and that Hamburger Energiewerke now runs it. The Bundesnetzagentur list dated 26 June 2026 shows Hamburger Energiewerke GmbH as operator of the Wedel coal blocks. GEM still shows Vattenfall Europe Power Management GmbH at 100 percent for all three units. I did not change the owner because the rules need two sources on a closed sale and I did not find the sale document.",
+   "concern_type": "location",
+   "question": "Should the new CC1 unit have its own point at Dradenau, 13 km from Wedel?",
+   "finding": "GEM's point is the old coal plant in Wedel. The new CC1 plant is being built on the Dradenau island in Hamburg, and a satellite picture at 53.51808, 9.91470 shows a plant under construction within about 100 m of that point. The comparison database uses the Dradenau point.",
+   "recommendation": "Keep the Wedel point for the old units. Give CC1 its own location at about 53.5176, 9.9153 if the database allows, or ask the project manager whether to move the plant once the coal units close.",
+   "note": "The Dradenau site is described by ENKA (https://www.enka.com/progress-at-germanys-dradenau-combined-heat-and-power-plant-project/). I could not find a published coordinate, so the point is a satellite read and would be approximate. The earlier note in the database says the plant should be renamed Dradenau once coal is retired.",
    "refs": [
-    "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101221074/kohlekraftwerk-wedel-soll-mitte-2027-stillgelegt-werden.html"
+    "https://www.enka.com/progress-at-germanys-dradenau-combined-heat-and-power-plant-project/"
+   ],
+   "proposed_value": {
+    "Latitude": "53.51760",
+    "Longitude": "9.91530"
+   }
+  },
+  {
+   "gem_unit_id": "G100000409747",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "When did CC1 reach the construction step?",
+   "finding": "No document I found dates the start of construction at Dradenau. The ENKA report of 3 July 2026 only gives progress in mid-June 2026.",
+   "recommendation": "Leave the date blank for now. Optional under the manual.",
+   "note": "Searched the contractor's pages, NDR and general web results. Not found.",
+   "refs": [
+    "https://www.enka.com/progress-at-germanys-dradenau-combined-heat-and-power-plant-project/"
    ]
-  },
-  {
-   "gem_unit_id": "G100000412831",
-   "concern_type": "status",
-   "recommendation": "Check whether both gas turbine units have been retired.",
-   "note": "The Bundesnetzagentur power plant list dated 26 June 2026 has a record named GTKW Wedel, 51 MW net, light heating oil, commissioned 1972, marked permanently shut down with closure year 2025. GEM shows two operating gas turbines of 50.5 MW each from 1972. The register has one record, so it may cover one or both units. Please review.",
-   "refs": []
-  },
-  {
-   "gem_unit_id": "G100000412830",
-   "concern_type": "status",
-   "recommendation": "Same question as for GT1.",
-   "note": "See the note for GT1 about the GTKW Wedel closure in 2025.",
-   "refs": []
   }
  ],
  "monitor": [],
  "newunits": [],
- "entities": [
-  {
-   "entity_name": "Hamburger Energiewerke GmbH",
-   "role": "owner",
-   "lookup_result": "Not run. No owner change was reported, only a question for review."
-  }
- ],
+ "entities": [],
  "source_log": [
   {
-   "url": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101221074/kohlekraftwerk-wedel-soll-mitte-2027-stillgelegt-werden.html",
+   "url": "https://www.enka.com/progress-at-germanys-dradenau-combined-heat-and-power-plant-project/",
    "used_for": [
-    "Latest Activity",
     "Status Detail",
-    "Start year"
+    "Capacity (MW)",
+    "Turbine/Engine Technology",
+    "Equipment Manufacturer/Model"
    ],
    "outcome": "verified",
-   "note": "Loads and states end of 2026 for the Energiepark Hafen and 1 July 2027 for the Wedel closure."
+   "note": "Loaded through the repo fetcher."
   },
   {
-   "url": "https://www.zfk.de/energie/waerme/hamburger-energiewerke-gas-und-dampfturbinen-wurden-angeliefert",
-   "used_for": [
-    "Capacity (MW)"
-   ],
-   "outcome": "failed",
-   "note": "The page loads but the text 180 MW was not found."
-  },
-  {
-   "url": "https://www.hamburger-energiewerke.de/ueber-uns/presse/mehrarbeiten-bei-gas-und-dampfturbinen-anlage-dradenau-notwendig",
+   "url": "https://www.ndr.de/nachrichten/schleswig-holstein/pinneberg_segeberg_stormarn/kohlekraftwerk-wedel-betreiber-beantragen-stilllegung,regionnorderstedtnews-2542.html",
    "used_for": [
     "Status Detail"
    ],
-   "outcome": "failed",
-   "note": "The site returned an HTTP 500 error to the verifier and the fetcher."
-  },
-  {
-   "url": "https://waerme.hamburg/fernwaermesystem/energiepark-hafen",
-   "used_for": [
-    "Capacity (MW)"
-   ],
-   "outcome": "failed",
-   "note": "HTTP 500 error."
+   "outcome": "verified",
+   "note": "NDR article of 20 April 2026."
   }
  ]
 }

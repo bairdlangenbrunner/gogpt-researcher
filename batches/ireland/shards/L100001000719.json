@@ -1,0 +1,92 @@
+{
+ "meta": {
+  "plant_id": "L100001000719",
+  "plant_name": "Ringsend Flexgen power station",
+  "country": "Ireland",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-24T14:54:46-07:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001001066",
+   "unit_name": "1",
+   "findings": {
+    "Start year": {
+     "value": "2024",
+     "refs": [
+      "https://leap.epa.ie/docs/8fad1cfd-2969-4d42-9964-dc93c6dde83c.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://leap.epa.ie/docs/8fad1cfd-2969-4d42-9964-dc93c6dde83c.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2024,
+       "period": "August",
+       "sources": [
+        "https://leap.epa.ie/docs/8fad1cfd-2969-4d42-9964-dc93c6dde83c.pdf"
+       ],
+       "note": "The licence holder's 2024 annual environmental report says the plant started commercial operation on 29 August 2024."
+      }
+     ],
+     "note": "The 2024 annual environmental report that ESB filed with the Environmental Protection Agency says ESB Ringsend Flexgen was commissioned during 2024 and started commercial operation on 29 August 2024. So the start year is 2024."
+    }
+   },
+   "not_found": [],
+   "notes": "Start year and the missing operating date are answered by the 2024 annual environmental report. I could not match this plant to a unit code in the 2029 and 2030 capacity auction report, which lists codes and not plant names, so no award is added to Status Detail."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://leap.epa.ie/docs/8fad1cfd-2969-4d42-9964-dc93c6dde83c.pdf",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "States commercial operation on 29 August 2024."
+  },
+  {
+   "url": "https://www.gasnetworks.ie/about/projects/esb",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Undated page saying the gas connection is operational. Not used as the start year source."
+  },
+  {
+   "url": "https://www.sem-o.com/sites/semo/files/2026-05/2029_2030%20T-4%20Final%20Capacity%20Auction%20Results%20Report%20FCAR2930T-4.pdf",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "not relevant",
+   "note": "No match for this plant by name."
+  }
+ ],
+ "external_checks": [
+  {
+   "record": "IE-22-1",
+   "field": "Start year",
+   "verdict": "other_right",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "The 2024 annual environmental report gives commercial operation on 29 August 2024, matching the other database."
+  }
+ ]
+}

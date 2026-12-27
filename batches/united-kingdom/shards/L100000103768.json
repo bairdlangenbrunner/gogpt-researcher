@@ -1,0 +1,252 @@
+{
+ "meta": {
+  "plant_id": "L100000103768",
+  "plant_name": "Kilroot power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T18:58:16-07:00",
+  "done": true,
+  "urls_attempted": 7,
+  "urls_verified": 5
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000410271",
+   "unit_name": "GT1",
+   "findings": {},
+   "not_found": [],
+   "notes": "Nothing to check on this unit."
+  },
+  {
+   "gem_unit_id": "G100000412962",
+   "unit_name": "GT2",
+   "findings": {},
+   "not_found": [],
+   "notes": "Nothing to check on this unit."
+  },
+  {
+   "gem_unit_id": "G100000412961",
+   "unit_name": "GT3",
+   "findings": {},
+   "not_found": [],
+   "notes": "Nothing to check on this unit."
+  },
+  {
+   "gem_unit_id": "G100000412960",
+   "unit_name": "GT4",
+   "findings": {},
+   "not_found": [],
+   "notes": "Nothing to check on this unit."
+  },
+  {
+   "gem_unit_id": "G100000406374",
+   "unit_name": "GT5",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://irishnews.com/news/business/new-gas-fired-turbines-go-live-at-kilroot-power-station-I4GKUDSNEVC37A3NWTV3C2XIEI"
+     ],
+     "verifications": [
+      {
+       "url": "https://irishnews.com/news/business/new-gas-fired-turbines-go-live-at-kilroot-power-station-I4GKUDSNEVC37A3NWTV3C2XIEI",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2024,
+       "period": "March",
+       "sources": [
+        "https://irishnews.com/news/business/new-gas-fired-turbines-go-live-at-kilroot-power-station-I4GKUDSNEVC37A3NWTV3C2XIEI"
+       ],
+       "note": "The Irish News of 28 March 2024 reports the first export to the grid from the first new open cycle gas turbine on Sunday 24 March 2024."
+      }
+     ],
+     "note": "Replacement source for the dead Belfast Telegraph link.\n\nStatus:\n- Open the Irish News article at https://irishnews.com/news/business/new-gas-fired-turbines-go-live-at-kilroot-power-station-I4GKUDSNEVC37A3NWTV3C2XIEI. The sentence 'the successful first export from the first new open cycle gas turbine (OCGT) at the Kilroot power station site took place on Sunday (March 24)' shows the first new turbine was running by March 2024. The article does not say which of the two units this is, so it supports operating for the new units as a pair only loosely."
+    }
+   },
+   "not_found": [
+    "Status Detail"
+   ],
+   "notes": "Nothing to check on this unit."
+  },
+  {
+   "gem_unit_id": "G100000412959",
+   "unit_name": "GT6, timepoint 1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.epuki.co.uk/about/our-power-stations/kilroot/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.epuki.co.uk/about/our-power-stations/kilroot/",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "low",
+     "independent": false,
+     "milestones": [],
+     "note": "Replacement source for the dead Belfast Telegraph link.\n\nStatus:\n- Open the owner's Kilroot page at https://www.epuki.co.uk/about/our-power-stations/kilroot/. The paragraph that starts 'We recently installed 2x 350MW Siemens SGT-4000F Open Cycle Gas Turbines that operate on natural gas' describes both new turbines as installed and operating. The page has no date, and the repo's checking tool could not match the exact words because the page text is wrapped in markup, so I read the sentence myself."
+    }
+   },
+   "not_found": [
+    "Start year"
+   ],
+   "notes": "I could not find the year the second new turbine began commercial operation. The Irish News of 28 March 2024 (https://irishnews.com/news/business/new-gas-fired-turbines-go-live-at-kilroot-power-station-I4GKUDSNEVC37A3NWTV3C2XIEI) reports first export from the first new turbine on 24 March 2024 only. The Utility Regulator letter of April 2024 (https://www.uregni.gov.uk/files/uregni/documents/2024-04/2024.04.17%20EPNIE%20KGT6%20DL%20Redacted.pdf) says the grid code derogation runs from the moment the unit reaches commercial operation, so it was not yet in commercial operation then. The Beyond Fossil Fuels value of 2024 is plausible but no document I could open states it for this unit."
+  },
+  {
+   "gem_unit_id": "G100001094660",
+   "unit_name": "Unit 1 and 2 Replacement",
+   "findings": {},
+   "not_found": [
+    "Start year",
+    "Equipment Manufacturer/Model",
+    "Latest Activity",
+    "Status Detail"
+   ],
+   "notes": "The announced step date for this unit was not found. I read the Belfast Telegraph article of 6 May 2020 (saved copy), which says Kilroot won a 10-year deal for new gas generation to replace existing coal units, and the Mid and East Antrim Borough Council press release of 6 August 2020 about the planned 600 million pound Kilroot Energy Park at early concept stage. Neither names this unit or gives the date it was announced."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000412959",
+   "concern_type": "Start year",
+   "question": "Is 2024 the right start year for GT6, timepoint 1?",
+   "finding": "The Irish News of 28 March 2024 reports first export from the first new turbine on 24 March 2024. No document I opened gives the commercial operation year for the second turbine.",
+   "recommendation": "Leave Start year blank until a regulator or owner document dates the second turbine's commercial operation; the Beyond Fossil Fuels value of 2024 is not yet backed by a citable source.",
+   "note": "Sources: https://irishnews.com/news/business/new-gas-fired-turbines-go-live-at-kilroot-power-station-I4GKUDSNEVC37A3NWTV3C2XIEI and https://www.uregni.gov.uk/files/uregni/documents/2024-04/2024.04.17%20EPNIE%20KGT6%20DL%20Redacted.pdf (see the section on grid code derogation, which starts from commercial operation).",
+   "refs": [
+    "https://irishnews.com/news/business/new-gas-fired-turbines-go-live-at-kilroot-power-station-I4GKUDSNEVC37A3NWTV3C2XIEI",
+    "https://www.uregni.gov.uk/files/uregni/documents/2024-04/2024.04.17%20EPNIE%20KGT6%20DL%20Redacted.pdf"
+   ],
+   "proposed_value": {
+    "Start year": "2024"
+   }
+  },
+  {
+   "gem_unit_id": "G100001094660",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Which dates can be given for the status steps of the Kilroot unit tasks, including Unit Energy Park CHP?",
+   "finding": "I did not find a dated source for the announced step of Unit 1 and 2 Replacement, nor for the pre-construction step of Unit Energy Park CHP (G100001052356), which is not among this plant's listed units.",
+   "recommendation": "Leave the announced step undated. Ask the project manager whether the 2020 coal replacement deal is this unit.",
+   "note": "Searched the Irish News, the owner's Kilroot page and the Utility Regulator letters only. I also read the Belfast Telegraph article of 6 May 2020 and the council press release of 6 August 2020 at https://www.mynewsdesk.com/uk/meabc/pressreleases/planned-ps600m-transformation-of-kilroot-good-news-for-all-of-northern-ireland-3024946; neither names this unit or dates its announcement.",
+   "refs": [
+    "https://irishnews.com/news/business/new-gas-fired-turbines-go-live-at-kilroot-power-station-I4GKUDSNEVC37A3NWTV3C2XIEI"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001052356",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Should the pre-construction step of the Energy Park CHP unit be dated April 2021?",
+   "finding": "The unit is not in the oil and gas export for this scope, so I cannot stage an edit on it. I looked at the Agenda NI article on the Kilroot Energy Park: it says the owner submitted a planning application to Mid and East Antrim Borough Council in April 2021 and received approval in May 2022. The Department for Infrastructure record names the application as LA02/2021/0439/F, a waste disposal and CHP plant at Kilroot Power Station.",
+   "recommendation": "Add a milestone for the pre-construction step dated April 2021, with the Agenda NI article as the source. Type it in by hand on the Energy Park CHP unit, since it is a biomass unit outside this export.",
+   "note": "Open https://www.agendani.com/kilroot-energy-park-delivering-vital-strategic-energy-and-waste-infrastructure-solutions-for-northern-ireland/ and find the paragraph under the heading about location that starts 'The Kilroot Multi-Fuel CHP facility is the only new large-scale energy from waste facility'; it gives the April 2021 and May 2022 dates. The application number comes from https://www.infrastructure-ni.gov.uk/publications/dfi2022-0109-eir-request-details-about-s26-determination-la0220210439f-waste-disposalchp-plant-kilroot-power-station-station-road-carrickfergus-was-not-regionally-significant-including-all-1-material-submitted-dfi-etc, title line.",
+   "refs": [
+    "https://www.agendani.com/kilroot-energy-park-delivering-vital-strategic-energy-and-waste-infrastructure-solutions-for-northern-ireland/"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.agendani.com/kilroot-energy-park-delivering-vital-strategic-energy-and-waste-infrastructure-solutions-for-northern-ireland/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://irishnews.com/news/business/new-gas-fired-turbines-go-live-at-kilroot-power-station-I4GKUDSNEVC37A3NWTV3C2XIEI",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "First export March 24 2024."
+  },
+  {
+   "url": "https://www.epuki.co.uk/about/our-power-stations/kilroot/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read by hand; says 2x 350 MW installed."
+  },
+  {
+   "url": "https://www.uregni.gov.uk/files/uregni/documents/2024-04/2024.04.17%20EPNIE%20KGT6%20DL%20Redacted.pdf",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Derogation runs from commercial operation."
+  },
+  {
+   "url": "https://www.agendani.com/kilroot-energy-park-a-transition-milestone/",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Loads, contains 2024."
+  },
+  {
+   "url": "https://kilrootenergypark.co.uk/our-initiatives/new-flexible-generation",
+   "used_for": [],
+   "outcome": "failed",
+   "note": "Loads but 340 not on page."
+  },
+  {
+   "url": "https://www.belfasttelegraph.co.uk/business/northern-ireland/kilroot-power-station-owner-wins-major-supply-contracts-39184052.html",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "dead",
+   "note": "The live address is dead (checked with fetch.py on 22 December 2026). A saved copy was opened from the Wayback Machine; the entry for the web.archive.org address says what it shows."
+  },
+  {
+   "url": "https://www.agendani.com/kilroot-energy-park-delivering-vital-strategic-energy-and-waste-infrastructure-solutions-for-northern-ireland/",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Pre-construction date for Energy Park CHP: application April 2021, approved May 2022."
+  },
+  {
+   "url": "https://web.archive.org/web/20220709023024/https://www.belfasttelegraph.co.uk/business/northern-ireland/kilroot-power-station-owner-wins-major-supply-contracts-39184052.html",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy of https://www.belfasttelegraph.co.uk/business/northern-ireland/kilroot-power-station-owner-wins-major-supply-contracts-39184052.html. Belfast Telegraph article of 6 May 2020, saved 9 July 2022, opened. It says Kilroot has won a 10-year deal for new gas generation to replace existing coal units, which shows the new Kilroot gas units won a Capacity Market agreement."
+  }
+ ],
+ "external_checks": [
+  {
+   "record": "UK-72-6",
+   "field": "Start year",
+   "verdict": "not_settled",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "No citable document dates the second new turbine's commercial operation; first turbine exported March 2024."
+  }
+ ]
+}

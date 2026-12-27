@@ -1,0 +1,91 @@
+{
+ "meta": {
+  "plant_id": "L100000400746",
+  "plant_name": "Fawley Refinery power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T19:09:19-07:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400746",
+   "unit_name": "1",
+   "findings": {
+    "Status Detail": {
+     "value": "Capacity Market register: the refinery combined heat and power gas turbine (component E_FAWN-1) holds agreements in the four year ahead auctions through delivery year 2029-30, with a derated capacity near 126 MW.",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Capacity Market component file dated 16 December 2026 lists Esso's Fawley refinery combined heat and power unit in every auction from 2017-18 to 2029-30.\n\nWhere to find it:\n- Open https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and find Component ID E_FAWN-1 (also written E-FAWN-1).\n- Its description reads 'Gas Turbine Combined Heat & Power Unit connected to the Local Distribution Network at 132kV at their Fawley North Sub-Station'.\n- In the 2027-28 four year ahead auction (capacity market unit EMG-23) the connection capacity is 138.443 MW and the derated capacity is 126.8 MW. In 2029-30 (EMG254) it is 138.36 MW and 125.617 MW.\n\nWhy no status change:\n- An agreement never changes status by itself, and derated figures are never entered as capacity. The unit stays operating."
+    }
+   },
+   "not_found": [
+    "Capacity (MW)"
+   ],
+   "notes": "Capacity left at 125 MW because no nameplate document was found. The gone ExxonMobil link was not replaced within this task's budget."
+  }
+ ],
+ "plant_findings": {},
+ "external_checks": [
+  {
+   "record": "UK-60-1",
+   "field": "Capacity (MW)",
+   "verdict": "not_settled",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "The Capacity Market file shows 138.4 MW connection capacity and 126 MW derated, which supports neither 125 nor 150 MW as nameplate."
+  }
+ ],
+ "qa": [
+  {
+   "gem_unit_id": "G100000400746",
+   "concern_type": "scope",
+   "question": "Are two other Fawley refinery combined heat and power units missing from GEM?",
+   "finding": "The Capacity Market file lists capacity market units EPCMU314-1 (48.394 MW) and EPCMU314-2 (31.401 MW) at the Esso Fawley refinery, in addition to the 138 MW unit E_FAWN-1. GEM holds one 125 MW unit.",
+   "recommendation": "Look for a document that gives the Fawley refinery's turbine list, then add units or note them as part of the existing unit.",
+   "note": "The register's connection capacity of 138.4 MW for component E_FAWN-1 is a grid connection figure, not the nameplate rating, so I did not change GEM's 125 MW.\n\nDetails:\n- File: https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv, Component ID E_FAWN-1, row for auction 2027-28 (T-4), column 'Connection or DSR Capacity' reads 138.443.\n- The same refinery has two more units, EPCMU314-1 (48.394 MW) and EPCMU314-2 (31.401 MW), that GEM does not list. The file does not say what they are.\n- No document stating the nameplate was found. The Beyond Fossil Fuels figure of 150 MW is not confirmed by this file.",
+   "refs": [
+    "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+   "used_for": [
+    "Status Detail",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Capacity Market component file of 16 December 2026, read with python."
+  },
+  {
+   "url": "https://publications.exxonmobil.com/view/364606171/8/",
+   "used_for": [
+    "Status",
+    "CHP",
+    "Start year",
+    "Owner(s)"
+   ],
+   "outcome": "not relevant",
+   "note": "Existing link listed as gone; not retried."
+  }
+ ]
+}

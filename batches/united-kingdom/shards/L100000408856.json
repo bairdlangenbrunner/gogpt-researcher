@@ -1,0 +1,129 @@
+{
+ "meta": {
+  "plant_id": "L100000408856",
+  "plant_name": "Lemington power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T12:00:00-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000412958",
+   "unit_name": "IC",
+   "findings": {
+    "Status": {
+     "value": "cancelled - inferred 4 y",
+     "refs": [
+      "https://www.chroniclelive.co.uk/business/business-news/plans-revealed-25m-energy-plant-16281260"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.chroniclelive.co.uk/business/business-news/plans-revealed-25m-energy-plant-16281260",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the Chronicle Live article at https://www.chroniclelive.co.uk/business/business-news/plans-revealed-25m-energy-plant-16281260. The byline reads 'Coreena Ford Business Reporter 17:04, 15 May 2019' and the text says Sambar Power 'hopes to have a planning decision later this year'. This is the newest report on the gas project that I found. Four years after May 2019 is 2023, so the inferred cancelled status stands. No document dated after 2019 shows the gas plant moving, so the comparison database's pre-construction status is not supported.",
+     "milestones": [
+      {
+       "status": "cancelled - inferred 4 y",
+       "year": 2023,
+       "period": "May",
+       "sources": [
+        "https://www.chroniclelive.co.uk/business/business-news/plans-revealed-25m-energy-plant-16281260"
+       ],
+       "note": "Latest Activity is 15 May 2019, so the four-year inference date is May 2023"
+      }
+     ]
+    },
+    "Latest Activity": {
+     "value": "Year: 2019, Month: 5, Day: 15",
+     "refs": [
+      "https://www.chroniclelive.co.uk/business/business-news/plans-revealed-25m-energy-plant-16281260"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.chroniclelive.co.uk/business/business-news/plans-revealed-25m-energy-plant-16281260",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Chronicle Live article at https://www.chroniclelive.co.uk/business/business-news/plans-revealed-25m-energy-plant-16281260 is dated 15 May 2019 in its byline. It reports Sambar Power's scoping request for a gas peaking plant at Lemington. It is the newest dated report of activity on the gas plant that I found."
+    },
+    "Status Detail": {
+     "value": "Newest report found of the gas project: a Chronicle Live article of 15 May 2019 said Sambar Power had filed an environmental scoping request with Newcastle City Council for a gas peaking plant at the former Lemington power station site. No later gas plant activity was found, so the status was inferred as cancelled four years after May 2019.\n\nhttps://www.chroniclelive.co.uk/business/business-news/plans-revealed-25m-energy-plant-16281260",
+     "refs": [
+      "https://www.chroniclelive.co.uk/business/business-news/plans-revealed-25m-energy-plant-16281260"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.chroniclelive.co.uk/business/business-news/plans-revealed-25m-energy-plant-16281260",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "New text for the top of the box. It comes from the Chronicle Live article at https://www.chroniclelive.co.uk/business/business-news/plans-revealed-25m-energy-plant-16281260 (dated 15 May 2019), which says Sambar Power filed an environmental scoping request with Newcastle City Council for a gas peaking plant at the former Lemington power station site. The shard's earlier search found no later gas plant document, and I did not repeat it."
+    }
+   },
+   "not_found": [
+    "Cancellation year"
+   ],
+   "notes": "Status is an inference, so no cancellation year is reported. I searched for newer reports of the gas plant and found none after 15 May 2019. The existing Status Detail link and the Wayback copy were not needed."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000412958",
+   "concern_type": "Start year",
+   "question": "Should the start year of 2024 be cleared on cancelled unit IC?",
+   "finding": "The unit is cancelled by inference and the manual says cancelled units carry no start year. The status still holds because no gas plant report is newer than May 2019.",
+   "recommendation": "Clear the Start year of 2024 on unit IC.",
+   "note": "The start year source is the Chronicle Live article at https://www.chroniclelive.co.uk/business/business-news/plans-revealed-25m-energy-plant-16281260, which gives no start date in the text I read.",
+   "refs": [
+    "https://www.chroniclelive.co.uk/business/business-news/plans-revealed-25m-energy-plant-16281260"
+   ],
+   "proposed_value": {
+    "Start year": ""
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.chroniclelive.co.uk/business/business-news/plans-revealed-25m-energy-plant-16281260",
+   "used_for": [
+    "Status",
+    "Latest Activity",
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Read through fetch.py browser route."
+  }
+ ],
+ "external_checks": [
+  {
+   "record": "UK-74-1",
+   "field": "Status",
+   "verdict": "gem_right",
+   "pattern": "gem_confirmed",
+   "correct_gem_unit_id": "",
+   "reason": "No dated document on the gas plant exists after May 2019."
+  }
+ ]
+}

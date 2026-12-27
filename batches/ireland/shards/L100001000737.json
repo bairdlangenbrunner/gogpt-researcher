@@ -1,0 +1,213 @@
+{
+ "meta": {
+  "plant_id": "L100001000737",
+  "plant_name": "Echelon DUB30 power station",
+  "country": "Ireland",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-24T12:00:00-05:00",
+  "done": true,
+  "urls_attempted": 7,
+  "urls_verified": 6
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001001083",
+   "unit_name": "DUB30",
+   "findings": {
+    "Status Detail": {
+     "value": "No document found that names a gas power plant at DUB30. The Echelon website, in a saved copy from July 2024, gives 90 MW as the IT load of phase 1 of the data centre.",
+     "refs": [
+      "https://web.archive.org/web/20240718224555/https://echelon-dc.com/dub30/"
+     ],
+     "verifications": [
+      {
+       "url": "https://web.archive.org/web/20240718224555/https://echelon-dc.com/dub30/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The saved copy at https://web.archive.org/web/20240718224555/https://echelon-dc.com/dub30/ says DUB30 is at Kish, with phase 1 of 90MW IT load, planning for 90 MW of IT load in 3 buildings, and a 110kV substation application in progress. It says nothing of gas generation. This is a saved copy of a page that is now gone."
+    }
+   },
+   "not_found": [
+    "Status",
+    "Capacity (MW)",
+    "Turbine/Engine Technology",
+    "Equipment Manufacturer/Model",
+    "Number Of Engines",
+    "Capacity Per Engine",
+    "Start year",
+    "Latest Activity",
+    "Owner(s)",
+    "Backup Power",
+    "Captive industry use",
+    "Captive industry type",
+    "Captive non-industry use"
+   ],
+   "notes": "I could not find any document for a gas plant at DUB30. The 90 MW in the database matches the data centre's IT load, not a generating plant. Status is left as it is until the project manager decides."
+  }
+ ],
+ "plant_findings": {
+  "City": {
+   "value": "Arklow",
+   "refs": [
+    "https://www.irishexaminer.com/business/companies/arid-41629249.html",
+    "https://www.google.com/maps/search/?api=1&query=52.77401,-6.17316"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.irishexaminer.com/business/companies/arid-41629249.html",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=52.77401,-6.17316",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    }
+   ],
+   "tier": "high",
+   "independent": true,
+   "note": "The Irish Examiner of 9 May 2025 at https://www.irishexaminer.com/business/companies/arid-41629249.html says the DUB30 campus is at the Kish Business Park, about 5 km from the Arklow campus. Data Center Dynamics at https://www.datacenterdynamics.com/en/news/echelon-data-centres-granted-planning-approval-for-100mw-data-center-in-county-wicklow-ireland/ calls the site Arklow. Pin link: https://www.google.com/maps/search/?api=1&query=52.77401,-6.17316"
+  },
+  "Local area (taluk, county)": {
+   "value": "Wicklow",
+   "refs": [
+    "https://www.datacenterdynamics.com/en/news/echelon-data-centres-granted-planning-approval-for-100mw-data-center-in-county-wicklow-ireland/",
+    "https://www.google.com/maps/search/?api=1&query=52.77401,-6.17316"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.datacenterdynamics.com/en/news/echelon-data-centres-granted-planning-approval-for-100mw-data-center-in-county-wicklow-ireland/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=52.77401,-6.17316",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    }
+   ],
+   "tier": "medium",
+   "independent": true,
+   "note": "Data Center Dynamics at https://www.datacenterdynamics.com/en/news/echelon-data-centres-granted-planning-approval-for-100mw-data-center-in-county-wicklow-ireland/ says Wicklow County Council granted the planning permission for the Kish Business Park site. Pin link: https://www.google.com/maps/search/?api=1&query=52.77401,-6.17316"
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100001001083",
+   "concern_type": "existence",
+   "question": "Is there any gas power plant at Echelon DUB30, or only a data centre?",
+   "finding": "The 2021 planning approval at https://www.datacenterdynamics.com/en/news/echelon-data-centres-granted-planning-approval-for-100mw-data-center-in-county-wicklow-ireland/ and a saved copy of Echelon's page at https://web.archive.org/web/20240718224555/https://echelon-dc.com/dub30/ describe a data centre with 90 MW of IT load. The Irish Examiner at https://www.irishexaminer.com/business/companies/arid-41629249.html and RTE at https://rte.ie/news/business/2026/0326/1565296-echelon-plans-first-green-energy-park-in-co-wicklow/ describe energy centres only at DUB20. No document names engines, turbines or generating capacity at DUB30.",
+   "recommendation": "Treat the 90 MW as IT load. Move this unit to the watch list with no generation named, or cancel it, until a permit or licence names a power plant.",
+   "note": "The licence application found for Arklow is for the DUB20 site only. The 2021 grant was for three data centre buildings. The old Echelon DUB30 page is gone and only a saved copy was readable.",
+   "refs": [
+    "https://www.datacenterdynamics.com/en/news/echelon-data-centres-granted-planning-approval-for-100mw-data-center-in-county-wicklow-ireland/",
+    "https://web.archive.org/web/20240718224555/https://echelon-dc.com/dub30/",
+    "https://www.irishexaminer.com/business/companies/arid-41629249.html",
+    "https://rte.ie/news/business/2026/0326/1565296-echelon-plans-first-green-energy-park-in-co-wicklow/"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001001083",
+   "concern_type": "Status",
+   "question": "Should DUB30 be shelved as the other database says?",
+   "finding": "The other database lists DUB30 as shelved. I found no document that says so. The Irish Examiner of 9 May 2025 at https://www.irishexaminer.com/business/companies/arid-41629249.html says construction at DUB30 will follow DUB20.",
+   "recommendation": "Leave the status pre-construction for now and settle it with the existence question above.",
+   "note": "No newer report on DUB30 was found. Latest Activity left blank.",
+   "refs": [
+    "https://www.irishexaminer.com/business/companies/arid-41629249.html"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001001083",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "When did DUB30 reach the pre-construction step?",
+   "finding": "The only dated step found is Wicklow County Council's planning grant for the data centre in April 2021, reported on 10 May 2021 at https://www.datacenterdynamics.com/en/news/echelon-data-centres-granted-planning-approval-for-100mw-data-center-in-county-wicklow-ireland/ . It covers the data centre, not a power plant.",
+   "recommendation": "Do not date the step from this grant. If the unit stays, ask the project manager for the permit that names the power plant.",
+   "note": "No permit naming generation was found.",
+   "refs": [
+    "https://www.datacenterdynamics.com/en/news/echelon-data-centres-granted-planning-approval-for-100mw-data-center-in-county-wicklow-ireland/"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://web.archive.org/web/20240718224555/https://echelon-dc.com/dub30/",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy; live page returns 404."
+  },
+  {
+   "url": "https://echelon-dc.com/dub30/",
+   "used_for": [
+    "Capacity (MW)",
+    "Fuel",
+    "Owner(s)"
+   ],
+   "outcome": "dead",
+   "note": "404 live; the saved copy shows IT load, not gas capacity."
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/echelon-data-centres-granted-planning-approval-for-100mw-data-center-in-county-wicklow-ireland/",
+   "used_for": [
+    "Local area (taluk, county)",
+    "City"
+   ],
+   "outcome": "verified",
+   "note": "May 2021."
+  },
+  {
+   "url": "https://www.irishexaminer.com/business/companies/arid-41629249.html",
+   "used_for": [
+    "City"
+   ],
+   "outcome": "verified",
+   "note": "May 2025."
+  },
+  {
+   "url": "https://rte.ie/news/business/2026/0326/1565296-echelon-plans-first-green-energy-park-in-co-wicklow/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Names DUB30 only as part of the investment."
+  }
+ ],
+ "external_checks": [
+  {
+   "record": "IE-2-1",
+   "field": "Status",
+   "verdict": "not_settled",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "I found no document for a DUB30 gas plant, so neither pre-construction nor shelved could be shown."
+  }
+ ],
+ "location": {
+  "method": "imagery",
+  "location_route": "The Irish Examiner places the DUB30 campus at Kish Business Park, Arklow, and a satellite picture at GEM's point shows large data center buildings under construction there.",
+  "moved_m": 0,
+  "control_points": [],
+  "fit_m": null,
+  "image": "",
+  "needs_review": false,
+  "review_note": ""
+ }
+}

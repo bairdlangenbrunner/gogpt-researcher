@@ -1,0 +1,363 @@
+{
+  "meta": {
+    "plant_id": "L100000400742",
+    "plant_name": "Damhead Creek power station",
+    "country": "United Kingdom",
+    "mode": "update",
+    "model": "sonnet",
+    "generated": "2026-12-21T19:10:00-05:00",
+    "done": true,
+    "urls_attempted": 6,
+    "urls_verified": 6
+  },
+  "units": [
+    {
+      "gem_unit_id": "G100000400742",
+      "unit_name": "1",
+      "findings": {
+        "Capacity (MW)": {
+          "value": "805.0",
+          "refs": [
+            "https://vpi.energy/solutions/damhead-creek/"
+          ],
+          "verifications": [
+            {
+              "url": "https://vpi.energy/solutions/damhead-creek/",
+              "ok": true,
+              "contains_value": false,
+              "name_found": true
+            }
+          ],
+          "tier": "medium",
+          "independent": false,
+          "note": "The owner's page at https://vpi.energy/solutions/damhead-creek/ says Damhead Creek is an 812MW combined cycle gas turbine power plant. GEM holds 805 MW from an older source. The capacity market register shows 812 MW connection capacity for component T_DAMC-1 at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv. I report no change, because the older figure may be a net value, and ask in a question."
+        }
+      },
+      "not_found": [
+        "CHP data source"
+      ],
+      "notes": "CHP is no in GEM. The owner's page and the Capacity Market register describe the plant as a combined cycle gas turbine plant but neither says whether it supplies heat, so no source for CHP was found."
+    },
+    {
+      "gem_unit_id": "G100000406355",
+      "unit_name": "4, timepoint 1",
+      "findings": {
+        "Capacity (MW)": {
+          "value": "900.0",
+          "refs": [
+            "https://vpi.energy/solutions/damhead-creek/",
+            "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+          ],
+          "verifications": [
+            {
+              "url": "https://vpi.energy/solutions/damhead-creek/",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true
+            },
+            {
+              "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true
+            }
+          ],
+          "tier": "high",
+          "independent": false,
+          "note": "Capacity, technology and CCS:\n- Open https://vpi.energy/solutions/damhead-creek/ and read the section with the line 'Technology: Combined cycle gas turbine with carbon capture' and 'Capacity: 900 MW'.\n- The text above it says 'We're also exploring the opportunity to develop a new 900MW combined cycle gas turbine (CCGT) power station with carbon capture. If built, the plant would be operational by 2030'. The page names only one new unit.\n- The Capacity Market register at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv has two Damhead Creek 2 units, 22DC_4 and 22DC_5, each 900 MW connection capacity (822.06 MW derated) in the 2026-27 four-year-ahead auction."
+        },
+        "Turbine/Engine Technology": {
+          "value": "combined cycle",
+          "refs": [
+            "https://vpi.energy/solutions/damhead-creek/",
+            "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+          ],
+          "verifications": [
+            {
+              "url": "https://vpi.energy/solutions/damhead-creek/",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true
+            },
+            {
+              "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true
+            }
+          ],
+          "tier": "high",
+          "independent": false,
+          "note": "The owner's page at https://vpi.energy/solutions/damhead-creek/ says 'Combined cycle gas turbine with carbon capture'. The register row for 22DC_4 reads 'A new Combined Cycle Gas Turbine unit (unit 4) at Damhead Creek 2 power plant' in https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv."
+        },
+        "Start year": {
+          "value": "2030",
+          "refs": [
+            "https://vpi.energy/solutions/damhead-creek/"
+          ],
+          "verifications": [
+            {
+              "url": "https://vpi.energy/solutions/damhead-creek/",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true
+            }
+          ],
+          "tier": "high",
+          "independent": false,
+          "note": "The owner's page at https://vpi.energy/solutions/damhead-creek/ says 'the plant would be operational by 2030'. The page is dated January 2025. A start year of 2030 is a scheduled event: the human adds a new scheduled event with Event Year 2030 and Source Year 2025."
+        },
+        "Status Detail": {
+          "value": "December 2026: the Capacity Market register lists unit 4 (component 22DC_4, 900 MW, new combined cycle) at Damhead Creek 2 in the 2026-27 four-year-ahead auction. The owner's website says a 900 MW plant with carbon capture could be operating by 2030.",
+          "refs": [
+            "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+            "https://vpi.energy/solutions/damhead-creek/"
+          ],
+          "verifications": [
+            {
+              "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true
+            },
+            {
+              "url": "https://vpi.energy/solutions/damhead-creek/",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true
+            }
+          ],
+          "tier": "high",
+          "independent": false,
+          "note": "Status:\n- Open https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and find 22DC_4, and open https://vpi.energy/solutions/damhead-creek/ for the 2030 sentence.\n- Neither is a permit, so the status stays pre-construction as GEM holds it."
+        }
+      },
+      "not_found": [
+        "Equipment Manufacturer/Model",
+        "Conversion/replacement?",
+        "Latest Activity",
+        "Pre-construction date"
+      ],
+      "notes": "Not found: a turbine maker, a planning application date for unit 4, or any document linking it to a converted or replaced unit. The name 'timepoint 1' appears to separate it from the 2000 plant and is not a conversion. Latest Activity stays blank since the 2026 register is recent."
+    },
+    {
+      "gem_unit_id": "G100000406354",
+      "unit_name": "5, timepoint 1",
+      "findings": {
+        "Status Detail": {
+          "value": "December 2026: the Capacity Market register lists unit 5 (component 22DC_5, 900 MW, new combined cycle) at Damhead Creek 2 in the 2026-27 four-year-ahead auction. The owner's website names only one 900 MW new unit.",
+          "refs": [
+            "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+            "https://vpi.energy/solutions/damhead-creek/"
+          ],
+          "verifications": [
+            {
+              "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true
+            },
+            {
+              "url": "https://vpi.energy/solutions/damhead-creek/",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true
+            }
+          ],
+          "tier": "high",
+          "independent": false,
+          "note": "Status:\n- Open https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and find 22DC_5 with the description 'a new combined cycle gas turbine (unit 5) at Damhead Creek 2 power plant'.\n- Open https://vpi.energy/solutions/damhead-creek/ which mentions a single new 900MW plant.\n- The status stays shelved because the owner's page names only one unit."
+        },
+        "Capacity (MW)": {
+          "value": "900.0",
+          "refs": [
+            "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+          ],
+          "verifications": [
+            {
+              "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true
+            }
+          ],
+          "tier": "high",
+          "independent": false,
+          "note": "Open https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and find 22DC_5 with Connection Capacity 900 and De Rated Capacity 822.06. The 900 MW is the connection figure that GEM already holds."
+        }
+      },
+      "not_found": [
+        "Cancellation year",
+        "Conversion/replacement?",
+        "Latest Activity",
+        "Shelved date"
+      ],
+      "notes": "The unit is still in the register but the owner's page names one new unit, so shelved is kept. No conversion link found. No document gave the date of the shelved step."
+    }
+  ],
+  "plant_findings": {
+    "Owner(s)": {
+      "value": "VPI Power Ltd [100%]",
+      "refs": [
+        "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-DP3933DN"
+      ],
+      "verifications": [
+        {
+          "url": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-DP3933DN",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "medium",
+      "independent": false,
+      "note": "The Environment Agency register entry at https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-DP3933DN lists VPI POWER LIMITED as the permit holder for Damhead Creek Power Station, Kingsnorth, Rochester, ME3 9TX. The Vitol press release at https://www.vitol.com/vitols-vpi-holding-to-acquire-four-ccgts-in-the-uk/ says VPI Holding acquires Damhead Creek. The permit holder is the operating company, so this supports the existing owner but does not itself state ownership."
+    }
+  },
+  "qa": [
+    {
+      "gem_unit_id": "G100000400742",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Does any document state whether Damhead Creek unit 1 is combined heat and power?",
+      "finding": "I searched for a document that states whether unit 1 supplies heat and found none. The owner's page and the Capacity Market register give no heat supply, and the Environment Agency decision of 30 June 2017 says only that the new unit has no suitable heat customers, which does not cover unit 1.",
+      "recommendation": "Leave CHP as no. Add a source only if an Environment Agency permit or an owner document is found that states it for unit 1.",
+      "note": "Looked at: https://vpi.energy/solutions/damhead-creek/ (no mention of heat supply); the Capacity Market register component file of 16 December 2026 (a combined cycle row with no heat entry); and https://assets.publishing.service.gov.uk/media/5a81fc8fed915d74e62352cb/Decision_document.pdf (Environment Agency decision for permit variation EPR/DP3933DN/V002, the paragraph starting 'A combined heat and power ready (CHP-ready) assessment identified that at present there are no suitable heat customers'). That paragraph is about the new unit. The ScottishPower site information and EMAS statement files for Damhead Creek return a not found page.",
+      "refs": [
+        "https://vpi.energy/solutions/damhead-creek/",
+        "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+        "https://assets.publishing.service.gov.uk/media/5a81fc8fed915d74e62352cb/Decision_document.pdf"
+      ],
+      "verifications": [
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/5a81fc8fed915d74e62352cb/Decision_document.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ]
+    },
+    {
+      "gem_unit_id": "G100000406355",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "When did Damhead Creek unit 4 reach pre-construction?",
+      "finding": "I found no planning application or consent for the new units. The register only shows that unit 4 entered the Capacity Market from the 2024-25 four-year-ahead auction.",
+      "recommendation": "Leave the pre-construction step undated and ask the project manager to check the Kent county or Planning Inspectorate record for a variation to the Damhead Creek consent.",
+      "note": "Opened: https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv (Capacity Market register).",
+      "refs": [
+        "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+      ]
+    },
+    {
+      "gem_unit_id": "G100000406354",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "When did Damhead Creek unit 5 reach the shelved step?",
+      "finding": "No document dates the shelving. The owner's page, last changed in January 2025, names only one new unit.",
+      "recommendation": "Leave the shelved step undated, or date it January 2025 from the owner's page if the project manager agrees.",
+      "note": "Opened: https://vpi.energy/solutions/damhead-creek/ and https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv.",
+      "refs": [
+        "https://vpi.energy/solutions/damhead-creek/",
+        "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+      ]
+    },
+    {
+      "gem_unit_id": "G100000400742",
+      "concern_type": "Capacity (MW)",
+      "question": "Should unit 1 capacity be 812 MW, as the owner says, instead of 805 MW?",
+      "finding": "The owner's page at https://vpi.energy/solutions/damhead-creek/ says 812MW and the register shows 812 MW connection capacity. GEM has 805 MW.",
+      "recommendation": "Change the capacity to 812 MW if the project manager accepts the owner's figure as the nameplate value.",
+      "note": "The older GEM source may have given a net figure.",
+      "refs": [
+        "https://vpi.energy/solutions/damhead-creek/",
+        "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+      ],
+      "proposed_value": {
+        "Capacity (MW)": "812"
+      }
+    }
+  ],
+  "external_checks": [
+    {
+      "record": "UK-14-4",
+      "field": "Status",
+      "verdict": "not_settled",
+      "pattern": "",
+      "correct_gem_unit_id": "",
+      "reason": "The register still lists unit 5 but the owner's page names only one new unit, so I could not settle shelved against announced."
+    }
+  ],
+  "entities": [],
+  "monitor": [],
+  "newunits": [],
+  "source_log": [
+    {
+      "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+      "used_for": [
+        "Capacity (MW)",
+        "Status Detail"
+      ],
+      "outcome": "verified",
+      "note": "Spreadsheet download read directly."
+    },
+    {
+      "url": "https://vpi.energy/solutions/damhead-creek/",
+      "used_for": [
+        "Start year",
+        "Capacity (MW)",
+        "Turbine/Engine Technology"
+      ],
+      "outcome": "verified",
+      "note": "Owner page."
+    },
+    {
+      "url": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-DP3933DN",
+      "used_for": [
+        "Owner(s)"
+      ],
+      "outcome": "verified",
+      "note": "Permit holder VPI Power Limited."
+    },
+    {
+      "url": "https://www.vitol.com/vitols-vpi-holding-to-acquire-four-ccgts-in-the-uk/",
+      "used_for": [
+        "Owner(s)"
+      ],
+      "outcome": "verified",
+      "note": "Press release names Damhead Creek."
+    },
+    {
+      "url": "https://ember-climate.org/commentary/2021/02/15/drax-gas-dead/",
+      "used_for": [
+        "Fuel",
+        "Capacity (MW)"
+      ],
+      "outcome": "dead",
+      "note": "The live address is dead (checked with fetch.py on 22 December 2026). A saved copy was opened from the Wayback Machine; the entry for the web.archive.org address says what it shows."
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/5a81fc8fed915d74e62352cb/Decision_document.pdf",
+      "used_for": [
+        "CHP"
+      ],
+      "outcome": "verified",
+      "note": "Environment Agency decision of 30 June 2017; says the new unit has no suitable heat customers; silent on unit 1."
+    },
+    {
+      "url": "https://web.archive.org/web/20220120090403/https://ember-climate.org/commentary/2021/02/15/drax-gas-dead/",
+      "used_for": [
+        "Fuel",
+        "Capacity (MW)"
+      ],
+      "outcome": "not relevant",
+      "note": "Saved copy of https://ember-climate.org/commentary/2021/02/15/drax-gas-dead/. Ember article of 15 February 2021, saved 20 January 2022, opened. It is about the dropped Drax gas plant and does not mention Damhead Creek, so it shows neither a fuel nor a capacity for this plant."
+    }
+  ]
+}

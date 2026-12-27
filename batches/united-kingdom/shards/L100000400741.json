@@ -1,0 +1,138 @@
+{
+ "meta": {
+  "plant_id": "L100000400741",
+  "plant_name": "Cottam Development Centre power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T19:07:47-07:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400741",
+   "unit_name": "1",
+   "findings": {
+    "Status Detail": {
+     "value": "The Capacity Market Register lists the Cottam Development Centre combined cycle unit, component T_CDCL-1, with four-year-ahead agreements for every delivery year from 2018-19 to 2029-30. For 2029-30 the connection capacity is 445 MW and the derated capacity is 404.016 MW. Agreements are in derated megawatts and do not change the status. Source: NESO Capacity Market Register component file of 16 December 2026, https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv , CMU ID CDCL51.",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Loaded with no expected text. I read the matching row in the downloaded file myself."
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Where to find it:\n- Open https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and filter 'Description of CMU Components' for 'Cottam Development Centre (CDC) CCGT single unit station'.\n- The row for the 2029-30 four-year-ahead auction has CMU ID CDCL51, Connection or DSR Capacity 445 and De Rated Capacity 404.016."
+    },
+    "CHP": {
+     "value": "no",
+     "refs": [
+      "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Loaded with no expected text. I read the matching row in the downloaded file myself."
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "DUKES is the government's Digest of UK Energy Statistics, table 5.11, edition covering stations operating at the end of May 2026.\n\nWhere to find it:\n- Open the workbook at https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx and go to the sheet named '5.11 Full list'.\n- The row for Site Name 'Cottam Development Centre' shows Type 'CCGT', CHP 'No', Primary Fuel 'Natural Gas', Installed Capacity 445, Year Commissioned 1999.\n- The CHP column reads 'No', so the plant is not combined heat and power."
+    },
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+     ],
+     "verifications": [
+      {
+       "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Loaded with no expected text. I read the matching row in the downloaded file myself."
+      },
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Loaded with no expected text. I read the matching row in the downloaded file myself."
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This replaces the dead delivery body link in the Status Data Source box. The old link is kept.\n\nWhere to find it:\n- DUKES workbook https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx, sheet '5.11 Full list', row 'Cottam Development Centre'. The sheet lists only stations operating at the end of May 2026.\n- The Capacity Market file https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv still carries an agreement for delivery year 2026-27 for this unit."
+    },
+    "Start year": {
+     "value": "1999",
+     "refs": [
+      "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Loaded with no expected text. I read the matching row in the downloaded file myself."
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This replaces the dead delivery body link in the Start Year Data Source box. The old link is kept.\n\nWhere to find it:\n- DUKES workbook https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx, sheet '5.11 Full list', row 'Cottam Development Centre', column 'Year Commissioned' reads 1999."
+    }
+   },
+   "not_found": [],
+   "notes": "The Status and Start year values stay as they are. Only a live source was added. The capacity of 445 MW matches both the government list and the Capacity Market connection capacity."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+   "used_for": [
+    "CHP",
+    "Status",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "DUKES workbook read."
+  },
+  {
+   "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+   "used_for": [
+    "Status Detail",
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Capacity Market file read."
+  },
+  {
+   "url": "https://www.emrdeliverybody.com/Capacity%20Markets%20Document%20Library/T4%20DY2024-25%20Final%20Results.xlsx",
+   "used_for": [
+    "Status",
+    "Start year"
+   ],
+   "outcome": "not relevant",
+   "note": "Already in the database and reported dead. The brief says a saved copy does not show the value. The register page was reported by the country note as not found. I did not run the full ladder because a live replacement was found."
+  }
+ ]
+}

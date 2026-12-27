@@ -1,0 +1,80 @@
+{
+ "meta": {
+  "plant_id": "L100000400729",
+  "plant_name": "Burghfield power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T21:07:37-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400729",
+   "unit_name": "1",
+   "findings": {
+    "CHP": {
+     "value": "no",
+     "refs": [
+      "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": false
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The national power station list says this station does not produce combined heat and power.\n\nWhere to find it:\n- Open the workbook at https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx and go to the sheet '5.11 Full list'. The row for site 'Burghfield', company 'SSE Group', technology 'Single cycle', has the CHP column set to 'No', primary fuel 'Natural Gas', capacity 50 MW and year commissioned 1998. Its identifier is GAS-000182.\n- This agrees with GEM's start year of 1998 and capacity of 50 MW."
+    },
+    "Status Detail": {
+     "value": "The Capacity Market register of December 2026 lists the Burghfield Mini Power Plant, Cottage Lane, Pingewood, Reading, as one open cycle gas turbine with agreements in most auctions from the one-year-ahead auction for 2017-18 to the four-year-ahead auction for 2029-30. The 2029-30 entry (unit BURG29) shows a connection capacity of 47.04 MW.",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": false,
+       "name_found": false
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This is a Capacity Market entry for the plant.\n\nWhere to find it:\n- Download the register file at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and filter the Description column for '1 x OCGT' with Location 'Burghfield Mini Power Plant, Cottage Lane, Pingewood, Reading'.\n- Unit codes include BURG01, BURG18, BURGH1, BURG21, BUR221, BUR22D, BURG22, BUR231, BURG23, BUR241, BURG24, BUR251, BURG25, BURG26, BURG27, BURG28 and BURG29.\n- The latest row is the 2029-30 (T-4) auction, unit BURG29, connection capacity 47.04.\n\nEffect: Agreement megawatts are derated figures, so they are not recorded as capacity. The agreement does not change the status. GEM's 50 MW comes from the national power station list and is not changed."
+    }
+   },
+   "not_found": [],
+   "notes": "CHP set to no from the national list. Status Detail added from the Capacity Market register."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+   "used_for": [
+    "CHP"
+   ],
+   "outcome": "verified",
+   "note": "Workbook downloaded and row GAS-000182 read."
+  },
+  {
+   "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Register file read."
+  }
+ ]
+}

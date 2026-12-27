@@ -1,0 +1,89 @@
+{
+ "meta": {
+  "plant_id": "L100000407636",
+  "plant_name": "Palm mill power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T21:13:31-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000409967",
+   "unit_name": "1",
+   "findings": {
+    "Status Detail": {
+     "value": "Capacity Market: the register of 16 December 2026 lists agreements for this plant under CMU IDs PPKL01 (T-4 auction 2021-22), PPKL02 (T-4 auction 2028-29, derated 42.504 MW) and PPKL12 (T-4 auction 2029-30, derated 42.429 MW). Register file: https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Rows PPKL01, PPKL02 and PPKL12 at Saddlebow Industrial Estate, Poplar Avenue, Kings Lynn PE34 3AL read in the downloaded file"
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The National Energy System Operator's Capacity Market Register component file of 16 December 2026 lists this plant under three units of account.\n\nWhere to find it:\n- Open the file at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and filter the column \"Location and Post Code\" for \"Poplar Avenue, Kings Lynn, Norfolk, PE34 3AL\".\n- Row CMU ID PPKL01, auction \"2021-22 (T-4) Four Year Ahead Capacity Auction\", delivery year 2021, type \"CHP and autogeneration\". Its description reads \"one Gas Turbine generator, one HRSG boiler, one Back Pressure Steam Turbine generator\".\n- Row PPKL02, \"2028-29 (T-4)\", Combined Heat and Power Gas, connection capacity 46.733 MW, derated capacity 42.504 MW.\n- Row PPKL12, \"2029-30 (T-4)\", the same plant, connection capacity 46.733 MW, derated capacity 42.429 MW.\n\nWhat it means:\n- The plant holds Capacity Market agreements. Derated figures are not nameplate, so capacity is not changed and the status is not changed.\n- Other rows at the same address (CMU IDs REST45, 5RES31, 6RES15, 7RES12 and 8RES12) describe \"1x35MW Gas engine plus 1x12MW steam turbine\". I could not tell whether these are the same units or a different set on the paper mill site, so I did not include them in the text above."
+    }
+   },
+   "not_found": [],
+   "notes": "Only the Capacity Market task was set. I also read the saved copies of the old Risi and IPP Week links on 22 December 2026. The Risi copy gives 33 MW (gas turbine) plus 12 MW (steam turbine), commissioned in spring 2018, supplying electricity and steam to the mill; the IPP Week copy confirms the 2018 commissioning. Neither gives a status after 2018, so the status values keep their current source."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Register file downloaded and read with python."
+  },
+  {
+   "url": "https://technology.risiinfo.com/mills-111",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "Opened through fetch.py on 22 December 2026: the live address does not connect. The saved copy of 6 December 2021 was read; see the web.archive.org entry."
+  },
+  {
+   "url": "https://web.archive.org/web/20211206175937/https://technology.risiinfo.com/mills-111",
+   "used_for": [
+    "Fuel",
+    "Capacity (MW)",
+    "Turbine/Engine Technology",
+    "Start year",
+    "Owner(s)",
+    "CHP"
+   ],
+   "outcome": "verified",
+   "note": "RISI press release of 23 May 2018, read from the saved copy. It says Palm Paper's King's Lynn mill commissioned a combined cycle plant in spring 2018 with a 33 MW gas turbine and a 12 MW steam turbine set, which supplies electricity and steam to the mill. That is 45 MW, combined cycle, natural gas, and heat as well as power. It does not give a status after 2018 or an owner other than Palm Paper."
+  },
+  {
+   "url": "https://www.cwgrp.com/ippweeknews/europe-central-asia/501743-palm-paper-commissions-combined-cycle-power-plant",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "The live address returns a not found page (checked 22 December 2026 through fetch.py). The saved copy of 9 July 2022 was read; see the web.archive.org entry."
+  },
+  {
+   "url": "https://web.archive.org/web/20220709020245/https://www.cwgrp.com/ippweeknews/europe-central-asia/501743-palm-paper-commissions-combined-cycle-power-plant",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "IPPWeek item of 1 June 2018, read from the saved copy. The headline says Palm Paper commissioned a combined cycle power plant and the opening says the plant has already been commissioned. The rest of the article is behind a login."
+  }
+ ]
+}

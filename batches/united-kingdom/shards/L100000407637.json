@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "plant_id": "L100000407637",
+  "plant_name": "Macclesfield Zenca power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T19:13:19-07:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000409968",
+   "unit_name": "1",
+   "findings": {
+    "Status Detail": {
+     "value": "The Capacity Market Register shows a 2023-24 one-year-ahead agreement, CMU ZGEN14, for a combined heat and power unit of 11.661 MW connection capacity and 10.651 MW derated capacity at Charter Way, Macclesfield, postcode SK10 2NA. The register file is dated 16 December 2026.",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The Capacity Market Register has one gas combined heat and power agreement at a Macclesfield address that looks like this plant, but I cannot be sure it is the same unit.\n\nWhere to find it:\n- Open the register component file dated 16 December 2026 at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and filter CMU ID for ZGEN14.\n- The row is in the 2023-24 T-1 auction. Technology class reads 'Combined Heat and Power (CHP)', description 'CHP Unit', connection capacity 11.661, derated capacity 10.651, location 'Charter Way, Macclesfield SK10 2NA, United Kingdom'.\n\nWhat it means:\n- The CMU ID starts with ZGEN, like the plant name, and the address is Charter Way, which is the site of the pharmaceutical works here. The register does not name the owner.\n- GEM records 23 MW for this unit, so the 11.661 MW CHP unit may be one part of the site or a different unit. The agreement is derated capacity, so it is not recorded as capacity and does not change the status.\n- I found no agreement in any other auction for this site."
+    }
+   },
+   "not_found": [],
+   "notes": "Capacity auction task done with an uncertain match."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000409968",
+   "concern_type": "identity",
+   "question": "Is the 11.7 MW Charter Way CHP unit in the 2023 register the same as this 23 MW plant?",
+   "finding": "The Capacity Market Register row for CMU ZGEN14 (2023-24 T-1) is an 11.661 MW CHP unit at Charter Way, Macclesfield SK10 2NA. GEM's unit is 23 MW and the register does not name the owner.",
+   "recommendation": "Ask the Capacity Market Register delivery body or the plant owner whether ZGEN14 is this plant. Keep the Status Detail line if it is, and remove it if not.",
+   "note": "Register file: https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv, row CMU ZGEN14. I did not find a second source tying the CMU to this plant, so the Status Detail finding is marked as only partly checked.",
+   "refs": [
+    "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "The Capacity Market Register component file dated 16 December 2026, downloaded with curl and read with python. Rows were found by plant name, postcode and grid reference."
+  },
+  {
+   "url": "https://www.veolia.com/en/newsroom/thematic-reports/boosting-performances-pharmaceutical-industry",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "The dead links in the brief were not worked, because the brief's fields to report list holds only the fields named in this record."
+  }
+ ]
+}

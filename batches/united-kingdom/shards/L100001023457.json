@@ -1,0 +1,162 @@
+{
+ "meta": {
+  "plant_id": "L100001023457",
+  "plant_name": "Drumcross power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T21:15:34-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001027811",
+   "unit_name": "ICCC, timepoint 1",
+   "findings": {
+    "Status Detail": {
+     "value": "The Capacity Market Register lists a new-build gas fuelled station at Drumcross Farm, near Bathgate, as unit group DRUM01 in the 2021-22 four-year-ahead auction. Forsa Energy's company history says construction at Drumcross was complete in 2024.",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+      "https://www.forsaenergy.com/history",
+      "https://www.ngbailey.com/projects/forsa-energy-drumcross/"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.forsaenergy.com/history",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.ngbailey.com/projects/forsa-energy-drumcross/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "This adds the Capacity Market entry and the completion report to Status Detail.\n\nCapacity Market:\n- Open the register file of 16 December 2026 at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and find the row with CMU ID DRUM01. The auction name is 2021-22 (T-4) Four Year Ahead Capacity Auction. The description reads 'A new build, gas fuelled generation station.' The location reads 'On land north of the A89, Drumcross Farm, near Bathgate EH48 1JY'.\n- The Capacity Market Register is the grid operator's list of units entered in the capacity auctions. A listing there is not by itself proof of an award, and it never changes the status. Its capacity figures are derated, so none is recorded as capacity.\n\nCompletion:\n- Open https://www.forsaenergy.com/history and read the 2024 entry. It says 'Construction on Abercorn, Erskine and Drumcross is complete'. The 2023 entry says construction at Drumcross began.\n- A contractor page dated 12 May 2026 at https://www.ngbailey.com/projects/forsa-energy-drumcross/ says the 22.5 MW standby gas peaking plant is connected at the Drumcross grid supply point.\n\nThis differs from GEM's current Status Detail, which says the plant was still under construction in September 2025. See the separate question on the start year."
+    }
+   },
+   "not_found": [
+    "Conversion/replacement?",
+    "Major area (prefecture, district)"
+   ],
+   "notes": "I found no earlier unit at this site. The Capacity Market Register describes Drumcross as a new build, so the conversion fields are left blank and a question is raised. The words 'timepoint 1' in the unit name are not explained by any source I opened."
+  }
+ ],
+ "plant_findings": {
+  "City": {
+   "value": "Bathgate",
+   "refs": [
+    "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+    "https://www.google.com/maps/search/?api=1&query=55.9079007,-3.5878136"
+   ],
+   "verifications": [
+    {
+     "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "The register row for DRUM01 at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv places the site 'On land north of the A89, Drumcross Farm, near Bathgate EH48 1JY'. The nearest town is therefore Bathgate. The permit index lists a Scottish environmental permit for Drumcross Generation Limited with a Livingston postal address, but that point is 1.5 km east of GEM's point, so I used the register's wording."
+  },
+  "Local area (taluk, county)": {
+   "value": "West Lothian",
+   "refs": [
+    "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+    "https://www.google.com/maps/search/?api=1&query=55.9079007,-3.5878136"
+   ],
+   "verifications": [
+    {
+     "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "The Bathgate postcode EH48 in the register row for DRUM01 at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv is in the West Lothian council area. West Lothian is the local authority for the pin at GEM's point."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100001027811",
+   "concern_type": "conversion-link",
+   "question": "Is Drumcross a new build, not a conversion or replacement of an earlier unit?",
+   "finding": "The Capacity Market Register describes the Drumcross station as 'A new build, gas fuelled generation station.' I found no earlier unit on the site.",
+   "recommendation": "Leave Conversion/replacement? blank. Consider renaming the unit without the words 'timepoint 1' if no earlier unit exists.",
+   "note": "Source: row DRUM01 in the register file at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv. Forsa Energy's history at https://www.forsaenergy.com/history also lists Drumcross as a new construction project that began in 2023.",
+   "refs": [
+    "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+    "https://www.forsaenergy.com/history"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001027811",
+   "concern_type": "Start year",
+   "question": "Should the Drumcross start year be 2024 and not 2025?",
+   "finding": "Forsa Energy's company history says construction at Drumcross was complete in 2024. GEM shows a start year of 2025 and a Status Detail saying the plant was still under construction in September 2025.",
+   "recommendation": "Check the September 2025 source. If it does not show work still under way, change the start year to 2024 and add a dated operating milestone.",
+   "note": "Source: the 2024 entry at https://www.forsaenergy.com/history. The page does not give a month. A contractor page at https://www.ngbailey.com/projects/forsa-energy-drumcross/ dated 12 May 2026 describes the plant as connected.",
+   "refs": [
+    "https://www.forsaenergy.com/history",
+    "https://www.ngbailey.com/projects/forsa-energy-drumcross/"
+   ],
+   "proposed_value": {
+    "Start year": "2024"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+   "used_for": [
+    "Status Detail",
+    "City"
+   ],
+   "outcome": "verified",
+   "note": "Capacity Market Register component file, row DRUM01."
+  },
+  {
+   "url": "https://www.forsaenergy.com/history",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Forsa company history, 2023 and 2024 entries."
+  },
+  {
+   "url": "https://www.ngbailey.com/projects/forsa-energy-drumcross/",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Contractor project page dated 12 May 2026."
+  },
+  {
+   "url": "https://search-the-register.sepa.org.uk/Find-Authorisations",
+   "used_for": [
+    "City"
+   ],
+   "outcome": "not relevant",
+   "note": "I opened the SEPA public register authorisations page (it loads) and read the scope's saved list of Scottish permits instead of typing searches. The one permit with a Livingston address lies 1.5 km from the point, so it was not used for the City value."
+  }
+ ]
+}

@@ -110,6 +110,14 @@ def test_dead_with_saved_copy_must_be_cited(tmp_path):
               retried=retried)
     out, _ = gate_access(b)
     assert out == []
+    # A copy read and found empty (a portal front page) is recorded as not relevant, not verified.
+    (tmp_path / "empty").mkdir()
+    b = batch(tmp_path / "empty", [{"url": DEAD, "outcome": "dead", "note": "HTTP 404"},
+                                   {"url": snap, "outcome": "not relevant",
+                                    "note": "saved copy is the portal front page; lists no plant"}],
+              retried=retried)
+    out, _ = gate_access(b)
+    assert out == []
 
 
 def test_every_capture_lookup_skips_the_merge(monkeypatch):

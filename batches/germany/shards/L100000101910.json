@@ -5,9 +5,9 @@
   "country": "Germany",
   "mode": "update",
   "model": "sonnet",
-  "generated": "2026-10-05T15:29:37-04:00",
+  "generated": "2026-11-17T09:58:45-07:00",
   "done": true,
-  "urls_attempted": 5,
+  "urls_attempted": 3,
   "urls_verified": 3
  },
  "units": [
@@ -15,18 +15,21 @@
    "gem_unit_id": "G100000400122",
    "unit_name": "Block 12",
    "findings": {},
-   "not_found": [],
-   "notes": "The brief asked for no checks on this unit, so nothing is reported."
+   "not_found": [
+    "Retired year",
+    "Start year",
+    "Capacity (MW)"
+   ],
+   "notes": "I could not tie Block 12 to a retirement. The owner's page says the coal plant was shut in April 2024, but nothing found says Block 12 is that plant or when it stopped."
   },
   {
    "gem_unit_id": "G100001027813",
    "unit_name": "GT1, timepoint 1",
    "findings": {
-    "Equipment Manufacturer/Model": {
-     "value": "Siemens SGT-800 C1",
+    "Conversion/replacement?": {
+     "value": "replacement",
      "refs": [
-      "https://www.bs-energy.de/engagement/umwelt/kohleausstieg/",
-      "https://www.energie-und-management.de/nachrichten/energieerzeugung/detail/zwei-neue-heizkraftwerke-in-braunschweig-183157"
+      "https://www.bs-energy.de/engagement/umwelt/kohleausstieg/"
      ],
      "verifications": [
       {
@@ -34,95 +37,134 @@
        "ok": true,
        "contains_value": true,
        "name_found": true
-      },
-      {
-       "url": "https://www.energie-und-management.de/nachrichten/energieerzeugung/detail/zwei-neue-heizkraftwerke-in-braunschweig-183157",
-       "ok": true,
-       "contains_value": true,
-       "name_found": true
       }
      ],
      "tier": "high",
-     "independent": true,
-     "note": "The BS Energy page on the coal exit lists the gas turbine at the Mitte site with manufacturer Siemens and type SGT 800 C1. A trade magazine article from May 2023 also says the gas turbine and heat recovery unit come from Siemens. The article does not give the model."
+     "independent": false,
+     "note": "A BS|ENERGY page on the end of coal at https://www.bs-energy.de/engagement/umwelt/kohleausstieg/ says the coal-fired heating plant at the Mitte site was replaced by a wood-fired biomass plant together with a gas turbine heating plant, and that both new plants went into continuous operation in December 2023. So this gas turbine unit is a replacement."
     }
    },
-   "not_found": [],
-   "notes": "The manufacturer and model are now found. The gas turbine page of the owner no longer loads, so I used the coal exit page."
+   "not_found": [
+    "Capacity (MW)",
+    "Start year"
+   ],
+   "notes": "The owner says the gas turbine heating plant went into continuous operation at the end of 2023. The earlier unit it replaced is the old coal-fired heating plant, whose GEM unit ID I could not determine."
   },
   {
    "gem_unit_id": "G100000400123",
    "unit_name": "GuD",
    "findings": {},
-   "not_found": [],
-   "notes": "The brief asked for no checks on this unit, so nothing is reported."
+   "not_found": [
+    "Capacity (MW)",
+    "Start year",
+    "Retired year"
+   ],
+   "notes": "The owner calls the combined gas and steam turbine plant a third pillar that stays in service. Nothing found changes its status. No earlier unit it replaced was found."
   }
  ],
  "plant_findings": {},
  "qa": [
   {
    "gem_unit_id": "G100000400122",
-   "concern_type": "location",
-   "recommendation": "Check the coordinates of both plants against a map. Do not change them yet.",
-   "note": "GEM puts Braunschweig Mitte and Braunschweig Nord within 100 meters of each other, so at least one coordinate is wrong. A trade magazine article from May 2023 places the Mitte plant on Hamburger Strasse. BS Energy says the Nord plant started in 1963. I did not find a street address for the Nord plant or a document with coordinates for either plant, so I cannot say which coordinate is wrong.",
+   "concern_type": "conversion-link",
+   "question": "Which unit did Block 12 replace, and did it retire in 2024?",
+   "finding": "The owner's page at https://www.bs-energy.de/engagement/umwelt/kohleausstieg/ says the coal-fired heating plant at the Mitte site was taken off the grid in April 2024 after almost 40 years. It does not name Block 12 or give unit numbers.",
+   "recommendation": "Check the coal units at this plant in the coal tracker and set the replaced unit ID by hand. Leave the retired year blank until a document ties Block 12 to the April 2024 shutdown.",
+   "note": "Checks 7. The link to the earlier unit points at ID 0. I found no document that lists the old units by number.",
    "refs": [
-    "https://www.energie-und-management.de/nachrichten/energieerzeugung/detail/zwei-neue-heizkraftwerke-in-braunschweig-183157"
+    "https://www.bs-energy.de/engagement/umwelt/kohleausstieg/"
+   ],
+   "checks": [
+    7
+   ]
+  },
+  {
+   "gem_unit_id": "G100001027813",
+   "concern_type": "conversion-link",
+   "question": "Which GEM unit is the coal plant that GT1 replaced?",
+   "finding": "The owner says the coal heating plant was replaced by a biomass plant and a gas turbine heating plant at https://www.bs-energy.de/engagement/umwelt/kohleausstieg/. The coal unit is not named by number.",
+   "recommendation": "Look up the coal unit at this plant in the coal tracker and enter its ID as the replaced unit.",
+   "note": "I could not find the unit ID from the sources reachable.",
+   "refs": [
+    "https://www.bs-energy.de/engagement/umwelt/kohleausstieg/"
    ]
   },
   {
    "gem_unit_id": "G100000400123",
-   "concern_type": "capacity and register mismatch",
-   "recommendation": "No change now. Review the unit capacities against the regulator's list.",
-   "note": "The regulator's list dated 26 June 2026 shows two Mitte rows, both started in 2023. One is a gas turbine with heat recovery at 68.4 MW gross. The other is named GuD BMHKW at 104.2 MW gross. This does not match GEM's units of 62 MW, 75 MW and 20 MW. The GuD in GEM started in 2010 according to BS Energy. These units were marked as nothing to check, so I report the mismatch only as a question.",
+   "concern_type": "conversion-link",
+   "question": "Did the GuD unit replace any earlier unit at this plant?",
+   "finding": "The owner describes the combined gas and steam turbine plant as an existing plant that stays in service next to the two new plants. Nothing says it replaced an earlier unit.",
+   "recommendation": "Clear the replacement flag on this unit if no replaced unit can be named.",
+   "note": "Checks 7. The link points at ID 0.",
    "refs": [
-    "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+    "https://www.bs-energy.de/engagement/umwelt/kohleausstieg/"
+   ],
+   "checks": [
+    7
    ]
   }
  ],
  "monitor": [],
  "newunits": [],
  "entities": [],
+ "external_checks": [
+  {
+   "record": "DE-23-2, DE-23-3",
+   "field": "Capacity (MW)",
+   "verdict": "not_settled",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "No document found that gives the nameplate figures of the gas turbine and the combined cycle unit."
+  },
+  {
+   "record": "DE-23-2, DE-23-3",
+   "field": "Start year",
+   "verdict": "not_settled",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "The owner confirms the gas turbine started in late 2023, but the combined cycle unit's 2010 start was not rechecked, so the plant-level comparison is not settled."
+  },
+  {
+   "record": "DE-23-1",
+   "field": "Retired year",
+   "verdict": "not_settled",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "The coal plant closed in April 2024 but no document ties it to Block 12."
+  }
+ ],
  "source_log": [
-  {
-   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
-   "used_for": [
-    "qa"
-   ],
-   "outcome": "verified",
-   "note": "Loads. Read the file with a spreadsheet tool. Two HKW Mitte rows for Braunschweiger Versorgungs-AG & Co. KG, data date 26 June 2026."
-  },
-  {
-   "url": "https://www.bs-energy.de/geschaeftskunden/unternehmen-1/erzeugung-der-zukunft/gasturbine-flexibel-mit-brennstoff-erdgas",
-   "used_for": [
-    "Equipment Manufacturer/Model"
-   ],
-   "outcome": "dead",
-   "note": "Returns HTTP 404 on the live site."
-  },
-  {
-   "url": "https://www.bs-energy.de/unternehmen/versorgung/erzeugungsanlagen/",
-   "used_for": [
-    "location"
-   ],
-   "outcome": "not relevant",
-   "note": "Loads and describes both plants, but gives no street address or coordinates."
-  },
-  {
-   "url": "https://www.energie-und-management.de/nachrichten/energieerzeugung/detail/zwei-neue-heizkraftwerke-in-braunschweig-183157",
-   "used_for": [
-    "Equipment Manufacturer/Model",
-    "location"
-   ],
-   "outcome": "verified",
-   "note": "Names Siemens and Hamburger Strasse."
-  },
   {
    "url": "https://www.bs-energy.de/engagement/umwelt/kohleausstieg/",
    "used_for": [
-    "Equipment Manufacturer/Model"
+    "Conversion/replacement?"
    ],
    "outcome": "verified",
-   "note": "Lists Siemens, SGT 800 C1. This is an existing source link for the unit."
+   "note": "Owner page on the coal exit."
+  },
+  {
+   "url": "https://www.bs-energy.de/blog/2024/04/23/kohle-ade-bsenergy-vollzieht-kohleausstieg/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "failed",
+   "note": "Returns a 404 page on the live site."
+  },
+  {
+   "url": "https://regionalheute.de/braunschweig/nach-40-jahren-kohleheizkraftwerk-vom-netz-genommen-braunschweig-1713864233/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "not relevant",
+   "note": "Existing link carried forward. The first check timed out and was not repeated."
+  },
+  {
+   "url": "https://dewiki.de/Lexikon/Heizkraftwerk_Mitte_(Braunschweig)",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "not relevant",
+   "note": "A mirror of an encyclopedia article. Used only as a lead."
   }
  ]
 }

@@ -1,0 +1,160 @@
+{
+ "meta": {
+  "plant_id": "L100000400772",
+  "plant_name": "Peterborough power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T21:13:31-05:00",
+  "done": true,
+  "urls_attempted": 6,
+  "urls_verified": 6
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400772",
+   "unit_name": "GT1 & GT2",
+   "findings": {
+    "Turbine/Engine Technology": {
+     "value": "gas turbine",
+     "refs": [
+      "https://centrica.com/media-centre/news/2021/centrica-to-sell-peterborough-site",
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+     ],
+     "verifications": [
+      {
+       "url": "https://centrica.com/media-centre/news/2021/centrica-to-sell-peterborough-site",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Row PETEM2 describes an Open Cycle Gas Turbine"
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "A Centrica press release of June 2021 describes the site's main plant as an open cycle gas turbine.\n\nWhere to find it:\n- Open https://centrica.com/media-centre/news/2021/centrica-to-sell-peterborough-site. The text says the site \"comprises freehold land, the 245MW Peterborough open cycle gas turbine (OCGT) and the 49MW reciprocating gas engine\".\n- The Capacity Market Register file at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv also describes row PETEM2 as \"an Open Cycle Gas Turbine (OCGT) electricity generating station\".\n- GEM's note says the steam turbine that made it a combined cycle was retired in 2021, so the unit is now a gas turbine only. The Beyond Fossil Fuels database is right on this point."
+    },
+    "Status Detail": {
+     "value": "Capacity Market: the register of 16 December 2026 lists Centrica Peterborough Power Station (CMU ID PETEM2) in the 2017-18 T-1 auction and the 2020-21 T-4 auction. Register file: https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Row PETEM2 read in file"
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Capacity Market Register file of 16 December 2026 lists this plant.\n\nWhere to find it:\n- Open https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and find CMU ID PETEM2, \"Centrica Peterborough Power Station, Storeys Bar Road, Peterborough, PE1 5NT\". It appears in the 2017-18 T-1 auction and the 2020-21 T-4 auction. The register shows no capacity figure in these old rows.\n- Status and capacity are not changed."
+    }
+   },
+   "not_found": [],
+   "notes": "Technology changed from combined cycle to gas turbine. Status and capacity untouched."
+  },
+  {
+   "gem_unit_id": "G100000412955",
+   "unit_name": "IC",
+   "findings": {
+    "Start year": {
+     "value": "2018",
+     "refs": [
+      "https://www.wartsila.com/media/news/09-10-2018-wartsila-successfully-hands-over-two-new-plants-to-support-the-uk-s-need-for-fast-starting-flexibility-2628166"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.wartsila.com/media/news/09-10-2018-wartsila-successfully-hands-over-two-new-plants-to-support-the-uk-s-need-for-fast-starting-flexibility-2628166",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "A Wartsila press release of 9 October 2018 says the new plant at Peterborough has entered commercial operation.\n\nWhere to find it:\n- Open https://www.wartsila.com/media/news/09-10-2018-wartsila-successfully-hands-over-two-new-plants-to-support-the-uk-s-need-for-fast-starting-flexibility-2628166. The release says the two plants, at Brigg and Peterborough, \"have now entered commercial operation\".\n- This supports the Beyond Fossil Fuels start year of 2018 and not GEM's 2020. The five engines are the unit called IC in GEM. The brief's 2020 start year may come from a later source, which I did not find."
+    }
+   },
+   "not_found": [],
+   "notes": "Start year 2018 from the maker's release; GEM shows 2020."
+  }
+ ],
+ "plant_findings": {},
+ "external_checks": [
+  {
+   "record": "UK-23-1",
+   "field": "Turbine/Engine Technology",
+   "verdict": "other_right",
+   "pattern": "",
+   "correct_gem_unit_id": "G100000400772",
+   "reason": "A Centrica sale release calls the 245 MW plant an open cycle gas turbine, so gas turbine is right."
+  },
+  {
+   "record": "UK-23-2",
+   "field": "Turbine/Engine Technology",
+   "verdict": "other_right",
+   "pattern": "",
+   "correct_gem_unit_id": "G100000400772",
+   "reason": "Same as the first record: the 245 MW unit is an open cycle gas turbine."
+  },
+  {
+   "record": "UK-23-3",
+   "field": "Start year",
+   "verdict": "other_right",
+   "pattern": "",
+   "correct_gem_unit_id": "G100000412955",
+   "reason": "Wartsila reported commercial operation of the Peterborough engine plant in October 2018."
+  }
+ ],
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://centrica.com/media-centre/news/2021/centrica-to-sell-peterborough-site",
+   "used_for": [
+    "Turbine/Engine Technology"
+   ],
+   "outcome": "verified",
+   "note": "Loaded via browser render."
+  },
+  {
+   "url": "https://www.wartsila.com/media/news/09-10-2018-wartsila-successfully-hands-over-two-new-plants-to-support-the-uk-s-need-for-fast-starting-flexibility-2628166",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://assets.publishing.service.gov.uk/media/5efc8495d3bf7f76928785e4/Decision_Document_AP3233LU-V006.pdf",
+   "used_for": [],
+   "outcome": "verified",
+   "note": "Environment Agency decision document loaded; not used for a value."
+  },
+  {
+   "url": "https://www.centrica.com/media-centre/news/2018/centrica-completes-two-50mw-fast-response-plants-in-brigg-and-peterborough/",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "Loaded but the phrase commercial operation was not found by the checker, so the Wartsila release was cited instead."
+  }
+ ]
+}

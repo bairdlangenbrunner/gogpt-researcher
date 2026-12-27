@@ -1,0 +1,142 @@
+{
+ "meta": {
+  "plant_id": "L100001023460",
+  "plant_name": "Peterborough Peaker power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T21:13:31-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001027815",
+   "unit_name": "ICCC",
+   "findings": {
+    "Status Detail": {
+     "value": "Capacity Market: the register of 16 December 2026 lists this plant as CMU ID PGP2PB in the 2017-18 T-1 auction, at No.1 Maxwell Road, Woodston Industrial Estate, Peterborough. Register file: https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Row PGP2PB read in file"
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This is the Capacity Market entry for the plant and the place names for the blank location boxes.\n\nCapacity Market:\n- Open the register file at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and find the row with CMU ID PGP2PB, auction \"2017-18 (T-1) One Year Ahead Capacity Auction\". Its description reads \"A recently completed power plant, with associated civil works, switchgear and electrical connection.\" The address reads \"No.1 Maxwell Road Woodston Industrial Estate Peterborough PE2 7JB\".\n- The register has no capacity figures in that old row. Capacity and status are not changed.\n\nStart year and status step:\n- I could not find a document that gives the commissioning year. A web search found a Himoinsa supply agreement and a Woodlands Power case study for ten generator sets of 20 MW, a council planning approval in December 2012 reported by a trade page, and no dated start of operation.\n- So no start year is reported."
+    }
+   },
+   "not_found": [
+    "Start year"
+   ],
+   "notes": "Start year not found in the register or in web searches; see the validation question."
+  }
+ ],
+ "plant_findings": {
+  "City": {
+   "value": "Peterborough",
+   "refs": [
+    "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+    "https://www.google.com/maps/search/?api=1&query=52.55650,-0.25965"
+   ],
+   "verifications": [
+    {
+     "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Register row PGP2PB read in file"
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "Place names for the blank boxes.\n\nWhere to find it:\n- The Capacity Market Register row with CMU ID PGP2PB at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv gives the address \"No.1 Maxwell Road Woodston Industrial Estate Peterborough PE2 7JB\".\n- A geocoder search for Maxwell Road, Woodston places the road 0.1 km from GEM's point. So the city is Peterborough and the local area is Woodston.\n- Major area is Cambridgeshire. The point stays as it is because GEM already marks it exact."
+  },
+  "Local area (taluk, county)": {
+   "value": "Woodston",
+   "refs": [
+    "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+    "https://www.google.com/maps/search/?api=1&query=52.55650,-0.25965"
+   ],
+   "verifications": [
+    {
+     "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Register row PGP2PB read in file"
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "Place names for the blank boxes.\n\nWhere to find it:\n- The Capacity Market Register row with CMU ID PGP2PB at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv gives the address \"No.1 Maxwell Road Woodston Industrial Estate Peterborough PE2 7JB\".\n- A geocoder search for Maxwell Road, Woodston places the road 0.1 km from GEM's point. So the city is Peterborough and the local area is Woodston.\n- Major area is Cambridgeshire. The point stays as it is because GEM already marks it exact."
+  },
+  "Major area (prefecture, district)": {
+   "value": "Cambridgeshire",
+   "refs": [
+    "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+    "https://www.google.com/maps/search/?api=1&query=52.55650,-0.25965"
+   ],
+   "verifications": [
+    {
+     "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Register row PGP2PB read in file"
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "Place names for the blank boxes.\n\nWhere to find it:\n- The Capacity Market Register row with CMU ID PGP2PB at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv gives the address \"No.1 Maxwell Road Woodston Industrial Estate Peterborough PE2 7JB\".\n- A geocoder search for Maxwell Road, Woodston places the road 0.1 km from GEM's point. So the city is Peterborough and the local area is Woodston.\n- Major area is Cambridgeshire. The point stays as it is because GEM already marks it exact."
+  }
+ },
+ "location": {
+  "method": "address",
+  "location_route": "The Capacity Market Register address of Maxwell Road, Woodston resolves by geocoding to within 0.1 km of GEM's exact point; the point itself is unchanged.",
+  "moved_m": 0,
+  "control_points": [],
+  "fit_m": null,
+  "image": "",
+  "needs_review": false,
+  "review_note": ""
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100001027815",
+   "concern_type": "validation",
+   "question": "Is there a document that gives the start year for the Peterborough Peaker unit?",
+   "finding": "I searched the Capacity Market Register and the web and found no document that dates the start of operation. The register row for 2017-18 only calls it a recently completed power plant.",
+   "recommendation": "Leave the start year blank for now. Ask the project manager to check Peterborough City Council's planning file for Maxwell Road, Woodston, or the Companies House filings of Peak Gen Power Ltd.",
+   "note": "Where I looked: the Capacity Market Register file at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv (row PGP2PB), and web searches for the owner name, the road and the engine supplier. None gave a start year. The earlier plant, first commissioned at another site, is a different location.",
+   "refs": [
+    "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+   ],
+   "checks": [
+    7
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+   "used_for": [
+    "Status Detail",
+    "City"
+   ],
+   "outcome": "verified",
+   "note": "Register file read."
+  }
+ ]
+}

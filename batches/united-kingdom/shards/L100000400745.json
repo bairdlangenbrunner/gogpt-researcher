@@ -1,0 +1,81 @@
+{
+ "meta": {
+  "plant_id": "L100000400745",
+  "plant_name": "Enfield power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T21:15:34-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400745",
+   "unit_name": "1",
+   "findings": {
+    "Status Detail": {
+     "value": "The Capacity Market Register lists Enfield CCGT Power Station, described as a one unit station at 111 Brancroft Way, Enfield, in every auction from the 2017-18 one-year-ahead auction to the 2029-30 four-year-ahead auction, the newest round in the file.",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This adds the Capacity Market entries to Status Detail. GEM's Status Detail is blank.\n\nCapacity Market:\n- Open the register file of 16 December 2026 at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and search the Description column for 'Enfield CCGT Power Station'. Rows use CMU IDs EECL01, EECL11, EECL21, EECL31, EECL41 and EECL51. The newest row is the 2029-30 (T-4) auction, unit group EECL51, with a connection capacity of 442 MW and a derated capacity of 401.292 MW.\n- The Capacity Market Register is the grid operator's list of units entered in the capacity auctions. A listing there is not by itself proof of an award, and it never changes the status. Its capacity figures are derated, so none is recorded as capacity. The 442 MW connection figure is not the nameplate, so GEM's 408 MW stays."
+    },
+    "CHP": {
+     "value": "no",
+     "refs": [
+      "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Register file, not text-matchable. Row read in the downloaded spreadsheet: Uniper UK, Enfield, CCGT, CHP No, Natural Gas, 408 MW, 1999."
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This gives the document that states the CHP value already in GEM, as the database's validation report asked.\n\nCHP:\n- Open the table in https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx on the sheet '5.11 Full list' and find the row for Uniper UK, site Enfield. It reads: Technology CCGT, CHP 'No', Primary Fuel Natural Gas, Installed Capacity 408 MW, Year Commissioned 1999.\n- The column named CHP says No, so the value stays no."
+    }
+   },
+   "not_found": [],
+   "notes": "The government energy statistics table shows the same capacity of 408 MW and start year 1999 that GEM holds. Only CHP and Status Detail were asked for."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Capacity Market Register component file, rows EECL01 to EECL51."
+  },
+  {
+   "url": "https://assets.publishing.service.gov.uk/media/6a6a365b0ddb7e4831c629f3/DUKES_5.11.xlsx",
+   "used_for": [
+    "CHP"
+   ],
+   "outcome": "verified",
+   "note": "DUKES table 5.11 full list, Enfield row."
+  }
+ ]
+}

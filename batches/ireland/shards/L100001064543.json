@@ -1,0 +1,94 @@
+{
+ "meta": {
+  "plant_id": "L100001064543",
+  "plant_name": "Cashla Peaker Power Station",
+  "country": "Ireland",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-24T12:30:00-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001074305",
+   "unit_name": "1",
+   "findings": {
+    "Status Detail": {
+     "value": "February 2026: Bord Gais Energy lodged its planning application for the Cashla Peaker Plant with An Coimisiun Pleanala on 27 February 2026, case 324113. https://www.pleanala.ie/en-ie/case/324113",
+     "refs": [
+      "https://www.pleanala.ie/en-ie/case/324113"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.pleanala.ie/en-ie/case/324113",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The planning board case page (https://www.pleanala.ie/en-ie/case/324113) shows the application lodged on 27 February 2026 by Bord Gais Energy and the decision field reading further consideration required. The status stays pre-construction."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Capacity (MW)",
+    "Start year",
+    "Owner(s)"
+   ],
+   "notes": "The planning case is still undecided on the board's page. Latest Activity is left alone because the project is moving. The auction match to unit code GU_406860 is the earlier researcher's guess and the report names the unit by code only."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001074305",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "When did this unit reach the pre-construction step?",
+   "finding": "The planning board case page shows the application was lodged on 27 February 2026. That is the earliest dated filing I found.",
+   "recommendation": "Date the pre-construction step to February 2026, using the planning board case page.",
+   "note": "Source: https://www.pleanala.ie/en-ie/case/324113.",
+   "refs": [
+    "https://www.pleanala.ie/en-ie/case/324113"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001074305",
+   "concern_type": "other",
+   "question": "Should the 2028 to 2029 capacity auction award be added to Status Detail?",
+   "finding": "The final T-4 report for 2028 to 2029 lists unit GU_406860 held by Bord Gais at 262.19 derated MW. The report gives codes and not plant names, so the match to Cashla rests on the earlier researcher's note and the matching owner and the EirGrid list.",
+   "recommendation": "If you accept the match, add the award to Status Detail with the report as the link. Do not change the status or the capacity.",
+   "note": "Report: https://www.sem-o.com/sites/semo/files/documents/general-publications/20282029-T-4-Final-Capacity-Auction-Results-Report-FCAR2829T-4.pdf. The verifier passed on the code GU_406860.",
+   "refs": [
+    "https://www.sem-o.com/sites/semo/files/documents/general-publications/20282029-T-4-Final-Capacity-Auction-Results-Report-FCAR2829T-4.pdf"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.pleanala.ie/en-ie/case/324113",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Case page read."
+  },
+  {
+   "url": "https://www.sem-o.com/sites/semo/files/documents/general-publications/20282029-T-4-Final-Capacity-Auction-Results-Report-FCAR2829T-4.pdf",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Code GU_406860 found."
+  }
+ ]
+}

@@ -1,0 +1,358 @@
+{
+ "meta": {
+  "plant_id": "L100000400328",
+  "plant_name": "Huntstown power station",
+  "country": "Ireland",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-24T12:00:00-05:00",
+  "done": true,
+  "urls_attempted": 8,
+  "urls_verified": 8
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400328",
+   "unit_name": "1",
+   "findings": {},
+   "not_found": [],
+   "notes": "Capacity auctions: no award found. SEMO's list of registered units (October 2024, https://www.sem-o.com/sites/semo/files/2024-11/List-of-Registered-Units.xlsx) names Huntstown codes GU_400480 (HPC1) and GU_405860 (Huntstown TEG). Neither code appears in the 2029/2030 T-4 final results report (https://www.sem-o.com/sites/semo/files/2026-05/2029_2030%20T-4%20Final%20Capacity%20Auction%20Results%20Report%20FCAR2930T-4.pdf) or the 2026/2027 T-1 final results report (https://www.sem-o.com/sites/semo/files/2026-08/Final%20Capacity%20Auction%20Results%20report%20FCAR2627T-1.pdf). The Huntstown data centre backup units have no code in the October 2024 list, so I also looked for Energia or Huntstown among the awarded owners and found none. Nothing is added to Status Detail for auctions."
+  },
+  {
+   "gem_unit_id": "G100000400329",
+   "unit_name": "2",
+   "findings": {},
+   "not_found": [],
+   "notes": "Nothing to check for this unit in this update."
+  },
+  {
+   "gem_unit_id": "G100001000036",
+   "unit_name": "DC1 Backup",
+   "findings": {
+    "Status": {
+     "value": "pre-construction",
+     "refs": [
+      "https://www.irishtimes.com/business/2025/03/25/planners-approve-energia-data-centre/",
+      "https://www.datacenterdynamics.com/en/news/energia-group-granted-permission-for-data-centers-at-huntstown-power-station-in-dublin-ireland/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.irishtimes.com/business/2025/03/25/planners-approve-energia-data-centre/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.datacenterdynamics.com/en/news/energia-group-granted-permission-for-data-centers-at-huntstown-power-station-in-dublin-ireland/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2022,
+       "period": "April",
+       "sources": [
+        "https://www.datacenterdynamics.com/en/news/energia-group-granted-permission-for-data-centers-at-huntstown-power-station-in-dublin-ireland/"
+       ],
+       "note": "Fingal County Council granted planning permission in April 2022, per Data Center Dynamics."
+      }
+     ],
+     "note": "The status is unchanged. An Irish Times article from March 2025 (https://www.irishtimes.com/business/2025/03/25/planners-approve-energia-data-centre/) says the planning board approved the Energia data centre at Huntstown, and Data Center Dynamics (https://www.datacenterdynamics.com/en/news/energia-group-granted-permission-for-data-centers-at-huntstown-power-station-in-dublin-ireland/) reports the 2022 council permission. These replace the dead Devops Online link."
+    },
+    "Backup Power": {
+     "value": "yes",
+     "refs": [
+      "https://www.pleanala.ie/anbordpleanala/media/abp/cases/reports/313/r313583.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.pleanala.ie/anbordpleanala/media/abp/cases/reports/313/r313583.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The planning board inspector's report (https://www.pleanala.ie/anbordpleanala/media/abp/cases/reports/313/r313583.pdf) describes 58 emergency generators in a generator yard at the two data halls, 29 at each hall. These are backup units, so Backup Power is yes, where GEM now shows no."
+    }
+   },
+   "not_found": [
+    "Start year",
+    "Equipment Manufacturer/Model",
+    "Owner(s)",
+    "Capacity (MW)"
+   ],
+   "notes": "Status stays pre-construction. Latest Activity already shows 2026 and the project is moving, so I left it alone. The inspector's report gives 29 generators per hall, which matches the 29 engines GEM lists. No start year or generator make was found in the documents read."
+  },
+  {
+   "gem_unit_id": "G100001000037",
+   "unit_name": "DC2 Backup",
+   "findings": {
+    "Status": {
+     "value": "pre-construction",
+     "refs": [
+      "https://www.irishtimes.com/business/2025/03/25/planners-approve-energia-data-centre/",
+      "https://www.datacenterdynamics.com/en/news/energia-group-granted-permission-for-data-centers-at-huntstown-power-station-in-dublin-ireland/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.irishtimes.com/business/2025/03/25/planners-approve-energia-data-centre/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.datacenterdynamics.com/en/news/energia-group-granted-permission-for-data-centers-at-huntstown-power-station-in-dublin-ireland/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2022,
+       "period": "April",
+       "sources": [
+        "https://www.datacenterdynamics.com/en/news/energia-group-granted-permission-for-data-centers-at-huntstown-power-station-in-dublin-ireland/"
+       ],
+       "note": "Fingal County Council granted planning permission in April 2022, per Data Center Dynamics."
+      }
+     ],
+     "note": "The status is unchanged. An Irish Times article from March 2025 (https://www.irishtimes.com/business/2025/03/25/planners-approve-energia-data-centre/) says the planning board approved the Energia data centre at Huntstown, and Data Center Dynamics (https://www.datacenterdynamics.com/en/news/energia-group-granted-permission-for-data-centers-at-huntstown-power-station-in-dublin-ireland/) reports the 2022 council permission. These replace the dead Devops Online link."
+    },
+    "Backup Power": {
+     "value": "yes",
+     "refs": [
+      "https://www.pleanala.ie/anbordpleanala/media/abp/cases/reports/313/r313583.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.pleanala.ie/anbordpleanala/media/abp/cases/reports/313/r313583.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The planning board inspector's report (https://www.pleanala.ie/anbordpleanala/media/abp/cases/reports/313/r313583.pdf) describes 58 emergency generators in a generator yard at the two data halls, 29 at each hall. These are backup units, so Backup Power is yes, where GEM now shows no."
+    }
+   },
+   "not_found": [
+    "Start year",
+    "Equipment Manufacturer/Model",
+    "Owner(s)",
+    "Capacity (MW)"
+   ],
+   "notes": "Status stays pre-construction. Latest Activity already shows 2026 and the project is moving, so I left it alone. The inspector's report gives 29 generators per hall, which matches the 29 engines GEM lists. No start year or generator make was found in the documents read."
+  },
+  {
+   "gem_unit_id": "G100001000039",
+   "unit_name": "GT1",
+   "findings": {
+    "Turbine/Engine Technology": {
+     "value": "gas turbine",
+     "refs": [
+      "https://www.irishtimes.com/business/2022/09/01/state-seeks-permission-for-emergency-power-plants/",
+      "https://epawebapp.epa.ie/licences/lic_eDMS/090151b280869283.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.irishtimes.com/business/2022/09/01/state-seeks-permission-for-emergency-power-plants/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://epawebapp.epa.ie/licences/lic_eDMS/090151b280869283.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "A 2022 Irish Times article (https://www.irishtimes.com/business/2022/09/01/state-seeks-permission-for-emergency-power-plants/) says the Huntstown emergency plant would have six turbines and run from 2023 to late 2027. The Mott MacDonald screening report filed with the Irish environmental agency (https://epawebapp.epa.ie/licences/lic_eDMS/090151b280869283.pdf) describes a 50 MW temporary gas turbine plant. So gas turbine is right and internal combustion is not."
+    },
+    "Planned retire": {
+     "value": "2027",
+     "refs": [
+      "https://epawebapp.epa.ie/licences/lic_eDMS/090151b280869283.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://epawebapp.epa.ie/licences/lic_eDMS/090151b280869283.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The environmental screening report (https://epawebapp.epa.ie/licences/lic_eDMS/090151b280869283.pdf) says the plant is installed for up to five years from summer 2023, to late 2027. I found no newer plan, so the 2027 retirement still holds."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Latest Activity"
+   ],
+   "notes": "Commissioning was not confirmed in any document I found. The January 2024 Irish Times article (https://www.irishtimes.com/business/2024/01/16/huntstown-emergency-power-plant-to-be-ready-within-weeks/) only says ready within weeks."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001000036",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "When did DC1 Backup reach the pre-construction step?",
+   "finding": "Data Center Dynamics (https://www.datacenterdynamics.com/en/news/energia-group-granted-permission-for-data-centers-at-huntstown-power-station-in-dublin-ireland/) reports that Fingal County Council granted permission for the two Huntstown data centres in April 2022. The planning board approved them in March 2025 (https://www.irishtimes.com/business/2025/03/25/planners-approve-energia-data-centre/).",
+   "recommendation": "Date the pre-construction step April 2022, the council permission, unless the planning application date is preferred.",
+   "note": "The application itself was filed in 2021 according to the inspector's report (https://www.pleanala.ie/anbordpleanala/media/abp/cases/reports/313/r313583.pdf). I did not find the exact filing month.",
+   "refs": [
+    "https://www.datacenterdynamics.com/en/news/energia-group-granted-permission-for-data-centers-at-huntstown-power-station-in-dublin-ireland/",
+    "https://www.irishtimes.com/business/2025/03/25/planners-approve-energia-data-centre/",
+    "https://www.pleanala.ie/anbordpleanala/media/abp/cases/reports/313/r313583.pdf"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001000037",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "When did DC2 Backup reach the pre-construction step?",
+   "finding": "Data Center Dynamics (https://www.datacenterdynamics.com/en/news/energia-group-granted-permission-for-data-centers-at-huntstown-power-station-in-dublin-ireland/) reports that Fingal County Council granted permission for the two Huntstown data centres in April 2022. The planning board approved them in March 2025 (https://www.irishtimes.com/business/2025/03/25/planners-approve-energia-data-centre/).",
+   "recommendation": "Date the pre-construction step April 2022, the council permission, unless the planning application date is preferred.",
+   "note": "The application itself was filed in 2021 according to the inspector's report (https://www.pleanala.ie/anbordpleanala/media/abp/cases/reports/313/r313583.pdf). I did not find the exact filing month.",
+   "refs": [
+    "https://www.datacenterdynamics.com/en/news/energia-group-granted-permission-for-data-centers-at-huntstown-power-station-in-dublin-ireland/",
+    "https://www.irishtimes.com/business/2025/03/25/planners-approve-energia-data-centre/",
+    "https://www.pleanala.ie/anbordpleanala/media/abp/cases/reports/313/r313583.pdf"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.irishtimes.com/business/2025/03/25/planners-approve-energia-data-centre/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/energia-group-granted-permission-for-data-centers-at-huntstown-power-station-in-dublin-ireland/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.pleanala.ie/anbordpleanala/media/abp/cases/reports/313/r313583.pdf",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.irishtimes.com/business/2022/09/01/state-seeks-permission-for-emergency-power-plants/",
+   "used_for": [
+    "Turbine/Engine Technology"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://epawebapp.epa.ie/licences/lic_eDMS/090151b280869283.pdf",
+   "used_for": [
+    "Turbine/Engine Technology",
+    "Planned retire"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.irishtimes.com/business/2024/01/16/huntstown-emergency-power-plant-to-be-ready-within-weeks/",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.thejournal.ie/emergency-power-station-dublin-5892254-Oct2022/",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.devopsonline.co.uk/new-data-centres-to-be-built-at-huntstown-power-station-in-dublin/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "dead",
+   "note": "The live page returns 404. I read the saved copies on 27 November 2026; the copy of 7 July 2022 is cited below."
+  },
+  {
+   "url": "https://www.sem-o.com/sites/semo/files/2024-11/List-of-Registered-Units.xlsx",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Opened for code matching; no Huntstown award."
+  },
+  {
+   "url": "https://www.sem-o.com/sites/semo/files/2026-05/2029_2030%20T-4%20Final%20Capacity%20Auction%20Results%20Report%20FCAR2930T-4.pdf",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Read in full for Huntstown codes; none awarded."
+  },
+  {
+   "url": "https://www.sem-o.com/sites/semo/files/2026-08/Final%20Capacity%20Auction%20Results%20report%20FCAR2627T-1.pdf",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Read in full for Huntstown codes; none awarded."
+  },
+  {
+   "url": "https://web.archive.org/web/20220707132349/https://www.devopsonline.co.uk/new-data-centres-to-be-built-at-huntstown-power-station-in-dublin/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy of 7 July 2022 (article dated 4 November 2021): Energia Groupe plans two data center buildings next to Huntstown power station on 13.3 hectares, with the council still awaiting information before a decision. It shows the data center plan but states no status for the power plant units, so the Irish Times and Data Center Dynamics reports stay as the status sources."
+  }
+ ],
+ "external_checks": [
+  {
+   "record": "IE-14-5",
+   "field": "Turbine/Engine Technology",
+   "verdict": "other_right",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "The environmental report and press describe turbines, so gas turbine is right."
+  }
+ ]
+}

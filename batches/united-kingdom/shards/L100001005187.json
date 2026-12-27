@@ -1,0 +1,110 @@
+{
+ "meta": {
+  "plant_id": "L100001005187",
+  "plant_name": "Swansea power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T12:00:00-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001006126",
+   "unit_name": "GT",
+   "findings": {
+    "Status Detail": {
+     "value": "In the 2018-19 four-years-ahead Capacity Market auction (delivery year 2018), Green Frog held an agreement for a new build Swansea site of reciprocating engines on natural gas (unit ID VI1108, component GFEALC14-1). Agreements are in derated megawatts and are not recorded as capacity.",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+      "https://theenergyst.com/green-frog-starts-work-on-40mw-capacity-market-gas-plant/"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://theenergyst.com/green-frog-starts-work-on-40mw-capacity-market-gas-plant/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": true,
+     "note": "This adds the Capacity Market agreement to Status Detail. It does not change the status.\n\nAgreement:\n- Open the Capacity Market register component file at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv and find the row with Application ID A-T-4-2014-VI1108-00001, component GFEALC14-1. It reads 'Swansea South Wales. New build CMU employing reciprocating engines running on natural gas. The Financial Commitment Milestone has been achieved.' Auction is '2018-19 (T-4) Four Year Ahead Capacity Auction'.\n- The row has no postcode, and other Green Frog rows at Titanium Road, Waunarlwydd (grid reference SS 606 963) use the component codes ALCOB1 and ALCOB2.\n\nMatch to this plant:\n- A trade news article from June 2017 at https://theenergyst.com/green-frog-starts-work-on-40mw-capacity-market-gas-plant/ says Green Frog started site works on a 40MW gas plant in Swansea with capacity market contracts.\n- The register says engines while GEM says gas turbine. I could not confirm it is the same plant, so this is medium confidence."
+    }
+   },
+   "not_found": [],
+   "notes": "The only task was the capacity auction check and the location check. Fuel, capacity and technology replacement links for the dead National Grid document were not searched in this pass."
+  }
+ ],
+ "plant_findings": {},
+ "location": {
+  "method": "imagery",
+  "location_route": "Geocoding Titanium Road, Waunarlwydd and a satellite look at the current point.",
+  "moved_m": null,
+  "control_points": [],
+  "fit_m": null,
+  "image": "work/sweep_united-kingdom/maps/L100001005187_1.png",
+  "needs_review": false,
+  "review_note": ""
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100001006126",
+   "concern_type": "location",
+   "question": "Where exactly is the Swansea power station on Titanium Road?",
+   "finding": "The current point 51.64460, -4.01830 is 0.4 km from Titanium Road, Waunarlwydd (geocoded 51.64655, -4.01296). The satellite picture shows an open grass field at the point, with no engine or turbine footprint.",
+   "recommendation": "Leave the point approximate. Look for the plant's planning permission or an operator map before making it exact.",
+   "note": "Capacity Market register rows for Green Frog give Titanium Road, Waunarlwydd, Swansea SA5 4SG and grid reference SS 606 963 at https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv. The imagery date is unknown. No permit point was found in the Natural Resources Wales harvest.",
+   "refs": [
+    "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+   "used_for": [
+    "Status Detail",
+    "Location accuracy"
+   ],
+   "outcome": "verified",
+   "note": "Register file read with python."
+  },
+  {
+   "url": "https://theenergyst.com/green-frog-starts-work-on-40mw-capacity-market-gas-plant/",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "June 2017 article on 40MW Swansea project."
+  },
+  {
+   "url": "https://www.nationalgrideso.com/document/183631/download",
+   "used_for": [
+    "Fuel"
+   ],
+   "outcome": "dead",
+   "note": "The live file is gone. I read the Wayback Machine copy of 26 January 2024 (next entry). Its Swansea rows are battery and solar connection projects at Swansea North substation, not this plant, so it gives no fuel for the Swansea gas plant. The fuel rests on the Capacity Market register file and the news article above."
+  },
+  {
+   "url": "https://web.archive.org/web/20240126062700/https://www.nationalgrideso.com/document/183631/download",
+   "used_for": [
+    "Fuel"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy of the National Grid connection register spreadsheet of 26 January 2024. Its Swansea rows are battery, solar and wind connections at Swansea North; none is the gas plant, so it does not support the fuel value."
+  }
+ ]
+}

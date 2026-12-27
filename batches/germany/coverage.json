@@ -1,0 +1,194 @@
+{
+ "sources": {
+  "uvp-verbund": {
+   "status": "searched",
+   "how": "scopes/germany/harvest_permits.py: its search function (the register's getSearchMarkers feed, through fetch.py's 429 handling) run by name for Obrigheim, Uelzen, Peißenberg, Boxberg and Griesheim, on top of the plant harvest of 2026-11-06 to 2026-11-16 (scopes/germany/work/permits, one index per GEM plant, 45 plants in harvest_log.jsonl) whose plant indexes were read for the batch.",
+   "found": "Reused the register harvest of 2026-11-06 to 2026-11-16 (scopes/germany/work/permits, one index file per GEM plant, 45 plants, harvest_log.jsonl) and read the plant indexes for the batch. Name searches this run: Obrigheim: 1 procedures in the feed, 0 with a gas or power title; Uelzen: 38 procedures in the feed, 1 with a gas or power title (Energiewirtschaftliches Verfahren zur Änderung der 110-kV- Hochspannungsfreileitung zwischen dem Umspannwerk (); Peißenberg: 1 procedures in the feed, 0 with a gas or power title; Boxberg: 2 procedures in the feed, 0 with a gas or power title; Griesheim: 3 procedures in the feed, 2 with a gas or power title (Equinix (Germany) GmbH, Änderung der Notstromdieselmotorenanlage zur Sicherstellung der Elektrizitätsversorgun; CyrusOne Frankfurt 7 Holdings B.V., Errichtung und Betrieb von Notstromdieselmotoren (NDM) zur Sicherstellung ). Nothing in the register is a gas or oil power project for the staged adds unless listed above; the Hessian data center approvals came from the Regierungspraesidium Darmstadt site, not from the register."
+  },
+  "state-permit-portals": {
+   "status": "searched",
+   "how": "Web search of the Regierungspraesidium Darmstadt's approval and notice PDFs for emergency generator plants at data centers, then read in full with fetch.py: FRA03 (10 Sept 2025), FRA21 Raunheim (31 March 2023), CyrusOne FF7 Griesheim (17 June 2026), Equinix FR16x (17 April 2025), Colt FRA3 (8 Aug 2024), CyrusOne FF5.2 Hanau (11 March 2024) and TAGO Schwalbach (26 Sept 2025). Also read the Landesamt fuer Umwelt Schleswig-Holstein approval for the Brunsbuettel terminal (9 Feb 2024), the StALU Vorpommern notice for Mukran (6 Oct 2025) and the Regierung von Oberbayern notice for Munich South. The SGD Sued Rheinland-Pfalz notices on KMW Mainz were found by search but their PDFs answered 404.",
+   "found": "Seven Hessian data center backup diesel fleets of 12 to 60 sets (95 to 392 MW fuel heat input) that GEM lacks: all staged as new plants. The same search shows more Darmstadt notices not staged in this run because they were found last: A100 ROW Liederbach (50 sets of about 7.4 MW), DCH Hofheim-Marxheim (14 sets, notice of Aug 2026), VIL DC Campus Bad Vilbel (13 sets of about 7.2 MW), MWH01 (Notstromdieselmotoren), Digital Realty F (decision of 9 Aug 2024), Equinix 2022 decision, Data4 (hearing cancelled Oct 2025), Goodman Neu-Isenburg and VDC FRA 12. Those are named in the final report for the next pass; the Hessian harvester does not cover rp-darmstadt.hessen.de. No Bavarian, Baden-Wuerttemberg, North Rhine-Westphalia or Saxon notice page was searched beyond the Munich South approval."
+  },
+  "bnetza-kraftwerksliste": {
+   "status": "searched",
+   "how": "Downloaded the edition with data date 5 November 2026 (Gesamtkraftwerksliste, 3,112 rows) with curl, read it with pandas, kept the 1,293 gas and oil rows (423 of 20 MW net or more) and matched each to the GEM Germany export of this batch by plant name, town and owner words, then looked at every unmatched row by hand against the GEM plant list by town and capacity.",
+   "found": "Four gaps GEM lacks were found and staged: Peißenberg (four oil gas turbines of 23.2 MW, closed 2024), Nordzucker Uelzen Generator 1 (gas steam turbine, 23 MW gross), Zanders Paper (gas steam turbine, 21.6 MW gross) and Werdohl-Elverlingsen E1 and E2 (oil units, 105 MW gross each, provisionally shut down). Three diesel engine rows (Audi 45.2 MW and 20.6 MW, both named as test stands in the register by their short codes PST, and Daimler Truck Brühl 20.8 MW, named Prüfstände) belong to vehicle test stands and are not staged as power plants. All other 20 MW rows either sit under a GEM plant or closed before 2020. Regulatory status words were re-read: InBetrieb, vorläufig stillgelegt, Kapazitätsreserve, besonderes netztechnisches Betriebsmittel, Netzreserve and the three closure kinds are mapped as in the country note."
+  },
+  "bnetza-zu-und-rueckbau": {
+   "status": "searched",
+   "how": "Downloaded the Zu- und Rückbau workbook (data date 5 November 2026) and read both sheets in full: the by-fuel sheet and the unit-by-unit sheet.",
+   "found": "Expected gas additions are Altbach 3 (663 MW, 2026), HLB 8 Heilbronn (674 MW, 2026), Dradenau (130 MW, 2027, four units), the new München Süd block (GT11 145.7 MW and DT12 74 MW, 2026), Mainova HKW West blocks 11 and 12 (60 MW each, 2026), Charlottenburg (169 MW, 2030) and a hydrogen gas turbine of RWE (34 MW, 2029). All but München Süd are already in GEM under their plants; München Süd is staged as a new unit that replaces GUD 1. The closures sheet lists 13 coal exits and 17 reserve closures; none concerns a gas or oil unit that GEM holds with a different status, apart from those the plant agents check."
+  },
+  "mastr": {
+   "status": "searched",
+   "how": "The register's public unit search is a script-driven page. Instead of the page, read the Bundesnetzagentur power plant list, which is built from the register and carries each unit's register number, status, fuel, technology, commissioning year and gross and net MW (data date 5 November 2026); and used the register numbers in the Zu- und Rückbau list.",
+   "found": "Used for every staged list unit with its register number in the record notes: Peißenberg SEE981924913907, SEE960317505882, SEE925076352665, SEE905937514456; Uelzen SEE945740636167; Zanders SEE942369834141; Werdohl E1 SEE911202451180 and E2 SEE930159654734; München Süd SEE936770778460 and SEE926128454535. Planned-commissioning rows are not in the register export; units in planning come from the additions list and the owners."
+  },
+  "stromvkg-tenders": {
+   "status": "searched",
+   "how": "Read the Bundesnetzagentur award list of 3 November 2026 (Zuschlagsliste.pdf, 11 awards, read in full with fetch.py) and the press reports of the same day (dpa in Volksstimme, zfk overview, ingenieur.de, Power Engineering via search).",
+   "found": "Eleven awards for 5,160 derated MW: RWE three in North Rhine-Westphalia (Voerde, Weisweiler, Werne, per RWE's press release), LEAG four at Jänschwalde, two at Boxberg and one at Leipheim, and Stadtwerke Karlsruhe one (twelve engine units). Lippendorf and Schwarze Pumpe bids did not win. Both Boxberg awards are staged as new conversion units at Boxberg (LZK-0926-34 and LZK-0926-41). The other awards belong to GEM plants and are answered in the plant records."
+  },
+  "netzentwicklungsplan": {
+   "status": "searched",
+   "how": "Downloaded the scenario framework power plant list (Kraftwerksliste_Szenariorahmen_0.xlsx, 1,129 rows) and read every row marked In Bau or In Planung for gas.",
+   "found": "Named planned units: Altbach, Heilbronn HLB 8, Stuttgart-Münster gas turbine, Charlottenburg, Wilmersdorf, Dradenau, STEAG Leverkusen, Zolling engines, Mainova HKW West, Hanau engines and Karlstraße GT 2 in Bonn. All are in GEM except Karlstraße GT 2 (39.2 MW), which is a question record in this batch. About 20 further rows are anonymous placeholders (operator and name 'NV') of 80 to 2,200 MW, which name no site and cannot be added."
+  },
+  "tso-reserve-reports": {
+   "status": "searched",
+   "how": "Fetched the Bundesnetzagentur grid reserve page through fetch.py (HTTP 200) and used the Kraftwerksstatus column of the 5 November 2026 power plant list, which carries the reserve decisions: 13 Netzreserve, 17 Kapazitätsreserve and 14 besonderes netztechnisches Betriebsmittel rows for gas and oil.",
+   "found": "Reserve units staged or noted: Werdohl-Elverlingsen E1 and E2 (provisionally shut down, counted operating by the regulator). The Biblis grid stability plant, Irsching 6 and Marbach already sit in GEM. The reserve units of GEM plants are checked by the plant agents against their own row."
+  },
+  "entsoe-transparency": {
+   "status": "blocked",
+   "access": "fetch.py ladder run on https://transparency.entsoe.eu/generation/r2/installedCapacityPerProductionUnit/show: curl returned HTTP 200 with only the 14 KB script shell (a single-page app), and the real-Chrome page load gave the same shell with no table. The data come from ENTSO-E's web API, which needs a free account token; no token is in this environment. The Wayback lookup for the exact address (web.archive.org) answered 429 Too Many Requests after 12 retries through fetch.py, and then returned nothing. GEM already carries ENTSO-E unit codes for München Süd and the other large plants, so no unit was left unchecked for that reason."
+  },
+  "operator-pages": {
+   "status": "searched",
+   "how": "Read the pages and press releases of EnBW (Obrigheim project page and early public participation presentation), Stadtwerke München (HKW Süd commissioning release of 15 June 2026), RWE (press release of 3 November 2026 on the three awards, via the comparison file), LEAG (award reports; the leag.de press release itself was not found by search) and KMW with INNIO (Mainz 54 MW peaking plant release of 7 November 2025), plus Uniper's List of Assets address in the country note.",
+   "found": "Obrigheim (about 850 MW, announced, start 2031), München Süd new block, KMW 54 MW with twelve engines (matches GEM). No operator page names the coal unit behind either LEAG Boxberg award."
+  },
+  "trade-press": {
+   "status": "searched",
+   "how": "Read zfk.de (award overview, Bonn heating plant, München Süd), volksstimme.de (dpa reports of 3 November 2026), ingenieur.de, energie-und-management.de (Mukran), enerdata.net, packaging-gateway.com and hessenschau.de, by plant and project name.",
+   "found": "Confirmed that both LEAG Saxony awards are Boxberg conversions, that the first StromVKG awards total 5,160 derated MW, the Frank Cube power plant plan of 276 MW at Schlüchtern and Birstein (hessenschau), and the Zanders conversion from coal to gas in 2018."
+  },
+  "possible-updates-sheet": {
+   "status": "searched",
+   "how": "Read work/possible_updates_gasoil.json (the Update sheet's gas and oil plants tab, saved this cycle) and filtered the 36 rows for Germany.",
+   "found": "34 rows are marked done, checked, added or skipped. The two open rows are the Frank Cube fuel cell question (Dan, 22 October 2026, an extra task for that plant's agent) and the Mukran generators row (Natalia, July 2026, 39.9 MW operating), which is the Mukran record in this batch."
+  },
+  "captive-lng-sheet": {
+   "status": "searched",
+   "how": "Read batches/germany/briefs/_captive.md (from work/captive_germany.json): the three Qualifying terminals GEM lacks. Read the Brunsbüttel permit, the Wilhelmshaven terminal page and ship article, the Mukran change notice and the Wärtsilä engine data.",
+   "found": "All three are staged as captive LNG plants (Brunsbüttel 4 engines, about 29 to 36 MW; Wilhelmshaven 4 engines, 31.2 MW by the ship article; Mukran two ships' engine plants, 39.9 MW by the sheet), each with capacity blank because no document gives the electric figure. The brief lists no Stade or Lubmin row, so none was staged; the scope text names them, and Stade's floating terminal Energos Force arrived in September 2026 with no engine data in the sources read."
+  },
+  "data-centers": {
+   "status": "searched",
+   "how": "Read scopes/germany/work/permits/_data_centers.md (four GEM sites, no permits matched) and searched the web by site: Frank Cube Birstein, KMW Mainz (INNIO release), IQ Energy Center Frankfurt (CyrusOne release) and the Mainz combined cycle.",
+   "found": "All four brief sites are already GEM plants; see data_centers. One question record asks about the cancelled status of the Frankfurt plant. Beyond the four brief sites, seven Hessian diesel backup fleets were found in the Darmstadt approvals and staged as adds (checks 39); no new gas-fired data center plant turned up."
+  }
+ },
+ "external_followup": {
+  "bff:DE-234": {
+   "decision": "add",
+   "record_id": "Obrigheim power station",
+   "evidence": "EnBW's project page and its 8 July 2026 presentation name a combined cycle of about 850 MW electric at the former Obrigheim nuclear plant, commercial operation planned 2031, no decision yet. Staged as new plant Obrigheim power station (BFF record DE-234), status announced."
+  },
+  "bff:DE-235": {
+   "decision": "below_threshold",
+   "evidence": "The Bundesnetzagentur power plant list of 5 November 2026 has three Südzucker steam turbines at Ochsenfurt: Dampfturbine III 17.4 MW gross (gas, 16.5 net), Dampfturbine I 14.4 MW gross and Dampfturbine II 5.3 MW gross. No unit reaches 20 MW. The comparison's 21.3 MW is the net sum of the first and the third turbine. Source: https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+  },
+  "bff:DE-9": {
+   "decision": "add",
+   "record_id": "Zanders Paper power station",
+   "evidence": "The Bundesnetzagentur power plant list of 5 November 2026 lists a gas-fired back-pressure steam turbine of Zanders Paper GmbH, 21.56 MW gross, 1989, in operation. Staged as new plant Zanders Paper power station (BFF record DE-9) as operating; the comparison says retired and a 2021 news report says the mill stopped, so the status is yellow and a question is raised in the notes."
+  },
+  "bff:L100000400176": {
+   "decision": "already_in_gem",
+   "gem_plant_id": "L100000400176",
+   "evidence": "The 12.2 MW unit DT is the steam turbine of the Halle-Trotha combined cycle (power plant list of 5 November 2026: Heizkraftwerk Halle-Trotha Gasturbine 54.8 MW net and Dampfturbine 12.2 MW net, same operator and year 1994). GEM counts the block as one combined cycle unit, CC, 56.1 MW. The steam turbine alone is also under the 20 MW bar. Source: https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+  },
+  "bff:L100000400217": {
+   "decision": "add",
+   "record_id": "GUD 1 neu, timepoint 1",
+   "evidence": "Staged as a new unit at Munchen Sud (BFF record DE-89-7): GT11 145.7 MW and DT12 74 MW in the additions list of 5 November 2026, commissioning since June 2026 per Stadtwerke München; it replaces GUD 1."
+  },
+  "bff:L100000400270": {
+   "decision": "below_threshold",
+   "gem_plant_id": "L100000400270",
+   "evidence": "The power plant list of 5 November 2026 gives UPM Schongau HKW 2 T1 as 2.85 MW net and T2 as 6.25 MW net, both back-pressure steam turbines. Neither reaches 20 MW. The larger turbines of this mill (HKW 3 and the two condensing turbines) already sit under GEM's UPM Schongau plant. Source: https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+  },
+  "bff:L100001023475": {
+   "decision": "below_threshold",
+   "gem_plant_id": "L100001023475",
+   "evidence": "The power plant list of 5 November 2026 gives K+S Zielitz: DT1 18.1 MW net (18.3 gross), DT2 29.5 net (GEM's ST1 of 30 MW), and gas turbines GT1, GT2, three small ones and the exchange generator of 1.4 to 5.5 MW each. Every unit the comparison lists is under 20 MW. Source: https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+  },
+  "de-stromvkg-2026-09:LZK-0926-34": {
+   "decision": "add",
+   "record_id": "Conversion 1, timepoint 1",
+   "evidence": "Official award list of 3 November 2026 (https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3): Lausitz Energie Kraftwerke AG, Saxony. dpa and zfk reports put both Saxony awards at Boxberg as conversions. Staged as new unit Conversion 1, timepoint 1 at Boxberg power station (L100000101978), status pre-construction, capacity blank."
+  },
+  "de-stromvkg-2026-09:LZK-0926-41": {
+   "decision": "add",
+   "record_id": "Conversion 2, timepoint 1",
+   "evidence": "Official award list of 3 November 2026 (https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3): Lausitz Energie Kraftwerke AG, Saxony. Staged as new unit Conversion 2, timepoint 1 at Boxberg power station (L100000101978), status pre-construction, capacity blank."
+  }
+ },
+ "data_centers": {
+  "argaman-group-gmbh-100-birstein": {
+   "decision": "already_in_gem",
+   "plant_id": "L100001062490",
+   "note": "Frank Cube power station is GEM plant L100001062490 (135 MW, announced, Birstein, 2028). No permit exists to compare: the Darmstadt approval PDFs read for this run name no Birstein plant and no permit for Frank Cube was found by web search. Hessenschau and local reports say the city of Schlüchtern and Argaman plan a 276 MW power plant at a cost of about 750 million euro, gas first and hydrogen later, built by a large utility not yet named, with construction from early 2028. GEM's 135 MW is half of the 270 MW demand. Whether the plant is engines or fuel cells is open; the plant agent's question covers it. Backup Power stays no because the plant is meant as routine power."
+  },
+  "e-on-se-100-frankfurt": {
+   "decision": "already_in_gem",
+   "plant_id": "L100001047916",
+   "note": "IQ Energy Center power plant is GEM plant L100001047916 (61 MW, Frankfurt Griesheim, 2029). No permit has been published that I could find: the register name search for Griesheim is recorded under uvp-verbund and the web search found no Genehmigung news for the E.ON plant. CyrusOne's release says E.ON builds 61 MW of on-site generation for the FRA7 data center by 2029, natural gas first, in modules of about 4.5 MW. The fleet size agrees with GEM. GEM shows the plant as cancelled in 2026, which no source supports; a question record in this batch asks for the source. Backup Power stays no: the plant is routine power."
+  },
+  "kraftwerke-mainz-wiesbad-mainz": {
+   "decision": "already_in_gem",
+   "plant_id": "L100001062418",
+   "note": "KMW Gas Engine Power Plant is GEM plant L100001062418 (54 MW, pre-construction, 2027). INNIO's release of 7 November 2025 says KMW is building a 54 MW peaking plant of twelve engine systems, with part of the capacity serving the Green Rocks data center and the rest the grid, commissioning by end of 2027. That matches GEM's 54 MW and 12 engines. The permit application went to the SGD Süd on 23 October 2025 and the permit has since been granted per press reports; the SGD Süd notice PDFs returned 404 at the addresses found by search, so the permit text itself was not read. Backup Power stays no because the plant is a peaking plant that also serves the grid."
+  },
+  "kraftwerke-mainz-wiesbad-mainz-2": {
+   "decision": "already_in_gem",
+   "plant_id": "L100000101972",
+   "note": "Mainz power station is GEM plant L100000101972; its unit ZKW (250 MW combined cycle, shelved, data center power) is the planned gas and steam plant for the same data center campus. GEM's note says the contractor went bust in October 2025 and KMW is looking for a new one. The SGD Süd notice of 6 November 2024 for the combined cycle plant was found by search but the PDF returned 404, so no newer permit was read. No change to the fleet size is supported by any document I could open. Backup Power stays no."
+  }
+ },
+ "data_centers_note": "Answered 2026-11-17 by the scope-wide agent from web searches and the permit register; none of the four sites has a permit in the harvest.",
+ "dedup": {
+  "germany:new:zanders-paper-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-11-17",
+   "evidence": "The only plant within 10 km is Merheim power station (gas, 6.8 km away, a different site in Cologne). Zanders Paper's plant is on the Gohrsmuehle paper mill site in Bergisch Gladbach, with a different operator and no shared name."
+  },
+  "germany:new:brunsb-ttel-lng-terminal-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-11-17",
+   "evidence": "The four plants near the point are cancelled coal projects (GDF Suez, SWS, GETEC) and a wood plant, none an LNG terminal. The record is the engine sets on the floating LNG terminal at the Brunsbuettel jetty, which GEM does not hold."
+  },
+  "germany:new:wilhelmshaven-lng-terminal-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-11-17",
+   "evidence": "The two plants near the point are the Engie coal plant and the cancelled E.ON coal and oil project, 7.6 and 8.7 km away. The record is the engine sets on the floating LNG terminal, which GEM does not hold."
+  },
+  "germany:new:esfandyar-ventures-frankfurt-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-11-17",
+   "evidence": "The permit names a data center backup diesel fleet at its own address. The plants near the point are heat and power, waste, coal or bioenergy plants at other sites, and the E.ON gas plant for the CyrusOne campus (IQ Energy Center) is a separate gas plant, not this backup fleet. The other records in this batch in the same county are separate data centers with their own permits and addresses."
+  },
+  "germany:new:vantage-raunheim-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-11-17",
+   "evidence": "The permit names a data center backup diesel fleet at its own address. The plants near the point are heat and power, waste, coal or bioenergy plants at other sites, and the E.ON gas plant for the CyrusOne campus (IQ Energy Center) is a separate gas plant, not this backup fleet. The other records in this batch in the same county are separate data centers with their own permits and addresses."
+  },
+  "germany:new:cyrusone-frankfurt-griesheim-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-11-17",
+   "evidence": "The permit names a data center backup diesel fleet at its own address. The plants near the point are heat and power, waste, coal or bioenergy plants at other sites, and the E.ON gas plant for the CyrusOne campus (IQ Energy Center) is a separate gas plant, not this backup fleet. The other records in this batch in the same county are separate data centers with their own permits and addresses."
+  },
+  "germany:new:equinix-frankfurt-seckbach-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-11-17",
+   "evidence": "The permit names a data center backup diesel fleet at its own address. The plants near the point are heat and power, waste, coal or bioenergy plants at other sites, and the E.ON gas plant for the CyrusOne campus (IQ Energy Center) is a separate gas plant, not this backup fleet. The other records in this batch in the same county are separate data centers with their own permits and addresses."
+  },
+  "germany:new:colt-frankfurt-sossenheim-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-11-17",
+   "evidence": "The permit names a data center backup diesel fleet at its own address. The plants near the point are heat and power, waste, coal or bioenergy plants at other sites, and the E.ON gas plant for the CyrusOne campus (IQ Energy Center) is a separate gas plant, not this backup fleet. The other records in this batch in the same county are separate data centers with their own permits and addresses."
+  },
+  "germany:new:cyrusone-hanau-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-11-17",
+   "evidence": "The permit names a data center backup diesel fleet at its own address. The plants near the point are heat and power, waste, coal or bioenergy plants at other sites, and the E.ON gas plant for the CyrusOne campus (IQ Energy Center) is a separate gas plant, not this backup fleet. The other records in this batch in the same county are separate data centers with their own permits and addresses."
+  },
+  "germany:new:tago-schwalbach-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-11-17",
+   "evidence": "The permit names a data center backup diesel fleet at its own address. The plants near the point are heat and power, waste, coal or bioenergy plants at other sites, and the E.ON gas plant for the CyrusOne campus (IQ Energy Center) is a separate gas plant, not this backup fleet. The other records in this batch in the same county are separate data centers with their own permits and addresses."
+  }
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "meta": {
+  "plant_id": "L100000400134",
+  "plant_name": "Dormagen power station",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-17T11:53:28-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400134",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The regulator's power plant list, data date June 2026, shows Dormagen GT1, GT2 and DT as in operation, commissioned 2000, with RWE Generation SE as operator. This matches GEM, so the status is unchanged and the list is a new link for it. Register rows read from the downloaded file. Source: https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2000,
+       "period": "July",
+       "sources": [
+        "https://www.rwe.com/en/the-group/countries-and-locations/dormagen-ccgt-plant"
+       ],
+       "note": "RWE says steam supply from the new combined cycle plant began on July 1, 2000. Source: https://www.rwe.com/en/the-group/countries-and-locations/dormagen-ccgt-plant"
+      }
+     ]
+    },
+    "Status Detail": {
+     "value": "RWE says the combined cycle plant at the CHEMPARK site in Dormagen began supplying steam on July 1, 2000 after 20 months of construction. The regulator's power plant list of June 2026 shows its two gas turbines and the steam turbine in operation.",
+     "refs": [
+      "https://www.rwe.com/en/the-group/countries-and-locations/dormagen-ccgt-plant",
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.rwe.com/en/the-group/countries-and-locations/dormagen-ccgt-plant",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "RWE page at https://www.rwe.com/en/the-group/countries-and-locations/dormagen-ccgt-plant gives the July 2000 start. The regulator list at https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile shows the three units in operation."
+    }
+   },
+   "not_found": [],
+   "notes": "Status is confirmed as operating. No StromVKG award or bid for this plant appears in the first round results of 3 November 2026. The replaced unit is not in GEM, see the question."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000400134",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Which unit did Dormagen unit 1 replace, and is it in GEM?",
+   "finding": "The RWE plant page at https://www.rwe.com/en/the-group/countries-and-locations/dormagen-ccgt-plant says the new combined cycle plant took over steam supply from a former Bayer natural gas fired plant, called boiler 10, which is now decommissioned. GEM holds no other unit at Dormagen in any tracker, so there is no GEM unit ID to link. The regulator list at https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile has a separate retired row BNA0199, Dormagen, 24 MW net and 597 MW gross, closed 2021 under the coal phase-out law, but that is not in GEM either.",
+   "recommendation": "Clear the replacement link on unit 1, or add the old boiler as a retired unit if the team wants it tracked and then link it. Not found: a GEM unit ID for the replaced unit.",
+   "note": "I could not tell whether boiler 10 was above the 20 MW threshold, since the RWE page gives no capacity for it.",
+   "refs": [
+    "https://www.rwe.com/en/the-group/countries-and-locations/dormagen-ccgt-plant",
+    "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+   "used_for": [
+    "Status",
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Downloaded the Excel file and read the Dormagen rows."
+  },
+  {
+   "url": "https://www.rwe.com/en/the-group/countries-and-locations/dormagen-ccgt-plant",
+   "used_for": [
+    "Status Detail",
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Page loads and states the July 1, 2000 start and boiler 10."
+  },
+  {
+   "url": "https://www.modernpowersystems.com/features/featurebayer-dormagen-goes-for-captive-chp/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "failed",
+   "note": "Existing link. fetch.py loaded a page not found message through real Chrome. Wayback lookup not done within this task's budget, so the link is kept and not dropped."
+  },
+  {
+   "url": "https://www.bundesnetzagentur.de/1111198",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "not relevant",
+   "note": "First StromVKG results page and the awards file of 3 November 2026 name no Dormagen project."
+  }
+ ]
+}

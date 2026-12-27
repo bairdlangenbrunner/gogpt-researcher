@@ -110,6 +110,19 @@ Scope (update mode only; blind always takes every plant):
                      the matcher lists as missing from GEM also becomes a named
                      task in briefs/_scope.md (add / below threshold / out of
                      scope / already in GEM under another name, with evidence).
+    --external F     work/external_<source>_<tag>.json from external_compare.py (a
+                     comparison of GEM with another database, such as the Beyond
+                     Fossil Fuels gasDB; docs/reference/external_comparisons.md).
+                     Repeatable. Each plant with disagreements gets one whole-plant
+                     task and is in ladder scope; each lead (a plant or units GEM
+                     seems to lack) is listed in briefs/_scope.md for the
+                     scope-wide agent, and the index gets `external` (the files)
+                     and `external_followup` (the leads, for state_gate).
+                     Capacity auctions need no flag: in update mode, a country in
+                     docs/reference/capacity_auctions.json gets the
+                     capacity_auctions.py task on every brief, a block in
+                     briefs/_scope.md and `capacity_auctions` in the index (its
+                     source is then one the gate `statewide-coverage` checks).
     --promote D      a batch's staging dir (with review_log.jsonl and
                      staged_monitor.json): every watch item the review page
                      called "incorporate into database" becomes work for this
@@ -146,6 +159,7 @@ from schema_constants import (CAPACITY_THRESHOLD_EU_UK_MW, CAPACITY_THRESHOLD_MW
                               OUT_OF_SCOPE_COLUMNS, READ_ONLY_COLUMNS, RESEARCH_FIELDS,
                               STATUSES_IN_DEVELOPMENT)
 from build_review_package import ref_col_for
+import capacity_auctions
 import geo
 
 POSTAL = US_POSTAL
@@ -269,6 +283,20 @@ CAPTIVE_FIELDS = ("Captive industry use", "Captive industry type",
                   "Captive non-industry use")
 
 
+# --skip: kinds of task a researcher can leave out of one run. Never a default: the
+# defaults stay the team's rules; the index records what a run skipped.
+SKIP_CHOICES = {
+    "exact-location-source": "no task to source the coordinates of a plant whose location is "
+                             "already exact",
+    "dead-links-outside-development": "the gone-links section only for plants with a unit in "
+                                      "development",
+    "comparison-only-plants": "a comparison task (another database) never brings a plant into "
+                              "the run alone; it rides on plants tasked for something else",
+}
+SKIP = set()
+LOCATION_POINT_FIELDS = ("Latitude", "Longitude", "Location accuracy")
+
+
 def empty_source_values(r):
     """(field, value) pairs where the value is present but its Data Source is empty."""
     out = []
@@ -278,7 +306,14 @@ def empty_source_values(r):
         v = ws(r.get(h))
         if not v:
             continue
-        if h in CAPTIVE_FIELDS + ("CHP",) and v.lower() in ("no", "not found", "unknown"):
+        if h in CAPTIVE_FIELDS + ("CHP", "Backup Power") and v.lower() == "no":
+            continue
+        # a "no" on Backup Power is the default nobody publishes, and "not found" or "unknown"
+        # is no claim at all: neither can be sourced (Germany, 2026-11-06: 358 of 457 tasks)
+        if v.lower() in ("not found", "unknown"):
+            continue
+        if ("exact-location-source" in SKIP and h in LOCATION_POINT_FIELDS
+                and ws(r.get("Location accuracy")).lower() == "exact"):
             continue
         src = ref_col_for(h)
         if src not in r or ws(r.get(src)):
@@ -589,7 +624,7 @@ def load_validation(path, scope, producer="validation_report.py"):
     its own: row 7 (the validation report), 38 (the ID match), 37 (the IRP
     step) or 6 and 44 (the captive LNG sheet)."""
     default_checks = {"match_ids": [38], "irp_sheet": [37], "captive_lng": [6, 44],
-                      "location_candidates": [25]}.get(producer.split(".")[0], [7])
+                      "location_candidates": [25], "external_compare": []}.get(producer.split(".")[0], [7])
     p = Path(path)
     if not p.exists():
         sys.exit(f"ERROR: {p} not found; run {producer} first")
@@ -699,6 +734,13 @@ ADD_RULE = [
     "count and size go in Number Of Engines and Capacity Per Engine, and the permit's own labels "
     "go in researcher_notes. When you use a name that is not a plain number, add "
     "unit_name_source: one sentence naming the document that uses it and where in it.", "",
+    "When a new plant or unit's electrical capacity is left blank or estimated, give it a "
+    "capacity_pointer: a list with one item per figure a person could work the capacity out "
+    "from (fuel heat input, number of engines or turbines, engine make and model, rating per "
+    "engine, thermal MW), each {{what, value, url, page, quote, translation}}: the document's "
+    "address, the PDF page number, the sentence in the document's own language, and an "
+    "English translation when it is not in English. Put it on the unit the figures describe. "
+    "The reviewer uses it to find the figures without reading the whole permit.", "",
     "Every new record uses exact export headers in fields and keys refs by Data Source column "
     "with a link for every filled field; a grid-operator spreadsheet is cited by the download "
     "address with the matching row quoted in researcher_notes.", "",
@@ -716,7 +758,10 @@ DC_CONVENTION = (
     "in Project Links, one unit row per permit phase or building group, fuel diesel or gas as "
     "the permit says, technology internal combustion with Number Of Engines and Capacity Per "
     "Engine from the permit, Captive industry use power, Captive industry type data center, "
-    "Backup Power yes at unit level on backup units only, Captive Data Source the permit.")
+    "Backup Power yes at unit level on backup units only, Captive Data Source the permit. "
+    "When the permit gives fuel heat input and no electrical rating, leave capacity blank and "
+    "fill capacity_pointer on the unit (the page, the original sentence and a translation for "
+    "the heat input, the engine count and each engine make and model) so the reviewer can find them.")
 
 
 def load_data_centers(path):
@@ -745,8 +790,13 @@ def _dc_facts(x):
         bits.append(f"{x['engine_count']} engines")
     if x.get("capacity_per_engine_mw") is not None:
         bits.append(f"{x['capacity_per_engine_mw']} MW per engine")
-    bits.append(f"{x['summed_nameplate_mw']} MW summed" if x.get("summed_nameplate_mw") is not None
-                else "no usable nameplate sum")
+    if x.get("summed_nameplate_mw") is not None:
+        bits.append(f"{x['summed_nameplate_mw']} MW summed")
+    elif x.get("thermal_input_mwth") is not None:
+        bits.append(f"electrical capacity unknown, thermal input {x['thermal_input_mwth']} MWth "
+                    "(fuel burned, never the capacity)")
+    else:
+        bits.append("no usable nameplate sum")
     if x.get("fuel"):
         bits.append(f"fuel {x['fuel']}")
     out = "; ".join(bits) + "."
@@ -847,10 +897,74 @@ def data_center_plant_items(data):
     return out
 
 
-def render_scope_brief(leads, coverage, batch_tag, threshold_mw=50):
+EXTERNAL_DECISIONS = ("add (stage the plant in the newplants lane, or the units in newunits)",
+                      "already_in_gem (it sits under another name or ID; give the GEM plant ID)",
+                      "below_threshold (under the add threshold, with the capacity evidence)",
+                      "out_of_scope (not a combustion plant GOGPT tracks, with the evidence)",
+                      "not_found (no public document shows the project exists; say what was searched)")
+EXTERNAL_KIND = {"new_plant": "a plant GEM seems to lack",
+                 "missing_unit": "units GEM lacks at a plant it has",
+                 "possible_duplicate": "possibly already in GEM under another name",
+                 "auction_award": "won a capacity auction award; GEM seems to lack it",
+                 "auction_bid": "bid in a capacity auction; GEM seems to lack it"}
+
+
+def load_external(paths, scope):
+    """--external files from external_compare.py: ({plant_id: [(None, item)]}, leads, files)."""
+    tasks, leads, files = {}, [], []
+    for p in paths:
+        for pid, items in load_validation(p, scope, producer="external_compare.py").items():
+            tasks.setdefault(pid, []).extend(items)
+        data = json.loads(Path(p).read_text(encoding="utf-8"))
+        leads += data.get("leads") or []
+        files.append(str(Path(p).resolve()))
+    return tasks, leads, files
+
+
+def render_external_leads(leads, batch_tag):
+    """The comparison databases' leads for the scope-wide agent (briefs/_scope.md)."""
+    if not leads:
+        return []
+    L = ["## Leads from comparisons with other databases and capacity auctions", "",
+         "A comparison of GEM with another database, or a capacity auction's results "
+         "(external_compare.py), lists these as missing from GEM. A comparison database is a lead, "
+         "never a citation: find a public document for each one. An auction results document is "
+         "official and can be cited for the award itself. Decide each one and say why, with evidence:", ""]
+    L += [f"- {d}" for d in EXTERNAL_DECISIONS]
+    L += ["", "Stage an add in the newplants or newunits lane. For any other answer, write it in "
+          f"batches/{batch_tag}/coverage.json under `external_followup`, keyed by the lead ID in "
+          "brackets: `{\"decision\": \"already_in_gem\", \"evidence\": \"...\", \"gem_plant_id\": "
+          "\"L...\"}`. A lead with no answer fails the gate `external_followup`.", ""]
+    for d in leads:
+        bits = [f"[{d['lead_id']}] {d.get('name') or 'no name'}: {EXTERNAL_KIND.get(d.get('kind'), d.get('kind'))}",
+                f"{d['capacity_mw']:g} MW" if d.get("capacity_mw") is not None else "capacity not given",
+                f"status {d['status']}" if d.get("status") else "status not given"]
+        where = ", ".join(x for x in (d.get("city"), d.get("county"), d.get("owner")) if x)
+        line = "- " + "; ".join(bits) + (f" ({where})" if where else "")
+        if d.get("gem_plant_id"):
+            line += f". GEM plant {d.get('gem_plant_name') or ''} ({d['gem_plant_id']})".replace("  ", " ")
+        if d.get("units"):
+            line += ". Units: " + "; ".join(
+                f"{u.get('unit_name') or u.get('name') or u.get('record')} "
+                f"({u['capacity_mw']:g} MW)" if u.get("capacity_mw") is not None
+                else f"{u.get('unit_name') or u.get('name') or u.get('record')}" for u in d["units"])
+        if d.get("latitude") is not None and d.get("longitude") is not None:
+            line += f". Point: https://www.google.com/maps?q={d['latitude']},{d['longitude']}"
+        line += f". Record {d.get('record')}"
+        if d.get("url"):
+            line += f". Results document: {d['url']}"
+        if d.get("note"):
+            line += f". Note from the comparison: {d['note']}"
+        L.append(line)
+    L.append("")
+    return L
+
+
+def render_scope_brief(leads, coverage, batch_tag, threshold_mw=50, external_leads=None, auction=None):
     """briefs/_scope.md: the add rule and the scope-wide agent's two
     checklists. `leads` from eia_lead_tasks, `coverage` the
-    scopes/<tag>/coverage.json list (or None)."""
+    scopes/<tag>/coverage.json list (or None), `external_leads` the
+    --external files' leads, `auction` the country's capacity auction entry."""
     L = ["# Scope-wide tasks", ""]
     L += [s.format(thr=threshold_mw) for s in ADD_RULE]
     european = any(d.get("register", "EIA plant") != "EIA plant" for d in leads)
@@ -877,6 +991,9 @@ def render_scope_brief(leads, coverage, batch_tag, threshold_mw=50):
         L.append("")
     else:
         L += ["The matcher found no EIA plant of 50 MW or more that GEM lacks.", ""]
+    L += render_external_leads(external_leads, batch_tag)
+    if auction:
+        L += capacity_auctions.scope_block(auction, batch_tag)
     if coverage:
         L += ["## Statewide sources to search", "",
               f"Search every source below. For each, record an entry in batches/{batch_tag}/"
@@ -1400,6 +1517,9 @@ def main():
                     help="with --data-centers: a narrow catch-up batch that holds only the data "
                          "center sites and the GEM plants they match; the index records "
                          "focus = data_centers and the statewide gates step aside (update mode)")
+    ap.add_argument("--skip", action="append", default=[], choices=sorted(SKIP_CHOICES),
+                    help="leave a kind of task out of this run only (repeatable; recorded in the "
+                         "index): " + "; ".join(f"{k}: {v}" for k, v in sorted(SKIP_CHOICES.items())))
     ap.add_argument("--existing-links", default=None,
                     help="batches/<tag>/existing_links.json from check_existing_links.py: puts a short "
                          "section on each plant's brief listing its Data Source links that are gone "
@@ -1408,9 +1528,13 @@ def main():
                     help="work/location_<tag>.json from location_candidates.py: the location "
                          "step (docs/reference/location.md), checklist row 25 and row 42 for "
                          "operating plants; replaces the generic blank-coordinate task")
+    ap.add_argument("--external", action="append", default=[],
+                    help="work/external_<source>_<tag>.json from external_compare.py: a comparison "
+                         "with another database; repeatable")
     ap.add_argument("--allow-stale-export", action="store_true",
                     help="warn instead of stopping when the export is over a day old")
     a = ap.parse_args()
+    SKIP.update(a.skip)
     extra = {}
     if a.extra_tasks:
         ep = Path(a.extra_tasks)
@@ -1479,9 +1603,11 @@ def main():
         sys.exit(f"ERROR: --extra-tasks plants not in {name}: {sorted(unknown_extra)}")
 
     if (a.validation or a.ids or a.irp or a.captive or a.location or a.existing_links or a.harvest
-            or a.data_centers) and a.mode != "update":
-        sys.exit("ERROR: --validation, --ids, --irp, --captive, --data-centers, --location, --harvest and --existing-links "
-                 "are for update mode only")
+            or a.data_centers or a.external) and a.mode != "update":
+        sys.exit("ERROR: --validation, --ids, --irp, --captive, --data-centers, --location, --harvest, --external "
+                 "and --existing-links are for update mode only")
+    ext, ext_leads, ext_files = load_external(a.external, scope) if a.external else ({}, [], [])
+    n_ext = 0
     validation = load_validation(a.validation, scope) if a.validation else {}
     ids = load_validation(a.ids, scope, producer="match_ids.py") if a.ids else {}
     irp, irp_data = {}, None
@@ -1576,10 +1702,23 @@ def main():
         for uid, it in loc_unit.items():
             tasks[pid][uid] = tasks[pid].get(uid, []) + it
         n_loc += sum(len(v) for v in loc_unit.values()) + len(loc_plant)
-        own = extra.get(pid, []) + val_plant + id_plant + irp_plant + cap_plant + loc_plant + harv_plant
+        # comparisons with another database (external_compare.py): one whole-plant task each
+        _, ext_plant = validation_tasks(ext.get(pid, []), rows)
+        n_ext += len(ext_plant)
+        own = (extra.get(pid, []) + val_plant + id_plant + irp_plant + cap_plant + loc_plant + harv_plant
+               + ext_plant)
         plant_tasks[pid] = own + extra.get("*", [])
         # a gone Data Source link already in the database is work too (its saved copy or replacement)
-        has_task = any(tasks[pid].values()) or bool(own) or bool(gone_links.get(pid))
+        if "dead-links-outside-development" in SKIP and not any(
+                ws(r.get("Status")).lower() in STATUSES_IN_DEVELOPMENT for r in rows):
+            gone_links.pop(pid, None)
+        drives = own
+        if "comparison-only-plants" in SKIP:
+            # an award task still brings its plant in; a comparison difference does not
+            awards = [e for _, e in ext.get(pid, []) if e.get("section") == "Capacity auction"]
+            _, award_plant = validation_tasks([(None, e) for e in awards], rows)
+            drives = [t for t in own if t not in ext_plant] + award_plant
+        has_task = any(tasks[pid].values()) or bool(drives) or bool(gone_links.get(pid))
         if a.mode == "update" and a.scope == "ladder" and not has_task:
             not_tasked.append({"plant_id": pid, "plant_name": rows[0].get(H_PLANT, "").strip(),
                                "unit_ids": [r[H_UNIT] for r in rows]})
@@ -1609,6 +1748,13 @@ def main():
         if not any(d.iterdir()):
             (d / ".gitkeep").touch()
 
+    # capacity auctions (docs/reference/capacity_auctions.json): every brief of a country with one
+    # carries what an award means for GEM there; the scope-wide agent reads the rounds
+    auction = capacity_auctions.entry(scope["country"]) if a.mode == "update" else None
+    if auction:
+        at = capacity_auctions.plant_task(auction)
+        for pid in plants:
+            plant_tasks[pid] = plant_tasks.get(pid, []) + [at]
     notes_text, notes_path = state_notes(scope)
     hcols = hidden_cols(header)
     index = []
@@ -1725,7 +1871,8 @@ def main():
     scope_brief = batch / "briefs" / "_scope.md"
     thr = (CAPACITY_THRESHOLD_EU_UK_MW if scope["country"] in EU_UK_COUNTRIES
            else CAPACITY_THRESHOLD_MW)
-    scope_brief.write_text(render_scope_brief(eia_leads, coverage, batch_tag, threshold_mw=thr),
+    scope_brief.write_text(render_scope_brief(eia_leads, coverage, batch_tag, threshold_mw=thr,
+                                              external_leads=ext_leads, auction=auction),
                            encoding="utf-8")
     dc_index = None
     if dc_data is not None:
@@ -1775,6 +1922,19 @@ def main():
         # briefs/_scope.md; state_gate gate `ids_followup` checks every one is answered
         "ids_followup": ([{k: d.get(k) for k in ("eia_id", "register", "name", "capacity_mw", "status")}
                           for d in eia_leads] if a.ids else None),
+        # comparisons with another database (external_compare.py): the files, read again by
+        # external_compare.py --feedback; state_gate gate `external_followup` checks every lead
+        "external": ({"files": ext_files, "plant_tasks": n_ext} if a.external else None),
+        "skipped_tasks": sorted(SKIP),
+        # capacity auctions: the source state_gate gate `statewide-coverage` wants answered,
+        # and the rounds with results out that no batch has read
+        "capacity_auctions": ({"country": auction["country"], "source": capacity_auctions.source_entry(auction),
+                               "rounds_due": [r["id"] for r in capacity_auctions.due_rounds(auction)],
+                               "rule_confirmed": bool((auction.get("award_status") or {}).get("confirmed"))}
+                              if auction else None),
+        "external_followup": ([{k: d.get(k) for k in ("lead_id", "records", "kind", "name", "capacity_mw",
+                                                       "status", "gem_plant_id")}
+                               for d in ext_leads] if a.external else None),
         "coverage_list": (str(cov_list.relative_to(REPO_ROOT)) if coverage else None),
         "coverage_ids": [c.get("id") for c in coverage or []]}, indent=2, ensure_ascii=False),
         encoding="utf-8")
@@ -1788,6 +1948,14 @@ def main():
         print(f"validation report tasks added: {n_val}")
     if a.ids:
         print(f"ID match tasks added: {n_ids}; EIA plants missing from GEM: {len(eia_leads)}")
+    if auction:
+        due = capacity_auctions.due_rounds(auction)
+        print(f"capacity auctions: {auction['mechanism']}; rule {'confirmed' if (auction.get('award_status') or {}).get('confirmed') else 'to confirm'}; "
+              f"rounds with results waiting to be read: {', '.join(r['id'] for r in due) or 'none'}")
+    if a.external:
+        missing_ext = sorted(set(ext) - set(plants))
+        print(f"comparison tasks added: {n_ext}; comparison leads for the scope-wide agent: {len(ext_leads)}"
+              + (f"; plants not briefed (not in this batch): {len(missing_ext)}" if missing_ext else ""))
     if scope_brief is not None:
         print(f"scope-wide block: {scope_brief}")
     if irp_index is not None:

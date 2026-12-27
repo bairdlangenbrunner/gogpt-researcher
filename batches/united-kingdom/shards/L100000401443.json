@@ -1,0 +1,146 @@
+{
+ "meta": {
+  "plant_id": "L100000401443",
+  "plant_name": "Ballylumford power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T19:04:08-07:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000409902",
+   "unit_name": "B1",
+   "findings": {},
+   "not_found": [],
+   "notes": "Nothing was asked for this unit beyond the whole plant checks."
+  },
+  {
+   "gem_unit_id": "G100000412970",
+   "unit_name": "B2",
+   "findings": {},
+   "not_found": [],
+   "notes": "Nothing was asked for this unit beyond the whole plant checks."
+  },
+  {
+   "gem_unit_id": "G100000400726",
+   "unit_name": "C31",
+   "findings": {
+    "CHP": {
+     "value": "no",
+     "refs": [
+      "https://www.power-technology.com/projects/ballylumford/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.power-technology.com/projects/ballylumford/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The Power Technology project page at https://www.power-technology.com/projects/ballylumford/ describes the 2003 combined cycle station as built to generate electricity only. It says exhaust heat from each gas turbine goes through a heat recovery unit to a steam turbine, and it names no heat supply to any customer.\n\nCHP:\n- The page does not say in words that there is no combined heat and power. The value no is only implied.\n- I found no source that names a heat customer."
+    }
+   },
+   "not_found": [],
+   "notes": "CHP re-checked against the Power Technology page. Capacity of 300 MW is consistent with the 600 MW station total on the same page."
+  },
+  {
+   "gem_unit_id": "G100000400727",
+   "unit_name": "C32",
+   "findings": {
+    "CHP": {
+     "value": "no",
+     "refs": [
+      "https://www.power-technology.com/projects/ballylumford/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.power-technology.com/projects/ballylumford/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The Power Technology project page at https://www.power-technology.com/projects/ballylumford/ describes the 2003 combined cycle station as built to generate electricity only. It says exhaust heat from each gas turbine goes through a heat recovery unit to a steam turbine, and it names no heat supply to any customer.\n\nCHP:\n- The page does not say in words that there is no combined heat and power. The value no is only implied.\n- I found no source that names a heat customer."
+    }
+   },
+   "not_found": [],
+   "notes": "CHP re-checked against the Power Technology page. Capacity of 300 MW is consistent with the 600 MW station total on the same page."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "external_checks": [
+  {
+   "record": "UK-2-1",
+   "field": "Capacity (MW)",
+   "verdict": "not_settled",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "The owner's page at https://www.epuki.co.uk/about/our-power-stations/ballylumford/ gives 688 MW for the whole site but no split for the two older gas turbines, so the 101 MW and 120 MW figures could not be tested."
+  },
+  {
+   "record": "UK-2-1",
+   "field": "Start year",
+   "verdict": "not_settled",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "The owner's page says the site was built in 1943, 1974 and 2003, so the older open cycle units fit 1974, but no document dates the two gas turbines individually."
+  },
+  {
+   "record": "UK-2-1",
+   "field": "Turbine/Engine Technology",
+   "verdict": "gem_right",
+   "pattern": "gem_confirmed",
+   "correct_gem_unit_id": "",
+   "reason": "The owner's page lists two open cycle gas turbines separately from two combined cycle units, so gas turbine fits B1 and B2."
+  },
+  {
+   "record": "UK-2-2",
+   "field": "Capacity (MW)",
+   "verdict": "gem_right",
+   "pattern": "gem_confirmed",
+   "correct_gem_unit_id": "",
+   "reason": "The Power Technology page at https://www.power-technology.com/projects/ballylumford/ gives 600 MW for the combined cycle station, which fits two blocks of 300 MW and not two of 247 MW."
+  },
+  {
+   "record": "UK-2-3",
+   "field": "Capacity (MW)",
+   "verdict": "gem_right",
+   "pattern": "gem_confirmed",
+   "correct_gem_unit_id": "",
+   "reason": "The Power Technology page at https://www.power-technology.com/projects/ballylumford/ gives 600 MW for the combined cycle station, which fits two blocks of 300 MW and not two of 247 MW."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.power-technology.com/projects/ballylumford/",
+   "used_for": [
+    "CHP",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Page says 600MW combined cycle, start of operations 2003."
+  },
+  {
+   "url": "https://www.epuki.co.uk/about/our-power-stations/ballylumford/",
+   "used_for": [
+    "Capacity (MW)",
+    "Turbine/Engine Technology"
+   ],
+   "outcome": "verified",
+   "note": "Site capacity 688 MW, two open cycle and two combined cycle turbines, built 1943, 1974, 2003."
+  }
+ ]
+}

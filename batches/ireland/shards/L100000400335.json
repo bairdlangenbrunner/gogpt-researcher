@@ -1,0 +1,111 @@
+{
+ "meta": {
+  "plant_id": "L100000400335",
+  "plant_name": "Whitegate power station",
+  "country": "Ireland",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-24T16:54:39-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400335",
+   "unit_name": "1",
+   "findings": {
+    "Status Detail": {
+     "value": "Bord Gais Energy has held capacity auction awards for this plant's generator unit in the T-4 auctions for the 2023/24, 2024/25, 2025/26, 2026/27 and 2027/28 delivery years. The 2027/28 award is 334.776 megawatts of derated capacity. This is not nameplate capacity.",
+     "refs": [
+      "https://www.sem-o.com/documents/general-publications/FCAR2728T-4-report-v1.0.pdf",
+      "https://sem-o.com/sites/semo/files/2025-02/FCAR2627T-4-report.pdf",
+      "https://www.sem-o.com/sites/semo/files/2024-11/List-of-Registered-Units.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.sem-o.com/documents/general-publications/FCAR2728T-4-report-v1.0.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://sem-o.com/sites/semo/files/2025-02/FCAR2627T-4-report.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.sem-o.com/sites/semo/files/2024-11/List-of-Registered-Units.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The final T-4 results report for 2027/28 at https://www.sem-o.com/documents/general-publications/FCAR2728T-4-report-v1.0.pdf lists generator unit GU_400930, Bord Gais ROI, at 334.776 derated megawatts. The 2026/27 report at https://sem-o.com/sites/semo/files/2025-02/FCAR2627T-4-report.pdf lists it at 368.964. The reports for 2023/24 (377.4), 2024/25 and 2025/26 (368.964) also list it. The market operator's list of registered units at https://www.sem-o.com/sites/semo/files/2024-11/List-of-Registered-Units.xlsx names GU_400930 as Bord Gais ROI, Whitegate Generator Unit. Under the Irish rule the award goes in Status Detail only and does not change the status or the capacity."
+    }
+   },
+   "not_found": [
+    "CHP"
+   ],
+   "notes": "I found no document that states whether the plant supplies heat. Sources describe a 445 MW combined cycle plant that only exports electricity, but none says so outright, so CHP stays not found."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000400335",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Does Whitegate supply heat, so that CHP should be yes?",
+   "finding": "The EPA industrial emissions licence at https://leap.epa.ie/docs/46985403-7a5d-4c65-b087-9932a23a535b.pdf describes a combined cycle gas turbine plant of about 430 MW electrical output and does not mention heat supply. No other source I read states a CHP value either way.",
+   "recommendation": "Leave CHP as it is and keep the validation item open as not found. Set it to no only if a document that states it is located.",
+   "note": "I searched the EPA licence, the Bord Gais Energy company page, a power industry profile and a Wikipedia page for words about combined heat and power or heat export and found none. The existing Bord Gais page at https://www.bordgaisenergy.ie/company/about-us/ does not mention it. The rule is that no is recorded only when a source explicitly says so.",
+   "refs": [
+    "https://leap.epa.ie/docs/46985403-7a5d-4c65-b087-9932a23a535b.pdf"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.sem-o.com/documents/general-publications/FCAR2728T-4-report-v1.0.pdf",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://sem-o.com/sites/semo/files/2025-02/FCAR2627T-4-report.pdf",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.sem-o.com/sites/semo/files/2024-11/List-of-Registered-Units.xlsx",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Excel file read with python."
+  },
+  {
+   "url": "https://leap.epa.ie/docs/46985403-7a5d-4c65-b087-9932a23a535b.pdf",
+   "used_for": [
+    "CHP"
+   ],
+   "outcome": "verified",
+   "note": "Loads, names Whitegate and combined cycle, silent on CHP."
+  }
+ ]
+}

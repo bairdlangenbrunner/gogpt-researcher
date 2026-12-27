@@ -1,0 +1,113 @@
+{
+ "meta": {
+  "plant_id": "L100000401447",
+  "plant_name": "Kemsley Paper Mill power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T21:11:40-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400758",
+   "unit_name": "K1",
+   "findings": {},
+   "not_found": [],
+   "notes": "Nothing to check for this unit. Its old agreements are noted in the K4 Status Detail finding."
+  },
+  {
+   "gem_unit_id": "G100000400759",
+   "unit_name": "K4",
+   "findings": {
+    "Capacity (MW)": {
+     "value": "73.0",
+     "refs": [
+      "https://nsip-documents.planninginspectorate.gov.uk/published-documents/EN010090-000792-KEM4_Secretary_of_State_Decision_Letter.pdf",
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+     ],
+     "verifications": [
+      {
+       "url": "https://nsip-documents.planninginspectorate.gov.uk/published-documents/EN010090-000792-KEM4_Secretary_of_State_Decision_Letter.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": true,
+     "note": "The Secretary of State decision letter for the K4 combined heat and power plant (https://nsip-documents.planninginspectorate.gov.uk/published-documents/EN010090-000792-KEM4_Secretary_of_State_Decision_Letter.pdf) describes a generating station with a gross electrical generating capacity of up to 73MW.\n\nWhere to find it:\n- Open the letter and read the paragraph around line 53 of the text, which says 'gross electrical generating capacity of up to 73MW', and the later line that says 'be 73MW gross'.\n- The Capacity Market register component file of 16 December 2026 (https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv) lists Kemsley Paper Mill, CMU DSK123, 2023-24 T-1 auction. Component KEMS03 (gas turbine) shows connection capacity 57.011 MW and KEMS04 (steam turbine) 16.593 MW, a total of 73.6 MW.\n\nWhat it means:\n- The two sources agree on about 73 MW. GEM shows 66.0 MW, and the Beyond Fossil Fuels database shows 73 MW.\n- The consent figure is a maximum for the design, so the as-built rating is not confirmed. That is why this is medium."
+    },
+    "Status Detail": {
+     "value": "Capacity Market agreements: the register lists this paper mill's gas turbine and steam turbine (units KEMS03 and KEMS04) in the 2022-23 and 2023-24 T-1 auctions and the 2024-25 and 2025-26 T-4 auctions.",
+     "refs": [
+      "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv"
+     ],
+     "verifications": [
+      {
+       "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Capacity Market register component file of 16 December 2026 (https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv) lists the K4 plant.\n\nWhere to find it:\n- Filter the column Location and Post Code for 'Kemsley Paper Mill, Sittingbourne, Kent, ME10 2TD'.\n- K4 rows: CMU DSK1YR (2022-23 T-1), DSK123 (2023-24 T-1), DSK103 (2024-25 T-4), DSK104 (2025-26 T-4), components KEMS03 and KEMS04.\n- Older rows (DSK101, DSK102 and the earlier 40 MW gas turbine entries) belong to the older K1 unit.\n\nThe agreements are in derated megawatts and do not change the status."
+    }
+   },
+   "not_found": [],
+   "notes": "Capacity is 73 MW in the consent and the register, against GEM's 66.0 MW. The dead emrdeliverybody links for Fuel, Status and Start year were not replaced within the budget."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://api.neso.energy/dataset/0b3ab475-5622-4465-8825-9d35d03bb28b/resource/790f5fa0-f8eb-4d82-b98d-0d34d3e404e8/download/component_20261216.csv",
+   "used_for": [
+    "Capacity (MW)",
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Register rows read."
+  },
+  {
+   "url": "https://nsip-documents.planninginspectorate.gov.uk/published-documents/EN010090-000792-KEM4_Secretary_of_State_Decision_Letter.pdf",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Text says up to 73MW gross."
+  },
+  {
+   "url": "https://www.gov.uk/government/news/kemsley-paper-mill-k4-chp-plant-has-been-granted-development-consent",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "not relevant",
+   "note": "Failed the name check on one run; not cited."
+  }
+ ],
+ "external_checks": [
+  {
+   "record": "UK-71-1",
+   "field": "Capacity (MW)",
+   "verdict": "other_right",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "The decision letter and the register both give about 73 MW for the K4 gas turbine plus steam turbine, so the other database's 73 is right and GEM's 66.0 is lower."
+  }
+ ]
+}

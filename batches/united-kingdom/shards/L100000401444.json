@@ -1,0 +1,104 @@
+{
+ "meta": {
+  "plant_id": "L100000401444",
+  "plant_name": "Belfast Harbour Estate power station",
+  "country": "United Kingdom",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-21T12:30:00-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401113",
+   "unit_name": "CC",
+   "findings": {
+    "Cancellation year": {
+     "value": "2021",
+     "refs": [
+      "https://www.uregni.gov.uk/news-centre/revocation-licence-generate-electricity-granted-belfast-power-limited"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.uregni.gov.uk/news-centre/revocation-licence-generate-electricity-granted-belfast-power-limited",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [
+      {
+       "status": "cancelled",
+       "year": 2021,
+       "period": "June",
+       "sources": [
+        "https://www.uregni.gov.uk/news-centre/revocation-licence-generate-electricity-granted-belfast-power-limited"
+       ],
+       "note": "Belfast Power Limited asked the Utility Regulator on 8 June 2021 to revoke its generation licence because it was winding up the company"
+      }
+     ],
+     "note": "A Utility Regulator news item from 30 June 2021 at https://www.uregni.gov.uk/news-centre/revocation-licence-generate-electricity-granted-belfast-power-limited says: 'On 08 June 2021, the Utility Regulator received a request from Belfast Power Limited to revoke its licence for the generation of electricity in Northern Ireland'.\n\nCancellation year:\n- The licence holder was 'voluntarily winding up the company', so the project was dropped in 2021.\n- The year is 2021 and the month of the request is June."
+    },
+    "Status Detail": {
+     "value": "License for power generation revoked in 2021",
+     "refs": [
+      "https://www.uregni.gov.uk/news-centre/revocation-licence-generate-electricity-granted-belfast-power-limited"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.uregni.gov.uk/news-centre/revocation-licence-generate-electricity-granted-belfast-power-limited",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The existing Status Detail text already says the generation licence was revoked in 2021. The Utility Regulator news item at https://www.uregni.gov.uk/news-centre/revocation-licence-generate-electricity-granted-belfast-power-limited confirms it: the request was received on 8 June 2021 and the licence had been granted on 28 November 2017. I report the text unchanged so the link is added."
+    }
+   },
+   "not_found": [
+    "Capacity auction award"
+   ],
+   "notes": "The cancellation year is 2021 from the regulator's news item. I did not find any Northern Ireland capacity auction entry naming this project; the project was cancelled before the auction rounds named in the brief."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.uregni.gov.uk/news-centre/revocation-licence-generate-electricity-granted-belfast-power-limited",
+   "used_for": [
+    "Cancellation year",
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Loaded through the repo fetcher and passed the check for 2021 and Belfast Power Limited."
+  },
+  {
+   "url": "http://evermoreenergy.com/belfastpowerstation/",
+   "used_for": [
+    "Fuel",
+    "Capacity (MW)"
+   ],
+   "outcome": "dead",
+   "note": "The live address is dead (checked with fetch.py on 22 December 2026). A saved copy was opened from the Wayback Machine; the entry for the web.archive.org address says what it shows."
+  },
+  {
+   "url": "https://web.archive.org/web/20191216022426/https://evermoreenergy.com/belfastpowerstation/",
+   "used_for": [
+    "Fuel",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy of http://evermoreenergy.com/belfastpowerstation/. Evermore Energy page, saved 16 December 2019, opened. It says the Belfast Harbour Estate plant is a 480 MW gas fired power station, which shows the fuel and the capacity."
+  }
+ ]
+}
