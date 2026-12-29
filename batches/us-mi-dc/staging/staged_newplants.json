@@ -369,14 +369,14 @@
         "State/Province": "Michigan",
         "Local area (taluk, county)": "Wayne",
         "City": "Gibraltar",
-        "Operator(s)": "Raeden",
+        "Operator(s)": "Raeden Acquisitions LLC",
         "Captive industry use": "power",
         "Captive industry type": "data center",
         "Captive non-industry use": "none",
         "Latitude": "42.10629",
         "Longitude": "-83.19680",
         "Location accuracy": "approximate",
-        "Owner(s)": "Raeden [100%]"
+        "Owner(s)": "Raeden Acquisitions LLC [100%]"
       },
       "refs": {
         "Location Data Source": [
@@ -386,10 +386,12 @@
           "https://planetdetroit.org/2026/03/gibraltar-data-center-diesel-generators/"
         ],
         "Operators Data Source": [
-          "https://planetdetroit.org/2026/03/gibraltar-data-center-diesel-generators/"
+          "https://planetdetroit.org/2026/03/gibraltar-data-center-diesel-generators/",
+          "https://insight.tmcnet.com/insight/raeden-acquisitions-sues-gibraltar-over-data-center-moratorium-mtlgrsjf"
         ],
         "Owners Data Source": [
-          "https://planetdetroit.org/2026/03/gibraltar-data-center-diesel-generators/"
+          "https://planetdetroit.org/2026/03/gibraltar-data-center-diesel-generators/",
+          "https://insight.tmcnet.com/insight/raeden-acquisitions-sues-gibraltar-over-data-center-moratorium-mtlgrsjf"
         ]
       },
       "verifications": [
@@ -399,11 +401,18 @@
           "contains_value": true,
           "name_found": true,
           "note": "Planet Detroit, March 12, 2026: Raeden's proposed 100 MW Gibraltar data center would have 30 to 35 backup diesel generators. The same article gives the site address, an existing building at 27800 W. Jefferson Ave. on the former McLouth Steel property, with the Humbug Marsh directly across the road. A Planet Detroit story of March 12, 2026. Names Raeden as the developer of the Gibraltar data center."
+        },
+        {
+          "url": "https://insight.tmcnet.com/insight/raeden-acquisitions-sues-gibraltar-over-data-center-moratorium-mtlgrsjf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "TMC Insight, September 3, 2026. The first lines say Raeden Acquisitions sued Gibraltar, Michigan over its data center moratorium after filing plans for the former McLouth Steel site. The verifier passed on Raeden Acquisitions and Gibraltar on 2026-12-28."
         }
       ],
       "tier": "high",
-      "researcher_notes": "Planet Detroit reported on March 12, 2026 that the developer Raeden plans a 100 megawatt data center on the former McLouth Steel site in Gibraltar, Wayne County. Its chief operating officer said it would have 30 to 35 backup diesel generators. The city passed a one year moratorium on data centers on March 9, 2026, and the developer may ask for a waiver. No air permit application, generator size or coordinates were found. The capacity is left blank. The engine count is the high end of the range. Location: the Planet Detroit report gives the address, an existing building at 27800 W. Jefferson Ave. on the former McLouth Steel property in Gibraltar, with the Humbug Marsh across the road. The Census address search places 27800 W. Jefferson Ave. at 42.10629, -83.19680. A satellite look shows the former McLouth mill buildings on the west side of West Jefferson Avenue at that point, with marsh and woods on the east side, which matches the report. The point stays approximate because the report also names an adjacent Superfund lot at 28000 W. Jefferson, and the line between the two lots was not found. The report says that lot could host natural gas generation; no plan for it was found. The owner is Raeden. Planet Detroit reported on March 12, 2026 that Raeden is the developer. No air permit or other filing naming a project company was found. Raeden is not in the GEM entity list.",
-      "action": "Create the plant Raeden Gibraltar Data Center power station in Gibraltar, Wayne County, Michigan, then add the one unit below. Leave the capacity blank. Owner: create a new entity, Raeden, at 100 percent. No total is stated because the engine size is unknown.",
+      "researcher_notes": "Planet Detroit reported on March 12, 2026 that the developer Raeden plans a 100 megawatt data center on the former McLouth Steel site in Gibraltar, Wayne County. Its chief operating officer said it would have 30 to 35 backup diesel generators. The city passed a one year moratorium on data centers on March 9, 2026, and the developer may ask for a waiver. No air permit application, generator size or coordinates were found. The capacity is left blank. The engine count is the high end of the range. Location: the Planet Detroit report gives the address, an existing building at 27800 W. Jefferson Ave. on the former McLouth Steel property in Gibraltar, with the Humbug Marsh across the road. The Census address search places 27800 W. Jefferson Ave. at 42.10629, -83.19680. A satellite look shows the former McLouth mill buildings on the west side of West Jefferson Avenue at that point, with marsh and woods on the east side, which matches the report. The point stays approximate because the report also names an adjacent Superfund lot at 28000 W. Jefferson, and the line between the two lots was not found. The report says that lot could host natural gas generation; no plan for it was found. The owner is Raeden Acquisitions LLC. Planet Detroit reported on March 12, 2026 that Raeden is the developer. TMC Insight reported on September 3, 2026 that Raeden Acquisitions filed the plans and sued the city, in the first lines of https://insight.tmcnet.com/insight/raeden-acquisitions-sues-gibraltar-over-data-center-moratorium-mtlgrsjf. GEM already has Raeden Acquisitions LLC (100002030967) as the owner of Raeden Pittsboro in Indiana. Raeden has a purchase agreement for the land that depends on approval of the data center.",
+      "action": "Create the plant Raeden Gibraltar Data Center power station in Gibraltar, Wayne County, Michigan, then add the one unit below. Leave the capacity blank. Owner and operator: Raeden Acquisitions LLC (100002030967), already in GEM, at 100 percent. No total is stated because the engine size is unknown.",
       "irp": false,
       "checks": [
         39
@@ -456,7 +465,10 @@
               ],
               "note": "a Planet Detroit report from March 12, 2026 gives the developer's first public plan for 30 to 35 backup diesel generators."
             }
-          ]
+          ],
+          "not_found": {
+            "Capacity (MW)": "Searched the City of Gibraltar's questions and answers document on the data center, the Planet Detroit report, and any air permit application by Raeden for the address. None gives a generator size."
+          }
         }
       ],
       "location_method": "address",

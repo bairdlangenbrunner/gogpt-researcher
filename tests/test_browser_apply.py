@@ -47,13 +47,12 @@ def batch(tmp_path, monkeypatch):
     return staging
 
 
-def test_queue_keeps_accepted_edits_and_blocks_a_missing_entity(batch):
+def test_queue_keeps_accepted_edits(batch):
     q = browser_apply.build_queue("us-xx")
     ids = [e["record_id"] for p in q["plants"] for e in p["edits"]]
     assert ids == ["L1:G1:status", "L2:G3:capacity"]
     plants = {p["gem_plant_id"]: p for p in q["plants"]}
     assert plants["L1"]["edit_url"] == "https://gem-project-db.herokuapp.com/projects/edit/1"
-    assert plants["L2"]["blocked_by"] and not plants["L1"]["blocked_by"]
 
 
 def test_queue_refuses_an_unreviewed_batch(batch):
@@ -115,12 +114,22 @@ def test_guard_refuses_scripts_batches_and_delete_pages():
     assert decide({"tool_name": "Bash", "tool_input": {}}) is None
 
 
-def test_found_no_match_is_still_a_missing_entity(batch):
-    (batch / "staged_entity.json").write_text(json.dumps({"records": [
-        {"record_id": "L2:entity:acme", "gem_plant_id": "L2", "entity_name": "Acme Power",
-         "role": "owner", "lookup_result": "entity_lookup --pg found no match on 2026-10-30. New entity."}]}))
-    plants = {p["gem_plant_id"]: p for p in browser_apply.build_queue("us-xx")["plants"]}
-    assert plants["L2"]["blocked_by"]
+def test_found_no_match_is_still_a_missing_entity():
+    from build_review_package import entity_to_create
+    assert entity_to_create({"lookup_result": "entity_lookup --pg found no match on 2026-10-30. New entity."})
+
+
+def test_queue_says_which_owners_to_create(batch):
+    rows = json.loads((batch / "staged_updates.json").read_text())
+    rec = next(r for r in rows["records"] if r["record_id"] == "L2:G3:capacity")
+    rec["fields"]["Owner(s)"] = "Acme Power LLC [60%]; Bolt Corp [40%]"
+    (batch / "staged_updates.json").write_text(json.dumps(rows))
+    (batch.parent / "owner_check.json").write_text(json.dumps({"checked": "2026-12-28T10:00:00-05:00", "names": {
+        "Acme Power LLC": {"act": "create", "name": "Acme Power", "type": "LLC", "etype": "legal entity"}}}))
+    q = browser_apply.build_queue("us-xx")
+    owners = {p["gem_plant_id"]: p["owners"] for p in q["plants"]}
+    assert owners["L1"] == {} and owners["L2"]["Acme Power LLC"]["act"] == "create"
+    assert owners["L2"]["Bolt Corp"]["act"] == "not checked" and q["meta"]["owners_to_create"] == 2
 
 
 def test_lookup_shown_hides_a_no_match():

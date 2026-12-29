@@ -104,6 +104,7 @@ for p in (ROOT / "scripts", HERE, ROOT):
         sys.path.insert(0, str(p))
 
 import paths  # noqa: E402
+import owner_check  # noqa: E402
 from build_review_package import URL_RE, entity_to_create, lookup_shown, notes_with_pointer, ref_col_for  # noqa: E402
 from schema_constants import CANCELLED_INFERRED_YEARS, SHELVED_INFERRED_YEARS, STATUSES_IN_DEVELOPMENT, milestone_rows  # noqa: E402
 from worklist import _add_years, evidence_date  # noqa: E402
@@ -620,11 +621,16 @@ def update_line(r, label, export_rows, us=True):
             current[c] = row.get(c, "")
     reverified = bool(r.get("reverified") or r.get("verdict") == "match")
     refs_for, field_ref_cols = refs_for_fields(fields, refs, current)
+    # a Status Detail text edit is always minor and loads as held, so a mark on the record does not raise it (Baird 2026-12-28)
+    marked = r.get("severity") == "major" and cols != ["Status Detail"]
     line = {
         "key": f"{label}::{r['record_id']}", "dir": label, "record_id": r["record_id"],
         "kind": kind, "reverified": reverified,
-        "severity": "major" if r.get("milestones") and not reverified
+        # a record may carry severity "major" itself: a one-off call by Baird on that record, never set by a script
+        "severity": "major" if (r.get("milestones") and not reverified) or marked
         else severity_of(kind, reverified, column, fields, current, current_ref),
+        # the same mark keeps the card's plant in the page's default view, whatever the plant's status (Baird 2026-12-28)
+        "marked_major": marked,
         "column": column, "columns": cols, "ref_col": ref_col,
         "gem_unit_id": uid, "unit_name": r.get("unit_name") or "",
         "current": current, "current_ref": current_ref,
@@ -1030,11 +1036,31 @@ def build(dirs, export_csv=None):
         out.append(p)
     # plant edits first (plants with proposed changes before the ones with none), then proposed additions, then the watch list
     out.sort(key=lambda p: (KIND_ORDER[p["card_kind"]], p["state"], p["statewide"], bool(p.get("no_changes")), p["name"].lower(), p["pid"]))
+    owners_checked = attach_owner_checks(out, dirs)
     tags = [o for p in out for o in p["lines"] + p["items"]]
     return {"built": datetime.now(ET).isoformat(timespec="seconds"),
             "scope": {"country": country or "United States", "states": states, "quarter": ", ".join(quarters)},
             "us": us, "groups": summarize(tags, us), "links": closeout_links(),
+            "owners_checked": owners_checked,
             "dirs": labels, "columns": columns, "plants": out}
+
+
+def attach_owner_checks(plants, dirs):
+    """Put each batch's entity check (scripts/owner_check.py) on the lines that name an owner or operator, as
+    `owner_check` {name as staged: result}, for the copied Chrome message (Baird 2026-12-28). -> the oldest
+    check time among the batches, "" when a batch has none."""
+    checks = {rel(Path(d)): owner_check.load(d) for d in dirs}
+    for p in plants:
+        for l in p["lines"]:
+            if l.get("reverified"):
+                continue
+            names = (checks.get(l.get("dir")) or {}).get("names") or {}
+            sets = [l.get("proposed_values") or {}] + [u.get("fields") or {} for u in l.get("units") or []]
+            found = {n: names[n] for f in sets for c in owner_check.COLS for n in owner_check.parse_owners(f.get(c)) if n in names}
+            if found:
+                l["owner_check"] = found
+    times = [c.get("checked") or "" for c in checks.values()]
+    return min(times) if times and all(times) else ""
 
 
 def main(argv=None):

@@ -33,6 +33,7 @@ for p in (ROOT / "scripts", HERE):
         sys.path.insert(0, str(p))
 
 import build_static  # noqa: E402
+import owner_check  # noqa: E402
 import paths  # noqa: E402
 import store  # noqa: E402
 from review_core import assets as core_assets  # noqa: E402
@@ -58,6 +59,9 @@ def pictures_file(name):
 
 def _extra(entry, cache=None):
     out = {"export": sha_cached(EXPORT, cache), "sop_pointers": sha_cached(SOP_POINTERS, cache)}
+    # what the entity check said, without its time: a new pull that finds the same leaves the page fresh (scripts/owner_check.py)
+    out["owners"] = hashlib.sha256(json.dumps([owner_check.load(ROOT / d).get("names") or {} for d in entry.get("dirs") or []],
+                                              sort_keys=True).encode()).hexdigest()
     up = sorted((sha, v["url"]) for sha, per in core_assets.load_manifest(build_static.ASSETS).items()
                 for art, v in per.items() if art == entry.get("url"))
     if up:      # a recorded upload changes the page (its picture urls); pages with none keep their old parts
@@ -80,7 +84,7 @@ def adapter(cache=None):
         extra_inputs=lambda e: _extra(e, cache),
         assets=_assets, asset_manifest=build_static.ASSETS,
         builder_files=("review_app/review_data.py", "review_app/build_static.py", "review_app/store.py",
-                       "review_app/checklist.py", "scripts/build_review_package.py"),
+                       "review_app/checklist.py", "scripts/build_review_package.py", "scripts/owner_check.py"),
         cache=cache)
 
 

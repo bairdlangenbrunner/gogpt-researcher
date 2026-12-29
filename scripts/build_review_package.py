@@ -126,8 +126,8 @@ SHEET_DESCRIPTIONS = {
                             "values."),
     "new_plants": "Candidate new plants (plant-level row, then its unit rows).",
     "new_units": "New units at existing plants (anchored to a T#### plant ID).",
-    "entity_additions": ("New entities to create BEFORE plant edits that link "
-                         "them. entity_lookup.py found no existing match."),
+    "entity_additions": ("New entities that the plant edits link. Search first, "
+                         "then create from the Owner box (name and legal form only). entity_lookup.py found no existing match."),
     "qa_review": "Read-and-flag concerns. Never a paste target.",
     "validation_fixes": ("Answers to the database's validation report that carry a value and a "
                          "source, such as a milestone date. With review decisions, only the "

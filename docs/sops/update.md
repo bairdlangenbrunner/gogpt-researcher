@@ -163,9 +163,10 @@ GEM's owner/operator entity system is shared across all trackers; duplicate enti
 
 1. `python entity_lookup.py "<entity name>" --pg` — run it **bare (no country filter)**; entities are shared across countries and trackers.
 2. Match found anywhere → use the existing entity ID; stage no `entity` record at all (nor for an unchanged owner or one only raised in a question).
-3. No match locally or remotely → stage in the `entity` lane with the lookup attempts logged. The human creates the entity via the web UI ("Adding a New Owner" flow in the manual) before applying the dependent edits.
+3. No match locally or remotely → stage in the `entity` lane with the lookup attempts logged. Claude in Chrome creates it when the ownership change is applied, by the steps in `docs/chrome_apply_instructions.md` section 5 (Baird 2026-12-28).
 4. Check spelling variants deliberately — the manual's canonical warning is the same entity under a slightly different spelling.
-5. **Parent findings are never unit edits.** `Parent(s)` is a computed column
+5. **After staging or changing any owner or operator, run `python scripts/owner_check.py --scope <tag>`** (Baird 2026-12-28). It pulls GEM's whole entity list fresh and writes `batches/<tag>/owner_check.json`: which names to use, which to create (name and legal form apart), which look like a duplicate. The copied Chrome message is written from it, and `state_gate.py` gate `owner-check` fails when a name is missing or the file is over a day old. A near match that has been settled goes in `review_app/owner_calls.json` with its reason. Two owners in one box are separated by a semicolon, never a comma.
+6. **Parent findings are never unit edits.** `Parent(s)` is a computed column
    (derived from `company.gemParents`, the ownership-tracker team's curated
    chain — see `gem_db_schema.md`); the build script rejects it as an edit
    target. Stage a parent correction as a `qa` record (`concern_type:

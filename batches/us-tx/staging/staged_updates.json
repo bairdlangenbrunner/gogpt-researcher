@@ -13,7 +13,7 @@
     "generated": "2026-12-14T13:27:16-05:00",
     "mode": "update",
     "counts": {
-      "records": 1704,
+      "records": 1843,
       "fill": 330,
       "change": 256,
       "reverified": 1118,
@@ -43,6 +43,10 @@
       {
         "date": "2026-12-22",
         "note": "55 undated timeline steps dated, one card per step; 20 status changes reworded to add a new timeline row and keep the older ones"
+      },
+      {
+        "date": "2026-12-28",
+        "note": "Comanche Creek engine boxes set to 24 at 4.5 MW, 108 MW, replacing the count-only record; Socorro moved to 30 engines at 4 MW, 120 MW, and to construction from the third quarter of 2026. Values approved by Baird in chat"
       }
     ]
   },
@@ -5335,18 +5339,23 @@
       "plant_name": "Comanche Creek generating station",
       "unit_name": "1",
       "country": "United States",
-      "record_id": "L100001045980:G100001051848:number-of-engines",
+      "record_id": "L100001045980:G100001051848:number-of-engines-2",
       "cluster": "G100001051848",
-      "verdict": "fill",
+      "verdict": "change",
       "fields": {
-        "Number Of Engines": "24"
+        "Number Of Engines": "24",
+        "Capacity Per Engine": "4.5",
+        "Capacity (MW)": "108.0"
       },
       "current": {
-        "Number Of Engines": ""
+        "Number Of Engines": "",
+        "Capacity Per Engine": "",
+        "Capacity (MW)": "107.0"
       },
       "refs": {
         "Capacity Data Source": [
-          "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2024_06_06_Comanche_Creek_Generating_Station_AIR_N_3045a4ee.pdf"
+          "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2024_06_06_Comanche_Creek_Generating_Station_AIR_N_3045a4ee.pdf",
+          "https://www.jenbacher.com/en/gas-engines/type-6/j624"
         ]
       },
       "verifications": [
@@ -5355,13 +5364,20 @@
           "ok": true,
           "contains_value": true,
           "name_found": true
+        },
+        {
+          "url": "https://www.jenbacher.com/en/gas-engines/type-6/j624",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
         }
       ],
       "tier": "high",
       "independent": false,
       "source_language": "en",
-      "researcher_notes": "Engine count: - The approval letter at https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2024_06_06_Comanche_Creek_Generating_Station_AIR_N_3045a4ee.pdf lists '24 electric generating units (EPNs GEN1-24)'. - The application at https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2024_05_31_Comanche_Creek_Generating_Station_AIR_N_d73e69a9.pdf lists the same range GEN1-24, each a Jenbacher J 624 engine.",
-      "action": "Set Number Of Engines of unit 1 (G100001051848) to 24. The box is empty now. Add the link below to the Capacity Data Source box. Keep the links already there."
+      "severity": "major",
+      "researcher_notes": "Comanche Creek is 24 gas engines of 4.5 MW each, 108 MW in all. The database says 107 MW and leaves both engine boxes empty.\n\nEngine count\n- The Texas air permit approval letter of June 2024, at https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2024_06_06_Comanche_Creek_Generating_Station_AIR_N_3045a4ee.pdf, registers 24 Jenbacher J624 engines.\n\nSize of each engine\n- The Jenbacher J624 page, at https://www.jenbacher.com/en/gas-engines/type-6/j624, says the model gives up to 4,477 kW, which rounds to 4.5 MW. This is the most the model can give, not a figure for this site.\n\nWhy the total moves by 1 MW\n- The web form multiplies the two engine boxes. 24 times 4.5 is 108. Baird agreed to list it this way on December 28, 2026.",
+      "action": "In unit 1 (G100001051848), clear the total capacity first. It reads 107 now. Then set Number Of Engines to 24 and Capacity Per Engine to 4.5. The form works out the total, and it should then read 108 MW. Add the two links below to the Capacity Data Source box if they are not there already. Keep the links already there."
     },
     {
       "gem_unit_id": "G100001051848",
@@ -66091,7 +66107,8 @@
       "action": "Set Cancellation year of unit CTG-1 (G100000403797) to 2020. The box is empty now. Add the 2 links below to the Cancellation year Data Source box. Keep the links already there.",
       "checks": [
         7
-      ]
+      ],
+      "severity": "major"
     },
     {
       "gem_unit_id": "G100000403797",
@@ -66240,7 +66257,8 @@
       "action": "Set Cancellation year of unit CTG-2 (G100000403798) to 2020. The box is empty now. Add the 2 links below to the Cancellation year Data Source box. Keep the links already there.",
       "checks": [
         7
-      ]
+      ],
+      "severity": "major"
     },
     {
       "gem_unit_id": "G100000403798",
@@ -66389,7 +66407,8 @@
       "action": "Set Cancellation year of unit CTG-3 (G100000403799) to 2020. The box is empty now. Add the 2 links below to the Cancellation year Data Source box. Keep the links already there.",
       "checks": [
         7
-      ]
+      ],
+      "severity": "major"
     },
     {
       "gem_unit_id": "G100000403799",
@@ -66793,7 +66812,8 @@
       "action": "Set Cancellation year of unit CC_set (G100000402068) to 2025. The box is empty now. Add the link below to the Cancellation year Data Source box. Keep the links already there.",
       "checks": [
         7
-      ]
+      ],
+      "severity": "major"
     },
     {
       "gem_unit_id": "G100000402068",
@@ -66906,7 +66926,8 @@
       "action": "Set Cancellation year of unit TBN1 (G100000403813) to 2020. The box is empty now. Add the 2 links below to the Cancellation year Data Source box. Keep the links already there.",
       "checks": [
         7
-      ]
+      ],
+      "severity": "major"
     },
     {
       "gem_unit_id": "G100000403814",
@@ -66985,7 +67006,8 @@
       "action": "Set Cancellation year of unit TBN2 (G100000403814) to 2020. The box is empty now. Add the 2 links below to the Cancellation year Data Source box. Keep the links already there.",
       "checks": [
         7
-      ]
+      ],
+      "severity": "major"
     },
     {
       "gem_unit_id": "G100000403815",
@@ -67064,7 +67086,8 @@
       "action": "Set Cancellation year of unit TBN1 (G100000403815) to 2020. The box is empty now. Add the 2 links below to the Cancellation year Data Source box. Keep the links already there.",
       "checks": [
         7
-      ]
+      ],
+      "severity": "major"
     },
     {
       "gem_unit_id": "G100000403816",
@@ -67143,7 +67166,8 @@
       "action": "Set Cancellation year of unit TBN2 (G100000403816) to 2020. The box is empty now. Add the 2 links below to the Cancellation year Data Source box. Keep the links already there.",
       "checks": [
         7
-      ]
+      ],
+      "severity": "major"
     },
     {
       "gem_unit_id": "G100001048472",
@@ -67187,7 +67211,8 @@
       "action": "Set Cancellation year of unit 1 (G100001048472) to 2025. The box is empty now. Add the 2 links below to the Cancellation year Data Source box. Keep the links already there.",
       "checks": [
         7
-      ]
+      ],
+      "severity": "major"
     },
     {
       "gem_unit_id": "G100001048472",
@@ -67383,7 +67408,8 @@
       "action": "Set Cancellation year of unit PP-1 (G100000403827) to 2023. The box is empty now. Add the 2 links below to the Cancellation year Data Source box. Keep the links already there.",
       "checks": [
         7
-      ]
+      ],
+      "severity": "major"
     },
     {
       "gem_unit_id": "G100000403828",
@@ -67427,7 +67453,8 @@
       "action": "Set Cancellation year of unit PP-2 (G100000403828) to 2023. The box is empty now. Add the 2 links below to the Cancellation year Data Source box. Keep the links already there.",
       "checks": [
         7
-      ]
+      ],
+      "severity": "major"
     },
     {
       "gem_unit_id": "G100000403829",
@@ -67471,7 +67498,8 @@
       "action": "Set Cancellation year of unit PP-3 (G100000403829) to 2023. The box is empty now. Add the 2 links below to the Cancellation year Data Source box. Keep the links already there.",
       "checks": [
         7
-      ]
+      ],
+      "severity": "major"
     },
     {
       "gem_unit_id": "G100000403830",
@@ -67515,7 +67543,8 @@
       "action": "Set Cancellation year of unit PP-4 (G100000403830) to 2023. The box is empty now. Add the 2 links below to the Cancellation year Data Source box. Keep the links already there.",
       "checks": [
         7
-      ]
+      ],
+      "severity": "major"
     },
     {
       "gem_unit_id": "G100001052920",
@@ -68227,7 +68256,8 @@
       "action": "Set Cancellation year of unit CC_set (G100000402083) to 2020. The box is empty now. Add the 2 links below to the Cancellation year Data Source box. Keep the links already there.",
       "checks": [
         7
-      ]
+      ],
+      "severity": "major"
     },
     {
       "gem_unit_id": "G100000402083",
@@ -68498,7 +68528,8 @@
       "action": "Set Cancellation year of unit SP-1 (G100000403839) to 2023. The box is empty now. Add the 2 links below to the Cancellation year Data Source box. Keep the links already there.",
       "checks": [
         7
-      ]
+      ],
+      "severity": "major"
     },
     {
       "gem_unit_id": "G100000403840",
@@ -68583,7 +68614,8 @@
       "action": "Set Cancellation year of unit SP-2 (G100000403840) to 2023. The box is empty now. Add the 2 links below to the Cancellation year Data Source box. Keep the links already there.",
       "checks": [
         7
-      ]
+      ],
+      "severity": "major"
     },
     {
       "gem_unit_id": "G100000403841",
@@ -68668,7 +68700,8 @@
       "action": "Set Cancellation year of unit SP-3 (G100000403841) to 2023. The box is empty now. Add the 2 links below to the Cancellation year Data Source box. Keep the links already there.",
       "checks": [
         7
-      ]
+      ],
+      "severity": "major"
     },
     {
       "gem_unit_id": "G100000403842",
@@ -68753,7 +68786,8 @@
       "action": "Set Cancellation year of unit SP-4 (G100000403842) to 2023. The box is empty now. Add the 2 links below to the Cancellation year Data Source box. Keep the links already there.",
       "checks": [
         7
-      ]
+      ],
+      "severity": "major"
     },
     {
       "gem_unit_id": "G100000409435",
@@ -68883,7 +68917,8 @@
       "action": "Set Cancellation year of unit CTG-1 (G100000403848) to 2020. The box is empty now. Add the 2 links below to the Cancellation year Data Source box. Keep the links already there.",
       "checks": [
         7
-      ]
+      ],
+      "severity": "major"
     },
     {
       "gem_unit_id": "G100000403849",
@@ -68927,7 +68962,8 @@
       "action": "Set Cancellation year of unit CTG-2 (G100000403849) to 2020. The box is empty now. Add the 2 links below to the Cancellation year Data Source box. Keep the links already there.",
       "checks": [
         7
-      ]
+      ],
+      "severity": "major"
     },
     {
       "gem_unit_id": "G100000403850",
@@ -68971,7 +69007,8 @@
       "action": "Set Cancellation year of unit CTG-3 (G100000403850) to 2020. The box is empty now. Add the 2 links below to the Cancellation year Data Source box. Keep the links already there.",
       "checks": [
         7
-      ]
+      ],
+      "severity": "major"
     },
     {
       "gem_unit_id": "G100000403851",
@@ -69015,7 +69052,8 @@
       "action": "Set Cancellation year of unit CTG-1 (G100000403851) to 2020. The box is empty now. Add the 2 links below to the Cancellation year Data Source box. Keep the links already there.",
       "checks": [
         7
-      ]
+      ],
+      "severity": "major"
     },
     {
       "gem_unit_id": "G100000403851",
@@ -69087,7 +69125,8 @@
       "current": {},
       "refs": {},
       "researcher_notes": "The EIA-860M file for June 2020 first lists the unit as canceled or postponed. The May 2020 file still listed it as planned. The date is in https://www.eia.gov/electricity/data/eia860m/archive/xls/june_generator2020.xlsx.",
-      "action": "In the unit's Milestone Timeline, enter this dated step: cancelled, June 2020. If the timeline already has a row for that step with no date, open that row and fill in the date. If it has no such row, add one. Put the link in the entry's source. Keep every other row as it is."
+      "action": "In the unit's Milestone Timeline, enter this dated step: cancelled, June 2020. If the timeline already has a row for that step with no date, open that row and fill in the date. If it has no such row, add one. Put the link in the entry's source. Keep every other row as it is.",
+      "severity": "major"
     },
     {
       "gem_unit_id": "G100000403851",
@@ -69166,7 +69205,8 @@
       "action": "Set Cancellation year of unit CTG-2 (G100000403852) to 2020. The box is empty now. Add the 2 links below to the Cancellation year Data Source box. Keep the links already there.",
       "checks": [
         7
-      ]
+      ],
+      "severity": "major"
     },
     {
       "gem_unit_id": "G100000403852",
@@ -69238,7 +69278,8 @@
       "current": {},
       "refs": {},
       "researcher_notes": "The EIA-860M file for June 2020 first lists the unit as canceled or postponed. The May 2020 file still listed it as planned. The date is in https://www.eia.gov/electricity/data/eia860m/archive/xls/june_generator2020.xlsx.",
-      "action": "In the unit's Milestone Timeline, enter this dated step: cancelled, June 2020. If the timeline already has a row for that step with no date, open that row and fill in the date. If it has no such row, add one. Put the link in the entry's source. Keep every other row as it is."
+      "action": "In the unit's Milestone Timeline, enter this dated step: cancelled, June 2020. If the timeline already has a row for that step with no date, open that row and fill in the date. If it has no such row, add one. Put the link in the entry's source. Keep every other row as it is.",
+      "severity": "major"
     },
     {
       "gem_unit_id": "G100000403852",
@@ -69317,7 +69358,8 @@
       "action": "Set Cancellation year of unit CTG-3 (G100000403853) to 2020. The box is empty now. Add the 2 links below to the Cancellation year Data Source box. Keep the links already there.",
       "checks": [
         7
-      ]
+      ],
+      "severity": "major"
     },
     {
       "gem_unit_id": "G100000403853",
@@ -69389,7 +69431,8 @@
       "current": {},
       "refs": {},
       "researcher_notes": "The EIA-860M file for June 2020 first lists the unit as canceled or postponed. The May 2020 file still listed it as planned. The date is in https://www.eia.gov/electricity/data/eia860m/archive/xls/june_generator2020.xlsx.",
-      "action": "In the unit's Milestone Timeline, enter this dated step: cancelled, June 2020. If the timeline already has a row for that step with no date, open that row and fill in the date. If it has no such row, add one. Put the link in the entry's source. Keep every other row as it is."
+      "action": "In the unit's Milestone Timeline, enter this dated step: cancelled, June 2020. If the timeline already has a row for that step with no date, open that row and fill in the date. If it has no such row, add one. Put the link in the entry's source. Keep every other row as it is.",
+      "severity": "major"
     },
     {
       "gem_unit_id": "G100000403853",
@@ -70002,6 +70045,99 @@
       ],
       "researcher_notes": "Atlas Energy Solutions Socorro LLC applied to the Texas Commission on Environmental Quality on June 2, 2026 to register the Socorro power station. The Technical Review form lists Project Received Date June 2, 2026 in the table at the top of page 1, for registration 183518. Where else I looked: the Commission records link on this step timed out on December 16, 2026. Registration 183518 matches the plant. The link is https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.06.18_Socorro_Power_Plant_183518_Technical_Review_49cc6135.",
       "action": "In the unit's Milestone Timeline, the pre-construction step has no date. Set its Event Year to 2026 and its month to June. The link below is already on that step. Keep it and keep the other sources."
+    },
+    {
+      "gem_unit_id": "G100001094850",
+      "gem_plant_id": "L100001083709",
+      "plant_name": "Socorro power station",
+      "unit_name": "1",
+      "country": "United States",
+      "record_id": "L100001083709:G100001094850:number-of-engines",
+      "cluster": "G100001094850",
+      "verdict": "change",
+      "fields": {
+        "Number Of Engines": "30",
+        "Capacity Per Engine": "4.0",
+        "Capacity (MW)": "120.0"
+      },
+      "current": {
+        "Number Of Engines": "29",
+        "Capacity Per Engine": "4.0",
+        "Capacity (MW)": "116.0"
+      },
+      "refs": {
+        "Capacity Data Source": [
+          "https://interchange.puc.texas.gov/Documents/59717_1_1634984.PDF"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://interchange.puc.texas.gov/Documents/59717_1_1634984.PDF",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "severity": "major",
+      "researcher_notes": "The Socorro plant has 30 engines of 4 MW each, 120 MW in all. The database counts 29 and leaves out the standby engine. Installed capacity includes a standby engine.\n\nWhere to find it\n- The company's filing with the Public Utility Commission of Texas, at https://interchange.puc.texas.gov/Documents/59717_1_1634984.PDF, PDF page 7. The table lists \"AESS 1-30 (4 MW each)\" and 120 MW.\n- The November 2026 earnings call of Atlas Energy Solutions, at https://www.fool.com/earnings/call-transcripts/2026/11/03/atlas-energy-aesi-q3-2026-earnings-call-transcript/, says \"15 of our 30 generators have been delivered\".",
+      "action": "Set Number Of Engines of unit 1 (G100001094850) to 30. It reads 29 now. Leave Capacity Per Engine at 4. The form works out the total, and it should then read 120 MW. Add the link below to the Capacity Data Source box. Keep the links already there."
+    },
+    {
+      "gem_unit_id": "G100001094850",
+      "gem_plant_id": "L100001083709",
+      "plant_name": "Socorro power station",
+      "unit_name": "1",
+      "country": "United States",
+      "record_id": "L100001083709:G100001094850:status",
+      "cluster": "G100001094850",
+      "verdict": "change",
+      "fields": {
+        "Status": "construction"
+      },
+      "current": {
+        "Status": "pre-construction"
+      },
+      "refs": {
+        "Status Data Source": [
+          "https://www.fool.com/earnings/call-transcripts/2026/08/10/atlas-energy-solutions-aesi-q2-2026-earnings-call-transcript/",
+          "https://www.fool.com/earnings/call-transcripts/2026/11/03/atlas-energy-aesi-q3-2026-earnings-call-transcript/"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/08/10/atlas-energy-solutions-aesi-q2-2026-earnings-call-transcript/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/11/03/atlas-energy-aesi-q3-2026-earnings-call-transcript/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "medium",
+      "independent": false,
+      "source_language": "en",
+      "severity": "major",
+      "milestones": [
+        {
+          "status": "construction",
+          "year": 2026,
+          "period": "Q3",
+          "sources": [
+            "https://www.fool.com/earnings/call-transcripts/2026/08/10/atlas-energy-solutions-aesi-q2-2026-earnings-call-transcript/",
+            "https://www.fool.com/earnings/call-transcripts/2026/11/03/atlas-energy-aesi-q3-2026-earnings-call-transcript/"
+          ],
+          "note": "The company said in August 2026 that it began installing equipment for the permanent plant in the third quarter."
+        }
+      ],
+      "researcher_notes": "The plant is being built. Both sources are the owner speaking, so this counts as one source.\n\nWhere to find it\n- The August 2026 earnings call of Atlas Energy Solutions, at https://www.fool.com/earnings/call-transcripts/2026/08/10/atlas-energy-solutions-aesi-q2-2026-earnings-call-transcript/, says \"We began installing Atlas equipment for the permanent plant in the third quarter\".\n- The November 2026 earnings call, at https://www.fool.com/earnings/call-transcripts/2026/11/03/atlas-energy-aesi-q3-2026-earnings-call-transcript/, says \"all generator pads have been poured\", \"Construction is well underway\" and \"15 of our 30 generators have been delivered\".\n\nNot found\n- No report from anyone other than the company, and no exact start day.",
+      "action": "Set Status of unit 1 (G100001094850) to construction by adding a new row to the Milestone Timeline: construction, 2026, Q3. Keep the pre-construction row of June 2026. Put the two links below in the new row's source."
     },
     {
       "gem_unit_id": "G100001094852",
@@ -74001,6 +74137,213 @@
       "checks": [
         7
       ]
+    },
+    {
+      "gem_unit_id": "G100000403282",
+      "gem_plant_id": "L100000104208",
+      "plant_name": "Parish Generating Station",
+      "unit_name": "1",
+      "country": "United States",
+      "record_id": "L100000104208:plant:location-data-source",
+      "cluster": "G100000403282",
+      "verdict": "match",
+      "fields": {
+        "Latitude": "29.4770750",
+        "Longitude": "-95.6348920",
+        "Location accuracy": "exact"
+      },
+      "current": {
+        "Latitude": "29.4770750",
+        "Longitude": "-95.6348920",
+        "Location accuracy": "exact"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "EIA-860M for October 2026, sheet Operating, W A Parish, plant 3470, Fort Bend County, 29.4828, -95.6311. Read in the saved copy, because the link checker cannot read Excel files."
+        }
+      ],
+      "tier": "medium",
+      "independent": false,
+      "source_language": "en",
+      "researcher_notes": "The Validation Report says this plant's location has no source.\n\nLocation\n- The federal generator list for October 2026, at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx. Open the sheet named Operating and find W A Parish, plant code 3470. It gives Fort Bend County and the point 29.4828, -95.6311.\n- That is about 700 meters from the point in the database. Both points are at the same large plant. The question on this plant about the location covers the difference.",
+      "action": "Leave the coordinates and the exact accuracy of this plant as they are. Add the link below to the Location Data Source box. Keep any links already there.",
+      "applies_to_all_units": true,
+      "sibling_unit_ids": [
+        "G100000403283",
+        "G100000403284",
+        "G100000403285"
+      ],
+      "sibling_current": {
+        "G100000403283": {
+          "Latitude": "29.4770750",
+          "Longitude": "-95.6348920",
+          "Location accuracy": "exact"
+        },
+        "G100000403284": {
+          "Latitude": "29.4770750",
+          "Longitude": "-95.6348920",
+          "Location accuracy": "exact"
+        },
+        "G100000403285": {
+          "Latitude": "29.4770750",
+          "Longitude": "-95.6348920",
+          "Location accuracy": "exact"
+        }
+      },
+      "checks": [
+        7
+      ],
+      "reverified": true
+    },
+    {
+      "gem_unit_id": "G100001122653",
+      "gem_plant_id": "L100001106487",
+      "plant_name": "Karpower Valley Moored Power Plant",
+      "unit_name": "1",
+      "country": "United States",
+      "record_id": "L100001106487:G100001122653:capacity",
+      "cluster": "G100001122653",
+      "verdict": "change",
+      "fields": {
+        "Capacity Per Engine": "20.7",
+        "Capacity (MW)": "248.4"
+      },
+      "current": {
+        "Capacity Per Engine": "207",
+        "Capacity (MW)": "2484"
+      },
+      "refs": {
+        "Capacity Data Source": [
+          "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.07.14_Karpower_Valley_Moored_Power_Plant_184617_Technical_Review_57bfd4ec",
+          "https://news.oilandgaswatch.org/template/brief/floating-gas-power-plant-aboard-moored-ship-in-south-texas-gets-permit"
+        ]
+      },
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "verifications": [
+        {
+          "url": "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.07.14_Karpower_Valley_Moored_Power_Plant_184617_Technical_Review_57bfd4ec",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "PDF page 1 says \"twelve (12), 20.7-MW\" engines and \"a nominal 248-megawatt (MW)\" power ship. The rating row says 20.7 per unit and 248 for the site."
+        },
+        {
+          "url": "https://news.oilandgaswatch.org/template/brief/floating-gas-power-plant-aboard-moored-ship-in-south-texas-gets-permit",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The brief says 12 natural gas engines able to generate up to 248 megawatts."
+        }
+      ],
+      "researcher_notes": "The capacity in GEM is ten times too high. The decimal point was lost in the engine size, 20.7 MW, which was entered as 207. That made the plant 2,484 MW.\n\nWhere to find it:\n- The document already linked in GEM, the Texas Commission on Environmental Quality's technical review of registration 184617, dated July 14, 2026. PDF page 1, Project Description: \"a nominal 248-megawatt (MW) model KPS70 power ship\" with \"twelve (12), 20.7-MW\" engines. The \"MW rating\" row on the same page says 20.7 per unit and 248 for the site. https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.07.14_Karpower_Valley_Moored_Power_Plant_184617_Technical_Review_57bfd4ec\n- An Oil and Gas Watch brief, paragraph two: 12 natural gas engines, up to 248 MW. https://news.oilandgaswatch.org/template/brief/floating-gas-power-plant-aboard-moored-ship-in-south-texas-gets-permit\n\nThe form works out the total from the engine count and engine size, so it will show 248.4. The review calls 20.7 MW mechanical power in one place, and also gives 248 MW as the size of the power ship.",
+      "action": "Set Capacity Per Engine of unit 1 (G100001122653) to 20.7. It now says 207. Leave the number of engines at 12. The total should then change from 2484 to 248.4. Keep the link already in the Capacity Data Source box and add the second link below."
+    },
+    {
+      "gem_unit_id": "G100001122653",
+      "gem_plant_id": "L100001106487",
+      "plant_name": "Karpower Valley Moored Power Plant",
+      "unit_name": "1",
+      "country": "United States",
+      "record_id": "L100001106487:G100001122653:fuel-source",
+      "cluster": "G100001122653",
+      "verdict": "match",
+      "fields": {
+        "Fuel": "fossil gas: natural gas"
+      },
+      "current": {
+        "Fuel": "fossil gas: natural gas"
+      },
+      "refs": {
+        "Fuel Data Source": [
+          "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.07.14_Karpower_Valley_Moored_Power_Plant_184617_Technical_Review_57bfd4ec",
+          "https://news.oilandgaswatch.org/template/brief/floating-gas-power-plant-aboard-moored-ship-in-south-texas-gets-permit"
+        ]
+      },
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "checks": [
+        7
+      ],
+      "reverified": true,
+      "verifications": [
+        {
+          "url": "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.07.14_Karpower_Valley_Moored_Power_Plant_184617_Technical_Review_57bfd4ec",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "PDF page 1: natural gas-fired engines, and the Fuel row says natural gas."
+        },
+        {
+          "url": "https://news.oilandgaswatch.org/template/brief/floating-gas-power-plant-aboard-moored-ship-in-south-texas-gets-permit",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The brief says natural gas engines."
+        }
+      ],
+      "researcher_notes": "The Validation Report says this unit's fuel has no source. The fuel is right.\n\nWhere to find it:\n- The Texas Commission on Environmental Quality's technical review of registration 184617, dated July 14, 2026. PDF page 1, the \"Fuel\" row, says natural gas. https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.07.14_Karpower_Valley_Moored_Power_Plant_184617_Technical_Review_57bfd4ec\n- An Oil and Gas Watch brief, paragraph two, says 12 natural gas engines. https://news.oilandgaswatch.org/template/brief/floating-gas-power-plant-aboard-moored-ship-in-south-texas-gets-permit",
+      "action": "Leave Fuel of unit 1 (G100001122653) as natural gas. Add the 2 links below to the Fuel Data Source box."
+    },
+    {
+      "gem_unit_id": "G100001122653",
+      "gem_plant_id": "L100001106487",
+      "plant_name": "Karpower Valley Moored Power Plant",
+      "unit_name": "1",
+      "country": "United States",
+      "record_id": "L100001106487:G100001122653:milestone-pre-construction",
+      "cluster": "G100001122653",
+      "verdict": "fill",
+      "fields": {},
+      "current": {},
+      "refs": {},
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "checks": [
+        7
+      ],
+      "verifications": [
+        {
+          "url": "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.07.14_Karpower_Valley_Moored_Power_Plant_184617_Technical_Review_57bfd4ec",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "PDF page 1, Project Received Date: \"July 7, 2026\"."
+        },
+        {
+          "url": "https://news.oilandgaswatch.org/template/brief/floating-gas-power-plant-aboard-moored-ship-in-south-texas-gets-permit",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The brief says the state approved the air permit on July 14."
+        }
+      ],
+      "milestones": [
+        {
+          "status": "pre-construction",
+          "year": 2026,
+          "period": "July",
+          "sources": [
+            "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.07.14_Karpower_Valley_Moored_Power_Plant_184617_Technical_Review_57bfd4ec",
+            "https://news.oilandgaswatch.org/template/brief/floating-gas-power-plant-aboard-moored-ship-in-south-texas-gets-permit"
+          ],
+          "note": "The state received the air permit application on July 7, 2026 and approved it on July 14, 2026."
+        }
+      ],
+      "researcher_notes": "The Validation Report says the pre-construction step has no date. The date is July 2026.\n\nWhere to find it:\n- The Texas Commission on Environmental Quality's technical review of registration 184617, dated July 14, 2026. PDF page 1, top right, \"Project Received Date\": July 7, 2026. https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.07.14_Karpower_Valley_Moored_Power_Plant_184617_Technical_Review_57bfd4ec\n- An Oil and Gas Watch brief says the air permit was approved on July 14, 2026. https://news.oilandgaswatch.org/template/brief/floating-gas-power-plant-aboard-moored-ship-in-south-texas-gets-permit",
+      "action": "In the Milestone Timeline of unit 1 (G100001122653), date the pre-construction step July 2026. Add that step if it is not there. Add the 2 links below as its sources."
     }
   ]
 }

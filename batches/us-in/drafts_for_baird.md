@@ -15,7 +15,7 @@ Batch of 2026-12-10. Packet `gogpt_batch_20261210_2349_ET_us-in_update`. The pag
 
 ## Questions worth a look
 
-- Hoosier Energy placeholders 1 to 4: rename to the 2026 plan's Table 22 rows. IMPA placeholder 2: 380 MW combined cycle in 2046. IMPA 3 and 4: cancelled, since the 2026 plan builds no turbines.
+- Hoosier Energy placeholders 1 to 4: rename to the 2026 plan's Table 22 rows. IMPA 2, 3 and 4 are staged as cancelled with their planned start years kept, and the 380 MW combined cycle in 2046 is a new plant (Baird 2026-12-28).
 - Petersburg unit 3 finished its gas conversion in June 2026 and unit 4 was due back in November 2026 (IPALCO 10-Q); one source, no return date, so the status is a question.
 - Schahfer: NIPSCO GenCo told the commission it is building 2,600 MW of combined cycle (two 1,300 MW blocks); GEM has four units of 996.4 MW.
 - Sycamore Riverside: Indiana Michigan Power certified 2026-12-09 (cause 46389) to buy it; owner change at closing, and it is under construction.
@@ -24,7 +24,7 @@ Batch of 2026-12-10. Packet `gogpt_batch_20261210_2349_ET_us-in_update`. The pag
 
 ## Requests to send
 
-- DC BLOX Thunderbird, Indianapolis: a watch item. The Metropolitan Development Commission hearing examiner file was not opened (the city's meeting system refuses scripts). Open it in a browser and read the plan of operation for the generator count and size.
+- DC BLOX Thunderbird, Indianapolis: moved from the watch list to a new plant with capacity blank (Baird 2026-12-28). The Metropolitan Development Commission hearing examiner file was not opened (the city's meeting system refuses scripts). Open it in a browser and read the plan of operation for the generator count and size.
 - Lake County and the City of Gary post no agenda pages that could be found; Tipton, Hendricks, Marshall, Sullivan and other county commissioners are listed in `scopes/us-in/access_ledger.md` and the local records file.
 - INBiz, the state business search, refuses scripts.
 - Fairmount (eight 58.9 MW turbines) is cancelled in the EIA file with no date and is not in GEM; left out.

@@ -536,9 +536,9 @@ def unit_tasks(r, year=None, us=True, peers=None, status_pass=False, location=Fa
             "Turbine/Engine Technology", checks=[14])
     if group in ("shelved", "cancelled") and ws(r.get("Start year")):
         add(f"This unit is {status} but has a start year ({ws(r.get('Start year'))}). "
-            "The manual says shelved and cancelled units never carry a start year. "
-            "First confirm the status still holds. If it does, ask in a question for "
-            "the start year to be cleared.", "Status", checks=[20])
+            "Confirm the status still holds. Leave the year and its scheduled event as "
+            "they are: they record what was planned. Never ask for them to be cleared, "
+            "and do not add a new start year.", "Status", checks=[20])
 
     # Last-minute status pass (rows 49 and 50, with row 43): every operating unit
     # when the whole scope is briefed. Construction units already have the

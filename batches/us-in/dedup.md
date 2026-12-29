@@ -1,6 +1,6 @@
 # Duplicate check, us-in
 
-Run 2026-12-25 07:18 against every combustion plant in the export, any fuel. A plant with any line below needs an answer in coverage.json under dedup.
+Run 2026-12-28 08:56 against every combustion plant in the export, any fuel. A plant with any line below needs an answer in coverage.json under dedup.
 
 ## Amazon Hobart Data Center power station
 
@@ -124,3 +124,11 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 ## River's Edge Generating Station
 
 - In this batch, same county: Vermillion County Generating Facility (us-in:new:vermillion-county-generating-facility).
+
+## IMPA 2026 IRP power station 1
+
+- Nearby: IMPA 2023 IRP power station 4 (fossil gas, announced, 0.0 km away), GEM location L100001083505.
+
+## DC BLOX Indianapolis Data Center power station
+
+No GEM plant of any fuel shares its name or sits within 10 kilometers of its point. No other record in this batch overlaps it. gem.wiki shows no page with its name.

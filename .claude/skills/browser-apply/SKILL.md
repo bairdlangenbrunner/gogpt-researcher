@@ -11,16 +11,16 @@ The rules are `docs/sops/database-browser-edits.md`. Read it first. This file is
 
 1. Confirm the Claude in Chrome tools are connected (`mcp__claude-in-chrome__tabs_context_mcp`). If they are missing, ask Baird to run `/chrome` and connect, or to relaunch from the repo root with `claude-gem --chrome --permission-mode default "/browser-apply <scope>"`.
 2. Clicks and field filling are refused in bypass, auto, and don't-ask mode (`.claude/hooks/guard_browser_db.py`). If the first click is refused for that reason, ask Baird to press shift+tab until the mode is default, then carry on.
-3. Build the queue from the repo root:
+3. Run `python scripts/owner_check.py --scope <scope>` (a fresh pull of GEM's whole entity list), then build the queue from the repo root:
    - live: `python scripts/browser_apply.py queue --scope <scope>`
    - practice: `python scripts/browser_apply.py queue --scope <scope> --practice`
 
-   It refuses a batch with no review log. Read the written file (`work/browser_apply_<scope>.json`, or `work/browser_apply_practice_<scope>.json`) and tell Baird in two lines: which database, how many plants and edits, and which plants are waiting on a new entity.
+   It refuses a batch with no review log. Read the written file (`work/browser_apply_<scope>.json`, or `work/browser_apply_practice_<scope>.json`) and tell Baird in two lines: which database, how many plants and edits, and which owners or operators will be created or asked about.
 4. Ask Baird to log in to the web form in Chrome if the page shows a login screen. Never type a password or a login code.
 
 ## 1. Each plant, in queue order
 
-1. Skip a plant with `blocked_by` entries. Tell Baird which entity is missing. Come back only when Baird says it now exists.
+1. Read the plant's `owners`. `use`: pick that entity by its `id`. `create`: search the Owner box first, and if nothing fits create it with the `name` and legal `type` given, by the steps in `docs/chrome_apply_instructions.md` section 5. `ask`: a possible duplicate, so put the question to Baird before using or creating anything. List every entity to be created in the plant's change list.
 2. Open the plant's `edit_url` with `navigate`. Read the page. Check that it names this plant and its GEM ID. If it does not, stop.
 3. For each edit, read the current value on the page and compare it with the edit's `current`. If they differ, do not touch that field. Note it as changed by someone else.
 4. Fill the fields with `form_input`, exactly as `fields` says. Technology "unknown" is a real dropdown choice: select it when `fields` says unknown, never leave the box blank. Data Source boxes: add the `refs` links after the links already there, never remove one. Status Detail and Notes: the `fields` value is the whole box with the new entry on top. An edit with `applies_to_all_units` goes on every unit in `sibling_unit_ids` too. An edit with `milestones` is a dated row on the unit's "Unit Milestone Timeline" card: its status, year, period and `sources` links (`docs/chrome_apply_instructions.md` section 6).

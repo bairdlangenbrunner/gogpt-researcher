@@ -1263,7 +1263,7 @@
       "source_language": "en",
       "milestones": [
         {
-          "status": "shelved - inferred 2 y",
+          "status": "shelved",
           "year": 2025,
           "period": "May",
           "sources": [
@@ -1280,8 +1280,8 @@
       "fields": {},
       "current": {},
       "refs": {},
-      "researcher_notes": "Latest Activity May 2023 plus two years The date is in https://talkbusiness.net/2023/05/renewable-hydrogen-power-plant-to-be-built-in-clarksville-100-plus-jobs-to-come/.",
-      "action": "In the unit's Milestone Timeline, enter this dated step: shelved - inferred 2 y, May 2025. If the timeline already has a row for that step with no date, open that row and fill in the date. If it has no such row, add one. Put the link in the entry's source. Keep every other row as it is."
+      "researcher_notes": "The timeline has a shelved step marked inferred, with no date.\n\nDate\n- The newest report on this plant is from May 2023: https://talkbusiness.net/2023/05/renewable-hydrogen-power-plant-to-be-built-in-clarksville-100-plus-jobs-to-come/.\n- GEM counts a plant as shelved two years after its last report. That gives May 2025.",
+      "action": "In the unit's Milestone Timeline, open the shelved row that has no date and enter May 2025. Keep it marked as inferred. Put the link in the entry's source. Keep every other row as it is."
     },
     {
       "gem_unit_id": "G100000401889",
@@ -2588,6 +2588,143 @@
       ],
       "researcher_notes": "The first permit application for this plant is the Title V air permit application from Solaris Resolute, LLC, filed with the Arkansas Division of Environmental Quality as permit 2519-AOP-R0. It was filed on June 29, 2026. All five units share this step.\n\nPre-construction date:\n- Open https://oilandgaswatch.org/facility/c8680e42-0b26-4ca3-a3d4-1dde85b6cd0f . The permit entry for 'Solaris Power Plant - Initial Construction 2519-AOP-R0' reads 'Permit Status Application Pending' and 'Application Date Jun 29, 2026'.\n- Open https://s3.amazonaws.com/ipublishmedia.marketplace.wehco/AdvertImages/notices/608329/ADGL_608329_09900bfb_9297_4cc9_ac5d_6232cc431548.pdf . It is the state's public notice dated July 5, 2026. It says Solaris Resolute, LLC 'has submitted an application for a new air permit' for the site at 1130 Big Danger Road, Clarksville, and that the 'application was declared administratively complete on 7/1/2026'.\n- The application itself, already on this step at https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.06.29_Solaris%20Power%20Plant_2519-AOP-R0%20Application_f9b3b3da.pdf , has a cover page reading 'May 2026'. That is when the consultant prepared it. The file name starts with 2026.06.29, which matches the filing date. On PDF page 6 it describes 40 gas turbines of 16.5 MW each, about 660 MW, for a data center on the adjacent property.\n\nOnly the year and month are used. Setting June 2026 matches the filing date and the state's completeness date of July 1, 2026.",
       "action": "In the unit's Milestone Timeline, the pre-construction step has no date. Set its Event Year to 2026 and its month to June. Add the links below to that step's sources and keep the sources already there. https://oilandgaswatch.org/facility/c8680e42-0b26-4ca3-a3d4-1dde85b6cd0f https://s3.amazonaws.com/ipublishmedia.marketplace.wehco/AdvertImages/notices/608329/ADGL_608329_09900bfb_9297_4cc9_ac5d_6232cc431548.pdf"
+    },
+    {
+      "gem_unit_id": "G100001103177",
+      "gem_plant_id": "L100000103797",
+      "plant_name": "White Bluff Generating Plant",
+      "unit_name": "Unit 1 Timepoint 2",
+      "country": "United States",
+      "record_id": "L100000103797:G100001103177:technology",
+      "cluster": "G100001103177",
+      "verdict": "fill",
+      "fields": {
+        "Turbine/Engine Technology": "steam turbine"
+      },
+      "current": {
+        "Turbine/Engine Technology": ""
+      },
+      "refs": {
+        "Turbine/Engine Technology Data Source": [
+          "https://apps.apsc.arkansas.gov/pdf/26/26-055-U_14_1.pdf"
+        ]
+      },
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "checks": [
+        7
+      ],
+      "verifications": [
+        {
+          "url": "https://apps.apsc.arkansas.gov/pdf/26/26-055-U_14_1.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Entergy Arkansas application, August 24, 2026. PDF page 28 describes the General Electric G3 steam turbine-generator. PDF page 37 says 40 natural gas burners go on Unit 1."
+        }
+      ],
+      "researcher_notes": "The Validation Report says this unit has no technology. It is a steam turbine.\n\nWhere to find it, in the application Entergy Arkansas filed with the Arkansas Public Service Commission on August 24, 2026, case 26-055-U: https://apps.apsc.arkansas.gov/pdf/26/26-055-U_14_1.pdf\n- PDF page 28, \"Steam Turbine-Generator\": \"Each unit is equipped with a General Electric G3 steam turbine-generator set\".\n- PDF page 37: the project puts 40 natural gas burners on Unit 1.\n- PDF page 57, section 1.1: the project changes \"the boiler and its supporting systems from coal-fired service to natural-gas-fired operation\".\n\nThe boiler changes fuel, so the steam turbine stays. One form on PDF page 151 labels the project \"Coal to Natural Gas Turbine\". The engineering description does not include a new gas turbine.",
+      "action": "Set Technology of unit 1 timepoint 2 (G100001103177) to steam turbine. It is blank now. Add the link below to the Technology Data Source box."
+    },
+    {
+      "gem_unit_id": "G100001103177",
+      "gem_plant_id": "L100000103797",
+      "plant_name": "White Bluff Generating Plant",
+      "unit_name": "Unit 1 Timepoint 2",
+      "country": "United States",
+      "record_id": "L100000103797:G100001103177:status",
+      "cluster": "G100001103177",
+      "verdict": "change",
+      "fields": {
+        "Status": "pre-construction"
+      },
+      "current": {
+        "Status": "announced"
+      },
+      "refs": {
+        "Status Data Source": [
+          "https://apps.apsc.arkansas.gov/pdf/26/26-055-U_14_1.pdf",
+          "https://www.sec.gov/Archives/edgar/data/66901/000006598426000325/etr-20260930.htm"
+        ]
+      },
+      "tier": "medium",
+      "independent": false,
+      "source_language": "en",
+      "verifications": [
+        {
+          "url": "https://apps.apsc.arkansas.gov/pdf/26/26-055-U_14_1.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Application for a certificate for the White Bluff Unit 1 conversion, stamped filed August 24, 2026."
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/66901/000006598426000325/etr-20260930.htm",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The section \"White Bluff Unit 1 Fuel Conversion\" says Entergy Arkansas filed an application with the state commission in August 2026."
+        }
+      ],
+      "milestones": [
+        {
+          "status": "pre-construction",
+          "year": 2026,
+          "period": "August",
+          "sources": [
+            "https://apps.apsc.arkansas.gov/pdf/26/26-055-U_14_1.pdf",
+            "https://www.sec.gov/Archives/edgar/data/66901/000006598426000325/etr-20260930.htm"
+          ],
+          "note": "Entergy Arkansas applied to the Arkansas Public Service Commission for a certificate in August 2026. The application is stamped August 24, 2026."
+        }
+      ],
+      "researcher_notes": "Entergy Arkansas has applied for the state certificate it needs to convert this unit. GEM counts a unit as pre-construction once a permit or certificate is applied for.\n\nWhere to find it:\n- The application in case 26-055-U, stamped filed August 24, 2026 at the top of each page. PDF page 2 asks for a certificate for the project. https://apps.apsc.arkansas.gov/pdf/26/26-055-U_14_1.pdf\n- Entergy's quarterly report for the period ending September 30, 2026, section \"White Bluff Unit 1 Fuel Conversion\": \"In August 2026, Entergy Arkansas filed an application with the APSC\". It says construction should begin in 2028 and run through the middle of 2029, once the commission approves. https://www.sec.gov/Archives/edgar/data/66901/000006598426000325/etr-20260930.htm\n\nBoth documents come from Entergy, so this is one source, not two.\n\nThe commission's staff recommended denying the application in testimony. https://apps.apsc.arkansas.gov/pdf/26/26-055-U_65_1.pdf I did not find a final commission decision.",
+      "action": "Change Status of unit 1 timepoint 2 (G100001103177) from announced to pre-construction. Add a pre-construction step dated August 2026 on top of the timeline. Keep the announced step and the planned 2029 start as they are. Add the 2 links below to the new step's sources."
+    },
+    {
+      "gem_unit_id": "G100001103177",
+      "gem_plant_id": "L100000103797",
+      "plant_name": "White Bluff Generating Plant",
+      "unit_name": "Unit 1 Timepoint 2",
+      "country": "United States",
+      "record_id": "L100000103797:plant:location-data-source",
+      "cluster": "G100001103177",
+      "verdict": "match",
+      "fields": {
+        "Latitude": "34.4234530",
+        "Longitude": "-92.1393220",
+        "Location accuracy": "exact"
+      },
+      "current": {
+        "Latitude": "34.4234530",
+        "Longitude": "-92.1393220",
+        "Location accuracy": "exact"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://apps.apsc.arkansas.gov/pdf/26/26-055-U_14_1.pdf"
+        ]
+      },
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "checks": [
+        7
+      ],
+      "reverified": true,
+      "applies_to_all_units": true,
+      "verifications": [
+        {
+          "url": "https://apps.apsc.arkansas.gov/pdf/26/26-055-U_14_1.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "PDF page 151 gives the project location as 34.4226731, -92.1392253, about 90 meters from the point in the database."
+        }
+      ],
+      "researcher_notes": "The Validation Report says this plant's location has no source.\n\nWhere to find it, in the application Entergy Arkansas filed in case 26-055-U: https://apps.apsc.arkansas.gov/pdf/26/26-055-U_14_1.pdf\n- PDF page 151 gives the approximate location of the project as a map link at 34.4226731, -92.1392253. That is about 90 meters from the point in the database.\n- PDF page 57, section 1.1.1, puts the site in the Redfield area of Jefferson County, on the west bank of the Arkansas River.\n\nI also looked at the point in the database on satellite imagery. It sits on the power plant, next to the coal pile and the two cooling towers. The point is right.",
+      "action": "Leave the coordinates and the exact accuracy of this plant as they are. Add the link below to the Location Data Source box. Keep any links already there."
     }
   ]
 }

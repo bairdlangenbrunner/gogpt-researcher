@@ -259,6 +259,17 @@ def test_severity_minor_for_status_detail_and_ref_only_edits():
     assert sev("delete", False, "Start year", {"Start year": ""}, {"Start year": "1996"}, ["https://a"]) == "major"
 
 
+def test_severity_set_on_the_record():
+    r = {"record_id": "L1:G1:start-year", "gem_unit_id": "G1", "reverified": True, "fields": {"Start year": "1996"}, "refs": {}}
+    assert review_data.update_line(r, "b", {})["severity"] == "minor"
+    line = review_data.update_line({**r, "severity": "major"}, "b", {})
+    assert line["severity"] == "major" and line["marked_major"]
+    # a Status Detail edit stays minor, so the page holds it by default, even when the record is marked (Baird 2026-12-28)
+    sd = {"record_id": "L1:G1:status-detail", "gem_unit_id": "G1", "fields": {"Status Detail": "new"}, "refs": {}, "severity": "major"}
+    line = review_data.update_line(sd, "b", {})
+    assert line["severity"] == "minor" and not line["marked_major"]
+
+
 def test_stale_last_updated():
     assert review_data.cycle_start(["q4-2026"]) == "2026-09-14"
     assert review_data.cycle_start(["no-such-quarter"]) == ""
@@ -904,7 +915,7 @@ def test_chrome_message_points_at_the_public_instructions():
     heads = dict(re.findall(r"^## (\d+)\. (.+)$", text, re.M))
     assert heads["9"].startswith("New units and Research status")
     assert heads["11"].startswith("When done")
-    for label in ("APPLIER", "DATE", "COUNTRY", "PLANT", "EDITS", "NEW UNITS", "NEW PLANT", "RESEARCH STATUS", "NOT INCLUDED", "ENTITIES"):
+    for label in ("APPLIER", "DATE", "COUNTRY", "PLANT", "EDITS", "NEW UNITS", "NEW PLANT", "RESEARCH STATUS", "NOT INCLUDED", "OWNERS AND OPERATORS"):
         assert label in ext and label in text, label
     for gone in ("CHROME_RULES", "UNIT_NAMES", "var FORM ", "FORM_DS"):
         assert gone not in ext, gone

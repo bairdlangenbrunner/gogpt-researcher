@@ -13,7 +13,7 @@
     "generated": "2026-12-10T23:49:00-05:00",
     "mode": "update",
     "counts": {
-      "records": 89
+      "records": 90
     },
     "edits": [
       {
@@ -2280,6 +2280,117 @@
       "unit_name": "Phase 2 (SBN201)",
       "fields": {},
       "record_id": "us-in:G100001095038:qa-notes-cleanup-16"
+    },
+    {
+      "gem_unit_id": "G100001122556",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Does any document state the capacity of the two combined cycle turbines at Kingsbury?",
+      "finding": "The air permit application gives about 1,800 MW for the whole plant and lists heat input for each turbine. No document gives megawatts for the combined cycle part alone.",
+      "recommendation": "Leave the capacity at 0 until NiSource or the state publishes a figure for this unit. The 500 MW on unit 2 would leave about 1,300 MW, but no source states that.",
+      "refs": {
+        "links": [
+          "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84034143&dDocName=84042291&Rendition=web&allowInterrupt=1&noSaveAs=1"
+        ]
+      },
+      "gem_plant_id": "L100001106425",
+      "plant_name": "Kingsbury power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Places opened:\n- The air permit application of November 4, 2026, at https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84034143&dDocName=84042291&Rendition=web&allowInterrupt=1&noSaveAs=1. The cover letter says \"approximately 1,800 megawatts\". Table 3-1 gives 3,230 MMBtu an hour for each combined cycle turbine and 2,469 for each simple cycle turbine.\nNothing was found that states the capacity of this unit.",
+      "record_id": "L100001106425:G100001122556:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100001122604",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Does any document state the size of the 31 DC BLOX Indianapolis generators?",
+      "finding": "I read the community presentation, the project page, the emissions memo of June 17, 2026 and local news. None gives a generator size, and the state has no air permit application for the site.",
+      "recommendation": "Leave the capacity at 0 until an air permit application is filed with the state.",
+      "refs": {
+        "links": [
+          "https://www.dcblox.com/indianapolisdatacenter/",
+          "https://www.dcblox.com/wp-content/uploads/2026/06/DC-BLOX-Indianapolis-05.21.2026-Community-Presentation.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001106450",
+      "plant_name": "DC BLOX Indianapolis Data Center power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Places opened:\n- The project page at https://www.dcblox.com/indianapolisdatacenter/.\n- The community presentation of May 21, 2026, at https://www.dcblox.com/wp-content/uploads/2026/06/DC-BLOX-Indianapolis-05.21.2026-Community-Presentation.pdf. The site plans on PDF pages 24 and 27 show buildings with 6, 14 and 36 generators. No size is given. The project page later took 25 out, which leaves 31.\n- The emissions memo of June 17, 2026, linked from the project page.\n- The state air permit record. It has no application for the site.\nNothing was found that states the capacity of this unit.",
+      "record_id": "L100001106450:G100001122604:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100001122526",
+      "concern_type": "Number Of Engines",
+      "checks": [
+        39
+      ],
+      "question": "Should unit 3 at Hobart be split into one unit for each engine size?",
+      "finding": "Unit 3 stands for 16 small generators of four different sizes, 12.35 MW in all. GEM holds one size for each unit, so the count cannot go in without losing the 12.4 MW already there.",
+      "recommendation": "Leave unit 3 as it is, or confirm this question to have the split drafted. The split would be eleven at 750 kW, two at 1,600 kW, one at 400 kW and two at 250 kW.",
+      "refs": {
+        "links": [
+          "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84032045&dDocName=84040193&Rendition=web&allowInterrupt=1&noSaveAs=1"
+        ]
+      },
+      "gem_plant_id": "L100001106396",
+      "plant_name": "Amazon Hobart Data Center power station",
+      "country": "United States",
+      "unit_name": "3",
+      "fields": {},
+      "researcher_notes": "This replaces the earlier proposal to enter 16 engines on unit 3.\n\nWhere to find the sizes\n- The draft state permit F089-50590-00739, at https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84032045&dDocName=84040193&Rendition=web&allowInterrupt=1&noSaveAs=1\n- Section A.3 on PDF pages 8 and 9, which are printed as pages 6 and 7. Item (a) lists AWB1 at 1,600 kW and ACB1 at 250 kW. Item (c) lists HEG1 to HEG11 at 750 kW each. Item (d) lists AWB2 at 1,600 kW, CAB1 at 400 kW and ACB2 at 250 kW.\n\nWhy the count was not entered alone\n- The form works out the capacity as the count times the size of one engine. In the December 28, 2026 copy of GEM, every unit with a count and no engine size shows 0 MW.\n- An average size would be a made-up number, so none is proposed.",
+      "record_id": "L100001106396:G100001122526:qa-number-of-engines-1"
+    },
+    {
+      "gem_unit_id": "G100001122528",
+      "concern_type": "Number Of Engines",
+      "checks": [
+        39
+      ],
+      "question": "Should unit 2 at Wheatfield be split into one unit for each engine size?",
+      "finding": "Unit 2 stands for 7 small generators of four different sizes, 5.25 MW in all. GEM holds one size for each unit, so the count cannot go in without losing the 5.3 MW already there.",
+      "recommendation": "Leave unit 2 as it is, or confirm this question to have the split drafted. The split would be four at 750 kW, one at 1,600 kW, one at 400 kW and one at 250 kW.",
+      "refs": {
+        "links": [
+          "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84013934&dDocName=84022078&Rendition=web&allowInterrupt=1&noSaveAs=1"
+        ]
+      },
+      "gem_plant_id": "L100001106397",
+      "plant_name": "Amazon Wheatfield Data Center power station",
+      "country": "United States",
+      "unit_name": "2",
+      "fields": {},
+      "researcher_notes": "This replaces the earlier proposal to enter 7 engines on unit 2.\n\nWhere to find the sizes\n- The draft state permit T073-50413-00077, at https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84013934&dDocName=84022078&Rendition=web&allowInterrupt=1&noSaveAs=1\n- Sections A.2(b) and A.3(a), from PDF page 7 on, list one 1,600 kW, four 750 kW, one 400 kW and one 250 kW generator.\n\nWhy the count was not entered alone\n- The form works out the capacity as the count times the size of one engine. In the December 28, 2026 copy of GEM, every unit with a count and no engine size shows 0 MW.\n- An average size would be a made-up number, so none is proposed.",
+      "record_id": "L100001106397:G100001122528:qa-number-of-engines-1"
+    },
+    {
+      "gem_unit_id": "G100001122558",
+      "concern_type": "Number Of Engines",
+      "checks": [
+        39
+      ],
+      "question": "Does any document state the size of one engine at the Pittsboro gas plant?",
+      "finding": "The town staff report gives 36 gas engines, spares included, and 200 to 300 MW for the plant. It gives no size for one engine and says the brand is not chosen yet.",
+      "recommendation": "Leave the count empty and keep the 300 MW. Fill in both boxes when the state air permit names the engine.",
+      "refs": {
+        "links": [
+          "https://www.townofpittsboro.org/DocumentCenter/View/1217/2026-BZA-02_Power-Plant_Packet---Revised"
+        ]
+      },
+      "gem_plant_id": "L100001106426",
+      "plant_name": "Raeden Pittsboro Data Center power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "This replaces the earlier proposal to enter 36 engines on unit 1.\n\nWhere to find it\n- The town staff report 2026-BZA-02, at https://www.townofpittsboro.org/DocumentCenter/View/1217/2026-BZA-02_Power-Plant_Packet---Revised\n- Page 2 says \"36 natural gas-fired reciprocating internal combustion engines in three enclosed engine halls with 12 per building with more installed engines than the proposed output to account for spare engines\".\n- The same page says \"final engineering and equipment availability will dictate brand and arrangement\".\n- 300 divided by 36 is not the engine size, because the 36 include spares.\n\nWhy the count was not entered alone\n- The form works out the capacity as the count times the size of one engine. In the December 28, 2026 copy of GEM, every unit with a count and no engine size shows 0 MW.\n- An average size would be a made-up number, so none is proposed.",
+      "record_id": "L100001106426:G100001122558:qa-number-of-engines-1"
     }
   ]
 }

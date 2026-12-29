@@ -273,6 +273,10 @@ Advisory gates (reported, never fail the run)
                 different) with fewer than two distinct hosts among verified
                 Status links
   independence  independent true with fewer than two verified links
+  owner-check   an owner or operator named by a staged record that is not in
+                the batch's owner_check.json, or a file over a day old: run
+                scripts/owner_check.py, which pulls GEM's whole entity list
+                fresh (Baird 2026-12-28)
   entities      with --entity-check: every proposed Owner(s) / Operator(s)
                 name not already in the unit's current cell (share brackets
                 stripped) is looked up with entity_lookup.lookup_local over the
@@ -349,6 +353,7 @@ from schema_constants import (  # noqa: E402
     READ_ONLY_COLUMNS, SOURCELESS_TEXT_COLUMNS, HELD_QUEUE_CASE, WATCH_CASES, is_data_source_column)
 from paths import EXPORT_MAX_AGE_HOURS, gem_export_csv, scope_coverage, scope_permits, work_dir  # noqa: E402
 from geo import decimals, in_state_box, valid_point  # noqa: E402
+import owner_check  # noqa: E402
 from dedup_check import DEDUP_FILE, fingerprint  # noqa: E402
 from paths import scope_base, scope_dir  # noqa: E402
 from access_audit import EXCUSE, OUTCOMES, RETRY_FILE, gave_up_outcome, unknown_outcome  # noqa: E402
@@ -1267,6 +1272,33 @@ def gate_independence(lanes):
 def split_names(v):
     return [ws(re.sub(r"[\[(]\s*\d+(?:\.\d+)?\s*%\s*[\])]", "", p))
             for p in ws(v).split(";") if ws(p)]
+
+
+def gate_owner_check(lanes, batch, applied=()):
+    """Every owner and operator a staged record names was looked up against a fresh pull of GEM's whole entity
+    list (scripts/owner_check.py, Baird 2026-12-28), so the Chrome message can say which to use and which to create."""
+    done = {r.get("record_id") for r in applied}
+    names = {}
+    for lane in ("updates", "newplants", "newunits"):
+        for r in lanes.get(lane) or []:
+            if r.get("record_id") in done or r.get("reverified"):
+                continue
+            for f in [r.get("fields") or {}] + [u.get("fields") or {} for u in r.get("units") or []]:
+                for col in owner_check.COLS:
+                    for n in owner_check.parse_owners(f.get(col)):
+                        names.setdefault(n, r.get("record_id"))
+    if not names:
+        return [], []
+    data = owner_check.load(Path(batch) / "staging")
+    run = f"run python scripts/owner_check.py --scope {Path(batch).name}"
+    if not data:
+        return [("owner_check", f"{len(names)} owner and operator names were never checked against GEM's entity list; {run}")], []
+    off = [(rid, f"{n} is not in the entity check; {run}") for n, rid in names.items() if n not in (data.get("names") or {})]
+    age = owner_check.age_hours(data)
+    if age > owner_check.MAX_AGE_HOURS:
+        off.append(("owner_check", f"the entity check is {age:.0f} hours old, over {owner_check.MAX_AGE_HOURS}; {run}"))
+    acts = [data["names"][n]["act"] for n in names if n in (data.get("names") or {})]
+    return off, [f"{acts.count('use')} in GEM, {acts.count('create')} to create, {acts.count('ask')} to ask Baird about"]
 
 
 def gate_entities(lanes, entity_csv):
@@ -2933,6 +2965,8 @@ def run(args):
     add("build", True, gate_build(lanes))
     add("false-high", False, gate_false_high(lanes))
     add("independence", False, gate_independence(lanes))
+    oc, oc_info = gate_owner_check(lanes, batch, applied=applied)
+    add("owner-check", True, oc, info=oc_info)
     if args.entity_check:
         ent, skip = gate_entities(lanes, args.entity_csv)
         if skip:

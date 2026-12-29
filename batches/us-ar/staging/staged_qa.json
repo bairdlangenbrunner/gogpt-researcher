@@ -466,11 +466,13 @@
     {
       "gem_unit_id": "G100001103177",
       "concern_type": "Status",
-      "question": "Should the White Bluff unit 1 timepoint 2 status stay announced?",
-      "finding": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists plant 6009 generator 1 as a 900 MW coal unit operating since August 1980. That is the coal unit, not the gas conversion. An Entergy filing says coal use ends by December 31, 2028.",
-      "recommendation": "Leave status as announced. Review docket 26-055-U for a decision and a date.",
+      "question": "Has the state commission decided the White Bluff unit 1 conversion?",
+      "finding": "I found no final decision. Entergy Arkansas applied in case 26-055-U in August 2026, and a settlement was filed on November 12, 2026.",
+      "recommendation": "Accept the separate change to pre-construction. Check case 26-055-U for the final order in early 2027.",
       "refs": {
         "links": [
+          "https://apps.apsc.arkansas.gov/pdf/26/26-055-U_14_1.pdf",
+          "https://www.sec.gov/Archives/edgar/data/66901/000006598426000325/etr-20260930.htm",
           "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
           "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=07-016-U_129_1.pdf",
           "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-047-U_163_1.pdf"
@@ -481,7 +483,7 @@
       "country": "United States",
       "unit_name": "Unit 1 Timepoint 2",
       "fields": {},
-      "researcher_notes": "Entergy Arkansas wastewater notice at https://www.entergyarkansas.com/wp-content/uploads/White-Bluff-NOPP_20251211.pdf says coal combustion stops no later than December 31, 2028. The page did not say gas, so I did not cite it for a value. A second check of the plan found: The 2024 plan mid-cycle update says the company is evaluating the conversion of both coal units, rated 1,659 MW together. The company filed for approval of the unit 1 conversion in case 26-055-U in August 2026 and a settlement was filed on November 12, 2026. Unit 2 is still in study. No document read here gives 2029 or 828 MW. Read the application and settlement in case 26-055-U for the unit 1 size, date and status. Move unit 1 to pre-construction if the commission approves it, and keep unit 2 as announced.",
+      "researcher_notes": "The application is now read. It gives 828 MW for unit 1 on PDF page 2. https://apps.apsc.arkansas.gov/pdf/26/26-055-U_14_1.pdf\n\nWhat else was found:\n- Entergy's quarterly report for the period ending September 30, 2026 says construction should begin in 2028 and run through the middle of 2029. https://www.sec.gov/Archives/edgar/data/66901/000006598426000325/etr-20260930.htm\n- An Entergy wastewater notice says coal use stops no later than December 31, 2028. https://www.entergyarkansas.com/wp-content/uploads/White-Bluff-NOPP_20251211.pdf\n- The 2024 resource plan update says the company is also studying unit 2. Unit 2 stays as it is.\n- The EIA table for October 2026 still lists generator 1 as a 900 MW coal unit. That is the coal unit, not the conversion.",
       "record_id": "L100000103797:G100001103177:qa-status-1",
       "checks": [
         10,
@@ -524,28 +526,6 @@
       "fields": {},
       "researcher_notes": "This follows the repository naming rule given in the task.",
       "record_id": "L100000103797:G100001103177:qa-identity-2"
-    },
-    {
-      "gem_unit_id": "G100001103177",
-      "concern_type": "validation",
-      "checks": [
-        7
-      ],
-      "question": "What should the missing Technology value be on White Bluff unit 1 timepoint 2?",
-      "finding": "I did not find a document naming the technology. A coal to gas boiler conversion would normally be steam turbine.",
-      "recommendation": "Set Turbine/Engine Technology to steam turbine once docket 26-055-U confirms boilers burn gas.",
-      "refs": {
-        "links": [
-          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
-        ]
-      },
-      "gem_plant_id": "L100000103797",
-      "plant_name": "White Bluff Generating Plant",
-      "country": "United States",
-      "unit_name": "Unit 1 Timepoint 2",
-      "fields": {},
-      "researcher_notes": "I looked at the EIA table and Entergy web pages. Docket 26-055-U was not read.",
-      "record_id": "L100000103797:G100001103177:qa-validation-3"
     },
     {
       "gem_unit_id": "G100000413023",
@@ -662,7 +642,8 @@
       "fields": {},
       "researcher_notes": "Federal list: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 56328, generators 1 to 4, status Standby/Backup. Files opened: the monthly files for December 2018, June 2019, November 2019, December 2019, March 2020, June 2020, December 2020, March 2021, May 2021, June 2021, July 2021 and October 2026, all showing standby. Plan: https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=07-011-U_75_2.pdf, page 37, Table 2, rows 'Harry D. Mattison 1 Gas (CT) 2007 70 AR 1/1/2053' through unit 4. A plant data site reports 43.8 GWh generated from September to December 2025. Searched SWEPCO and AEP news for a mothball notice and found none. Backup Power was searched too, and no document states it.",
       "record_id": "L100000402292:G100000403541:qa-validation-1",
-      "irp": true
+      "irp": true,
+      "timeline_step": "mothballed"
     },
     {
       "gem_unit_id": "G100000401791",
@@ -1037,14 +1018,16 @@
       "plant_name": "AVAIO Digital Wrightsville Data Center power station",
       "concern_type": "Status",
       "question": "Is the 500 MW on-site gas plant at the AVAIO Wrightsville campus a real plan, given a local official said no gas turbines are planned?",
-      "finding": "A Talk Business and Politics article of February 2026 says AVAIO plans a gas plant of more than 500 MW behind the meter, and the January 14, 2026 press release lists substantial on-site gas power. A KATV article quotes an economic development executive saying there are no plans to use these types of natural gas turbines on site.",
-      "recommendation": "Keep the plant as announced at 500 MW, since two documents from the developer side name on-site gas power, and recheck when the state posts a draft air permit for the site.",
-      "researcher_notes": "Talk Business: https://talkbusiness.net/2026/02/hyperscale-data-centers-come-to-arkansas/, section The Centers. Press release: https://www.tradeandindustrydev.com/region/arkansas/news/ar-avaio-digital-build-large-scale-ai-ready-data-35405, feature list. KATV: the article on Little Rock data centers, the quote from the economic development executive, which the article ties to the xAI turbines in Memphis. It may refer only to that kind of mobile turbine.",
+      "finding": "Two reports from January and February 2026 say AVAIO plans on-site gas power, one of them at more than 500 MW. A KATV article quotes an economic development executive saying there are no plans to use these types of natural gas turbines on site. The state's draft air permit of December 22, 2026 covers only diesel backup generators, so it does not settle the point.",
+      "recommendation": "Keep the gas unit as announced at 500 MW, since the developer's press release names on-site gas power. Check again when the state posts an air permit application for gas engines or turbines at the site.",
+      "researcher_notes": "Talk Business: https://talkbusiness.net/2026/02/hyperscale-data-centers-come-to-arkansas/, section The Centers. Press release: https://www.tradeandindustrydev.com/region/arkansas/news/ar-avaio-digital-build-large-scale-ai-ready-data-35405, feature list. KATV: the article on Little Rock data centers, the quote from the economic development executive, which the article ties to the xAI turbines in Memphis. It may refer only to that kind of mobile turbine.\n\nDraft air permit: https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/AirDrafts/2517-AOP-R0.pdf, page 5, lists 76 diesel emergency engines, two diesel fire pump engines and one 100 kW propane engine. No gas turbine or gas engine plant is in it. The Arkansas Times of December 28, 2026 ties the permit to AVAIO: https://arktimes.com/arkansas-blog/2026/12/28/data-center-company-lists-equipment-pollutants-in-air-permit-request",
       "refs": {
         "links": [
           "https://talkbusiness.net/2026/02/hyperscale-data-centers-come-to-arkansas/",
           "https://www.tradeandindustrydev.com/region/arkansas/news/ar-avaio-digital-build-large-scale-ai-ready-data-35405",
-          "https://katv.com/news/local/entergy-caw-local-officials-answer-concerns-surrounding-little-rock-data-centers-central-arkansas-water-google-data-center-avaio-wrightsville-port-of-lr-data-centers-facts-regional-chamber-ventrell-thompson-tad-bohannon-xai-elon-musk-water-power-rate"
+          "https://katv.com/news/local/entergy-caw-local-officials-answer-concerns-surrounding-little-rock-data-centers-central-arkansas-water-google-data-center-avaio-wrightsville-port-of-lr-data-centers-facts-regional-chamber-ventrell-thompson-tad-bohannon-xai-elon-musk-water-power-rate",
+          "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/AirDrafts/2517-AOP-R0.pdf",
+          "https://arktimes.com/arkansas-blog/2026/12/28/data-center-company-lists-equipment-pollutants-in-air-permit-request"
         ]
       },
       "verifications": [
@@ -1068,6 +1051,20 @@
           "contains_value": true,
           "name_found": true,
           "note": "A Talk Business and Politics article of February 2026, section The Centers: 'AVAIO also has plans for a gas plant with more than 500 megawatts of behind-the-meter generation and a 75-megawatt solar array on site.' It places the Project Leo campus on 760 acres near Interstate 530 and 145th Street, south of Little Rock. The verifier found '500 megawatts' and 'behind-the-meter'."
+        },
+        {
+          "url": "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/AirDrafts/2517-AOP-R0.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The state's draft operating air permit 2517-AOP-R0 for ADP Little Rock Data Hub, LLC. Page 4 gives the applicant, Pulaski County and the site point in UTM coordinates. Page 5 lists seventy-six 3,000 kW diesel emergency engines and says which data building each group serves."
+        },
+        {
+          "url": "https://arktimes.com/arkansas-blog/2026/12/28/data-center-company-lists-equipment-pollutants-in-air-permit-request",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Arkansas Times, December 28, 2026. It says AVAIO is known for this project as ADP Little Rock Data Hub, LLC, and lists the generators in the permit request."
         }
       ],
       "country": "United States",

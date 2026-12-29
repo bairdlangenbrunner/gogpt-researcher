@@ -96,7 +96,7 @@
   "deq-applications": {
    "status": "searched",
    "how": "Read the application rows inside _unmatched.md for every unmatched facility and the ADP Little Rock Data Hub row.",
-   "found": "ADP Little Rock Data Hub Title V application 2517-AOP-R0 received June 18, 2026, in review, no equipment list available, recorded as a monitor item. Groot LLC R1 modification deemed complete October 2, 2026.",
+   "found": "ADP Little Rock Data Hub Title V application 2517-AOP-R0, received June 18, 2026. The draft permit posted December 22, 2026 lists 76 diesel backup generators, now units 2 and 3 of the AVAIO Wrightsville plant. Groot LLC R1 modification deemed complete October 2, 2026.",
    "read": [
     "scopes/us-ar/work/permits/_unmatched.md"
    ],
@@ -124,10 +124,10 @@
   "seek-documents": {
    "status": "blocked",
    "how": "Needs a sign-in. The scope entry records that every list service except the public notices answers 401 without an account.",
-   "found": "The Groot revision 2507-AOP-R1 and the ADP Little Rock Data Hub application 2517-AOP-R0 are held in SEEK behind a sign-in. Both are named in the batch: Groot is a new plant and ADP is a watch item.",
+   "found": "The Groot revision 2507-AOP-R1 is held in SEEK behind a sign-in. Groot is a new plant in this batch. The ADP Little Rock Data Hub draft permit is now public at https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/AirDrafts/2517-AOP-R0.pdf, so the sign-in is not needed for it.",
    "read": [],
    "date": "2026-12-08",
-   "access": "fetch.py opened the SEEK site shell, and every list service except publicnoticeslist answered 401 without an account. The Wayback lookup for the permit PDF addresses at adeq.state.ar.us under Air and AirDrafts found no saved copy. A person signs in to SEEK or asks DEQ Air Permits at 501-682-0762 for the two files."
+   "access": "fetch.py opened the SEEK site shell, and every list service except publicnoticeslist answered 401 without an account. The Wayback lookup for the permit PDF addresses at adeq.state.ar.us under Air and AirDrafts found no saved copy. A person signs in to SEEK or asks DEQ Air Permits at 501-682-0762 for the Groot file."
   },
   "apsc-ols": {
    "status": "searched",
@@ -253,7 +253,7 @@
   "data-centers": {
    "status": "searched",
    "how": "Read scopes/us-ar/work/permits/_data_centers.md, opened every permit and statement of basis it lists, searched the state permit database for data hosting facilities, and read news for AVAIO, Benthaus, Google West Memphis and Serverfarm.",
-   "found": "Four new plants: Google West Memphis, Serverfarm Clarksville, AVAIO Wrightsville and, from the plans, none other. Two watch items: Benthaus and ADP Little Rock Data Hub. Walmart Bentonville is below the threshold. Solaris is already in GEM.",
+   "found": "Four new plants: Google West Memphis, Serverfarm Clarksville, AVAIO Wrightsville and, from the plans, none other. One watch item: Benthaus. ADP Little Rock Data Hub is the AVAIO site, and its 228 MW of backup generators are units 2 and 3 of that plant. Walmart Bentonville is below the threshold. Solaris is already in GEM.",
    "read": [
     "scopes/us-ar/work/permits/_data_centers.json",
     "batches/us-ar/harvest/facilities.json",
@@ -552,14 +552,13 @@
    "decision": "add",
    "checked": "2026-12-08",
    "record_id": "us-ar:new:avaio-digital-wrightsville-data-center-power-station",
-   "note": "Press release and Talk Business article name on-site gas power of more than 500 MW. Added as announced at 500 MW, with a question on the KATV quote."
+   "note": "Press release and Talk Business article name on-site gas power of more than 500 MW. Added as announced at 500 MW, with a question on the KATV quote. The 228 MW of backup diesel generators in draft permit 2517-AOP-R0 are units 2 and 3."
   },
   "adp-little-rock-data-hub": {
-   "decision": "nothing_found",
-   "checked": "2026-12-08",
-   "note": "Title V application 2517-AOP-R0 received June 18, 2026 and in review in SEEK; no permit document posted and no Wayback copy. City of Little Rock data center ordinance pages and board agendas of June to October 2026 and news were searched and do not name it. Watch item, possible duplicate of the AVAIO add, recheck January 2027.",
-   "watch_name": "ADP Little Rock Data Hub power station",
-   "record_id": "us-ar:plant:monitor-2"
+   "decision": "add",
+   "checked": "2026-12-28",
+   "record_id": "us-ar:new:avaio-digital-wrightsville-data-center-power-station",
+   "note": "The Arkansas Times of December 28, 2026 says AVAIO goes by ADP Little Rock Data Hub, LLC for this project. The draft permit lists 76 diesel generators of 3 MW, 228 MW in all, entered as units 2 and 3 of the AVAIO plant."
   },
   "benthaus-texarkana": {
    "decision": "nothing_found",
@@ -854,7 +853,7 @@
   },
   "us-ar:new:avaio-digital-wrightsville-data-center-power-station": {
    "decision": "not_a_duplicate",
-   "evidence": "Harry L. Oswald power station, 1.1 km away, is the Arkansas Electric Cooperative Corporation's operating gas plant near Wrightsville, owned by the cooperative. The AVAIO plan is a new behind-the-meter gas plant of AVAIO Digital Partners for its own campus. The ADP Little Rock Data Hub watch item, us-ar:plant:monitor-2, may be the same site and is held as a possible duplicate."
+   "evidence": "Harry L. Oswald power station, is the Arkansas Electric Cooperative Corporation's operating gas plant near Wrightsville, owned by the cooperative. The AVAIO plan is a new behind-the-meter gas plant of AVAIO Digital Partners for its own campus. The ADP Little Rock Data Hub air permit is for this same campus and is part of this card."
   }
  }
 }

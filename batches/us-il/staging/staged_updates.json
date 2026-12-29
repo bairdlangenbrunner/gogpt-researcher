@@ -13,7 +13,7 @@
   "generated": "2026-10-09T18:15:23-04:00",
   "mode": "update",
   "counts": {
-   "records": 21,
+   "records": 35,
    "fill": 7,
    "change": 4,
    "reverified": 13,
@@ -21,7 +21,13 @@
    "status_downgraded": 0,
    "tier_promoted": 9
   },
-  "annotated": "2026-10-21: planned retire 2031 added for Rockford, University Park North and South; status detail added for University Park North (PJM extension to May 31, 2031); 2026-10-22: discovery audit addendum. Broadwing final permit of October 14, 2026 (Status Detail and capacity 400 to 452 MW); Lincoln Land permit dates, the January 21, 2027 construction deadline and the lost Eagle Rock offtaker; Zion revised permit of July 28, 2026 for fuel oil in grid emergencies. Three Status Detail entries Baird had already typed in by hand (Broadwing, Lincoln Land GEN1 and GEN2) moved to applied_in_db.json.; 2026-10-22: 60 more edits found already typed into the database by hand (Grand Tower, Marion, Aurora, Rockford I and II, University Park North and South Status Detail and planned retire lines, CPV Three Rivers employment notes) moved to applied_in_db.json; 2026-10-30: Elwood units GT1 to GT4 owner changed to MPH Elwood with parent Hull Street Energy on the company's June 2026 letter to the Illinois EPA; the four Status Detail entries now give the June 1, 2025 sale and the June 1, 2026 shutdown from that letter; 2026-11-07: web form validation pass. Technology set to unknown on Prairie Pulse, Will County and Marquis Solar (no document names a turbine type); Will County fuel and location links added for its own request C01-1569. The three adds Baird typed in moved to applied_in_db.json"
+  "annotated": "2026-10-21: planned retire 2031 added for Rockford, University Park North and South; status detail added for University Park North (PJM extension to May 31, 2031); 2026-10-22: discovery audit addendum. Broadwing final permit of October 14, 2026 (Status Detail and capacity 400 to 452 MW); Lincoln Land permit dates, the January 21, 2027 construction deadline and the lost Eagle Rock offtaker; Zion revised permit of July 28, 2026 for fuel oil in grid emergencies. Three Status Detail entries Baird had already typed in by hand (Broadwing, Lincoln Land GEN1 and GEN2) moved to applied_in_db.json.; 2026-10-22: 60 more edits found already typed into the database by hand (Grand Tower, Marion, Aurora, Rockford I and II, University Park North and South Status Detail and planned retire lines, CPV Three Rivers employment notes) moved to applied_in_db.json; 2026-10-30: Elwood units GT1 to GT4 owner changed to MPH Elwood with parent Hull Street Energy on the company's June 2026 letter to the Illinois EPA; the four Status Detail entries now give the June 1, 2025 sale and the June 1, 2026 shutdown from that letter; 2026-11-07: web form validation pass. Technology set to unknown on Prairie Pulse, Will County and Marquis Solar (no document names a turbine type); Will County fuel and location links added for its own request C01-1569. The three adds Baird typed in moved to applied_in_db.json; 2026-12-28: Broadwing start year 2029 to 2030 and a construction step dated December 2026 (first staged as a Status Detail entry, changed at Baird's request)",
+  "edits": [
+   {
+    "date": "2026-12-28",
+    "note": "Elwood units GT3 and GT4: retirement month corrected from June to May 2026 from the PJM list and the EIA table, and the approved Status Detail text updated to match. Values approved by Baird in chat"
+   }
+  ]
  },
  "records": [
   {
@@ -384,11 +390,11 @@
    "plant_name": "Elwood Energy power station",
    "unit_name": "GT3",
    "country": "United States",
-   "record_id": "L100000401554:G100000402258:status-detail",
+   "record_id": "L100000401554:G100000402258:status-detail-2",
    "cluster": "G100000402258",
    "verdict": "fill",
    "fields": {
-    "Status Detail": "Elwood Energy told PJM in May 2024 that it would retire all nine units by June 1, 2025, and in March 2025 asked to extend that to June 1, 2026. PJM letters in 2025 said Hull Street Energy would buy units 1 to 4, 8 and 9. The sale that closed on June 1, 2025 covered units 1 to 4 only, to MPH Elwood LLC, a Hull Street Energy company, which told the Illinois EPA in June 2026 that the four units permanently ceased operation on June 1, 2026. The EIA-860M table for August 2026 lists this unit as retired in May 2026.\n\nhttps://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/elwood-deactivation-extension.pdf\nhttps://webapps.illinois.gov/EPA/DocumentExplorer/Documents/Index/170002721348?dwdocid=1518071"
+    "Status Detail": "Elwood Energy told PJM in May 2024 that it would retire all nine units by June 1, 2025, and in March 2025 asked to extend that to June 1, 2026. PJM letters in 2025 said Hull Street Energy would buy units 1 to 4, 8 and 9. The sale that closed on June 1, 2025 covered units 1 to 4 only, to MPH Elwood LLC, a Hull Street Energy company, which told the Illinois EPA in June 2026 that the four units permanently ceased operation on June 1, 2026. PJM lists this unit as deactivated on May 3, 2026, and EIA lists it as retired in May 2026.\n\nhttps://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/elwood-deactivation-extension.pdf\nhttps://webapps.illinois.gov/EPA/DocumentExplorer/Documents/Index/170002721348?dwdocid=1518071\nhttps://www.pjm.com/pjmfiles/media/planning/gen-deactivation-data/GenDeactivationUnits.xml"
    },
    "current": {
     "Status Detail": ""
@@ -396,7 +402,8 @@
    "refs": {
     "Status Detail": [
      "https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/elwood-deactivation-extension.pdf",
-     "https://webapps.illinois.gov/EPA/DocumentExplorer/Documents/Index/170002721348?dwdocid=1518071"
+     "https://webapps.illinois.gov/EPA/DocumentExplorer/Documents/Index/170002721348?dwdocid=1518071",
+     "https://www.pjm.com/pjmfiles/media/planning/gen-deactivation-data/GenDeactivationUnits.xml"
     ]
    },
    "verifications": [
@@ -412,16 +419,68 @@
      "contains_value": true,
      "name_found": true,
      "note": "A letter of June 15, 2026 from MPH Elwood, LLC to the Illinois EPA, filed in the agency's document library under permit 25070017 and received July 16, 2026. It says MPH Elwood bought four of the nine Elwood turbines, CT-1 through CT-4 at 21100 Noel Road, from Elwood Energy LLC on June 1, 2025, that the Illinois EPA issued MPH Elwood its own operating permit on December 15, 2025, that units CT-5 through CT-9 at 24391 South Patterson Road stayed with Elwood Energy, and that CT-1 through CT-4 permanently ceased operation on June 1, 2026. Signed by a Hull Street Energy officer. Scanned pages read by OCR."
+    },
+    {
+     "url": "https://www.pjm.com/pjmfiles/media/planning/gen-deactivation-data/GenDeactivationUnits.xml",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
     }
    ],
    "tier": "high",
    "independent": true,
    "source_language": "en",
-   "researcher_notes": "The PJM extension letter from March 2025 asks for a new deactivation date of June 1, 2026 for all nine units. The retirement month comes from the EIA table, which is cited under the status. The June 2026 letter from MPH Elwood LLC to the Illinois EPA gives the purchase date, June 1, 2025, and the date the four units permanently ceased operation, June 1, 2026.",
-   "action": "Set Status Detail of unit GT3 (G100000402258) to the entry below. The box is empty now. The source links are part of the entry, one per line. Do not add them to the Status Data Source box.\n\nElwood Energy told PJM in May 2024 that it would retire all nine units by June 1, 2025, and in March 2025 asked to extend that to June 1, 2026. PJM letters in 2025 said Hull Street Energy would buy units 1 to 4, 8 and 9. The sale that closed on June 1, 2025 covered units 1 to 4 only, to MPH Elwood LLC, a Hull Street Energy company, which told the Illinois EPA in June 2026 that the four units permanently ceased operation on June 1, 2026. The EIA-860M table for August 2026 lists this unit as retired in May 2026.\n\nhttps://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/elwood-deactivation-extension.pdf\nhttps://webapps.illinois.gov/EPA/DocumentExplorer/Documents/Index/170002721348?dwdocid=1518071",
+   "researcher_notes": "The PJM extension letter from March 2025 asks for a new deactivation date of June 1, 2026 for all nine units. The retirement month comes from the EIA table, which is cited under the status. The June 2026 letter from MPH Elwood LLC to the Illinois EPA gives the purchase date, June 1, 2025, and the date the four units permanently ceased operation, June 1, 2026. PJM's deactivation list, at https://www.pjm.com/pjmfiles/media/planning/gen-deactivation-data/GenDeactivationUnits.xml, gives May 3, 2026 as the actual deactivation date of Elwood unit 3.",
+   "action": "Set Status Detail of unit GT3 (G100000402258) to the entry below. The box is empty now. The source links are part of the entry, one per line. Do not add them to the Status Data Source box.\n\nElwood Energy told PJM in May 2024 that it would retire all nine units by June 1, 2025, and in March 2025 asked to extend that to June 1, 2026. PJM letters in 2025 said Hull Street Energy would buy units 1 to 4, 8 and 9. The sale that closed on June 1, 2025 covered units 1 to 4 only, to MPH Elwood LLC, a Hull Street Energy company, which told the Illinois EPA in June 2026 that the four units permanently ceased operation on June 1, 2026. PJM lists this unit as deactivated on May 3, 2026, and EIA lists it as retired in May 2026.\n\nhttps://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/elwood-deactivation-extension.pdf\nhttps://webapps.illinois.gov/EPA/DocumentExplorer/Documents/Index/170002721348?dwdocid=1518071\nhttps://www.pjm.com/pjmfiles/media/planning/gen-deactivation-data/GenDeactivationUnits.xml",
    "checks": [
     38
-   ]
+   ],
+   "severity": "major"
+  },
+  {
+   "gem_unit_id": "G100000402258",
+   "gem_plant_id": "L100000401554",
+   "plant_name": "Elwood Energy power station",
+   "unit_name": "GT3",
+   "country": "United States",
+   "record_id": "L100000401554:G100000402258:status-timeline",
+   "cluster": "G100000402258",
+   "verdict": "change",
+   "fields": {},
+   "current": {},
+   "refs": {},
+   "verifications": [
+    {
+     "url": "https://www.pjm.com/pjmfiles/media/planning/gen-deactivation-data/GenDeactivationUnits.xml",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "source_language": "en",
+   "severity": "major",
+   "milestones": [
+    {
+     "status": "retired",
+     "year": 2026,
+     "period": "May",
+     "sources": [
+      "https://www.pjm.com/pjmfiles/media/planning/gen-deactivation-data/GenDeactivationUnits.xml",
+      "https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx"
+     ],
+     "note": "PJM gives May 3, 2026 as the actual deactivation date, and EIA lists the retirement month as May 2026."
+    }
+   ],
+   "researcher_notes": "This unit retired in May 2026. The database says June 2026.\n\nWhere to find it\n- PJM's deactivation list, at https://www.pjm.com/pjmfiles/media/planning/gen-deactivation-data/GenDeactivationUnits.xml. Find Elwood unit 3. The actual deactivation date is May 3, 2026.\n- The EIA monthly generator table for August 2026, at https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx, Retired sheet, plant 69979, row GT3. The retirement month is 5 and the year is 2026.\n\nWhy June is in the database\n- The owner told the Illinois EPA that all four units stopped for good on June 1, 2026. That is the PJM date for units 1 and 2 only.",
+   "action": "In the Milestone Timeline of unit GT3 (G100000402258), open the retired row for 2026 and change the month from June to May. Do not add a second retired row. Add the two links below to that row and keep the links already there."
   },
   {
    "gem_unit_id": "G100000402259",
@@ -429,11 +488,11 @@
    "plant_name": "Elwood Energy power station",
    "unit_name": "GT4",
    "country": "United States",
-   "record_id": "L100000401554:G100000402259:status-detail",
+   "record_id": "L100000401554:G100000402259:status-detail-2",
    "cluster": "G100000402259",
    "verdict": "fill",
    "fields": {
-    "Status Detail": "Elwood Energy told PJM in May 2024 that it would retire all nine units by June 1, 2025, and in March 2025 asked to extend that to June 1, 2026. PJM letters in 2025 said Hull Street Energy would buy units 1 to 4, 8 and 9. The sale that closed on June 1, 2025 covered units 1 to 4 only, to MPH Elwood LLC, a Hull Street Energy company, which told the Illinois EPA in June 2026 that the four units permanently ceased operation on June 1, 2026. The EIA-860M table for August 2026 lists this unit as retired in May 2026.\n\nhttps://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/elwood-deactivation-extension.pdf\nhttps://webapps.illinois.gov/EPA/DocumentExplorer/Documents/Index/170002721348?dwdocid=1518071"
+    "Status Detail": "Elwood Energy told PJM in May 2024 that it would retire all nine units by June 1, 2025, and in March 2025 asked to extend that to June 1, 2026. PJM letters in 2025 said Hull Street Energy would buy units 1 to 4, 8 and 9. The sale that closed on June 1, 2025 covered units 1 to 4 only, to MPH Elwood LLC, a Hull Street Energy company, which told the Illinois EPA in June 2026 that the four units permanently ceased operation on June 1, 2026. PJM lists this unit as deactivated on May 3, 2026, and EIA lists it as retired in May 2026.\n\nhttps://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/elwood-deactivation-extension.pdf\nhttps://webapps.illinois.gov/EPA/DocumentExplorer/Documents/Index/170002721348?dwdocid=1518071\nhttps://www.pjm.com/pjmfiles/media/planning/gen-deactivation-data/GenDeactivationUnits.xml"
    },
    "current": {
     "Status Detail": ""
@@ -441,7 +500,8 @@
    "refs": {
     "Status Detail": [
      "https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/elwood-deactivation-extension.pdf",
-     "https://webapps.illinois.gov/EPA/DocumentExplorer/Documents/Index/170002721348?dwdocid=1518071"
+     "https://webapps.illinois.gov/EPA/DocumentExplorer/Documents/Index/170002721348?dwdocid=1518071",
+     "https://www.pjm.com/pjmfiles/media/planning/gen-deactivation-data/GenDeactivationUnits.xml"
     ]
    },
    "verifications": [
@@ -457,16 +517,68 @@
      "contains_value": true,
      "name_found": true,
      "note": "A letter of June 15, 2026 from MPH Elwood, LLC to the Illinois EPA, filed in the agency's document library under permit 25070017 and received July 16, 2026. It says MPH Elwood bought four of the nine Elwood turbines, CT-1 through CT-4 at 21100 Noel Road, from Elwood Energy LLC on June 1, 2025, that the Illinois EPA issued MPH Elwood its own operating permit on December 15, 2025, that units CT-5 through CT-9 at 24391 South Patterson Road stayed with Elwood Energy, and that CT-1 through CT-4 permanently ceased operation on June 1, 2026. Signed by a Hull Street Energy officer. Scanned pages read by OCR."
+    },
+    {
+     "url": "https://www.pjm.com/pjmfiles/media/planning/gen-deactivation-data/GenDeactivationUnits.xml",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
     }
    ],
    "tier": "high",
    "independent": true,
    "source_language": "en",
-   "researcher_notes": "The PJM extension letter from March 2025 asks for a new deactivation date of June 1, 2026 for all nine units. The retirement month comes from the EIA table, which is cited under the status. The June 2026 letter from MPH Elwood LLC to the Illinois EPA gives the purchase date, June 1, 2025, and the date the four units permanently ceased operation, June 1, 2026.",
-   "action": "Set Status Detail of unit GT4 (G100000402259) to the entry below. The box is empty now. The source links are part of the entry, one per line. Do not add them to the Status Data Source box.\n\nElwood Energy told PJM in May 2024 that it would retire all nine units by June 1, 2025, and in March 2025 asked to extend that to June 1, 2026. PJM letters in 2025 said Hull Street Energy would buy units 1 to 4, 8 and 9. The sale that closed on June 1, 2025 covered units 1 to 4 only, to MPH Elwood LLC, a Hull Street Energy company, which told the Illinois EPA in June 2026 that the four units permanently ceased operation on June 1, 2026. The EIA-860M table for August 2026 lists this unit as retired in May 2026.\n\nhttps://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/elwood-deactivation-extension.pdf\nhttps://webapps.illinois.gov/EPA/DocumentExplorer/Documents/Index/170002721348?dwdocid=1518071",
+   "researcher_notes": "The PJM extension letter from March 2025 asks for a new deactivation date of June 1, 2026 for all nine units. The retirement month comes from the EIA table, which is cited under the status. The June 2026 letter from MPH Elwood LLC to the Illinois EPA gives the purchase date, June 1, 2025, and the date the four units permanently ceased operation, June 1, 2026. PJM's deactivation list, at https://www.pjm.com/pjmfiles/media/planning/gen-deactivation-data/GenDeactivationUnits.xml, gives May 3, 2026 as the actual deactivation date of Elwood unit 4.",
+   "action": "Set Status Detail of unit GT4 (G100000402259) to the entry below. The box is empty now. The source links are part of the entry, one per line. Do not add them to the Status Data Source box.\n\nElwood Energy told PJM in May 2024 that it would retire all nine units by June 1, 2025, and in March 2025 asked to extend that to June 1, 2026. PJM letters in 2025 said Hull Street Energy would buy units 1 to 4, 8 and 9. The sale that closed on June 1, 2025 covered units 1 to 4 only, to MPH Elwood LLC, a Hull Street Energy company, which told the Illinois EPA in June 2026 that the four units permanently ceased operation on June 1, 2026. PJM lists this unit as deactivated on May 3, 2026, and EIA lists it as retired in May 2026.\n\nhttps://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/elwood-deactivation-extension.pdf\nhttps://webapps.illinois.gov/EPA/DocumentExplorer/Documents/Index/170002721348?dwdocid=1518071\nhttps://www.pjm.com/pjmfiles/media/planning/gen-deactivation-data/GenDeactivationUnits.xml",
    "checks": [
     38
-   ]
+   ],
+   "severity": "major"
+  },
+  {
+   "gem_unit_id": "G100000402259",
+   "gem_plant_id": "L100000401554",
+   "plant_name": "Elwood Energy power station",
+   "unit_name": "GT4",
+   "country": "United States",
+   "record_id": "L100000401554:G100000402259:status-timeline",
+   "cluster": "G100000402259",
+   "verdict": "change",
+   "fields": {},
+   "current": {},
+   "refs": {},
+   "verifications": [
+    {
+     "url": "https://www.pjm.com/pjmfiles/media/planning/gen-deactivation-data/GenDeactivationUnits.xml",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "source_language": "en",
+   "severity": "major",
+   "milestones": [
+    {
+     "status": "retired",
+     "year": 2026,
+     "period": "May",
+     "sources": [
+      "https://www.pjm.com/pjmfiles/media/planning/gen-deactivation-data/GenDeactivationUnits.xml",
+      "https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx"
+     ],
+     "note": "PJM gives May 3, 2026 as the actual deactivation date, and EIA lists the retirement month as May 2026."
+    }
+   ],
+   "researcher_notes": "This unit retired in May 2026. The database says June 2026.\n\nWhere to find it\n- PJM's deactivation list, at https://www.pjm.com/pjmfiles/media/planning/gen-deactivation-data/GenDeactivationUnits.xml. Find Elwood unit 4. The actual deactivation date is May 3, 2026.\n- The EIA monthly generator table for August 2026, at https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx, Retired sheet, plant 69979, row GT4. The retirement month is 5 and the year is 2026.\n\nWhy June is in the database\n- The owner told the Illinois EPA that all four units stopped for good on June 1, 2026. That is the PJM date for units 1 and 2 only.",
+   "action": "In the Milestone Timeline of unit GT4 (G100000402259), open the retired row for 2026 and change the month from June to May. Do not add a second retired row. Add the two links below to that row and keep the links already there."
   },
   {
    "gem_unit_id": "G100001017993",
@@ -1401,6 +1513,141 @@
    "checks": [
     50
    ]
+  },
+  {
+   "gem_unit_id": "G100000410074",
+   "gem_plant_id": "L100000407695",
+   "plant_name": "Broadwing Energy Center",
+   "unit_name": "1",
+   "country": "United States",
+   "cluster": "G100000410074",
+   "source_language": "en",
+   "verdict": "change",
+   "tier": "high",
+   "independent": true,
+   "record_id": "L100000407695:G100000410074:start-year",
+   "fields": {
+    "Start year": "2030"
+   },
+   "current": {
+    "Start year": "2029"
+   },
+   "refs": {
+    "Start Year Data Source": [
+     "https://isquaredcapital.com/news/low-carbon-infra-final-investment-decision-commit-to-build-broadwing-energy/",
+     "https://www.mhi.com/news/261210.html"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://isquaredcapital.com/news/low-carbon-infra-final-investment-decision-commit-to-build-broadwing-energy/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "\"When it begins commercial operation in 2030\" is in the first paragraph."
+    },
+    {
+     "url": "https://www.mhi.com/news/261210.html",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "\"Construction is underway, with commercial operation expected in 2030\" is in the paragraph near the end that names Kiewit Power Constructors."
+    }
+   ],
+   "researcher_notes": "The plant's owner and its turbine supplier both now say the plant starts in 2030. The database says 2029.\n\nWhere to find it:\n- I Squared Capital announcement of December 9, 2026, first paragraph: \"When it begins commercial operation in 2030\". https://isquaredcapital.com/news/low-carbon-infra-final-investment-decision-commit-to-build-broadwing-energy/\n- Mitsubishi Heavy Industries announcement of December 10, 2026, in the paragraph near the end that names Kiewit Power Constructors: \"Construction is underway, with commercial operation expected in 2030\". https://www.mhi.com/news/261210.html\n\nWhat changed since your last call:\n- On December 22, 2026 you dismissed a question about moving this start year to 2030. That question rested on a Power magazine article from October 2025. These two announcements are newer.",
+   "action": "Set Start year of unit 1 (G100000410074) to 2030. It now says 2029. Add the 2 links below to the Start Year Data Source box. Keep the links already there.",
+   "checks": [
+    10
+   ]
+  },
+  {
+   "gem_unit_id": "G100000410074",
+   "gem_plant_id": "L100000407695",
+   "plant_name": "Broadwing Energy Center",
+   "unit_name": "1",
+   "country": "United States",
+   "cluster": "G100000410074",
+   "source_language": "en",
+   "record_id": "L100000407695:G100000410074:milestone-construction",
+   "verdict": "fill",
+   "fields": {},
+   "current": {},
+   "refs": {},
+   "verifications": [
+    {
+     "url": "https://isquaredcapital.com/news/low-carbon-infra-final-investment-decision-commit-to-build-broadwing-energy/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "\"Financing is secured, permits are issued, major equipment is procured and construction is underway\" is in the first paragraph."
+    },
+    {
+     "url": "https://www.mhi.com/news/261210.html",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "\"officially broke ground in Decatur, Illinois, marking the start of construction\" is in the first paragraph."
+    }
+   ],
+   "tier": "high",
+   "independent": true,
+   "milestones": [
+    {
+     "status": "construction",
+     "year": 2026,
+     "period": "December",
+     "sources": [
+      "https://isquaredcapital.com/news/low-carbon-infra-final-investment-decision-commit-to-build-broadwing-energy/",
+      "https://www.mhi.com/news/261210.html"
+     ],
+     "note": "The owner announced its final investment decision on December 9, 2026 and said construction is underway. The turbine supplier said on December 10, 2026 that the project broke ground."
+    }
+   ],
+   "researcher_notes": "Broadwing started construction in December 2026. Two companies say so.\n\nWhere to find it:\n- I Squared Capital announcement of December 9, 2026, first paragraph: \"Financing is secured, permits are issued, major equipment is procured and construction is underway\". https://isquaredcapital.com/news/low-carbon-infra-final-investment-decision-commit-to-build-broadwing-energy/\n- Mitsubishi Heavy Industries announcement of December 10, 2026, first paragraph: \"officially broke ground in Decatur, Illinois, marking the start of construction\". https://www.mhi.com/news/261210.html\n\nWhat the database has now:\n- On December 28, 2026 the unit already had a construction step dated December 2026, with only the I Squared Capital link. The Mitsubishi link is what is missing.",
+   "action": "In the unit's Milestone Timeline, the construction step should be dated December 2026. If that step is already there, keep it and add whichever of the 2 links below it does not have. If it is not there, add it on top. Keep the pre-construction step as it is."
+  },
+  {
+   "gem_unit_id": "G100000410074",
+   "gem_plant_id": "L100000407695",
+   "plant_name": "Broadwing Energy Center",
+   "unit_name": "1",
+   "country": "United States",
+   "record_id": "L100000407695:G100000410074:status-detail",
+   "cluster": "G100000410074",
+   "verdict": "change",
+   "fields": {
+    "Status Detail": "December 2026: Low Carbon Infrastructure announced its final investment decision on December 9, 2026. The company said financing is secured, permits are issued, major equipment is bought and construction is underway. Mitsubishi Heavy Industries said on December 10, 2026 that the project broke ground in Decatur. Both companies expect commercial operation in 2030.\n\nhttps://isquaredcapital.com/news/low-carbon-infra-final-investment-decision-commit-to-build-broadwing-energy/\nhttps://www.mhi.com/news/261210.html\n\nBL 2026/10: The Illinois Environmental Protection Agency issued the final construction permit and Prevention of Significant Deterioration approval on October 14, 2026. The permit covers one combustion turbine with a duct burner and a heat recovery steam generator, rated at 452 MW gross at ISO conditions. The plant serves the Archer Daniels Midland east Decatur complex and sells the rest into the Midcontinent Independent System Operator market. No financing decision or construction start has been reported.\nhttps://webapps.illinois.gov/EPA/WebSiteApi/api/PublicNotices/GetAirPermitDocument/10625\nhttps://webapps.illinois.gov/EPA/WebSiteApi/api/PublicNotices/GetAirPermitDocument/10283\nhttps://webapps.illinois.gov/EPA/WebSiteApi/api/PublicNotices/GetAirPermitDocument/10626\n\nBL 2026/10: A Power magazine article from October 23, 2025 reports that Google signed a power purchase agreement for the plant. Kiewit Power Constructors leads engineering, procurement and construction. The owner expects a financing decision in the second quarter of 2026 and commercial operation in 2030.\nhttps://www.powermag.com/google-backs-first-u-s-gas-fired-power-plant-with-integrated-ccs-for-data-centers/\n\nAM 4/13/26: Illinois EPA proposed a draft air construction permit / PSD approval for the project. https://oilandgaswatch.org/alert/dd7b8d37-3702-4a25-868e-be0f06045a1f\nNF 1/13/25: COD - by the end of 2029. CCS component will be operational by early 2030. Currently in the permitting stage. It is being developed on an existing Archer Daniels Midland (ADM) site in Decatur, adjacent to ADM’s longtime CO₂ sequestration operation. Project financing expected to reach final investment decision in Q2 2026\nNF 5/21/25: Construction to begin in 2026.\nNF 6/3/24: Construction agreement signed between ADM and Warwick in Oct 2023. NF: Pre-FEED stage (Front-End Engineering Design) for the CCS project. \nJenny: filed interconnection app in Feb 2022"
+   },
+   "current": {
+    "Status Detail": "BL 2026/10: The Illinois Environmental Protection Agency issued the final construction permit and Prevention of Significant Deterioration approval on October 14, 2026. The permit covers one combustion turbine with a duct burner and a heat recovery steam generator, rated at 452 MW gross at ISO conditions. The plant serves the Archer Daniels Midland east Decatur complex and sells the rest into the Midcontinent Independent System Operator market. No financing decision or construction start has been reported.\nhttps://webapps.illinois.gov/EPA/WebSiteApi/api/PublicNotices/GetAirPermitDocument/10625\nhttps://webapps.illinois.gov/EPA/WebSiteApi/api/PublicNotices/GetAirPermitDocument/10283\nhttps://webapps.illinois.gov/EPA/WebSiteApi/api/PublicNotices/GetAirPermitDocument/10626\n\nBL 2026/10: A Power magazine article from October 23, 2025 reports that Google signed a power purchase agreement for the plant. Kiewit Power Constructors leads engineering, procurement and construction. The owner expects a financing decision in the second quarter of 2026 and commercial operation in 2030.\nhttps://www.powermag.com/google-backs-first-u-s-gas-fired-power-plant-with-integrated-ccs-for-data-centers/\n\nAM 4/13/26: Illinois EPA proposed a draft air construction permit / PSD approval for the project. https://oilandgaswatch.org/alert/dd7b8d37-3702-4a25-868e-be0f06045a1f\nNF 1/13/25: COD - by the end of 2029. CCS component will be operational by early 2030. Currently in the permitting stage. It is being developed on an existing Archer Daniels Midland (ADM) site in Decatur, adjacent to ADM’s longtime CO₂ sequestration operation. Project financing expected to reach final investment decision in Q2 2026\nNF 5/21/25: Construction to begin in 2026.\nNF 6/3/24: Construction agreement signed between ADM and Warwick in Oct 2023. NF: Pre-FEED stage (Front-End Engineering Design) for the CCS project. \nJenny: filed interconnection app in Feb 2022"
+   },
+   "refs": {
+    "Status Detail": [
+     "https://isquaredcapital.com/news/low-carbon-infra-final-investment-decision-commit-to-build-broadwing-energy/",
+     "https://www.mhi.com/news/261210.html"
+    ]
+   },
+   "tier": "high",
+   "independent": true,
+   "source_language": "en",
+   "verifications": [
+    {
+     "url": "https://isquaredcapital.com/news/low-carbon-infra-final-investment-decision-commit-to-build-broadwing-energy/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The first paragraph says \"Financing is secured, permits are issued, major equipment is procured and construction is underway\" and gives commercial operation in 2030."
+    },
+    {
+     "url": "https://www.mhi.com/news/261210.html",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The first paragraph says the project \"officially broke ground in Decatur, Illinois, marking the start of construction\"."
+    }
+   ],
+   "researcher_notes": "The newest Status Detail entry is from October 2026. It says no financing decision or construction start has been reported. Both have now been announced.\n\nWhere to find it:\n- I Squared Capital announcement of December 9, 2026, first paragraph: \"Financing is secured, permits are issued, major equipment is procured and construction is underway\". https://isquaredcapital.com/news/low-carbon-infra-final-investment-decision-commit-to-build-broadwing-energy/\n- Mitsubishi Heavy Industries announcement of December 10, 2026, first paragraph: \"officially broke ground in Decatur, Illinois, marking the start of construction\". https://www.mhi.com/news/261210.html",
+   "action": "Add the entry below at the top of the Status Detail box of unit 1 (G100000410074), above the text already there. Keep the existing text below it, word for word. The source links are part of the entry, one per line. Do not add them to the Status Data Source box.\n\nDecember 2026: Low Carbon Infrastructure announced its final investment decision on December 9, 2026. The company said financing is secured, permits are issued, major equipment is bought and construction is underway. Mitsubishi Heavy Industries said on December 10, 2026 that the project broke ground in Decatur. Both companies expect commercial operation in 2030.\n\nhttps://isquaredcapital.com/news/low-carbon-infra-final-investment-decision-commit-to-build-broadwing-energy/\nhttps://www.mhi.com/news/261210.html"
   }
  ]
 }

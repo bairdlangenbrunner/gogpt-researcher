@@ -398,7 +398,7 @@ Cite the live URL when it works. When the live page is gone or refuses every rou
   pre-construction step, add that step with its date unless the unit never had one (say so in the
   note). An announced step the timeline lacks may be added when you find it. Each source must be in \`refs\` with a passing
   verification.
-- No start year for shelved or cancelled units. No retired year for mothballed units.
+- Never add a start year to a shelved or cancelled unit, and never remove or question a planned one already there. No retired year for mothballed units.
 - Retired and cancelled are only tracked from 2020 onward. Mothballed has no date limit: a unit
   mothballed before 2020 is still mothballed, and its mothballed step carries the year found.
 - Owners as \`Name [share%]\`, separated by semicolons, five percent or more, top four plus "other",

@@ -18,9 +18,10 @@ queue   reads the batch's staged lanes and the review log, keeps the accepted
         --decisions` puts in the actions workbook), drops the ones already in
         applied_in_db.json, groups them by plant and writes
         work/browser_apply_<scope>.json (work/browser_apply_practice_<scope>.json
-        with --practice). Refuses a batch with no review log. A plant with an
-        entity record whose lookup did not find an existing entity is marked
-        blocked: Baird creates the entity first.
+        with --practice). Refuses a batch with no review log. Each
+        plant's `owners` lists what scripts/owner_check.py found for every
+        owner and operator its edits name: use GEM's entity, create it, or ask
+        Baird about a near match (Baird 2026-12-28).
 record  checks the values read back from the page against the staged record
         and, when they match, appends the record to staging/applied_in_db.json
         with an `applied` block ({date, by: "claude-in-chrome", readback}).
@@ -59,8 +60,9 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 from paths import repo_root, work_dir
-from build_review_package import load_lanes, load_decisions, decision_of, EDIT_LANES, entity_to_create, ref_col_for
+from build_review_package import load_lanes, load_decisions, decision_of, EDIT_LANES, ref_col_for
 from schema_constants import ADDITIVE_TEXT_COLUMNS, MONTHS, milestone_label, milestone_rows
+import owner_check
 import validation_report
 
 LIVE_BASE = "https://gem-project-db.herokuapp.com"
@@ -129,24 +131,24 @@ def build_queue(scope: str, practice: bool = False) -> dict:
     staging = staging_dir(scope)
     base = PRACTICE_BASE if practice else LIVE_BASE
     done = applied_ids(scope, staging, practice)
+    owners = owner_check.load(staging).get("names") or {}
     plants: dict = {}
     for lane, rec in accepted_records(staging):
         if rec.get("record_id") in done:
             continue
         pid = rec.get("gem_plant_id") or ""
         p = plants.setdefault(pid, {"gem_plant_id": pid, "plant_name": rec.get("plant_name", ""),
-                                    "edit_url": edit_url(pid, base), "blocked_by": [],
+                                    "edit_url": edit_url(pid, base), "owners": {},
                                     "edits": [], "new_rows": []})
         item = {k: rec.get(k) for k in ("record_id", "gem_unit_id", "unit_name", "fields",
                                          "current", "refs", "action", "applies_to_all_units",
                                          "sibling_unit_ids", "milestones", "units")
                 if rec.get(k) not in (None, "", [], {})}
         (p["new_rows"] if lane in ("newplants", "newunits") else p["edits"]).append(item)
-    for ent in load_lanes(staging).get("entity", []):
-        pid = ent.get("gem_plant_id")
-        if pid in plants and entity_to_create(ent):
-            plants[pid]["blocked_by"].append(
-                f"{ent.get('entity_name')} ({ent.get('role')}) is not in the database yet")
+        for f in [rec.get("fields") or {}] + [u.get("fields") or {} for u in rec.get("units") or []]:
+            for col in owner_check.COLS:
+                for n in owner_check.parse_owners(f.get(col)):
+                    p["owners"][n] = owners.get(n) or {"act": "not checked"}
     ordered = sorted(plants.values(), key=lambda p: p["plant_name"].lower())
     for p in ordered:
         p["edits"].sort(key=lambda e: (str(e.get("unit_name") or ""), ",".join(e.get("fields", {}))))
@@ -156,7 +158,8 @@ def build_queue(scope: str, practice: bool = False) -> dict:
                      "plants": len(ordered),
                      "edits": sum(len(p["edits"]) for p in ordered),
                      "new_rows": sum(len(p["new_rows"]) for p in ordered),
-                     "blocked_plants": sum(1 for p in ordered if p["blocked_by"])},
+                     "owners_to_create": len({n for p in ordered for n, o in p["owners"].items() if o["act"] in ("create", "not checked")}),
+                     "owners_to_ask": len({n for p in ordered for n, o in p["owners"].items() if o["act"] == "ask"})},
             "plants": ordered}
 
 
@@ -501,7 +504,8 @@ def main():
         out.write_text(json.dumps(q, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
         m = q["meta"]
         print(f"{m['database']} database: {m['plants']} plants, {m['edits']} edits, "
-              f"{m['new_rows']} new rows, {m['blocked_plants']} plants waiting on an entity")
+              f"{m['new_rows']} new rows, {m['owners_to_create']} owners or operators to create, "
+              f"{m['owners_to_ask']} to ask Baird about")
         print(f"wrote {out}")
     elif a.cmd == "record":
         raw = sys.stdin.read() if a.readback == "-" else Path(a.readback).read_text(encoding="utf-8")

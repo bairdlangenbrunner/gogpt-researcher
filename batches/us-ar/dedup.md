@@ -1,6 +1,6 @@
 # Duplicate check, us-ar
 
-Run 2026-12-08 19:59 against every combustion plant in the export, any fuel. A plant with any line below needs an answer in coverage.json under dedup.
+Run 2026-12-28 13:02 against every combustion plant in the export, any fuel. A plant with any line below needs an answer in coverage.json under dedup.
 
 ## Independence Gas Plant
 
@@ -24,4 +24,4 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 
 ## AVAIO Digital Wrightsville Data Center power station
 
-- Nearby: Harry L. Oswald power station (fossil gas, operating, 1.1 km away), GEM location L100000401717.
+- Nearby: Harry L. Oswald power station (fossil gas, operating, 3.9 km away), GEM location L100000401717.

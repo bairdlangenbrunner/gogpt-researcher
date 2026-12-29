@@ -13,7 +13,7 @@
     "generated": "2026-12-10T23:49:00-05:00",
     "mode": "update",
     "counts": {
-      "records": 24
+      "records": 26
     },
     "edits": [
       {
@@ -27,6 +27,10 @@
       {
         "date": "2026-12-25",
         "note": "Southern Power's Vermillion County Generating Facility and Tenaska's River's Edge Generating Station added"
+      },
+      {
+        "date": "2026-12-28",
+        "note": "IMPA 2026 IRP power station 1 and DC BLOX Indianapolis added after Baird's decisions in chat"
       }
     ]
   },
@@ -2271,7 +2275,7 @@
         "Latitude": "41.6317",
         "Longitude": "-87.1728",
         "Location accuracy": "approximate",
-        "Owner(s)": "Primary Energy Recycling Holdings LLC [100%]"
+        "Owner(s)": "Portside Energy LLC [100%]"
       },
       "refs": {
         "Location Data Source": [
@@ -2279,7 +2283,8 @@
           "https://www.gridinfo.com/plant/portside-energy/55096"
         ],
         "Owners Data Source": [
-          "https://www.gridinfo.com/plant/portside-energy/55096"
+          "https://www.epa.gov/sites/default/files/2017-01/documents/portside_applicability_determination_2017-01-04_revised.pdf",
+          "https://www.primaryenergy.com/project-dashboard/project-dashboard-portside/"
         ]
       },
       "verifications": [
@@ -2289,6 +2294,27 @@
           "contains_value": true,
           "name_found": true,
           "note": "GridInfo page for Portside Energy, EIA plant 55096, 61 MW."
+        },
+        {
+          "url": "https://www.epa.gov/sites/default/files/2017-01/documents/portside_applicability_determination_2017-01-04_revised.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "EPA letter of January 4, 2017. It says 'Portside Energy owns and operates Portside, located in Portage, Indiana at the Midwest Plant' and calls Portside Energy LLC a subsidiary of Primary Energy."
+        },
+        {
+          "url": "https://www.primaryenergy.com/project-dashboard/project-dashboard-portside/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Primary Energy's page for the plant. It reads 'Portside Energy, LLC Portage, Indiana' and says the company built, owns and operates a 63 MW facility."
+        },
+        {
+          "url": "https://cleanview.co/power-projects/operating/natural-gas-power-plants/indiana/55096/portside-energy",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Cleanview page for Portside Energy: date of commercial operation September 1997."
         }
       ],
       "tier": "medium",
@@ -2307,8 +2333,8 @@
       "not_found": {
         "Equipment Manufacturer/Model": "Searched the Canary Media report, the Cleanview and GridInfo pages and the Primary Energy site; none names the turbine maker."
       },
-      "researcher_notes": "Portside Energy is a gas-fired combined heat and power plant run by Primary Energy for U.S. Steel's Midwest mill in Portage. The EIA-860M workbook for October 2026, sheet Operating, rows 11335 and 11336, lists a 42 MW natural gas combustion turbine and a 19 MW steam turbine, both in service September 1997, 61 MW in all. A Canary Media report says the combustion turbine can make up to 44 MW and the steam generator up to 19 MW. The EIA figures are entered. The turbine and the steam turbine are one combined cycle block, so they are one unit. The EIA owner is Primary Energy Recycling Holdings, LLC. The mill is the only customer, so the plant is captive and serves the iron and steel industry.",
-      "action": "Create the plant with the unit row below, status operating.",
+      "researcher_notes": "This was approved before, but the plant is still missing from the fresh copy of GEM taken on December 28, 2026. It is proposed again here.\n\nPortside Energy is a gas-fired combined heat and power plant run by Primary Energy for U.S. Steel's Midwest mill in Portage. The EIA-860M workbook for October 2026, sheet Operating, rows 11335 and 11336, lists a 42 MW natural gas combustion turbine and a 19 MW steam turbine, both in service September 1997, 61 MW in all. A Canary Media report says the combustion turbine can make up to 44 MW and the steam generator up to 19 MW. The EIA figures are entered. The turbine and the steam turbine are one combined cycle block, so they are one unit. The owner is Portside Energy LLC. An EPA letter of January 4, 2017 says \"Portside Energy owns and operates Portside, located in Portage, Indiana at the Midwest Plant\", and Primary Energy's own page names the same company. The federal generator list names Primary Energy Recycling Holdings, LLC, which is the parent group. The mill is the only customer, so the plant is captive and serves the iron and steel industry.",
+      "action": "Create the plant with the unit row below, status operating. No entity named Portside Energy LLC exists in the database, so a new one is needed. Its parent is Primary Energy Recycling, 100000003838.",
       "units": [
         {
           "unit_name": "1",
@@ -2382,7 +2408,7 @@
           "researcher_notes": "GridInfo page: 61 MW. Cleanview page: commercial operation September 1997. Canary Media: gas boilers, a combustion turbine and a steam generator supplying electricity, steam and hot water to U.S. Steel. EIA-860M October 2026, sheet Operating, rows 11335 and 11336, gives 42 MW plus 19 MW."
         }
       ],
-      "record_id": "us-in:new:portside-energy-power-station"
+      "record_id": "us-in:new:portside-energy-power-station-2"
     },
     {
       "plant_name": "RWE St. Joseph County power station",
@@ -3728,6 +3754,282 @@
           "lon": -87.508589
         }
       ]
+    },
+    {
+      "plant_name": "IMPA 2026 IRP power station 1",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Indiana",
+        "Latitude": "40.2830000",
+        "Longitude": "-86.0440000",
+        "Location accuracy": "approximate",
+        "Owner(s)": "Indiana Municipal Power Agency [100%]"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://www.in.gov/iurc/files/2026%20IMPA%20IRP.pdf"
+        ],
+        "Owners Data Source": [
+          "https://www.in.gov/iurc/files/2026%20IMPA%20IRP.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.in.gov/iurc/files/2026%20IMPA%20IRP.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The plan names no site for this unit. The point is the state-level point already used for IMPA 2023 IRP power station 4."
+        }
+      ],
+      "tier": "medium",
+      "checks": [
+        34,
+        37
+      ],
+      "irp": true,
+      "milestones": [
+        {
+          "status": "announced",
+          "year": "2026",
+          "period": "November",
+          "sources": [
+            "https://www.in.gov/iurc/files/2026%20IMPA%20IRP.pdf"
+          ]
+        }
+      ],
+      "not_found": {
+        "Local area (taluk, county)": "Read the plan and searched it for a site or county for this unit. The plan names none.",
+        "City": "Read the plan and searched it for a site or city for this unit. The plan names none."
+      },
+      "researcher_notes": "This is a planning placeholder from the November 2026 resource plan of the Indiana Municipal Power Agency (IMPA). Table 16 on PDF page 95 (printed page 12-95), the 2046 rows: 'MISO Planned CC 380.0 361.0'. The first number is the capacity and the second is the summer credit. The text above the table says the retiring units are 'replaced by a combined cycle'. PDF page 73 calls it a 'hypothetical self-build combined cycle' modeled 'as a full 380 MW resource'. PDF pages 19 and 182 list the next step as 'Explore potential combined cycle opportunities for the eventual retirement of Prairie State'.\n\nGEM has the plan's other gas addition, Anderson unit GT. It does not have this one. The three placeholders from the 2023 plan are being marked cancelled, and this is a separate new plant. Baird approved the add on December 28, 2026.",
+      "action": "Create the plant with the one unit row below. Use the state-level point, and tick the IRP box on the unit.",
+      "units": [
+        {
+          "unit_name": "1 IRP",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "announced",
+            "Turbine/Engine Technology": "combined cycle",
+            "Capacity (MW)": "380.0",
+            "Start year": "2046"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://www.in.gov/iurc/files/2026%20IMPA%20IRP.pdf"
+            ],
+            "Status Data Source": [
+              "https://www.in.gov/iurc/files/2026%20IMPA%20IRP.pdf"
+            ],
+            "Capacity Data Source": [
+              "https://www.in.gov/iurc/files/2026%20IMPA%20IRP.pdf"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://www.in.gov/iurc/files/2026%20IMPA%20IRP.pdf"
+            ],
+            "Start Year Data Source": [
+              "https://www.in.gov/iurc/files/2026%20IMPA%20IRP.pdf"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://www.in.gov/iurc/files/2026%20IMPA%20IRP.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Table 16 on PDF page 95 (printed page 12-95), the 2046 rows: 'MISO Planned CC 380.0 361.0'. The first number is the capacity and the second is the summer credit. The text above the table says the retiring units are 'replaced by a combined cycle'."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "announced",
+              "year": "2026",
+              "period": "November",
+              "sources": [
+                "https://www.in.gov/iurc/files/2026%20IMPA%20IRP.pdf"
+              ]
+            }
+          ],
+          "researcher_notes": "Table 16 on PDF page 95 (printed page 12-95), the 2046 rows: 'MISO Planned CC 380.0 361.0'. The first number is the capacity and the second is the summer credit. The text above the table says the retiring units are 'replaced by a combined cycle'. PDF page 73 calls it a 'hypothetical self-build combined cycle' modeled 'as a full 380 MW resource'. PDF pages 19 and 182 list the next step as 'Explore potential combined cycle opportunities for the eventual retirement of Prairie State'."
+        }
+      ],
+      "record_id": "us-in:new:impa-2026-irp-power-station-1"
+    },
+    {
+      "plant_name": "DC BLOX Indianapolis Data Center power station",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Indiana",
+        "Local area (taluk, county)": "Marion",
+        "City": "Indianapolis",
+        "Other Name(s)": "Thunderbird Commerce Center data center",
+        "Latitude": "39.76700",
+        "Longitude": "-86.04980",
+        "Location accuracy": "approximate",
+        "Owner(s)": "DC BLOX [100%]"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://www.dcblox.com/wp-content/uploads/2026/06/DC-BLOX-Indianapolis-05.21.2026-Community-Presentation.pdf",
+          "https://www.yahoo.com/news/articles/developer-files-build-data-center-091926441.html"
+        ],
+        "Owners Data Source": [
+          "https://www.dcblox.com/indianapolisdatacenter/"
+        ],
+        "links": [
+          "https://www.dcblox.com/wp-content/uploads/2026/06/DC-BLOX-Indianapolis-05.21.2026-Community-Presentation.pdf",
+          "https://www.dcblox.com/indianapolisdatacenter/",
+          "https://www.yahoo.com/news/articles/developer-files-build-data-center-091926441.html"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.dcblox.com/wp-content/uploads/2026/06/DC-BLOX-Indianapolis-05.21.2026-Community-Presentation.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Site plans give 6, 14 and 36 generators for buildings 1, 2 and 3."
+        },
+        {
+          "url": "https://www.dcblox.com/indianapolisdatacenter/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Project page: two buildings across two phases, 25 backup generators eliminated, critical computing load cut by 28 MW."
+        },
+        {
+          "url": "https://www.yahoo.com/news/articles/developer-files-build-data-center-091926441.html",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "IndyStar story of April 7, 2026: DC BLOX filed with the city in March for 305 Fintail Drive, the former Ford Visteon site."
+        }
+      ],
+      "tier": "medium",
+      "checks": [
+        39
+      ],
+      "irp": false,
+      "milestones": [
+        {
+          "status": "announced",
+          "year": "2026",
+          "period": "March",
+          "sources": [
+            "https://www.yahoo.com/news/articles/developer-files-build-data-center-091926441.html"
+          ]
+        }
+      ],
+      "not_found": {
+        "Capacity (MW)": "Read the community presentation, the project page, the June 17, 2026 emissions memo and local news. None gives a generator size. The state air permit record has no application for the site.",
+        "Start year": "The project page gives building times but no year when the generators would start.",
+        "Equipment Manufacturer/Model": "No document read names the generator maker or model."
+      },
+      "researcher_notes": "DC BLOX plans a data center at 305 Fintail Drive in Indianapolis with 31 diesel backup generators.\n\nGenerator count:\n- The May 21, 2026 community presentation shows three buildings with 6, 14 and 36 generators, 56 in all. The project page says 'we have eliminated 25 backup generators from the plan' and now lists two buildings. That leaves 31.\n- Presentation, the site plan slides on PDF pages 24 and 27: https://www.dcblox.com/wp-content/uploads/2026/06/DC-BLOX-Indianapolis-05.21.2026-Community-Presentation.pdf\n- Project page: https://www.dcblox.com/indianapolisdatacenter/\n\nCapacity:\n- No generator size was found, so capacity is blank. The two remaining buildings would have about 50 MW of critical computing load, which is 78 MW less the 28 MW cut. That is not generator capacity.\n\nStatus:\n- The city's development commission approved the land use variance on July 15, 2026. A court challenge was still open in November 2026. No air permit application was found, so the status is announced.\n\nLocation:\n- The geocoder has no match for the address. The point is on the cleared land of the former factory south of the Pennsy Trail, seen in satellite imagery. The exact parcel was not confirmed.\n\nThe city hearing file was not opened, because the city's meeting system refuses scripts. It may give the generator size. Baird approved moving this from the watch list to a new plant on December 28, 2026.",
+      "action": "Create the plant with the one unit row below. Tick Captive Unit first and choose data center, then tick Backup Power. Leave capacity blank. Reuse the existing owner DC BLOX (entity 100002024160).",
+      "units": [
+        {
+          "unit_name": "1",
+          "fields": {
+            "Fuel": "fossil liquids: diesel",
+            "Status": "announced",
+            "Turbine/Engine Technology": "internal combustion",
+            "Number Of Engines": "31",
+            "Captive industry use": "power",
+            "Captive industry type": "data center",
+            "Captive non-industry use": "none",
+            "Backup Power": "yes"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://www.dcblox.com/wp-content/uploads/2026/06/DC-BLOX-Indianapolis-05.21.2026-Community-Presentation.pdf"
+            ],
+            "Status Data Source": [
+              "https://www.yahoo.com/news/articles/developer-files-build-data-center-091926441.html",
+              "https://www.dcblox.com/indianapolisdatacenter/"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://www.dcblox.com/wp-content/uploads/2026/06/DC-BLOX-Indianapolis-05.21.2026-Community-Presentation.pdf"
+            ],
+            "Captive Data Source": [
+              "https://www.dcblox.com/indianapolisdatacenter/"
+            ],
+            "Backup Power Data Source": [
+              "https://www.dcblox.com/indianapolisdatacenter/"
+            ],
+            "Capacity Data Source": [
+              "https://www.dcblox.com/wp-content/uploads/2026/06/DC-BLOX-Indianapolis-05.21.2026-Community-Presentation.pdf",
+              "https://www.dcblox.com/indianapolisdatacenter/"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://www.dcblox.com/wp-content/uploads/2026/06/DC-BLOX-Indianapolis-05.21.2026-Community-Presentation.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Site plans give 6, 14 and 36 generators. The questions section says 'Diesel generators will be tested for 30 minutes once a month'."
+            },
+            {
+              "url": "https://www.dcblox.com/indianapolisdatacenter/",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Project page: 25 backup generators eliminated from the plan."
+            },
+            {
+              "url": "https://www.yahoo.com/news/articles/developer-files-build-data-center-091926441.html",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Filed with the city in March 2026."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "announced",
+              "year": "2026",
+              "period": "March",
+              "sources": [
+                "https://www.yahoo.com/news/articles/developer-files-build-data-center-091926441.html"
+              ]
+            }
+          ],
+          "researcher_notes": "The May 21, 2026 community presentation shows three buildings with 6, 14 and 36 generators, 56 in all. The project page says 'we have eliminated 25 backup generators from the plan' and now lists two buildings. That leaves 31.",
+          "capacity_pointer": [
+            {
+              "what": "generators, building 1",
+              "value": "6",
+              "url": "https://www.dcblox.com/wp-content/uploads/2026/06/DC-BLOX-Indianapolis-05.21.2026-Community-Presentation.pdf",
+              "page": 24,
+              "quote": "6 Generators"
+            },
+            {
+              "what": "generators, building 2",
+              "value": "14",
+              "url": "https://www.dcblox.com/wp-content/uploads/2026/06/DC-BLOX-Indianapolis-05.21.2026-Community-Presentation.pdf",
+              "page": 27,
+              "quote": "14 Generators"
+            },
+            {
+              "what": "generators, building 3",
+              "value": "36",
+              "url": "https://www.dcblox.com/wp-content/uploads/2026/06/DC-BLOX-Indianapolis-05.21.2026-Community-Presentation.pdf",
+              "page": 27,
+              "quote": "36 Generators"
+            },
+            {
+              "what": "generators removed when the project was cut to two buildings",
+              "value": "25",
+              "url": "https://www.dcblox.com/indianapolisdatacenter/",
+              "quote": "we have eliminated 25 backup generators from the plan"
+            }
+          ]
+        }
+      ],
+      "record_id": "us-in:new:dc-blox-indianapolis-data-center-power-station"
     }
   ]
 }

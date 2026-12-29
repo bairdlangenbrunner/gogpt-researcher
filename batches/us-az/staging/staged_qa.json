@@ -13,7 +13,7 @@
     "generated": "2026-12-01T15:13:56-05:00",
     "mode": "update",
     "counts": {
-      "records": 84
+      "records": 88
     },
     "edits": [
       {
@@ -1934,6 +1934,120 @@
       },
       "record_id": "us-az:new:iron-mountain-phoenix-data-center-power-station:qa-engine-count-1",
       "source_task": "capacity-followup"
+    },
+    {
+      "gem_unit_id": "G100001120277",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Does any document state the capacity of the Beale Tucson backup generators?",
+      "finding": "I searched the county air permit notices, the county and city project pages and local news. None states the size or the exact number of the generators. The only power figure is 286 MW, which is what the first phase of the data center will use.",
+      "recommendation": "Leave the capacity at 0 until an air permit application is filed. Do not enter 286 MW.",
+      "refs": {
+        "links": [
+          "https://www.kjzz.org/fronteras-desk/2026-09-07/1-year-after-approving-project-blue-pima-county-releases-data-center-health-impact-study"
+        ]
+      },
+      "gem_plant_id": "L100001104431",
+      "plant_name": "Beale Infrastructure Tucson Data Center power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Places opened:\n- KJZZ news story of September 7, 2026, at https://www.kjzz.org/fronteras-desk/2026-09-07/1-year-after-approving-project-blue-pima-county-releases-data-center-health-impact-study. It gives the 286 MW demand and mentions a fleet of diesel generators.\n- The Pima County air permit notice page, read December 17, 2026. It has no application for this site.\n- The Pima County questions page and memos on Project Blue, and the City of Tucson questions page. No generator size.\n- Local news. A Marana council member spoke of hundreds of generators. That is an estimate, not a count.\nNothing was found that states the capacity of this unit.",
+      "record_id": "L100001104431:G100001120277:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100001120380",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Does any document state the kilowatts of the eight Caterpillar 3516B generators at Iron Mountain Phoenix?",
+      "finding": "The county permit gives eight engines at 3,285 horsepower each and no kilowatts. Caterpillar lists the 3516B at up to 2,250 kW, but no sheet found ties that rating to 3,285 horsepower.",
+      "recommendation": "Leave the capacity at 0 until the permit application or a matching rating sheet can be opened. If you accept 2.25 MW for each engine as an estimate, the eight come to 18 MW.",
+      "refs": {
+        "links": [
+          "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF",
+          "https://www.cat.com/en_US/products/new/power-systems/electric-power/diesel-generator-sets/1000028919.html",
+          "https://ecology.wa.gov/getattachment/af601a75-5bd5-410c-8a47-dcef65b517ca/20260406SabeyInterNOCTSD.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001104433",
+      "plant_name": "Iron Mountain Phoenix Data Center power station",
+      "country": "United States",
+      "unit_name": "7",
+      "fields": {},
+      "researcher_notes": "The size of these eight generators is still not proven. The best lead points to 2.25 MW each.\n\nPlaces opened\n- The county draft air permit, a saved copy at https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF. The equipment list on the last page gives model, horsepower, year and number.\n- The county's technical report on the same permit, also a saved copy. It gives horsepower only.\n- Caterpillar's page for the 3516B, at https://www.cat.com/en_US/products/new/power-systems/electric-power/diesel-generator-sets/1000028919.html. The largest standby rating at 60 Hz is 2,250 kW. It gives no horsepower.\n- A Washington State review of the Sabey data center, at https://ecology.wa.gov/getattachment/af601a75-5bd5-410c-8a47-dcef65b517ca/20260406SabeyInterNOCTSD.pdf. Its engine table lists a Caterpillar 3516C at 3,283 horsepower and 2.25 MW. That is nearly the same horsepower, but it is a different model.\n- Two Caterpillar data sheets and a dealer page for the 3516B. They cover 50 Hz sets, which are not used in the United States.\n\nNot opened\n- The permit application for the site. The Internet Archive was offline for it on December 17 and December 28, 2026.\nNothing was found that states the capacity of this unit.",
+      "record_id": "L100001104433:G100001120380:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100001120381",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Does any document state the kilowatts of the Cummins generator at Iron Mountain Phoenix?",
+      "finding": "The county permit gives one Cummins 6CTAA8.3-G2 engine at 352 horsepower, model year 2004. I searched for a rating sheet for that model and none was found.",
+      "recommendation": "Leave the capacity at 0 until a rating sheet is found. The likely size is about 0.2 MW, but that is an estimate.",
+      "refs": {
+        "links": [
+          "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF"
+        ]
+      },
+      "gem_plant_id": "L100001104433",
+      "plant_name": "Iron Mountain Phoenix Data Center power station",
+      "country": "United States",
+      "unit_name": "8",
+      "fields": {},
+      "researcher_notes": "Places opened:\n- The county draft air permit, a saved copy at https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF. The equipment list on the last page gives model, horsepower, year and number.\n- A web search for a Cummins 6CTAA8.3-G2 generator rating sheet.\nNothing was found that states the capacity of this unit.",
+      "record_id": "L100001104433:G100001120381:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100001120367",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Does any document state the kilowatts of the 21 Microsoft El Mirage generators?",
+      "finding": "The two city site plan applications give 21 diesel emergency generators for each building. I searched them, the city meeting packet and the county air permit lists, and none gives a generator size.",
+      "recommendation": "Leave the capacity at 0 until the county air permit P0009547 can be read. It should list the size of each engine.",
+      "refs": {
+        "links": [
+          "https://public.destinyhosted.com/elmirdocs/2024/CC/20241203_294/2262_02_Deve_App_SPA24-09-01_MS_PHX83.pdf",
+          "https://public.destinyhosted.com/elmirdocs/2024/CC/20240416_271/1996_02_SPA24-02-01_MS_PHX82.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001104479",
+      "plant_name": "Microsoft El Mirage Data Center power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Places opened:\n- The site plan application for PHX83, at https://public.destinyhosted.com/elmirdocs/2024/CC/20241203_294/2262_02_Deve_App_SPA24-09-01_MS_PHX83.pdf. It says \"(21) diesel-fueled emergency generators\".\n- The site plan application for PHX82, at https://public.destinyhosted.com/elmirdocs/2024/CC/20240416_271/1996_02_SPA24-02-01_MS_PHX82.pdf. It says \"twenty-one, diesel-fueled emergency generators\" and names county permit P0009547.\n- The El Mirage city council packet, the Maricopa County air permit lists and notices, and local news. No size.\nNothing was found that states the capacity of this unit.",
+      "record_id": "L100001104479:G100001120367:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100001122402",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Does any document state the capacity of the Invenergy Yuma plant?",
+      "finding": "I read the Invenergy release and the Power magazine story on the gas supply deal and searched local and federal lists. None gives a capacity for the Yuma plant.",
+      "recommendation": "Leave the capacity at 0 until Invenergy files a siting application with the state.",
+      "refs": {
+        "links": [
+          "https://www.powermag.com/invenergy-inks-supply-deal-for-three-new-natural-gas-fired-power-plants-in-arizona/",
+          "https://invenergy.com/2026/02/22/invenergy-signs-agreement-with-tallgrass-for-long-term-gas-supply/"
+        ]
+      },
+      "gem_plant_id": "L100001106309",
+      "plant_name": "Invenergy Yuma power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Places opened:\n- Power magazine story at https://www.powermag.com/invenergy-inks-supply-deal-for-three-new-natural-gas-fired-power-plants-in-arizona/. It names the plant and gives no size.\n- Invenergy news release at https://invenergy.com/2026/02/22/invenergy-signs-agreement-with-tallgrass-for-long-term-gas-supply/. It gives no size.\n- The Greater Yuma Economic Development Corporation site, the federal generator list for October 2026 and state siting documents. The plant is not in them.\nNothing was found that states the capacity of this unit.",
+      "record_id": "L100001106309:G100001122402:qa-validation-1"
     }
   ]
 }
